@@ -1,0 +1,715 @@
+ENTITÄT: ort
+BEZEICHNUNG: Uetze
+FACETTE: LAGE | LANDSCHAFT
+QUELLE: https://www.uetze.de/bauen-wirtschaft/wirtschaftsfoerderung/zahlen-daten-fakten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  flaeche_km2: 140.56
+  region: Region Hannover
+  ortsteile: 9
+  einwohner: 20723
+  einwohner_zaehlstand: 10/2022
+  einwohner_genauigkeit: exakt
+GUELTIG_AB: 2022
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Uetze
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uetze | Wikipedia
+EIGENSCHAFTEN:
+  ersterwachnung: 1022
+  ersterwachnung_quelle: als "Utisson" im Bezirk Flotwedel
+  namensherkunft: Gutsherrengeschlecht "von Uttensen"
+  marktflecken_seit: 1695
+  grossbrand_datum: 1863-04-21
+  grossbrand_folge: fast ganzes Dorf zerstört, nur Junkernhof und umliegende Gebäude erhalten
+  feuerwehr_gruendung: 1880-06-05
+  gebietsreform_jahr: 1974
+  gebietsreform_eingemeindete: Altmerdingsen, Dedenhausen, Dollbergen, Eltze, Hänigsen, Katensen, Obershagen, Schwüblingsen
+GUELTIG_AB: 1022
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: gebaeude
+BEZEICHNUNG: Junkernhof
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Uetze
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/sehenswuerdigkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  funktion: Sitz der Gutsherren von Uttensen
+  neubau_jahr: 1635
+  baustil: Zweigeschossiges Fachwerkhaus in U-Form
+  rang_alter: eines der ältesten Gebäude der Gemeinde
+  brand_1863_folge: erhalten geblieben
+GUELTIG_AB: 1635
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: gebaeude
+BEZEICHNUNG: Zwei-Ständer-Kübbungshaus
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: Wackerwinkel
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/sehenswuerdigkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1596
+  rang_alter: eines der ältesten Gebäude der Gemeinde
+  baustil: typische Bauweise für die Region
+  nutzung: Sitz von Veranstaltungen
+  bedeutung_fuer_ort: Beispiel für regionale Bauweise, die neu wieder angewandt wird
+GUELTIG_AB: 1596
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: Johannes-der-Täufer-Kirche
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: Uetze
+QUELLE: https://de.wikipedia.org/wiki/Uetze | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1867
+  baumeister: Conrad Wilhelm Hase
+  turmhoehe_m: 65
+  vorgaengerbau_baujahr: 1837
+  brand_1863_zerstoert: true
+  bestandteile: Taufdeckel 1666, altes Johannes-Bild
+GUELTIG_AB: 1867
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: St. Matthias-Kirche
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Uetze
+QUELLE: https://de.wikipedia.org/wiki/Uetze | Wikipedia
+EIGENSCHAFTEN:
+  benennung: nach Apostel Matthias
+  erbauer: Josef Fehlig
+  baujahr: 1955
+  weihe_jahr: 1956
+  pfarrgemeinde_seit: 2006-11-01
+GUELTIG_AB: 1956
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: wasserlauf
+BEZEICHNUNG: Erse
+FACETTE: LAGE | LANDSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Uetze | Wikipedia
+EIGENSCHAFTEN:
+  typ: Fluss
+  herkunft: Harzvorland
+  flussrichtung: ungefähr nördlich
+  muendung: mündet in die Fuhse
+GUELTIG_AB: 1022
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: wasserlauf
+BEZEICHNUNG: Fuhse
+FACETTE: LAGE | LANDSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Uetze | Wikipedia
+EIGENSCHAFTEN:
+  typ: Fluss
+  herkunft: Harzvorland
+  flussrichtung: ungefähr nördlich
+  muendung: mündet bei Celle in die Aller
+GUELTIG_AB: 1022
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: muehle
+BEZEICHNUNG: Eltzer Mühle
+FACETTE: FREIZEIT | HISTORY | INFRA
+ORTSTEIL_BEZUG: Eltze
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/sehenswuerdigkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Wassermühle
+  status_betrieb: nicht mehr in Betrieb
+  erhaltungszustand: gut erhalten
+  bedeutung_fuer_ort: eines der vier historischen Mühlen der Gemeinde
+GUELTIG_AB: 1596
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: muehle
+BEZEICHNUNG: Hänigser Bockwindmühle
+FACETTE: FREIZEIT | HISTORY | INFRA
+ORTSTEIL_BEZUG: Hänigsen
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/sehenswuerdigkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Bockwindmühle
+  status_betrieb: restauriert, aktiv
+  aktivitaeten: Korn mahlen, Brot backen
+  erhalter: Mühlenverein
+  bedeutung_fuer_ort: letzte Bockwindmühle der Gemeinde
+GUELTIG_AB: 1700
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: muehle
+BEZEICHNUNG: Mühle Amme
+FACETTE: FREIZEIT | ALLTAG | INFRA
+ORTSTEIL_BEZUG: Uetze
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/sehenswuerdigkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Wassermühle
+  status_betrieb: in Betrieb
+  erhaltungszustand: sehr gut
+  nutzung: Café
+  bedeutung_fuer_ort: eines der vier historischen Mühlen der Gemeinde
+GUELTIG_AB: 1700
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: muehle
+BEZEICHNUNG: Wolfsförder Mühle
+FACETTE: FREIZEIT | HISTORY | INFRA
+ORTSTEIL_BEZUG: Dedenhausen
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/sehenswuerdigkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Wassermühle
+  standort: Nähe von Dedenhausen
+  bedeutung_fuer_ort: eines der vier historischen Mühlen der Gemeinde
+GUELTIG_AB: 1700
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: see
+BEZEICHNUNG: Irenensee
+FACETTE: LAGE | LANDSCHAFT | FREIZEIT
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/sehenswuerdigkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: unmittelbar an der B 188, nahe Uetze
+  flaeche: Teil eines 120 ha großen Naherholungsgebiets
+  typ: künstlich geschaffene Wasserfläche
+  aktivitaeten: Baden, Surfen, Segeln, Paddeln
+  nutzung: Badestrand, Campingplatz
+GUELTIG_AB: 1960
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: see
+BEZEICHNUNG: Spreewaldseen
+FACETTE: LAGE | LANDSCHAFT | FREIZEIT
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/sehenswuerdigkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: unmittelbar an der B 188, nahe Uetze
+  flaeche: Teil eines 120 ha großen Naherholungsgebiets
+  typ: künstlich geschaffene Wasserflächen mit verschiedenen Armen
+  nutzung: Wochenendhäuser, Bootsanlegestellen, Wohngebiet mit etwa 200 auf Inseln gelegenen Grundstücken
+  winteraktivitaeten: Schlittschuhfahren
+GUELTIG_AB: 1960
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: freizeitpark
+BEZEICHNUNG: Erse-Park
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Uetze
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/sehenswuerdigkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Natur- und Freizeitpark
+  lage: östlich von Uetze, an der B 188, Städtedreieck Hannover / Braunschweig / Celle
+  angebot: Dinosaurierausstellung, Fahrattraktionen
+  bedeutung_fuer_ort: Ausflugsziel für Jung und Alt
+GUELTIG_AB: 1990
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: bad
+BEZEICHNUNG: Freibad Uetze
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Uetze
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/freibaeder/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Freibad
+  traegerform: Genossenschaft
+GUELTIG_AB: 1960
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: bad
+BEZEICHNUNG: Freibad Hänigsen
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Hänigsen
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/freibaeder/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Freibad
+  traegerform: Genossenschaft
+GUELTIG_AB: 1960
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: kunstwerk
+BEZEICHNUNG: Seezeichen
+FACETTE: LAGE | KULTUR
+ORTSTEIL_BEZUG: Obershagen
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/sehenswuerdigkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: Obershagen oberhalb des Friedhofs
+  typ: Skulptur
+  hoehe_m: 4.2
+  material: Aluminium, Kunststoff, Stahl, Betonfundament
+  funktion: Markierung der Höhenlinie 45m über Normalnull entlang der Burgdorfer Aue
+  projekt: Teil des regionsweiten Gesamtprojektes "Gartenregion Hannover"
+  anordnung: eine von 6 Skulpturen an verschiedenen Standorten in Sehnde, Lehrte, Burgdorf und Uetze
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Heimatmuseum Eltze
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: Eltze
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/heimatstuben/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Heimatstube mit Gerätehaus und Dokumentationsraum
+GUELTIG_AB: 1980
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Heimatstube Hänigsen
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: Hänigsen
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/heimatstuben/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: Haus am Pappaul
+GUELTIG_AB: 1980
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Teerkuhlenmuseum
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: Hänigsen
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/heimatstuben/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: Teerkuhle
+GUELTIG_AB: 1980
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Heimatstube Uetze
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: Uetze
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/heimatstuben/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: Schulstraße 2
+GUELTIG_AB: 1980
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Museumsbahn Kali
+FACETTE: KULTUR
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/heimatstuben/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Kleinbahn
+  beschreibung: Kalibahn Niedersachsen Riedel e.V., Heimatverein- und Museumsverein
+GUELTIG_AB: 1980
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: gestut
+BEZEICHNUNG: Vollblutgestüt Buschhof
+FACETTE: WIRTSCHAFT | ALLTAG
+ORTSTEIL_BEZUG: Dahrenhorst
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/reiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Uetze-Dahrenhorst
+  bekanntheit: über die Gemeindegrenzen hinaus bekannt
+  pferdezahl: ca. 35-40
+  aktivitaeten: Vollblutzucht, Vorbereitung von Jährlingen auf Auktionen oder Rennbahneinsatz, Betreuung von Mutterstuten und Rennbahnrekonvaleszenten
+  bedeutung_fuer_ort: Repräsent der Pferdetradition in Hänigsen und Uetze
+GUELTIG_AB: 1960
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: event
+BEZEICHNUNG: Zwiebelfest
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Uetze
+QUELLE: https://de.wikipedia.org/wiki/Uetze | Wikipedia
+EIGENSCHAFTEN:
+  startjahr: 2003
+  rhythmus: jeden 2. Septemberwochenende
+  format: Samstag Nachmittag mit Tag der Ehrenamtlichen (jedes 2. Jahr), Sonntag Open-Air-Gottesdienst, Zwiebelgerichte, Partnerkommunen-Beteiligung
+  bedeutung_fuer_ort: regelmäßige Veranstaltung, Zusammenhang mit Zwiebelanbau
+GUELTIG_AB: 2003
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: landwirtschaft
+BEZEICHNUNG: Zwiebelanbau Uetze
+FACETTE: WIRTSCHAFT | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Uetze | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Uetze ist eines der größten deutschen Zwiebelanbaugebiete
+  sorte: Silberzwiebeln
+  bedeutung_fuer_ort: prägende Wirtschaftstätigkeit, Namensgeber des Zwiebelfests
+GUELTIG_AB: 1800
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: spargelanbau
+FACETTE: WIRTSCHAFT | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Uetze | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Die Gegend um Uetze ist Spargelanbaugebiet
+  route: Niedersächsische Spargelstraße führt durch Uetze
+GUELTIG_AB: 1950
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: spargelstrasse
+BEZEICHNUNG: Niedersächsische Spargelstraße
+FACETTE: FREIZEIT | WIRTSCHAFT
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/nds-spargelstrasse/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge_km: 750
+  bestandsdauer_jahre: 15
+  beschreibung: Strecke quer durch Anbaugebiete Niedersachsens
+  aktivitaeten: Edelgemüse entdecken, Spargel einkaufen, Spargelstecher beobachten
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Frohburg
+FACETTE: POLITIK
+QUELLE: https://www.uetze.de/freizeit-kultur/kultur/staedtepartnerschaften/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  land: Deutschland
+  bundesland: Sachsen
+  partnerschaften_seit: 1990-09-07
+  anlass: aus partnerschaftliche Beziehung der ev. Pfarrgemeinde Frohburg mit Ortschaft Uetze nach Wiedervereinigung entwickelt
+GUELTIG_AB: 1990
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Balatongyörök
+FACETTE: POLITIK
+QUELLE: https://www.uetze.de/freizeit-kultur/kultur/staedtepartnerschaften/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  land: Ungarn
+  anlass_tradition: Teilnahme der Ungarn am Zwiebelfest
+GUELTIG_AB: 1990
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: schule
+BEZEICHNUNG: Gymnasium Unter den Eichen Uetze
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Uetze
+QUELLE: https://de.wikipedia.org/wiki/Uetze | Wikipedia
+EIGENSCHAFTEN:
+  typ: Gymnasium
+  einzugsbereich: über Gemeindegrenzen hinaus
+  schulzentrum_standort: true
+  bedeutung_fuer_ort: überörtliche Bildungseinrichtung
+GUELTIG_AB: 1960
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: schule
+BEZEICHNUNG: Integrierte Gesamtschule Uetze
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Uetze
+QUELLE: https://de.wikipedia.org/wiki/Uetze | Wikipedia
+EIGENSCHAFTEN:
+  typ: Integrierte Gesamtschule
+  gruendung: 2014
+  schulzentrum_standort: true
+GUELTIG_AB: 2014
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesstraße B 188
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Uetze | Wikipedia
+EIGENSCHAFTEN:
+  strecke: von Burgdorf nach Meinersen, Gifhorn und Wolfsburg
+  bedeutung_fuer_ort: wichtige Verkehrsader, Lage vieler Freizeiteinrichtungen
+GUELTIG_AB: 1930
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Uetze
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Uetze
+QUELLE: https://de.wikipedia.org/wiki/Uetze | Wikipedia
+EIGENSCHAFTEN:
+  bahnstrecke: Celle–Braunschweig
+  betrieb_jahr: 1923
+  stilllegung_jahr: 1991
+  gueltig_bis: 1991
+GUELTIG_AB: 1923
+GUELTIG_BIS: 1991
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Dollbergen
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Dollbergen
+QUELLE: https://de.wikipedia.org/wiki/Uetze | Wikipedia
+EIGENSCHAFTEN:
+  bahnstrecke: Berlin–Lehrte
+  verbindungen: ÖPNV Richtung Hannover, direkte Verbindung Wolfsburg
+GUELTIG_AB: 1870
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Dedenhausen
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Dedenhausen
+QUELLE: https://de.wikipedia.org/wiki/Uetze | Wikipedia
+EIGENSCHAFTEN:
+  bahnstrecke: Berlin–Lehrte
+  verbindungen: ÖPNV Richtung Hannover, direkte Verbindung Wolfsburg
+GUELTIG_AB: 1870
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: buecherei
+BEZEICHNUNG: Bücherei Uetze
+FACETTE: INFRA | KULTUR
+ORTSTEIL_BEZUG: Uetze
+QUELLE: https://www.uetze.de/freizeit-kultur/buechereien/standorte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: Marktstraße 6 (Schulzentrum)
+  online_angebot: NBib24 Onleihe seit 2017-05-02
+GUELTIG_AB: 1980
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: buecherei
+BEZEICHNUNG: Bücherei Hänigsen
+FACETTE: INFRA | KULTUR
+ORTSTEIL_BEZUG: Hänigsen
+QUELLE: https://www.uetze.de/freizeit-kultur/buechereien/standorte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: Mittelstraße 2 (Kunstspirale)
+  online_angebot: NBib24 Onleihe seit 2017-05-02
+GUELTIG_AB: 1980
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: buecherei
+BEZEICHNUNG: Bücherei Dollbergen
+FACETTE: INFRA | KULTUR
+ORTSTEIL_BEZUG: Dollbergen
+QUELLE: https://www.uetze.de/freizeit-kultur/buechereien/standorte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: Ackersbergstraße 6 (Grundschule)
+  online_angebot: NBib24 Onleihe seit 2017-05-02
+GUELTIG_AB: 1980
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: buecherei
+BEZEICHNUNG: Bücherei Dedenhausen
+FACETTE: INFRA | KULTUR
+ORTSTEIL_BEZUG: Dedenhausen
+QUELLE: https://www.uetze.de/freizeit-kultur/buechereien/standorte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: Unter den Eichen 7 (Alte Schule)
+  online_angebot: NBib24 Onleihe seit 2017-05-02
+GUELTIG_AB: 1980
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kulturorganisation
+BEZEICHNUNG: Kulturkreis Uetze
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: Uetze
+QUELLE: https://www.uetze.de/freizeit-kultur/kultur/kulturkreis-uetze/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 2023
+  akteurInnen: Kulturbeauftragte, ehrenamtliche Mitglieder
+  angebote: Konzerte, Theateraufführungen, Kabaretts, Familienmusicals
+  jahresveranstaltungen: 6-10
+GUELTIG_AB: 2023
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: religion_gemeinde
+BEZEICHNUNG: Ev.-luth. Kirchengemeinde An Aue und Fuhse
+FACETTE: ALLTAG | INFRA
+QUELLE: https://www.uetze.de/freizeit-kultur/kultur/kirchen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  anteil_bevoelkerung_prozent: 51
+  anteil_zaehlstand: 06/2018
+  gemeinden: Erlöser-Kirche (Dollbergen), St. Petri Kirche (Hänigsen), Christus-Kirche (Schwüblingsen), Johannes-der-Täufer-Kirche (Uetze)
+GUELTIG_AB: 2018
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: religion_gemeinde
+BEZEICHNUNG: Katholische Pfarrgemeinde St. Nikolaus Burgdorf
+FACETTE: ALLTAG | INFRA
+QUELLE: https://de.wikipedia.org/wiki/Uetze | Wikipedia
+EIGENSCHAFTEN:
+  anteil_bevoelkerung_prozent: 7.4
+  anteil_zaehlstand: 06/2018
+  kirche_in_uetze: St. Matthias-Kirche
+GUELTIG_AB: 2018
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: landschaft
+BEZEICHNUNG: Lüneburger Heide
+FACETTE: LAGE | LANDSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Uetze | Wikipedia
+EIGENSCHAFTEN:
+  lage_zu_uetze: Uetze liegt am Südrand
+GUELTIG_AB: 1022
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: tierart
+BEZEICHNUNG: Eisvogel
+FACETTE: FREIZEIT | LANDSCHAFT
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/sehenswuerdigkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  verbreitung: in der Gemeinde Uetze
+  haeufigkeit: selten
+  beobachtungserfolg: mit Glück zu beobachten
+GUELTIG_AB: 1022
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: tierart
+BEZEICHNUNG: Weißstorch
+FACETTE: FREIZEIT | LANDSCHAFT
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/sehenswuerdigkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  verbreitung: in der Gemeinde Uetze
+  haeufigkeit: häufiger anzutreffen
+  brueterei: jedes Jahr mehrere Exemplare brüten
+GUELTIG_AB: 1022
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: landschaft
+BEZEICHNUNG: Beerbusch
+FACETTE: LAGE | LANDSCHAFT | FREIZEIT
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/sehenswuerdigkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Waldfläche
+  aktivitaeten: Wandern, Radfahren
+GUELTIG_AB: 1022
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: landschaft
+BEZEICHNUNG: Schilfbruch
+FACETTE: LAGE | LANDSCHAFT | FREIZEIT
+QUELLE: https://www.uetze.de/freizeit-kultur/tourismus/sehenswuerdigkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Naturgebiet
+  aktivitaeten: Wandern, Radfahren
+GUELTIG_AB: 1022
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8

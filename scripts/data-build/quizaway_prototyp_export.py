@@ -82,14 +82,16 @@ def karte_lesen(text):
 
 # Spaziergang-Modus (Mike 2026-10-27): eine Karte, deren Fakt von einer Ortsseite mit Koordinaten stammt (visit.freiburg.de),
 # bekommt einen Punkt [lat, lon, Name]; zu Fuß kommt sie, wenn man dort steht. Fakt-Kennung → fakten/<stamm>.txt → QUELLE.
-POIS = os.path.join(GA, 'freiburg-vertiefung', 'visit', 'pois.json')
+# Friedrichshain (Mike 2026-11-27): Punkte aus Wikipedia-Artikeln mit Koordinaten, gleiches Format.
+POIS = [os.path.join(GA, 'freiburg-vertiefung', 'visit', 'pois.json'),
+        os.path.join(GA, 'berlin-vertiefung', 'pois.json')]
 _pois, _fakten = None, {}
 
 
 def punkt(iter_, text):
     global _pois
     if _pois is None:
-        _pois = {p['url']: p for p in json.loads(lies(POIS))} if os.path.exists(POIS) else {}
+        _pois = {p['url']: p for pfad in POIS if os.path.exists(pfad) for p in json.loads(lies(pfad))}
     m = re.match(r'([^\s/]+)/(\d+)', feld(text, 'FAKT-ID'))
     if not m or not _pois:
         return None

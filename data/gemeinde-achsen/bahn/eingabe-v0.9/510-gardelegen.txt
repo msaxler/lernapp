@@ -1,0 +1,791 @@
+ZIELORT: Gardelegen (Stadt)
+LAGE: 43 km östlich von Wolfsburg (Luftlinie, Ortsmitte zu Stadtmitte)
+ARTIKEL: Gardelegen
+
+GRUNDDATEN:
+  landkreis: Altmarkkreis Salzwedel  [dewiki Infobox]
+  bundesland: Sachsen-Anhalt  [dewiki Infobox]
+  einwohner: 21.661  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 632,5 | 636,27  [Wikidata P2046; Altbestand staedte.json]
+  dichte_ew_km2: 34  [berechnet aus Einwohner und Fläche]
+  hoehe_m: 43 | 49 — MEHRERE WERTE  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json; Altbestand geo.sqlite (GeoNames 2922580)]
+  naechste_grossstadt: Wolfsburg, 43 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  km_landeshauptstadt: Magdeburg, 47 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json)]
+  bahnhof: Bahnhof Gardelegen, Bahnhof Gardelegen Salzwedeler Tor, Bahnhof Gardelegen Südost, Bahnhof Miesterhorst, Haltepunkt Ackendorf, Haltepunkt Gardelegen Stendaler Tor  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  plz: 39638, 39649  [Wikidata P281]
+  vorwahl: 039004, 039006, 039056, 03907, 039085, 039087, 039088  [Wikidata P473]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: AfD 36,4 %, CDU 19,1 %, SPD 12 %, BSW 11,7 %, Die Linke 11,3 %; Wahlbeteiligung 78 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 77,7 % im Bundesland (Ort 78 %, Abstand 0,3 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+  buergermeister: Mandy Schumacher (SPD) — AKTUALITÄT NICHT GEPRÜFT  [dewiki Infobox, Stand 2026-11-27]
+  partnerstaedte: Gifhorn, Waltrop  [Wikidata P190]
+  kfz: ABI (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Altbestand staedte.json]
+
+ZEUGEN (OpenStreetMap, nichts; belegt nur, dass es die Sache gibt):
+
+PLAN:
+  Karte 1: FACETTE FREIZEIT (Ersatz: ALLTAG), Geschichte, A, wahre Option an Stelle 2
+  Karte 2: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 3
+  Karte 3: FACETTE ALLTAG (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 4
+  Karte 4: FACETTE LAGE (Ersatz: GESCHICHTE), Geschichte, A, wahre Option an Stelle 1
+  Karte 5: FACETTE INFRA (Ersatz: LAGE), Geschichte, A, wahre Option an Stelle 2
+  Karte 6: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, B, Lüge an Stelle 1
+  Karte 7: FACETTE LAGE, Klassiker, EIGENSCHAFT flaeche_km2: Fläche der Gemarkung (Ersatz: Einwohner je Quadratkilometer), C, wahre Spanne an Stelle 4
+  Zusatzkarten 8 bis 10 (nur wenn FAKTEN es hergeben): je ein weiteres Charakteristikum, Facette frei, Familie A, B oder D, auf einem bisher ungenutzten Fakt; Stelle der Lösung frei, aber anders als bei der Karte davor
+
+LETZTER_PIN: Oebisfelde-Weferlingen (Stadt)
+  landkreis: Börde  [dewiki Infobox]
+  einwohner: 12.883  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 249,3 | 249,96  [Wikidata P2046; Altbestand staedte.json]
+  kfz: BK (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 68 | 63 — MEHRERE WERTE  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json]
+  naechste_grossstadt: Wolfsburg, 14 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  bahnhof: Bahnhof Oebisfelde, Bahnhof Oebisfelde Nord, Bahnhof Rätzlingen, Bahnhof Weferlingen, Haltepunkt Buchhorst, Haltepunkt Bösdorf (Sachs-Anh), Haltepunkt Graui, Haltepunkt Hödingen, Haltepunkt Hörsingen, Haltepunkt Walbeck  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: AfD 36,4 %, CDU 20,8 %, SPD 12,7 %, Die Linke 10,6 %, BSW 9,9 %; Wahlbeteiligung 81,6 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 77,7 % im Bundesland (Ort 81,6 %, Abstand 3,9 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+
+FAHRT: Wiehre, Waldsee, Altstadt, Stühlinger, Neuburg, Herdern, Zähringen, Brühl, Oberau, Haslach, Sankt Georgen, Vauban, Weingarten, Betzenhausen, Mooswald, Landwasser, Lehen, Rieselfeld, Dietenbach, Opfingen, Tiengen, Munzingen, Waltershofen, Ebnet, Littenweiler, Kappel, Merzhausen, Au, Horben, Günterstal, Ebringen, Schallstadt, Bad Krozingen, Staufen, Heitersheim, Müllheim, Waldkirch, Hochdorf, Gundelfingen, Denzlingen, Glottertal, March, Umkirch, Gottenheim, Merdingen, Bötzingen, Eichstetten, Vörstetten, Reute, Teningen, Bahlingen, Riegel, Endingen, Ihringen, Vogtsburg, Oberrotweil, Achkarren, Burkheim, Bischoffingen, Bickensohl, Oberbergen, Schelingen, Sasbach, Leiselheim, Wyhl, Forchheim, Breisach, Gündlingen, Niederrimsingen, Oberrimsingen, Kirchzarten, Stegen, St. Peter, St. Märgen, Oberried, Buchenbach, Höllental, Hinterzarten, Breitnau, Titisee, Titisee-Neustadt, Feldberg, Schluchsee, Lenzkirch, Eisenbach, Friedenweiler, Löffingen, Bräunlingen, Hüfingen, Donaueschingen, Bad Dürrheim, Villingen-Schwenningen, Tuningen, Rottweil, Oberndorf am Neckar, Sulz am Neckar, Empfingen, Horb am Neckar, Eutingen im Gäu, Bondorf, Gäufelden, Herrenberg, Kayh, Altingen, Breitenholz, Entringen, Pfäffingen, Poltringen, Reusten, Ammerbuch, Tübingen, Unterjesingen, Hagelloch, Weststadt, Waldhäuser Ost, Bebenhausen, Lustnau, Pfrondorf, Südstadt, Derendingen, Weilheim, Kilchberg, Bühl, Hirschau, Dettenhausen, Kirchentellinsfurt, Kusterdingen, Gomaringen, Dußlingen, Wurmlingen, Rottenburg am Neckar, Starzach, Emmendingen, Kenzingen, Herbolzheim, Lahr, Friesenheim, Offenburg, Appenweier, Renchen, Achern, Bühl, Baden-Baden, Rastatt, Durmersheim, Karlsruhe, Stutensee, Graben-Neudorf, Waghäusel, Hockenheim, Schwetzingen, Mannheim, Ladenburg, Weinheim, Laudenbach, Heppenheim, Bensheim, Zwingenberg, Seeheim-Jugenheim, Darmstadt, Langen, Neu-Isenburg, Frankfurt am Main, Rüsselsheim, Weiterstadt, Groß-Gerau, Bischofsheim, Mainz, Wiesbaden, Walluf, Eltville am Rhein, Oestrich-Winkel, Geisenheim, Rüdesheim am Rhein, Lorch, Kaub, St. Goarshausen, Kestert, Kamp-Bornhofen, Osterspai, Braubach, Lahnstein, Vallendar, Andernach, Weißenthurm, Koblenz, Rhens, Spay, Boppard, St. Goar, Oberwesel, Bacharach, Niederheimbach, Trechtingshausen, Bingen, Ingelheim, Alzey, Bodenheim, Nackenheim, Nierstein, Oppenheim, Guntersblum, Osthofen, Worms, Frankenthal, Ludwigshafen, Speyer, Landau, Bruchsal, Vaihingen an der Enz, Ludwigsburg, Karlsbad, Remchingen, Pforzheim, Niefern-Öschelbronn, Wurmberg, Heimsheim, Rutesheim, Leonberg, Sindelfingen, Leinfelden-Echterdingen, Stuttgart, Esslingen am Neckar, Ostfildern, Denkendorf, Wendlingen am Neckar, Plochingen, Kirchheim unter Teck, Aichelberg, Ebersbach an der Fils, Uhingen, Göppingen, Eislingen/Fils, Süßen, Gingen an der Fils, Kuchen, Gruibingen, Mühlhausen im Täle, Geislingen an der Steige, Merklingen, Amstetten, Dornstadt, Ulm, Neu-Ulm, Elchingen, Leipheim, Günzburg, Offingen, Burgau, Jettingen-Scheppach, Zusmarshausen, Dinkelscherben, Adelsried, Gessertshausen, Neusäß, Gersthofen, Augsburg, Friedberg, Kissing, Mering, Dasing, Adelzhausen, Odelzhausen, Althegnenberg, Mammendorf, Maisach, Sulzemoos, Olching, Gröbenzell, Dachau, Karlsfeld, München, Geisingen, Immendingen, Engen, Singen, Radolfzell am Bodensee, Stockach, Bodman-Ludwigshafen, Überlingen, Uhldingen-Mühlhofen, Meersburg, Friedrichshafen, Eriskirch, Langenargen, Kressbronn am Bodensee, Nonnenhorn, Wasserburg (Bodensee), Lindau, Sigmarszell, Hergatz, Wangen im Allgäu, Leutkirch im Allgäu, Aitrach, Memmingen, Mindelheim, Türkheim, Bad Wörishofen, Buchloe, Igling, Landsberg am Lech, Greifenberg, Inning am Ammersee, Wörthsee, Gilching, Germering, Eching, Neufahrn bei Freising, Hallbergmoos, Freising, Moosburg an der Isar, Allershausen, Kranzberg, Würzburg, Veitshöchheim, Thüngersheim, Zellingen, Himmelstadt, Karlstadt, Gemünden am Main, Lohr am Main, Partenstein, Heigenbrücken, Laufach, Hösbach, Goldbach, Aschaffenburg, Kahl am Main, Großkrotzenburg, Hanau, Maintal, Offenbach am Main, Kist, Helmstadt, Marktheidenfeld, Wertheim, Weibersbrunn, Stockstadt am Main, Seligenstadt, Obertshausen, Kelsterbach, Raunheim, Niedernhausen, Idstein, Hünfelden, Limburg an der Lahn, Elz, Diez, Montabaur, Heiligenroth, Ransbach-Baumbach, Höhr-Grenzhausen, Bad Breisig, Sinzig, Remagen, Bonn, Bornheim, Brühl, Hürth, Köln, Leverkusen, Langenfeld, Düsseldorf, Ratingen, Duisburg, Mülheim an der Ruhr, Essen, Gelsenkirchen, Bochum, Dortmund, Kamen, Hamm, Ahlen, Oelde, Rheda-Wiedenbrück, Gütersloh, Bielefeld, Herford, Löhne, Bad Oeynhausen, Porta Westfalica, Minden, Bückeburg, Stadthagen, Haste, Wunstorf, Seelze, Hannover, Lehrte, Uetze, Meinersen, Leiferde, Gifhorn, Calberlah, Wolfsburg, Oebisfelde-Weferlingen, Gardelegen, Stendal, Rathenow, Nennhausen, Wustermark, Dallgow-Döberitz, Falkensee, Berlin, Spandau, Moabit, Mitte, Friedrichshain, Runkel, Weilburg, Löhnberg, Leun, Solms, Wetzlar, Lahnau, Gießen, Reiskirchen, Grünberg, Homberg (Ohm), Alsfeld, Kirchheim, Niederaula, Bad Hersfeld, Friedewald, Wildeck, Gerstungen, Herleshausen, Eisenach, Waltershausen, Gotha, Nesse-Apfelstädt, Weimar, Jena, Stadtroda, Hermsdorf, Eisenberg, Weißenfels, Bad Dürrenberg, Schkeuditz, Landsberg, Dessau-Roßlau, Coswig (Anhalt), Niemegk, Beelitz, Michendorf, Potsdam, Rheinbrohl, Leubsdorf, Unkel, Erpel, Bad Honnef, Königswinter, Troisdorf, Neustadt (Wied), Windhagen, Vettelschoß, Asbach, Hennef, Sankt Augustin, Siegburg, Lohmar, Rösrath, Leichlingen, Solingen, Hilden, Haan, Erkrath, Mettmann, Wülfrath, Wuppertal, Velbert, Heiligenhaus, Hattingen, Heisingen, Neuwied, Altwied, Rengsdorf, Niederbieber, Segendorf, Datzeroth, Niederbreitbach, Oberbieber, Melsbach, Hardert, Ehlscheid, Kurtscheid, Roßbach, Hausen (Wied), Bonefeld, Straßenhaus, Oberhonnefeld-Gierend, Willroth, Horhausen, Hümmerich, Krunkel, Breitscheid, Kloster Marienhaus, Wolfenacker, Kupferdreh, Überruhr, Bergerhausen, Rellinghausen, Stadtwald, Fischlaken, Werden, Burgaltendorf, Steele, Byfang, Rüttenscheid, Bredeney, Huttrop, Kettwig, Schuir, Heidhausen, Haarzopf, Margarethenhöhe, Südostviertel, Freisenbruch
+
+FAKTEN (Zielort Gardelegen):
+ID: 510-gardelegen/001
+ENTITÄT: ort
+BEZEICHNUNG: Gardelegen
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Gardelegen | Wikipedia
+EIGENSCHAFTEN:
+  befindet_sich_in: Altmarkkreis Salzwedel, Sachsen-Anhalt
+  region: Südwestliche Altmark
+  nachbarregionen: zwischen Berlin und Hannover, nördlich von Magdeburg
+  flaeche: 633,16 km²
+  superlativ: drittgrößte Stadt Deutschlands nach Fläche (nach 2011)
+  ortsteilanzahl: 48 Ortsteile (ab 2011)
+IST_VERMUTISCH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 510-gardelegen/002
+ENTITÄT: ort
+BEZEICHNUNG: Gardelegen
+FACETTE: GESCHICHTE
+QUELLE: https://www.gardelegen.de/Kurzmenü/Geschichte-von-Gardelegen.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung: vor etwa 1000 Jahren als Siedlung
+  stadtwerdung: 1200-1400
+  fruehe_urkundliche_erwaehnung: 1121
+  gueltig_ab: 1121
+  namensherkunft: auf Personennamen Gardo zurückgeführt, bedeutet Hinterlassenschaft des Gardo
+  historische_bluetezeit: 1500-1630 durch Brauen und Export von Kräutertrank Garley
+  status_kreisstadt: 1816
+  status_kreisstadt_ende: 1994
+  beschreibung: Ackerbürgerstädtchen seit Anfang 18. Jahrhundert nach Niedergang des Bierexports
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 510-gardelegen/003
+ENTITÄT: ort
+BEZEICHNUNG: Gardelegen
+FACETTE: POLITIK
+QUELLE: https://www.gardelegen.de/Kurzmenü/Einwohnerzahlen-2021.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohnerzahl: 22339
+  gueltig_ab: 2022
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 510-gardelegen/004
+ENTITÄT: ort
+BEZEICHNUNG: Gardelegen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Gardelegen | Wikipedia
+EIGENSCHAFTEN:
+  ersterwähnung_als_stadt_und_burg: 1196
+  braurecht_verleihung: 1314
+  schulzenamt: 1316
+  altmaerkischer_staedtebund_beitritt: 1353
+  hanse_beitritt: 1358
+  hanse_austritt: 1488
+  grund_hanse_austritt: Bierziesestreit mit Kurfürst Johann Cicero wegen willkürlicher Steuersatzerhöhung
+  garnisonsstadt_seit: 1715
+  garnisonsstadt_unterbrechung: mit Unterbrechungen bis heute
+  industrialisierung_beginn: 1841 mit Perlmuttknopfherstellung durch Carl Koch
+  eisenbahnanschluss: 1871
+  reformationen_einfuehrung: 1539 durch Lutherschüler Bartholomaeus Rieseberg
+  beschreibung: Lage an Handelswegen trotz Hanse-Beitritt ohne große Bedeutung im Hanseverbund
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 510-gardelegen/005
+ENTITÄT: ort
+BEZEICHNUNG: Gardelegen
+FACETTE: GESCHICHTE
+QUELLE: https://www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauboom: 1200
+  beschreibung_bauboom: Drei Siedlungskerne bilden sich aus, drei Kirchen und Rathaus entstehen
+  malzrecht: 1314
+  wehranlage_fertigstellung: 1553
+  wehranlage_beschreibung: drei Stadttore, modernste verteidigungstechnische Schikanen
+  wehranlage_abriss: 1658
+  grund_wehranlage_abriss: Steine zum Wiederaufbau nach Kriegszerstörungen genutzt
+  stadtbraende: 1658, 1667, 1685
+  grund_stadtbraende: unsachgemäße Trocknung des Hopfens in Hopfendarren
+  niedergang_bierverkauf: 1700
+  grund_niedergang: Garley aus Mode gekommen, kaum noch Weltmarkt-Anklang
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 510-gardelegen/006
+ENTITÄT: ort
+BEZEICHNUNG: Gardelegen
+FACETTE: GESCHICHTE
+QUELLE: https://www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  buergermeister_modernisierung: Julius Beck, 1881-1923
+  modernisierungsmassnahmen: Elektrifizierung, Wasserleitung, Kanalisation, gepflasterte Straßen, Feuerwehr-Gründung, Modernisierung Bestattungswesen, Wallanlagen in Bürgerpark umgestaltet
+  amtszeit_beck: 42 Jahre
+  ehrenbuergermeister_beck_bis: 1931
+  bahnhofsvorstadt_bebauung: unter Beck
+  grund: endlich über mittelalterliche Grenzen hinauswachsen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 510-gardelegen/007
+ENTITÄT: ort
+BEZEICHNUNG: Gardelegen
+FACETTE: GESCHICHTE
+QUELLE: https://www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zweiter_weltkrieg_bombenangriff: 15. März 1945
+  bombenangriff_opfer: 52
+  zweiter_weltkrieg_massaker: 13. April 1945
+  massaker_ort: Isenschnibber Feldscheune
+  massaker_opfer: 1016 KZ-Häftlinge
+  grund_massaker: Häftlinge aus geräumten Konzentrationslagern Mittelbau-Dora und Hannover-Stöcken
+  massaker_befehlsgeber: NSDAP-Kreisleiter Gerhard Thiele
+  massaker_beteiligte: SS, Wehrmacht, Reichsarbeitsdienst, lokaler Volkssturm, Hitlerjugend, Bürger der Stadt
+  stadt_uebergabe: 14. April 1945 kampflos an US-Armee
+  sowjetische_besatzung_ab: 1. Juli 1945
+  sowjetische_truppen_abzug: 31. Mai 1991
+  bedeutung_fuer_ort: Massaker war europaweit eines der größten nationalsozialistischen Todesmarsch- und Endphaseverbrechen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 510-gardelegen/008
+ENTITÄT: ort
+BEZEICHNUNG: Gardelegen
+FACETTE: GESCHICHTE
+QUELLE: https://www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zweiter_weltkrieg_kriegsindustrie_errichtung: 1936
+  kriegsindustrie: Fliegerhorst, Remonteschule der Kavallerie, Fallschirmjägerlager
+  einwohner_zehntausender_marke_erreicht: 1936
+  asbestzementwerk_grundsteinlegung: 1960
+  asbestzementwerk_schliessung: 1990
+  veb_polytherm_grundsteinlegung: 1973
+  veb_polytherm_nachfolger: AKT (Altmärker Kunststofftechnik), heute größter Arbeitgeber
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 510-gardelegen/009
+ENTITÄT: ort
+BEZEICHNUNG: Gardelegen
+FACETTE: GESCHICHTE
+QUELLE: https://www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gebietsreform_jahr: 1. Januar 2011
+  gebietsreform_flaechengroesse: 640 km²
+  gebietsreform_ortsteile: 48 Ortsteile hinzugefügt
+  gebietsreform_einwohnerzahl: 24000 (2013: 23390)
+  beschreibung: Nacht zur flächenmäßig drittgrößten Stadt Deutschlands
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 510-gardelegen/010
+ENTITÄT: ort
+BEZEICHNUNG: Gardelegen
+FACETTE: FREIZEIT
+QUELLE: https://www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  sachsen_anhalt_tag_austragung: 24.-26. Juni 2011
+  sachsen_anhalt_tag_nummer: 15.
+  sachsen_anhalt_tag_besucherzahl: ca. 150000
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 510-gardelegen/011
+ENTITÄT: ort
+BEZEICHNUNG: Gardelegen
+FACETTE: FREIZEIT
+QUELLE: https://www.gardelegen.de/Kurzmenü/Geschichte-von-Gardelegen.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beinamen: Hansestadt
+  beinamen_verleihung: 2008
+  grund_beinamen: Mitglied des Hansebundes der Neuzeit
+  alter_hanse_mitgliedschaft: 1358
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 510-gardelegen/012
+ENTITÄT: ortsteil
+BEZEICHNUNG: Letzlingen
+FACETTE: LAGE
+QUELLE: https://www.gardelegen.de/Kurzmenü/Aus-der-Geschichte-von-Letzlingen.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohnerzahl: ca. 2000
+  beschreibung: Dorf mit moderner Infrastruktur
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 510-gardelegen/013
+ENTITÄT: ortsteil
+BEZEICHNUNG: Letzlingen
+FACETTE: GESCHICHTE
+QUELLE: https://www.gardelegen.de/Kurzmenü/Aus-der-Geschichte-von-Letzlingen.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ersterwähnung: 1371
+  beschreibung_ersterwehnung: Lehensurkunden
+  wuestlegung: von etwa 1400 an rund 300 Jahre wüst
+  neubesiedelung_ab: 1701-1729 unter König Friedrich I.
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 510-gardelegen/014
+ENTITÄT: schloss
+BEZEICHNUNG: Letzlinger Schloss
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Letzlingen
+QUELLE: https://www.gardelegen.de/Kurzmenü/Aus-der-Geschichte-von-Letzlingen.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  andere_bezeichnung: Hirschburg
+  bauzeit: 1559-1562
+  bauherr: Kurfürst Johann Georg von Brandenburg
+  grund_bau: Jagdleidenschaft und wildreiche Umgebung
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 510-gardelegen/015
+ENTITÄT: schloss
+BEZEICHNUNG: Letzlinger Schloss
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Letzlingen
+QUELLE: https://www.gardelegen.de/Kurzmenü/Aus-der-Geschichte-von-Letzlingen.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  renovierung_jahr: 1843
+  renovierung_bauherr: König Friedrich Wilhelm IV.
+  renovierung_architekt: Friedrich August Stüler
+  renovierung_baustil: neugotischer Tudorstil
+  bedeutung_fuer_ort: zweite Renaissance des Ortes nach Renovierung, Gemeinde entwickelt sich zu einwohnerstärkstem Dorf der Altmark
+  hof_und_kaiserjagden: 1843-1912
+  kaiserjagden_benoer_besonderheit: besondere gesellschaftliche Ereignisse unter Kaiser Wilhelm I. und Wilhelm II.
+  funktionen_danach: 1922-1933 Freie Schul- und Werkgemeinschaft (Internatsschule), Anfang 1940er Reservelazarett Nr. 105, 1945-1991 Krankenhaus
+  umnutzung_2001: Jagdschloss durch Stiftung Burgen, Schlösser und Gärten rekonstruiert und der Öffentlichkeit übergeben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 510-gardelegen/016
+ENTITÄT: kirche
+BEZEICHNUNG: Letzlinger Kirche
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Letzlingen
+QUELLE: https://www.gardelegen.de/Kurzmenü/Aus-der-Geschichte-von-Letzlingen.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit: 1857-1861
+  bauherr: König Friedrich Wilhelm IV.
+  architekt: Friedrich August Stüler
+  baustil: neugotischer Tudorstil
+  weihe: November 1861 durch König und späteren Kaiser Wilhelm I.
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 510-gardelegen/017
+ENTITÄT: freiwillige_feuerwehr
+BEZEICHNUNG: Freiwillige Feuerwehr Letzlingen
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Letzlingen
+QUELLE: https://www.gardelegen.de/Kurzmenü/Aus-der-Geschichte-von-Letzlingen.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 1942
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 510-gardelegen/018
+ENTITÄT: bundeswehr_standort
+BEZEICHNUNG: Gefechtsübungszentrum Heer auf Truppenübungsplatz Altmark
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Letzlingen
+QUELLE: https://www.gardelegen.de/Kurzmenü/Aus-der-Geschichte-von-Letzlingen.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  inbetriebnahme: Januar 2001
+  beschreibung: Europas modernstes Gefechtsübungszentrum der Bundeswehr
+  bedeutung_fuer_ort: Hauptarbeitgeber der Gemeinde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 510-gardelegen/019
+ENTITÄT: gutshof
+BEZEICHNUNG: Gutshof Lindstedt
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Lindstedt
+QUELLE: https://www.gardelegen.de/Bürgerservice/Anliegen-von-A-bis-Z/Verwaltung/Förderverein-Historische-Region-Lindstedt-e-V-.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  denkmalgeschuetzte_gebaeude: ja
+  natur_charakter: naturnahes Gutsareal
+  fokus: Erforschung der Gutsgeschichte, Erhaltung und Weiterentwicklung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 510-gardelegen/020
+ENTITÄT: niederadelsburg
+BEZEICHNUNG: Niederadelsburg Lindstedt
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Lindstedt
+QUELLE: https://www.gardelegen.de/Bürgerservice/Anliegen-von-A-bis-Z/Verwaltung/Förderverein-Historische-Region-Lindstedt-e-V-.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geplant_rekonstruktion: ja
+  museumspädagogisches_konzept: ja
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+---
+ID: 510-gardelegen/021
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Isenschnibbe
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Gardelegen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: historischer Ort in der Nähe des Holzmarkts in mittelalterlicher Siedlung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ID: 510-gardelegen/022
+ENTITÄT: kirche
+BEZEICHNUNG: St. Marienkirche
+FACETTE: GESCHICHTE
+QUELLE: https://www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbauungsjahr: ca. 1200
+  bedeutung_fuer_ort: prägt noch heute die Gardeleger Skyline
+  reformation_ereignis: 1539 Predigt des Lutherschülers Bartholomaeus Rieseberg führte Reformation ein
+  architektur: fünfschiffiges Kirchengebäude, mehrfach baulich verändert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 510-gardelegen/023
+ENTITÄT: kirche
+BEZEICHNUNG: St. Nikolaikirche
+FACETTE: GESCHICHTE
+QUELLE: https://www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbauungsjahr: ca. 1200
+  bedeutung_fuer_ort: prägt noch heute die Gardeleger Skyline
+  zweiter_weltkrieg: 15. März 1945 durch Bombenangriff fast vollständig zerstört
+  nachkriegsbestand: seit Ruine, Turm und Chor wiederhergestellt
+  entwidmung: 1977
+  nutzung_danach: Chor für kulturelle Veranstaltungen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 510-gardelegen/024
+ENTITÄT: kirche
+BEZEICHNUNG: St. Michael
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Gardelegen | Wikipedia
+EIGENSCHAFTEN:
+  erbauungsjahr: 1898
+  baustil: Neogotik
+  konfession: katholisch
+  glockenturm_jahr: 2002
+  beschreibung: freistehender Glockenturm hinzugefügt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 510-gardelegen/025
+ENTITÄT: rathaus
+BEZEICHNUNG: Rathaus Gardelegen
+FACETTE: GESCHICHTE
+QUELLE: https://www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ersterwahnung: 1241
+  urspruengliche_funktion: Kauf- und Schauhaus
+  bauzeit: ca. 1200 (erbaut im Zuge des Bauboom)
+  bedeutung_fuer_ort: Turm prägt noch heute die Gardeleger Skyline
+  rathausneubau: 16. Jahrhundert (pompös nach Wohlstand durch Bierhandel)
+  roland_standort: vor dem Rathaus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 510-gardelegen/026
+ENTITÄT: roland
+BEZEICHNUNG: Roland Gardelegen
+FACETTE: GESCHICHTE
+QUELLE: https://www.gardelegen.de/Kurzmenü/Chronik-des-Rolands.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erste_erwaehnung: 1450
+  erste_erwaehnung_quelle: Willkare der Stadt Gardeleghe (Stadtordnung)
+  material_erste_figur: vermutlich Kalkstein
+  zerstoerung_1526: Stadtbrand zerstört Rolandfigur vollständig
+  neuaufbau_1564: neue Rolandfigur aus Sandstein, Königslutterer Werkstatt
+  chronik_1668: erste anschauliche Bildbeschreibung durch Christopherus Schultze
+  beschreibung_1668: Steinerne Statue in Kriegsrüstung mit Schwert in einer Hand, verschlossener anderer Hand, Symbol der Gerichtsbarkeit
+  zerfall_1727: 18. April 1727 stürzt der Roland nachts zusammen
+  grund_zerfall_vermutlich: Vandalismus (Stangen und Ketten herausgerissen) oder Wachsoldat befreit ihn
+  vermauerung: 1827 Reste des zerstörten Rolands genutzt zur Reparatur der Stadtmauer
+  neuer_roland: 18. April 2002 (275 Jahre nach Zusammenbruch)
+  neuer_roland_finanzierung: Spenden Mittelstand und Handwerkerschaft
+  neuer_roland_standort: Südwestecke Rathaus (alter Standort)
+  bedeutung_fuer_ort: Symbol des Stolzes der Gardeleger auf ihre Stadt, Zeichen von Handwerkerzünften und Kaufmannsgilden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 510-gardelegen/027
+ENTITÄT: befestigung
+BEZEICHNUNG: Salzwedeler Tor
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Gardelegen | Wikipedia
+EIGENSCHAFTEN:
+  erbauungsjahr: 16. Jahrhundert
+  bestandteile: zwei Batterietürme (9 und 18 Meter Durchmesser), große Bastion
+  rekonstruktion: 1907 durch Otto Stiehl nach altem Vorbild
+  sanierung: letzte umfassend 2013
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 510-gardelegen/028
+ENTITÄT: befestigung
+BEZEICHNUNG: Stendaler Tor
+FACETTE: GESCHICHTE
+QUELLE: https://www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbauungsjahr: 16. Jahrhundert
+  status: noch zu sehen (Reste erhalten)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 510-gardelegen/029
+ENTITÄT: befestigung
+BEZEICHNUNG: Magdeburger Tor
+FACETTE: GESCHICHTE
+QUELLE: https://www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbauungsjahr: 16. Jahrhundert
+  bestandteile: zwei kleine Tortürme
+  verlust: Großteil fiel einer Straßenverbreiterung zum Opfer
+  status: heute nur noch Reste auf der Wallanlage sichtbar
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 510-gardelegen/030
+ENTITÄT: wehranlage
+BEZEICHNUNG: Stadtmauer Gardelegen
+FACETTE: GESCHICHTE
+QUELLE: https://www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit: 1539-1553
+  fertigstellung: 1553
+  bestandteile: drei Stadttore, modernste verteidigungstechnische Schikanen
+  funktion: Schutz der wohlhabenden Stadt
+  repräsentation: höchst repräsentatives Aussehen nach außen hin
+  abriss: 1658
+  abriss_grund: Steine zum Wiederaufbau nach Kriegszerstörungen genutzt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 510-gardelegen/031
+ENTITÄT: bier
+BEZEICHNUNG: Garley
+FACETTE: GESCHICHTE
+QUELLE: https://www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erfindung_jahr: 1500
+  erfindung_art: mehr durch Zufall entstandenes Rezept
+  beschreibung: dickflüssiger alkoholischer Kräutertrank
+  wirkungsaanspruch: alle möglichen seelischen und körperlichen Leiden zu lindern, auch Liebesfähigkeit steigern
+  superlativ: älteste Biermarke der Welt
+  handelsradius: Holland, Schweden, Russland
+  niedergang: 1700 aus Mode gekommen
+  grund_niedergang: kaum noch Weltmarkt-Anklang
+  wiederbelebung: 2021
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 510-gardelegen/032
+ENTITÄT: badanlage
+BEZEICHNUNG: Erlebnisbad Zienau
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Zienau
+QUELLE: https://www.gardelegen.de/Stadtleben/Freizeit/Bäder/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ausstattung: Rutsche, Strömungskanal, Wasserpilz, Whirlpool-Liegefläche
+  beschreibung: viel Action
+  oeffnung: Mai 2027
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 510-gardelegen/033
+ENTITÄT: badanlage
+BEZEICHNUNG: Freibad Potzehne
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Potzehne
+QUELLE: https://www.gardelegen.de/Stadtleben/Freizeit/Bäder/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bahnlaenge: ca. 50 Meter
+  charakter: familiär
+  oeffnung: Mai 2027
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 510-gardelegen/034
+ENTITÄT: badanlage
+BEZEICHNUNG: Waldbad Zichtau
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Zichtau
+QUELLE: https://www.gardelegen.de/Stadtleben/Freizeit/Bäder/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ausstattung: Sandstrand, natürliches Wasser, 5-Meter-Sprungturm
+  charakter: herrlich gelegen
+  oeffnung: Mai 2027
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 510-gardelegen/035
+ENTITÄT: wallanlage
+BEZEICHNUNG: Wallanlage Gardelegen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Gardelegen | Wikipedia
+EIGENSCHAFTEN:
+  laenge: ca. 2,3 Kilometer
+  bepflanzung: Lindenallee
+  umfang: umgibt fast die gesamte Innenstadt
+  status: Teil des Netzwerks Gartenträume Sachsen-Anhalt
+  sanierung: 2003-2007 denkmalgerecht saniert
+  ursprung: 1881 unter Bürgermeister Julius Beck Umgestaltung verwahrlosster Wallanlagen in Bürgerpark
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 510-gardelegen/036
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Otto Reutter
+FACETTE: FREIZEIT
+QUELLE: https://www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lebensjahre: 1870-1931
+  profession: Komiker, Sänger, Schauspieler, Humorist
+  status: berühmtester Sohn der Stadt
+  denkmal: Bronzefigur in der Fußgängerzone, 2002 wenige Monate nach neuem Roland
+  denkmal_ersteller: Heinrich Apel (Magdeburg)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_AKTUELL: 0.85
+---
+ID: 510-gardelegen/037
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Julius Beck
+FACETTE: POLITIK
+QUELLE: https://www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  amtszeit: 1881-1923
+  position: Bürgermeister
+  bezeichnung: Macher
+  amtszeit_laenge: 42 Jahre (länger als jeder andere Bürgermeister)
+  status: Ehrenbürgermeister auf Lebenszeit bis 1931
+  masse_modernisierung: Elektrifizierung, Wasserleitung, Kanalisation, gepflasterte Straßen, Feuerwehr-Gründung, Modernisierung Bestattungswesen, Wallanlagen in Bürgerpark, Bebauung Bahnhofsvorstadt
+  beschreibung: brachte frischen Wind ins Ackerbürgerstädtchen, wendete weltweite Reiseerfahrungen an
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 510-gardelegen/038
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Bartholomaeus Rieseberg
+FACETTE: GESCHICHTE
+QUELLE: https://www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lebensjahre: 1492-1566
+  herkunft: Lutherschüler
+  ereignis: 11. November 1539 Predigt in St. Marienkirche
+  bedeutung: führte Reformation in der Altmark ein
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 510-gardelegen/039
+ENTITÄT: bürgermeister
+BEZEICHNUNG: Mandy Schumacher
+FACETTE: POLITIK
+QUELLE: https://www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  position: Bürgermeister
+  gueltig_ab: 2015
+  wahl_jahre: 8. März 2015
+  wahl_ergebnis: 60,2 % der gültigen Stimmen
+  bestaetigung_jahr: 6. März 2022
+  bestaetigung_ergebnis: 84,9 % der gültigen Stimmen
+  amtszeit_dauer: sieben Jahre
+  party: SPD
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 510-gardelegen/040
+ENTITÄT: industrie
+BEZEICHNUNG: Perlmuttknopfherstellung
+FACETTE: ALLTAG
+QUELLE: https://www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruender: Carl Koch
+  gruendungsjahr: 1841
+  standort: Magdeburger Straße
+  bestand_bis: 1971
+  bedeutung_fuer_ort: Beginn der Industrialisierung Gardelegens
+  beschreibung: 14 Fabrikationsstätten, 130 Jahre Bestand
+  erreichtheit: deutschlandweit Hochburg der Knopfherstellung
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 510-gardelegen/041
+ENTITÄT: industrie
+BEZEICHNUNG: Asbestzementwerk
+FACETTE: ALLTAG
+QUELLE: https://www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  grundsteinlegung: 1960
+  status: erster Großbetrieb der Stadt
+  wohnsiedlung: Schlüsselkorb für Angestellte gebaut
+  schliessung: 1990
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 510-gardelegen/042
+ENTITÄT: industrie
+BEZEICHNUNG: VEB Polytherm
+FACETTE: ALLTAG
+QUELLE: https://www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  grundsteinlegung: 1973
+  nachfolger: AKT (Altmärker Kunststofftechnik)
+  nachfolger_konzernzugehoerigkeit: Konzern Boryszew
+  status_nachfolger: heute einer der größten Arbeitgeber der Stadt
+  neubausiedlung: mit Grundsteinlegung verbunden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 510-gardelegen/043
+ENTITÄT: veranstaltung
+BEZEICHNUNG: Massaker von Gardelegen
+FACETTE: GESCHICHTE
+QUELLE: https://www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  datum: 13. April 1945
+  ort: Isenschnibber Feldscheune
+  opfer: 1016 KZ-Häftlinge
+  befehlsgeber: NSDAP-Kreisleiter Gerhard Thiele
+  bestandteile_truppenteile: SS, Wehrmacht, Reichsarbeitsdienst, Volkssturm, Hitlerjugend, Bürgern der Stadt
+  kontext: Häftlinge aus geräumten Konzentrationslagern Mittelbau-Dora und Hannover-Stöcken
+  bedeutung: europaweit eines der größten nationalsozialistischen Todesmarsch- und Endphaseverbrechen des Zweiten Weltkrieges
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 510-gardelegen/044
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen Gardelegen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Gardelegen | Wikipedia
+EIGENSCHAFTEN:
+  genehmigungsdatum: 5. Juli 2004
+  beschreibung: Gespalten in Silber; vorn am Spalt ein golden bewehrter roter Adler, hinten auf grünem Boden wachsend drei an grünen Stangen emporrankende grüne Hopfenpflanzen mit Dolden und Blättern
+  farben: Rot-Weiß-Grün
+  ursprung_siegel: älteste bekannte Siegel 1309 und 1327 zeigen bereits brandenburgischen Adler und fünf Gerten (Hopfenstangen)
+  grund_hopfen: Gewerbe der Bierbrauer schon zu Beginn des 14. Jahrhunderts verbreitet
+  entwicklung: spätere Siegel und Wappen zeigen deutlich Hopfenstangen (später 3 oder 4)
+  heutige_staengen: 3 Stangen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 510-gardelegen/045
+ENTITÄT: fahne
+BEZEICHNUNG: Flagge Gardelegen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Gardelegen | Wikipedia
+EIGENSCHAFTEN:
+  farben: Rot - Weiß - Grün (1:1:1) gestreift
+  format_querformat: Streifen waagerecht
+  format_laengsform: Streifen senkrecht verlaufend
+  stadtwappen: mittig belegt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 510-gardelegen/046
+ENTITÄT: partnerschaft
+BEZEICHNUNG: Städtepartnerschaft Gifhorn
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Gardelegen | Wikipedia
+EIGENSCHAFTEN:
+  partnerstadt: Gifhorn
+  bundesland_partnerstadt: Niedersachsen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 510-gardelegen/047
+ENTITÄT: partnerschaft
+BEZEICHNUNG: Städtepartnerschaft Waltrop
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Gardelegen | Wikipedia
+EIGENSCHAFTEN:
+  partnerstadt: Waltrop
+  bundesland_partnerstadt: Nordrhein-Westfalen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 510-gardelegen/048
+ENTITÄT: partnerschaft
+BEZEICHNUNG: Städtepartnerschaft Darłowo
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Gardelegen | Wikipedia
+EIGENSCHAFTEN:
+  partnerstadt: Darłowo
+  stadt_alternative_bezeichnung: Rügenwalde
+  land_partnerstadt: Polen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 510-gardelegen/049
+ENTITÄT: museum
+BEZEICHNUNG: Seniorentagesstätte Schloss Isenschnibbe
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Gardelegen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Schloss Isenschnibbe
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ID: 510-gardelegen/050
+ENTITÄT: gedenkstätte
+BEZEICHNUNG: Gedenkstätte Feldscheune Isenschnibbe Gardelegen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Gardelegen | Wikipedia
+EIGENSCHAFTEN:
+  ort: Feldscheune des Gutes Isenschnibbe am nordöstlichen Stadtrand
+  datum: 13. April 1945
+  opfer: 1016 KZ-Häftlinge
+  kontext: an der Bewachung und Ermordung waren KZ-Wachmannschaften, Luftwaffensoldaten, Angehörige des Reichsarbeitsdienstes, des Volkssturms und andere lokale Akteure beteiligt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 510-gardelegen/051
+ENTITÄT: stolpersteine
+BEZEICHNUNG: Stolpersteine Gardelegen
+FACETTE: GESCHICHTE
+QUELLE: https://www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  verlegung_beginn: 24. Oktober 2014
+  verleger: Gunter Demnig (Kölner Aktionskünstler)
+  zweck: Erinnerung an ermordete jüdische Mitmenschen
+  initiative: Schüler-Initiative
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 510-gardelegen/052
+ENTITÄT: baumdenkmal
+BEZEICHNUNG: Baumdenkmal für die Deutsche Einheit Wannefeld
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Wannefeld
+QUELLE: https://de.wikipedia.org/wiki/Gardelegen | Wikipedia
+EIGENSCHAFTEN:
+  pflanzungsdatum: 14. Mai 2019
+  beteiligung: Ortsbürgermeister Gustav Wienecke, Hans-Peter und Ingrid Baule, Stifterin Ehrengard Dümpert-von Alvensleben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+

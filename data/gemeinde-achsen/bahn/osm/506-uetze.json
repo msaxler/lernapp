@@ -1,0 +1,631 @@
+{
+ "ort": "506-uetze",
+ "gebiet": "Gemeindegrenze",
+ "kategorien": {
+  "Museum": [
+   {
+    "name": "Heimatmuseum Eltze",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "museum"
+    }
+   },
+   {
+    "name": "Teerkuhlenmuseum",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.mvnb.de/museumssuche/detail/teerkuhlen-museum-haenigsen",
+    "tags": {
+     "tourism": "museum"
+    }
+   },
+   {
+    "name": "Museumsbahn Kali",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "museum"
+    }
+   }
+  ],
+  "Bahnhof": [
+   {
+    "name": "Dedenhausen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "halt"
+    }
+   },
+   {
+    "name": "Ersepark",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "halt"
+    }
+   },
+   {
+    "name": "Pferdereiten",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "halt"
+    }
+   },
+   {
+    "name": "Dollbergen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "station"
+    }
+   },
+   {
+    "name": "Bobbahn",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "halt"
+    }
+   },
+   {
+    "name": "Hänigsen-Riedel",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "station"
+    }
+   }
+  ],
+  "Sportstätte": [
+   {
+    "name": "Fitness-Point",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.fitness-point-uetze.de/",
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "BodyLife",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "http://mybodylife.de/",
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "MTV Rot Weiß Eltze",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://mtv-eltze.de/",
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "VfL Uetze",
+    "zusatz": "multi",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "multi"
+    }
+   },
+   {
+    "name": "MFG Uetze e.V. - Modellflugplatz",
+    "zusatz": "model aerodrome",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "model_aerodrome"
+    }
+   },
+   {
+    "name": "Stadion Friesen Hänigsen",
+    "zusatz": "soccer",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "soccer"
+    }
+   },
+   {
+    "name": "Reithalle Dollbergen",
+    "zusatz": "equestrian",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_hall",
+     "sport": "equestrian"
+    }
+   },
+   {
+    "name": "Studio S5 - tanz- & eventlocation",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.die-tanzstudios.de/",
+    "tags": {
+     "amenity": "dancing_school",
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "Schützenverein Katensen",
+    "zusatz": "shooting",
+    "wikipedia": null,
+    "website": "https://www.schuetzenvereinkatensen.de",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "shooting"
+    }
+   }
+  ],
+  "Burg/Denkmal": [
+   {
+    "name": "Bergwerksdenkmal und Lore",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial",
+     "tourism": "artwork"
+    }
+   },
+   {
+    "name": "Ölpumpe",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial",
+     "tourism": "artwork"
+    }
+   },
+   {
+    "name": "Ehrenmal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Kriegerdenkmal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Leitling",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Katensen 750 Jahr",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   }
+  ],
+  "Brauerei/Winzer": [
+   {
+    "name": "BOGLERS Braustube",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.boglers.com/",
+    "tags": {
+     "craft": "brewery"
+    }
+   }
+  ],
+  "Gewässer": [
+   {
+    "name": "Erse",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Fuhse",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Prangenhol",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Uetzergraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Grundtappen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Alte Aue",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Burgdorfer Aue",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Thöse",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Kanalgraben Dollbergen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Paddeln",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Seebeck",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Otterbeck",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Wehnserbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Schwarzwasser",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Ohoferbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   }
+  ],
+  "Betrieb": [
+   {
+    "name": "Eltzer Mühle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "man_made": "watermill"
+    }
+   },
+   {
+    "name": "AVISTA OIL Refining & Trading Deutschland GmbH",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.avista-oil.com/",
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "EMS Baustoffhandel e.K.",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "http://ems-baustoffhandel.de/",
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Gewerbepark Traditional Life",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Drachwiesenweg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "K+S Schacht Riedel",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Hänigser Bockwindmühle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "man_made": "windmill"
+    }
+   },
+   {
+    "name": "DBE - DOLLBERGEN BIOENERGIE",
+    "zusatz": "seit 2020",
+    "wikipedia": null,
+    "website": "https://www.koehlerrenewableenergy.com/kre/unternehmen/anlagen-im-betrieb/anlagen/DBE-Dollbergen-Bioenergie-GmbH.php",
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Biogasanlage",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Windmühle Dollbergen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "man_made": "windmill"
+    }
+   }
+  ],
+  "Schutzgebiet": [
+   {
+    "name": "Düvels Kamp",
+    "zusatz": "",
+    "wikipedia": "de:Düvels Kamp",
+    "website": null,
+    "tags": {
+     "leisure": "nature_reserve",
+     "natural": "wood"
+    }
+   },
+   {
+    "name": "Schilfbruch",
+    "zusatz": "",
+    "wikipedia": "de:Schilfbruch",
+    "website": "https://www.nlwkn.niedersachsen.de/live/live.php?navigation_id=8062&article_id=39519&_psmand=26",
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   },
+   {
+    "name": "Brand",
+    "zusatz": "",
+    "wikipedia": "de:Brand (Naturschutzgebiet)",
+    "website": "https://www.nlwkn.niedersachsen.de/live/live.php?navigation_id=8062&article_id=44604&_psmand=26",
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   }
+  ],
+  "Bad": [
+   {
+    "name": "Freibad Uetze",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "water_park"
+    }
+   }
+  ],
+  "Radweg": [
+   {
+    "name": "Regionsring",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Regionsroute 11",
+    "zusatz": "44 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Kulturroute Hannover, Alternativroute - Durch das Burgdorfer in das Peiner Land",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "http://de.netzwerk-ewh.de/kulturroute/tour-planen/index.php",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Von Fachwerk Backsteingotik zu Bauhaus",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Flüsse-Seen-Tour Uetze",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Großer Stern - Schwüblingen",
+    "zusatz": "4.64 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Arpke - Schwüblingsen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Radroutennetz Peine",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Kreuzung B214 X B188 (00) - Ohof (63)",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Kreuzung B214 X B188 (00) - Kreuzung B214 X B188 (00)",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Kreuzung B214 X B188 (00) - Päse Süd (71)",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   }
+  ],
+  "Wanderweg": [
+   {
+    "name": "Via Romea - Deutschland - Niedersachsen",
+    "zusatz": "",
+    "wikipedia": "de:Via Romea",
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   }
+  ]
+ }
+}

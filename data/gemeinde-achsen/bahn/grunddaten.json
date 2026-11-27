@@ -1,5 +1,5 @@
 {
- "erzeugt": "2026-10-26",
+ "erzeugt": "2026-11-27",
  "katalog": [
   {
    "schluessel": "bundesland",
@@ -877,7 +877,28 @@
   "Horhausen: hoehe_m 330 (Wikidata P2044) gegen 350 (dewiki Infobox)",
   "Hümmerich: hoehe_m 330 (Wikidata P2044) gegen 358 (dewiki Infobox)",
   "Krunkel: Wikidata P131 nennt „Landkreis Altenkirchen“ ohne Enddatum, Infobox „Altenkirchen (Westerwald)“",
-  "Krunkel: Briefwahl nur auf Ebene der Verbandsgemeinde Altenkirchen-Flammersfeld; Wahlergebnis gilt für die Verbandsgemeinde"
+  "Krunkel: Briefwahl nur auf Ebene der Verbandsgemeinde Altenkirchen-Flammersfeld; Wahlergebnis gilt für die Verbandsgemeinde",
+  "Uetze: einwohner 20107 (Wikidata P1082) gegen 7500 (Altbestand geo.sqlite (GeoNames 2820436))",
+  "Uetze: hoehe_m 51 (Wikidata P2044) gegen 55 (Altbestand geo.sqlite (GeoNames 2820436))",
+  "Meinersen: Briefwahl nur auf Ebene der Verbandsgemeinde Meinersen; Wahlergebnis gilt für die Verbandsgemeinde",
+  "Leiferde: Briefwahl nur auf Ebene der Verbandsgemeinde Meinersen; Wahlergebnis gilt für die Verbandsgemeinde",
+  "Leiferde: hoehe_m 62 (Wikidata P2044) gegen 66 (Altbestand geo.sqlite (GeoNames 2879275))",
+  "Calberlah: Briefwahl nur auf Ebene der Verbandsgemeinde Isenbüttel; Wahlergebnis gilt für die Verbandsgemeinde",
+  "Gardelegen: einwohner 21661 (Wikidata P1082) gegen 11868 (Altbestand geo.sqlite (GeoNames 2922580))",
+  "Gardelegen: hoehe_m 43 (Wikidata P2044) gegen 49 (Wikidata P2044)",
+  "Gardelegen: hoehe_m 43 (Wikidata P2044) gegen 49 (Altbestand staedte.json)",
+  "Gardelegen: hoehe_m 43 (Wikidata P2044) gegen 49 (Altbestand geo.sqlite (GeoNames 2922580))",
+  "Nennhausen: Briefwahl nur auf Ebene der Verbandsgemeinde Nennhausen; Wahlergebnis gilt für die Verbandsgemeinde",
+  "Nennhausen: einwohner 1765 (Wikidata P1082) gegen 2100 (Altbestand geo.sqlite (GeoNames 2866523))",
+  "Nennhausen: hoehe_m 35 (Wikidata P2044) gegen 33 (Altbestand geo.sqlite (GeoNames 2866523))",
+  "Wustermark: einwohner 11059 (Wikidata P1082) gegen 7729 (Altbestand geo.sqlite (GeoNames 2805480))",
+  "Wustermark: hoehe_m 35 (Wikidata P2044) gegen 33 (Altbestand geo.sqlite (GeoNames 2805480))",
+  "Dallgow-Döberitz: einwohner 10860 (Wikidata P1082) gegen 7439 (Altbestand geo.sqlite (GeoNames 6547590))",
+  "Dallgow-Döberitz: hoehe_m 37 (Wikidata P2044) gegen 35 (Wikidata P2044)",
+  "Dallgow-Döberitz: hoehe_m 37 (Wikidata P2044) gegen 33 (dewiki Infobox)",
+  "Dallgow-Döberitz: hoehe_m 37 (Wikidata P2044) gegen 35 (Altbestand geo.sqlite (GeoNames 6547590))",
+  "Falkensee: einwohner 46213 (Wikidata P1082) gegen 37468 (Altbestand geo.sqlite (GeoNames 2927930))",
+  "Falkensee: kfz HVL (Wikidata P395) gegen OPR (Altbestand staedte.json)"
  ],
  "orte": [
   {
@@ -68934,6 +68955,510 @@
    }
   },
   {
+   "slug": "506-uetze",
+   "rolle": "ziel",
+   "name": "Uetze",
+   "einheit": "Gemeinde",
+   "wikidata": "Q638645",
+   "lat": 52.46611,
+   "lon": 10.20389,
+   "gemeindeschluessel": "03241018",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Region Hannover",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 20107,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 7500,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2820436)",
+      "abweichend": true
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 140.85,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 143,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "H",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "H",
+      "quelle": "Altbestand geo.sqlite (Kreis 03241)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 51,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 51,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 55,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2820436)",
+      "abweichend": true
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Braunschweig",
+       "km": 31
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "31 km nordwestlich von Braunschweig (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 34
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Dedenhausen",
+       "Bahnhof Dollbergen",
+       "Bahnhof Eltze",
+       "Bahnhof Hänigsen",
+       "Bahnhof Uetze (Han)",
+       "Haltepunkt Obershagen"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "31311"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "31311"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05147",
+       "05173",
+       "05175",
+       "05177"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 28.2,
+        "SPD": 23.4,
+        "AfD": 18.1,
+        "GRÜNE": 10.1,
+        "Die Linke": 7.2
+       },
+       "wahlbeteiligung_prozent": 86.1,
+       "gueltige_zweitstimmen": 13518
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Florian Gahre",
+       "partei": "SPD"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-27",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "partnerstaedte": [
+     {
+      "wert": [
+       "Frohburg",
+       "Balatongyörök"
+      ],
+      "quelle": "Wikidata P190"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "507-meinersen",
+   "rolle": "ziel",
+   "name": "Meinersen",
+   "einheit": "Gemeinde",
+   "wikidata": "Q638968",
+   "lat": 52.46667,
+   "lon": 10.36667,
+   "gemeindeschluessel": "03151017",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Gifhorn",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Gifhorn",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 7971,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 8322,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2872244)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 53.83,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 148,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "GF",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "GF",
+      "quelle": "Altbestand geo.sqlite (Kreis 03151)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 52,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 52,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 54,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2872244)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Braunschweig",
+       "km": 25
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "25 km nordwestlich von Braunschweig (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 44
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Meinersen"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "38536"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "38536"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05372"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 27.6,
+        "AfD": 22.3,
+        "SPD": 21.3,
+        "GRÜNE": 10.4,
+        "Die Linke": 7.0
+       },
+       "wahlbeteiligung_prozent": 86.2,
+       "gueltige_zweitstimmen": 13610
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "gilt für die Verbandsgemeinde Meinersen, nicht für die Gemeinde allein; die Briefwahl wird dort für alle Gemeinden gemeinsam ausgezählt"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Thomas Spanuth",
+       "partei": "CDU"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-27",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "508-leiferde",
+   "rolle": "ziel",
+   "name": "Leiferde",
+   "einheit": "Gemeinde",
+   "wikidata": "Q638324",
+   "lat": 52.43889,
+   "lon": 10.43861,
+   "gemeindeschluessel": "03151015",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Gifhorn",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Gifhorn",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 4216,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 28.09,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 150,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "GF",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "GF",
+      "quelle": "Altbestand geo.sqlite (Kreis 03151)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 62,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 62,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 66,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2879275)",
+      "abweichend": true
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Braunschweig",
+       "km": 20
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "20 km nördlich von Braunschweig (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 48
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Leiferde bei Gifhorn"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "38542"
+      ],
+      "quelle": "Wikidata P281"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05373"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 27.6,
+        "AfD": 22.3,
+        "SPD": 21.3,
+        "GRÜNE": 10.4,
+        "Die Linke": 7.0
+       },
+       "wahlbeteiligung_prozent": 86.2,
+       "gueltige_zweitstimmen": 13610
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "gilt für die Verbandsgemeinde Meinersen, nicht für die Gemeinde allein; die Briefwahl wird dort für alle Gemeinden gemeinsam ausgezählt"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Stephanie Fahlbusch-Graber",
+       "partei": "SPD"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-27",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
    "slug": "222-gifhorn",
    "rolle": "ziel",
    "name": "Gifhorn",
@@ -69123,6 +69648,172 @@
        "Hallsberg"
       ],
       "quelle": "Wikidata P190"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "509-calberlah",
+   "rolle": "ziel",
+   "name": "Calberlah",
+   "einheit": "Gemeinde",
+   "wikidata": "Q630605",
+   "lat": 52.42472,
+   "lon": 10.61639,
+   "gemeindeschluessel": "03151006",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Gifhorn",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Gifhorn",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 5251,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 4987,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2940416)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 27.77,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 189,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "GF",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "GF",
+      "quelle": "Altbestand geo.sqlite (Kreis 03151)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 67,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 67,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 66,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2940416)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Wolfsburg",
+       "km": 11
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "11 km westlich von Wolfsburg (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 60
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Calberlah"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "38547"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "38547"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05374"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 27.4,
+        "SPD": 23.7,
+        "AfD": 21.3,
+        "GRÜNE": 11.2,
+        "Die Linke": 5.7
+       },
+       "wahlbeteiligung_prozent": 87.4,
+       "gueltige_zweitstimmen": 10428
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "gilt für die Verbandsgemeinde Isenbüttel, nicht für die Gemeinde allein; die Briefwahl wird dort für alle Gemeinden gemeinsam ausgezählt"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Phillip Passeyer",
+       "partei": "SPD"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-27",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
      }
     ],
     "kueste": [
@@ -69533,6 +70224,214 @@
    }
   },
   {
+   "slug": "510-gardelegen",
+   "rolle": "ziel",
+   "name": "Gardelegen",
+   "einheit": "Stadt",
+   "wikidata": "Q492374",
+   "lat": 52.52639,
+   "lon": 11.3925,
+   "gemeindeschluessel": "15081135",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Altmarkkreis Salzwedel",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Sachsen-Anhalt",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 21661,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 21822,
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": 11868,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2922580)",
+      "abweichend": true
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 632.5,
+      "quelle": "Wikidata P2046"
+     },
+     {
+      "wert": 636.27,
+      "quelle": "Altbestand staedte.json"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 34,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 43,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 49,
+      "quelle": "Wikidata P2044",
+      "abweichend": true
+     },
+     {
+      "wert": 43,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 49,
+      "quelle": "Altbestand staedte.json",
+      "abweichend": true
+     },
+     {
+      "wert": 49,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2922580)",
+      "abweichend": true
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Wolfsburg",
+       "km": 43
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "43 km östlich von Wolfsburg (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Magdeburg",
+       "km": 47
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Gardelegen",
+       "Bahnhof Gardelegen Salzwedeler Tor",
+       "Bahnhof Gardelegen Südost",
+       "Bahnhof Miesterhorst",
+       "Haltepunkt Ackendorf",
+       "Haltepunkt Gardelegen Stendaler Tor"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "39638",
+       "39649"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "39638",
+       "39646",
+       "39649"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "039004",
+       "039006",
+       "039056",
+       "03907",
+       "039085",
+       "039087",
+       "039088"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "AfD",
+       "anteile_prozent": {
+        "AfD": 36.4,
+        "CDU": 19.1,
+        "SPD": 12.0,
+        "BSW": 11.7,
+        "Die Linke": 11.3
+       },
+       "wahlbeteiligung_prozent": 78.0,
+       "gueltige_zweitstimmen": 13813
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Mandy Schumacher",
+       "partei": "SPD"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-27",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "partnerstaedte": [
+     {
+      "wert": [
+       "Gifhorn",
+       "Waltrop"
+      ],
+      "quelle": "Wikidata P190"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "ABI",
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": [
+       "ABI",
+       "SAW"
+      ],
+      "quelle": "Altbestand geo.sqlite (Kreis 15081)"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
    "slug": "225-stendal",
    "rolle": "ziel",
    "name": "Stendal",
@@ -69936,6 +70835,722 @@
    }
   },
   {
+   "slug": "511-nennhausen",
+   "rolle": "ziel",
+   "name": "Nennhausen",
+   "einheit": "Gemeinde",
+   "wikidata": "Q585364",
+   "lat": 52.6,
+   "lon": 12.5,
+   "gemeindeschluessel": "12063212",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Havelland",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Havelland",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Brandenburg",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 1765,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 2100,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2866523)",
+      "abweichend": true
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 89.69,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 20,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "HVL",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": [
+       "HK",
+       "HVL"
+      ],
+      "quelle": "Altbestand geo.sqlite (Kreis 12063)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 35,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 35,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 33,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2866523)",
+      "abweichend": true
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Potsdam",
+       "km": 44
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "44 km nordwestlich von Potsdam (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Potsdam",
+       "km": 44
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Nennhausen"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "14715"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "14715"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "033878"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "AfD",
+       "anteile_prozent": {
+        "AfD": 39.3,
+        "CDU": 17.0,
+        "SPD": 13.0,
+        "Die Linke": 10.5,
+        "BSW": 10.1,
+        "GRÜNE": 5.3
+       },
+       "wahlbeteiligung_prozent": 83.4,
+       "gueltige_zweitstimmen": 3179
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "gilt für die Verbandsgemeinde Nennhausen, nicht für die Gemeinde allein; die Briefwahl wird dort für alle Gemeinden gemeinsam ausgezählt"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Nadine Trägenap"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-27",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "512-wustermark",
+   "rolle": "ziel",
+   "name": "Wustermark",
+   "einheit": "Gemeinde",
+   "wikidata": "Q581938",
+   "lat": 52.54972,
+   "lon": 12.94972,
+   "gemeindeschluessel": "12063357",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Havelland",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Havelland",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Brandenburg",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 11059,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 7729,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2805480)",
+      "abweichend": true
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 52.88,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 209,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 35,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 35,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 33,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2805480)",
+      "abweichend": true
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Potsdam",
+       "km": 19
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "19 km nordwestlich von Potsdam (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Potsdam",
+       "km": 19
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Priort",
+       "Bahnhof Wustermark",
+       "Haltepunkt Elstal",
+       "Wustermark Rangierbahnhof"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "14641"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "14641"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "033234"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "AfD",
+       "anteile_prozent": {
+        "AfD": 30.6,
+        "CDU": 21.2,
+        "SPD": 14.2,
+        "Die Linke": 10.2,
+        "BSW": 8.6,
+        "GRÜNE": 7.8
+       },
+       "wahlbeteiligung_prozent": 84.0,
+       "gueltige_zweitstimmen": 7103
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Holger Schreiber",
+       "partei": "parteilos"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-27",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": [
+       "HK",
+       "HVL"
+      ],
+      "quelle": "Altbestand geo.sqlite (Kreis 12063)"
+     },
+     {
+      "wert": "WUS",
+      "quelle": "Altbestand kfz_kennzeichen.csv"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "513-dallgow-doeberitz",
+   "rolle": "ziel",
+   "name": "Dallgow-Döberitz",
+   "einheit": "Gemeinde",
+   "wikidata": "Q583555",
+   "lat": 52.53306,
+   "lon": 13.05,
+   "gemeindeschluessel": "12063056",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Havelland",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Havelland",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Brandenburg",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 10860,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 7439,
+      "quelle": "Altbestand geo.sqlite (GeoNames 6547590)",
+      "abweichend": true
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 66.53,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 163,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "HVL",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": [
+       "HK",
+       "HVL"
+      ],
+      "quelle": "Altbestand geo.sqlite (Kreis 12063)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 37,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 35,
+      "quelle": "Wikidata P2044",
+      "abweichend": true
+     },
+     {
+      "wert": 33,
+      "quelle": "dewiki Infobox",
+      "abweichend": true
+     },
+     {
+      "wert": 35,
+      "quelle": "Altbestand geo.sqlite (GeoNames 6547590)",
+      "abweichend": true
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Potsdam",
+       "km": 15
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "15 km nördlich von Potsdam (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Potsdam",
+       "km": 15
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Haltepunkt Dallgow-Döberitz"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "14624"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "14624"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "03322"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 28.9,
+        "AfD": 22.9,
+        "SPD": 14.5,
+        "GRÜNE": 11.3,
+        "Die Linke": 7.7,
+        "BSW": 6.4,
+        "FDP": 5.3
+       },
+       "wahlbeteiligung_prozent": 88.4,
+       "gueltige_zweitstimmen": 7252
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Sven Richter",
+       "partei": "CDU"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-27",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "514-falkensee",
+   "rolle": "ziel",
+   "name": "Falkensee",
+   "einheit": "Stadt",
+   "wikidata": "Q14842",
+   "lat": 52.55833,
+   "lon": 13.09167,
+   "gemeindeschluessel": "12063080",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Havelland",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Havelland",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Brandenburg",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 46213,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 45720,
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": 37468,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2927930)",
+      "abweichend": true
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 43.26,
+      "quelle": "Wikidata P2046"
+     },
+     {
+      "wert": 43.34,
+      "quelle": "Altbestand staedte.json"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 1068,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "HVL",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "OPR",
+      "quelle": "Altbestand staedte.json",
+      "abweichend": true
+     },
+     {
+      "wert": [
+       "HK",
+       "HVL"
+      ],
+      "quelle": "Altbestand geo.sqlite (Kreis 12063)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 32,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 32,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 31,
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": 31,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2927930)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Potsdam",
+       "km": 18
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "18 km nördlich von Potsdam (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Potsdam",
+       "km": 18
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Falkenhagen (b Nauen)",
+       "Bahnhof Falkensee",
+       "Haltepunkt Finkenkrug",
+       "Haltepunkt Seegefeld"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "14612"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "14612"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "03322"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 24.5,
+        "AfD": 22.7,
+        "SPD": 16.8,
+        "GRÜNE": 12.5,
+        "Die Linke": 9.8,
+        "BSW": 6.6
+       },
+       "wahlbeteiligung_prozent": 86.3,
+       "gueltige_zweitstimmen": 30720
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Heiko Richter",
+       "partei": "parteilos"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-27",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
    "slug": "227-berlin",
    "rolle": "ziel",
    "name": "Berlin",
@@ -70324,6 +71939,404 @@
        "Havel"
       ],
       "quelle": "Altbestand staedte.json"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "515-spandau",
+   "rolle": "ziel",
+   "name": "Spandau",
+   "einheit": "Ortsteil von Berlin",
+   "wikidata": "Q569827",
+   "lat": 52.5367,
+   "lon": 13.2044,
+   "gemeindeschluessel": null,
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Stadtkreis Berlin",
+      "quelle": "Wikidata P131",
+      "hinweis": "gilt für die Gemeinde Berlin-Spandau, nicht für den Stadtteil allein"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Berlin",
+      "quelle": "über die Gemeinde",
+      "hinweis": "gilt für die Gemeinde Berlin-Spandau, nicht für den Stadtteil allein"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 39560,
+      "quelle": "Wikidata P1082",
+      "stand": "2019-12-31"
+     },
+     {
+      "wert": 39653,
+      "quelle": "Altbestand geo.sqlite (GeoNames 7290252)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 8.03,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 4927,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 35,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 35,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 35,
+      "quelle": "Altbestand geo.sqlite (GeoNames 7290252)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Berlin",
+       "km": 14
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "14 km westlich von Berlin (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "eingemeindung": [
+     {
+      "wert": "1920-10-01",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Kaiserpavillon Spandau"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "(nr. 0501) 13403, 13407, 13409"
+      ],
+      "quelle": "Wikidata P281"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "SPA",
+      "quelle": "Altbestand kfz_kennzeichen.csv"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "516-moabit",
+   "rolle": "ziel",
+   "name": "Moabit",
+   "einheit": "Ortsteil von Berlin",
+   "wikidata": "Q699800",
+   "lat": 52.5333,
+   "lon": 13.3333,
+   "gemeindeschluessel": null,
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Stadtkreis Berlin",
+      "quelle": "Wikidata P131",
+      "hinweis": "gilt für die Gemeinde Moabit, nicht für den Stadtteil allein"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Berlin",
+      "quelle": "über die Gemeinde",
+      "hinweis": "gilt für die Gemeinde Moabit, nicht für den Stadtteil allein"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 81021,
+      "quelle": "Wikidata P1082",
+      "stand": "2020-12-31"
+     },
+     {
+      "wert": 81021,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2870310)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 7.72,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 10495,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 40,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 40,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2870310)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Berlin",
+       "km": 5
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "5 km westlich von Berlin (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "eingemeindung": [
+     {
+      "wert": "1861-01-01",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "10551",
+       "10553",
+       "10555",
+       "10557",
+       "10559",
+       "13353"
+      ],
+      "quelle": "Wikidata P281"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "517-berlin-mitte",
+   "rolle": "ziel",
+   "name": "Mitte",
+   "einheit": "Ortsteil von Berlin",
+   "wikidata": "Q2013767",
+   "lat": 52.51944,
+   "lon": 13.40667,
+   "gemeindeschluessel": null,
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Stadtkreis Berlin",
+      "quelle": "Wikidata P131",
+      "hinweis": "gilt für die Gemeinde Berlin-Mitte, nicht für den Stadtteil allein"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Berlin",
+      "quelle": "über die Gemeinde",
+      "hinweis": "gilt für die Gemeinde Berlin-Mitte, nicht für den Stadtteil allein"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 89757,
+      "quelle": "Wikidata P1082",
+      "stand": "2015-06-30"
+     },
+     {
+      "wert": 102338,
+      "quelle": "Altbestand geo.sqlite (GeoNames 6545310)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 10.69,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 8396,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 48,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 48,
+      "quelle": "Altbestand geo.sqlite (GeoNames 6545310)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Berlin",
+       "km": 1
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "1 km südwestlich von Berlin (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "10115",
+       "10117",
+       "10119",
+       "10178",
+       "10179"
+      ],
+      "quelle": "Wikidata P281"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "518-friedrichshain",
+   "rolle": "ziel",
+   "name": "Friedrichshain",
+   "einheit": "Ortsteil von Berlin",
+   "wikidata": "Q317056",
+   "lat": 52.51583,
+   "lon": 13.45417,
+   "gemeindeschluessel": null,
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Stadtkreis Berlin",
+      "quelle": "Wikidata P131",
+      "hinweis": "gilt für die Gemeinde Friedrichshain, nicht für den Stadtteil allein"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Berlin",
+      "quelle": "über die Gemeinde",
+      "hinweis": "gilt für die Gemeinde Friedrichshain, nicht für den Stadtteil allein"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 125169,
+      "quelle": "Wikidata P1082",
+      "stand": "2015-06-30"
+     },
+     {
+      "wert": 117829,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2924573)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 9.78,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 12798,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 41,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 41,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2924573)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Berlin",
+       "km": 3
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "3 km östlich von Berlin (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "10178",
+       "10179",
+       "10243",
+       "10245",
+       "10247",
+       "10249",
+       "10317"
+      ],
+      "quelle": "Wikidata P281"
      }
     ],
     "kueste": [

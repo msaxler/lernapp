@@ -1,0 +1,50 @@
+{
+ "stufe": "pruefung-portraet",
+ "ort": "507-meinersen",
+ "prompt": "prompt-pruefung-v0.2.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5"
+ ],
+ "eingabe_zeichen": 122318,
+ "token_ein": 83651,
+ "token_aus": 17938,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 76747,
+  "cache_read_input_tokens": 6902,
+  "output_tokens": 17938,
+  "output_tokens_details": {
+   "thinking_tokens": 12812
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 76747,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 17938,
+    "cache_read_input_tokens": 6902,
+    "cache_creation_input_tokens": 76747,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 76747
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 0.9741244,
+ "sekunden": 152,
+ "fehler": false,
+ "zeit": "2026-11-27T15:43:21"
+}

@@ -1,0 +1,1373 @@
+ENTITÄT: ort
+BEZEICHNUNG: Wustermark
+FACETTE: LAGE | LANDSCHAFT
+ORTSTEIL_BEZUG:
+QUELLE: https://www.wustermark.de/Tourismus-Wirtschaft/Tourismus/Verkehrsanbindungen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage_zu_berlin: 28 km westlich vom Berliner Stadtzentrum
+  bundesland: Brandenburg
+  landkreis: Havelland
+  region: hohes Havelland / Auf der Heide
+  geografischer_bereich: Nauener Platte
+  status: amtsfreie Gemeinde
+  ortsteile_zahl: 5
+  ortsteile: Buchow-Karpzow, Elstal, Hoppenrade, Priort, Wustermark
+  gemeindeteile: Dyrotz, Wernitz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Wustermark
+FACETTE: LAGE | INFRASTRUKTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  nachbarn_west_ost: Havelkanal erstreckt sich östlich in nord-südlicher Richtung
+  naturschutzgebiet_naehe: unmittelbare Nähe zum Regionalpark und Naturschutzgebiet Döberitzer Heide
+  naturschutzgebiet_beschreibung: ehemaliger Truppenübungsplatz, seit 2004 Eigentum Heinz-Sielmann-Stiftung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Wustermark
+FACETTE: ALLTAG | DEMOGRAFIE
+ORTSTEIL_BEZUG:
+QUELLE: https://www.wustermark.de/Leben-Soziales/Unsere-Gemeinde/Einwohnerzahlen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohnerzahl: 11374
+  einwohner_gueltig_ab: 2026-10-31
+  wachstum: stetiges Wachstum
+  arbeitsplaetze_vor_ort: 6200
+  einpendler_vs_auspendler: mehr Einpendler als Auspendler
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Elstal
+FACETTE: ALLTAG | DEMOGRAFIE
+ORTSTEIL_BEZUG: Elstal
+QUELLE: https://www.wustermark.de/Leben-Soziales/Unsere-Gemeinde/Einwohnerzahlen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohnerzahl: 5949
+  gueltig_ab: 2026-10-31
+  beschreibung: Eisenbahnersiedlung, entstanden vor etwa 80 Jahren
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Priort
+FACETTE: ALLTAG | DEMOGRAFIE
+ORTSTEIL_BEZUG: Priort
+QUELLE: https://www.wustermark.de/Leben-Soziales/Unsere-Gemeinde/Einwohnerzahlen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohnerzahl: 1342
+  gueltig_ab: 2026-10-31
+  beschreibung: früher eigenständige Gemeinde, nun Ortsteil
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Wustermark
+FACETTE: ALLTAG | DEMOGRAFIE
+ORTSTEIL_BEZUG: Wustermark
+QUELLE: https://www.wustermark.de/Leben-Soziales/Unsere-Gemeinde/Einwohnerzahlen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohnerzahl: 3320
+  gueltig_ab: 2026-10-31
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Hoppenrade
+FACETTE: ALLTAG | DEMOGRAFIE
+ORTSTEIL_BEZUG: Hoppenrade
+QUELLE: https://www.wustermark.de/Leben-Soziales/Unsere-Gemeinde/Einwohnerzahlen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohnerzahl: 332
+  gueltig_ab: 2026-10-31
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Buchow-Karpzow
+FACETTE: ALLTAG | DEMOGRAFIE
+ORTSTEIL_BEZUG: Buchow-Karpzow
+QUELLE: https://www.wustermark.de/Leben-Soziales/Unsere-Gemeinde/Einwohnerzahlen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohnerzahl: 431
+  gueltig_ab: 2026-10-31
+  beschreibung: früher eigenständige Gemeinde, nun Ortsteil
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: landstrich
+BEZEICHNUNG: Nauener Platte
+FACETTE: LAGE | LANDSCHAFT
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: geografischer Bereich, in dem die Gemeinde Wustermark liegt
+  merkmale: Moränenerhebungen insbesondere südlich, langwellig, teilweise steil
+  besonderheit_suedlich: Ortsteile Hoppenrade, Hoppenrade-Ausbau, Buchow-Karpzow mit markanten Moränenerhebungen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: berg
+BEZEICHNUNG: Stellberg
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: Hoppenrade
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  hoehe: 62
+  einheit: m
+  aussicht: guter Ausblick auf das Havelland bis in den Fläming
+  beschreibung: markante Moränenerhebung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: berg
+BEZEICHNUNG: Eichberg
+FACETTE: LAGE | LANDSCHAFT
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  hoehe: 56
+  einheit: m
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: landstrich
+BEZEICHNUNG: Nauener Platte
+FACETTE: LAGE | LANDSCHAFT
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Waldsee bei olympisches Dorf, inzwischen weitgehend verlandet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: wasserlauf
+BEZEICHNUNG: Wublitz-Rinne
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG:
+QUELLE: https://www.wustermark.de/Leben-Soziales/Unsere-Gemeinde/Historie/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  historische_bedeutung: Germanischer Stamm Semnonen siedelte sich um Wublitz-See und an der Wublitz-Rinne an
+  siedler: Semnonen
+  keramikfunde: vorhanden
+  gueltig_ab: -100
+  gueltig_bis: 500
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: wasserlauf
+BEZEICHNUNG: Wublitz-See
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG:
+QUELLE: https://www.wustermark.de/Leben-Soziales/Unsere-Gemeinde/Historie/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  historische_bedeutung: Germanischer Stamm Semnonen siedelte sich um den See an
+  entwicklung: inzwischen verlandet
+  siedler: Semnonen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: wasserlauf
+BEZEICHNUNG: Havelkanal
+FACETTE: LAGE | INFRASTRUKTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  lage: östlich Wustermarks
+  richtung: nord-südlich
+  bedeutung: Verbindung zum Güterverkehrszentrum und Hafen
+  hafen: öffentlicher Hafen, betrieben durch HavelPort Berlin GmbH
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Döberitzer Heide
+FACETTE: FREIZEIT | LAGE | LANDSCHAFT
+ORTSTEIL_BEZUG:
+QUELLE: https://www.wustermark.de/Leben-Soziales/Unsere-Gemeinde/Historie/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: ehemaliger Truppenübungsplatz, heute Naturschutzgebiet und Regionalpark
+  nutzung_fruehier: militärischer Truppenübungsplatz
+  verwalter: Heinz-Sielmann-Stiftung
+  acquisition: gekauft 2004
+  zielzustand: schrittweise Überführung in Wildnisgebiet
+  bedeutung_fuer_ort: Ausflugsziel, Erholungsgebiet, Natur-Lernort
+  besonderheit_1936: Veranstaltungsort für Olympische Spiele 1936 (moderner Fünfkampf Reiten, 100-km-Radrennen, Military-Reiterkämpfe)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Sielmanns Natur-Erlebniszentrum Döberitzer Heide
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  betreiber: Heinz-Sielmann-Stiftung
+  lokalisierung: Döberitzer Heide
+  fokus: Naturerlebnis
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Stellwerk RsIV
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: Eisenbahn-Museum oder Ausstellung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Oncken-Archiv
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Elstal
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  vollname: Zentrale Oncken-Archiv des Bundes Evangelisch-Freikirchlicher Gemeinden
+  schwerpunkte: Geschichte des deutschen Baptismus, evangelisch-freikirchliche Brüderbewegung, Puritanismus
+  bestand: schriftlicher Nachlass Peter Dienel (Soziologe, Erfinder der Planungszelle)
+  bedeutung_fuer_ort: Dokumentationsstätte der Religionsgeschichte
+  gueltig_ab: 1900
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum_kulturerbe
+BEZEICHNUNG: Dorfkirche Dyrotz
+FACETTE: KULTUR | GESCHICHTE
+ORTSTEIL_BEZUG: Dyrotz
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  baustil: barocke Saalkirche
+  bauzeit: 1737
+  traeger: auf älterem Kern errichtet
+  ausstattung_altar: Kanzelaltar 1752
+  ausstattung_taufe: Taufengel um 1750
+  bedeutung_fuer_ort: religiöses und kulturhistorisches Denkmal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum_kulturerbe
+BEZEICHNUNG: Olympisches Dorf
+FACETTE: GESCHICHTE | FREIZEIT | KULTUR
+ORTSTEIL_BEZUG: Elstal
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1934-1936
+  bauherr: ursprünglich Wehrmacht
+  original_lage: Nachbarort Dallgow, 1990er Jahren zur Elstal zugeschlagen
+  gueltig_ab: 1934
+  ereignis_1936: Olympische Sommerspiele 1936
+  gebäudekomplex_zahl: etwa 140 Wohnbauten, Empfangsgebäude, Speisehaus, Hindenburghaus, Kommandantenhaus, Sporthalle, Schwimmhalle, Sauna, Ärzte- und Krankenhaus
+  versorgung: eigenes Wasserwerk, Heizkraftwerk mit Wäscherei, Kläranlage
+  speisehaus_besonderheit: 38 Speisesäle auf 3 Etagen, je einer Nation, Direktübertragungen von Wettkämpfen im experimentellen Fernsehen
+  ereignisse_1936: moderner Fünfkampf (Reiten auf Truppenübungsplatz Döberitz), 100-km-Radrennen um Truppenübungsplatz, Military-Reiterkämpfe auf Döberitzer Heide
+  nachnutzung_1945_plus: Rote Armee, umfangreiche Umstrukturierungen, Plattenbauten, Soldaten in Sportlerhäusern
+  schäden_recent: Brandstiftungen (Schwimmbad, finnische Sauna)
+  status_heute: Denkmalschutz
+  oeffnungszeiten: 1. April bis 31. Oktober
+  besonderheit_jesse_owens: Wohnhaus von Jesse Owens rekonstruiert
+  bedeutung_fuer_ort: Wahrzeichen, olympisches Erbe, touristisches Ziel, Teil Wappensymbolik (5 olympische Ringe)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Bahnhof Wustermark
+FACETTE: INFRASTRUKTUR | GESCHICHTE
+ORTSTEIL_BEZUG: Wustermark
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 1871
+  verkehrsbedeutung: einer der ersten Haltepunkte der Eisenbahnstrecke Berlin-Lehrte
+  strecke: Berlin-Lehrter Eisenbahn, Schnellfahrstrecke Berlin-Hannover
+  bedienung_heute: RE 4 Rathenow-Berlin-Falkenberg, RB 21 Berlin Gesundbrunnen-Wustermark-Potsdam
+  entfernung_zum_gvz: ca. 1 km
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Rangierbahnhof Wustermark
+FACETTE: INFRASTRUKTUR | WIRTSCHAFT | GESCHICHTE
+ORTSTEIL_BEZUG: Elstal
+QUELLE: https://www.wustermark.de/Tourismus-Wirtschaft/Wirtschaft/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eroeffnung: 1909
+  betreiber: seit 2008 Rail & Logistik Center Wustermark
+  bedeutung_historisch: lange Jahre einer der wichtigsten Güterverkehrsknoten im Berliner Raum
+  superlativ: größter privat geführter, öffentlich zugänglicher Rangierbahnhof Deutschlands
+  lage: an Schnellfahrstrecke Berlin-Hannover, Berliner Außenring (Kreuz Wustermark)
+  bedeutung_fuer_ort: wirtschaftlicher Ankerpunkt, Arbeitgeber, Teil BahnTechnologie Campus
+  beschreibung: historischer Rangierbahnhof als Zukunftsstandort
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum_betrieb
+BEZEICHNUNG: Güterverkehrszentrum Berlin-West Wustermark
+FACETTE: WIRTSCHAFT | INFRASTRUKTUR
+ORTSTEIL_BEZUG: Wustermark
+QUELLE: https://www.wustermark.de/Tourismus-Wirtschaft/Wirtschaft/Güterverkehrszentrum/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  flaeche_brutto: 226
+  flaeche_brutto_einheit: ha
+  flaeche_netto: 134
+  flaeche_netto_einheit: ha
+  flaeche_vermarktet: nahezu vollständig
+  unternehmen_ansaessig: 44
+  arbeitsplaetze: ca. 4000
+  unternehmen_branchen: unterschiedlichste Branchen vertreten
+  kategorisierung: GE/GI (Gewerbe- und Industriegebiet)
+  verkehrsanbindung_autobahn: A10 Berliner Ring, direkter Anschluss ca. 0,5 km
+  verkehrsanbindung_strasse: B5 direkter Anschluss ca. 0,5 km
+  verkehrsanbindung_bahn: direkter Anschluss, KV-Terminal für Ganzzüge am Berliner Außenring mit Bahnhof, Grundstücke mit Gleisanschluss
+  verkehrsanbindung_wasser: Havelkanal mit Universalhafen, Ansiedlungsflächen, Anbindung an Straßen- und Schienennetz
+  bahnhof_naehe: ca. 1 km
+  flughafen_ber_entfernung: ca. 50 km
+  flughafen_regional_entfernung: ca. 13 km (Bienenfarm)
+  nahverkehr: Bus, Regionalbahn ca. 0,5 km
+  qualitaeten_strategisch: zentrale Schnittstelle der Güterverkehrsströme, speziales Leistungsprofil
+  ranking_international: Platz 12 im Europäischen GVZ Ranking 2020
+  bedeutung_fuer_ort: Wirtschaftsmotor, Innovationszentrum, Logistik-Drehscheibe
+  gueltig_ab: 2000
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum_betrieb
+BEZEICHNUNG: BahnTechnologie Campus Havelland
+FACETTE: BILDUNG | WIRTSCHAFT | INFRASTRUKTUR
+ORTSTEIL_BEZUG: Elstal
+QUELLE: https://www.wustermark.de/Tourismus-Wirtschaft/Wirtschaft/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: historischer Rangierbahnhof Wustermark, Ortsteil Elstal
+  schwerpunkte: Forschung, Ausbildung, Unternehmensentwicklung im Bereich Bahntechnologie
+  bedeutung_fuer_ort: Fachkräfte-Entwicklung, Innovationszentrum, Schnittstelle Bildung-Wirtschaft
+  status: geplant, Zukunftsprojekt
+  gueltig_ab: 2020
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum_ausflugsziel
+BEZEICHNUNG: Karls Erlebnis-Dorf
+FACETTE: FREIZEIT | WIRTSCHAFT | KULTUR
+ORTSTEIL_BEZUG: Elstal
+QUELLE: https://www.wustermark.de/Tourismus-Wirtschaft/Wirtschaft/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  angebot: Fahrgeschäfte, Manufakturen, Gastronomie
+  besucherherkunft: Familien aus Brandenburg und Berlin
+  erweiterung_planung: auf ehemaliger Lönen-Adler-Kaserne Gelände in den kommenden Jahren
+  erweiterung_inhalt: Ferienresort mit Übernachtungsangeboten
+  bedeutung_fuer_ort: überregional bedeutsames Ausflugsziel, Tourismusmotor
+  beschreibung: familienfreundliches Erlebnis-Destination
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum_ausflugsziel
+BEZEICHNUNG: Designer Outlet Berlin / B5 Designer Outlet Center Berlin-Brandenburg
+FACETTE: FREIZEIT | WIRTSCHAFT
+ORTSTEIL_BEZUG: Elstal
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  bekanntheit: überregional bekannt
+  angebot: Factory-Outlet-Center, Shopping auf höchstem Niveau
+  bedeutung_fuer_ort: überregional bedeutsames Ausflugsziel, Tourismusmotor, Factory Outlet
+  beschreibung: Luxus-Shopping-Destination
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum_bildung
+BEZEICHNUNG: Theologische Hochschule Elstal
+FACETTE: BILDUNG | KULTUR
+ORTSTEIL_BEZUG: Elstal
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  vollname: Theologische Hochschule Elstal
+  ortsrolle: kirchliches Bildungszentrum sowie zentrale Geschäftsstelle des Bundes Evangelisch-Freikirchlicher Gemeinden in Deutschland (Baptisten- und Brüdergemeinden)
+  fokus: theologische Ausbildung
+  national_bedeutung: bundesweit zentral, Sitz Baptisten-Brüderbewegung
+  bedeutung_fuer_ort: religiöses und Bildungs-Zentrum, kulturelle Identität
+  gueltig_ab: 1900
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum_bildung
+BEZEICHNUNG: Heinz-Sielmann-Oberschule Elstal
+FACETTE: BILDUNG
+ORTSTEIL_BEZUG: Elstal
+QUELLE: https://www.wustermark.de/Tourismus-Wirtschaft/Wirtschaft/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  schultyp: Oberschule, Sekundarstufe
+  merkmale: praxisnah mit Einblicken in Berufswelt
+  kooperationen: direkt vernetzt mit ortsansässigen Unternehmen
+  bedeutung_fuer_ort: Fachkräfte-Entwicklung, Schnittstelle Bildung-Arbeitgeber
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Grundschule Wustermark
+FACETTE: BILDUNG
+ORTSTEIL_BEZUG: Wustermark
+QUELLE: https://www.wustermark.de/Tourismus-Wirtschaft/Wirtschaft/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ausbau: 2019
+  massnahme: Bildungsinfrastruktur nachhaltig gestärkt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Grundschule im Schulzentrum Elstal
+FACETTE: BILDUNG
+ORTSTEIL_BEZUG: Elstal
+QUELLE: https://www.wustermark.de/Tourismus-Wirtschaft/Wirtschaft/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eroeffnung: 2024
+  beschreibung: neue Grundschule
+  standort: Schulzentrum Elstal
+  bedeutung_massnahme: Bildungsinfrastruktur nachhaltig gestärkt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Gemeindebibliothek Wustermark
+FACETTE: BILDUNG | KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://www.wustermark.de/Leben-Soziales/Freizeit/Bibliothek/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Lern- und Treffpunkt für alle Bürger, Lese- und Wissensförderung
+  bestand_medien: tausende von Medien, Bücher, Filme, Musik-CDs, Hörbücher, Kindermedien, Tonies zum Ausleihen
+  digitales_angebot: Havelland-Onleihe mit eBooks und digitalen Magazinen, kostenlos
+  veranstaltungen: Lesefest "Wustermark liest", Tauschbörse
+  kooperationen: mit Schulbibliotheken, Kindertagesstätten
+  oeffnungszeiten_note: Dienstag 13:30-18:00 Uhr, Donnerstag 11:30-16:00 Uhr
+  bedeutung_fuer_ort: Bildungs- und Kulturzentrum, Leseförderung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Jugendklub Elstal
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Elstal
+QUELLE: https://www.wustermark.de/Leben-Soziales/Freizeit/Jugendklubs/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  traeger: Johanniter-Unfall-Hilfe e.V. Regionalverband Brandenburg-Nordwest
+  programme: sportliche Aktivitäten, kreative Workshops, gemeinsame Aktionen
+  zielgruppe: Jugendliche
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Jugendklub Wustermark
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Wustermark
+QUELLE: https://www.wustermark.de/Leben-Soziales/Freizeit/Jugendklubs/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  traeger: Ländliche Erwachsenenbildung Brandenburg e.V.
+  programme: sportliche Aktivitäten, kreative Workshops, gemeinsame Aktionen
+  zielgruppe: Jugendliche
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Autobahn A10
+FACETTE: INFRASTRUKTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://www.wustermark.de/Tourismus-Wirtschaft/Tourismus/Verkehrsanbindungen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Berliner Ring (westlicher), führt über Gemeindegebiet
+  lage_zu_wustermark: führt über das Gemeindegebiet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Bundesstraße B5
+FACETTE: INFRASTRUKTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://www.wustermark.de/Tourismus-Wirtschaft/Tourismus/Verkehrsanbindungen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  route: zwischen Nauen und Berliner Stadtgrenze (Bezirk Spandau)
+  lage_zu_wustermark: führt durch Gemeindegebiet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Berliner Außenring
+FACETTE: INFRASTRUKTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Bahnring um Berlin
+  lage_zu_wustermark: Kreuz Wustermark, führt über Gemeindegebiet
+  bedeutung: Eisenbahn-Verkehrsader
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Berlin-Lehrter Eisenbahn
+FACETTE: INFRASTRUKTUR | GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Eisenbahnstrecke, historisch wichtig
+  lage_zu_wustermark: führt durch Gemeindegebiet
+  gueltig_ab: 1871
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Schnellfahrstrecke Berlin-Hannover
+FACETTE: INFRASTRUKTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://www.wustermark.de/Tourismus-Wirtschaft/Wirtschaft/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: moderne Eisenbahn-Schnellstrecke
+  lage_zu_wustermark: führt durch Gemeindegebiet, Rangierbahnhof Wustermark liegt daran
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Flughafen Berlin-Brandenburg
+FACETTE: INFRASTRUKTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://www.wustermark.de/Tourismus-Wirtschaft/Tourismus/Verkehrsanbindungen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  entfernung: ca. 50 km (1 Stunde mit dem Auto)
+  bedeutung_fuer_wustermark: Flugverkehr-Anbindung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: 66-Seen-Wanderweg
+FACETTE: FREIZEIT | INFRASTRUKTUR
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: Wanderweg durch die Seen-Landschaft
+  bedeutung_fuer_ort: Freizeit- und Tourismusangebot, Naherholung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: infrastruktur_betrieb
+BEZEICHNUNG: Netto Logistikzentrum
+FACETTE: WIRTSCHAFT | INFRASTRUKTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  betreiber: Handelskette Netto
+  beschreibung: Logistikzentrum für Versorgung
+  bedeutung_fuer_ort: Arbeitgeber, Logistik-Zentrum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_betrieb
+BEZEICHNUNG: HavelPort Berlin
+FACETTE: WIRTSCHAFT | INFRASTRUKTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://www.wustermark.de/Tourismus-Wirtschaft/Wirtschaft/Güterverkehrszentrum/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: öffentlicher Hafen für Güterverkehrszentrum
+  betreiber: HavelPort Berlin GmbH
+  standort: Havelkanal im GVZ Wustermark
+  bedeutung: Wasserverkehrs-Anbindung Güterverkehrszentrum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_betrieb
+BEZEICHNUNG: Binnenhafen GVZ
+FACETTE: WIRTSCHAFT | INFRASTRUKTUR
+ORTSTEIL_BEZUG: Wustermark
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  grundsteinlegung: Juni 2007
+  fertigstellung: 2008
+  kosten: ca. 15 Millionen Euro
+  finanzierung_land_brandenburg: 12,4 Millionen Euro
+  funktionalitaet: Hafenanlage für GVZ, Versorgung Berlin und westliches Brandenburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: wappen
+BEZEICHNUNG: Gemeindewappen Wustermark
+FACETTE: POLITIK | KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://www.wustermark.de/Leben-Soziales/Unsere-Gemeinde/Wappen-und-Corporate-Design/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: innerhalb eines von Silber und Rot zehnfach gestückten Bordes in Grün unter einem flachen goldenen Doppelsturzsparren fünf (3:2) ineinander verschlungene goldene Ringe
+  gestaltung: Erfurter Heraldiker Frank Diemar
+  genehmigung: 30. November 2005, Ministerium des Innern
+  symbolik_ringe: Ortsstruktur aus 5 Ortsteilen
+  symbolik_bord: indirekt slawischer Wall, Buchstabe "W"
+  symbolik_zusatz: "Olympisches Dorf" und die Olympischen Ringe 1936
+  bedeutung_fuer_ort: Identitätszeichen
+  schutz_rechtlich: nach § 31 UrhG und § 12 BGB geschützt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: flagge
+BEZEICHNUNG: Gemeindeflagge Wustermark
+FACETTE: POLITIK | KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  farben_und_muster: Grün – Gelb – Grün (1:4:1) gestreift
+  wappen_position: mittig mit Gemeindewappen belegt
+  beschluss: Sommer/Herbst 2005
+  bedeutung_fuer_ort: Identitätszeichen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: logo
+BEZEICHNUNG: Logo Gemeinde Wustermark
+FACETTE: POLITIK | KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://www.wustermark.de/Leben-Soziales/Unsere-Gemeinde/Wappen-und-Corporate-Design/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschluss: 5. Dezember 2023
+  abstimmung_buergerbeteiligung: 691 Bürger, 9 Entwürfe zur Auswahl
+  gewinn_entwurf: 1. Platz durch Abstimmung
+  bestaetigung_gemeindevertretung: einstimmig
+  beschreibung: Schriftzug "GeMEINde Wustermark" mit Umrandungen der 5 Ortsteile
+  handschrift: handschriftlich gestalteter Schriftzug "Wustermark"
+  referenz: erinnert an geschwungene Wortmarke des Havellandes, unterstreicht Verbundenheit mit Region
+  nutzung: kostenlos für lokale Vereine nach Verwaltungsgenehmigung
+  merchandise: Portfolio an Merchandise-Artikeln im Bürgeramt verfügbar
+  bedeutung_fuer_ort: moderne Identitätswerkzeug neben Wappen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Jutta Lau
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1955
+  geburtsort: Wustermark
+  sport: Rudern
+  erfolge: Olympiasiegerin, Weltmeisterin
+  bedeutung_fuer_ort: Sportlerin mit internationalen Erfolgen, Repräsentantin der Gemeinde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Melanie Göldner
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1996
+  aufwachsort: Wustermark
+  sport: Rudern
+  erfolge: Vizeeuropameisterin
+  bedeutung_fuer_ort: junge Sportlerin mit europäischen Erfolgen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Ernst Walter
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: Elstal
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1893
+  tod: 15. Mai 1933
+  todesort: KZ-Außenlager Meisnershof (KZ Oranienburg)
+  beschreibung: ermordeter Antifaschist
+  begruendung_ermoderung: politischer Widerstand gegen Nationalsozialismus
+  ehrung: Gedenkstein in Elstal (Ernst-Walter-Weg/Ecke Rudi-Nowack-Straße)
+  familienkontext: Vater war Bürgermeister in Elstal vor 1933
+  bedeutung_fuer_ort: Gedenkfigur der Widerstandsgeschichte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Volker Spangenberg
+FACETTE: BILDUNG | KULTUR
+ORTSTEIL_BEZUG: Elstal
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1955
+  profession: Theologe
+  position: Rektor der Theologischen Hochschule Elstal
+  bedeutung_fuer_ort: Leitung Bildungs- und Kulturinstitution
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Ernst Christoph Bindemann
+FACETTE: KULTUR | GESCHICHTE
+ORTSTEIL_BEZUG: Wustermark
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1766-1845
+  geburtsort: Wustermark
+  profession: Lyriker und Übersetzer
+  bedeutung_fuer_ort: kulturelle Persönlichkeit mit überörtlicher Bekanntheit
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: August von Hobe
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: Dyrotz
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1791-1867
+  position: Gutsherr auf Dyrotz 1817-1865
+  gueltig_ab: 1817
+  gueltig_bis: 1865
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Friedrich Dominik
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: Dyrotz
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1829-1891
+  geburtsort: Dyrotz
+  profession: Militär-Tierarzt
+  position: königlich preußischer Corps-Roßarzt
+  gründung: Militär-Lehrschmiede zu Berlin (Begründer)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Karl von Bredow-Buchow-Carpzow
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: Buchow-Karpzow
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1832-1904
+  position: Domherr von Brandenburg
+  besitz: Gutsbesitzer von Buchow-Karpzow
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Carl Gunther Schweitzer
+FACETTE: KULTUR | GESCHICHTE
+ORTSTEIL_BEZUG: Wustermark
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1889-1965
+  profession: Theologe
+  position: Superintendent in Wustermark
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: geschichte
+BEZEICHNUNG: Germanische Besiedlung Wustermarks
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://www.wustermark.de/Leben-Soziales/Unsere-Gemeinde/Historie/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zeitraum: frühgeschichtlich
+  stamm: Semnonen
+  siedlung: um Wublitz-See und Wublitz-Rinne
+  befunde: Keramikfunde und Lagerplätze belegen Besiedlung
+  graberfelder: bei Buchow-Karpzow und Priort entdeckt
+  ende: Mit Völkerwanderung verließen die meisten Germanen das Havelland
+  beschreibung: längste kontinuierliche Besiedlung, verlang durch Germanen-Exodus
+  gueltig_bis: 500
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: geschichte
+BEZEICHNUNG: Slawische Besiedlung Wustermarks
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://www.wustermark.de/Leben-Soziales/Unsere-Gemeinde/Historie/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zeitraum_ab: 6. Jahrhundert n. Chr.
+  voelkerschaft: Slawen / Wenden
+  stamm: Heveller
+  siedlung: Havelland
+  befunde: Reste von Burganlagen in Buchow-Karpzow, Wustermark, Dyrotz
+  bedeutung: prägt Ortsidentität bis heute
+  gueltig_ab: 500
+  gueltig_bis: 1200
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: geschichte
+BEZEICHNUNG: Eroberung durch Albrecht den Bären
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://www.wustermark.de/Leben-Soziales/Unsere-Gemeinde/Historie/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zeitraum: 12. Jahrhundert
+  eroberer: Albrecht der Bär
+  massnahmen: Askanier legten Burgen an zur Sicherung ihrer Herrschaft
+  spezifikum_wustermark: deutsche Eroberer benutzten alten slawischen Wall (gegenüber heutige Dorfkirche an engster Stelle Wublitz-Rinne)
+  siedler: Flämische und deutsche Einwanderer ließen sich nieder
+  neubau: errichteten dörfliche Siedlungen
+  beleg: Ersterwähnung in mittelalterlichen Urkunden
+  gueltig_ab: 1100
+  gueltig_bis: 1200
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: geschichte
+BEZEICHNUNG: Ersterwähnung Wustermark
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Wustermark
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 1212
+  beschreibung: urkundliche Ersterwähnung
+  kontext: unter Herrschaft Albrecht des Bären, Befestigung angelegt
+  gueltig_ab: 1212
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: geschichte
+BEZEICHNUNG: Verkehrsknotenpunkt-Entwicklung Wustermarks
+FACETTE: GESCHICHTE | INFRASTRUKTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  entwicklung: Wustermark entwickelte sich zu Verkehrsknotenpunkt an Handelswegen Berlin-Brandenburg
+  zeitraum: Mittelalter bis Neuzeit
+  gueltig_ab: 1200
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: geschichte
+BEZEICHNUNG: Poststation Wustermark
+FACETTE: GESCHICHTE | INFRASTRUKTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Poststation
+  zeitraum: 17. Jahrhundert
+  gueltig_ab: 1600
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: geschichte
+BEZEICHNUNG: Bahnhof Wustermark 1871
+FACETTE: GESCHICHTE | INFRASTRUKTUR
+ORTSTEIL_BEZUG: Wustermark
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 1871
+  beschreibung: einer der ersten Haltepunkte der Eisenbahnstrecke Berlin-Lehrte
+  gueltig_ab: 1871
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: geschichte
+BEZEICHNUNG: Verschiebebahnhof Wustermark 1909
+FACETTE: GESCHICHTE | INFRASTRUKTUR | WIRTSCHAFT
+ORTSTEIL_BEZUG: Elstal
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 1909
+  lage: östlich des Ortes im heutigen Ortsteil Elstal
+  bedeutung: lange Jahre einer der wichtigsten Güterverkehrsknoten im Berliner Raum
+  gueltig_ab: 1909
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: geschichte
+BEZEICHNUNG: Olympische Sommerspiele 1936
+FACETTE: GESCHICHTE | FREIZEIT | KULTUR
+ORTSTEIL_BEZUG: Elstal
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  ereignis: Veranstaltungsort für ausgewählte Wettbewerbe
+  veranstaltungen: moderner Fünfkampf (Reiten auf Truppenübungsplatz Döberitz), 100-km-Radrennen, Military-Reiterkämpfe
+  gelande: Döberitzer Heide und olympisches Dorf
+  bedeutung_fuer_ort: internationales Sportereignis, Wahrzeichen
+  gueltig_ab: 1936
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: geschichte
+GESCHICHTE: Gemeindereform 2003
+FACETTE: GESCHICHTE | POLITIK
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: heutige Gemeinde aus vorher eigenständigen Gemeinden gebildet
+  komponenten: Buchow-Karpzow, Elstal, Hoppenrade, Priort, Wustermark (Amt Wustermark)
+  zeitraum: Gemeindereform 2002-2003
+  gueltig_ab: 2002
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: geschichte
+BESCHREIBUNG: Eingemeindung Dyrotz
+FACETTE: GESCHICHTE | POLITIK
+ORTSTEIL_BEZUG: Dyrotz
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  ereignis: Eingemeindung zu Gemeinde Wustermark
+  datum: 1. Januar 1958
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: geschichte
+BEZEICHNUNG: Eingemeindung Wernitz
+FACETTE: GESCHICHTE | POLITIK
+ORTSTEIL_BEZUG: Wernitz
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  ereignis: Eingemeindung zu Gemeinde Wustermark
+  datum: 27. September 1998
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: politik
+BEZEICHNUNG: Gemeindevertretung Wustermark
+FACETTE: POLITIK
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  struktur: 22 Gemeindevertreter + hauptamtlicher Bürgermeister (seit 2024)
+  gueltig_ab: 2024
+  vorsitzender: Enrico Lindhorst (CDU) (seit 2024)
+  wahlbeteiligung_2024: 60,7 %
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: politik
+BEZEICHNUNG: Bürgermeister Holger Schreiber
+FACETTE: POLITIK
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  amtsanfang: 1. Mai 2010
+  wahl_2018: 52,0 % der gültigen Stimmen
+  wahl_2026: 61,9 % der gültigen Stimmen (22. Februar 2026)
+  amtszeit_dauer: 8 Jahre
+  parteiaffiliation: parteilos
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: religion
+BEZEICHNUNG: Evangelische Kirchengemeinde Wustermark
+FACETTE: KULTUR | RELIGION
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  konfession: evangelisch
+  form: Gemeinde
+  bedeutung_fuer_ort: religiöses Leben und Gemeinschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: religion
+BEZEICHNUNG: Evangelisch-Freikirchliche Gemeinde (Baptisten)
+FACETTE: KULTUR | RELIGION
+ORTSTEIL_BEZUG: Elstal
+QUELLE: https://de.wikipedia.org/wiki/Wustermark | Wikipedia
+EIGENSCHAFTEN:
+  konfession: evangelisch-freikirchlich / Baptisten
+  standort: Bildungszentrum Elstal
+  nationale_bedeutung: zentrale Geschäftsstelle Bund Evangelisch-Freikirchlicher Gemeinden in Deutschland
+  bedeutung_fuer_ort: religiöses Leben, Bundeszentra, kulturelle Identität
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Sporthalle Wustermark
+FACETTE: FREIZEIT | INFRASTRUKTUR
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: Sportanlage
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Marina
+FACETTE: FREIZEIT | INFRASTRUKTUR
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: Hafenanlage für Freizeit
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: charakteristikum_betrieb
+BEZEICHNUNG: Bonbon-Manufaktur
+FACETTE: FREIZEIT | WIRTSCHAFT | KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: handwerkliche Bonbon-Herstellung, Besuchererlebnis
+  bedeutung_fuer_ort: Tourismus- und Freizeitangebot
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: charakteristikum_betrieb
+BEZEICHNUNG: Marmeladenküche
+FACETTE: FREIZEIT | WIRTSCHAFT | KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: handwerkliche Marmeladen-Herstellung, Besuchererlebnis
+  bedeutung_fuer_ort: Tourismus- und Freizeitangebot
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: charakteristikum_betrieb
+BEZEICHNUNG: Kreativ-Werkstatt
+FACETTE: FREIZEIT | KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: kreatives Handwerk und Workshops
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: charakteristikum_betrieb
+BEZEICHNUNG: Erdbeer-Bus mit Kino
+FACETTE: FREIZEIT | KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: mobile Erlebnis- und Kinoeinrichtung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: K2 Achterbahn
+FACETTE: FREIZEIT | INFRASTRUKTUR
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: Fahrgeschäft / Achterbahn
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Fliegender Regenschirm
+FACETTE: FREIZEIT | INFRASTRUKTUR
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: Fahrgeschäft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Wetterumschwung
+FACETTE: FREIZEIT | INFRASTRUKTUR
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: Fahrgeschäft / Themenanlage
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Lokomotive
+FACETTE: FREIZEIT | INFRASTRUKTUR
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: Fahrgeschäft / Zugbahn
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Wolfsberg
+FACETTE: FREIZEIT | LAGE
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: Aussichtspunkt
+  bedeutung: Aussichtsturm oder Erhebung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: charakteristikum_denkmal
+BEZEICHNUNG: Jean Louis Frederic Digeon von Monteton
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: historische Persönlichkeit mit Bezug zur Region Havelland
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.6
+
+---
+
+ENTITÄT: charakteristikum_denkmal
+BEZEICHNUNG: Kreisgrabenanlage Dyrotz
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG: Dyrotz
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: prähistorische oder frühmittelalterliche Grabenanlage
+  bedeutung_archaeologisch: Zeuge alter Besiedlung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: charakteristikum_denkmal
+BEZEICHNUNG: Gedenkstein Carl Schuhmann
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: Denkmal für historische Persönlichkeit
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: charakteristikum_denkmal
+BEZEICHNUNG: Russisches Café
+FACETTE: GESCHICHTE | KULTUR | FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: Gebäude mit historischer Verbindung zur sowjetischen/russischen Präsenz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: charakteristikum_denkmal
+BEZEICHNUNG: Haus Bunzlau
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: historisches Haus mit möglicherweise schlesischer Referenz (Bunzlau/Bolesławiec)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: charakteristikum_denkmal
+BEZEICHNUNG: Haus Görlitz
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: historisches Haus mit möglicherweise sächsischer Referenz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: charakteristikum_denkmal
+BEZEICHNUNG: Haus Liegnitz
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: historisches Haus mit möglicherweise schlesischer Referenz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: charakteristikum_denkmal
+BEZEICHNUNG: Haus Marienburg
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: historisches Haus mit möglicherweise ostpreußischer Referenz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: infrastruktur_betrieb
+BEZEICHNUNG: Fa. Dowideit Erden GmbH
+FACETTE: WIRTSCHAFT | INFRASTRUKTUR
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: Erdenbetrieb
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: infrastruktur_betrieb
+BEZEICHNUNG: BTC Havelland
+FACETTE: WIRTSCHAFT | INFRASTRUKTUR
+ORTSTEIL_BEZUG:
+QUELLE: ZEUGEN | OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: Business- / Technologie-Center
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7

@@ -1,0 +1,51 @@
+{
+ "stufe": "stufe2-portraet",
+ "ort": "507-meinersen",
+ "prompt": "prompt-stufe2-v0.1.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5",
+  "claude-haiku-4-5-20251001"
+ ],
+ "eingabe_zeichen": 17325,
+ "token_ein": 217051,
+ "token_aus": 7989,
+ "usage": {
+  "input_tokens": 12,
+  "cache_creation_input_tokens": 40749,
+  "cache_read_input_tokens": 176290,
+  "output_tokens": 7989,
+  "output_tokens_details": {
+   "thinking_tokens": 3650
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 40749,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4083,
+    "cache_read_input_tokens": 42758,
+    "cache_creation_input_tokens": 4893,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 4893
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 0.9019009999999998,
+ "sekunden": 99,
+ "fehler": false,
+ "zeit": "2026-11-27T15:49:27"
+}

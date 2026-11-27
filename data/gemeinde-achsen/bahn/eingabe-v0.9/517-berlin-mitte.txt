@@ -1,0 +1,834 @@
+ZIELORT: Mitte (Ortsteil von Berlin)
+LAGE: Stadtteil von Berlin, 1 km südwestlich der Stadtmitte (Luftlinie)
+ARTIKEL: Berlin-Mitte
+
+GRUNDDATEN:
+  landkreis: Stadtkreis Berlin — GILT FÜR DIE GEMEINDE BERLIN-MITTE  [Wikidata P131]
+  bundesland: Berlin — GILT FÜR DIE GEMEINDE BERLIN-MITTE  [über die Gemeinde]
+  einwohner: 89.757  [Wikidata P1082, Stand 2015-06-30]
+  flaeche_km2: 10,69  [Wikidata P2046]
+  dichte_ew_km2: 8396  [berechnet aus Einwohner und Fläche]
+  hoehe_m: 48  [Wikidata P2044; Altbestand geo.sqlite (GeoNames 6545310)]
+  naechste_grossstadt: Berlin, 1 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  plz: 10115, 10117, 10119, 10178, 10179  [Wikidata P281]
+
+ZEUGEN (OpenStreetMap, Gemeindegrenze; belegt nur, dass es die Sache gibt):
+  Bahnhof: Jannowitzbrücke
+  Bahnhof: Berlin Alexanderplatz
+  Bahnhof: Brandenburger Tor
+  Bahnhof: Berlin Friedrichstraße (seit 1882)
+  Bahnhof: Rosenthaler Platz
+  Bahnhof: Nordbahnhof
+  Bahnhof: Oranienburger Straße
+  Bahnhof: Stadtmitte
+  Kultur: Friedrichstadt-Palast
+  Kultur: Quatsch Comedy Club
+  Kultur: Kabarett-Theater Distel
+  Kultur: Admiralspalast
+  Kultur: Sophiensæle
+  Kultur: Babylon (seit 1929)
+  Kultur: Komische Oper Berlin
+  Kultur: Hackesche Höfe Kino (seit 1996)
+  Burg/Denkmal: Gedenkstele Luisenstädtische Kirche
+  Burg/Denkmal: Reiterstandbild Friedrich II. von Preußen
+  Burg/Denkmal: Zentrale Gedenkstätte für die Opfer von Krieg und Gewaltherrschaft
+  Burg/Denkmal: Schiller-Denkmal (seit 1871)
+  Burg/Denkmal: Denkmal zur Erinnerung an die Bücherverbrennung
+  Burg/Denkmal: Block der Frauen (seit 1989)
+  Burg/Denkmal: Gerhard von Scharnhorst
+  Burg/Denkmal: Friedrich Wilhelm Bülow
+  Museum: Museum für Kommunikation
+  Museum: Deutschlandmuseum (seit 2023)
+  Museum: Mori-Ôgai-Gedenkstätte
+  Museum: Die Mauer | The Wall
+  Museum: Museum für Naturkunde (seit 1889)
+  Museum: Galgenhaus Stadtmuseum Berlin
+  Museum: Errant Sound
+  Museum: Hugenottenmuseum Berlin
+  Klinik: Endokrinologie Berlin
+  Klinik: Ärztehaus Mitte Medizinisches Versorgungszentrum
+  Klinik: Psychiatrische Institutsambulanz
+  Klinik: ZAR Berlin
+  Klinik: Meoclinic
+  Klinik: Charité Comprehensive Cancer Center
+  Klinik: Ärztehaus
+  Klinik: Medical Clinic for Endocrinology and Metabolic Medicine (incl. Department of Lipid Metabolism)
+  Bildung: Hochschule für Musik Hanns Eisler Berlin
+  Bildung: Volkshochschule Berlin Mitte
+  Bildung: Hertie School (seit 2003)
+  Bildung: Paritätische Akademie Berlin gGmbH
+  Bildung: Hochschule für Wirtschaft, Technik und Kultur
+  Bildung: Großbritannien-Zentrum
+  Bildung: BAU International Berlin
+  Bildung: Institut für Kulturwissenschaft
+  Freizeit: Historischer Hafen Berlin
+  Freizeit: Berlin Dungeon
+  Freizeit: Wachturm (seit 1966)
+  Freizeit: Ehemaliger Grenzübergang Heinrich-Heine-Straße
+  Freizeit: Auguste-Victoria Glocke
+  Freizeit: Rosa Luxemburg
+  Freizeit: Die Schuldenuhr Deutschlands
+  Freizeit: Sophie-Gips-Höfe
+  Sportstätte: Yoga Delta Berlin
+  Sportstätte: Ju Jutsu @ HU-Berlin (martial arts)
+  Sportstätte: Aikido-Zentrum, Horst Späthling (martial arts)
+  Sportstätte: Tai Chi Schule Dang Lang (taijiquan)
+  Sportstätte: Chimosa
+  Sportstätte: Woodcutter Axtwerfen (axe throwing)
+  Betrieb: Mykita GmbH
+  Betrieb: Abwasserpumpwerk Mitte
+  Aussicht: Dachterrasse Humboldt Forum
+  Aussicht: Berlin Hi-Flyer
+  Gewässer: Spree
+  Schutzgebiet: Norddeutsche Eiswerke A. G. & Eisfabrik (seit 1896)
+  Schutzgebiet: Ensemble Karl-Marx-Allee
+  Schutzgebiet: Luisenstädtischer Kanal und Engelbecken zwischen Waldemarstraße und Schillingbrücke (seit 1848)
+  Schutzgebiet: Luisenstädtischer Kanal (seit 1848)
+  Radweg: RR1: Wannsee-Route (28 km)
+  Radweg: Berliner Mauerweg (160 km)
+  Radweg: Berlin-Usedom Radweg
+  Radweg: Spreeradweg
+  Radweg: D-Netz Route 3
+  Radweg: RR5 Reinickendorf-Route
+  Wanderweg: Nord-Süd-Weg (44 km)
+  Wanderweg: Heiligenseer Weg (24 km)
+  Wanderweg: Spreeweg (63 km)
+
+PLAN:
+  Karte 1: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 4
+  Karte 2: FACETTE FREIZEIT (Ersatz: ALLTAG), Geschichte, D, wahre Option an Stelle 1
+  Karte 3: FACETTE LAGE (Ersatz: GESCHICHTE), Geschichte, A, wahre Option an Stelle 2
+  Karte 4: FACETTE ALLTAG (Ersatz: FREIZEIT), Geschichte, D, wahre Option an Stelle 3
+  Karte 5: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 4
+  Karte 6: FACETTE INFRA (Ersatz: LAGE), Geschichte, B, Lüge an Stelle 2
+  Karte 7: FACETTE LAGE, Klassiker, EIGENSCHAFT flaeche_km2: Fläche der Gemarkung (Ersatz: Höhe des Orts), C, wahre Spanne an Stelle 2
+  Zusatzkarten 8 bis 10 (nur wenn FAKTEN es hergeben): je ein weiteres Charakteristikum, Facette frei, Familie A, B oder D, auf einem bisher ungenutzten Fakt; Stelle der Lösung frei, aber anders als bei der Karte davor
+
+LETZTER_PIN: Moabit (Ortsteil von Berlin)
+  landkreis: Stadtkreis Berlin — GILT FÜR DIE GEMEINDE MOABIT  [Wikidata P131]
+  einwohner: 81.021  [Wikidata P1082, Stand 2020-12-31]
+  flaeche_km2: 7,72  [Wikidata P2046]
+  hoehe_m: 40  [Wikidata P2044; Altbestand geo.sqlite (GeoNames 2870310)]
+  naechste_grossstadt: Berlin, 5 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+
+FAHRT: Wiehre, Waldsee, Altstadt, Stühlinger, Neuburg, Herdern, Zähringen, Brühl, Oberau, Haslach, Sankt Georgen, Vauban, Weingarten, Betzenhausen, Mooswald, Landwasser, Lehen, Rieselfeld, Dietenbach, Opfingen, Tiengen, Munzingen, Waltershofen, Ebnet, Littenweiler, Kappel, Merzhausen, Au, Horben, Günterstal, Ebringen, Schallstadt, Bad Krozingen, Staufen, Heitersheim, Müllheim, Waldkirch, Hochdorf, Gundelfingen, Denzlingen, Glottertal, March, Umkirch, Gottenheim, Merdingen, Bötzingen, Eichstetten, Vörstetten, Reute, Teningen, Bahlingen, Riegel, Endingen, Ihringen, Vogtsburg, Oberrotweil, Achkarren, Burkheim, Bischoffingen, Bickensohl, Oberbergen, Schelingen, Sasbach, Leiselheim, Wyhl, Forchheim, Breisach, Gündlingen, Niederrimsingen, Oberrimsingen, Kirchzarten, Stegen, St. Peter, St. Märgen, Oberried, Buchenbach, Höllental, Hinterzarten, Breitnau, Titisee, Titisee-Neustadt, Feldberg, Schluchsee, Lenzkirch, Eisenbach, Friedenweiler, Löffingen, Bräunlingen, Hüfingen, Donaueschingen, Bad Dürrheim, Villingen-Schwenningen, Tuningen, Rottweil, Oberndorf am Neckar, Sulz am Neckar, Empfingen, Horb am Neckar, Eutingen im Gäu, Bondorf, Gäufelden, Herrenberg, Kayh, Altingen, Breitenholz, Entringen, Pfäffingen, Poltringen, Reusten, Ammerbuch, Tübingen, Unterjesingen, Hagelloch, Weststadt, Waldhäuser Ost, Bebenhausen, Lustnau, Pfrondorf, Südstadt, Derendingen, Weilheim, Kilchberg, Bühl, Hirschau, Dettenhausen, Kirchentellinsfurt, Kusterdingen, Gomaringen, Dußlingen, Wurmlingen, Rottenburg am Neckar, Starzach, Emmendingen, Kenzingen, Herbolzheim, Lahr, Friesenheim, Offenburg, Appenweier, Renchen, Achern, Bühl, Baden-Baden, Rastatt, Durmersheim, Karlsruhe, Stutensee, Graben-Neudorf, Waghäusel, Hockenheim, Schwetzingen, Mannheim, Ladenburg, Weinheim, Laudenbach, Heppenheim, Bensheim, Zwingenberg, Seeheim-Jugenheim, Darmstadt, Langen, Neu-Isenburg, Frankfurt am Main, Rüsselsheim, Weiterstadt, Groß-Gerau, Bischofsheim, Mainz, Wiesbaden, Walluf, Eltville am Rhein, Oestrich-Winkel, Geisenheim, Rüdesheim am Rhein, Lorch, Kaub, St. Goarshausen, Kestert, Kamp-Bornhofen, Osterspai, Braubach, Lahnstein, Vallendar, Andernach, Weißenthurm, Koblenz, Rhens, Spay, Boppard, St. Goar, Oberwesel, Bacharach, Niederheimbach, Trechtingshausen, Bingen, Ingelheim, Alzey, Bodenheim, Nackenheim, Nierstein, Oppenheim, Guntersblum, Osthofen, Worms, Frankenthal, Ludwigshafen, Speyer, Landau, Bruchsal, Vaihingen an der Enz, Ludwigsburg, Karlsbad, Remchingen, Pforzheim, Niefern-Öschelbronn, Wurmberg, Heimsheim, Rutesheim, Leonberg, Sindelfingen, Leinfelden-Echterdingen, Stuttgart, Esslingen am Neckar, Ostfildern, Denkendorf, Wendlingen am Neckar, Plochingen, Kirchheim unter Teck, Aichelberg, Ebersbach an der Fils, Uhingen, Göppingen, Eislingen/Fils, Süßen, Gingen an der Fils, Kuchen, Gruibingen, Mühlhausen im Täle, Geislingen an der Steige, Merklingen, Amstetten, Dornstadt, Ulm, Neu-Ulm, Elchingen, Leipheim, Günzburg, Offingen, Burgau, Jettingen-Scheppach, Zusmarshausen, Dinkelscherben, Adelsried, Gessertshausen, Neusäß, Gersthofen, Augsburg, Friedberg, Kissing, Mering, Dasing, Adelzhausen, Odelzhausen, Althegnenberg, Mammendorf, Maisach, Sulzemoos, Olching, Gröbenzell, Dachau, Karlsfeld, München, Geisingen, Immendingen, Engen, Singen, Radolfzell am Bodensee, Stockach, Bodman-Ludwigshafen, Überlingen, Uhldingen-Mühlhofen, Meersburg, Friedrichshafen, Eriskirch, Langenargen, Kressbronn am Bodensee, Nonnenhorn, Wasserburg (Bodensee), Lindau, Sigmarszell, Hergatz, Wangen im Allgäu, Leutkirch im Allgäu, Aitrach, Memmingen, Mindelheim, Türkheim, Bad Wörishofen, Buchloe, Igling, Landsberg am Lech, Greifenberg, Inning am Ammersee, Wörthsee, Gilching, Germering, Eching, Neufahrn bei Freising, Hallbergmoos, Freising, Moosburg an der Isar, Allershausen, Kranzberg, Würzburg, Veitshöchheim, Thüngersheim, Zellingen, Himmelstadt, Karlstadt, Gemünden am Main, Lohr am Main, Partenstein, Heigenbrücken, Laufach, Hösbach, Goldbach, Aschaffenburg, Kahl am Main, Großkrotzenburg, Hanau, Maintal, Offenbach am Main, Kist, Helmstadt, Marktheidenfeld, Wertheim, Weibersbrunn, Stockstadt am Main, Seligenstadt, Obertshausen, Kelsterbach, Raunheim, Niedernhausen, Idstein, Hünfelden, Limburg an der Lahn, Elz, Diez, Montabaur, Heiligenroth, Ransbach-Baumbach, Höhr-Grenzhausen, Bad Breisig, Sinzig, Remagen, Bonn, Bornheim, Brühl, Hürth, Köln, Leverkusen, Langenfeld, Düsseldorf, Ratingen, Duisburg, Mülheim an der Ruhr, Essen, Gelsenkirchen, Bochum, Dortmund, Kamen, Hamm, Ahlen, Oelde, Rheda-Wiedenbrück, Gütersloh, Bielefeld, Herford, Löhne, Bad Oeynhausen, Porta Westfalica, Minden, Bückeburg, Stadthagen, Haste, Wunstorf, Seelze, Hannover, Lehrte, Uetze, Meinersen, Leiferde, Gifhorn, Calberlah, Wolfsburg, Oebisfelde-Weferlingen, Gardelegen, Stendal, Rathenow, Nennhausen, Wustermark, Dallgow-Döberitz, Falkensee, Berlin, Spandau, Moabit, Mitte, Friedrichshain, Runkel, Weilburg, Löhnberg, Leun, Solms, Wetzlar, Lahnau, Gießen, Reiskirchen, Grünberg, Homberg (Ohm), Alsfeld, Kirchheim, Niederaula, Bad Hersfeld, Friedewald, Wildeck, Gerstungen, Herleshausen, Eisenach, Waltershausen, Gotha, Nesse-Apfelstädt, Weimar, Jena, Stadtroda, Hermsdorf, Eisenberg, Weißenfels, Bad Dürrenberg, Schkeuditz, Landsberg, Dessau-Roßlau, Coswig (Anhalt), Niemegk, Beelitz, Michendorf, Potsdam, Rheinbrohl, Leubsdorf, Unkel, Erpel, Bad Honnef, Königswinter, Troisdorf, Neustadt (Wied), Windhagen, Vettelschoß, Asbach, Hennef, Sankt Augustin, Siegburg, Lohmar, Rösrath, Leichlingen, Solingen, Hilden, Haan, Erkrath, Mettmann, Wülfrath, Wuppertal, Velbert, Heiligenhaus, Hattingen, Heisingen, Neuwied, Altwied, Rengsdorf, Niederbieber, Segendorf, Datzeroth, Niederbreitbach, Oberbieber, Melsbach, Hardert, Ehlscheid, Kurtscheid, Roßbach, Hausen (Wied), Bonefeld, Straßenhaus, Oberhonnefeld-Gierend, Willroth, Horhausen, Hümmerich, Krunkel, Breitscheid, Kloster Marienhaus, Wolfenacker, Kupferdreh, Überruhr, Bergerhausen, Rellinghausen, Stadtwald, Fischlaken, Werden, Burgaltendorf, Steele, Byfang, Rüttenscheid, Bredeney, Huttrop, Kettwig, Schuir, Heidhausen, Haarzopf, Margarethenhöhe, Südostviertel, Freisenbruch
+
+FAKTEN (Zielort Mitte):
+ID: 517-berlin-mitte/001
+ENTITÄT: ort
+BEZEICHNUNG: Mitte
+FACETTE: GESCHICHTE | POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  gueltig_ab_als_bezirk: 1920
+  gueltig_bis_als_eigenstaendiger_bezirk: 2001
+  beschreibung: Ortsteil des gleichnamigen Bezirks in Berlin, umfasst Teil der historischen Stadtteile
+  beziehung_zu_geschichte: Enthält historische Mitte mit ehemaligen Stadtkernen von Alt-Berlin und Alt-Kölln
+  contains_landmarks: Brandenburger Tor, Straße Unter den Linden, Humboldt-Universität zu Berlin, Museumsinsel, Berliner Fernsehturm
+  contains_federal_institutions: true
+  contains_embassies: true
+  fusion_partner_1: Tiergarten
+  fusion_partner_2: Wedding
+  contains_seat_of_senate: Rotes Rathaus
+  contains_abgeordnetenhaus: Preußischer Landtag
+  ortsname_artikel: keiner (immer „in Mitte", nicht „in der Mitte")
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 517-berlin-mitte/002
+ENTITÄT: charakteristikum_landmark
+BEZEICHNUNG: Berliner Fernsehturm
+FACETTE: FREIZEIT | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Von Weitem sichtbare Landmarke, stellt Zentrum von Berlin-Mitte dar
+  lage: Nähe Alexanderplatz
+  superlativ: Zentrum von Berlin-Mitte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 517-berlin-mitte/003
+ENTITÄT: charakteristikum_gebaeude_kulturell
+BEZEICHNUNG: Rotes Rathaus
+FACETTE: POLITIK | INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Sitz des Senats von Berlin
+  lage: Nahe dem Molkenmarkt, an Fuß des Fernsehturms
+  funktionen: Verwaltungssitz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 517-berlin-mitte/004
+ENTITÄT: charakteristikum_gebaeude
+BEZEICHNUNG: Neue Synagoge
+FACETTE: GESCHICHTE | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1866
+  lage: Spandauer/Oranienburger Vorstadt
+  beschreibung: Mit Goldener Kuppel markante Landschaftsmarke der Gegend
+  bedeutung_fuer_ort: Markante Landschaftsmarke
+  beschaedigung_kristallnacht: true
+  beschaedigung_zweiter_weltkrieg: true
+  beschaedigung_nachkriegszeit: Vernachlässigung durch DDR-Regierung, kaum Gemeindeglieder überlebten Holocaust
+  restaurierung: Wiederhergestellt und eröffnet 1995
+  begruendung_wiederherstellung: Nach politischer Wende
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1995
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/005
+ENTITÄT: charakteristikum_kulturelle_einrichtung
+BEZEICHNUNG: Museumsinsel
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Historische Keimzelle der Berliner Museumslandschaft
+  contains_museen: Alte Nationalgalerie, Pergamonmuseum, Altes Museum, Bode-Museum, Neues Museum
+  lage: Auf Spreeinsel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 517-berlin-mitte/006
+ENTITÄT: charakteristikum_gebaeude
+BEZEICHNUNG: Brandenburger Tor
+FACETTE: GESCHICHTE | FREIZEIT | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Zolltor nach Westen, Grenze zum Großen Tiergarten, Zentrum von Alt-Berlin
+  lage: Westliche Grenze des Ortsteils, Pariser Platz
+  beschreibung: Zolltor der alten Zollmauer in Richtung der Stadt Brandenburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 517-berlin-mitte/007
+ENTITÄT: persoenlichkeit_historisch
+BEZEICHNUNG: Friedrich Wilhelm I.
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  jahr_massnahme: 1737
+  massnahme: Befohl allen jüdischen Bürgern Berlins ohne eigenen Grund und Boden, sich in Spandauer Vorstadt anzusiedeln
+  folge: Besiedlung der Spandauer Vorstadt durch Juden
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 1737
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/008
+ENTITÄT: charakteristikum_gebaeude_historisch
+BEZEICHNUNG: Schloss Monbijou
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_urspruenglich: Traditionelle Residenz der preußischen Königinnen
+  lage: Spandauer Vorstadt
+  nutzung_post_monarchie: Hohenzollernmuseum
+  beschaedigung_zweiter_weltkrieg: Schwere Schäden
+  verbleib: Nicht wiederaufgebaut
+  abriss: 1959
+  grund_abriss: Ideologische Gründe, Anordnung des Ost-Berliner Magistrats
+GUELTIG_BIS: 1959
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/009
+ENTITÄT: charakteristikum_gebaeude
+BEZEICHNUNG: Humboldt Forum
+FACETTE: FREIZEIT | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  bauzeitraum: 2012-2020
+  lage: Stelle des ehemaligen Berliner Schlosses
+  beschreibung: Mit historisierender Fassade des zerstörten Schlosses errichtet
+  funktion: Beherbergt Sammlungen außereuropäischer Kunst der Stiftung Preußischer Kulturbesitz
+  bedeutung: Wiederaufbau nach Palast der Republik
+GUELTIG_AB: 2020
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/010
+ENTITÄT: charakteristikum_gebaeude_historisch
+BEZEICHNUNG: Berliner Schloss
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Mitte, auf Spreeinsel
+  ende: 1950 gesprengt und abgetragen
+  nachfolge: 1976 Palast der Republik an derselben Stelle errichtet
+GUELTIG_BIS: 1950
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/011
+ENTITÄT: charakteristikum_gebaeude_historisch
+BEZEICHNUNG: Palast der Republik
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1976
+  standort: Stelle des ehemaligen Berliner Schlosses
+  abriss: 2009
+  dauer_abriss: 2009 beendet
+GUELTIG_AB: 1976
+GUELTIG_BIS: 2009
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/012
+ENTITÄT: charakteristikum_kulturelle_einrichtung
+BEZEICHNUNG: Friedrichswerdersche Kirche
+FACETTE: FREIZEIT | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  nutzung_bis_2012: Schinkelmuseum
+  ende_schinkelmuseum: 2012
+  grund_ende: Fundamentschäden durch Errichtung weiterer Bauprojekte in direkter Nähe
+  verbleib_figuren: Figuren Schinkels ausgelagert
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 2012
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/013
+ENTITÄT: charakteristikum_gebaeude_historisch
+BEZEICHNUNG: Berliner Bauakademie
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Gebäude von Karl-Friedrich Schinkel entworfen
+  zerstoerung: Zweiter Weltkrieg
+  stand_wiederaufbau: Seit langem geplant, für Jahr 2020/21 angestrebt
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 517-berlin-mitte/014
+ENTITÄT: charakteristikum_kulturelle_einrichtung
+BEZEICHNUNG: Marienkirche
+FACETTE: FREIZEIT | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung: Einziges erhaltenes Gebäude der früheren dichten Bebauung von Alt-Berlin am Ostufer der Spree nach Krieg und DDR-Stadtplanung der 1950er und 1960er Jahre
+  lage: Am Ostufer der Spree, nahe Fernsehturm und Alexanderplatz
+  superlativ: Einziges erhaltenes altes Gebäude aus Alt-Berlin-Periode
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/015
+ENTITÄT: charakteristikum_kulturelle_einrichtung
+BEZEICHNUNG: Nikolaikirche
+FACETTE: FREIZEIT | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: Älteste Kirche Berlins
+  lage: Nahe dem Molkenmarkt
+  beschaedigung_zweiter_weltkrieg: Stark zerstört
+  kontext_nikolaiviertel: 1987 neues Wohngebiet aus Plattenbauten und rekonstruierten Wohnhäusern anlässlich 750-Jahr-Feier Berlins
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/016
+ENTITÄT: charakteristikum_stadtteil
+BEZEICHNUNG: Nikolaiviertel
+FACETTE: GESCHICHTE | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  gründung: 1987
+  anlass: 750-Jahr-Feier Berlins
+  zusammensetzung: Neue Wohngebäude aus Plattenbauten und rekonstruierte Wohnhäuser
+  lage: Um die Nikolaikirche
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1987
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/017
+ENTITÄT: charakteristikum_gebaeude_geplant
+BEZEICHNUNG: House of One
+FACETTE: FREIZEIT | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  baujahr_geplant: ab 2028
+  beschreibung: Gotteshaus, das drei große Weltreligionen gleichberechtigt vereint
+  religionen: Judentum, Christentum, Islam
+  funktionen: Synagoge, Kirche, Moschee in einem Gebäude
+  standort: Stelle der 1964 abgerissenen Petrikirche
+GUELTIG_AB: 2028
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/018
+ENTITÄT: charakteristikum_kulturelle_einrichtung
+BEZEICHNUNG: Märkisches Museum
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Neu-Kölln
+  funktion: Erzählt die Geschichte der Stadt Berlin
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/019
+ENTITÄT: charakteristikum_kulisse
+BEZEICHNUNG: Bärenzwinger
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Köllnischer Park, benachbart zu Märkisches Museum
+  funktion: Haltung von Bären als Berliner Wappentiere
+  gueltig_ab: 1939
+  gueltig_bis: 2015
+  ende_grund: Tod der letzten Bärin Schnute im Oktober 2015
+  status_aktuell: Unbesetzt
+GUELTIG_AB: 1939
+GUELTIG_BIS: 2015
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/020
+ENTITÄT: charakteristikum_kulturelle_einrichtung
+BEZEICHNUNG: Sankt-Michael-Kirche
+FACETTE: GESCHICHTE | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Luisenstadt, am Engelbecken
+  beschreibung: Mittelpunkt des symmetrischen Areals am Engelbecken
+  beschaedigung_zweiter_weltkrieg: Schwerer Schaden in letzten Kriegstagen
+  verbleib: Als Ruine erhalten
+  nutzung_aktuell: Unzerstörter Chor wird von Gemeinde als Kirche genutzt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/021
+ENTITÄT: charakteristikum_gebaeude
+BEZEICHNUNG: Denkmal für die ermordeten Juden Europas
+FACETTE: GESCHICHTE | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  gueltig_ab: 2005
+  lage: Unmittelbare Nähe des Brandenburger Tores, unweit ehemaliger Hitlers Neuer Reichskanzlei
+  funktion: Erinnert an millionenfachen Völkermord an europäischen Juden durch Nazideutschland
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2005
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/022
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Gendarmenmarkt
+FACETTE: GESCHICHTE | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Einst angelegt nach italienischem Vorbild
+  restaurierung: 1980er Jahre, nachdem Ruinen jahrzehntelang brachgelegen hatten
+  umbenannt_1950: Platz der Akademie (unter SED-Diktatur)
+  name_ab_1991: Gendarmenmarkt (Rückgabe nach deutscher Wiedervereinigung)
+  contains: Deutscher Dom, Französischer Dom
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/023
+ENTITÄT: charakteristikum_kulturelle_einrichtung
+BEZEICHNUNG: Deutscher Dom
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Gendarmenmarkt
+  nutzung_aktuell: Museum der Geschichte der Demokratie in Deutschland
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/024
+ENTITÄT: charakteristikum_kulturelle_einrichtung
+BEZEICHNUNG: Französischer Dom
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Gendarmenmarkt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/025
+ENTITÄT: infrastruktur_kulturelle_einrichtung
+BEZEICHNUNG: Charité
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Friedrich-Wilhelm-Stadt
+  beschreibung: Alteingesessene Institution
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/026
+ENTITÄT: charakteristikum_kulturelle_einrichtung
+BEZEICHNUNG: Deutsches Theater
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Friedrich-Wilhelm-Stadt
+  beschreibung: Alteingesessene Institution, mit Kammerspielen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/027
+ENTITÄT: charakteristikum_kulturelle_einrichtung
+BEZEICHNUNG: Friedrichstadt-Palast
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Friedrich-Wilhelm-Stadt oder Friedrichstadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/028
+ENTITÄT: charakteristikum_stadtteil
+BEZEICHNUNG: Hackeschen Höfe
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Nördliche Vorstadt, Hackescher Markt
+  beschreibung: Gehobener Einzelhandel und Kulturveranstaltungen
+  contains: Varietétheater Chamäleon
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/029
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Oranienburger Straße
+FACETTE: ALLTAG | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Überregional beliebte Ausgehmeile
+  contains: Zahlreiche Bars und Restaurants
+  verlaeuft_bis: Oranienburger Tor
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/030
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Unter den Linden
+FACETTE: FREIZEIT | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Prachtstraße von der Schlossbücke zum Pariser Platz
+  contains_gebaeude: Kronprinzenpalais, Staatsoper, Neue Wache, Humboldt-Universität, Zeughaus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/031
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Berliner Stadtbahn
+FACETTE: INFRA | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  fertigstellung: 1882
+  richtung: Ost-West
+  durchfuehrung: Auf gemauerten Viaduktbögen und Brücken
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1882
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/032
+ENTITÄT: infrastruktur_bahnhof
+BEZEICHNUNG: Friedrichstraße
+FACETTE: INFRA | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  typ: Regionalbahnhof
+  bedeutung_bis_1990: Grenzbahnhof zwischen Ost- und West-Berlin
+  beschreibung_bis_1990: Züge aus Ost- und Westnetz endeten auf getrennten Bahnsteigen, alle Fernzüge in Bundesrepublik hielten hier und wurden kontrolliert
+  tiefbahnsteig_beschreibung: Nord-Süd-S-Bahn, für Umstieg West-Berliner Fahrgäste zur U6 und westbound S-Bahn, für Ost-Berliner und DDR-Bürger ohne Visum nicht erreichbar
+  verkehr_nach_wende: Seit politischer Wende fährt S-Bahn wieder durchgehend
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/033
+ENTITÄT: infrastruktur_bahnhof
+BEZEICHNUNG: Alexanderplatz
+FACETTE: INFRA | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  typ: Regionalbahnhof
+  beschreibung: Großer Platz mit Fernsehturm
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/034
+ENTITÄT: infrastruktur_kulturelle_einrichtung
+BEZEICHNUNG: St.-Hedwig-Krankenhaus
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1846
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1846
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/035
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Scheunenviertel
+FACETTE: ALLTAG | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Noteworthy area in Mitte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 517-berlin-mitte/036
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Spandauer Vorstadt
+FACETTE: GESCHICHTE | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Norden des Ortsteils, geprägt von dichter Vorkriegsbebauung
+  gentrifizierung: Starker Gentrifizierungsprozess nach politischer Wende
+  sanierung: Meiste Altbauten inzwischen saniert
+  charakteristika_heute: Geprägt von Gastronomie und Einzelhandel
+  juedische_geschichte: Vor der Shoah viele Juden, seit 1737 (Friedrich Wilhelm I.) Ansiedlung aller jüdischen Bürger Berlins ohne Grund und Boden
+  juedische_zuwanderung_19_jh: Jüdische Zuwanderer aus Osteuropa, große jüdische Gemeinde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/037
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Oranienburger Vorstadt
+FACETTE: GESCHICHTE | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Norden des Ortsteils
+  gentrifizierung: Starker Gentrifizierungsprozess nach politischer Wende
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/038
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Rosenthaler Vorstadt
+FACETTE: GESCHICHTE | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Norden des Ortsteils
+  gentrifizierung: Starker Gentrifizierungsprozess nach politischer Wende
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/039
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Luisenstadt
+FACETTE: GESCHICHTE | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Suedlicher Ortsteil von Mitte
+  beschaedigung_zweiter_weltkrieg: Starke Zerstörungen im Zweiten Weltkrieg
+  nachkriegsgeschichte: Südlicher Teil kam nach Bildung von Groß-Berlin 1920 zum Bezirk Kreuzberg, lag nach deutscher Teilung im ehemaligen West-Berlin
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/040
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Neu-Kölln
+FACETTE: GESCHICHTE | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Suedliche Ortslage von Mitte (auch Neukölln am Wasser genannt)
+  beschaedigung_zweiter_weltkrieg: Starke Zerstörungen im Zweiten Weltkrieg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/041
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Alt-Berlin
+FACETTE: GESCHICHTE | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Östliche historische Stadtteil, historischer Kerngebiet
+  lage: Spree's Ostufer
+  bestand_post_krieg: Nach Krieg und DDR-Stadtplanung 1950er und 1960er Jahre nur Marienkirche erhalten
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/042
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Alt-Kölln
+FACETTE: GESCHICHTE | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Östliche historische Stadtteil, historischer Kerngebiet
+  beschaedigung_zweiter_weltkrieg: Vergleichsweise kaum Schaden
+  nachkriegszeit: Historische Bebauung von DDR-Regierung abgebrochen
+  neubebauung_bruederstrasse: Apartmenthäuser in Plattenbauweise
+  neubebauung_fischerinsel: Südlich Gertraudenstraße, Hochhäuser markieren diesen Teil bis heute
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/043
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Fischerinsel
+FACETTE: LAGE | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Süd vom Gertraudenstraße in Alt-Kölln area
+  beschreibung: Wohngebiet, Hochhäuser markieren diesen Teil der alten Mitte bis heute
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/044
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Königsstadt
+FACETTE: GESCHICHTE | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Nördlich und östlich des Alexanderplatzes
+  nachkriegszeit: Wohnsiedlungen in Plattenbauweise nach WWII, Teil erstreckt sich bis Friedrichshain
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/045
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Stralauer Vorstadt
+FACETTE: GESCHICHTE | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Nördlich und östlich des Alexanderplatzes
+  nachkriegszeit: Prefab housing settlements nach WWII, Teil erstreckt sich bis Friedrichshain
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/046
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Dorotheenstadt
+FACETTE: GESCHICHTE | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Westen des Ortsteils
+  umgebung: Boulevard Unter den Linden
+  wiederherstellung_ddr_zeit: Meiste kulturhistorisch relevante Gebäude schon äußerlich wiederhergestellt
+  ausnahme: Pariser Platz blieb nach Nachkriegsaufräumarbeiten bis nach politischer Wende unbebaut
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/047
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Friedrichstadt
+FACETTE: GESCHICHTE | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Westen des Ortsteils
+  contains: Gendarmenmarkt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/048
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Friedrich-Wilhelm-Stadt
+FACETTE: LAGE | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Westen des Ortsteils
+  erhaltung_kriegsereignisse: Zahlreiche Straßenzüge vom Zweiten Weltkrieg verschont
+  alteingesessene_institutionen: Charité, Deutsches Theater, Theater am Schiffbauerdamm, Friedrichstadt-Palast
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 517-berlin-mitte/049
+ENTITÄT: charakteristikum_gebaeude
+BEZEICHNUNG: Zeughaus
+FACETTE: FREIZEIT | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Westufer der Spree
+  bedeutung: Ausgangspunkt der Prachtstraße Unter den Linden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/050
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Pariser Platz
+FACETTE: LAGE | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Beim Brandenburger Tor
+  beschreibung: Nach Nachkriegsaufräumarbeiten bis nach politischer Wende unbebaut, da kein Bauwerk den Krieg überstanden hatte
+  entwicklung_post_wende: Neubauten nach politischer Wende
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/051
+ENTITÄT: charakteristikum_kulisse
+BEZEICHNUNG: Humboldt-Universität zu Berlin
+FACETTE: INFRA | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Unter den Linden
+  bedeutung: Wichtiges Gebäude der Prachtstraße
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/052
+ENTITÄT: charakteristikum_gebaeude
+BEZEICHNUNG: Berkelgrenzübergang Heinrich-Heine-Straße
+FACETTE: GESCHICHTE | INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Südliches Ende der Heinrich-Heine-Straße
+  gueltig_ab: 1961
+  gueltig_bis: 1990
+  beschreibung: Grenzübergang zum im ehemaligen West-Berlin gelegenen Bezirk Kreuzberg während deutsche Teilung
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1961
+GUELTIG_BIS: 1990
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/053
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Engelbecken
+FACETTE: LAGE | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Luisenstadt
+  architektur: Symmetrisches Areal mit Sankt-Michael-Kirche als Mittelpunkt
+  ensemble_symmetry_restored: Nach deutscher Wiedervereinigung mit Wassertorplatz auf West-Berliner Seite symmetrisch wiederhergestellt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/054
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Molkenmarkt
+FACETTE: GESCHICHTE | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Markt der Doppelstadt Berlin-Kölln, wo Waren auf der Spree angeboten werden mussten (Marktrecht/Stapelrecht)
+  nutzung: Berlin Molkenmarkt
+  standort: Nahe Rotes Rathaus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/055
+ENTITÄT: charakteristikum_fruehes_ereignis
+BEZEICHNUNG: Doppelstadt Berlin-Kölln
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  gründung: Am Spreeübergang, dem heutigen Mühlendamm
+  beschreibung: Berlin entstand als Doppelstadt Berlin-Kölln
+  marktrecht: Stapelrecht bzw. Marktrecht, alle auf der Spree transportierten Waren mussten auf Molkenmarkt bzw. Köllnischen Fischmarkt angeboten werden
+  blüte: Städte blühten auf und waren Mitglied der Hanse
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/056
+ENTITÄT: charakteristikum_gebaeude
+BEZEICHNUNG: Berliner Dom
+FACETTE: FREIZEIT | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Museumsinsel, Norden der Spreeinsel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 517-berlin-mitte/057
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Lustgarten
+FACETTE: FREIZEIT | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Mitte | Wikipedia
+EIGENSCHAFTEN:
+  lage: Museumsinsel, Norden der Spreeinsel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+

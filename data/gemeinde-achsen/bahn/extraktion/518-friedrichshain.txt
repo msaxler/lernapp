@@ -1,0 +1,637 @@
+ENTITÄT: ort
+DESIGNIERUNG: Friedrichshain
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  ist_ortsteil: true
+  bezirk: Friedrichshain-Kreuzberg
+  seit_fusion_mit_kreuzberg: 2001
+  frueherer_bezirk: Friedrichshain
+  frueherer_name: Horst-Wessel-Stadt (1933-1945)
+  ist_arbeiter_stadtteil: true
+  ist_hochburg_linker_parteien: true
+  bevoelkerung_2024: 141206
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Volkspark Friedrichshain
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  baujahre: 1846-1848
+  superlativ: erster Volkspark Berlins
+  bedeutung_fuer_ort: namensgebend für den Ortsteil
+  erweiterung: Neuen Hain (1874)
+  lage: Norden des Ortsteils
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Karl-Marx-Allee
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  baujahre: 1950er Jahre
+  frueherer_name: Stalinallee
+  stalinallee_zeitraum: 1949-1961
+  architekturstil: Zuckerbäckerstil nach sowjetischem Vorbild
+  entstehung_grund: Programmatischer Wiederaufbau der SED nach WWII
+  denkmalschutz: seit 2000ern aufwendig saniert
+  historisches_ereignis: Aufstand des 17. Juni 1953 ausgelöst durch Bauarbeiter
+  umbennung_grund: Entstalinisierung (14. November 1961)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Oberbaumbrücke
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1895
+  bedeutung_fuer_ort: Übergang zu West-Berlin, Übergabe zwischen Bezirken
+  verbindung: über die Spree zu südlich gelegenen Berliner Ortsteilen
+  architektur: Hochbahnviadukt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Uber Arena
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  baujahre: seit Ende 2000er Jahre
+  superlativ: zweitgrößte Multifunktionsarena Deutschlands
+  standort: ehemaliger Ostgüterbahnhof an der Mühlenstraße
+  projekt: Teil des Mediaspree-Projektes
+  umfeld: Uber-Platz als neues Stadtviertel-Zentrum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Krankenhaus im Friedrichshain
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1874
+  bauzeit_jahre: 6
+  standort: unmittelbar an der Landsberger Allee im Volkspark
+  superlativ: erstes städtisches Krankenhaus Berlins
+  besonderheit: erstes Nierentransplantationszentrum der DDR
+  traeger_heute: Vivantes GmbH
+  status_heute: Unfall-Schwerpunkt-Krankenhaus
+  gründungsrat: Rudolf Virchow gab Anratung
+GUELTIG_AB: 1874
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: East-Side-Gallery
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Hinterlandmauer an der Mühlenstraße
+  bedeutung_fuer_ort: touristischer Anziehungspunkt
+  zeitliche_relevanz: seit 1989 (nach Wiedervereinigung)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Ostkreuz
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  taeglich_zughalte: 1500
+  superlativ: Berlins meist frequentierter Bahnhof
+  besonderheit: Kreuzung von Stadtbahn und Ringbahn
+  umbau_ab: 2007
+  vollstaendiger_betrieb_ab: Dezember 2018
+  ringbahnhalle_fertig: April 2012
+  anschluss_regionalbahnnetz: seit 2015
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Simon-Dach-Straße
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Szeneviertel mit lebendigen Nacht- und Kulturleben
+  ruf: über Stadtgrenzen hinaus bekannt
+  entwicklung_ab: Ende 1990er Jahre als Kneipenviertel
+  besonderheit: viele Kneipen mit Sitzplätzen auf breiten Gehsteigen
+  probleme: Lärmbelästigung, sogenannter Ballermann-Tourismus
+  zentrum_des: Kneipenbereichs im Osten des Ortsteils
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Kino Kosmos
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 1962
+  superlativ: damals größtes und modernstes Kino der DDR
+  standort_bei_eroeffnung: nahe Frankfurter Tor
+  erweiterung_zu_multiplex: 1996
+  umwandlung_zu_veranstaltungsort: Ende 2005
+GUELTIG_AB: 1962
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Narva/Osram-Turm
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1909
+  superlativ: Berlins ältestes Hochhaus
+  standort: im Industriegebiet des Rudolfkiez
+  sanierung: Fünfgeschossiger Glasaufsatz hinzugefügt
+  verbesserung: Lichtinstallationen versehen
+  wirkung: erhebt sich wie ein Pilz über umgebende Gebäude
+GUELTIG_AB: 1909
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: historischer_ortsteil
+BEZEICHNUNG: Stralau
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: mittelalterliches Fischerdorf
+  lage: auf Halbinsel Stralau
+  superlativ: aeltester Teil des heutigen Ortsteils Friedrichshain
+  namensgeber: gab Stralauer Vorstadt ihren Namen
+  entwicklung_heute: hochpreisige Wohnlage in Wassernähe
+  charakter_heute: vorstädtisches, teils mondänes Milieu
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Spreetunnel
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  baujahre: 1895-1899
+  standort: zwischen Stralau und Treptow
+  beschreibung: Tunnelbahn
+  bedeutung: Beweis, dass U-Bahnen unter Flüssen wie der Spree gebaut werden können
+  betrieb: Straßenbahnbetrieb durch Tunnel
+  betrieb_bis: 1932
+  zerstoerung: 1948 wegen Kriegsschäden verfüllt
+  heute_erinnern_an: Tunnelstraße und kleine Grünfläche
+GUELTIG_BIS: 1948
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Ostbahnhof
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: einer der großen Berliner Fernbahnhöfe
+  frueherer_name_1: Frankfurter Bahnhof
+  frueherer_name_2: Niederschlesisch-Märkischer Bahnhof
+  frueherer_name_3: Schlesischer Bahnhof
+  frueherer_name_4: Hauptbahnhof
+  statusverlust_ab: 2006 (Inbetriebnahme neuer Berliner Hauptbahnhof)
+  grund_statusverlust: Fernzüge passieren nun Kreuzungsbahnhof Hauptbahnhof
+GUELTIG_AB: 1842
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: industrie
+BEZEICHNUNG: Glühlampenwerk (OSRAM/NARVA)
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  gründer: Deutsche Gasglühlicht AG
+  baujahre: im Rudolfkiez
+  umwandlung_1_jahr: 1919/20
+  umwandlung_1_zu: Osram Werk D (Drahtwerk)
+  beschaedigung_wwii: stark zerstört
+  nachkrieg_name: Berliner Glühlampenwerk
+  integration_jahr: 1969
+  integration_zu: Kombinat Glühlampenwerke NARVA
+  beschaeftigte_max: bis zu 5000 zeitweise
+  nachnutzung: Oberbaum City, vor allem Dienstleistungsbetriebe
+  sanierungskosten: über eine Milliarde Euro
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: industrie
+BEZEICHNUNG: Knorr-Bremse Fabrik
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  gründer: Georg Knorr
+  baujahre: ab 1904
+  standort: Neue Bahnhofstraße (ehemals Boxhagen-Rummelsburg an der Berliner Ringbahn)
+  umwandlung_jahr: 1954
+  umwandlung_zu: VEB Berliner Bremsenwerk
+  nachnutzung: Museum der Knorr-Bremse AG in einem der Gebäude
+  denkmalschutz: Gebäude unter Denkmalschutz
+  weitere_nutzer: Deutsche Rentenversicherung
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: historisches_ereignis
+BEZEICHNUNG: Blumenstraßenkrawalle
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  datum: 25. bis 27. Juli 1872
+  dauer_tage: 3
+  grund: militanter Protest gegen Missstände im Berliner Wohnungswesen
+  beschreibung: heftige Straßenschlachten zwischen Polizei und Anwohnern
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: historisches_ereignis
+BEZEICHNUNG: Aufstand des 17. Juni 1953
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  datum: 17. Juni 1953
+  standort: an der Frankfurter Allee / Karl-Marx-Allee
+  ausloeser: Bauarbeiter
+  bedeutung_fuer_ort: erste größer Aufbegehren der DDR
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: denkmal
+BEZEICHNUNG: Stalinallee Denkmal (erstes Stalindenkmal der DDR)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  aufstellung: seit 1949
+  superlativ: erstes Stalindenkmal der DDR
+  entfernung_datum: 14. November 1961
+  grund_entfernung: Entstalinisierung nach Politikwechsel in der Sowjetunion
+GUELTIG_AB: 1949
+GUELTIG_BIS: 1961
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Warschauer Straße (U-Bahn)
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Endbahnhof U-Bahn-Linien U1 und U3
+  umsteigebahnhof_zu: S-Bahn mit Linien S3, S5, S7, S75, S9
+  architektur: imposanter Industriebau mit umfangreicher Gleisanlage
+  besonderheit: zwei große Abstellhallen
+  restaurierung_ab: Anfang 1990er Jahre aufwendig restauriert
+  frueherer_name: Warschauer Brücke (bis 1995)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Wriezener Bahnhof
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Anfangs- und Endpunkt der Bahnstrecke Berlin–Wriezen
+  entwicklung: anfangs Nebenbahnsteig des Ostbahnhofs
+  status_als_kopfbahnhof: Kopfbahnhof und Vorortbahnhof
+  bedeutungsverlust: mit Bau der Stadtbahn 1882 rasch verloren
+  nachnutzung: September 2006 Gewerbegebiet mit Metro-Großmarkt und Hellweg-Baumarkt
+  status_heute: existiert nicht mehr
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Erste kommunale Gasanstalt Berlins
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  baujahre: 1845-1847
+  standort: Stralauer Platz
+  superlativ: erste kommunale Gasanstalt Berlins
+GUELTIG_AB: 1845
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Erstes Berliner Wasserwerk
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1856
+  standort: am Stralauer Tor
+  superlativ: erstes Wasserwerk Berlins
+  nachnutzung: Gelände wurde später Glühlampenwerk
+GUELTIG_AB: 1856
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: historischer_ortsteil
+BEZEICHNUNG: Stralauer Vorstadt
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: überwiegender Anteil des heutigen Ortsteils Friedrichshain
+  entstehung: 17. Jahrhundert östlich der alten Stadtgrenze
+  ursprung_stadtgrenze: Festungsgraben im Verlauf der heutigen S-Bahn-Trasse zwischen Alexanderplatz und westlich der Jannowitzbrücke
+  entwicklung: dehnte sich nach und nach nach Osten aus
+  wirtschaft_frueh: bis 19. Jahrhundert vor allem Gartenbau
+  umbruch: mit Bau des Frankfurter Bahnhofs 1842
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Frankfurter Bahnhof
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1842
+  auswirkung: veränderte den Stadtteil grundlegend
+  folge_bebauung: Mietskasernen und Fabriken wurden errichtet
+  folge_industrie: Textilindustrie, Holzverarbeitung, Lebensmittelindustrie, Eisengießerei, Maschinenfabriken
+GUELTIG_AB: 1842
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Osthafen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_vorher: einer der wichtigsten Warenumschlagplätze in Ost-Berlin
+  grenzgebiet_status: Grenzgebiet zu West-Berlin
+  einschraenkung_ab_1961: nach Mauerbau nur eingeschränkt genutzt
+  gebaeude_relikt: Lager- und Kühlhäuser am Ufer erinnern noch
+  nachnutzung_post_wende: Binnenreederei sanierte Hafengebäude
+  nutzer_heute: Universal Music (Eierkühlhaus), MTV Quartier
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Halbinsel Stralau
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: hochpreisige Wohnlage in Wassernähe
+  wasser_umgeben: Spree und Rummelsburger Bucht
+  charakter: vorstädtisch, teils mondän
+  entwicklung: entstanden nach Wende
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Oberbaum City
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Sanierter Gebäudekomplex des ehemaligen Glühlampenwerks
+  sanierungskosten: über eine Milliarde Euro
+  hauptnutzung: vor allem Dienstleistungsbetriebe
+  highlight: Narva/Osram-Turm (Berlins ältestes Hochhaus, 1909)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Edge East Side Tower
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  hoehe_meter: 142
+  beschreibung: Bürogebäude mit markanter Fassadenstruktur
+  standort: Teil des neuen Viertels um Uber-Platz / ehemaliger Ostgüterbahnhof
+  projekt: Mediaspree
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: brücke
+BEZEICHNUNG: Michaelbrücke
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  funktion: verbindet Friedrichshain über Spree mit südlich gelegenen Berliner Ortsteilen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: brücke
+BEZEICHNUNG: Schillingbrücke
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  funktion: verbindet Friedrichshain über Spree mit südlich gelegenen Berliner Ortsteilen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: brücke
+BEZEICHNUNG: Elsenbrücke
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  funktion: verbindet Friedrichshain über Spree mit südlich gelegenen Berliner Ortsteilen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: brücke
+BEZEICHNUNG: Brommybrücke
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  status: im Zweiten Weltkrieg zerstört
+  plan: Wiederaufbau geplant
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesstraße B 1 und B 5
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: auf gemeinsamer Trasse geführte Bundesstraßen
+  verlauf: Karl-Marx-Allee, Frankfurter Allee
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesstraße B 96a
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: Petersburger Straße, Warschauer Straße, Stralauer Allee
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesstraße B 2
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: tangiert Ortsteil im Nordwesten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Frankfurter Tor (U5-Verlängerung)
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 4. Dezember 2020
+  beschreibung: Verlängerung der Linie U5 ins Regierungsviertel und zum neuen Berliner Hauptbahnhof
+GUELTIG_AB: 2020
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Stralauer Tor / Osthafen (U-Bahn, historisch)
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Hochbahnhof am nördlichen Spreeufer
+  lage_genau: direkt an Oberbaumbrücke
+  status: im Zweiten Weltkrieg zerstört, nicht wieder aufgebaut
+GUELTIG_BIS: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Berliner Stadtbahn
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1882
+  verlauf: auf altem Stadtgraben errichtet
+  auswirkung: ermöglichte durchgehende Bahntrasse beim Ostbahnhof
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: RAW-Gelände
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: ehemaliges Reichsbahnausbesserungswerk
+  status: teils nicht mehr genutzte Bahnareale
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: historisches_ereignis
+BEZEICHNUNG: Schlacht um Berlin (Auswirkungen auf Friedrichshain)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  auswirkung: alliierte Luftangriffe und Häuserkampf zwischen Wehrmacht und Roter Armee zerstörten große Teile
+  spezifische_zerstoerung: an der Frankfurter Allee fast vollständiger Bestand zerstört
+  zeitraum: Ende des Zweiten Weltkriegs
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: politisches_ereignis
+BEZEICHNUNG: Horst-Wessel-Stadt (Umbenennung)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  neuer_name: Horst-Wessel-Stadt
+  renamed_datum: 28. September 1933
+  grund: Umbenennung durch Nationalsozialisten nach SA-Führer Horst Wessel
+  weiterer_name_ab_1936: Bezirk Horst-Wessel
+  gueltig_bis: 1945
+  rückbenennung_datum: Juni 1945
+  rückbenennung_durch: Berliner Magistrat
+GUELTIG_AB: 1933
+GUELTIG_BIS: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Media-Spree Projekt
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Projektgebiet an Friedrichshainer Ufer der Spree
+  grundstücke: gehören zum Projektgebiet
+  grenzgebiet_ddr: größter Teil davon war zu DDR-Zeiten Grenzgebiet zu West-Berlin
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85

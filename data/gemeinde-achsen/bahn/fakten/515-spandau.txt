@@ -1,0 +1,1023 @@
+ID: 515-spandau/001
+ENTITÄT: ort
+BEZEICHNUNG: Spandau
+FACETTE: GESCHICHTE | INFRA | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  lage: beiderseits der Havel, Ortskern des ehemaligen Stadtkreises Spandau
+  einwohnerzahl_2024: 42.353
+  einwohnerzahl_1905: genauigkeit: "ca.", wert: 70.000
+  einwohnerzahl_1917: 110.000
+  wechsel_stadtname: 1878, von „Spandow" zu „Spandau"
+  bedeutung_fuer_ort: bedeutender Wirtschaftsstandort Berlins mit Wald- und Wasserflächen als Ausflugsgebiet
+GUELTIG_AB: 1920
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 515-spandau/002
+ENTITÄT: burg_schloss
+BEZEICHNUNG: Zitadelle Spandau
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Haselhorst
+QUELLE: https://www.visitberlin.de/en/historic-spandau | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  stil: Renaissancefestung
+  bauzeit: 16. Jahrhundert
+  bedeutung_fuer_ort: älteste Festungsanlage, besterhaltene Renaissance-Festung Europas
+  umgebung: völlig von Wasser umgeben
+  baumeister: Rochus zu Lynar
+  superlativ: beste erhaltene Renaissance-Festung Europas
+GUELTIG_AB: 1500
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 515-spandau/003
+ENTITÄT: turm
+BEZEICHNUNG: Juliusturm
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Haselhorst
+QUELLE: https://www.visitberlin.de/en/historic-spandau | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  alter: 13. Jahrhundert
+  beschreibung: befestigter Turm im Zentrum der Zitadelle
+  superlativ: ältestes Gebäude in Berlin
+  attraktion: Aussichtsturm mit Treppen (13 Treppen erwähnt)
+GUELTIG_AB: 1200
+GUELTIG_BIS: 
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 515-spandau/004
+ENTITÄT: museum
+BEZEICHNUNG: Zitadelle Spandau (Museen)
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Haselhorst
+QUELLE: https://www.visitberlin.de/en/historic-spandau | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: mehrere Museen in den dicken Mauern
+  exponate: Rüstungen, Helme, Waffen, Zinnfigur-Dioramen
+  besonderheit: verdunkelte Fledermausraum
+  ausstellung_seit_2016: "Unveiled. Berlin and its Monuments"
+  beschreibung_ausstellung: politische Denkmäler aus ganz Berlin
+  bekannteste_exponate: Leninkopf (1970 aus Friedrichshain), Statuen von Brandenburg-Preußen Herrschern
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/005
+ENTITÄT: kirchengebaeude
+BEZEICHNUNG: St. Nikolai
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  baustil: gotische Hallenkirche, dreischiffig
+  bauzeit: 15. Jahrhundert
+  beschreibung: bedeutendstes Bauwerk der Altstadt
+  dachform_seit_1989: rekonstruierte Barockhaube (Pläne von 1839 nach Schinkel)
+  superlativ: Wiege der Reformation in Berlin und Brandenburg
+  besonderheit: schwarze Kanonenkugel aus Napoleonischen Kriegen eingebettet in Wand
+  kanone_quelle: Napoleonische Kriege
+GUELTIG_AB: 1400
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 515-spandau/006
+ENTITÄT: kirchengebaeude
+BEZEICHNUNG: St. Marien am Behnitz
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  baustil: römisch-katholisch
+  bauzeit: 1908–1910
+GUELTIG_AB: 1910
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/007
+ENTITÄT: kirchengebaeude
+BEZEICHNUNG: Moritzkirche
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: erste Kirche Spandaus (vermutlich)
+  bauzeit: um 1200
+  genauigkeit: vermutlich
+GUELTIG_AB: 1200
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ID: 515-spandau/008
+ENTITÄT: wohngebaeude
+BEZEICHNUNG: Gotisches Haus
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  alter: 15. Jahrhundert
+  superlativ: ältestes Wohnhaus Berlins
+  lage: Breite Straße 32
+  nutzung_heute: Kunstgalerie, Tourismusinformation
+GUELTIG_AB: 1400
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 515-spandau/009
+ENTITÄT: wohngebaeude
+BEZEICHNUNG: Gotisches Haus (Kunstgalerie)
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://www.visitberlin.de/en/historic-spandau | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  nutzung: attraktive und amüsante Objekte aus Stadtgeschichte
+  etage: erstes Obergeschoss
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 515-spandau/010
+ENTITÄT: museum
+BEZEICHNUNG: Militärhistorisches Museum der Bundeswehr
+FACETTE: FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: Gatow
+QUELLE: https://www.visitberlin.de/en/militarhistorisches-museum-der-bundeswehr | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  fokus: deutsche Militärluftfahrt seit 1884
+  exponate_anzahl: genauigkeit: "über", wert: 100
+  exponate_art: Flugzeuge, Hubschrauber, Luftabwehrsysteme
+  zeitspanne: 120 Jahre Luftfahrt- und Kriegsluftfahrtgeschichte
+  sammlung_aquiriert: 1987, Umfang 600.000 Ausstellungsstücke
+  eroeffnung: 1995
+  gebaeude: Turm, 2 Hangars, Außengelände
+  besonderheit_geschichte: während Berlin Airlift landete ein Drittel aller alliierten Flüge
+  bedeutung_fuer_ort: authentischer historischer Ort der Militärluftfahrt
+GUELTIG_AB: 1995
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 515-spandau/011
+ENTITÄT: wohnsiedlung
+BEZEICHNUNG: Großsiedlung Siemensstadt
+FACETTE: FREIZEIT | ALLTAG
+ORTSTEIL_BEZUG: Siemensstadt / Charlottenburg
+QUELLE: https://www.visitberlin.de/en/large-siemensstadt-housing-estate | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  stil: Modernistische Architektur (Neues Bauen der Weimarer Republik)
+  bauzeit: 1929–1934
+  wohnungen_anzahl: 1.379
+  zimmer_pro_wohnung: 2–2,5
+  zielgruppe: Arbeitnehmer der benachbarten Siemens-Fabrik
+  architekten: Walter Gropius, Hans Scharoun, Otto Bartning, Hugo Häring, Fred Forbát, Paul Rudolf Henning
+  architekten_gruppe: vier gehörten zu "Der Ring"
+  planung_gesamt: Hans Scharoun
+  landschaftsarchitektur: Leberecht Migge
+  bauweise: Ribbon-development (Zeilenbau)
+  bedeutung_fuer_ort: Wahrzeichen moderner Wohnarchitektur, UNESCO-Welterbe
+  UNESCO_seit: 2008
+  besonderheit_architektur: sechs verschiedene Architektursignaturen, Kontraste von maritimen Elementen bis funktionalistischem Design
+  superlativ: UNESCO Welterbestätte seit 2008
+  WWII_schaeden: einige Gebäude schwer beschädigt
+GUELTIG_AB: 1929
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 515-spandau/012
+ENTITÄT: wohnsiedlung
+BEZEICHNUNG: Gartenstadt Staaken
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Staaken
+QUELLE: https://www.visitberlin.de/en/historic-spandau | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baustil: progressive Wohnarchitektur (Weimar-Ära)
+  beschreibung: progressive Architektur mit Kaufhäusern und zwei Schulen
+  bedeutung_fuer_ort: Vorlage für öffentlich finanzierte Sozialwohnungen (frühe 1920er)
+GUELTIG_AB: 1914
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 515-spandau/013
+ENTITÄT: wohnsiedlung
+BEZEICHNUNG: Finnenhaussiedlung
+FACETTE: ALLTAG | GESCHICHTE
+ORTSTEIL_BEZUG: Kladow (Süd-Spandau)
+QUELLE: https://www.visitberlin.de/en/historic-spandau | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1957
+  anlass: US-Geschenk an anerkannte politische Flüchtlinge (Nachkriegszeit)
+  baufinanzierung: amerikanisches Geld
+  baumaterial: finnisches Holz (als "Dreieckstausch" für amerikanische Schulden)
+  hauseanzahl: 377
+  haustyp: kleine zweistöckige Häuser
+  farben: verschiedene Grautöne, gelb, rot
+  bedeutung_fuer_ort: Ausdruck der Nachkriegslösung für Wohnungsmangel
+GUELTIG_AB: 1957
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/014
+ENTITÄT: fort_festung
+BEZEICHNUNG: Fort Hahneberg
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Spandau (westlich)
+QUELLE: https://www.visitberlin.de/en/historic-spandau | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit: 1882–1888
+  frueherer_zweck: Zentralarchiv für Militärmedizin
+  beschreibung: historisches Fort hinter Berg im Wald
+  nutzung_heute: Fledermaushabitat (geschützte Arten)
+  fledermaeusse_funktion: Sommerquartiere und Hibernationsnester
+  kapazitatsutzung: Film-Drehort, historisches Denkmal, Naturschutzgebiet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 515-spandau/015
+ENTITÄT: ortsteil
+BEZEICHNUNG: Spandauer Altstadt
+FACETTE: ALLTAG | FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: kulturelles Zentrum Spandaus
+  merkmale_historisch: Reste der Stadtmauer, alte Fachwerkhäuser, großer Marktplatz
+  WWII_schaeden: wenig alte Bausubstanz erhalten (Kriegsschäden und radikale 1950er Sanierung)
+  umgestaltung_ab_1978: zur Fußgängerzone
+  umgestaltung_fertigstellung: 1989
+  konkurrenzdruck_seit: 2001, durch Spandau Arcaden (125 Geschäfte)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/016
+ENTITÄT: stadtteil
+BEZEICHNUNG: Kolk
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  alter: ältester Stadtteil Spandaus
+  merkmale: alte Fachwerkhäuser, aus Backstein gemauerter Rest der Stadtmauer
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/017
+ENTITÄT: schloss
+BEZEICHNUNG: Lynar-Schloss
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Spandau (Altstadt)
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  baumeister: Rochus zu Lynar
+  bauzeit: 16. Jahrhundert
+  nutzung_1632: Übernachtungsort für Gustav II. Adolf (Schwedenkönig) auf letzter Reise
+  nutzung_1686: umgewandelt in Zuchthaus
+  nutzung_1861_bis_1898: Kaserne des 3. Garde-Grenadier-Regiments „Königin Elisabeth"
+  schicksal_1898: komplett abgerissen
+GUELTIG_AB: 1500
+GUELTIG_BIS: 1898
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 515-spandau/018
+ENTITÄT: kloster
+BEZEICHNUNG: Benediktinerinnenkloster Spandau
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Spandau (südlich außerhalb)
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1239
+  gruender: Markgrafen Johann I. und Otto III.
+  bedeutung: religiöses und kulturelles Zentrum der Mittelmark
+  besitztum: reicher Grundbesitz
+  patronat: Besetzungsrecht für Pfarrstellen (Spandauer Pfarrkirche St. Nicolai, Moritzkirche, 10 weitere Dorfpfarren)
+GUELTIG_AB: 1239
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/019
+ENTITÄT: kirchengebaeude
+BEZEICHNUNG: Synagoge am Lindenufer
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 15. September 1895
+  urspruengliche_form: Synagoge in angemieteten Räumen
+  anwesende_bei_eroeffnung: Oberbürgermeister Friedrich Koeltze
+GUELTIG_AB: 1895
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: 
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 515-spandau/020
+ENTITÄT: kirchengebaeude
+BEZEICHNUNG: Johannisloge zum goldenen Hammer (Freimaurer)
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  neugrun dung: 1859
+  logenhaus_bau: 1866
+GUELTIG_AB: 1859
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 515-spandau/021
+ENTITÄT: friedhof
+BEZEICHNUNG: Jüdischer Friedhof Spandau (Schülerberge)
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  neuerrichtung: 1859
+  leichenhalle: 1913, Architekt Steil
+GUELTIG_AB: 1859
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/022
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Schleuse Spandau
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Vorgänger war Flutrinne (bei 1232 erwähnt)
+GUELTIG_AB: 1232
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 515-spandau/023
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Elsgraben
+FACETTE: INFRA | GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1832
+  zweck: Hochwasserschutz (leitet Spreewasser an Stadt vorbei zur Havel)
+  verlauf: von (alte) Spree gegenüber Otternbucht vorbei an Fließwiese Ruhleben und Schanzenwald zu Faulem See
+  schiffbarkeit: bis 1886 schiffbar
+  bedeutungsverlust: nach Kanalisierung der Unterspree (1880er Jahre)
+  verfuellung: bis etwa 1930 zugeschüttet
+  nachfolger_wege: Hempelsteig und Elsgrabenweg folgen approximativ seinem Verlauf
+GUELTIG_AB: 1832
+GUELTIG_BIS: 1930
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/024
+ENTITÄT: bad
+BEZEICHNUNG: Stadtbad Spandau
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1911
+GUELTIG_AB: 1911
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 515-spandau/025
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Königliche Landesturnanstalt
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1911
+GUELTIG_AB: 1911
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 515-spandau/026
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Lehrerseminar
+FACETTE: BILDUNG
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1911
+GUELTIG_AB: 1911
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: 
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 515-spandau/027
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Standort-Arrestanstalt (Hilfsgefängnis)
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Spandau (Neuendorfer Straße)
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1877–1879
+GUELTIG_AB: 1877
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: 
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 515-spandau/028
+ENTITÄT: industrie
+BEZEICHNUNG: Gewehrfabrik Spandau
+FACETTE: ALLTAG | GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1722
+  auftraggeber: König Friedrich Wilhelm I.
+GUELTIG_AB: 1722
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: 
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/029
+ENTITÄT: waffe
+BEZEICHNUNG: Maschinengewehr MG 08/15
+FACETTE: ALLTAG | GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  herkunftsort: Spandau (Rüstungsindustrie)
+  bedeutung: Synomym für Redewendung „MG 08/15" (etwas Gewöhnliches)
+  zeitraum_produktion: 19. Jahrhundert bis Erster Weltkrieg
+GUELTIG_AB: 1900
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: 
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/030
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bahnhof Spandau
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung: wichtigster Verkehrsknoten des Bezirks
+  bahnen_hamburg_seit: 1846
+  bahnen_hannover_seit: 1871
+  verbindungen: Fernverkehr nach München, Köln, Frankfurt, Amsterdam, Basel-Interlaken, Prag-Budapest
+  regionalbahnlinien: 7
+  s_bahnlinien: 2
+  buslinien_tag: 15
+  buslinien_nacht: 3
+  bekanntheit_busknoten: zweistärkster Busknoten Berlins (nach Bahnhof Zoo)
+  verbindung_nachbarorte: 4 Buslinien
+  verkehr_nachbarorte: inkl. Potsdam
+  bedeutung_fuer_ort: bedeutender Wirtschaftsstandort-Zugang
+GUELTIG_AB: 1846
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 515-spandau/031
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bahnhof Stresow
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Stresow
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: S-Bahn-Halt
+  weiterer_halt: in Spandau
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 515-spandau/032
+ENTITÄT: infrastruktur
+BEZEICHNUNG: U-Bahn-Linie U7
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  haltestellen: Rathaus Spandau, Altstadt Spandau, Zitadelle
+  endbahnhof_aktuell: Spandau (momentan)
+  geplante_verlaengerung: in Richtung Heerstraße und weiter nach Staaken (Grundlagenuntersuchung laufend)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/033
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Straßenbahn Spandau
+FACETTE: INFRA | GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  betrieb_ab: 1892
+  betrieb_bis: 1960er Jahre
+  uebernahme_1920: Große Berliner Straßenbahn (bei Eingemeindung nach Berlin)
+  geplante_reaktivierung: Strecke vom Rathaus Spandau zu Urban Tech Republic (ehemals Flughafen Tegel)
+GUELTIG_AB: 1892
+GUELTIG_BIS: 1960
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/034
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesstraße B 2
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: verläuft durch Spandau
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 515-spandau/035
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesstraße B 5
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: verläuft durch Spandau
+  anbindung_autobahn: Berlin Ring (A 10) ~15 km westlich
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 515-spandau/036
+ENTITÄT: gewaesser
+BEZEICHNUNG: Havel
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Fluss, der Spandau durchfließt (beiderseits)
+  freizeitnutzung: Bootsfahrten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/037
+ENTITÄT: gewaesser
+BEZEICHNUNG: Spree
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  zusammenfluss_mit: Havel (am Ursprung Spandaus)
+  geschichte: ursprüngliche slawische Siedlung am Zusammenfluss
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/038
+ENTITÄT: gewaesser
+BEZEICHNUNG: Ruhlebener Altarm
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: 
+QUELLE: https://www.visitberlin.de/sehenswuerdigkeiten/sitemap.xml | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Altarm der Spree
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 515-spandau/039
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Rochus zu Lynar
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1525–1596
+  beruf: Baumeister
+  werk: Zitadelle Spandau, Lynar-Schloss
+GUELTIG_AB: 1500
+GUELTIG_BIS: 1596
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 515-spandau/040
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Carl Schurz
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  ereignis: befreite Demokrat Gottfried Kinkel aus Zuchthaus Spandau
+  ereignis_datum: 7. November 1850
+  spaetere_karriere: US-amerikanischer Politiker
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/041
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Arthur Löwenstamm
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  beruf: Rabbiner der jüdischen Gemeinde Spandau
+  amtszeit: 1916–1938
+  bedeutung_fuer_ort: Repräsentant der Spandauer jüdischen Gemeinde
+GUELTIG_AB: 1916
+GUELTIG_BIS: 1938
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 515-spandau/042
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Margarete von Sachsen
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1449–1501
+  titel: Kurfürstin von Brandenburg
+  verbindung_zu_spandau: lebte in Spandau
+GUELTIG_AB: 1449
+GUELTIG_BIS: 1501
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/043
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Gustav II. Adolf
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  titel: König von Schweden
+  ereignis: übernachtete im Lynar-Schloss auf letzter Reise von Lützen nach Stockholm
+  ereignis_datum: 1632
+  ereignis_art: Leichnam
+GUELTIG_AB: 1632
+GUELTIG_BIS: 1632
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/044
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Albrecht der Bär
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  ereignis: eroberte Spandauer Burgwall
+  ereignis_datum: 1157
+  aktion: ließ umbauen (neues Westtor, neue Havelbrücke)
+  bedeutung_fuer_ort: Markgraf, begründer der Mark Brandenburg
+GUELTIG_AB: 1157
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/045
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Kurfürst Joachim II.
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  ereignis: ordnete Umbau der Burg zur Landesfestung an
+  ereignis_datum: um 1560
+  baumeister: Rochus zu Lynar
+  ereignis_folge: Zitadelle Spandau, Knüppelkrieg 1567 mit Berlin
+GUELTIG_AB: 1560
+GUELTIG_BIS: 1567
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/046
+ENTITÄT: burgwall
+BEZEICHNUNG: Spandauer Burgwall
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  ursprung: slawische Siedlung am Zusammenfluss von Havel und Spree
+  befestigung_ab: Ende 10. Jahrhundert
+  datierung_kirche: um 980 (Holzkirche, vermutlich)
+  fund_bei_grabung: Gussform des Spandauer Kreuzes
+  bedeutung_fund: legt christliche Bezug nahe
+  eroberung: 1157 durch Albrecht den Bären
+  funktion_in_mark_brandenburg: östlichster Pfeiler an der Havel-Nuthe-Linie
+  urkundliche_erwaehnung_erste: 1197 als "Burg Spandau"
+  urkundliche_quelle: Urkunde mit „Everardus advocatus in Spandowe"
+  urkundenaussteller: Markgraf Otto II.
+  archivort_urkunde: Dommuseum der Stadt Brandenburg an der Havel
+GUELTIG_AB: 980
+GUELTIG_BIS: 1157
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/047
+ENTITÄT: museum
+BEZEICHNUNG: Spandovia Sacra
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://www.visitberlin.de/sehenswuerdigkeiten/sitemap.xml | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Museum mit Bibliothek und Archiv
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 515-spandau/048
+ENTITÄT: museum
+BEZEICHNUNG: Kommunale Galerie im Historischen Keller
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://www.visitberlin.de/sehenswuerdigkeiten/sitemap.xml | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Kunstgalerie im historischen Keller
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 515-spandau/049
+ENTITÄT: museum
+BEZEICHNUNG: Kunstremise Spandau
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://www.visitberlin.de/sehenswuerdigkeiten/sitemap.xml | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Kunstinstitution
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 515-spandau/050
+ENTITÄT: event
+BEZEICHNUNG: Kriegsereignisse 1806–1813
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  ereignis_1806: Belagerung der Zitadelle durch Franzosen (24.–25. Oktober), Kapitulation Preußens
+  ereignis_1813_start: Belagerung durch russische Truppen (März)
+  ereignis_1813_mitte: Preußische Truppen übernehmen, Beschuss von Spandau und Zitadelle
+  ereignis_1813_ende: Französische Kapitulation (23. April)
+GUELTIG_AB: 1806
+GUELTIG_BIS: 1813
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 515-spandau/051
+ENTITÄT: event
+BEZEICHNUNG: Knüppelkrieg
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Spandau (mit Berlin)
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 1567
+  beschreibung: Konflikt zwischen Spandau und Berlin
+  anlass: auf Befehl des Kurfürsten Joachim II.
+GUELTIG_AB: 1567
+GUELTIG_BIS: 1567
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 515-spandau/052
+ENTITÄT: administratives_ereignis
+BEZEICHNUNG: Reichsfestungsgesetz
+FACETTE: GESCHICHTE | POLITIK
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  datum: 30. Mai 1873
+  folge: Spandau zur Festungsstadt erklärt
+  baufolge: Bau des Fort Hahneberg (1882–1888)
+  veraltung: Fort wurde aufgrund schneller Militärtechnik-Entwicklung schnell veraltet
+  aufhebung: Entfestigung am 27. Januar 1903
+GUELTIG_AB: 1873
+GUELTIG_BIS: 1903
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 515-spandau/053
+ENTITÄT: verwaltungsereignis
+BEZEICHNUNG: Eingemeindung nach Groß-Berlin
+FACETTE: POLITIK | GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  datum: 1. Oktober 1920
+  folge: Spandau verliert kommunale Selbstständigkeit
+  folge_administrative: wird Teil des achten Bezirks von Berlin
+  widerstand_in_spandau: lang anhaltender starker Widerstand
+  symbolischer_widerstand: Bei Grundsteinlegung Rathaus Spandau (1911) rief Stadtrat: „Es schütze uns des Kaisers Hand vor Groß-Berlin und Zweckverband!"
+GUELTIG_AB: 1920
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: 
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 515-spandau/054
+ENTITÄT: verwaltungsereignis
+BEZEICHNUNG: Neuvereinigung West-Staakens
+FACETTE: POLITIK | GESCHICHTE
+ORTSTEIL_BEZUG: Staaken (West-Staaken)
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  ereignis: Nach WWII gehörte Bezirk zum Britischen Sektor, verlor West-Staaken an Sowjetzone
+  wiedervereinigung: 1990
+GUELTIG_AB: 1945
+GUELTIG_BIS: 1990
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/055
+ENTITÄT: infrastruktur_bau
+BEZEICHNUNG: Rathaus Spandau
+FACETTE: INFRA | GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  grundsteinlegung: 1911
+  beschreibung: repräsentatives Gebäude an Ringstraße (Hohenzollernring/Askanierring)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 515-spandau/056
+ENTITÄT: infrastruktur_bau
+BEZEICHNUNG: Spiegelturm (Neoplan Hotel) Stresow
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Stresow
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Landmark/Hotelgebäude
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 515-spandau/057
+ENTITÄT: ortschaft
+BEZEICHNUNG: Kolonistendorf Tiefwerder
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Tiefwerder
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Siedlung/Dorf
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 515-spandau/058
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Lindenufer
+FACETTE: INFRA | GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Straße/Ufer mit historischen Bauwerken (Synagoge am Lindenufer 1895)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 515-spandau/059
+ENTITÄT: wohnanlage
+BEZEICHNUNG: Neukladow estate park
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Kladow (Süd-Spandau)
+QUELLE: https://www.visitberlin.de/en/historic-spandau | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Naturpark mit Herrenhaus
+  herrenhaus_baujahr: 1800
+  herrenhaus_spaetere_nutzung: Nach WWII Erholungszentrum
+  bewohner_historisch: Mutter von Otto von Bismarck
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 515-spandau/060
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Siemens Dynamowerk
+FACETTE: ALLTAG | GESCHICHTE
+ORTSTEIL_BEZUG: Siemensstadt
+QUELLE: https://www.visitberlin.de/en/large-siemensstadt-housing-estate | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1906
+  architekten: Karl Janisch und Carl Dihlmann
+  lage: Nonnendamm 62–79
+GUELTIG_AB: 1906
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 515-spandau/061
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Siemens Wernerwerk II
+FACETTE: ALLTAG | GESCHICHTE
+ORTSTEIL_BEZUG: Siemensstadt
+QUELLE: https://www.visitberlin.de/en/large-siemensstadt-housing-estate | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit: 1914–1922
+  architekten: Karl Janisch und Hans Hertlein
+  lage: Wernerwerkdamm
+GUELTIG_AB: 1914
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 515-spandau/062
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Siemens Schaltwerk Tower
+FACETTE: ALLTAG | GESCHICHTE
+ORTSTEIL_BEZUG: Siemensstadt
+QUELLE: https://www.visitberlin.de/en/large-siemensstadt-housing-estate | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1917
+  architekt: Hans Hertlein
+  lage: Nonnendamm 104–110
+GUELTIG_AB: 1917
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 515-spandau/063
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Reichsforschungssiedlung Haselhorst
+FACETTE: ALLTAG | GESCHICHTE
+ORTSTEIL_BEZUG: Haselhorst
+QUELLE: https://www.visitberlin.de/en/large-siemensstadt-housing-estate | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1931/32
+  architekten: Fred Forbát, Paul Emmerich, Paul Mebes
+  lage: Gartenfelder Straße
+GUELTIG_AB: 1931
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 515-spandau/064
+ENTITÄT: wohnsiedlung
+BEZEICHNUNG: Gartenstadt Staaken (Industrie-Erbe)
+FACETTE: ALLTAG | GESCHICHTE
+ORTSTEIL_BEZUG: Staaken
+QUELLE: https://www.visitberlin.de/en/large-siemensstadt-housing-estate | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit: 1914–1917
+  architekt: Paul Schmitthenner
+  lage: Am Heideberg
+GUELTIG_AB: 1914
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 515-spandau/065
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Eisenbahnstrecke Berlin–Hamburg
+FACETTE: INFRA | GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  spandau_erste_verbindung: 1846
+  beschreibung: verläuft mit Systemhalt durch Spandau
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/066
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Berlin-Lehrter Eisenbahn
+FACETTE: INFRA | GESCHICHTE
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  spandau_verbindung_seit: 1871
+  strecke: zwischen Berlin und Hannover
+  beschreibung: Schnellfahrstrecke verläuft mit Systemhalt durch Spandau
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/067
+ENTITÄT: status
+BEZEICHNUNG: Stadtrecht Spandau
+FACETTE: GESCHICHTE | POLITIK
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  verleihung: erste Erwähnung 1232 (7. März, Urkunde von Markgrafen Johann I. und Otto III.)
+  beschreibung: Urkunde spricht von Stadtrechten, die bereits existieren (Verleihung daher früher)
+  umfang_der_urkunde: Bestätigung bereits bestehender Rechte + neue Rechte (Flutrinne/Schleuse)
+  status_ab_1232: nachweislich als Stadt anzusehen
+IST_VERMUTLICH_AKTUELL: 
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 515-spandau/068
+ENTITÄT: status
+BEZEICHNUNG: Stadtkreis Spandau
+FACETTE: GESCHICHTE | POLITIK
+ORTSTEIL_BEZUG: Spandau
+QUELLE: https://de.wikipedia.org/wiki/Berlin-Spandau | Wikipedia
+EIGENSCHAFTEN:
+  erhebung_zum_stadtkreis: 1. April 1887
+  folge: scheidet aus dem Kreis Osthavelland aus
+GUELTIG_AB: 1887
+GUELTIG_BIS: 1920
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9

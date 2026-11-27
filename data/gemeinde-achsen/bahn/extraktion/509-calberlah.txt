@@ -1,0 +1,244 @@
+ENTITÄT: ort
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Calberlah | Wikipedia
+EIGENSCHAFTEN:
+  landkreis: Gifhorn
+  bundesland: Niedersachsen
+  verbandsgemeinde: Samtgemeinde Isenbüttel
+  liegt_auf: Hochfläche Papenteich
+  liegt_zwischen: Hehlenriede und Mühlenriede
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Calberlah | Wikipedia
+EIGENSCHAFTEN:
+  ersterwahnung_jahr: 1318
+  ersterwahnung_als: Kaluerlege
+  ersterwahnung_kontext: urkundlich
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1318
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Allenbüttel
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Calberlah | Wikipedia
+EIGENSCHAFTEN:
+  umfasst: Brunsbüttel
+  eingemeindung_datum: 1974-03-01
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1974
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Allerbüttel
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Calberlah | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung_datum: 1974-03-01
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1974
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Edesbüttel
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Calberlah | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung_datum: 1974-03-01
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1974
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Jelpke
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Calberlah | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung_datum: 1974-03-01
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1974
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Wettmershagen
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Calberlah | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung_datum: 1974-03-01
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1974
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: buergermeister
+BEZEICHNUNG: Phillip Passeyer
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Calberlah | Wikipedia
+EIGENSCHAFTEN:
+  partei: SPD
+  amtsantrittsdatum: 2024-08-20
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2024
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: buergermeister
+BEZEICHNUNG: Thomas A. Goltermann
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Calberlah | Wikipedia
+EIGENSCHAFTEN:
+  partei: SPD
+  wahltermin: 2016-11-17
+  austritt_datum: 2024-07-01
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 2016
+GUELTIG_BIS: 2024
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: gemeinderat
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Calberlah | Wikipedia
+EIGENSCHAFTEN:
+  anzahl_mitglieder: 17
+  wahlperiode_jahre: 5
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: gemeinderatswahl
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Calberlah | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 2021
+  spd: 7
+  gruene: 2
+  ubv: 2
+  uwg: 2
+  cdu: 4
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 2021
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: bahnhof
+BEZEICHNUNG: Calberlah
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Calberlah | Wikipedia
+EIGENSCHAFTEN:
+  bahnstrecke: Berlin–Lehrte
+  verkehr_nahverkehr: Regional-Express stündlich zwischen Wolfsburg und Hannover
+  verkehr_fernverkehr: Schnellfahrstrecke Hannover–Berlin, bis 200 km/h ohne Halt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: tunnel
+BEZEICHNUNG: Elbe-Seitenkanal-Tunnel
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Calberlah | Wikipedia
+EIGENSCHAFTEN:
+  laenge: 970 m
+  unterquert: Elbe-Seitenkanal
+  bahnstrecke: Berlin–Lehrte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: wasserwirtschaft
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Calberlah | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Elbe-Seitenkanal zweigt auf Gemeindegebiet vom Mittellandkanal ab
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: schule
+BEZEICHNUNG: Grundschule
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Calberlah | Wikipedia
+EIGENSCHAFTEN:
+  schultyp: Grundschule
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: schule
+BEZEICHNUNG: Realschule
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Calberlah | Wikipedia
+EIGENSCHAFTEN:
+  schultyp: Realschule
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Susanne Stumpenhusen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Calberlah | Wikipedia
+EIGENSCHAFTEN:
+  geboren: 1955
+  geburtsort: Calberlah
+  beruf: Soziologin und Gewerkschaftsfunktionärin
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: freibad
+BEZEICHNUNG: Freibad Edesbüttel
+ORTSTEIL_BEZUG: Edesbüttel
+FACETTE: FREIZEIT
+QUELLE: https://www.isenbuettel.de/Freizeit-und-Kultur/Freibad-Edesbüttel/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beckentypen: Schwimmerbecken, Nichtschwimmerbecken, Planschbecken, Springerbecken
+  nichtschwimmerbecken: moderne Edelstahlbecken mit breiter Edelstahlrutsche
+  planschbecken: moderne Edelstahlbecken mit neuen Attraktionen für junge Gäste
+  springerbecken: modernisiert mit neuer Edelstahlauskleidung
+  sanierung_baubeginn: 2024-08-01
+  sanierung_beschreibung: alle Becken grundlegend erneuert, neue Pflästerungen, Neuprofilierung des Geländes, moderne Badewasseraufbereitung
+  adresse: An der Badeanstalt 13, 38547 Calberlah
+  telefon: 05374 672020
+  bedeutung_fuer_ort: beliebter Treffpunkt für Groß und Klein
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2026
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: strasse
+BEZEICHNUNG: Bundesautobahn 39
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Calberlah | Wikipedia
+EIGENSCHAFTEN:
+  strecke: Braunschweig nach Wolfsburg
+  lage_zu_calberlah: westlich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9

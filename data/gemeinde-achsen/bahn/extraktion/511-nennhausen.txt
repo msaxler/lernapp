@@ -1,0 +1,743 @@
+ENTITÄT: ort
+BEZEICHNUNG: Nennhausen
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  lage_bundesland: Brandenburg
+  lage_landkreis: Havelland
+  lage_region: Süden des Landkreises
+  entfernung_rathenow: 14 km östlich
+  entfernung_brandenburg_havel: ca. 25 km nördlich
+  verwaltungssitz: Amt Nennhausen
+  entstehung: aus einem früheren Rittergut und der Zusammenlegung von sechs Dörfern
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: administratives_verhältnis
+BEZEICHNUNG: Administrativer Status 1817–1952
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  zugehörigkeit: Landkreis Westhavelland
+  region: preußische Provinz Brandenburg (1947–1952 im Land Brandenburg)
+GUELTIG_AB: 1817
+GUELTIG_BIS: 1952
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: administratives_verhältnis
+BEZEICHNUNG: Administrativer Status 1952–1990
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  zugehörigkeit: Kreis Rathenow
+  region: DDR-Bezirk Potsdam
+GUELTIG_AB: 1952
+GUELTIG_BIS: 1990
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Bamme
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  erstmalige_urkundliche_erwähnung: 1334
+GUELTIG_AB: 1334
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Buckow
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  erstmalige_urkundliche_erwähnung: 1161
+  herkunft: slawischen Ursprungs
+  einmeindung: 31. Dezember 2002
+GUELTIG_AB: 1161
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Damme
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  erstmalige_urkundliche_erwähnung: 1164
+  historischer_name: Dambe
+  einmeindung: 31. Dezember 2002
+GUELTIG_AB: 1164
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Gräningen
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  erstmalige_urkundliche_erwähnung: 1375
+GUELTIG_AB: 1375
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Liepe
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  erstmalige_urkundliche_erwähnung: 1304
+GUELTIG_AB: 1304
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Mützlitz
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  erstmalige_urkundliche_erwähnung: 1161
+  herkunft: slawischen Ursprungs
+GUELTIG_AB: 1161
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Nennhausen
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Nennhausen
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1705
+  typus: Gutshaus
+  bedeutung_fuer_ort: Wohnsitz der romantischen Schriftsteller Caroline von Briest und Friedrich de La Motte Fouqué
+  umgestaltung_schlosspark: ab 1780 in englischen Landschaftsgarten umgestaltet
+  superlativ: ältestes noch erhaltenes Schloss der Gegend (implizit)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: garten
+BEZEICHNUNG: Schloss- oder Gutspark
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Nennhausen
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  umgestaltung: ab 1780 in englischen Landschaftsgarten umgestaltet
+  beschreibung: enthält eine Orangerie
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: orangerie
+BEZEICHNUNG: Orangerie
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Nennhausen
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  lage: im Schloss- oder Gutspark
+  restaurierung: Mai 2013
+  bedeutung_fuer_ort: Charakteristikum des Schlossparks, wiederhergestellt als Ausflugsziel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: burgwall
+BEZEICHNUNG: Burgwall Bamme
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Bamme
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Überrest eines slawischen Burgwalls
+  zeitraum_entstehung: 7.–9. Jahrhundert
+  erhaltung: von der einstigen Anlage sind noch der ehemalige Wall und Burggraben erkennbar
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: windmühle
+BEZEICHNUNG: Bockwindmühle Bamme
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Bamme
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1569
+  superlativ: ältestes im Ort erhaltenes Bauwerk
+  bedeutung_fuer_ort: Charakteristikum und Denkmal der lokalen Bautradition
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: kirchengebäude
+BEZEICHNUNG: Dorfkirche Nennhausen
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Nennhausen
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  stil: spätgotischen Ursprungs
+  überarbeitung: 1613
+  ausstattung: Wanddenkmal, Relief aus Alabaster, Gruft mit Mumie
+  turm: 1783 erbaut
+  turm_besonderheit: starke äußerliche Eingriffe des 19. Jahrhunderts einschließlich Vorhalle im Stil der Neugotik
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: kirchengebäude
+BEZEICHNUNG: Dorfkirche Bamme
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Bamme
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1730–1735
+  beschreibung: zentrales Gotteshaus im Ortsteil Bamme
+  urkundliche_erwähnung_ortsteil: 1334
+  ausstattung: historischer Kanzelaltar, Orgel, Gussstahlglocke
+  glocke_geschichte: ersetzt früher für Kriegszwecke abgelieferte Bronzeglocke
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: kirchengebäude
+BEZEICHNUNG: Dorfkirche Liepe
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Liepe
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Dorfkirche des Ortsteils Liepe
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: kirchengebäude
+BEZEICHNUNG: Dorfkirche Mützlitz
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Mützlitz
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Dorfkirche des Ortsteils Mützlitz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: kirchengebäude
+BEZEICHNUNG: Gotische Dorfkirche Buckow
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Buckow
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  stil: Gotik
+  baujahr: erste Hälfte des 14. Jahrhunderts
+  historische_funktion: einst Wallfahrtskirche
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: kirchengebäude
+BEZEICHNUNG: Dorfkirche Damme
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Damme
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1822
+  ausstattung: wertvoller Kelch
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: kirchengebäude
+BEZEICHNUNG: Dorfkirche Gräningen
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Gräningen
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 16. Jahrhundert
+  ausstattung: Taufbecken aus dem Jahre 1686
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: kirchengebäude
+BEZEICHNUNG: Wallfahrtskirche Buckow
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Buckow
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Gotische Dorfkirche Buckow, einst Wallfahrtskirche
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: reformationsgemeinde
+BEZEICHNUNG: Evangelische Reformationsgemeinde Westhavelland
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Nennhausen
+QUELLE: https://www.amt-nennhausen.de/verzeichnis/visitenkarte.php?mandat=31636 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  kirchenamt_adresse: Kirchstraße 1, 14715 Nennhausen
+  kirchenamt_telefon: 033878 60900
+  kirchenamt_leiterin: Simone Schönfeld
+  prediger: Gerd Zelmer
+  prediger_adresse: Am Schwarzen Graben 1, 14712 Rathenow
+  prediger_telefon: 03385 628307
+  selbstbeschreibung: engagierte Kirchengemeinde setzt sich für Erhalt der Kirche ein; Kirche verstanden als offener Raum zur Einkehr mit kulturellen Angeboten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: vogelschutzeinrichtung
+BEZEICHNUNG: Staatliche Vogelschutzwarte
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Buckow
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  aufgabe: Entwicklung und Umsetzung des Artenschutzprogramms für Großtrappen
+  bedeutung_fuer_ort: zentrale Vogelschutzeinrichtung für bedrohte Großtrappenpopulation
+  zielart: Großtrappen (Otis tarda), bis zu 18 kg schwer
+  zielart_rangierung: nach den afrikanischen Riesentrappen zu den schwersten flugfähigen Vögeln weltweit
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Havelländisches Luch
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: ausgedehntes Schutzgebiet für stark gefährdete Großtrappen
+  lage: östlich der Gemeinde
+  bedeutung_fuer_ort: bedeutender Naturraum mit europäischer Bedeutung für Vogelschutz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Naturschutzgebiet Gräninger See
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Gräningen
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  typus: Naturschutzgebiet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: quelle
+BEZEICHNUNG: Gräninger Spring
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Gräningen
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Quelle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: slawenburg
+BEZEICHNUNG: Slawenburg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Liepe
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  errichtung: 2006
+  anlass: Landesgartenschau auf dem Gutshof Liepe
+  beschreibung: Denkmal zur Erinnerung an das ehemalige Rittergut Liepe
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Fouqué-Ausstellung
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Nennhausen
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  lage: Altes Gärtnerhaus
+  beschreibung: Ausstellung über Fouqué
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: denkmal
+BEZEICHNUNG: Sowjetisches Ehrenmal
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Nennhausen
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Ehrenmal für sowjetische Soldaten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.70
+
+---
+
+ENTITÄT: sovjet_ehrenfriedhof
+BEZEICHNUNG: Sowjetischer Ehrenfriedhof
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Nennhausen
+QUELLE: https://www.amt-nennhausen.de/seite/684719/„von-bank-zu-bank-mit-geschichte(n)-runde-1.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Friedhof für sowjetische Soldaten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: bienenpark
+BEZEICHNUNG: Bienenpark Lemme
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Bamme
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Bienenpark
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.70
+
+---
+
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Nennhausen
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Nennhausen
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  bahnstrecke: Berlin–Lehrte
+  verkehrslinie: RE 4 (Rathenow–Berlin–Falkenberg) der DB Regio Nordost
+  taktung_normal: Zwei-Stunden-Takt
+  taktung_hauptverkehrszeit: stündlich werktags zur Hauptverkehrszeit
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: straße
+BEZEICHNUNG: Landesstraße L 982
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  verbindung: Bundesstraße 188 (4 km entfernt)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: straße
+BEZEICHNUNG: Bundesstraße 188
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  entfernung_nennhausen: 4 km
+  verbindung: Landesstraße L 982
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: rittergut
+BEZEICHNUNG: Rittergut Nennhausen
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Nennhausen
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  gründer: Familie Lochow (Lehen der Bischöfe von Brandenburg)
+  zeitraum_lochow: 1482–1683
+  folgebesitzer_1: Jakob Friedrich von Briest (1631–1703), erster Landrat des Havelländischen Kreises
+  erbgang_1768: August Sigismund von Briest, Zögling auf der Ritterakademie Brandenburg
+  aussterben_linien_1822: männliche Nachfahren starben aus
+  folgebesitzer_1822: Caroline de la Motte Fouqué (geb. von Briest), Dichterin, Ehefrau Friedrich de La Motte Fouqués
+  folgebesitzer_nachkommen: Nachfahren aus erster Ehe mit einem Rochow
+  folgebesitzer_rochow: Theodor von Rochow (1794–1854), letzter Rochow auf Nenndorf
+  verkauf_1875: Karl Wilhelm von Jaeckel (1816–1875), Industrieller
+  folgebesitzer_1862: Anna von Jaeckel (1862–1943) heiratete Adalbert Ferdinand Wilhelm von Bredow (1859–1933)
+  folgebesitzer_später: Graf von und zu Westerholt und Gysenberg
+  enteignung_1945: 1945 enteignet, Flüchtlingsheim
+  neuerwerbung_1996: Alexander von Stechow erwarb Gutshaus und sanierte es
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1482
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: rittergut
+BEZEICHNUNG: Rittergut Liepe
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Liepe
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  erstmalige_erwähnung: 1353 als "Lyp"
+  besitzer_1375_1427: Familie Lochow
+  besitzer_ab_1427: Familie Bredow
+  stiftung_1886: nach Tod Friedrich Ludwig Wilhelm Graf von Bredow (1819–1886) in Familienstiftung
+  gutshaus_bau: 1855 neu erbaut, existiert nicht mehr
+  gedenkstätte_2006: Slawenburg errichtet zur Erinnerung (Landesgartenschau)
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1353
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Friedrich de La Motte Fouqué
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1777–1843
+  beruf: romantischer Dichter
+  wohnort_nennhausen: 1802–1833 in Nennhausen
+  bedeutung_fuer_ort: bewohnte Schloss Nennhausen und prägte kulturelle Identität
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1802
+GUELTIG_BIS: 1833
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Caroline de la Motte Fouqué
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  geburtsname: Caroline von Briest
+  lebensjahre: Dichterin
+  ehemann: Friedrich de La Motte Fouqué
+  bedeutung_fuer_ort: Erbin des Ritterguts Nennhausen, romantische Schriftsteller
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Friedrich Christoph von Briest
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1689–1754
+  beruf: preußischer Landrat
+  bedeutung_fuer_ort: ließ Schloss Nennhausen 1735–1737 aufwendig umbauen
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1735
+GUELTIG_BIS: 1737
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Jakob Friedrich von Briest
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1631–1703
+  beruf: erster Landrat des Havelländischen Kreises
+  bedeutung_fuer_ort: erwarb das Rittergut Nennhausen als erledigtes Lehen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Balthasar Köpke
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1646–1711
+  beruf: evangelischer Theologe
+  geburt: Nennhausen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: George Christoph von Briest
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1660–1715
+  beruf: preußischer Landrat
+  geburt: Nennhausen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Gustav von Rochow
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1792–1847
+  beruf: Politiker, preußischer Innenminister
+  geburt: Nennhausen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Georg Hille
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1841–1911
+  beruf: Historiker
+  geburt: Liepe
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Walther Wecke
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1885–1943
+  beruf: General der Luftwaffe im Zweiten Weltkrieg
+  geburt: Nennhausen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Willi Beuster
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1898–1982
+  beruf: Gewerkschafter, Lokalpolitiker (KPD/SED), Widerstandskämpfer gegen das NS-Regime
+  geburt: Bamme
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Rolf Weber
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: seit 1953
+  beruf: Fußballspieler in der DDR-Oberliga
+  geburt: Bamme
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: bürgermeister
+BEZEICHNUNG: Brigitte Noël
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  amtszeit: 1998–2024
+  partei: Die Linke
+  wahl_2019: ohne Gegenkandidat mit 76,7 % der gültigen Stimmen
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1998
+GUELTIG_BIS: 2024
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: bürgermeister
+BEZEICHNUNG: Nadine Trägenap
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  amtszeit_beginn: seit 2024
+  amtsdauer: 5 Jahre
+  partei: Zukunft für die Gemeinde Nennhausen
+  wahl_2024: ohne Gegenkandidat mit 86,0 % der gültigen Stimmen
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2024
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: gemeindevertretung
+BEZEICHNUNG: Gemeindevertretung Nennhausen
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  zusammensetzung: 12 Gemeindevertretern + ehrenamtliche Bürgermeisterin
+  wahl_2024_beteiligung: 69,6 %
+  wahl_2024_ergebnis_führende_partei: Zukunft für die Gemeinde Nennhausen 54,2 %, 7 Sitze
+  wahl_2024_ergebnis_zweite_partei: Gemeinsam vor Ort 40,2 %, 5 Sitze
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: bevölkerung
+BEZEICHNUNG: Bevölkerung Nennhausen
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  einwohner_2024: 1768
+  einwohner_2023: 1782
+  einwohner_2022: 1789
+  einwohner_2021: 1802
+  einwohner_2020: 1814
+  bevölkerungstrend: leicht rückläufig
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortschaft_umgebung
+BEZEICHNUNG: Rathenow
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  entfernung_nennhausen: 14 km westlich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortschaft_umgebung
+BEZEICHNUNG: Brandenburg an der Havel
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Nennhausen | Wikipedia
+EIGENSCHAFTEN:
+  entfernung_nennhausen: ca. 25 km südlich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95

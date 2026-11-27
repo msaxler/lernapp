@@ -5620,6 +5620,251 @@ window.QA_DATEN = {
 "lon": 7.85,
 "karten": [
 {
+"facette": "FREIZEIT",
+"charakteristikum": "Zinnfigurenmuseum im mittelalterlichen Stadttor",
+"rang": 25,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
+"frage": "Ein Museum der Altstadt steckt in einem alten Wehrbau. Welches dieser vier gibt es dort?",
+"optionen": [
+"Ein Glockenmuseum im Pulverturm",
+"Ein Zinnfigurenmuseum im Schwabentor",
+"Ein Waffenmuseum im Martinstor",
+"Ein Uhrenmuseum in der Alten Wache"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Waffenmuseum im Martinstor läge nahe, denn Stadttore dienten der Verteidigung. Im Schwabentor aber, einem ehemaligen Wehrturm, zeigt die Zinnfigurenklause bemalte Zinnfiguren in Dioramen, also kleinen Schaubildern: Badische Revolution, Hexenverfolgung, Märchen und Sagen. Gegossen und bemalt hat sie eine Freiburger Gruppe in Kleinstarbeit. Von außen sieht man nur das Tor, drinnen stecken Geschichten aus Baden im Kleinformat. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/zinnfigurenklause; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "444-altstadt-freiburg/v0.9-tief2/1",
+"punkt": [
+47.99303,
+7.85429,
+"Zinnfigurenklause"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Witwensitz einer Gräfin auf Bastion",
+"rang": 27,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
+"frage": "Das Colombischlössle steht auf einer ehemaligen französischen Bastion. Wofür ließ eine Gräfin die Villa bauen?",
+"optionen": [
+"Sie baute es als Jagdschloss für Ausritte.",
+"Sie baute es als Schule für Adelstöchter.",
+"Sie baute es als Witwensitz.",
+"Sie baute es als Gästehaus für Fürsten."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Schlössle klingt nach Jagdschloss. Bauen ließ die Villa aber die Gräfin von Zea Bermudez y Colombi als Witwensitz, also als Wohnsitz einer Witwe, auf einer ehemaligen französischen Bastion. Heute zeigt dort das Archäologische Museum Funde von der Steinzeit bis zum Mittelalter. Ringsum liegt eine weitläufige Parkanlage mit Blumenbeeten, Springbrunnen und Skulpturen. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/colombischloessle-archaeologisches-museum",
+"faktencheck": "korrigiert",
+"id": "444-altstadt-freiburg/v0.9-tief2/2",
+"punkt": [
+47.99774,
+7.84615,
+"Colombischlössle – Archäologisches Museum"
+],
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Fasnetmuseum im Zunfthaus der Narren",
+"rang": 29,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
+"frage": "Hinter den Fassaden der Altstadt liegen viele Sammlungen. Welches dieser vier Dinge gibt es dort?",
+"optionen": [
+"Ein Orgelmuseum in einer Kirche",
+"Ein Bergbaumuseum im Gewölbekeller",
+"Ein Weihnachtsmuseum mit Krippen",
+"Ein Fasnetmuseum im Zunfthaus der Narren"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Weihnachtsmuseum mit Krippen läge nahe, denn am Münster erwartet man kirchliche Sammlungen. Das Haus zum Grünen Jaspis ist aber das Zunfthaus der Narren. Sein Fasnetmuseum zeigt Häs, also Narrenkostüme, benäht mit Stroh, Schindeln oder Korken, dazu handgeschnitzte Holzmasken. An den Kostümen kann man ablesen, zu welcher Zunft jemand gehört. So ist in der Altstadt das ganze Jahr Fasnet. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/fasnetmuseum-im-zunfthaus-der-narren; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "444-altstadt-freiburg/v0.9-tief2/3",
+"punkt": [
+47.9965,
+7.84818,
+"Fasnetmuseum im Zunfthaus der Narren"
+],
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "geschwungene Handwerkergasse unter Blauregen",
+"rang": 30,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
+"frage": "Die Konviktstraße ist eine alte Handwerkergasse der Altstadt. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Viele ihrer Häuser wurden wegen schlechter Bausubstanz abgerissen.",
+"Beim Wiederaufbau wurde ihr Verlauf schnurgerade begradigt.",
+"Im Sommer rankt Blauregen wie eine Girlande."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein begradigter Verlauf klingt plausibel, denn beim Wiederaufbau alter Straßen wurde oft Platz für den Verkehr geschaffen. In der Konviktstraße wurden zwar viele Häuser wegen schlechter Bausubstanz abgerissen, doch der Neubau nahm Rücksicht auf die historische Struktur und behielt den geschwungenen Verlauf bei. So wirkt die alte Handwerkergasse wie gewachsen, auch wo die Häuser jünger sind. Die Lüge war 2.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/konviktstrasse",
+"faktencheck": "bestätigt",
+"id": "444-altstadt-freiburg/v0.9-tief2/4",
+"punkt": [
+47.99403,
+7.85459,
+"Konviktstraße"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Neues Rathaus war einst Universität",
+"rang": 22,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
+"frage": "Das Neue Rathaus ist älter als das Alte Rathaus. Wofür dienten seine Häuser, bevor die Stadt dort einzog?",
+"optionen": [
+"Sie waren das Kornhaus der Stadt.",
+"Die Universität lehrte in ihren Räumen.",
+"Sie waren das Zeughaus der Stadtwache.",
+"Sie dienten als Gästehaus für Kaiserbesuche."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Zeughaus klingt plausibel, denn Freiburg wurde zur Festungsstadt ausgebaut. Die Renaissance-Häuser mit ihrem Säulenportal wurden aber zum zentralen Gebäude der Universität; vorher war sie auf mehrere Häuser der Stadt verteilt. Erst spät zog zusätzlich das Rathaus ein, daher der Name. Man erkennt das Neue Rathaus an der weiß getünchten Fassade mit großen Erkern und Balkonen. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/alte-universitaet-1",
+"faktencheck": "korrigiert",
+"id": "444-altstadt-freiburg/v0.9-tief2/5",
+"punkt": [
+47.99539,
+7.84832,
+"Universität Freiburg - Alte Universität"
+],
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "blaue Stahlbrücke über die Bahngleise",
+"rang": 28,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
+"frage": "Eine Brücke führt von der Altstadt über die Gleise des Hauptbahnhofs. Wie nennen viele Freiburger die Wiwili-Brücke?",
+"optionen": [
+"Sie heißt im Volksmund Rote Brücke.",
+"Sie heißt im Volksmund Schwarze Brücke.",
+"Sie heißt im Volksmund Blaue Brücke.",
+"Sie heißt im Volksmund Grüne Brücke."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Schwarz läge nahe, denn stählerne Eisenbahnbrücken sind oft dunkel gestrichen. Die Wiwili-Brücke von Max Meckel ist aber eine auffällig blaue Fachwerkbrücke, ein Gerüst aus Stahlstreben; im Volksmund heißt sie Blaue Brücke. Sie steht unter Denkmalschutz und verbindet die Altstadt über die Gleise des Hauptbahnhofs mit dem Stühlinger. Wer mit dem Zug in Freiburg ankommt, fährt unter dem blauen Stahlgerüst hindurch. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/wiwili-bruecke",
+"faktencheck": "bestätigt",
+"id": "444-altstadt-freiburg/v0.9-tief2/6",
+"punkt": [
+47.99601,
+7.84003,
+"Wiwili-Brücke"
+],
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Planetarium mitten im Stadtzentrum",
+"rang": 23,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
+"frage": "Für Regentage bietet die Altstadt mehr als Museen. Welches dieser vier Dinge gibt es dort?",
+"optionen": [
+"Eine Eislaufhalle",
+"Ein Aquarium",
+"Eine Kletterhalle",
+"Ein Planetarium"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Eine Kletterhalle läge nahe, denn sie passt in eine Stadt mit vielen Studierenden. In der Altstadt steht aber das Planetarium Freiburg. Unter seiner Kuppel läuft ein Fulldome-Videosystem, eine Projektion über die ganze Kuppel, und macht den Saal zum Kosmoskino rundum. Für einen Stadtteil mit knapp 7.800 Einwohnern ist ein Planetarium ungewöhnlich; als Zentrum einer Großstadt bekommt die Altstadt auch solche Einrichtungen. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/planetarium-freiburg; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "444-altstadt-freiburg/v0.9-tief2/7",
+"punkt": [
+47.99914,
+7.84304,
+"Planetarium Freiburg"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Siegesgöttin aus französischen Geschützrohren",
+"rang": 24,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
+"frage": "Das Siegesdenkmal in der Altstadt wurde 1876 eingeweiht. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Sein Metall stammt aus französischen Geschützrohren.",
+"Oben steht eine Siegesgöttin mit Lorbeerkranz.",
+"Es feiert einen Sieg über die Schweden."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Die Schweden klingen plausibel, weil viele Denkmäler an weit zurückliegende Kriege erinnern. Das Siegesdenkmal feiert aber den Deutsch-Französischen Krieg; Badener sammelten dafür Spenden, und Bildhauer Karl Friedrich Moest gewann den öffentlichen Wettbewerb. Dazu passen die französischen Geschützrohre im Metall. Auch Sedan-, Moltke- und Wilhelmstraße im Sedanviertel erinnern in der Altstadt an diesen Krieg. Die Lüge war 3.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/siegesdenkmal",
+"faktencheck": "bestätigt",
+"id": "444-altstadt-freiburg/v0.9-tief2/8",
+"punkt": [
+47.99784,
+7.85293,
+"Siegesdenkmal"
+],
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Stadtbezirk der Alleinlebenden",
+"rang": 26,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
+"frage": "Altstadt-Mitte ist einer von zwei Stadtbezirken der Altstadt. Was hat er mehr als jeder andere Freiburger Stadtbezirk?",
+"optionen": [
+"Hier leben anteilig die meisten Familien mit Kindern.",
+"Hier gibt es je Einwohner die meisten Privatautos.",
+"Hier gibt es anteilig die meisten Einpersonenhaushalte.",
+"Hier bleiben die Bewohner am längsten wohnen."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Autos liegen nahe, weil im Zentrum viel Verkehr herrscht; bei privaten Pkw steht Altstadt-Mitte aber auf dem vorletzten Platz. Spitze ist der Bezirk bei den Einpersonenhaushalten: 74,9 Prozent, der höchste Wert Freiburgs. Familien mit Kindern sind dort so selten wie nirgends sonst. Das passt zu einem Zentrum mit Universität, Läden und Lokalen, in dem viele allein und nur wenige Jahre wohnen. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E-369397302/2463694/Stadtbezirksatlas%202025.pdf, Stand 31.12.2024",
+"faktencheck": "bestätigt",
+"id": "444-altstadt-freiburg/v0.9-tief2/10",
+"tisch": false
+},
+{
 "facette": "ALLTAG",
 "charakteristikum": "Markt auf dem einstigen Friedhof",
 "rang": 2,
@@ -6156,251 +6401,6 @@ window.QA_DATEN = {
 7.84892,
 "Martinstor"
 ],
-"tisch": false
-},
-{
-"facette": "FREIZEIT",
-"charakteristikum": "Zinnfigurenmuseum im mittelalterlichen Stadttor",
-"rang": 25,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
-"frage": "Ein Museum der Altstadt steckt in einem alten Wehrbau. Welches dieser vier gibt es dort?",
-"optionen": [
-"Ein Glockenmuseum im Pulverturm",
-"Ein Zinnfigurenmuseum im Schwabentor",
-"Ein Waffenmuseum im Martinstor",
-"Ein Uhrenmuseum in der Alten Wache"
-],
-"art": "richtig",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Ein Waffenmuseum im Martinstor läge nahe, denn Stadttore dienten der Verteidigung. Im Schwabentor aber, einem ehemaligen Wehrturm, zeigt die Zinnfigurenklause bemalte Zinnfiguren in Dioramen, also kleinen Schaubildern: Badische Revolution, Hexenverfolgung, Märchen und Sagen. Gegossen und bemalt hat sie eine Freiburger Gruppe in Kleinstarbeit. Von außen sieht man nur das Tor, drinnen stecken Geschichten aus Baden im Kleinformat. Richtig war 2.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/zinnfigurenklause; OpenStreetMap",
-"faktencheck": "bestätigt",
-"id": "444-altstadt-freiburg/v0.9-tief2/1",
-"punkt": [
-47.99303,
-7.85429,
-"Zinnfigurenklause"
-],
-"tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "Witwensitz einer Gräfin auf Bastion",
-"rang": 27,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
-"frage": "Das Colombischlössle steht auf einer ehemaligen französischen Bastion. Wofür ließ eine Gräfin die Villa bauen?",
-"optionen": [
-"Sie baute es als Jagdschloss für Ausritte.",
-"Sie baute es als Schule für Adelstöchter.",
-"Sie baute es als Witwensitz.",
-"Sie baute es als Gästehaus für Fürsten."
-],
-"art": "richtig",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Schlössle klingt nach Jagdschloss. Bauen ließ die Villa aber die Gräfin von Zea Bermudez y Colombi als Witwensitz, also als Wohnsitz einer Witwe, auf einer ehemaligen französischen Bastion. Heute zeigt dort das Archäologische Museum Funde von der Steinzeit bis zum Mittelalter. Ringsum liegt eine weitläufige Parkanlage mit Blumenbeeten, Springbrunnen und Skulpturen. Richtig war 3.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/colombischloessle-archaeologisches-museum",
-"faktencheck": "korrigiert",
-"id": "444-altstadt-freiburg/v0.9-tief2/2",
-"punkt": [
-47.99774,
-7.84615,
-"Colombischlössle – Archäologisches Museum"
-],
-"tisch": false
-},
-{
-"facette": "FREIZEIT",
-"charakteristikum": "Fasnetmuseum im Zunfthaus der Narren",
-"rang": 29,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
-"frage": "Hinter den Fassaden der Altstadt liegen viele Sammlungen. Welches dieser vier Dinge gibt es dort?",
-"optionen": [
-"Ein Orgelmuseum in einer Kirche",
-"Ein Bergbaumuseum im Gewölbekeller",
-"Ein Weihnachtsmuseum mit Krippen",
-"Ein Fasnetmuseum im Zunfthaus der Narren"
-],
-"art": "richtig",
-"loesung": 4,
-"rueckseite": "Du hattest [Option] getippt. Ein Weihnachtsmuseum mit Krippen läge nahe, denn am Münster erwartet man kirchliche Sammlungen. Das Haus zum Grünen Jaspis ist aber das Zunfthaus der Narren. Sein Fasnetmuseum zeigt Häs, also Narrenkostüme, benäht mit Stroh, Schindeln oder Korken, dazu handgeschnitzte Holzmasken. An den Kostümen kann man ablesen, zu welcher Zunft jemand gehört. So ist in der Altstadt das ganze Jahr Fasnet. Richtig war 4.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/fasnetmuseum-im-zunfthaus-der-narren; OpenStreetMap",
-"faktencheck": "bestätigt",
-"id": "444-altstadt-freiburg/v0.9-tief2/3",
-"punkt": [
-47.9965,
-7.84818,
-"Fasnetmuseum im Zunfthaus der Narren"
-],
-"tisch": false
-},
-{
-"facette": "LAGE",
-"charakteristikum": "geschwungene Handwerkergasse unter Blauregen",
-"rang": 30,
-"familie": "B",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
-"frage": "Die Konviktstraße ist eine alte Handwerkergasse der Altstadt. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
-"optionen": [
-"Viele ihrer Häuser wurden wegen schlechter Bausubstanz abgerissen.",
-"Beim Wiederaufbau wurde ihr Verlauf schnurgerade begradigt.",
-"Im Sommer rankt Blauregen wie eine Girlande."
-],
-"art": "luege",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Ein begradigter Verlauf klingt plausibel, denn beim Wiederaufbau alter Straßen wurde oft Platz für den Verkehr geschaffen. In der Konviktstraße wurden zwar viele Häuser wegen schlechter Bausubstanz abgerissen, doch der Neubau nahm Rücksicht auf die historische Struktur und behielt den geschwungenen Verlauf bei. So wirkt die alte Handwerkergasse wie gewachsen, auch wo die Häuser jünger sind. Die Lüge war 2.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/konviktstrasse",
-"faktencheck": "bestätigt",
-"id": "444-altstadt-freiburg/v0.9-tief2/4",
-"punkt": [
-47.99403,
-7.85459,
-"Konviktstraße"
-],
-"tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "Neues Rathaus war einst Universität",
-"rang": 22,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
-"frage": "Das Neue Rathaus ist älter als das Alte Rathaus. Wofür dienten seine Häuser, bevor die Stadt dort einzog?",
-"optionen": [
-"Sie waren das Kornhaus der Stadt.",
-"Die Universität lehrte in ihren Räumen.",
-"Sie waren das Zeughaus der Stadtwache.",
-"Sie dienten als Gästehaus für Kaiserbesuche."
-],
-"art": "richtig",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Ein Zeughaus klingt plausibel, denn Freiburg wurde zur Festungsstadt ausgebaut. Die Renaissance-Häuser mit ihrem Säulenportal wurden aber zum zentralen Gebäude der Universität; vorher war sie auf mehrere Häuser der Stadt verteilt. Erst spät zog zusätzlich das Rathaus ein, daher der Name. Man erkennt das Neue Rathaus an der weiß getünchten Fassade mit großen Erkern und Balkonen. Richtig war 2.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/alte-universitaet-1",
-"faktencheck": "korrigiert",
-"id": "444-altstadt-freiburg/v0.9-tief2/5",
-"punkt": [
-47.99539,
-7.84832,
-"Universität Freiburg - Alte Universität"
-],
-"tisch": false
-},
-{
-"facette": "INFRA",
-"charakteristikum": "blaue Stahlbrücke über die Bahngleise",
-"rang": 28,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
-"frage": "Eine Brücke führt von der Altstadt über die Gleise des Hauptbahnhofs. Wie nennen viele Freiburger die Wiwili-Brücke?",
-"optionen": [
-"Sie heißt im Volksmund Rote Brücke.",
-"Sie heißt im Volksmund Schwarze Brücke.",
-"Sie heißt im Volksmund Blaue Brücke.",
-"Sie heißt im Volksmund Grüne Brücke."
-],
-"art": "richtig",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Schwarz läge nahe, denn stählerne Eisenbahnbrücken sind oft dunkel gestrichen. Die Wiwili-Brücke von Max Meckel ist aber eine auffällig blaue Fachwerkbrücke, ein Gerüst aus Stahlstreben; im Volksmund heißt sie Blaue Brücke. Sie steht unter Denkmalschutz und verbindet die Altstadt über die Gleise des Hauptbahnhofs mit dem Stühlinger. Wer mit dem Zug in Freiburg ankommt, fährt unter dem blauen Stahlgerüst hindurch. Richtig war 3.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/wiwili-bruecke",
-"faktencheck": "bestätigt",
-"id": "444-altstadt-freiburg/v0.9-tief2/6",
-"punkt": [
-47.99601,
-7.84003,
-"Wiwili-Brücke"
-],
-"tisch": false
-},
-{
-"facette": "FREIZEIT",
-"charakteristikum": "Planetarium mitten im Stadtzentrum",
-"rang": 23,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
-"frage": "Für Regentage bietet die Altstadt mehr als Museen. Welches dieser vier Dinge gibt es dort?",
-"optionen": [
-"Eine Eislaufhalle",
-"Ein Aquarium",
-"Eine Kletterhalle",
-"Ein Planetarium"
-],
-"art": "richtig",
-"loesung": 4,
-"rueckseite": "Du hattest [Option] getippt. Eine Kletterhalle läge nahe, denn sie passt in eine Stadt mit vielen Studierenden. In der Altstadt steht aber das Planetarium Freiburg. Unter seiner Kuppel läuft ein Fulldome-Videosystem, eine Projektion über die ganze Kuppel, und macht den Saal zum Kosmoskino rundum. Für einen Stadtteil mit knapp 7.800 Einwohnern ist ein Planetarium ungewöhnlich; als Zentrum einer Großstadt bekommt die Altstadt auch solche Einrichtungen. Richtig war 4.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/planetarium-freiburg; OpenStreetMap",
-"faktencheck": "bestätigt",
-"id": "444-altstadt-freiburg/v0.9-tief2/7",
-"punkt": [
-47.99914,
-7.84304,
-"Planetarium Freiburg"
-],
-"tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "Siegesgöttin aus französischen Geschützrohren",
-"rang": 24,
-"familie": "B",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
-"frage": "Das Siegesdenkmal in der Altstadt wurde 1876 eingeweiht. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
-"optionen": [
-"Sein Metall stammt aus französischen Geschützrohren.",
-"Oben steht eine Siegesgöttin mit Lorbeerkranz.",
-"Es feiert einen Sieg über die Schweden."
-],
-"art": "luege",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Die Schweden klingen plausibel, weil viele Denkmäler an weit zurückliegende Kriege erinnern. Das Siegesdenkmal feiert aber den Deutsch-Französischen Krieg; Badener sammelten dafür Spenden, und Bildhauer Karl Friedrich Moest gewann den öffentlichen Wettbewerb. Dazu passen die französischen Geschützrohre im Metall. Auch Sedan-, Moltke- und Wilhelmstraße im Sedanviertel erinnern in der Altstadt an diesen Krieg. Die Lüge war 3.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/siegesdenkmal",
-"faktencheck": "bestätigt",
-"id": "444-altstadt-freiburg/v0.9-tief2/8",
-"punkt": [
-47.99784,
-7.85293,
-"Siegesdenkmal"
-],
-"tisch": false
-},
-{
-"facette": "LAGE",
-"charakteristikum": "Stadtbezirk der Alleinlebenden",
-"rang": 26,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
-"frage": "Altstadt-Mitte ist einer von zwei Stadtbezirken der Altstadt. Was hat er mehr als jeder andere Freiburger Stadtbezirk?",
-"optionen": [
-"Hier leben anteilig die meisten Familien mit Kindern.",
-"Hier gibt es je Einwohner die meisten Privatautos.",
-"Hier gibt es anteilig die meisten Einpersonenhaushalte.",
-"Hier bleiben die Bewohner am längsten wohnen."
-],
-"art": "richtig",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Autos liegen nahe, weil im Zentrum viel Verkehr herrscht; bei privaten Pkw steht Altstadt-Mitte aber auf dem vorletzten Platz. Spitze ist der Bezirk bei den Einpersonenhaushalten: 74,9 Prozent, der höchste Wert Freiburgs. Familien mit Kindern sind dort so selten wie nirgends sonst. Das passt zu einem Zentrum mit Universität, Läden und Lokalen, in dem viele allein und nur wenige Jahre wohnen. Richtig war 3.",
-"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E-369397302/2463694/Stadtbezirksatlas%202025.pdf, Stand 31.12.2024",
-"faktencheck": "bestätigt",
-"id": "444-altstadt-freiburg/v0.9-tief2/10",
 "tisch": false
 }
 ],
@@ -97730,6 +97730,699 @@ window.QA_DATEN = {
 "km_vom_vorigen": 16.2
 },
 {
+"slug": "506-uetze",
+"name": "Uetze",
+"lat": 52.46611,
+"lon": 10.20389,
+"karten": [
+{
+"facette": "ALLTAG",
+"charakteristikum": "restaurierte Bockwindmühle in Hänigsen",
+"rang": 6,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Uetze",
+"steckbrief": "Gemeinde mit rund 20.000 Einwohnern, 31 km nordwestlich von Braunschweig.",
+"frage": "Welches dieser vier Dinge gibt es in der Gemeinde Uetze?",
+"optionen": [
+"eine restaurierte Bockwindmühle",
+"eine Glashütte",
+"eine Porzellanmanufaktur",
+"eine Schokoladenfabrik"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Richtig ist die Bockwindmühle in Hänigsen: eine Windmühle, deren ganzes Gehäuse sich auf einem Bock in den Wind dreht. Eine Glashütte klingt auch plausibel, solche Betriebe standen oft auf dem Land. Ein Mühlenverein setzte sich für ihren Erhalt ein; sie wurde restauriert. Sie gehört zu den historischen Mühlen der Gemeinde; die übrigen sind Wassermühlen, Wind und Wasser trieben hier also Mahlwerke an. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.uetze.de/freizeit-kultur/tourismus/sehenswuerdigkeiten/; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "506-uetze/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Junkernhof, Sitz der Gutsherren",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Uetze",
+"steckbrief": "Gemeinde mit rund 20.000 Einwohnern, 31 km nordwestlich von Braunschweig.",
+"frage": "Der Junkernhof ist ein alter Fachwerkhof in Uetze. Wem diente er einst als Sitz?",
+"optionen": [
+"Dort wohnten die Pfarrer des Kirchspiels.",
+"Dort saßen die Gutsherren des Orts.",
+"Dort amtierte der Vogt des Landesherrn.",
+"Dort war eine Poststation mit Pferdewechsel."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Im Junkernhof saßen die Gutsherren von Uttensen. Ein Pfarrhof liegt nahe, denn stattliche Fachwerkhöfe gehörten oft der Kirche. Doch der Name verrät es: Junker nannte man adlige Gutsbesitzer. Der Hof erinnert daran, dass in Uetze einst Gutsherren saßen. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.uetze.de/freizeit-kultur/tourismus/sehenswuerdigkeiten/",
+"faktencheck": "korrigiert",
+"id": "506-uetze/v0.9/2",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Museumsbahn auf der Kalibahn",
+"rang": 4,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Uetze",
+"steckbrief": "Gemeinde mit rund 20.000 Einwohnern, 31 km nordwestlich von Braunschweig.",
+"frage": "Welches dieser vier Ausflugsziele gibt es in der Gemeinde Uetze?",
+"optionen": [
+"ein Hallenbad",
+"ein Planetarium",
+"eine Museumsbahn",
+"ein Marionettentheater"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Richtig ist die Museumsbahn Kali, eine Kleinbahn. Ein Hallenbad wäre für eine Gemeinde dieser Größe naheliegend, belegt sind hier aber Freibäder in Uetze und Hänigsen. Die Bahn trägt der Verein Kalibahn Niedersachsen Riedel. Ihr Name passt: In der Gemeinde stehen der Schacht Riedel von K+S und ein Bergwerksdenkmal mit Lore. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.uetze.de/freizeit-kultur/tourismus/heimatstuben/; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "506-uetze/v0.9/3",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Erse und Fuhse, Flüsse aus dem Harzvorland",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Uetze",
+"steckbrief": "Gemeinde mit rund 20.000 Einwohnern, 31 km nordwestlich von Braunschweig.",
+"frage": "Durch die Gemeinde Uetze fließen Erse und Fuhse, beide aus dem Harzvorland. Wo mündet die Fuhse?",
+"optionen": [
+"Sie mündet bei Celle in die Aller.",
+"Sie mündet bei Braunschweig in die Oker.",
+"Sie mündet bei Hildesheim in die Innerste.",
+"Sie mündet bei Nienburg in die Weser."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Die Fuhse mündet bei Celle in die Aller, die Erse mündet in die Fuhse. Die Oker liegt nahe, weil Braunschweig nicht weit ist. Doch beide Flüsse fließen ungefähr nach Norden. Uetze liegt damit an Wasser, das aus dem Harzvorland kommt und nordwärts zur Aller zieht. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Uetze",
+"faktencheck": "unsicher",
+"id": "506-uetze/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Kirchenneubau nach dem großen Dorfbrand",
+"rang": 2,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Uetze",
+"steckbrief": "Gemeinde mit rund 20.000 Einwohnern, 31 km nordwestlich von Braunschweig.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Uetze wurde einst zum Marktflecken erhoben.",
+"Die Johannes-der-Täufer-Kirche entwarf Conrad Wilhelm Hase.",
+"Die alte Kirche überstand den großen Dorfbrand."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Gelogen war die Sache mit dem Brand: Das Feuer zerstörte fast das ganze Dorf, auch die alte Kirche. Wer Hase kennt, konnte es ahnen: Der Baumeister des Historismus entwarf den Neubau. Nur der Junkernhof und die Gebäude ringsum blieben erhalten. So steht die Kirche dafür, wie Uetze nach dem Feuer neu entstand. Die Lüge war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Uetze",
+"faktencheck": "unsicher",
+"id": "506-uetze/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "viel Fläche, dünn besiedelt",
+"rang": 10,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Uetze",
+"steckbrief": "Gemeinde mit rund 20.000 Einwohnern, 31 km nordwestlich von Braunschweig.",
+"frage": "Uetze verteilt sich auf neun Ortsteile. Wie viele Einwohner kommen dort auf einen Quadratkilometer?",
+"optionen": [
+"unter 75",
+"75 bis unter 110",
+"110 bis unter 180",
+"180 und mehr"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. In Uetze leben 143 Einwohner je Quadratkilometer. Wer bei rund 20.000 Einwohnern an eine Kleinstadt denkt, schätzt leicht zu hoch: Sie verteilen sich auf knapp 141 Quadratkilometer. Zwischen den Ortsteilen liegen Felder, Wald und Seen, man sieht beim Vorbeifahren mehr Land als Häuser. Richtig war 3.",
+"quelle": "berechnet aus Einwohnerzahl (Wikidata P1082, Stand 2025-12-31) und Fläche (Wikidata P2046)",
+"faktencheck": "bestätigt",
+"id": "506-uetze/v0.9/7",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Zwiebelanbau und Zwiebelfest",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Uetze",
+"steckbrief": "Gemeinde mit rund 20.000 Einwohnern, 31 km nordwestlich von Braunschweig.",
+"frage": "Uetze feiert im September ein Fest, das nach einem hier angebauten Gemüse heißt. Nach welchem?",
+"optionen": [
+"Nach dem Spargel, der hier gestochen wird.",
+"Nach der Zwiebel, die hier angebaut wird.",
+"Nach der Kartoffel aus der Heide.",
+"Nach dem Grünkohl vom Feld."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Es ist das Zwiebelfest. Spargel liegt nahe, denn auch er wächst in der Region, doch seine Saison endet lange vor September. Die Zwiebel wird in Uetze angebaut und gab dem Fest ihren Namen. Für eine Landgemeinde ist das ein Markenzeichen: Die Zwiebel prägt hier Felder und Festkalender. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Uetze",
+"faktencheck": "korrigiert",
+"id": "506-uetze/v0.9/8",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Vollblutgestüt in Dahrenhorst",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Uetze",
+"steckbrief": "Gemeinde mit rund 20.000 Einwohnern, 31 km nordwestlich von Braunschweig.",
+"frage": "Der Buschhof in Uetze-Dahrenhorst ist laut Gemeinde über die Gemeindegrenzen hinaus bekannt. Wofür?",
+"optionen": [
+"Er ist eine große Straußenfarm.",
+"Er ist eine bekannte Bio-Käserei.",
+"Er züchtet Alpakas für Wanderungen.",
+"Er ist ein Gestüt für Vollblutpferde."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Der Buschhof ist ein Vollblutgestüt. Strauße oder Alpakas lägen nahe, weil solche Höfe auf dem Land oft Ausflügler anziehen. Hier aber werden Vollblüter gezüchtet, also Pferde für Galopprennen. Die Gemeinde sieht das Gestüt als Teil der Pferdetradition in Hänigsen und Uetze; in Dollbergen steht zudem eine Reithalle. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.uetze.de/freizeit-kultur/tourismus/reiten/; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "506-uetze/v0.9/9",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Skulptur markiert Höhenlinie",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Uetze",
+"steckbrief": "Gemeinde mit rund 20.000 Einwohnern, 31 km nordwestlich von Braunschweig.",
+"frage": "Oberhalb des Friedhofs in Obershagen wurde eine Skulptur namens Seezeichen aufgestellt. Was markiert sie?",
+"optionen": [
+"Sie markiert eine Höhenlinie im Gelände.",
+"Sie markiert den Mittelpunkt der Region Hannover.",
+"Sie markiert eine alte Grenze zweier Ämter.",
+"Sie markiert eine alte Handelsstraße."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Das Seezeichen markiert die Höhenlinie 45 Meter über Normalnull entlang der Burgdorfer Aue. Eine Grenze liegt nahe, denn Steine und Säulen auf Anhöhen waren oft Grenzzeichen. Hier aber zeigt die Skulptur eine Linie im Gelände; sie gehört zum Projekt Gartenregion Hannover. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.uetze.de/freizeit-kultur/tourismus/sehenswuerdigkeiten/",
+"faktencheck": "korrigiert",
+"id": "506-uetze/v0.9/10",
+"tisch": false
+}
+],
+"anschluss_von": "221-lehrte",
+"anschluss": [
+"Lehrte hat gut doppelt so viele Einwohner wie Uetze.",
+"Skulpturen namens Seezeichen stehen in Uetze und auch in Lehrte."
+],
+"anschluesse": {
+"221-lehrte": [
+"Lehrte hat gut doppelt so viele Einwohner wie Uetze.",
+"Skulpturen namens Seezeichen stehen in Uetze und auch in Lehrte."
+]
+},
+"ags": "03241018",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Gemeinde mit rund 20.000 Einwohnern auf knapp 141 km² am Südrand der Lüneburger Heide; Erse und Fuhse fließen hindurch."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Einst Marktflecken, nach einem Großbrand neu aufgebaut; seit der Gebietsreform 1974 gehören acht weitere Dörfer dazu."
+},
+{
+"facette": "ALLTAG",
+"text": "Zwiebel- und Spargelanbau, Schacht Riedel von K+S, Ölraffinerie von Avista Oil, Dollbergen Bioenergie, historische Mühlen."
+},
+{
+"facette": "FREIZEIT",
+"text": "Freibäder in Uetze und Hänigsen, Irenensee, Spreewaldseen, Erse-Park, Teerkuhlenmuseum, Regionsroute 11 und das Zwiebelfest."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhöfe Dollbergen und Dedenhausen an der Strecke Berlin–Lehrte, dazu die B 188, ein Gymnasium und eine Gesamtschule."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: CDU vor SPD und AfD; Wahlbeteiligung 86,1 Prozent, 2,7 Punkte über dem Landeswert."
+}
+],
+"km_vom_vorigen": 18.6
+},
+{
+"slug": "507-meinersen",
+"name": "Meinersen",
+"lat": 52.46667,
+"lon": 10.36667,
+"karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Künstlerresidenz im alten Amtshaus",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Meinersen",
+"steckbrief": "Gemeinde im Landkreis Gifhorn mit rund 8.000 Einwohnern, 25 km nordwestlich von Braunschweig.",
+"frage": "Das frühere Amtshaus an der Oker ist heute das Künstlerhaus Meinersen. Wer lebt und arbeitet dort?",
+"optionen": [
+"Ein Bildhauer, der das Haus gekauft hat.",
+"Niemand, es ist nur eine Ausstellungshalle.",
+"Die Verwaltung der Samtgemeinde Meinersen.",
+"Künstler aus aller Welt, jeweils ein Jahr."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Amtshaus lässt an Behörden denken, und die Verwaltung der Samtgemeinde sitzt tatsächlich im alten Amtsschreiberhaus. Im Amtshaus aber leben und arbeiten Stipendiaten. Gemeinde und Samtgemeinde schreiben das Stipendium international aus und geben Wohn- und Atelierraum für bis zu zwölf Monate. Was in dieser Zeit entsteht, zeigt meist eine Abschlussausstellung. Richtig war 4.",
+"quelle": "Ausschreibung Künstlerhaus Meinersen (Gemeinde und Samtgemeinde Meinersen)",
+"faktencheck": "korrigiert",
+"id": "507-meinersen/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Waldbrand 1975, fünf tote Feuerwehrmänner",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Meinersen",
+"steckbrief": "Gemeinde im Landkreis Gifhorn mit rund 8.000 Einwohnern, 25 km nordwestlich von Braunschweig.",
+"frage": "Im August 1975 geriet ein Waldbrand außer Kontrolle und zog auf Meinersen zu. Woran erinnert die Gedenkstätte östlich des Orts?",
+"optionen": [
+"Flammen schlossen Feuerwehrmänner in einem Wald ein.",
+"Ein Löschflugzeug stürzte beim Einsatz ab.",
+"Anwohner kamen auf der Flucht ums Leben.",
+"Das Feuer zerstörte ein ganzes Dorf."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Bei einem Feuer, das auf einen Ort zuläuft, fürchtet man zuerst um Häuser und Anwohner. Bei Meinersen traf es die Helfer: Am 10. August drehte der Wind, und die Flammen schlossen ein Löschfahrzeug im Wald ein. Fünf Feuerwehrmänner aus Fallersleben und Hohenhameln starben. Jedes Jahr am 10. August legen Feuerwehren am Gedenkstein im Wald östlich von Meinersen an der B 188 einen Kranz nieder. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Meinersen; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "507-meinersen/v0.9/2",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Oker-Fischtreppe für den Lachs",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Meinersen",
+"steckbrief": "Gemeinde im Landkreis Gifhorn mit rund 8.000 Einwohnern, 25 km nordwestlich von Braunschweig.",
+"frage": "An der Oker in Meinersen gibt es eine Fischtreppe. Welcher Fisch soll damit laut Gemeinde zurückkehren?",
+"optionen": [
+"Der Stör soll wieder die Oker hinaufziehen.",
+"Der Aal soll wieder die Oker hinaufziehen.",
+"Der Lachs soll wieder die Oker hinaufziehen.",
+"Der Wels soll wieder die Oker hinaufziehen."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Eine Fischtreppe ist eine Treppe aus kleinen Becken, über die Fische ein Wehr umgehen. Der Aal liegt nahe, er wandert ebenfalls zwischen Meer und Fluss. Die Gemeinde nennt aber den Lachs: Ihm soll die Anlage die Rückkehr in die Gewässer ermöglichen. An der Oker führt außerdem ein Naturerlebnispfad am alten Okerwehr vorbei zum Wasserspielplatz. Wer ihm folgt, lernt den Fluss als Lebensraum kennen. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.sg-meinersen.de/Samtgemeinde/Gemeinde-Meinersen/Wappen-Ortsplan-Geschichte/",
+"faktencheck": "korrigiert",
+"id": "507-meinersen/v0.9/4",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Bahnhof sieben Kilometer entfernt in Ohof",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Meinersen",
+"steckbrief": "Gemeinde im Landkreis Gifhorn mit rund 8.000 Einwohnern, 25 km nordwestlich von Braunschweig.",
+"frage": "Der Bahnhof Meinersen liegt an der Bahnlinie Hannover–Berlin. In welchem Teil der Gemeinde liegt er?",
+"optionen": [
+"Er liegt im Hauptort Meinersen.",
+"Er liegt im Ortsteil Ahnsen.",
+"Er liegt im Ortsteil Päse.",
+"Er liegt im Ortsteil Ohof."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Bahnhof mit dem Namen des Orts liegt meist im Ort selbst, daher die Theorie vom Hauptort. Der Bahnhof Meinersen aber liegt im Gemeindeteil Ohof, nicht im Hauptort. Von dort fahren direkte Züge nach Hannover, Wolfsburg und Gifhorn. Wer in Ohof aussteigt, ist also noch nicht im Ortskern von Meinersen. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.sg-meinersen.de/Samtgemeinde/Die-SG-im-Portrait/",
+"faktencheck": "korrigiert",
+"id": "507-meinersen/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Waage und Schwert erinnern ans Amtsgericht",
+"rang": 8,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Meinersen",
+"steckbrief": "Gemeinde im Landkreis Gifhorn mit rund 8.000 Einwohnern, 25 km nordwestlich von Braunschweig.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Die Waage im Wappen erinnert an einen Kornmarkt.",
+"Nach der ersten Burg entstand ein Schloss am anderen Okerufer.",
+"Das Gemeindewappen zeigt eine Waage und ein Schwert."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Eine Waage passt zu Handel und Markt, daran denkt man zuerst. In Meinersen steht sie aber mit einem Schwert im Wappen, und die Gemeinde erklärt: Die Waage soll an die Tätigkeit des Amtsgerichts erinnern. Das Gericht ist längst aufgehoben, die Erinnerung daran aber noch lebendig. Das Wappen steht auch auf der blau-weißen Gemeindeflagge. Und die Burg? Die erste stand am östlichen Okerufer, das spätere Schloss am westlichen. Die Lüge war 1.",
+"quelle": "Gemeinde-Webseite, www.sg-meinersen.de/Samtgemeinde/Gemeinde-Meinersen/Wappen-Ortsplan-Geschichte/",
+"faktencheck": "korrigiert",
+"id": "507-meinersen/v0.9/6",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "knapp 8.000 Einwohner in elf Ortsteilen",
+"rang": 9,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Meinersen",
+"steckbrief": "Gemeinde im Landkreis Gifhorn mit elf Ortsteilen auf rund 54 Quadratkilometern, 25 km nordwestlich von Braunschweig.",
+"frage": "Wie viele Einwohner hat die Gemeinde Meinersen?",
+"optionen": [
+"unter 5.000",
+"5.000 bis unter 10.000",
+"10.000 bis unter 20.000",
+"20.000 und mehr"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Meinersen gibt einer ganzen Samtgemeinde den Namen, das lässt größer schätzen. Die Gemeinde selbst zählte Ende 2025 knapp 8.000 Einwohner. Verteilt auf elf Ortsteile und rund 54 Quadratkilometer sind das etwa 150 je Quadratkilometer: ländlich, aber kein leeres Heidedorf. Richtig war 2.",
+"quelle": "Wikidata P1082, Stand 2025-12-31",
+"faktencheck": "bestätigt",
+"id": "507-meinersen/v0.9/7",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Lichtkunst-Pyramiden am Rathaus",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Meinersen",
+"steckbrief": "Gemeinde im Landkreis Gifhorn mit rund 8.000 Einwohnern, 25 km nordwestlich von Braunschweig.",
+"frage": "In Meinersen gibt es „Die Pyramiden von Meinersen“. Was verbirgt sich dahinter?",
+"optionen": [
+"Es ist eine Lichtkunstskulptur eines Berliner Künstlers.",
+"Es sind alte Grabhügel in der Heide.",
+"Es sind spitze Sandhalden einer alten Kiesgrube.",
+"Es sind gestapelte Strohballen eines Bauernhofs."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Bei Pyramiden in der Heide denkt man an Grabhügel oder Sandhalden. Die Pyramiden von Meinersen aber sind eine Lichtkunstskulptur des Berliner Künstlers Günter Ries am Rathaus. Von ihm stammt auch „Das blaue Haus“ am Künstlerhaus, das nur zu besonderen Anlässen zu sehen ist. Die Gemeinde nennt beide echte Hingucker und führt sie unter ihren Sehenswürdigkeiten. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.sg-meinersen.de/Samtgemeinde/Gemeinde-Meinersen/Wappen-Ortsplan-Geschichte/",
+"faktencheck": "korrigiert",
+"id": "507-meinersen/v0.9/8",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Päse holte europäisches Dorf-Gold",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Meinersen",
+"steckbrief": "Gemeinde im Landkreis Gifhorn mit rund 8.000 Einwohnern, 25 km nordwestlich von Braunschweig.",
+"frage": "Der Ortsteil Päse mit gut 470 Einwohnern holte 2002 eine Goldmedaille. Wofür?",
+"optionen": [
+"Seine Blaskapelle bekam Gold beim Europäischen Musikfest.",
+"Sein Heidehonig bekam Gold auf der Grünen Woche.",
+"Das Dorf bekam Gold im Europawettbewerb Entente Florale.",
+"Seine Kartoffeln bekamen Gold bei der Landesschau."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Gold für ein kleines Dorf klingt nach Verein oder Hofprodukt. Päse aber holte es als ganzes Dorf: beim europäischen Wettbewerb Entente Florale, der Grün und Lebensqualität in Orten bewertet. Schon 2001 hatte Päse Gold beim Bundeswettbewerb „Unser Dorf soll schöner werden“ gewonnen. Die Gemeinde nennt Päse ein Dorf mit Modellcharakter. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.sg-meinersen.de/Samtgemeinde/Gemeinde-Meinersen/Wappen-Ortsplan-Geschichte/",
+"faktencheck": "korrigiert",
+"id": "507-meinersen/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "506-uetze",
+"anschluss": [
+"Uetze hat gut zweieinhalbmal so viele Einwohner wie Meinersen.",
+"Die Gemeinde Meinersen grenzt direkt an die Gemeinde Uetze."
+],
+"anschluesse": {
+"506-uetze": [
+"Uetze hat gut zweieinhalbmal so viele Einwohner wie Meinersen.",
+"Die Gemeinde Meinersen grenzt direkt an die Gemeinde Uetze."
+]
+},
+"ags": "03151017",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Gemeinde im Landkreis Gifhorn zwischen Aller und Oker in der Südheide, 25 km nordwestlich von Braunschweig."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Einst Burg an der Oker, später Sitz von Amt und Amtsgericht; Gedenkstein für den Waldbrand 1975."
+},
+{
+"facette": "ALLTAG",
+"text": "Knapp 8.000 Einwohner auf 54 Quadratkilometern in elf Ortsteilen; Wassermühle an der Oker, Betrieb Holz-Heuer."
+},
+{
+"facette": "FREIZEIT",
+"text": "Waldbad, Künstlerhaus, Kanustation in Seershausen, Maislabyrinth, Gifhorner Südheide Rundweg mit fast 200 Kilometern."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof an der Berlin-Lehrter Eisenbahn im Ortsteil Ohof, Bundesstraßen 188 und 214, Grundschule, Realschule, Gymnasium."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025 in der Samtgemeinde: CDU vor AfD und SPD, Wahlbeteiligung 86,2 Prozent, über Landesschnitt."
+}
+],
+"km_vom_vorigen": 11.0
+},
+{
+"slug": "508-leiferde",
+"name": "Leiferde",
+"lat": 52.43889,
+"lon": 10.43861,
+"karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Karpfen im Wappen, Karpfenzucht im Moor",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Leiferde",
+"steckbrief": "Leiferde hat gut 4.200 Einwohner und liegt 20 km nördlich von Braunschweig.",
+"frage": "Im Wappen von Leiferde schwimmt ein silberner Karpfen auf blauem Grund. Wofür steht er laut Gemeinde?",
+"optionen": [
+"Er erinnert an einen alten Fischmarkt.",
+"Er stammt aus einem früheren Klosterwappen.",
+"Er steht für die Karpfenzucht im Moor.",
+"Er erinnert an eine Sage vom Fluss."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Fisch im Wappen lässt an Fluss und Fischer denken. Der Karpfen steht aber für das Viehmoor und die dort betriebene Karpfenzucht. Das Wappen erzählt also von einem Moor und seiner Nutzung, nicht von einem Fluss. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.sg-meinersen.de/Samtgemeinde/Gemeinde-Leiferde/Wappen-und-Geschichte/",
+"faktencheck": "korrigiert",
+"id": "508-leiferde/v0.9/1",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "NABU-Artenschutzzentrum auf altem Molkereigelände",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Leiferde",
+"steckbrief": "Die Gemeinde Leiferde hat gut 4.200 Einwohner und liegt 20 km nördlich von Braunschweig.",
+"frage": "In Leiferde gibt es ein Artenschutzzentrum des NABU. Auf welchem früheren Gelände liegt es heute?",
+"optionen": [
+"Auf einem ehemaligen Kasernengelände.",
+"Auf dem Gelände einer alten Ziegelei.",
+"Auf einem früheren Gutshof am Dorfrand.",
+"Auf dem Gelände einer früheren Molkerei."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Kasernen und Gutshöfe liegen nahe, weil dort viel Platz für Gehege frei wird. Das Zentrum liegt aber auf dem Gelände einer ehemaligen Molkerei. Ursprünglich pflegt es Vögel, das besondere Augenmerk gilt den Störchen. Heute nimmt es auch geschmuggelte oder vernachlässigte exotische Tiere auf. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.sg-meinersen.de/Samtgemeinde/Gemeinde-Leiferde/Wappen-und-Geschichte/",
+"faktencheck": "korrigiert",
+"id": "508-leiferde/v0.9/2",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Ölpumpe als Erinnerung an Ölförderung",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Leiferde",
+"steckbrief": "Leiferde hat gut 4.200 Einwohner und liegt 20 km nördlich von Braunschweig.",
+"frage": "Gegenüber dem Dorfgemeinschaftshaus in Leiferde steht eine alte Pumpe als Industriedenkmal. Woran erinnert sie?",
+"optionen": [
+"An die frühere Wasserversorgung des Dorfs.",
+"An die Zeit der Ölförderung im Ort.",
+"An eine frühere Brauerei im Ort.",
+"An eine Zuckerfabrik der Umgebung."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Eine Pumpe im Dorf lässt zuerst an Brunnen und Wasser denken, solche Schwengelpumpen stehen in vielen Orten. Diese Förderpumpe erinnert aber an die Zeit, als in Leiferde Öl gefördert wurde. Wer am Dorfgemeinschaftshaus vorbeifährt, sieht so ein Stück Industriegeschichte, das man einem Ort mit gut 4.200 Einwohnern kaum zutraut. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.sg-meinersen.de/Samtgemeinde/Gemeinde-Leiferde/Wappen-und-Geschichte/; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "508-leiferde/v0.9/4",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "verheerender Waldbrand von 1975",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Leiferde",
+"steckbrief": "Leiferde hat gut 4.200 Einwohner und liegt 20 km nördlich von Braunschweig.",
+"frage": "Im August 1975 wütete zwischen Leiferde und Meinersen ein verheerender Waldbrand, bei dem fünf Menschen starben. Wer waren die Toten?",
+"optionen": [
+"Es waren Bewohner eines Hofs im Brandgebiet.",
+"Es waren Soldaten, die beim Löschen halfen.",
+"Es waren Feuerwehrmänner aus Wehren anderer Orte.",
+"Es waren Waldarbeiter, die das Feuer einschloss."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Bei Waldbränden denkt man zuerst an Menschen, die vom Feuer überrascht werden, an Anwohner oder Waldarbeiter. Die fünf Toten waren aber Feuerwehrmänner der Freiwilligen Feuerwehren Wolfsburg-Fallersleben und Hohenhameln. Dass gerade auswärtige Helfer starben, zeigt, wie weit über Leiferde hinaus dieser Brand Kräfte band. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Leiferde",
+"faktencheck": "unsicher",
+"id": "508-leiferde/v0.9/5",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Bahnhof abseits mit eigener Siedlung",
+"rang": 8,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Leiferde",
+"steckbrief": "Leiferde hat gut 4.200 Einwohner und liegt 20 km nördlich von Braunschweig.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Der Bahnhof liegt an der Strecke Berlin–Lehrte.",
+"Der Bahnhof liegt mitten im alten Dorfkern.",
+"Am Bahnhof wuchs nach Kriegsende eine Siedlung."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Bei Dörfern stellt man sich den Bahnhof oft in der Mitte vor. Der Bahnhof Leiferde liegt aber zwei Kilometer nördlich des Dorfes an der Strecke Berlin–Lehrte. Um ihn wuchs nach dem Zweiten Weltkrieg mit Flüchtlingen aus den ehemaligen Ostgebieten die Bahnhofssiedlung. So hat Leiferde zwei Teile: das alte Dorf und die jüngere Siedlung an der Bahn. Die Lüge war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Leiferde",
+"faktencheck": "unsicher",
+"id": "508-leiferde/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "kompaktes Gemeindegebiet von gut 28 km²",
+"rang": 10,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Leiferde",
+"steckbrief": "Leiferde hat gut 4.200 Einwohner und liegt 20 km nördlich von Braunschweig.",
+"frage": "Wie groß ist das Gemeindegebiet von Leiferde?",
+"optionen": [
+"unter 30 km²",
+"30 bis unter 45 km²",
+"45 bis unter 60 km²",
+"60 km² und mehr"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Gemeinden mit Moor- und Heideflächen wirken weitläufig, darum liegt eine größere Fläche nahe. Leiferde umfasst aber nur gut 28 Quadratkilometer. Bei gut 4.200 Einwohnern leben dort damit etwa 150 Menschen je Quadratkilometer. Richtig war 1.",
+"quelle": "Wikidata P2046; Einwohner Wikidata P1082, Stand 2025-12-31",
+"faktencheck": "bestätigt",
+"id": "508-leiferde/v0.9/7",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Viehmoor als Brut- und Rastgebiet",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Leiferde",
+"steckbrief": "Leiferde hat gut 4.200 Einwohner und liegt 20 km nördlich von Braunschweig.",
+"frage": "In Leiferde liegt das Naturschutzgebiet Viehmoor, eine kultivierte Moorfläche. Wofür ist es heute überregional bekannt?",
+"optionen": [
+"Es ist für Moorbadekuren bekannt.",
+"Es ist für Steinzeitfunde bekannt.",
+"Es ist für ein großes Moorfest bekannt.",
+"Es ist für seine artenreiche Vogelwelt bekannt."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Bei einem Moor denkt man an Torf, Moorbäder oder Funde aus alter Zeit. Das Viehmoor ist aber heute überregional für seinen Artenreichtum in der Vogelwelt bekannt. Es gilt als wichtiges Brut- und Rastgebiet für seltene Vogelarten in Niedersachsen. Wer durch Leiferde fährt, ist also nah an einem Naturschutzgebiet, das man weit über den Ort hinaus kennt. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.sg-meinersen.de/Samtgemeinde/Gemeinde-Leiferde/Wappen-und-Geschichte/; www.sg-meinersen.de/Bildung-Freizeit/Tourismus/",
+"faktencheck": "korrigiert",
+"id": "508-leiferde/v0.9/10",
+"tisch": false
+}
+],
+"anschluss_von": "507-meinersen",
+"anschluss": [
+"Meinersen hat fast doppelt so viele Einwohner wie Leiferde.",
+"Leiferde unterstand im Mittelalter den Edelherren von Meinersen."
+],
+"anschluesse": {
+"507-meinersen": [
+"Meinersen hat fast doppelt so viele Einwohner wie Leiferde.",
+"Leiferde unterstand im Mittelalter den Edelherren von Meinersen."
+]
+},
+"ags": "03151015",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Leiferde liegt 20 km nördlich von Braunschweig zwischen Aller und Oker, gut 28 km² groß, mit Viehmoor und Fahler Heide."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Im Mittelalter unter den Edelherren von Meinersen. Das Wappen zeigt einen Karpfen, und 1975 wütete ein verheerender Waldbrand."
+},
+{
+"facette": "ALLTAG",
+"text": "Eine Ölpumpe erinnert an die Ölförderung, eine Windmühlen-Skulptur an die alte Kornmühle. Am Bahnhof wuchs eine Siedlung."
+},
+{
+"facette": "FREIZEIT",
+"text": "NABU-Artenschutzzentrum mit Storchenpflege, Kirche St. Viti, Sporthalle, Schützenhaus, Gifhorner Südheide Rundweg und Großer Rundweg."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof Leiferde bei Gifhorn an der Strecke Berlin–Lehrte, eine Grundschule, Kennzeichen GF, Postleitzahl 38542."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025 in der Samtgemeinde Meinersen: CDU vorn, Wahlbeteiligung 86,2 Prozent, klar über dem Landeswert."
+}
+],
+"km_vom_vorigen": 5.8
+},
+{
 "slug": "222-gifhorn",
 "name": "Gifhorn",
 "lat": 52.48861,
@@ -97915,24 +98608,198 @@ window.QA_DATEN = {
 "tisch": false
 }
 ],
-"anschluss_von": "221-lehrte",
-"anschluss": [
-"Einwohner: Lehrte zählt rund 1.300 mehr als Gifhorn.",
-"Wahlbeteiligung 2025: In Lehrte 84,1 Prozent, in Gifhorn 80,4 Prozent."
-],
+"anschluss_von": "508-leiferde",
+"anschluss": [],
 "anschluesse": {
 "223-wolfsburg": [
 "Kreisgrenze: Wolfsburg ist kreisfrei, Gifhorn gehört zum Landkreis Gifhorn.",
 "Wolfsburg hat dreimal so viele Einwohner wie Gifhorn."
-],
-"221-lehrte": [
-"Einwohner: Lehrte zählt rund 1.300 mehr als Gifhorn.",
-"Wahlbeteiligung 2025: In Lehrte 84,1 Prozent, in Gifhorn 80,4 Prozent."
 ]
 },
 "ags": "03151009",
 "ortsteil": false,
-"km_vom_vorigen": 40.7
+"km_vom_vorigen": 9.2
+},
+{
+"slug": "509-calberlah",
+"name": "Calberlah",
+"lat": 52.42472,
+"lon": 10.61639,
+"karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Freibad mit Springerbecken im Dorf",
+"rang": 2,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Calberlah",
+"steckbrief": "Gemeinde mit gut 5.000 Einwohnern, 11 km westlich von Wolfsburg.",
+"frage": "Welches dieser vier Dinge gibt es in der Gemeinde Calberlah?",
+"optionen": [
+"ein Freibad mit Springerbecken",
+"ein Hallenbad",
+"ein Heimatmuseum",
+"eine Burgruine"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Gebadet wird in Calberlah unter freiem Himmel: Im Ortsteil Edesbüttel liegt ein Freibad mit Schwimmer-, Nichtschwimmer-, Plansch- und Springerbecken, alle grundlegend erneuert. Ein Hallenbad liegt als Tipp nahe, weil man es aus Städten kennt; OpenStreetMap verzeichnet in der Gemeinde keines. Für eine Gemeinde mit gut 5.000 Einwohnern ist ein Bad mit Sprungbecken viel; es gilt als beliebter Treffpunkt für Groß und Klein. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.isenbuettel.de/Freizeit-und-Kultur/Freibad-Edesbüttel/; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "509-calberlah/v0.9/1",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Abzweig des Elbe-Seitenkanals",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Calberlah",
+"steckbrief": "Gemeinde mit gut 5.000 Einwohnern im Landkreis Gifhorn, 11 km westlich von Wolfsburg.",
+"frage": "Auf dem Gebiet von Calberlah begegnen sich zwei große Kanäle. Wie hängen sie dort zusammen?",
+"optionen": [
+"Der Mittellandkanal überquert den Elbe-Seitenkanal auf einer Brücke.",
+"Ein kurzer Stichkanal verbindet die beiden Kanäle.",
+"Der Elbe-Seitenkanal zweigt vom Mittellandkanal ab.",
+"Der Mittellandkanal heißt ab Calberlah Elbe-Seitenkanal."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Bei Calberlah zweigt der Elbe-Seitenkanal vom Mittellandkanal ab. Eine Kanalbrücke liegt als Tipp nahe, weil man solche Kreuzungen von Wasserstraßen kennt; hier aber beginnt der eine Kanal am anderen. Für eine Gemeinde mit gut 5.000 Einwohnern ist das ein ungewöhnlicher Knoten: Von hier führt die Wasserstraße Richtung Elbe. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Calberlah",
+"faktencheck": "unsicher",
+"id": "509-calberlah/v0.9/3",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Hochfläche Papenteich zwischen zwei Rieden",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Calberlah",
+"steckbrief": "Gemeinde mit gut 5.000 Einwohnern, 11 km westlich von Wolfsburg.",
+"frage": "Calberlah liegt zwischen zwei Bächen, der Hehlenriede und der Mühlenriede. Wo liegt der Ort landschaftlich?",
+"optionen": [
+"Der Ort liegt in der Niederung des Drömlings.",
+"Der Ort liegt im Hügelland am Elm.",
+"Der Ort liegt in der Hildesheimer Börde.",
+"Der Ort liegt auf der Hochfläche Papenteich."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Calberlah liegt auf der Hochfläche Papenteich, zwischen Hehlenriede und Mühlenriede. Der Drömling liegt als Tipp nahe, denn Bäche und Moore klingen nach Niederung, und das Naturschutzgebiet Barnbruch reicht sogar ins Gemeindegebiet. Beim Vorbeifahren wirkt Calberlah flach; „Hochfläche“ meint hier eine leicht erhöhte, ebene Platte zwischen den Bächen. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Calberlah; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "509-calberlah/v0.9/4",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Bahnhof, an dem Fernzüge durchrauschen",
+"rang": 3,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Calberlah",
+"steckbrief": "Gemeinde im Landkreis Gifhorn mit gut 5.000 Einwohnern, 11 km westlich von Wolfsburg.",
+"frage": "Welches dieser vier Dinge gibt es in Calberlah?",
+"optionen": [
+"ein Bahnhof",
+"eine Rehaklinik",
+"eine Privatbrauerei",
+"ein Wasserschloss"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Calberlah hat seit 1904 einen Bahnhof an der Strecke Berlin–Lehrte. Eine Rehaklinik liegt als Tipp nahe, weil ruhige Dörfer im Grünen oft eine haben. Besonders ist, was nicht hält: Am Bahnhof führt die Schnellfahrstrecke Hannover–Berlin vorbei, ihre Fernzüge fahren ohne Halt durch. Für eine Gemeinde mit gut 5.000 Einwohnern heißt das: Fernzüge sieht man, einsteigen kann man hier nicht. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Calberlah; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "509-calberlah/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Gemeinde aus mehreren -büttel-Dörfern",
+"rang": 7,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Calberlah",
+"steckbrief": "Gemeinde mit gut 5.000 Einwohnern, 11 km westlich von Wolfsburg.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Edesbüttel wurde erst 1994 nach Calberlah eingemeindet.",
+"Eine Urkunde von 1318 nennt den Ort Kaluerlege.",
+"Ein 970 Meter langer Bahntunnel unterquert den Elbe-Seitenkanal."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Edesbüttel gehört längst zu Calberlah: Schon 1965 schloss es sich mit Calberlah, Allenbüttel, Jelpke und Wettmershagen zur Samtgemeinde Calberlah zusammen, 1969 kam Allerbüttel dazu. 1994 klingt plausibel, weil man Neuordnungen gern mit der Wendezeit verbindet; Calberlah lag aber im Westen. Heute besteht die Gemeinde mit gut 5.000 Einwohnern aus mehreren Dörfern, viele mit der Endung -büttel. Die Lüge war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Calberlah",
+"faktencheck": "korrigiert",
+"id": "509-calberlah/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "flach, aber gut 60 m hoch",
+"rang": 6,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Calberlah",
+"steckbrief": "Gemeinde in Niedersachsen mit gut 5.000 Einwohnern, 11 km westlich von Wolfsburg.",
+"frage": "Wie hoch über dem Meeresspiegel liegt Calberlah?",
+"optionen": [
+"unter 20 m",
+"20 bis unter 50 m",
+"50 bis unter 100 m",
+"100 m und mehr"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Calberlah liegt auf 66 bis 67 Metern über dem Meer; die Quellen nennen beide Werte. Wer an die flache Gegend um Wolfsburg denkt, tippt leicht tiefer, doch so weit von der Küste steigt das Land allmählich an. Beim Vorbeifahren wirkt die Gegend flach; die Höhe merkt man erst im Vergleich mit Küstenorten, die kaum über dem Meer liegen. Richtig war 3.",
+"quelle": "Wikidata P2044; dewiki Infobox; GeoNames 2940416",
+"faktencheck": "bestätigt",
+"id": "509-calberlah/v0.9/7",
+"tisch": false
+}
+],
+"anschluss_von": "222-gifhorn",
+"anschluss": [
+"Gifhorn hat gut achtmal so viele Einwohner wie Calberlah.",
+"Calberlah liegt Luftlinie sechs Kilometer näher an Wolfsburg als Gifhorn."
+],
+"anschluesse": {
+"222-gifhorn": [
+"Gifhorn hat gut achtmal so viele Einwohner wie Calberlah.",
+"Calberlah liegt Luftlinie sechs Kilometer näher an Wolfsburg als Gifhorn."
+]
+},
+"ags": "03151006",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Gut 5.000 Einwohner, 11 Kilometer westlich von Wolfsburg, auf der Hochfläche Papenteich, 66 bis 67 Meter hoch."
+},
+{
+"facette": "GESCHICHTE",
+"text": "1318 erstmals als Kaluerlege urkundlich erwähnt; seit 1974 gehören Edesbüttel, Allenbüttel, Allerbüttel, Jelpke und Wettmershagen dazu."
+},
+{
+"facette": "FREIZEIT",
+"text": "Freibad Edesbüttel, Ballonzentrum am Tankumsee, Fernwanderweg E6, Weser-Harz-Heide-Radfernweg, Naturschutzgebiete Barnbruch und Ilkerbruch."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof an der Strecke Berlin–Lehrte, Abzweig des Elbe-Seitenkanals vom Mittellandkanal, Autobahn 39 im Westen, Grund- und Realschule."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025 in der Samtgemeinde Isenbüttel: CDU vor SPD, Wahlbeteiligung 87,4 Prozent, vier Punkte über Niedersachsen."
+}
+],
+"km_vom_vorigen": 8.5
 },
 {
 "slug": "223-wolfsburg",
@@ -98100,15 +98967,12 @@ window.QA_DATEN = {
 "tisch": false
 }
 ],
-"anschluss_von": "222-gifhorn",
-"anschluss": [
-"Einwohner: Wolfsburg hat rund dreimal so viele wie Gifhorn.",
-"Wahlbeteiligung 2025 in Wolfsburg und Gifhorn: jeweils gut 80 Prozent."
-],
+"anschluss_von": "509-calberlah",
+"anschluss": [],
 "anschluesse": {
 "222-gifhorn": [
-"Einwohner: Wolfsburg hat rund dreimal so viele wie Gifhorn.",
-"Wahlbeteiligung 2025 in Wolfsburg und Gifhorn: jeweils gut 80 Prozent."
+"Kreisgrenze: Gifhorn gehört zum Landkreis Gifhorn, Wolfsburg ist kreisfrei.",
+"Wolfsburg hat dreimal so viele Einwohner wie Gifhorn."
 ],
 "224-oebisfelde": [
 "Landesgrenze: Oebisfelde-Weferlingen liegt in Sachsen-Anhalt, Wolfsburg in Niedersachsen.",
@@ -98117,7 +98981,7 @@ window.QA_DATEN = {
 },
 "ags": "03103000",
 "ortsteil": false,
-"km_vom_vorigen": 17.9
+"km_vom_vorigen": 11.6
 },
 {
 "slug": "224-oebisfelde",
@@ -98296,6 +99160,237 @@ window.QA_DATEN = {
 "ags": "15083411",
 "ortsteil": false,
 "km_vom_vorigen": 13.3
+},
+{
+"slug": "510-gardelegen",
+"name": "Gardelegen",
+"lat": 52.52639,
+"lon": 11.3925,
+"karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Bronze-Humorist in der Fußgängerzone",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Gardelegen",
+"steckbrief": "Stadt in der Altmark mit rund 21.700 Einwohnern, 43 km östlich von Wolfsburg.",
+"frage": "Der Magdeburger Heinrich Apel schuf in Gardelegen ein Denkmal für einen Sohn der Stadt. Wen ehrt es?",
+"optionen": [
+"Es ehrt einen Hansekaufmann aus dem Mittelalter.",
+"Es ehrt einen bekannten Humoristen.",
+"Es ehrt einen Lutherschüler, der hier predigte.",
+"Es ehrt einen Bierbrauer aus der Blütezeit."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Der Bierbrauer liegt nahe, denn Bier und Hopfen machten Gardelegen einst reich. Das Denkmal von Heinrich Apel ehrt aber Otto Reutter, den Humoristen. Ein Spaßvogel wollte sogar dem neuen Roland Reutters Gesicht geben. Daraus wurde nichts, doch kurz darauf bekam Reutter sein eigenes Denkmal. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/",
+"faktencheck": "korrigiert",
+"id": "510-gardelegen/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Gedenkort Feldscheune Isenschnibbe",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Gardelegen",
+"steckbrief": "Stadt in der Altmark mit rund 21.700 Einwohnern, 43 km östlich von Wolfsburg.",
+"frage": "Am 13. April 1945 wurden in der Isenschnibber Feldscheune bei Gardelegen mehr als 1.000 KZ-Häftlinge ermordet. Was geschah tags darauf mit der Stadt?",
+"optionen": [
+"Die Rote Armee eroberte die Stadt im Kampf.",
+"SS-Einheiten verteidigten die Stadt tagelang gegen US-Truppen.",
+"Die Stadt wurde kampflos an die US-Armee übergeben.",
+"Die Stadt ergab sich erst nach tagelangem Artilleriebeschuss."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Die Rote Armee liegt nahe, weil Gardelegen später zur sowjetischen Besatzungszone gehörte, aber das geschah erst im Sommer. Wenige Stunden nach dem Verbrechen in der Isenschnibber Feldscheune sorgte Pfarrer Franz dafür, dass die Stadt kampflos an die Amerikaner übergeben wurde. Kurz darauf lösten britische Truppen die US-Armee ab, ehe die Sowjets kamen. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/",
+"faktencheck": "korrigiert",
+"id": "510-gardelegen/v0.9/2",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Hochburg der Perlmuttknöpfe",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Gardelegen",
+"steckbrief": "Stadt in der Altmark mit rund 21.700 Einwohnern, 43 km östlich von Wolfsburg.",
+"frage": "Womit begann im 19. Jahrhundert die Industrialisierung Gardelegens?",
+"optionen": [
+"Mit einer großen Fabrik für Zigarren.",
+"Mit einer Zuckerfabrik für Rüben aus dem Umland.",
+"Mit einer Glashütte vor den Toren der Stadt.",
+"Mit der Herstellung von Knöpfen aus Perlmutt."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Die Zuckerfabrik liegt nahe, denn Gardelegen war lange ein Ackerbürgerstädtchen. Doch die Industrialisierung begann, als Carl Koch von der Wanderschaft zurückkehrte und Knöpfe aus Perlmutt herstellte, bald in Großproduktion in der Magdeburger Straße. Für eine Kleinstadt fern vom Meer ist das erstaunlich, denn Perlmutt stammt aus Muschelschalen. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/",
+"faktencheck": "korrigiert",
+"id": "510-gardelegen/v0.9/3",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Jagdschloss in wildreicher Umgebung",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Gardelegen",
+"steckbrief": "Stadt in der Altmark mit rund 21.700 Einwohnern, 43 km östlich von Wolfsburg.",
+"frage": "Im heutigen Gardeleger Ortsteil Letzlingen ließ ein Kurfürst von Brandenburg im 16. Jahrhundert ein Schloss bauen. Welchen Grund nennt die Ortsgeschichte?",
+"optionen": [
+"Er jagte gern, und die Gegend war wildreich.",
+"Es sollte als Festung die Grenze sichern.",
+"Es sollte Sitz der altmärkischen Landesverwaltung werden.",
+"Es sollte Witwensitz seiner Gemahlin werden."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Die Festung liegt nahe, denn das Schloss heißt auch Hirschburg. Doch Kurfürst Johann Georg von Brandenburg baute es aus Jagdleidenschaft in wildreicher Umgebung, und bis in die Kaiserzeit gab es hier Hof- und Kaiserjagden. Für ein Dorf ist ein solches Jagdschloss ein großer Auftritt; es wurde rekonstruiert und der Öffentlichkeit übergeben. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.gardelegen.de/Kurzmenü/Aus-der-Geschichte-von-Letzlingen.php",
+"faktencheck": "bestätigt",
+"id": "510-gardelegen/v0.9/4",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Gefechtsübungszentrum des Heeres",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Gardelegen",
+"steckbrief": "Stadt in der Altmark mit rund 21.700 Einwohnern, 43 km östlich von Wolfsburg.",
+"frage": "Letzlingen ist ein Ortsteil Gardelegens. Was ging laut Ortsgeschichte im Januar 2001 auf dem Truppenübungsplatz Altmark bei Letzlingen in Betrieb?",
+"optionen": [
+"Dort ging eine Kaserne für Gebirgsjäger in Betrieb.",
+"Dort ging ein Gefechtsübungszentrum der Bundeswehr in Betrieb.",
+"Dort ging eine Offiziersschule des Heeres in Betrieb.",
+"Dort ging eine Raketenstellung der Luftabwehr in Betrieb."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Eine Kaserne liegt nahe, weil Truppenübungsplätze oft Kasernen haben. Gebirgsjäger passen aber kaum ins flache Land der Altmark. Tatsächlich ging dort ein Gefechtsübungszentrum der Bundeswehr in Betrieb. Die Ortsgeschichte von Letzlingen nannte es den Hauptarbeitgeber der Gemeinde: Hier prägte die Bundeswehr also den Alltag eines Dorfs. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.gardelegen.de/Kurzmenü/Aus-der-Geschichte-von-Letzlingen.php",
+"faktencheck": "korrigiert",
+"id": "510-gardelegen/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Bierstadt des Kräutertranks Garley",
+"rang": 4,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Gardelegen",
+"steckbrief": "Hansestadt in der Altmark mit rund 21.700 Einwohnern, 43 km östlich von Wolfsburg.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Das Bier Garley wurde nie ins Ausland exportiert.",
+"Wohlstand aus Bierhandel ermöglichte einen prächtigen Rathausneubau.",
+"Mehrere Stadtbrände entstanden durch falsches Trocknen von Hopfen."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Die Hopfenbrände klingen erfunden, stimmen aber, ebenso das prächtige Rathaus aus Bierwohlstand. Gelogen ist der Satz über Garley: Der dickflüssige Kräutertrank, der allerlei Leiden lindern sollte, ging nach Holland, Schweden und Russland. Das Bier prägte die Hansestadt doppelt: Es brachte Reichtum und Rathaus, aber auch Feuer in den Hopfendarren. Die Lüge war 1.",
+"quelle": "Gemeinde-Webseite, www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/",
+"faktencheck": "bestätigt",
+"id": "510-gardelegen/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "riesiges Stadtgebiet voller Dörfer",
+"rang": 1,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Gardelegen",
+"steckbrief": "Stadt mit rund 21.700 Einwohnern und vielen Dörfern als Ortsteilen, 43 km östlich von Wolfsburg.",
+"frage": "Wie groß ist das Stadtgebiet von Gardelegen?",
+"optionen": [
+"unter 100 km²",
+"100 bis unter 250 km²",
+"250 bis unter 500 km²",
+"500 km² und mehr"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Bei gut 21.000 Einwohnern schätzt man leicht zu klein. Doch das Stadtgebiet umfasst gut 630 Quadratkilometer mit vielen Dörfern als Ortsteilen; laut Stadt wurde Gardelegen durch die Gebietsreform flächenmäßig drittgrößte Stadt Deutschlands. Auf einen Quadratkilometer kommen nur rund 34 Einwohner, unterwegs sieht man vor allem Dörfer und offenes Land. Richtig war 4.",
+"quelle": "Wikidata P2046; Altbestand staedte.json; Einwohner Wikidata P1082, Stand 2025-12-31; Gemeinde-Webseite, www.gardelegen.de/Stadtleben/Die-Stadt/Stadtgeschichte/ (Gebietsreform)",
+"faktencheck": "bestätigt",
+"id": "510-gardelegen/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Roland an der Rathausecke",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Gardelegen",
+"steckbrief": "Stadt in der Altmark mit rund 21.700 Einwohnern, 43 km östlich von Wolfsburg.",
+"frage": "Gardelegens neuer Roland wurde an einem 18. April am Rathaus aufgestellt. Warum gerade an diesem Datum?",
+"optionen": [
+"Es war der Jahrestag des Hansebeitritts.",
+"Es war der Jahrestag der Reformation in Gardelegen.",
+"Es war der Jahrestag vom Einsturz des Vorgängers.",
+"Es war der Jahrestag der ersten Rolanderwähnung."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Hanse-Jubiläum liegt nahe, denn Gardelegen trägt den Beinamen Hansestadt. Doch laut Stadt war der alte Roland auf den Tag genau 275 Jahre zuvor nachts zusammengestürzt, die Ursache ist nur vermutet. Bezahlt wurde der neue mit Spenden, vor allem aus dem Handwerk; er steht wieder an der Rathausecke als Zeichen des Stolzes der Gardeleger auf ihre Stadt. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.gardelegen.de/Kurzmenü/Chronik-des-Rolands.php",
+"faktencheck": "korrigiert",
+"id": "510-gardelegen/v0.9/8",
+"tisch": false
+}
+],
+"anschluss_von": "224-oebisfelde",
+"anschluss": [
+"Gardelegen liegt dreimal so weit von Wolfsburg entfernt wie Oebisfelde-Weferlingen.",
+"Gardelegen ist flächenmäßig gut zweieinhalbmal so groß wie Oebisfelde-Weferlingen."
+],
+"anschluesse": {
+"224-oebisfelde": [
+"Gardelegen liegt dreimal so weit von Wolfsburg entfernt wie Oebisfelde-Weferlingen.",
+"Gardelegen ist flächenmäßig gut zweieinhalbmal so groß wie Oebisfelde-Weferlingen."
+]
+},
+"ags": "15081135",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Stadt im Altmarkkreis Salzwedel, 43 km östlich von Wolfsburg, gut 630 Quadratkilometer, rund 21.700 Einwohner, viele Dörfer als Ortsteile."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Hansestadt mit Roland am Rathaus und Resten alter Stadttore; eine Gedenkstätte erinnert an das Massaker in der Feldscheune Isenschnibbe."
+},
+{
+"facette": "ALLTAG",
+"text": "Früher Bierstadt des Garley, danach Hochburg der Perlmuttknöpfe; heute stellt AKT Kunststofftechnik her, bei Letzlingen übt das Heer."
+},
+{
+"facette": "FREIZEIT",
+"text": "Wallanlage rund um die Innenstadt, Jagdschloss Letzlingen, Bäder in Zienau, Potzehne und Zichtau, Bronzefigur Otto Reutters."
+},
+{
+"facette": "INFRA",
+"text": "Sechs Bahnhöfe und Haltepunkte, darunter Salzwedeler Tor und Stendaler Tor; Partnerstädte sind Gifhorn und Waltrop."
+},
+{
+"facette": "POLITIK",
+"text": "Bei der Bundestagswahl 2025 kam die AfD auf 36,4 Prozent, die CDU auf 19,1; die Wahlbeteiligung lag bei 78 Prozent."
+}
+],
+"km_vom_vorigen": 29.6
 },
 {
 "slug": "225-stendal",
@@ -98483,20 +99578,12 @@ window.QA_DATEN = {
 "tisch": false
 }
 ],
-"anschluss_von": "224-oebisfelde",
-"anschluss": [
-"Stendal hat fast dreimal so viele Einwohner wie Oebisfelde-Weferlingen.",
-"Wahlbeteiligung 2025: Oebisfelde-Weferlingen 81,6 Prozent, Stendal 74,1 Prozent."
-],
-"anschluesse": {
-"224-oebisfelde": [
-"Stendal hat fast dreimal so viele Einwohner wie Oebisfelde-Weferlingen.",
-"Wahlbeteiligung 2025: Oebisfelde-Weferlingen 81,6 Prozent, Stendal 74,1 Prozent."
-]
-},
+"anschluss_von": "510-gardelegen",
+"anschluss": [],
+"anschluesse": {},
 "ags": "15090535",
 "ortsteil": false,
-"km_vom_vorigen": 61.5
+"km_vom_vorigen": 32.0
 },
 {
 "slug": "226-rathenow",
@@ -98720,6 +99807,950 @@ window.QA_DATEN = {
 "km_vom_vorigen": 32.6
 },
 {
+"slug": "511-nennhausen",
+"name": "Nennhausen",
+"lat": 52.6,
+"lon": 12.5,
+"karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Orangerie im Schlosspark",
+"rang": 6,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Nennhausen",
+"steckbrief": "Gemeinde im Havelland mit knapp 1.800 Einwohnern, 44 km nordwestlich von Potsdam.",
+"frage": "Welches dieser vier Dinge gibt es in Nennhausen?",
+"optionen": [
+"ein Hallenbad",
+"ein Golfplatz",
+"eine Orangerie",
+"eine Freilichtbühne"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Golfplatz läge nahe, denn alte Gutsländereien werden oft so genutzt. In Nennhausen aber steht im Schlosspark eine Orangerie: ein Haus, in dem empfindliche Kübelpflanzen wie Zitrusbäume überwintern. Für eine Gemeinde mit knapp 1.800 Einwohnern ist das ein Stück Schlosskultur, wie man es sonst aus Residenzstädten kennt. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Nennhausen; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "511-nennhausen/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Wohnsitz des Dichterpaars Fouqué",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Nennhausen",
+"steckbrief": "Gemeinde im Havelland mit knapp 1.800 Einwohnern, 44 km nordwestlich von Potsdam.",
+"frage": "Der romantische Dichter Friedrich de La Motte Fouqué lebte jahrzehntelang im Schloss Nennhausen. Wie kam er zu diesem Wohnsitz?",
+"optionen": [
+"Er kaufte das Gut seinem Vorbesitzer ab.",
+"Der König schenkte ihm das Gut.",
+"Er erbte das Gut von seinem Vater.",
+"Er heiratete die Erbin des Gutes."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein berühmter Dichter und ein Schloss – da denkt man an einen Kauf oder ein Geschenk des Königs. Tatsächlich gehörte das Rittergut der Familie von Briest, und Fouqué heiratete die Erbin Caroline von Briest, selbst Dichterin. So wurde das Gutshaus zum Wohnsitz zweier Romantiker. Für eine Gemeinde mit knapp 1.800 Einwohnern ist das ein großes Stück Literaturgeschichte. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Nennhausen",
+"faktencheck": "bestätigt",
+"id": "511-nennhausen/v0.9/2",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Bockwindmühle in Bamme",
+"rang": 4,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Nennhausen",
+"steckbrief": "Gemeinde im Havelland mit knapp 1.800 Einwohnern, 44 km nordwestlich von Potsdam.",
+"frage": "Welchen dieser vier Bauten oder Betriebe findet man in der Gemeinde Nennhausen?",
+"optionen": [
+"eine Bockwindmühle",
+"eine Brauerei",
+"eine Ziegelei",
+"eine Molkerei"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Tagebau läge nahe, denn in Brandenburg wird viel Braunkohle gefördert, allerdings in der Lausitz. Im Ortsteil Bamme steht eine Bockwindmühle: Das ganze Mühlenhaus sitzt auf einem hölzernen Bock und wird mitsamt Flügeln in den Wind gedreht. Sie stammt von 1569 und steht unter Denkmalschutz. Wer durch Bamme fährt, sieht in ihr ein Stück Dorfwirtschaft aus der Zeit vor Strom und Motor. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Nennhausen; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "511-nennhausen/v0.9/3",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Großtrappen-Schutzgebiet im Havelländischen Luch",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Nennhausen",
+"steckbrief": "Gemeinde im Havelland mit knapp 1.800 Einwohnern, 44 km nordwestlich von Potsdam.",
+"frage": "Im Osten der Gemeinde liegt das Havelländische Luch, Teil eines europäischen Vogelschutzgebiets. Welchem Vogel gilt der Schutz vor allem?",
+"optionen": [
+"Es schützt vor allem den Basstölpel.",
+"Es schützt vor allem die Großtrappe.",
+"Es schützt vor allem den Steinadler.",
+"Es schützt vor allem das Alpenschneehuhn."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Der Steinadler läge nahe, denn große Greifvögel stehen oft im Mittelpunkt des Vogelschutzes. Das Havelländische Luch aber ist eines der letzten Brutgebiete der stark gefährdeten Großtrappe, einer der schwersten flugfähigen Vögel der Welt. Im Ortsteil Buckow sitzt die Staatliche Vogelschutzwarte, die sich um ihren Schutz kümmert. So hat die kleine Gemeinde einen Platz im europäischen Vogelschutz. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Nennhausen",
+"faktencheck": "korrigiert",
+"id": "511-nennhausen/v0.9/4",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "eigener Bahnhof an der Lehrter Bahn",
+"rang": 7,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Nennhausen",
+"steckbrief": "Gemeinde im Havelland mit knapp 1.800 Einwohnern, 44 km nordwestlich von Potsdam.",
+"frage": "Nennhausen hat einen eigenen Bahnhof. Welche dieser vier Bahnstrecken führt durch die Gemeinde?",
+"optionen": [
+"die Strecke Berlin–Hamburg",
+"die Strecke Berlin–Magdeburg",
+"die Strecke Berlin–Lehrte",
+"die Strecke Brandenburg–Rathenow"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Berlin–Magdeburg liegt nahe, denn Brandenburg an der Havel ist nicht weit entfernt. Durch Nennhausen führt aber die Strecke Berlin–Lehrte, die Berlin mit dem Raum Hannover verbindet. Für eine Gemeinde mit knapp 1.800 Einwohnern ist ein eigener Bahnhof an einer solchen Hauptstrecke keine Selbstverständlichkeit. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Nennhausen; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "511-nennhausen/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Rittergut als Herz des Orts",
+"rang": 9,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Nennhausen",
+"steckbrief": "Gemeinde im Havelland mit knapp 1.800 Einwohnern, 44 km nordwestlich von Potsdam.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Das Rittergut war ein Lehen des Klosters Lehnin.",
+"Nach Kriegsende wurde das Gut enteignet und Flüchtlingsheim.",
+"Ein preußischer Innenminister wurde in Nennhausen geboren."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Lehnin klingt plausibel, denn das Zisterzienserkloster besaß in der Mark viel Land. Das Rittergut Nennhausen aber war ein Lehen der Bischöfe von Brandenburg; von 1482 bis 1683 besaß es die Familie Lochow, danach kamen die Briests. Nach Kriegsende wurde es enteignet und Flüchtlingsheim. Der Innenminister hieß Gustav von Rochow. Das Gut prägt den Ort bis heute: Das Schloss steht noch. Die Lüge war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Nennhausen",
+"faktencheck": "korrigiert",
+"id": "511-nennhausen/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "dünn besiedelte, weitläufige Landgemeinde",
+"rang": 8,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Nennhausen",
+"steckbrief": "Gemeinde im Havelland mit knapp 1.800 Einwohnern, 44 km nordwestlich von Potsdam.",
+"frage": "Wie viele Einwohner kommen in der Gemeinde Nennhausen auf einen Quadratkilometer?",
+"optionen": [
+"unter 30",
+"30 bis unter 60",
+"60 bis unter 120",
+"120 und mehr"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Mit Potsdam nur 44 Kilometer entfernt schätzt man leicht mehr. Doch knapp 1.800 Menschen verteilen sich auf fast 90 Quadratkilometer Gemeindefläche, das sind rund 20 je Quadratkilometer. Nennhausen ist damit eine weitläufige Landgemeinde: Beim Vorbeifahren sieht man mehr Landschaft als Häuser. Richtig war 1.",
+"quelle": "GRUNDDATEN, berechnet aus Einwohnerzahl (Wikidata P1082, Stand 2025-12-31) und Fläche (Wikidata P2046)",
+"faktencheck": "bestätigt",
+"id": "511-nennhausen/v0.9/7",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Mumie in der Dorfkirchengruft",
+"rang": 3,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Nennhausen",
+"steckbrief": "Gemeinde im Havelland mit knapp 1.800 Einwohnern, 44 km nordwestlich von Potsdam.",
+"frage": "Es geht um die Dorfkirche im Ortsteil Nennhausen. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"In der Gruft der Kirche liegt eine Mumie.",
+"Zur Ausstattung gehört ein Relief aus Alabaster.",
+"Die Kirche entstand erst nach dem Zweiten Weltkrieg."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Die Mumie wirkt wie die Lüge, denn Mumien kennt man aus Ägypten, nicht aus märkischen Dörfern. Doch die Gruft der Kirche birgt wirklich eine. Gelogen ist das Alter: Die Kirche ist spätgotischen Ursprungs, zur Ausstattung gehören auch ein Wanddenkmal und ein Alabaster-Relief. Für eine Gemeinde mit knapp 1.800 Einwohnern ist das eine erstaunlich reich ausgestattete Dorfkirche. Die Lüge war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Nennhausen",
+"faktencheck": "unsicher",
+"id": "511-nennhausen/v0.9/8",
+"tisch": false
+}
+],
+"anschluss_von": "226-rathenow",
+"anschluss": [
+"Rathenow liegt nur 14 Kilometer westlich von Nennhausen.",
+"Im Amt Nennhausen lag die Wahlbeteiligung höher als in Rathenow."
+],
+"anschluesse": {
+"226-rathenow": [
+"Rathenow liegt nur 14 Kilometer westlich von Nennhausen.",
+"Im Amt Nennhausen lag die Wahlbeteiligung höher als in Rathenow."
+]
+},
+"ags": "12063212",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Landgemeinde im Havelland, 44 km nordwestlich von Potsdam; knapp 1.800 Einwohner auf fast 90 Quadratkilometern, Großer Berg 82 Meter."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Entstand aus einem Rittergut und sechs Dörfern; Burgwall Bamme, Gutshof Liepe mit Slawenburg, sowjetischer Ehrenfriedhof."
+},
+{
+"facette": "ALLTAG",
+"text": "Sitz des Amtes Nennhausen; im Gemeindegebiet ein ehemaliges Fettrecyclingwerk, eine Kläranlage und die Bammer Bockwindmühle."
+},
+{
+"facette": "FREIZEIT",
+"text": "Schloss mit Landschaftspark und Orangerie, Fouqué-Ausstellung im Alten Gärtnerhaus, Bienenpark Lemme, Modellflugplatz, Naturschutzgebiet Gräninger See."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof Nennhausen an der Strecke Berlin–Lehrte; über die L 982 vier Kilometer zur Bundesstraße 188."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025 im Amt Nennhausen: AfD mit 39 Prozent vorn, Wahlbeteiligung 83 Prozent, etwas über dem Landesschnitt."
+}
+],
+"km_vom_vorigen": 11.3
+},
+{
+"slug": "512-wustermark",
+"name": "Wustermark",
+"lat": 52.54972,
+"lon": 12.94972,
+"karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Achterbahn im Erlebnis-Dorf",
+"rang": 5,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Wustermark",
+"steckbrief": "Gemeinde im Havelland mit rund 11.000 Einwohnern, 19 km nordwestlich von Potsdam.",
+"frage": "Welches dieser vier Dinge gibt es in Wustermark?",
+"optionen": [
+"ein Freibad",
+"eine Windmühle zum Besichtigen",
+"eine Achterbahn",
+"eine Brauerei"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Freibad wäre für eine Gemeinde dieser Größe der naheliegende Tipp. Die Achterbahn gibt es aber in Karls Erlebnis-Dorf in Elstal, das mit Fahrgeschäften, Manufakturen und Gastronomie Familien aus Berlin und Brandenburg anzieht. Für Wustermark ist es ein überregional bedeutsames Ausflugsziel. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.wustermark.de/Tourismus-Wirtschaft/Wirtschaft/; Berliner Kurier",
+"faktencheck": "korrigiert",
+"id": "512-wustermark/v0.9/2",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Truppenübungsplatz wurde Naturschutzgebiet",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wustermark",
+"steckbrief": "Gemeinde mit rund 11.000 Einwohnern, 19 km nordwestlich von Potsdam und 28 km westlich von Berlins Zentrum.",
+"frage": "Die Döberitzer Heide bei Wustermark ist heute Naturschutzgebiet und Regionalpark. Wie wurde sie früher genutzt?",
+"optionen": [
+"Dort wurde Braunkohle im Tagebau gefördert.",
+"Dort wurde in einem Bergwerk Salz abgebaut.",
+"Dort testete die Autoindustrie ihre neuen Wagen.",
+"Dort übte das Militär auf einem Truppenübungsplatz."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Eine Heide vor den Toren Berlins könnte gut ein ausgekohlter Tagebau sein, wie man ihn aus der Lausitz kennt. Die Döberitzer Heide war aber ein militärischer Truppenübungsplatz. Heute ist sie Naturschutzgebiet und Regionalpark, ganz in der Nähe der Gemeinde, deren Gegend man auch „Auf der Heide“ nennt. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.wustermark.de/Leben-Soziales/Unsere-Gemeinde/Historie/",
+"faktencheck": "korrigiert",
+"id": "512-wustermark/v0.9/3",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Rangierbahnhof prägt Elstal",
+"rang": 2,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Wustermark",
+"steckbrief": "Gemeinde im Havelland mit rund 11.000 Einwohnern, 19 km nordwestlich von Potsdam.",
+"frage": "Welchen dieser vier Betriebe gibt es in Wustermark?",
+"optionen": [
+"ein Rangierbahnhof für Güterzüge",
+"eine Zuckerfabrik",
+"ein Zementwerk",
+"eine Glashütte"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. In vielen ländlichen Gegenden prägte einst eine Zuckerfabrik den Ort. Wustermark aber prägt die Bahn: Der Rangierbahnhof in Elstal wurde 1909 eröffnet, und Elstal selbst entstand als Eisenbahnersiedlung. Nach Angaben der Gemeinde ist er heute der größte privat geführte, öffentlich zugängliche Rangierbahnhof Deutschlands. Auf dem Gelände entsteht außerdem ein Bahn-Technologie-Campus. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.wustermark.de/Tourismus-Wirtschaft/Wirtschaft/; Berliner Zeitung",
+"faktencheck": "korrigiert",
+"id": "512-wustermark/v0.9/4",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "slawischer Burgwall als Befestigung",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wustermark",
+"steckbrief": "Gemeinde im Havelland mit rund 11.000 Einwohnern, 19 km nordwestlich von Potsdam.",
+"frage": "Im 12. Jahrhundert eroberte Albrecht der Bär die Gegend. Wie sicherten seine Leute Wustermark laut Ortsgeschichte?",
+"optionen": [
+"Sie bauten eine neue Burg auf einer Anhöhe.",
+"Sie nutzten einen alten slawischen Wall.",
+"Sie bauten auf Resten eines römischen Lagers.",
+"Sie errichteten einen Wehrturm auf freiem Feld."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Burgen auf Anhöhen kennt man aus vielen Gegenden, daher liegt dieser Tipp nahe. In Wustermark nutzten die Leute Albrechts des Bären aber einen alten slawischen Wall, der etwa gegenüber der heutigen Dorfkirche an der engsten Stelle der Wublitz-Rinne lag. Der Rand des Gemeindewappens deutet bis heute indirekt auf den slawischen Wall hin. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.wustermark.de/Leben-Soziales/Unsere-Gemeinde/Historie/ und Seite Wappen-und-Corporate-Design",
+"faktencheck": "korrigiert",
+"id": "512-wustermark/v0.9/5",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Autobahnring und Bundesstraße vor Ort",
+"rang": 7,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Wustermark",
+"steckbrief": "Gemeinde mit rund 11.000 Einwohnern, 19 km nordwestlich von Potsdam und 28 km westlich von Berlins Zentrum.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Das Güterverkehrszentrum der Gemeinde hat direkten Anschluss an den Berliner Autobahnring.",
+"Der Flughafen BER grenzt direkt an das Gemeindegebiet.",
+"Über die Bundesstraße zwischen Nauen und Berlin ist die Gemeinde zu erreichen."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Den Autobahnring hält mancher für die Lüge, weil er Berlin doch eng umschließen soll. Das Güterverkehrszentrum hat aber direkten Anschluss an ihn, und auch die Bundesstraße zwischen Nauen und Berlin führt nach Wustermark. Gelogen war der Flughafen: Zum BER braucht man laut Gemeinde mit dem Auto etwa eine Stunde. Für Wustermark heißt das: Autobahn und Bundesstraße liegen vor der Tür, zum Fliegen ist es ein weiter Weg. Die Lüge war 2.",
+"quelle": "Gemeinde-Webseite, www.wustermark.de/Tourismus-Wirtschaft/Tourismus/Verkehrsanbindungen/; www.wustermark.de/Tourismus-Wirtschaft/Wirtschaft/Güterverkehrszentrum/",
+"faktencheck": "korrigiert",
+"id": "512-wustermark/v0.9/6",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "wachsende Gemeinde mit vielen Einpendlern",
+"rang": 9,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Wustermark",
+"steckbrief": "Gemeinde im Havelland mit fünf Ortsteilen, 19 km nordwestlich von Potsdam und 28 km westlich von Berlins Zentrum.",
+"frage": "Wie viele Einwohner hat die Gemeinde Wustermark mit allen Ortsteilen?",
+"optionen": [
+"unter 4.000",
+"4.000 bis unter 7.000",
+"7.000 bis unter 10.000",
+"10.000 bis unter 13.000"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Wer an ein Dorf im Havelland denkt, tippt eher auf einige tausend Einwohner. Die Gemeinde Wustermark zählte aber Ende 2025 genau 11.059 Einwohner. Mehr als die Hälfte wohnt im Ortsteil Elstal, und weil vor Ort viele Arbeitsplätze liegen, pendeln mehr Menschen nach Wustermark hinein als hinaus. Richtig war 4.",
+"quelle": "Wikidata P1082, Stand 2025-12-31",
+"faktencheck": "bestätigt",
+"id": "512-wustermark/v0.9/7",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "bundesweites Baptisten-Zentrum in Elstal",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wustermark",
+"steckbrief": "Gemeinde im Havelland mit rund 11.000 Einwohnern, 19 km nordwestlich von Potsdam.",
+"frage": "Im Ortsteil Elstal steht eine Theologische Hochschule. Für welche Glaubensgemeinschaft bildet sie aus?",
+"optionen": [
+"Sie bildet für die Baptisten- und Brüdergemeinden aus.",
+"Sie bildet Priester des Erzbistums Berlin aus.",
+"Sie bildet Pfarrer der evangelischen Landeskirche aus.",
+"Sie bildet Geistliche der Neuapostolischen Kirche aus."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Bei einer Hochschule im Berliner Umland denkt man zuerst an die großen Kirchen, die evangelische Landeskirche liegt nahe. Elstal ist aber ein Zentrum der deutschen Baptisten: Die Hochschule bildet Pastoren und Diakone für den Bund Evangelisch-Freikirchlicher Gemeinden aus, und hier liegt auch das Oncken-Archiv, das zentrale Archiv des Bundes. Für einen Ortsteil einer Gemeinde mit rund 11.000 Einwohnern ist das eine bundesweite Adresse. Richtig war 1.",
+"quelle": "befg.de; th-elstal.de",
+"faktencheck": "korrigiert",
+"id": "512-wustermark/v0.9/8",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Binnenhafen im Güterverkehrszentrum",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wustermark",
+"steckbrief": "Gemeinde im Havelland mit rund 11.000 Einwohnern, 19 km nordwestlich von Potsdam.",
+"frage": "Das Güterverkehrszentrum Wustermark ist an Straße und Schiene angeschlossen. Welchen dritten Verkehrsweg hat es?",
+"optionen": [
+"Es hat einen eigenen Frachtflughafen.",
+"Es hat einen Hafen für Binnenschiffe.",
+"Es hat eine Güterstraßenbahn nach Berlin.",
+"Es hat eine Ölpipeline zu einer Raffinerie."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Frachtflughafen klingt nach Logistik, doch der nächste Regionalflugplatz, Bienenfarm, liegt rund 13 Kilometer entfernt. Das Güterverkehrszentrum hat stattdessen einen öffentlichen Hafen am Havelkanal, betrieben von der HavelPort Berlin GmbH. Mehr als 4.000 Arbeitsplätze sind dort neu entstanden. Für eine Gemeinde mit rund 11.000 Einwohnern ist das der Wirtschaftsmotor: Straße, Schiene und Wasser an einem Ort. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.wustermark.de/Tourismus-Wirtschaft/Wirtschaft/Güterverkehrszentrum/",
+"faktencheck": "korrigiert",
+"id": "512-wustermark/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "511-nennhausen",
+"anschluss": [
+"Wustermark hat gut sechsmal so viele Einwohner wie Nennhausen.",
+"Nennhausens Gemeindegebiet ist gut zwei Drittel größer als Wustermarks."
+],
+"anschluesse": {
+"511-nennhausen": [
+"Wustermark hat gut sechsmal so viele Einwohner wie Nennhausen.",
+"Nennhausens Gemeindegebiet ist gut zwei Drittel größer als Wustermarks."
+]
+},
+"ags": "12063357",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Im Havelland, 19 km nordwestlich von Potsdam und 28 km westlich von Berlin; Döberitzer Heide, Stellberg, Havelkanal."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Früh von Semnonen und slawischen Hevellern besiedelt; 1936 Olympisches Dorf in Elstal; Wappen mit fünf goldenen Ringen."
+},
+{
+"facette": "ALLTAG",
+"text": "Rund 11.000 Einwohner auf knapp 53 km²; rund 6.200 Arbeitsplätze, mehr Einpendler als Auspendler; Güterverkehrszentrum und Rangierbahnhof."
+},
+{
+"facette": "FREIZEIT",
+"text": "Karls Erlebnis-Dorf, Designer Outlet, Sielmanns Natur-Erlebniszentrum, Museum im Stellwerk RsIV, eine Marina und der 66-Seen-Wanderweg."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhöfe Wustermark, Elstal und Priort; Autobahnring A10 und Bundesstraße 5; Theologische Hochschule Elstal."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: AfD vorn mit 30,6 Prozent, Wahlbeteiligung 84 Prozent, über dem Landeswert von 81,6."
+}
+],
+"km_vom_vorigen": 30.9
+},
+{
+"slug": "513-dallgow-doeberitz",
+"name": "Dallgow-Döberitz",
+"lat": 52.53306,
+"lon": 13.05,
+"karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Wisente auf früherem Truppenübungsplatz",
+"rang": 2,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Dallgow-Döberitz",
+"steckbrief": "Gemeinde mit knapp 11.000 Einwohnern, 15 km nördlich von Potsdam.",
+"frage": "Welches dieser vier Dinge gibt es in Dallgow-Döberitz?",
+"optionen": [
+"Eine Wildnis mit Wisenten",
+"Ein Hallenbad",
+"Eine Klinik",
+"Ein Heimatmuseum"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Hallenbad wäre für eine Gemeinde dieser Größe naheliegender, Wisente so nah an Potsdam klingen erfunden. Doch auf dem früheren Truppenübungsplatz liegt heute das Naturschutzgebiet Döberitzer Heide. In seiner Wildniskernzone leben Wisente und Przewalski-Pferde, ringsum führen Wander- und Reitwege. Wo jahrzehntelang Militär übte, ist heute ein beliebtes Ausflugsziel; betreten darf man es wegen alter Munition nur auf markierten Wegen. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.dallgow.de/seite/102930/geschichte-übersicht.html; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "513-dallgow-doeberitz/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Namensgeber ist ein verlassenes Dorf",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Dallgow-Döberitz",
+"steckbrief": "Gemeinde mit knapp 11.000 Einwohnern, 15 km nördlich von Potsdam.",
+"frage": "Das Dorf Döberitz steckt im Namen der Gemeinde. Was ist aus ihm geworden?",
+"optionen": [
+"Es ist ein Ortsteil mit Dorfkirche.",
+"Es wurde verlassen und ist eine Wüstung.",
+"Es ging in einem Neubaugebiet auf.",
+"Es wurde zu einem Gewerbegebiet."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Der Name Neu-Döberitz im heutigen Ortszentrum legt nahe, das alte Dorf sei dort aufgegangen. Doch Döberitz wurde für den Truppenübungsplatz entsiedelt und nach dem Krieg von Neubauern wieder besiedelt. Zur Wüstung wurde es endgültig, als das sowjetische Militär den Platz ganz für sich beanspruchte. Die Dorfstelle liegt auf dem früheren Truppenübungsplatz. So trägt die Gemeinde im Namen ein Dorf, das es nicht mehr gibt. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.dallgow.de/seite/102930/geschichte-übersicht.html",
+"faktencheck": "korrigiert",
+"id": "513-dallgow-doeberitz/v0.9/2",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Poloplatz vor Berlins Toren",
+"rang": 6,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Dallgow-Döberitz",
+"steckbrief": "Gemeinde mit knapp 11.000 Einwohnern, 15 km nördlich von Potsdam.",
+"frage": "Welches dieser vier Dinge findet man in Dallgow-Döberitz?",
+"optionen": [
+"Einen Golfplatz",
+"Ein Freibad",
+"Einen Poloplatz",
+"Eine Brauerei"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Golfplatz wirkt im Berliner Umland naheliegender, Polo eher wie ein Sport für ferne Landgüter. Doch in Dallgow-Döberitz liegt der Turnierplatz Polopark Berlin-Dallgow, eine Anlage für Reiten und Polo. Dass ein Platz mit Berlin im Namen in einer Gemeinde mit knapp 11.000 Einwohnern liegt, verrät die Nähe zur Hauptstadt: Dallgow-Döberitz grenzt direkt an Berlin. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Dallgow-D%C3%B6beritz; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "513-dallgow-doeberitz/v0.9/3",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Bahnhof, den keiner wollte",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Dallgow-Döberitz",
+"steckbrief": "Gemeinde mit knapp 11.000 Einwohnern, 15 km nördlich von Potsdam.",
+"frage": "Der Bahnhof Dallgow-Döberitz entstand genau auf der Grenze zwischen den Dörfern Dallgow und Rohrbeck. Warum dort?",
+"optionen": [
+"Beide Dörfer stritten darum, wer ihn bekommt.",
+"Er sollte Truppen zum Übungsplatz bringen.",
+"Dort stand schon die neue Villenkolonie.",
+"Beide Dörfer verweigerten der Bahn ihr Land."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Bahnhof gilt heute als Gewinn, deshalb liegt ein Streit um ihn nahe. Doch Dallgow und Rohrbeck fürchteten Funkenflug, Lärm, Erschütterungen und weniger Milch von ihren Kühen. Keines der Dörfer gab Land her, also kam der Bahnhof auf die Grenze. Aus dieser Kuriosität wuchs das heutige Ortszentrum; wer am Haltepunkt aussteigt, steht dort, wo einst keiner den Bahnhof wollte. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.dallgow.de/seite/102930/geschichte-übersicht.html",
+"faktencheck": "bestätigt",
+"id": "513-dallgow-doeberitz/v0.9/4",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Wasserturm zu nah am Flugplatz",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Dallgow-Döberitz",
+"steckbrief": "Gemeinde mit knapp 11.000 Einwohnern, 15 km nördlich von Potsdam.",
+"frage": "Der Dallgower Wasserturm war einst weithin sichtbar, kurz sogar Wahrzeichen der Kolonie. Warum wurde er bis auf den Sockel abgetragen?",
+"optionen": [
+"Er stand einem Flugplatz zu nah.",
+"Ein Blitzschlag hatte ihn schwer beschädigt.",
+"Die Bahn brauchte den Platz für Gleise.",
+"Er musste einer neuen Straße weichen."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein bis auf den Sockel abgetragener Turm lässt an Schäden oder Platzbedarf denken. Der Grund war aber seine Lage: Der Turm überragte alles und stand zu nah am Flugplatz Staaken. Geblieben ist der Sockel an der Wilmsstraße. Die Nachbarschaft war enger, als der Name verrät: Rund zwei Drittel des früheren Flugplatzgeländes liegen auf Dallgow-Döberitzer Gebiet. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.dallgow.de/seite/102930/geschichte-übersicht.html; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "513-dallgow-doeberitz/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "fast ein Jahrhundert Militärgelände",
+"rang": 3,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Dallgow-Döberitz",
+"steckbrief": "Gemeinde mit knapp 11.000 Einwohnern, 15 km nördlich von Potsdam.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Manfred von Richthofen wurde auf dem Flugplatz Döberitz zum Jagdflieger ausgebildet.",
+"Für den Truppenübungsplatz musste auch das Dorf Dallgow Land abgeben.",
+"Nach dem Zweiten Weltkrieg wurde der Truppenübungsplatz rasch ganz aufgegeben."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Nach Kriegsende denkt man an Abrüstung, zumal das Gelände heute Naturschutzgebiet ist. Doch der Truppenübungsplatz blieb weit über den Krieg hinaus Sperrgebiet, Arbeitgeber und Militärstandort; einen Teil im Südwesten nutzt bis heute die Bundeswehr. Über Generationen prägte das Militär den Alltag im Ort; sein Gardelager stand am Rand zwischen Dallgow und Rohrbeck. Die Lüge war 3.",
+"quelle": "Gemeinde-Webseite, www.dallgow.de/seite/102930/geschichte-übersicht.html",
+"faktencheck": "unsicher",
+"id": "513-dallgow-doeberitz/v0.9/6",
+"tisch": false
+},
+{
+"facette": "POLITIK",
+"charakteristikum": "auffällig hohe Wahlbeteiligung",
+"rang": 10,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Dallgow-Döberitz",
+"steckbrief": "Gemeinde mit knapp 11.000 Einwohnern, 15 km nördlich von Potsdam.",
+"frage": "Bei der Bundestagswahl 2025 gingen in Brandenburg 81,6 % der Wahlberechtigten wählen. Wie hoch war die Wahlbeteiligung in Dallgow-Döberitz?",
+"optionen": [
+"unter 79 %",
+"79 bis unter 85 %",
+"85 bis unter 91 %",
+"91 % und mehr"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Wer den Landeswert kennt, tippt gern auf eine Spanne knapp darum. Dallgow-Döberitz lag mit 88,4 Prozent aber 6,8 Punkte über dem Land. Für eine Gemeinde mit knapp 11.000 Einwohnern ist das ein auffällig hoher Wert; stärkste Kraft wurde die CDU vor der AfD. Richtig war 3.",
+"quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23",
+"faktencheck": "bestätigt",
+"id": "513-dallgow-doeberitz/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "doppeltes L durch Stempelfehler",
+"rang": 9,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Dallgow-Döberitz",
+"steckbrief": "Gemeinde mit knapp 11.000 Einwohnern, 15 km nördlich von Potsdam.",
+"frage": "Früher schrieb man den Ort mit einem L. Woher stammt vermutlich das zweite L in Dallgow?",
+"optionen": [
+"Ein Pfarrer trug ihn so ins Kirchenbuch ein.",
+"Ein Siegelmacher fertigte einen fehlerhaften Stempel.",
+"Ein Landrat ordnete die neue Schreibweise an.",
+"Man wollte die slawische Herkunft verbergen."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Eine Anordnung von oben liegt nahe, denn Schreibweisen wurden oft amtlich festgelegt. Die Gemeinde führt das zweite L aber nach einer Überlieferung auf einen falsch hergestellten Stempel eines Siegelmachers in Nauen zurück. Der Name selbst geht auf eine slawische Niederlassung zurück: Dalge, Dalgo, Dalgow, dann Dallgow. Stimmt die Überlieferung, steht ein Werkstattfehler bis heute auf jedem Ortsschild. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.dallgow.de/seite/102930/geschichte-übersicht.html",
+"faktencheck": "korrigiert",
+"id": "513-dallgow-doeberitz/v0.9/8",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "zahmes Wildschwein als Filmstar",
+"rang": 7,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Dallgow-Döberitz",
+"steckbrief": "Gemeinde mit knapp 11.000 Einwohnern, 15 km nördlich von Potsdam.",
+"frage": "Die Gemeinde erzählt von Susi, die in den Zwanzigerjahren als zahmes Wildschwein bei Döberitz lebte. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Susi wurde im Gatter des Schlossparks geboren.",
+"Susi begleitete ihren Herrn ins Gasthaus.",
+"Susi spielte in einem Spielfilm eine Wildsau."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Gatter im Schlosspark passt zu einem zahmen Tier, darum klingt eine Geburt dort glaubhaft. Doch Susi wurde als Frischling in der Jungfernheide gefangen und von Wachtmeister Oskar Schneider aufgezogen; im Gatter lebte sie später. Ihren Film drehte sie in der Zeppelinhalle Staaken. Bis heute erinnert eine Bronzeskulptur im Rathaus der Gemeinde an sie. Die Lüge war 1.",
+"quelle": "Gemeinde-Webseite, www.dallgow.de/susi",
+"faktencheck": "korrigiert",
+"id": "513-dallgow-doeberitz/v0.9/9",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Filmkulisse von „Die Welle“",
+"rang": 4,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Dallgow-Döberitz",
+"steckbrief": "Gemeinde mit knapp 11.000 Einwohnern, 15 km nördlich von Potsdam.",
+"frage": "Es geht um das Marie-Curie-Gymnasium in Dallgow-Döberitz. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Der Schulbau erhielt den Brandenburgischen Architektenpreis.",
+"Die Schule war Drehort der Neuverfilmung „Die Welle“.",
+"Die Schule hat eine sprachlich-musische Prägung."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Preis für einen Schulbau wirkt unwahrscheinlich, deshalb liegt Aussage 1 als Lüge nahe. Doch der Neubau erhielt den Brandenburgischen Architektenpreis. Gelogen war die Prägung: Wie der Name Marie Curie andeutet, ist das Gymnasium naturwissenschaftlich ausgerichtet. Auch andere Filmprojekte drehten hier. Ein Neubau hat die Gemeinde mit knapp 11.000 Einwohnern über die Region hinaus bekannt gemacht. Die Lüge war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Dallgow-D%C3%B6beritz",
+"faktencheck": "unsicher",
+"id": "513-dallgow-doeberitz/v0.9/10",
+"tisch": false
+}
+],
+"anschluss_von": "512-wustermark",
+"anschluss": [
+"Das Olympische Dorf kam gegen Dallgow-Döberitzer Protest nach Wustermark.",
+"In Dallgow-Döberitz siegte 2025 die CDU, in Wustermark die AfD."
+],
+"anschluesse": {
+"512-wustermark": [
+"Das Olympische Dorf kam gegen Dallgow-Döberitzer Protest nach Wustermark.",
+"In Dallgow-Döberitz siegte 2025 die CDU, in Wustermark die AfD."
+]
+},
+"ags": "12063056",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Knapp 11.000 Einwohner auf gut 66 Quadratkilometern, 15 km nördlich von Potsdam, direkt an Berlin; in der Heide Hügel bis 88 Meter."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Dallgow, Rohrbeck und Seeburg sind alte Dörfer; der Namensgeber Döberitz ist seit 1957 verlassen, das Gelände war lange Truppenübungsplatz."
+},
+{
+"facette": "ALLTAG",
+"text": "Großes Einkaufszentrum Havelpark an der B 5, Marie-Curie-Gymnasium, Grundschule Am Wasserturm und Gemeindebibliothek in den Bahnhofspassagen."
+},
+{
+"facette": "FREIZEIT",
+"text": "Döberitzer Heide mit Wisenten, Aussichtsturm am Finkenberg, Polopark, Tennis in der Havellandhalle, Berliner Mauerweg und Spandauer Weg."
+},
+{
+"facette": "INFRA",
+"text": "Haltepunkt an der Bahnstrecke Berlin–Lehrte, vierstreifige B 5 Richtung Spandau, Radschnellverbindung West-Route, Kennzeichen HVL im Landkreis Havelland."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: CDU vor AfD, Wahlbeteiligung 88,4 Prozent und damit deutlich über dem Land Brandenburg."
+}
+],
+"km_vom_vorigen": 7.0
+},
+{
+"slug": "514-falkensee",
+"name": "Falkensee",
+"lat": 52.55833,
+"lon": 13.09167,
+"karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Kunstname aus zwei Dörfern",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Falkensee",
+"steckbrief": "Stadt im Havelland mit rund 46.000 Einwohnern, 18 km nördlich von Potsdam.",
+"frage": "Woher stammt der Name der Stadt Falkensee?",
+"optionen": [
+"Er ist aus zwei Dorfnamen zusammengesetzt.",
+"Er beschreibt Falken, die über einem See jagten.",
+"Er geht auf einen früheren Gutsherrn zurück.",
+"Er erinnert an eine kurfürstliche Falknerei."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Der Name lädt dazu ein, Falken über einem See zu sehen, zumal es in der Stadt den Falkenhagener See gibt. Tatsächlich ist Falkensee aus den Dorfnamen Falkenhagen und Seegefeld zusammengesetzt. Laut Stadt entstand Falkensee 1923 aus dem Zusammenschluss dieser zwei Dörfer; beide Namen leben in der Stadt weiter, Seegefeld auch als Bahnhaltepunkt. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.falkensee.de/texte/seite.php?id=115418; Wikipedia, de.wikipedia.org/wiki/Falkensee",
+"faktencheck": "korrigiert",
+"id": "514-falkensee/v0.9/2",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "eiszeitliche Binnendüne als Stadtberg",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Falkensee",
+"steckbrief": "Stadt im Havelland mit rund 46.000 Einwohnern, 18 km nördlich von Potsdam.",
+"frage": "Im Nordwesten Falkensees erhebt sich der Scheinwerferberg aus der flachen Havelniederung. Wie ist dieser Hügel entstanden?",
+"optionen": [
+"Man schüttete hier Kriegstrümmer auf.",
+"Er ist Abraum einer früheren Kiesgrube.",
+"Der Wind wehte Sand zu einer Düne.",
+"Er ist eine zugeschüttete alte Mülldeponie."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein einzelner Hügel am Berliner Stadtrand lässt an die bekannten Trümmerberge denken, zumal der Name militärisch klingt. Doch der Scheinwerferberg ist laut Stadt eine Binnendüne in den Falkenhagener Alpen, also vom Wind aufgewehter Sand. Im flachen Havelland reicht schon eine Düne, damit man von einem Berg spricht. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.falkensee.de/seite/365164/sehenswertes.html",
+"faktencheck": "korrigiert",
+"id": "514-falkensee/v0.9/4",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Vorstadt mit alten Dorfwurzeln",
+"rang": 8,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Falkensee",
+"steckbrief": "Stadt im Havelland mit rund 46.000 Einwohnern, 18 km nördlich von Potsdam.",
+"frage": "Aussage 2 ersetzt durch: „2. Falkensee hat einen Bahnhof und zwei weitere Bahnhaltepunkte.",
+"optionen": [
+"Seegefeld entstand erst als Siedlung am Bahnhof.",
+"Falkenhagen wurde mehrfach von verheerenden Bränden heimgesucht.",
+"Ein Geschichtspark erinnert an ein ehemaliges KZ-Außenlager."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Die Lüge klingt glaubhaft, denn Falkensee ist entlang der Bahn gewachsen und hat bis heute drei Stationen. Seegefeld ist aber ein altes Dorf: Laut Stadt entstand Falkensee 1923 aus dem Zusammenschluss der Dörfer Falkenhagen und Seegefeld, deren historische Ortskerne zum Teil noch zu sehen sind. Die Lüge war 1.",
+"quelle": "Gemeinde-Webseite, www.falkensee.de/texte/seite.php?id=115418 und www.falkensee.de/seite/457886/zahlen-fakten.html",
+"faktencheck": "korrigiert",
+"id": "514-falkensee/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "dicht besiedelte, kompakte Stadtfläche",
+"rang": 10,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Falkensee",
+"steckbrief": "Stadt im Havelland mit rund 46.000 Einwohnern, 18 km nördlich von Potsdam, direkt an der Grenze zu Berlin.",
+"frage": "Wie groß ist das Stadtgebiet von Falkensee?",
+"optionen": [
+"unter 30 km²",
+"30 bis unter 60 km²",
+"60 bis unter 100 km²",
+"100 km² und mehr"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Bei rund 46.000 Einwohnern rechnet man leicht mit einer weitläufigen Flächenstadt, wie es sie in Brandenburg oft gibt. Falkensee misst aber nur gut 43 Quadratkilometer. Auf jedem davon leben rund 1.070 Menschen; die Nachbargemeinde Dallgow-Döberitz hat mehr Fläche bei knapp einem Viertel der Einwohner. Richtig war 2.",
+"quelle": "Wikidata P2046 (43,26 km²), Altbestand staedte.json (43,34 km²); Dichte berechnet; Einwohner Wikidata P1082, Stand 2025-12-31; Dallgow-Döberitz Wikidata P2046 und P1082, Stand 2025-12-31",
+"faktencheck": "bestätigt",
+"id": "514-falkensee/v0.9/7",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Weltrekord-Klassentreffen",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Falkensee",
+"steckbrief": "Stadt im Havelland mit rund 46.000 Einwohnern, 18 km nördlich von Potsdam.",
+"frage": "Falkensee schaffte es einmal ins Guinnessbuch der Rekorde. Womit?",
+"optionen": [
+"Mit der längsten Kaffeetafel Deutschlands.",
+"Mit der größten Menschenkette um einen See.",
+"Mit dem größten Klassentreffen der Welt.",
+"Mit den meisten Gartenzwergen in einem Ort."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Bei einem Ortsnamen mit „See“ läge ein Rekord am Wasser nahe. Falkensee kam aber mit einem Klassentreffen ins Guinnessbuch: Am 20. Mai 2000 fand hier laut Stadt das damals größte Klassentreffen der Welt statt. Für diesen Rekord brauchte es keinen See, nur sehr viele ehemalige Mitschüler. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.falkensee.de/seite/388633/jahresrückblicke.html",
+"faktencheck": "korrigiert",
+"id": "514-falkensee/v0.9/8",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Botschaft Madagaskars am See",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Falkensee",
+"steckbrief": "Stadt im Havelland mit rund 46.000 Einwohnern, 18 km nördlich von Potsdam.",
+"frage": "Auf einem früheren Privatgrundstück am Falkenhagener See hat sich eine ungewöhnliche Einrichtung niedergelassen. Was ist dort?",
+"optionen": [
+"Die Botschaft eines afrikanischen Inselstaats.",
+"Ein Gästehaus der Bundesregierung.",
+"Ein Kloster eines Schwesternordens.",
+"Ein Ferienheim einer Berliner Gewerkschaft."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Eine Adresse an der Seepromenade am Rand der Hauptstadt klingt nach Gästehaus oder Ferienheim. Tatsächlich hat Madagaskar hier seine Botschaft, zuständig für ganz Deutschland. Eine Botschaft in einer Stadt mit rund 46.000 Einwohnern ist ungewöhnlich; sie zeigt die Nähe zu Berlin, dem Nachbarn im Osten. Richtig war 1.",
+"quelle": "Auswärtiges Amt, www.auswaertiges-amt.de/de/service/laender/madagaskar-node/vertretungenmadagaskar-207952",
+"faktencheck": "korrigiert",
+"id": "514-falkensee/v0.9/9",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Stadt an der früheren Mauer",
+"rang": 4,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Falkensee",
+"steckbrief": "Stadt im Havelland mit rund 46.000 Einwohnern, 18 km nördlich von Potsdam.",
+"frage": "Welches dieser vier Dinge gibt es in Falkensee?",
+"optionen": [
+"Eine Universität",
+"Einen Radweg entlang der früheren Mauer",
+"Einen Seehafen",
+"Ein Kernkraftwerk"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Universität, Hafen oder Kraftwerk prägen manche Städte dieser Größe, darum wirken sie denkbar. Falkensee aber lag an der Berliner Mauer: Der Berliner Mauerweg führt hier an der früheren Grenze zu Spandau entlang. Wer dort radelt, fährt dort, wo die Teilung Falkensee von West-Berlin trennte. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.falkensee.de/seite/365164/sehenswertes.html",
+"faktencheck": "korrigiert",
+"id": "514-falkensee/v0.9/10",
+"tisch": false
+}
+],
+"anschluss_von": "513-dallgow-doeberitz",
+"anschluss": [
+"Falkensee hat gut viermal so viele Einwohner wie Dallgow-Döberitz.",
+"Die Bundesstraße 5 führt an Falkensee vorbei durch Dallgow-Döberitz."
+],
+"anschluesse": {
+"513-dallgow-doeberitz": [
+"Falkensee hat gut viermal so viele Einwohner wie Dallgow-Döberitz.",
+"Die Bundesstraße 5 führt an Falkensee vorbei durch Dallgow-Döberitz."
+]
+},
+"ags": "12063080",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Stadt im Havelland, direkt an Berlin-Spandau, gut 30 Meter hoch, 43 Quadratkilometer, rund 46.000 Einwohner."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Name aus Falkenhagen und Seegefeld; Gedenkstätte am früheren KZ-Außenlager, Mauergedenkstätte und Stele für Maueropfer Adolf Philipp."
+},
+{
+"facette": "ALLTAG",
+"text": "Größtes Unternehmen ist das Herlitz-Logistikzentrum; dazu Gewerbegebiete Nord und Süd, Havelbus-Betriebshof, Kennzeichen HVL."
+},
+{
+"facette": "FREIZEIT",
+"text": "Hallenbad und Waldbad, Kino Ala, Kulturhaus Johannes R. Becher, Museum und Galerie, Havelland-Radweg, Spandauer Weg."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof Falkensee, Haltepunkte Seegefeld und Finkenkrug; laut Stadt zehn Minuten bis Spandau; Partnerstadt Maʿalot-Tarshiha in Israel."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: CDU vor AfD, Wahlbeteiligung 86,3 Prozent, deutlich über dem Landesschnitt von 81,6 Prozent."
+}
+],
+"km_vom_vorigen": 4.0
+},
+{
 "slug": "227-berlin",
 "name": "Berlin",
 "lat": 52.51667,
@@ -98885,20 +100916,1397 @@ window.QA_DATEN = {
 "tisch": false
 }
 ],
-"anschluss_von": "226-rathenow",
-"anschluss": [
-"Einwohner: Berlin hat rund 150-mal so viele wie Rathenow.",
-"Kennzeichen: In Rathenow steht HVL am Auto, in Berlin B."
-],
-"anschluesse": {
-"226-rathenow": [
-"Einwohner: Berlin hat rund 150-mal so viele wie Rathenow.",
-"Kennzeichen: In Rathenow steht HVL am Auto, in Berlin B."
-]
-},
+"anschluss_von": "514-falkensee",
+"anschluss": [],
+"anschluesse": {},
 "ags": "11000000",
 "ortsteil": false,
-"km_vom_vorigen": 71.6
+"km_vom_vorigen": 20.3
+},
+{
+"slug": "515-spandau",
+"name": "Spandau",
+"lat": 52.5367,
+"lon": 13.2044,
+"karten": [
+{
+"facette": "ALLTAG",
+"charakteristikum": "„08/15“ stammt aus Spandauer Rüstung",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Spandau",
+"steckbrief": "Knapp 40.000 Einwohner, 14 km westlich der Berliner Stadtmitte.",
+"frage": "Die Redewendung „08/15“ für etwas ganz Gewöhnliches führt nach Spandau. Woher hat sie ihren Namen?",
+"optionen": [
+"Ein Spandauer Postamt trug diese Kennnummer.",
+"Ein Maschinengewehr aus Spandau hieß so.",
+"Ein Spandauer Zug fuhr täglich um 8.15 Uhr.",
+"Ein Spandauer Kaufhaus warb mit diesem Preis."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Die Uhrzeit liegt nahe, denn „08/15“ liest sich wie eine Abfahrtszeit. Gemeint ist aber ein Maschinengewehr: das MG 08/15 aus der Spandauer Rüstungsindustrie. Sein Name wurde zum Wort für alles Gewöhnliche. Das passt zu Spandau: Schon König Friedrich Wilhelm I. ließ hier eine Gewehrfabrik bauen, und Waffen blieben lange ein Spandauer Produkt. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Spandau",
+"faktencheck": "bestätigt",
+"id": "515-spandau/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Stadt, die nicht Bezirk werden wollte",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Spandau",
+"steckbrief": "Knapp 40.000 Einwohner, 14 km westlich der Berliner Stadtmitte.",
+"frage": "Spandau gehört seit 1920 zu Groß-Berlin. Wie standen die Spandauer zu dieser Eingemeindung?",
+"optionen": [
+"Sie hatten den Anschluss selbst beantragt.",
+"Sie stimmten in einer Volksabstimmung zu.",
+"Sie wehrten sich lange und heftig dagegen.",
+"Sie feierten den Tag als Stadtfest."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein freiwilliger Anschluss liegt nahe, weil Spandau heute selbstverständlich zu Berlin gehört. Doch Spandau wehrte sich lange. Bei der Grundsteinlegung des Rathauses 1911 rief ein Stadtrat: „Es schütze uns des Kaisers Hand vor Groß-Berlin und Zweckverband!“ Genützt hat es nichts: 1920 beschloss die preußische Landesversammlung das Gesetz über Groß-Berlin. Richtig war 3.",
+"quelle": "Bezirksamt Spandau, berlin.de/ba-spandau (Zitat: Wikipedia, Vermerk)",
+"faktencheck": "korrigiert",
+"id": "515-spandau/v0.9/2",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Turm älter als seine Festung",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Spandau",
+"steckbrief": "Knapp 40.000 Einwohner, 14 km westlich der Berliner Stadtmitte.",
+"frage": "Mitten in der Zitadelle Spandau steht der Juliusturm, heute ein Aussichtsturm. Aus welcher Zeit stammt er?",
+"optionen": [
+"Er stammt aus dem 19. Jahrhundert.",
+"Er stammt aus dem 17. Jahrhundert.",
+"Er stammt aus dem 16. Jahrhundert.",
+"Er stammt aus dem 13. Jahrhundert."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Das 16. Jahrhundert liegt nahe, weil die Festung ringsum damals entstand. Der Turm ist aber älter: Er stammt aus dem 13. Jahrhundert und gilt als ältestes Bauwerk Berlins. Nur der Zinnenkranz oben ist jünger; er entstand 1836 nach einem Entwurf Schinkels. Wer hinaufsteigt, blickt über eine Renaissancefestung, die ganz von Wasser umgeben ist. Richtig war 4.",
+"quelle": "Zitadelle Spandau, zitadelle-berlin.de",
+"faktencheck": "korrigiert",
+"id": "515-spandau/v0.9/3",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Fernbahnhof in einem Berliner Stadtteil",
+"rang": 4,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Spandau",
+"steckbrief": "Knapp 40.000 Einwohner, 14 km westlich der Berliner Stadtmitte.",
+"frage": "Welches dieser vier Dinge gibt es in Spandau?",
+"optionen": [
+"ein Fernbahnhof",
+"eine Universität",
+"ein Autobahnkreuz",
+"eine Sternwarte"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Autobahnkreuz liegt nahe, weil Spandau am Stadtrand liegt, wo die Fernstraßen nach Berlin hineinführen. Gemeint ist aber der Fernbahnhof Spandau: Hier halten ICE-Züge der Strecken nach Hamburg und Hannover, seit Juni 2026 allerdings seltener als vorher. Wer von Westen kommt, kann hier schon aussteigen. Richtig war 1.",
+"quelle": "bahnhof.de; Berliner Zeitung",
+"faktencheck": "korrigiert",
+"id": "515-spandau/v0.9/4",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Ort am Zusammenfluss von Havel und Spree",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Spandau",
+"steckbrief": "Knapp 40.000 Einwohner, 14 km westlich der Berliner Stadtmitte.",
+"frage": "Spandau geht auf eine slawische Siedlung zurück. Wo lag sie?",
+"optionen": [
+"Sie lag am Nordufer des Tegeler Sees.",
+"Sie lag am Zusammenfluss von Havel und Spree.",
+"Sie lag am Ufer des Wannsees.",
+"Sie lag an einem Moor im Havelland."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein See liegt nahe, weil Berlins Westen für seine Seen bekannt ist. Die Siedlung lag aber am Zusammenfluss von Havel und Spree, etwas südlich der heutigen Altstadt; daraus wurde der befestigte Spandauer Burgwall. Bis heute fließt die Havel durch Spandau: Wer vorbeifährt, quert das Wasser, an dem der Ort entstanden ist. Richtig war 2.",
+"quelle": "Bezirksamt Spandau, berlin.de/ba-spandau",
+"faktencheck": "korrigiert",
+"id": "515-spandau/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Festungsort für Könige und Rebellen",
+"rang": 5,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Spandau",
+"steckbrief": "Knapp 40.000 Einwohner, 14 km westlich der Berliner Stadtmitte.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Carl Schurz holte einen Demokraten aus Spandaus Zuchthaus.",
+"Albrecht der Bär eroberte den Spandauer Burgwall.",
+"Schwedenkönig Gustav Adolf wurde in Spandau gekrönt."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Eine Krönung klingt kühn, und Gustav Adolf war tatsächlich hier: 1631 nahm der Schwedenkönig mit seinen Truppen in Spandau Quartier. Gekrönt wurde er aber in Schweden, nicht in Spandau. Burgwall, Festung, Zuchthaus: Spandau war ein Ort, an dem Herrscher und Demokraten Spuren hinterließen. Die Lüge war 3.",
+"quelle": "Bezirksamt Spandau, berlin.de/ba-spandau; bpb.de",
+"faktencheck": "korrigiert",
+"id": "515-spandau/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Großstadtdichte im grünen Westen",
+"rang": 8,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Spandau",
+"steckbrief": "Knapp 40.000 Einwohner, 14 km westlich der Berliner Stadtmitte.",
+"frage": "Wie viele Menschen wohnen im Ortsteil Spandau durchschnittlich auf einem Quadratkilometer?",
+"optionen": [
+"unter 1.000",
+"1.000 bis unter 2.500",
+"2.500 bis unter 4.000",
+"4.000 und mehr"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Eine kleinere Zahl liegt nahe, weil Spandau mit Wald und Wasser als Ausflugsgebiet Berlins gilt. Im Ortsteil leben aber knapp 40.000 Menschen auf gut 8 Quadratkilometern, rund 4.900 je Quadratkilometer. Das ist echte Großstadtdichte, trotz allem Grün, das man mit Spandau verbindet. Richtig war 4.",
+"quelle": "berechnet aus Einwohner (Wikidata P1082, Stand 2019-12-31) und Fläche (Wikidata P2046)",
+"faktencheck": "bestätigt",
+"id": "515-spandau/v0.9/7",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "ältestes Wohnhaus Berlins in der Altstadt",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Spandau",
+"steckbrief": "Knapp 40.000 Einwohner, 14 km westlich der Berliner Stadtmitte.",
+"frage": "Das Gotische Haus in der Breiten Straße der Spandauer Altstadt gilt als das älteste seiner Art in Berlin. Welcher Art?",
+"optionen": [
+"Es gilt als ältestes Rathaus Berlins.",
+"Es gilt als ältestes Wohnhaus Berlins.",
+"Es gilt als älteste Apotheke Berlins.",
+"Es gilt als älteste Schule Berlins."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Rathaus liegt nahe, weil so alte Häuser in Altstädten oft öffentliche Bauten waren. Das Gotische Haus aus dem 15. Jahrhundert war aber das Wohnhaus wohl einer Kaufmannsfamilie und gilt als ältestes Berlins. Es wurde aus Stein gebaut, als die meisten Häuser noch aus Holz oder Fachwerk waren. Heute sind darin Ausstellungen und die Touristeninformation. Richtig war 2.",
+"quelle": "Bezirksamt Spandau, berlin.de/ba-spandau",
+"faktencheck": "korrigiert",
+"id": "515-spandau/v0.9/8",
+"tisch": false
+}
+],
+"anschluss_von": "227-berlin",
+"anschluss": [
+"Berlin ist an Fläche über hundertmal so groß wie Spandau.",
+"Spandau und Berlin trugen einst gegeneinander den „Knüppelkrieg“ aus."
+],
+"anschluesse": {
+"227-berlin": [
+"Berlin ist an Fläche über hundertmal so groß wie Spandau.",
+"Spandau und Berlin trugen einst gegeneinander den „Knüppelkrieg“ aus."
+]
+},
+"ags": null,
+"ortsteil": true,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Berliner Ortsteil beiderseits der Havel, 14 km westlich der Stadtmitte, 35 Meter hoch, gut 8 Quadratkilometer, knapp 40.000 Einwohner."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Altstadt mit Denkmal für Kurfürst Joachim II., dazu Zitadelle und Juliusturm; seit 1920 widerwillig Teil von Groß-Berlin."
+},
+{
+"facette": "ALLTAG",
+"text": "Wirtschaftsstandort mit Südhafen, Müllverbrennungsanlage Ruhleben und dem Bau der Kaiser's Kaffee-Rösterei."
+},
+{
+"facette": "FREIZEIT",
+"text": "Zitadelle mit Museen, Gotisches Haus, Kulturhaus mit Kino, Stadtbad, Havel-Radweg, Havelseenweg und zwei Rudervereine."
+},
+{
+"facette": "INFRA",
+"text": "Fernbahnhof Spandau, U-Bahn-Halte Altstadt und Rathaus Spandau, S-Bahn-Halt Stresow, Vivantes Klinikum und Volkshochschule."
+}
+],
+"km_vom_vorigen": 12.3
+},
+{
+"slug": "516-moabit",
+"name": "Moabit",
+"lat": 52.5333,
+"lon": 13.3333,
+"karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Kunstmuseum in einem früheren Bahnhof",
+"rang": 5,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Moabit",
+"steckbrief": "Berliner Ortsteil mit rund 81.000 Einwohnern, 5 km westlich der Stadtmitte.",
+"frage": "Welches dieser vier Dinge gibt es in Moabit?",
+"optionen": [
+"ein Kunstmuseum in einem früheren Bahnhof",
+"ein Eisstadion an der Spree",
+"eine Pferderennbahn",
+"ein Naturschutzgebiet am Kanal"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Eisstadion oder eine Rennbahn wären in einer Großstadt naheliegend. Moabit hat aber den Hamburger Bahnhof: einst ein Bahnhof, nach Umbau und Restaurierung durch Josef Paul Kleihues ein Museum. Als Haus der Nationalgalerie zeigt er Kunst von 1960 bis heute. Er zählt zu den größten öffentlichen Sammlungen von Gegenwartskunst weltweit. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Moabit; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "516-moabit/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Biblischer Name von Glaubensflüchtlingen",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Moabit",
+"steckbrief": "Berliner Ortsteil mit rund 81.000 Einwohnern, 5 km westlich der Stadtmitte.",
+"frage": "Der Name Moabit klingt nicht nach Brandenburg. Woher stammt er?",
+"optionen": [
+"Ein slawisches Fischerdorf trug einst diesen Namen.",
+"Hugenotten benannten es nach einem biblischen Land.",
+"Ein Gutsherr gab ihm seinen eigenen Namen.",
+"Flößer nannten so ihre Anlegestelle am Fluss."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Viele Berliner Ortsnamen sind slawischen Ursprungs, deshalb liegt diese Deutung nahe. Den Namen Moabit führt man aber auf französische Hugenotten zurück, die sich hier ansiedelten. In Anlehnung an das Alte Testament nannten sie ihr Land „terre de Moab“, nach der ersten Zufluchtsstätte der Israeliten nach dem Auszug aus Ägypten. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Moabit",
+"faktencheck": "korrigiert",
+"id": "516-moabit/v0.9/2",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Behrens' Turbinenhalle als Wahrzeichen",
+"rang": 6,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Moabit",
+"steckbrief": "Berliner Ortsteil mit rund 81.000 Einwohnern, 5 km westlich der Stadtmitte.",
+"frage": "Welches dieser vier Industriebauwerke steht heute in Moabit?",
+"optionen": [
+"eine Porzellanmanufaktur",
+"ein Automobilwerk",
+"eine berühmte Turbinenhalle",
+"eine Schokoladenfabrik"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Bergwerke und Autofabriken klingen nach großer Industrie, doch in Moabit steht die AEG-Turbinenhalle in der Huttenstraße. Peter Behrens und der Ingenieur Karl Bernhard bauten sie 1908/09. Sie gilt als Beginn der modernen Industriearchitektur in Deutschland. Bis heute werden auf dem Gelände Gasturbinen gebaut. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Moabit; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "516-moabit/v0.9/3",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Fast ringsum von Wasser umgeben",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Moabit",
+"steckbrief": "Berliner Ortsteil mit rund 81.000 Einwohnern, 5 km westlich der Stadtmitte.",
+"frage": "Moabit ist fast ringsum von etwas umgeben. Wovon?",
+"optionen": [
+"Reste einer alten Zollmauer umschließen Moabit fast ganz.",
+"Stadtautobahnen umschließen Moabit fast vollständig.",
+"Parks und Friedhöfe umschließen Moabit fast vollständig.",
+"Wasserwege umschließen Moabit fast vollständig."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. In einer Großstadt denkt man bei Grenzen eher an Straßen oder Gleise. Moabit aber ist fast ringsum von Wasser umschlossen: von der Spree, dem Berlin-Spandauer Schifffahrtskanal, dem Westhafenkanal und dem Charlottenburger Verbindungskanal. 26 Straßen-, Bahn- und Fußgängerbrücken verbinden den Ortsteil mit der übrigen Stadt. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Moabit",
+"faktencheck": "korrigiert",
+"id": "516-moabit/v0.9/4",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Hauptbahnhof liegt in Moabit",
+"rang": 2,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Moabit",
+"steckbrief": "Berliner Ortsteil mit rund 81.000 Einwohnern, 5 km westlich der Stadtmitte.",
+"frage": "Welcher dieser vier Bahnhöfe liegt in Moabit?",
+"optionen": [
+"der Berliner Hauptbahnhof",
+"der Bahnhof Zoo",
+"der Bahnhof Südkreuz",
+"der Bahnhof Lichtenberg"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Der Bahnhof Zoo liegt ebenfalls westlich der Stadtmitte, deshalb ist er verlockend. Doch der Berliner Hauptbahnhof, entworfen von Meinhard von Gerkan, liegt am Südrand Moabits. Dass der Ortsteil seit 2001 zum Bezirk Mitte gehört, verwischt das oft. Wer am Hauptbahnhof aussteigt, ist also schon in Moabit. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Moabit; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "516-moabit/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Gescheiterte Seide, dann Ausflugsgegend",
+"rang": 7,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Moabit",
+"steckbrief": "Berliner Ortsteil mit rund 81.000 Einwohnern, 5 km westlich der Stadtmitte.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Seidenraupen machten die Moabiter Siedler bald wohlhabend.",
+"Berliner tranken hier einst billigen Ersatzkaffee im Gartenlokal.",
+"Königliche Pulvermühlen riegelten Moabit einst von Berlin ab."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Die Pulvermühlen klingen am unwahrscheinlichsten, doch sie wirkten tatsächlich wie ein Riegel zwischen Moabit und Berlin. Gelogen ist der Wohlstand durch Seide: Hugenotten pflanzten im Auftrag des Königs Maulbeerbäume, doch die Zucht scheiterte an den zu schlechten Böden. Danach dienten die Grundstücke meist als Gärten. So wurde aus der Siedlung eine Ausflugsgegend der Berliner. Die Lüge war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Moabit",
+"faktencheck": "unsicher",
+"id": "516-moabit/v0.9/6",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Großstadtzahl auf acht Quadratkilometern",
+"rang": 8,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Moabit",
+"steckbrief": "Berliner Ortsteil 5 km westlich der Stadtmitte, rund 7,7 Quadratkilometer groß.",
+"frage": "Wie viele Menschen wohnen in Moabit?",
+"optionen": [
+"unter 20.000",
+"20.000 bis unter 50.000",
+"50.000 bis unter 100.000",
+"100.000 und mehr"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Auf 7,7 Quadratkilometern würde man eher 20.000 bis 50.000 Menschen erwarten. Moabit hatte Ende 2020 aber 81.021 Einwohner, rund 10.500 je Quadratkilometer. Als eigene Stadt wäre Moabit fast eine Großstadt. Richtig war 3.",
+"quelle": "Wikidata P1082 (Stand 2020-12-31); Fläche Wikidata P2046",
+"faktencheck": "bestätigt",
+"id": "516-moabit/v0.9/7",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Ortsname als Wort für Gefängnis",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Moabit",
+"steckbrief": "Berliner Ortsteil mit rund 81.000 Einwohnern, 5 km westlich der Stadtmitte.",
+"frage": "Der Name Moabit wird mitunter für etwas anderes verwendet als den Ortsteil. Wofür?",
+"optionen": [
+"Er steht für einen Berliner Fußballverein.",
+"Er steht für das Gefängnis im Ortsteil.",
+"Er steht für ein berühmtes Tanzlokal.",
+"Er steht für eine Gemüsesorte der Gegend."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ortsnamen stehen oft für Vereine oder Spezialitäten, deshalb liegt das nahe. Moabit aber ist über Berlin hinaus durch sein Gefängnis bekannt. Die Justizvollzugsanstalt Moabit wurde als Untersuchungsgefängnis zusammen mit dem Kriminalgericht gebaut. So wurde aus dem Namen eines Ortsteils mit rund 81.000 Einwohnern ein Wort für ein einzelnes Gebäude. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Moabit",
+"faktencheck": "unsicher",
+"id": "516-moabit/v0.9/8",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Kloster für schlesische Fabrikarbeiter",
+"rang": 9,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Moabit",
+"steckbrief": "Berliner Ortsteil mit rund 81.000 Einwohnern, 5 km westlich der Stadtmitte.",
+"frage": "In Moabit entstand ein Dominikanerkloster, das als erstes Kloster Berlins seit der Reformation gilt. Wozu wurde es gegründet?",
+"optionen": [
+"Es sollte katholische Arbeiter aus Schlesien betreuen.",
+"Es nahm aus Frankreich vertriebene Mönche auf.",
+"Es sollte eine wundertätige Marienfigur hüten.",
+"Es sollte Pilger auf dem Weg nach Rom beherbergen."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Bei Moabit denkt man an Hugenotten aus Frankreich, doch die waren Protestanten. Das Kloster St. Paulus sollte die überwiegend aus Schlesien stammenden katholischen Arbeiter der Moabiter Industriegebiete betreuen. 1869 kamen die Dominikaner nach Moabit. Das Kloster zeigt, wie stark die Industrie Moabit prägte: Sie brachte Menschen und mit ihnen ihre Kirche. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Moabit",
+"faktencheck": "korrigiert",
+"id": "516-moabit/v0.9/10",
+"tisch": false
+}
+],
+"anschluss_von": "515-spandau",
+"anschluss": [
+"Moabit hat gut doppelt so viele Einwohner wie Spandau.",
+"Moabit und Spandau sind beide rund acht Quadratkilometer groß."
+],
+"anschluesse": {
+"515-spandau": [
+"Moabit hat gut doppelt so viele Einwohner wie Spandau.",
+"Moabit und Spandau sind beide rund acht Quadratkilometer groß."
+]
+},
+"ags": null,
+"ortsteil": true,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Berliner Ortsteil 5 km westlich der Stadtmitte, 7,7 km² groß, fast ganz von Spree und Kanälen umschlossen."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Hugenotten-Siedlung, seit 1861 Teil Berlins, dann Industrie- und Arbeiterbezirk, bis 1990 im britischen Sektor."
+},
+{
+"facette": "ALLTAG",
+"text": "Rund 81.000 Einwohner, gut 10.000 je km²; Gasturbinenwerk, Containerterminal am Westhafen, Großmarkt an der Beusselstraße."
+},
+{
+"facette": "FREIZEIT",
+"text": "Hamburger Bahnhof, Kulturfabrik mit Kino Filmrauschpalast, Stadtbad Tiergarten, Poststadion, Fritz-Schloß-Park und der Spreeweg."
+},
+{
+"facette": "INFRA",
+"text": "Hauptbahnhof am Südrand, S-Bahn-Ring, U9 mit Turmstraße und Birkenstraße, Tram M10, Westhafen als größter Hafen Berlins."
+},
+{
+"facette": "POLITIK",
+"text": "Gut die Hälfte der Einwohner hat Migrationshintergrund, deutlich mehr als im Berliner Schnitt (2021)."
+}
+],
+"km_vom_vorigen": 8.7
+},
+{
+"slug": "517-berlin-mitte",
+"name": "Mitte",
+"lat": 52.51944,
+"lon": 13.40667,
+"karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Wahrzeichen als Zolltor am Westrand",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Mitte",
+"steckbrief": "Ortsteil im Herzen Berlins mit rund 90.000 Einwohnern.",
+"frage": "Am Westrand von Mitte steht das Brandenburger Tor. Was war es ursprünglich?",
+"optionen": [
+"Das Torhaus einer Burg der Markgrafen.",
+"Ein Siegesdenkmal für eine Schlacht bei Brandenburg.",
+"Das Portal eines geplanten Königspalasts.",
+"Ein Zolltor der Zollmauer Richtung Brandenburg."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Der Name lockt zu Schlacht oder Burg, doch er nennt nur eine Richtung: Das Tor war ein Zolltor der alten Zollmauer in Richtung der Stadt Brandenburg. Es steht am Pariser Platz, an der Grenze zum Großen Tiergarten. Wer westwärts hindurchgeht, verlässt Mitte – das Wahrzeichen markiert den Rand des Ortsteils, nicht seine Mitte. Richtig war 4.",
+"quelle": "Landesdenkmalamt Berlin, denkmaldatenbank.berlin.de (09065019)",
+"faktencheck": "korrigiert",
+"id": "517-berlin-mitte/v0.9/1",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Museum hinter wiederaufgebauter Schlossfassade",
+"rang": 6,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Mitte",
+"steckbrief": "Rund 90.000 Einwohner, mitten in Berlin an der Spree.",
+"frage": "Welches dieser vier Dinge gibt es in Mitte?",
+"optionen": [
+"Ein Museum hinter nachgebauter Schlossfassade",
+"Ein Planetarium",
+"Ein Campingplatz",
+"Eine Seilbahn"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. In einer Hauptstadtmitte wäre ein Planetarium denkbar, doch hier steht etwas Eigenwilligeres: Das Humboldt Forum wurde an der Stelle des Berliner Schlosses errichtet, an drei Seiten mit dessen nachgebauter Barockfassade, und zeigt Sammlungen außereuropäischer Kunst und Kultur. Es folgte auf den Palast der Republik. Wer vom Lustgarten oder Schlossplatz kommt, sieht wieder Schlossfassade; zur Spree hin ist die Ostseite modern. Richtig war 1.",
+"quelle": "Humboldt Forum, humboldtforum.org",
+"faktencheck": "korrigiert",
+"id": "517-berlin-mitte/v0.9/2",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Ortsteil mit Grenze durchs alte Viertel",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Mitte",
+"steckbrief": "Berliner Ortsteil im Herzen der Stadt, rund 90.000 Einwohner.",
+"frage": "Der südliche Teil der Luisenstadt lag nach der Teilung Berlins in West-Berlin. Wie kam es dazu?",
+"optionen": [
+"Seine Bewohner stimmten für den Westen ab.",
+"Er war schon vorher einem anderen Bezirk zugeteilt.",
+"Die DDR trat ihn später freiwillig ab.",
+"Westliche Truppen eroberten ihn im Krieg zuerst."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Tausch oder Kriegsglück klingt nach Nachkriegspolitik, doch die Linie war älter: Der südliche Teil der Luisenstadt kam schon 1920 bei der Bildung Groß-Berlins zum neuen Bezirk, der ab 1921 Kreuzberg hieß. Weil die Sektorengrenzen den Bezirksgrenzen folgten, lag er nach der Teilung in West-Berlin. So lief die Grenze quer durch das alte, im Krieg stark zerstörte Viertel. Mitte war damit im Süden Grenzland. Richtig war 2.",
+"quelle": "Bezirksamt Friedrichshain-Kreuzberg, berlin.de; Landesdenkmalamt Berlin",
+"faktencheck": "korrigiert",
+"id": "517-berlin-mitte/v0.9/3",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Hofkomplex mit Läden, Varieté, Kino",
+"rang": 7,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Mitte",
+"steckbrief": "Ortsteil im Zentrum Berlins mit rund 90.000 Einwohnern.",
+"frage": "Welches dieser vier Dinge gibt es in Mitte?",
+"optionen": [
+"Ein Messegelände",
+"Eine Heilquelle mit Kurbetrieb",
+"Ein Hofkomplex mit Läden und Varieté",
+"Ein Bergwerk"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Messegelände würde man in der Hauptstadtmitte erwarten, doch Mitte lebt vom Kleinteiligen: Die Hackeschen Höfe am Hackeschen Markt verbinden gehobenen Einzelhandel mit Kulturveranstaltungen, darunter das Varietétheater Chamäleon und ein Kino. Sie sind typisch für den Alltag im dicht bewohnten Zentrum: Läden, Bühne und Leinwand auf engem Raum. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Mitte; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "517-berlin-mitte/v0.9/4",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Keimzelle Berlins am Spreeübergang",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Mitte",
+"steckbrief": "Berliner Ortsteil an der Spree mit rund 90.000 Einwohnern.",
+"frage": "In Mitte liegen die Anfänge Berlins. Wie ist die Stadt entstanden?",
+"optionen": [
+"Als Dorf rund um ein Zisterzienserkloster.",
+"Als Rastplatz an einer römischen Heerstraße.",
+"Als Festung gegen die Schweden.",
+"Als Doppelstadt an einem Spreeübergang."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Viele Städte wuchsen um Kloster oder Festung, Berlin dagegen entstand als Doppelstadt Berlin-Kölln am Spreeübergang, dem heutigen Mühlendamm. Durchreisende Kaufleute mussten ihre Waren hier eine Zeit lang anbieten, etwa auf dem Molkenmarkt; die Städte blühten auf und waren Mitglied der Hanse. Wer über den Mühlendamm fährt, quert die Keimzelle der Hauptstadt. Richtig war 4.",
+"quelle": "Landesdenkmalamt Berlin, berlin.de",
+"faktencheck": "korrigiert",
+"id": "517-berlin-mitte/v0.9/5",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Grenzbahnhof Friedrichstraße zur Teilungszeit",
+"rang": 1,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Mitte",
+"steckbrief": "Ortsteil im Herzen Berlins, rund 90.000 Einwohner.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Die Stadtbahn quert Mitte auf gemauerten Viaduktbögen.",
+"In Teilungszeiten hielt an der Friedrichstraße kein Zug.",
+"Die Charité liegt in der Friedrich-Wilhelm-Stadt."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Wer an Geisterbahnhöfe der Teilung denkt, hält die Lüge leicht für wahr. Doch die Friedrichstraße war Grenzbahnhof: Züge aus Ost- und Westnetz endeten auf getrennten Bahnsteigen, Fernzüge in die Bundesrepublik hielten und wurden kontrolliert, West-Berliner stiegen im Tiefbahnsteig um. Seit der Wende fährt die S-Bahn wieder durchgehend. Hier stieß die geteilte Stadt mitten in Mitte aufeinander. Die Lüge war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Mitte",
+"faktencheck": "bestätigt",
+"id": "517-berlin-mitte/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "viel Stadt auf wenig Fläche",
+"rang": 9,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Mitte",
+"steckbrief": "Ortsteil im Herzen Berlins mit rund 90.000 Einwohnern.",
+"frage": "Wie groß ist die Fläche des Ortsteils Mitte?",
+"optionen": [
+"unter 6 km²",
+"6 bis unter 15 km²",
+"15 bis unter 40 km²",
+"40 km² oder mehr"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Bei rund 90.000 Einwohnern denkt man an die Fläche einer Mittelstadt – doch Mitte misst nur 10,69 Quadratkilometer. Auf jedem davon leben rechnerisch rund 8.400 Menschen. Das ist dicht, aber typisch für das Zentrum einer Millionenstadt. Richtig war 2.",
+"quelle": "GRUNDDATEN – Fläche Wikidata P2046; Einwohner Wikidata P1082, Stand 2015-06-30; Dichte berechnet aus Einwohnern und Fläche",
+"faktencheck": "bestätigt",
+"id": "517-berlin-mitte/v0.9/7",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "lebende Wappenbären im Stadtpark",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Mitte",
+"steckbrief": "Berliner Ortsteil an der Spree, rund 90.000 Einwohner.",
+"frage": "Im Köllnischen Park lebten bis 2015 Bären in einem Zwinger. Wozu hielt man sie dort?",
+"optionen": [
+"Als lebende Wappentiere der Stadt.",
+"Für Auftritte eines Wanderzirkus im Winter.",
+"Für Forschung des benachbarten Museums.",
+"Als Pflegestation für verletzte Wildbären."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Bären mitten in der Stadt lassen an Zirkus oder Pflegestation denken. Doch der Zwinger im Köllnischen Park hielt Bären als lebende Berliner Wappentiere. Mit dem Tod der letzten Bärin, Schnute, endete diese Haltung. Gleich neben dem Märkischen Museum, das die Geschichte Berlins erzählt, lebte das Stadtwappen so leibhaftig im Park. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Mitte",
+"faktencheck": "bestätigt",
+"id": "517-berlin-mitte/v0.9/8",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Altstadtviertel aus Plattenbau und Rekonstruktion",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Mitte",
+"steckbrief": "Ortsteil im Herzen Berlins mit rund 90.000 Einwohnern.",
+"frage": "Rund um die Nikolaikirche liegt das Nikolaiviertel. Wie ist es in seiner heutigen Gestalt entstanden?",
+"optionen": [
+"Es überstand den Krieg nahezu unbeschädigt.",
+"Ein Filmstudio errichtete es als Kulisse.",
+"Es wurde zu einem Stadtjubiläum neu gebaut.",
+"Bürger bauten es nach der Wende wieder auf."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Viertel um eine Stadtkirche lässt an einen erhaltenen Altstadtrest denken. Doch die Nikolaikirche wurde im Zweiten Weltkrieg stark zerstört, und das Viertel entstand zur 750-Jahr-Feier Berlins neu: aus Plattenbauten, also Häusern aus vorgefertigten Betonteilen, und rekonstruierten Wohnhäusern. Altstadtbild und Plattenbau gehören hier zusammen; das Viertel ist ein Wohngebiet aus der Zeit kurz vor der Wende. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Mitte",
+"faktencheck": "bestätigt",
+"id": "517-berlin-mitte/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "516-moabit",
+"anschluss": [
+"Mitte ist flächenmäßig größer als Moabit: 10,7 gegen 7,7 km².",
+"Im kleineren Moabit wohnen die Menschen dichter als in Mitte."
+],
+"anschluesse": {
+"516-moabit": [
+"Mitte ist flächenmäßig größer als Moabit: 10,7 gegen 7,7 km².",
+"Im kleineren Moabit wohnen die Menschen dichter als in Mitte."
+]
+},
+"ags": null,
+"ortsteil": true,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Ortsteil im Herzen Berlins an der Spree, 48 Meter hoch, 10,69 Quadratkilometer groß, rund 8.400 Menschen je Quadratkilometer."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Hier lagen die Stadtkerne Alt-Berlin und Alt-Kölln; von 1920 bis 2001 eigener Bezirk, dann mit Tiergarten und Wedding vereint."
+},
+{
+"facette": "ALLTAG",
+"text": "Rund 90.000 Einwohner (Stand 2015); die Oranienburger Straße ist eine überregional beliebte Ausgehmeile, dazu Betriebe wie Mykita."
+},
+{
+"facette": "FREIZEIT",
+"text": "Museumsinsel, Museum für Naturkunde, Friedrichstadt-Palast, Komische Oper, Fernsehturm; dazu Berliner Mauerweg und Spreeradweg."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhöfe Alexanderplatz, Friedrichstraße, Jannowitzbrücke und weitere; Charité, Humboldt-Universität und Hochschule für Musik Hanns Eisler."
+},
+{
+"facette": "POLITIK",
+"text": "Sitz des Senats im Roten Rathaus, Abgeordnetenhaus im Preußischen Landtag, dazu Bundesinstitutionen und Botschaften."
+}
+],
+"km_vom_vorigen": 5.2
+},
+{
+"slug": "518-friedrichshain",
+"name": "Friedrichshain",
+"lat": 52.51583,
+"lon": 13.45417,
+"karten": [
+{
+"facette": "ALLTAG",
+"charakteristikum": "früheres Reichsbahn-Ausbesserungswerk",
+"rang": 7,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Welche dieser vier Anlagen gab es in Friedrichshain?",
+"optionen": [
+"ein Flughafen",
+"eine Trabrennbahn",
+"ein Ausbesserungswerk der Reichsbahn",
+"ein Forschungsreaktor"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Flughafen klingt nicht abwegig, denn Berlin hatte mit Tempelhof einen Flughafen mitten in der Stadt. In Friedrichshain aber lag das RAW-Gelände, ein Reichsbahnausbesserungswerk: eine Werkstatt, in der von 1867 bis 1994 Bahnfahrzeuge repariert wurden. Heute ist das Gelände ein Ort für Kultur und Feiern. Das passt zu einem Ortsteil mit Bahnhöfen wie Ostkreuz, Ostbahnhof und Warschauer Straße. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Bauarbeiter lösten 17. Juni aus",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Am 17. Juni 1953 begann an der heutigen Karl-Marx-Allee ein Aufstand. Wer löste ihn aus?",
+"optionen": [
+"Es waren Studenten der Berliner Universität.",
+"Es waren Bauern aus dem Berliner Umland.",
+"Es waren Offiziere der Volkspolizei.",
+"Es waren Bauarbeiter an der Allee."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Studenten liegen nahe, weil Proteste oft von Hochschulen ausgehen. Ausgelöst haben den Aufstand aber Bauarbeiter der damaligen Stalinallee: Am 16. Juni legten sie aus Protest gegen höhere Arbeitsnormen die Arbeit nieder, am Tag darauf erfasste der Aufstand die ganze DDR. Die Bauten der Allee stehen heute unter Denkmalschutz. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9/2",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Großarena auf früherem Güterbahnhof",
+"rang": 5,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Welches dieser vier Ausflugsziele gibt es in Friedrichshain?",
+"optionen": [
+"eine große Multifunktionsarena",
+"ein Zoo",
+"ein Planetarium",
+"ein Freizeitpark"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Zoo liegt nahe, denn Berlin ist für seine Tiergärten bekannt. In Friedrichshain steht aber die Uber Arena, eine Multifunktionsarena auf dem ehemaligen Ostgüterbahnhof an der Mühlenstraße. Sie gehört zum Mediaspree-Projekt; der Uber-Platz ist Zentrum eines neuen Viertels. Wo einst Güterzüge hielten, liegt heute ein Ort für Großveranstaltungen. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "518-friedrichshain/v0.9/3",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Straßenbahntunnel unter der Spree",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Zwischen Stralau und Treptow fuhr bis 1932 eine Straßenbahn durch einen Tunnel unter der Spree. Was sollte der Bau beweisen?",
+"optionen": [
+"Beton wird auch unter Wasser fest.",
+"U-Bahnen lassen sich auch unter Flüssen bauen.",
+"Trinkwasser lässt sich unter Flüssen hindurchleiten.",
+"Gasleitungen bleiben auch unter Wasser dicht."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Leitungen unter dem Fluss klingen nach einem typischen Ingenieursversuch. Der Spreetunnel sollte aber zeigen, dass U-Bahnen auch unter Flüssen gebaut werden können. Weil immer wieder Spreewasser eindrang, wurde der Verkehr eingestellt, und später wurde der Tunnel zugeschüttet. Heute erinnert vor allem die Tunnelstraße an ihn; wer auf Stralau vorbeikommt, muss genau hinsehen. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9/4",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Volkspark gab den Namen",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Wovon hat der Ortsteil Friedrichshain seinen Namen?",
+"optionen": [
+"Er stammt von einem königlichen Jagdwald.",
+"Er stammt von einem Gutshof vor der Stadt.",
+"Er stammt von einem Volkspark.",
+"Er stammt von einer Kaserne."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Das „Hain“ im Namen lässt an einen alten Wald denken. Namensgebend war aber der Volkspark Friedrichshain im Norden, einer der ältesten städtischen Parks Berlins, angelegt zum 100. Jahrestag der Thronbesteigung Friedrichs II. und später um den Neuen Hain erweitert. In einem Ortsteil mit fast 12.800 Einwohnern je Quadratkilometer ist er das grüne Erkennungszeichen. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Fischerdorf Stralau, wechselnde Namen",
+"rang": 6,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Die Karl-Marx-Allee hieß früher einmal Stalinallee.",
+"Friedrichshain hieß unter den Nationalsozialisten zeitweise Horst-Wessel-Stadt.",
+"Auf der Halbinsel Stralau lag einst ein Winzerdorf."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Winzer wirken in Berlin nicht abwegig, Weinberge gab es in der Mark tatsächlich. Stralau aber war ein mittelalterliches Fischerdorf, naheliegend auf einer Halbinsel zwischen Spree und Rummelsburger Bucht. Das Dorf gab der Stralauer Vorstadt den Namen; heute ist die Halbinsel eine teure Wohnlage am Wasser. Die Lüge war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain",
+"faktencheck": "unsicher",
+"id": "518-friedrichshain/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "knapp 10 km², sehr dicht",
+"rang": 8,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Wie groß ist die Fläche des Ortsteils Friedrichshain?",
+"optionen": [
+"unter 15 km²",
+"15 bis unter 30 km²",
+"30 bis unter 60 km²",
+"60 km² und mehr"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Wer an Berlin denkt, schätzt leicht zu groß; seine Ortsteile sind aber Stadtviertel. Friedrichshain misst 9,78 Quadratkilometer. Darauf lebten 2015 rund 125.000 Menschen, fast 12.800 je Quadratkilometer, so dicht, dass jeder Park auffällt. Richtig war 1.",
+"quelle": "Wikidata P2046 (Fläche); Wikidata P1082 (Einwohner, Stand 2015-06-30)",
+"faktencheck": "bestätigt",
+"id": "518-friedrichshain/v0.9/7",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Glühlampenwerk mit Tausenden Beschäftigten",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "In einem Werk im Rudolfkiez arbeiteten zeitweise bis zu 5000 Menschen. Was wurde dort zu DDR-Zeiten hergestellt?",
+"optionen": [
+"Dort wurden Schreibmaschinen gebaut.",
+"Dort wurden Glühlampen hergestellt.",
+"Dort wurden Nähmaschinen gebaut.",
+"Dort wurden Zigaretten gedreht."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Schreibmaschinen klingen nach klassischer Berliner Industrie. Im Rudolfkiez stand aber das Berliner Glühlampenwerk, früher ein Osram-Werk, später Teil des Kombinats NARVA. Das sanierte Gelände heißt heute Oberbaum City und beherbergt vor allem Dienstleister. Wie ein Pilz überragt der Narva-Turm mit gläsernem Aufsatz die Häuser ringsum. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain",
+"faktencheck": "bestätigt",
+"id": "518-friedrichshain/v0.9/8",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "altes Programmkino mit eigener Kneipe",
+"rang": 16,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit gut 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Welche dieser vier Dinge gibt es in Friedrichshain?",
+"optionen": [
+"ein Planetarium mit Sternenkuppel",
+"ein Programmkino mit eigener Kneipe",
+"eine Pferderennbahn für Trabrennen",
+"eine Sternwarte mit großem Fernrohr"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Die Tilsiter Lichtspiele sind ein Programmkino aus der Kaiserzeit mit angeschlossener Kneipe. Ein Planetarium oder eine Sternwarte klingen nach Großstadt, doch die liegen in Prenzlauer Berg, Treptow und Schöneberg. Dieselben Betreiber führen auch das Kino Zukunft am Ostkreuz. In einem dicht bebauten Ortsteil mit gut 125.000 Einwohnern passt so ein kleines Kino mit Tresen gut ins Straßenbild. Richtig war 2.",
+"quelle": "taz, taz.de/Filmkultur-in-der-Stadtpampa/!5096875/; berlin.de; Einwohner: Wikidata, Stand 2015-06-30",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief/1",
+"punkt": [
+52.52072,
+13.44727,
+"Tilsiter Lichtspiele"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Stalin-Bronze wurde zu Tierpark-Figuren",
+"rang": 11,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit gut 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "An der Stalinallee stand ein Stalindenkmal aus Bronze. 1961 wurde es abgebaut. Was geschah mit dem Material?",
+"optionen": [
+"Es wurde in die Sowjetunion gebracht.",
+"Es wurde in der Spree versenkt.",
+"Daraus wurden Bronzefiguren für den Tierpark.",
+"Es steht heute vollständig in einem Museum."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Die Skulptur wurde eingeschmolzen, aus ihrer Bronze entstanden Figuren für den Tierpark Berlin. Das Versenken liegt nahe, weil das Denkmal in einer einzigen Nacht verschwand. Am selben Tag wurde die Stalinallee vom Alexanderplatz bis zum Frankfurter Tor zur Karl-Marx-Allee, und an Stalins Stelle entstand eine Grünanlage. Das Denkmal war Schauplatz zentraler Kundgebungen und Demonstrationen. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Stalindenkmal_(Berlin)",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief/2",
+"punkt": [
+52.51751,
+13.43466,
+"Stalindenkmal (Berlin)"
+],
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "zwischen Spree, Volkspark und Ringbahn",
+"rang": 22,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit gut 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Am Ring-Center trennt die Ringbahn Friedrichshain und Lichtenberg.",
+"Der Volkspark Friedrichshain grenzt nördlich an Kreuzberg.",
+"Die Schillingbrücke verbindet Friedrichshain mit Kreuzberg."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Nördlich an den Volkspark grenzt das Bötzowviertel in Prenzlauer Berg, nicht Kreuzberg. Die Lüge liegt nahe, weil Friedrichshain und Kreuzberg einen gemeinsamen Bezirk bilden. Doch Kreuzberg liegt südlich, jenseits der Spree, erreichbar etwa über die Schillingbrücke. Der Volkspark liegt am Nordrand des Ortsteils, die Spree bildet seine Südgrenze. Die Lüge war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Volkspark_Friedrichshain",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief/4",
+"punkt": [
+52.52667,
+13.43389,
+"Volkspark Friedrichshain"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Hochhaus aus Trümmerziegeln",
+"rang": 13,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit gut 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Das Hochhaus an der Weberwiese wurde 1952 feierlich an seine Bewohner übergeben. Woraus wurde es größtenteils gebaut?",
+"optionen": [
+"Es besteht größtenteils aus Betonfertigteilen.",
+"Es besteht größtenteils aus wiederverwendeten Trümmerziegeln.",
+"Es besteht größtenteils aus sowjetischem Granit.",
+"Es besteht größtenteils aus Stahl und Glas."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Gebaut wurde größtenteils mit wiederverwendeten Ziegeln aus der Enttrümmerung. Betonplatten liegen nahe, weil man die DDR mit Plattenbauten verbindet; die kamen hier aber erst später. Das Haus wurde zum Aushängeschild des Nationalen Aufbauprogramms der DDR und zum Vorbild für einen ganzen Baustil. In einer Stadt voller Kriegsruinen baute man buchstäblich aus den Trümmern. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Hochhaus_an_der_Weberwiese",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief/5",
+"punkt": [
+52.51503,
+13.4439,
+"Hochhaus an der Weberwiese"
+],
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Turmbahnhof Ostkreuz mit zwei Ebenen",
+"rang": 14,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit gut 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Am Bahnhof Ostkreuz kreuzen sich Bahnstrecken auf zwei Ebenen. Welche fährt oben?",
+"optionen": [
+"Oben fährt die Schlesische Bahn.",
+"Oben fährt die Ostbahn.",
+"Oben fährt die Ringbahn.",
+"Oben fährt die Stadtbahn."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Oben fährt die Ringbahn, unten verlaufen Schlesische Bahn und Ostbahn. Die Stadtbahn liegt nahe, weil sie in Berlin meist auf Viadukten fährt; oben kreuzt hier aber allein die Ringbahn. So ein Bahnhof mit gekreuzten Ebenen heißt Turmbahnhof. Am Ostrand von Friedrichshain treffen sich damit die Bahnen, die Berlin umkreisen und durchqueren. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Bahnhof_Berlin_Ostkreuz",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief/6",
+"punkt": [
+52.50306,
+13.46889,
+"Bahnhof Berlin Ostkreuz"
+],
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Spreebrücke mit Hochbahnviadukt",
+"rang": 24,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit gut 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Welche dieser vier Dinge gibt es in Friedrichshain?",
+"optionen": [
+"ein Riesenrad am Spreeufer",
+"eine Seilbahn über die Spree",
+"ein botanischer Garten mit Tropenhaus",
+"eine Brücke mit Hochbahnviadukt über die Spree"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Gemeint ist die Oberbaumbrücke: Unten fahren Autos, oben fährt die U-Bahn auf einem Hochbahnviadukt. Eine Seilbahn wirkt am Fluss verlockend, über die Spree führt aber keine. Zur Zeit der Teilung war die Brücke ein Grenzübergang für Fußgänger zwischen Ost- und West-Berlin. Heute verbindet sie Friedrichshain mit Kreuzberg; wer am Ufer entlangfährt, sieht sie schon von Weitem. Richtig war 4.",
+"quelle": "berlin.de/mauer; Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Straßennamen nach Städten im Osten",
+"rang": 17,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit gut 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Der Helsingforser Platz trägt Helsinkis schwedischen Namen.",
+"Die Friedenstraße erinnert an ein Kriegsende.",
+"Die Rigaer Straße erinnert an einen Berliner Bürgermeister."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Die Rigaer Straße ist nach Riga benannt, der Hauptstadt Lettlands. Ein Bürgermeister liegt nahe, weil viele Berliner Straßen Personen ehren. Die Friedenstraße erinnert an das Ende des Deutsch-Französischen Kriegs. Und viele Straßen und Plätze in Friedrichshain tragen Namen von Städten im Osten und Nordosten Europas: Warschau, Riga, Helsingfors. Wer hier fährt, liest auf den Schildern eine Landkarte. Die Lüge war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Rigaer_Straße",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief/8",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Allee auf altem Handelsweg ostwärts",
+"rang": 18,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit gut 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Die Karl-Marx-Allee geht auf einen alten Fernhandelsweg zurück. Wohin führte er von Alt-Berlin aus?",
+"optionen": [
+"Er führte nach Stettin.",
+"Er führte nach Cottbus.",
+"Er führte nach Frankfurt (Oder).",
+"Er führte nach Prenzlau."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Der Weg führte von Alt-Berlin nach Frankfurt (Oder). Stettin liegt nahe, weil es ebenfalls eine alte Handelsstadt im Osten ist. Den Hinweis tragen noch die Namen Frankfurter Tor und Frankfurter Allee. Heute prägen Wohnblöcke und Türme die Allee; als Bundesstraße bleibt sie die große Ausfallstraße nach Osten. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Karl-Marx-Allee",
+"faktencheck": "unsicher",
+"id": "518-friedrichshain/v0.9-tief/10",
+"punkt": [
+52.51778,
+13.43528,
+"Karl-Marx-Allee"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Kulturzentrum im alten Abwasserpumpwerk",
+"rang": 15,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit gut 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Das Kulturzentrum Radialsystem steht direkt an der Spree, nahe dem Ostbahnhof. Was war sein Kernbau früher?",
+"optionen": [
+"Er war ein Umspannwerk der Stromversorgung.",
+"Er war ein Speicher für Getreide.",
+"Er war ein Depot der Straßenbahn.",
+"Er war ein Pumpwerk für Abwasser."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Der denkmalgeschützte Kernbau war das Abwasserpumpwerk V. Ein Getreidespeicher liegt nahe, weil am Wasser oft Lagerhäuser standen. Ein Neubau umfasst den Altbau und überbrückt ihn. Heute dient das alte Technikgebäude direkt am Friedrichshainer Spreeufer der Kunst und Kultur. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Radialsystem_(Kulturzentrum)",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief/11",
+"punkt": [
+52.51028,
+13.42944,
+"Radialsystem (Kulturzentrum)"
+],
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "U-Bahn als Hochbahn an der Warschauer",
+"rang": 20,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit gut 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Der Bahnhof Warschauer Straße liegt ganz unterirdisch.",
+"Der Wasserturm am Postbahnhof versorgte einst Dampfloks.",
+"Der Osthafen an der Spree war einst Industriehafen."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Die U-Bahn hält dort als Hochbahn südlich der Warschauer Brücke, die S-Bahn unterhalb der Brücke. Die Lüge liegt nahe, weil „U-Bahn“ nach Tunnel klingt. Hochbahnstrecke und U-Bahnhof stehen unter Denkmalschutz. Hier enden die U-Bahn aus der westlichen Innenstadt und die Straßenbahn vom Frankfurter Tor. Die Lüge war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Bahnhof_Berlin_Warschauer_Straße",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief/12",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Weltbekannter Club, Name aus Bezirksnamen",
+"rang": 9,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit gut 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Der Techno-Club Berghain gilt als einer der bekanntesten der Welt. Woher hat er seinen Namen?",
+"optionen": [
+"Nach den Bunkerbergen in Friedrichshain.",
+"Nach dem Kohleberg des alten Heizkraftwerks.",
+"Aus den Namen Kreuzberg und Friedrichshain.",
+"Nach dem Familiennamen der beiden Gründer."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Der Name verbindet die Bezirksnamen Kreuzberg und Friedrichshain: Berg plus Hain. Die Bunkerberge liegen nahe, weil es sie im Volkspark Friedrichshain wirklich gibt. Der Club sitzt im früheren Heizkraftwerk am einstigen Wriezener Bahnhof, dessen Nachnutzung heute bekannter ist als die alte Funktion. So steht ein Kraftwerksbau für das über Berlin hinaus bekannte Nachtleben des Ortsteils. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berghain",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief/14",
+"punkt": [
+52.51111,
+13.44306,
+"Berghain"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Platz nach sowjetischem Stadtkommandanten",
+"rang": 19,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit gut 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Der Bersarinplatz hieß bis 1947 Baltenplatz. Nach wem ist er heute benannt?",
+"optionen": [
+"Nach einem russischen Komponisten.",
+"Nach dem ersten sowjetischen Stadtkommandanten Berlins.",
+"Nach einem Kämpfer im Spanischen Bürgerkrieg.",
+"Nach einem Arbeiterführer aus Friedrichshain."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Namensgeber ist Nikolai Bersarin, 1945 erster sowjetischer Stadtkommandant Berlins. Ein Interbrigadist liegt nahe, weil im Volkspark Friedrichshain ein Denkmal für die Kämpfer im Spanischen Bürgerkrieg steht. 1995 wollte der Senat den Platz wieder Baltenplatz nennen; der Bezirk wehrte sich, und der Name blieb. Der Platz zeigt, wie Friedrichshain seine Nachkriegsgeschichte bis heute auf Straßenschildern trägt. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Bersarinplatz; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief/17",
+"punkt": [
+52.51861,
+13.45306,
+"Bersarinplatz"
+],
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Ostbahnhof hieß einst Hauptbahnhof",
+"rang": 12,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit gut 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Der Ostbahnhof trug von 1987 bis 1998 einen anderen Namen. Welchen?",
+"optionen": [
+"Er hieß Berlin Zentralbahnhof.",
+"Er hieß Berlin Friedrichshain.",
+"Er hieß Berlin Hauptbahnhof.",
+"Er hieß Berlin Spreebahnhof."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Damals hieß er Berlin Hauptbahnhof. Das überrascht, weil heute ein anderer Bahnhof so heißt. Davor trug er schon die Namen Frankfurter Bahnhof und Schlesischer Bahnhof; seit 1998 heißt er wieder Ostbahnhof. Eine historische Namenstafel erinnert an die Wechsel. Zum Ende der DDR lag Ost-Berlins Hauptbahnhof in Friedrichshain. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin_Ostbahnhof",
+"faktencheck": "unsicher",
+"id": "518-friedrichshain/v0.9-tief/18",
+"punkt": [
+52.51,
+13.43472,
+"Berlin Ostbahnhof"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Revolutionsfriedhof im Volkspark",
+"rang": 21,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit gut 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"In der Mainzer Straße wurden besetzte Häuser geräumt.",
+"Das Rose-Theater spielte an der heutigen Karl-Marx-Allee.",
+"Im Volkspark ruhen Gefallene des Siebenjährigen Kriegs."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Im Volkspark liegt der Friedhof der Märzgefallenen für Opfer der Märzrevolution von 1848; später kamen Gefallene der Novemberrevolution hinzu. Der Siebenjährige Krieg liegt nahe, weil in Friedrichshain ein Denkmal Friedrichs II. steht. Der Friedhof ist Gedenkstätte und Gartendenkmal und passt zu einem Ortsteil, in dem Aufstände und Straßenschlachten Geschichte schrieben. Die Lüge war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Friedhof_der_Märzgefallenen; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "518-friedrichshain/v0.9-tief/20",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Galerie auf der Hinterlandmauer",
+"rang": 10,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit gut 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Die East Side Gallery steht auf dem längsten erhaltenen Stück der Berliner Mauer. Welche Mauer war das?",
+"optionen": [
+"Es war die äußere Grenzmauer zum Westen.",
+"Es war eine Ufermauer zum Schutz vor Hochwasser.",
+"Es war die Hinterlandmauer zur Ost-Berliner Seite.",
+"Es war eine Lärmschutzmauer an der Mühlenstraße."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Die Galerie steht auf der Hinterlandmauer, die das Grenzgebiet nach Ost-Berlin hin abschloss. Die äußere Grenzmauer liegt nahe, weil dieses Stück untypischerweise wie sie aussieht. Bemalt wurde nach der Maueröffnung die einst Ost-Berlin zugewandte Seite. Wer heute die Mühlenstraße entlangfährt, sieht die Bilder von der Straße aus; dahinter lag zum Fluss hin das Grenzgebiet. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/East_Side_Gallery",
+"faktencheck": "bestätigt",
+"id": "518-friedrichshain/v0.9-tief/22",
+"punkt": [
+52.50511,
+13.43942,
+"East Side Gallery"
+],
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "frühes städtisches Krankenhaus am Volkspark",
+"rang": 23,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit gut 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Das Krankenhaus im Friedrichshain begann als Privatklinik.",
+"Der Wriezener Bahnhof existiert heute nicht mehr.",
+"Die Stadtbahn wurde auf einem alten Stadtgraben gebaut."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Das Städtische Krankenhaus Am Friedrichshain war das erste städtische Krankenhaus Berlins. Eine Privatklinik liegt nahe, weil große Häuser früher oft von Orden oder Stiftungen gegründet wurden. Wer die Landsberger Allee entlangfährt, sieht das denkmalgeschützte Bauensemble am Rand des Volksparks. Die Lüge war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Vivantes_Klinikum_im_Friedrichshain",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief/24",
+"punkt": [
+52.52496,
+13.43904,
+"Vivantes Klinikum im Friedrichshain"
+],
+"tisch": false
+}
+],
+"anschluss_von": "517-berlin-mitte",
+"anschluss": [
+"Friedrichshain hat weniger Fläche als Mitte, aber mehr Einwohner.",
+"Friedrichshain liegt mit 41 Metern tiefer als Mitte mit 48."
+],
+"anschluesse": {
+"517-berlin-mitte": [
+"Friedrichshain hat weniger Fläche als Mitte, aber mehr Einwohner.",
+"Friedrichshain liegt mit 41 Metern tiefer als Mitte mit 48."
+]
+},
+"ags": null,
+"ortsteil": true,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Ortsteil Berlins an der Spree, 3 km östlich der Stadtmitte, 41 Meter hoch, knapp 10 Quadratkilometer groß."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Seit 2001 bildet Friedrichshain mit Kreuzberg einen Bezirk; Denkmäler erinnern an Karl Marx und die Interbrigadisten."
+},
+{
+"facette": "ALLTAG",
+"text": "Früher ein Arbeiterstadtteil mit vielen Fabriken; heute brauen hier Flessa, Hops & Barley und die Holzmarkt Brauerei."
+},
+{
+"facette": "FREIZEIT",
+"text": "Computerspielemuseum, kleine Kinos und Theater, eine Kletterhalle, dazu der Berliner Mauerweg und der Spreeradweg."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhöfe Ostkreuz, Ostbahnhof, Warschauer Straße und Frankfurter Allee; die Oberbaumbrücke führt über die Spree."
+}
+],
+"km_vom_vorigen": 3.2
 },
 {
 "slug": "228-runkel",
@@ -99086,11 +102494,8 @@ window.QA_DATEN = {
 "tisch": false
 }
 ],
-"anschluss_von": "227-berlin",
-"anschluss": [
-"Einwohner: Berlin hat rund 390-mal so viele wie Runkel.",
-"Fläche: Berlin ist nur rund zwanzigmal so groß wie Runkel."
-],
+"anschluss_von": "518-friedrichshain",
+"anschluss": [],
 "anschluesse": {
 "177-huenfelden": [
 "Hünfelden und Runkel sind fast gleich groß: rund 9.700 und 9.400 Einwohner."
@@ -99110,16 +102515,12 @@ window.QA_DATEN = {
 ],
 "230-loehnberg": [
 "Runkel hat doppelt so viele Einwohner wie Löhnberg."
-],
-"227-berlin": [
-"Einwohner: Berlin hat rund 390-mal so viele wie Runkel.",
-"Fläche: Berlin ist nur rund zwanzigmal so groß wie Runkel."
 ]
 },
 "ags": "06533013",
 "ortsteil": false,
 "korridor": 7000,
-"km_vom_vorigen": 431.5
+"km_vom_vorigen": 435.6
 },
 {
 "slug": "229-weilburg",

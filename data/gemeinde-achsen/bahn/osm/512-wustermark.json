@@ -1,0 +1,638 @@
+{
+ "ort": "512-wustermark",
+ "gebiet": "Gemeindegrenze",
+ "kategorien": {
+  "Bahnhof": [
+   {
+    "name": "Priort",
+    "zusatz": "",
+    "wikipedia": "en:Priort station",
+    "website": "https://www.bahnhof.de/priort",
+    "tags": {
+     "railway": "station"
+    }
+   },
+   {
+    "name": "Elstal",
+    "zusatz": "",
+    "wikipedia": "en:Elstal station",
+    "website": "https://www.bahnhof.de/elstal",
+    "tags": {
+     "railway": "halt"
+    }
+   },
+   {
+    "name": "Wustermark",
+    "zusatz": "",
+    "wikipedia": "de:Bahnhof Wustermark",
+    "website": "https://www.bahnhof.de/wustermark",
+    "tags": {
+     "railway": "station"
+    }
+   },
+   {
+    "name": "LPG Rote Rübe",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "station"
+    }
+   }
+  ],
+  "Gipfel": [
+   {
+    "name": "Eichberg",
+    "zusatz": "56 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Stellberg",
+    "zusatz": "61 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   }
+  ],
+  "Museum": [
+   {
+    "name": "Sielmanns Natur-Erlebniszentrum Döberitzer Heide",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.sielmann-stiftung.de/natur-erleben/lernort-natur/nez-doeberitzer-heide",
+    "tags": {
+     "tourism": "museum"
+    }
+   },
+   {
+    "name": "Stellwerk RsIV",
+    "zusatz": "",
+    "wikipedia": "de:Wustermark Rangierbahnhof",
+    "website": null,
+    "tags": {
+     "railway": "signal_box",
+     "tourism": "museum"
+    }
+   }
+  ],
+  "Freizeit": [
+   {
+    "name": "Marina",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "marina"
+    }
+   },
+   {
+    "name": "Bonbon-Manufaktur",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Kreativ-Werkstatt",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Marmeladenküche",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "K2 Achterbahn",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Lokomotive",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Fliegender Regenschirm",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Wetterumschwung",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Erdbeer-Drop",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://karls.de/erlebnisse/erdbeer-drop/",
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Olympisches Dorf 1936",
+    "zusatz": "",
+    "wikipedia": "de:Olympisches Dorf (Berlin)",
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Karls Erlebnis-Dorf Elstal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://karls.de/elstal/",
+    "tags": {
+     "tourism": "theme_park"
+    }
+   },
+   {
+    "name": "Geführtes Ponyreiten",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "sand",
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Karls Traktorbahn",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Mini Go-Kart",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Streichelgehege",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "farmyard",
+     "tourism": "zoo"
+    }
+   },
+   {
+    "name": "Eiswelt",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Löffeljet",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Wäschespinne",
+    "zusatz": "seit 2023",
+    "wikipedia": null,
+    "website": "https://karls.de/erlebnisse/waeschespinne/",
+    "tags": {
+     "tourism": "attraction"
+    }
+   }
+  ],
+  "Burg/Denkmal": [
+   {
+    "name": "Jean Louis Frederic Digeon von Monteton",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Kreisgrabenanlage Dyrotz",
+    "zusatz": "",
+    "wikipedia": "de:Kreisgrabenanlage#Deutschland",
+    "website": null,
+    "tags": {
+     "historic": "archaeological_site"
+    }
+   },
+   {
+    "name": "Gedenkstein Carl Schuhmann",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Russisches Café",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "ruins"
+    }
+   },
+   {
+    "name": "Haus Bunzlau",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "ruins"
+    }
+   },
+   {
+    "name": "Haus Görlitz",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "ruins"
+    }
+   },
+   {
+    "name": "Haus Liegnitz",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "ruins"
+    }
+   },
+   {
+    "name": "Haus Marienburg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "ruins"
+    }
+   },
+   {
+    "name": "Haus Schneidemühl",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "ruins"
+    }
+   }
+  ],
+  "Kultur": [
+   {
+    "name": "Erdbeer-Bus mit Kino",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "cinema"
+    }
+   }
+  ],
+  "Aussicht": [
+   {
+    "name": "Wolfsberg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   }
+  ],
+  "Sportstätte": [
+   {
+    "name": "ESV Lokomotive Elstal e. V.",
+    "zusatz": "soccer",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "soccer"
+    }
+   },
+   {
+    "name": "Sporthalle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   }
+  ],
+  "Bildung": [
+   {
+    "name": "Theologische Hochschule Elstal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.baptisten.de/mitarbeiter/theologische-hochschule/",
+    "tags": {
+     "amenity": "university"
+    }
+   },
+   {
+    "name": "Bildungszentrum Elstal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.baptisten.de/bildungszentrum-elstal/",
+    "tags": {
+     "amenity": "college"
+    }
+   }
+  ],
+  "Schutzgebiet": [
+   {
+    "name": "Falkenrehder Wublitz",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   },
+   {
+    "name": "Döberitzer Heide",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.sielmann-stiftung.de/natur-erleben/erholungsorte/doeberitzer-heide",
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   },
+   {
+    "name": "Ferbitzer Bruch",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   },
+   {
+    "name": "Wildniskernzone Döberitzer Heide",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {}
+   }
+  ],
+  "Betrieb": [
+   {
+    "name": "Fa. Dowideit Erden GmbH",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "recycling",
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "BTC Havelland",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.btc-havelland.de/",
+    "tags": {
+     "landuse": "industrial"
+    }
+   }
+  ],
+  "Wanderweg": [
+   {
+    "name": "Europäischer Fernwanderweg E10, Deutschland, Brandenburg",
+    "zusatz": "",
+    "wikipedia": "en:E10 European long distance path",
+    "website": "https://www.era-ewv-ferp.org/e-paths/e10/e10-in-germany/",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Rundwanderweg Döberitzer Heide",
+    "zusatz": "23.83 km",
+    "wikipedia": "de:Döberitzer Heide",
+    "website": "https://www.sielmann-stiftung.de/tour/rundweg-doeberitzer-heide",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "66-Seen-Wanderweg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.seenweg.de",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Zubringerweg aus Richtung Bahnhof Priort",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Zubringerweg aus Richtung Bahnhof Priort über Priort Nord",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Zubringerweg aus Richtung Fußgängerbrücke Elstal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Verbindungsweg Elstal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Blauer Balken",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Blauer Punkt",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   }
+  ],
+  "Radweg": [
+   {
+    "name": "Otto Lilienthal",
+    "zusatz": "250 km",
+    "wikipedia": null,
+    "website": "https://www.reiseland-brandenburg.de/poi/havelland/radtouren/radtour-otto-lilienthal/",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Zeestow (65) - Wustermark (80)",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Wustermark (80) - Elstal (81)",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Elstal (81) - Elstal (83) Südroute",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Dallgow-Döberitz (82) - Elstal (83)",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Etzin (12) - Wustermark (80)",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Wustermark (80) - Neu Falkenrehde (85)",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Elstal (81) - Elstal (83) Nordroute",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Fontane.Rad Hauptroute - 7. Etappe",
+    "zusatz": "32 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Rund um Berlin Teil 2 [Oranienburg↔Ketzin]",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Havelkanal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   }
+  ]
+ }
+}
