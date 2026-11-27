@@ -1,0 +1,50 @@
+{
+ "stufe": "karten-tief3",
+ "ort": "518-friedrichshain",
+ "prompt": "prompt-karten-v0.9-tief.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5"
+ ],
+ "eingabe_zeichen": 56491,
+ "token_ein": 46231,
+ "token_aus": 52065,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 39327,
+  "cache_read_input_tokens": 6902,
+  "output_tokens": 52065,
+  "output_tokens_details": {
+   "thinking_tokens": 39524
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 39327,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 52065,
+    "cache_read_input_tokens": 6902,
+    "cache_creation_input_tokens": 39327,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 39327
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 1.3573044,
+ "sekunden": 432,
+ "fehler": false,
+ "zeit": "2026-11-27T17:33:23"
+}

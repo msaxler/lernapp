@@ -93,6 +93,10 @@ def main():
         frueher = [os.path.join(RAUM, 'fakten', slug + '.txt')] + sorted(
             os.path.join(RAUM, 'fakten', f) for f in os.listdir(os.path.join(RAUM, 'fakten'))
             if f.startswith(slug + '-tief') and f != slug + '-' + TIEF + '.txt')
+        if os.environ.get('GA_TIEF_NUR_NEU') == '1':
+            # Spaziergang Friedrichshain (2026-11-27): Runde tief2 griff zur Hälfte auf ältere Fakten zurück, die neuen Punkte
+            # (Molecule Man, Oberbaumbrücke …) blieben ohne Karte – diese Runde sieht nur die neuen Fakten
+            frueher = []
         teile = [kopf, '', 'BISHERIGE KARTEN (%d):' % len(bis)] + bis + ['', 'PLAN:', plan(i, n, len(bis) + 1), '', fahrt, '',
                  'NEUE FAKTEN (Zielort, aus den neuen Quellen):', lies(neu).strip(), '',
                  'BISHERIGE FAKTEN (Zielort):'] + [lies(p).strip() for p in frueher] + ['']

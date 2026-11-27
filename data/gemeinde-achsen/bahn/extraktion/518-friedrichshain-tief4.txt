@@ -1,0 +1,106 @@
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Oberbaumbrücke
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Oberbaumbr%C3%BCcke | Wikipedia
+EIGENSCHAFTEN:
+  typ: Brücke
+  verbindung: Ortsteile Kreuzberg und Friedrichshain
+  fluss: Spree
+  teil_von: Innenstadtring
+  nachbarbauten: Elsenbrücke (westlich), Schillingbrücke (östlich)
+  bedeutung_fuer_ort: Wahrzeichen des Bezirks Friedrichshain-Kreuzberg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: garten_brunnen
+BEZEICHNUNG: Märchenbrunnen im Volkspark Friedrichshain
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/M%C3%A4rchenbrunnen_im_Volkspark_Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  typ: Brunnen- und Gartenanlage
+  standort: Westspitze des Volksparks Friedrichshain
+  architekt: Ludwig Hoffmann
+  bildhauer: Ignatius Taschner, Georg Wrba, Josef Rauch
+  bauzeit: 1913-1913
+  gueltig_ab: 1913
+  eroeffnung: 15. Juni 1913
+  breite: 90
+  tiefe: 172
+  einheit: Meter
+  denkmalschutz: true
+  bedeutung_fuer_ort: Ausflugsziel und Eingangsbereich des Volksparks, garten- und baukünstlerisch hervorgehoben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: kulturveranstaltungsstaette
+BEZEICHNUNG: RAW-Friedrichshain
+FACETTE: FREIZEIT | ALLTAG
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/RAW-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  typ: Kultur-, Sport- und Veranstaltungsgelände
+  frueherer_name: RAW-Tempel, RAW-Gelände
+  frueherer_zweck: Reichsbahnausbesserungswerk (Raw)
+  umgebung: S-Bahnhof Warschauer Straße (südlich)
+  status: selbstverwaltetes soziokulturelles Zentrum
+  bedeutung_fuer_ort: letzte große Industriebrache in Friedrichshain, Kunstinstitution Berlins
+  oeffnungszeiten: rund um die Uhr (fünf Tore)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+
+---
+
+ENTITÄT: sporthalle_veranstaltungsstaette
+BEZEICHNUNG: Uber Arena
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Uber_Arena | Wikipedia
+EIGENSCHAFTEN:
+  typ: Mehrzweckhalle
+  frueherer_name_1: O2 World Berlin (bis 2015)
+  frueherer_name_2: Mercedes-Benz Arena (bis 2024)
+  kapazitaet_sitzplaetze: bis 17000
+  zuschauersuites: 59
+  parkplaetze: 2000
+  superlativ: zweitgrößte Multifunktionsarena Deutschlands (nach Lanxess Arena in Köln)
+  nutzung: Sportveranstaltungen (Eishockey, Basketball), Konzerte, sonstige Veranstaltungen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: garten_brunnen
+BEZEICHNUNG: Rundbrunnen im Volkspark Friedrichshain
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Rundbrunnen_im_Volkspark_Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  typ: Schmuck-Springbrunnenanlage
+  alternativname: Delphinbrunnen
+  standort: Volkspark Friedrichshain, Bezirk Friedrichshain-Kreuzberg
+  architekten: Ludwig Hoffmann, Georg Wrba
+  bauzeit: Beginn 20. Jahrhundert
+  ensemblegehoerigkeit: Teil des Märchenbrunnens-Gesamtensembles
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: gruenananlage
+BEZEICHNUNG: Wühlischplatz
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/W%C3%BClischplatz | Wikipedia
+EIGENSCHAFTEN:
+  typ: Grünanlage
+  ursprung: 19. Jahrhundert
+  form: annähernd dreieckig
+  grenzen: Sonntagstraße, Wühlischstraße, Holteistraße
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.88

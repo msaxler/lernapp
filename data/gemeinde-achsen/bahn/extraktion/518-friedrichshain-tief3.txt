@@ -1,0 +1,399 @@
+ENTITÄT: kunstwerk
+BEZEICHNUNG: Molecule Man
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Molecule_Man | Wikipedia
+EIGENSCHAFTEN:
+  kuenstler: Jonathan Borofsky
+  herkunftsland: USA
+  typ: Monumentalkunstwerk
+  varianten: Versionen mit drei und vier Personen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: Verheißungskirche
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Verheißungskirche_(Berlin) | Wikipedia
+EIGENSCHAFTEN:
+  adresse: Boxhagener Straße 100
+  denkmalschutz: true
+  originale_funktion: Friedhofskapelle
+  friedhof: Georgen-Parochial-Friedhof IV
+  friedhof_anlage_jahr: 1867
+  architekt: Gustav Knoblauch, Hermann Wex
+  architekturstil: Historismus
+  einweihung: 14. Dezember 1879
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: bruecke
+BEZEICHNUNG: Oberbaumbrücke
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Oberbaumbrücke | Wikipedia
+EIGENSCHAFTEN:
+  verbindet: Kreuzberg, Friedrichshain
+  fluss: Spree
+  bedeutung_fuer_ort: Wahrzeichen des Bezirks Friedrichshain-Kreuzberg
+  verkehrsfunktion: Teil des Innenstadtrings
+  nachbarbrücken: Elsenbrücke (westlich), Schillingbrücke (östlich)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: Auferstehungskirche
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Auferstehungskirche_(Berlin-Friedrichshain) | Wikipedia
+EIGENSCHAFTEN:
+  konfession: evangelisch
+  kirchenkreis: Berlin Stadtmitte
+  standort_vorgaenger: Ehemaliger Armenfriedhof
+  bauzeit: 1892-1895
+  adresse: Friedenstraße
+  denkmalschutz: true
+  denkmalschutz_ab: 1980
+  bauliche_veraenderung: Erhebliche Änderungen nach Wiederaufbau in 1950er Jahren
+  fusion_partner: Kirchengemeinde Galiläa-Samariter
+  fusion_datum: Januar 2023
+  fusion_neue_gemeinde: Samariter-Auferstehung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: brunnen
+BEZEICHNUNG: Märchenbrunnen
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Märchenbrunnen_im_Volkspark_Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  standort: Westspitze Volkspark Friedrichshain
+  typ: Brunnen- und Gartenanlage
+  architekt: Ludwig Hoffmann
+  bildhauer: Ignatius Taschner, Georg Wrba, Josef Rauch
+  oeffnung: 15. Juni 1913
+  breite: 90 m
+  tiefe: 172 m
+  denkmalschutz: true
+  bedeutung_fuer_ort: Eingangsbereich des Parks, zum Besuch einladend
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: Pfingstkirche
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Pfingstkirche_(Berlin) | Wikipedia
+EIGENSCHAFTEN:
+  konfession: evangelisch
+  adresse: Petersburger Platz 5
+  einweihung: 1908
+  gemeinde: Evangelische Pfingstgemeinde
+  kirchenkreis: Berlin Stadtmitte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: platz
+BEZEICHNUNG: Boxhagener Platz
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Boxhagener_Platz | Wikipedia
+EIGENSCHAFTEN:
+  begrenzung: Grünberger Straße, Krossener Straße, Gärtnerstraße, Gabriel-Max-Straße
+  namensherkunft: Vorwerk Boxhagen
+  benannt_ab: 1900
+  fruehere_bezeichnung: Platz D
+  fertigstellung: 1903
+  volksbenennung: Boxi
+  funktionen: Erholungswiese, Treffpunkt, Kinderspielplatz, Marktplatz
+  charakteristikum: Treffpunkt verschiedener Bevölkerungsgruppen und Lebensvorstellungen
+  denkmalschutz: Gartendenkmal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: Zwinglikirche
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Zwinglikirche_(Berlin) | Wikipedia
+EIGENSCHAFTEN:
+  denkmalschutz: true
+  stadtteil: Rudolfkiez
+  nachbarschaft: Oberbaum City
+  oberbaum_city_vorgaenger: Gelände eines Glühlampenwerkes
+  gemeinde: Evangelische Kirchengemeinde Friedrichshain-Süd
+  kirchenkreis: Berlin Stadtmitte
+  nutzung: Kulturelle Veranstaltungen und Ausstellungen durch KulturRaum Zwingli-Kirche
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: platz
+BEZEICHNUNG: Strausberger Platz
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Strausberger_Platz | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Großer städtischer Platz
+  bedeutung_lage: Markiert Grenze zum Bezirk Mitte
+  verkehrsanbindung: Karl-Marx-Allee zum Alexanderplatz, Lichtenberger Straße zum Platz der Vereinten Nationen
+  verkehrsform: Ovaler Kreisverkehr
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: Dreifaltigkeitskirche
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Dreifaltigkeitskirche_(Berlin-Friedrichshain) | Wikipedia
+EIGENSCHAFTEN:
+  konfession: katholisch
+  adresse: Böcklinstraße 7/8
+  denkmalschutz: true
+  architekt: Wilhelm J. Frydag
+  bauzeit: 1913-1915
+  architekturstil: Beginnende Moderne mit Neuromanik-Reminiszenzen
+  baetigung: Integration in geschlossene Blockrandbebauung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: kulturzentrum
+BEZEICHNUNG: RAW-Friedrichshain
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/RAW-Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  fruehere_bezeichnung: RAW-Tempel, RAW-Gelände
+  ursprung: Ehemaliges Reichsbahnausbesserungswerk Berlin
+  nachbarschaft: S-Bahnhof Warschauer Straße
+  oeffnungszeiten: Rund um die Uhr
+  organisationsform: Selbstverwaltetes soziokulturelles Zentrum
+  bedeutung_fuer_ort: Letzte große Industriebrache in Friedrichshain, letzter Berliner Freiraum
+  status: Kunst-Institution Berlins
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: mehrzweckhalle
+BEZEICHNUNG: Uber Arena
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Uber_Arena | Wikipedia
+EIGENSCHAFTEN:
+  fruehere_namen: O2 World Berlin, Mercedes-Benz Arena
+  umbenennung_zu_uber: 2024
+  umbenennung_zu_o2: 2015
+  kapazitaet_sitze_stehen: 17000
+  zuschauersuiten: 59
+  parkplaetze: 2000
+  superlativ: Zweitgrößte Multifunktionsarena Deutschlands
+  superlativ_referenz: Nach Lanxess Arena in Köln
+  nutzung: Sportveranstaltungen (Eishockey, Basketball), Konzerte, sonstige Veranstaltungen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: brunnen
+BEZEICHNUNG: Rundbrunnen
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Rundbrunnen_im_Volkspark_Friedrichshain | Wikipedia
+EIGENSCHAFTEN:
+  alternativname: Delphinbrunnen
+  typ: Schmuck-Springbrunnenanlage
+  standort: Volkspark Friedrichshain
+  ensemblezugehoerigkeit: Teil des Märchenbrunnen-Ensembles
+  zeitgleichheit: Entstanden zeitgleich mit Märchenbrunnen
+  entstehungszeit: Anfang 20. Jahrhundert
+  entwerfer: Ludwig Hoffmann, Georg Wrba
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: friedhof
+BEZEICHNUNG: Friedhof der Märzgefallenen
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Friedhof_der_Märzgefallenen | Wikipedia
+EIGENSCHAFTEN:
+  standort: Volkspark Friedrichshain
+  anlage_grund: Opfer der Märzrevolution vom 18. März 1848
+  umgestaltung_1925: Berliner Architekt Ludwig Hoffmann
+  form_seit_1925: Dreiseitig gefasste Form
+  weitere_umgestaltungen: 1948, 1957
+  beisetzung_novemberrevolution: Erste Berliner Gefallene der Novemberrevolution 1918
+  denkmal_novemberrevolution: Bronzefigur "Roter Matrose" von Hans Kies
+  aufstellung_roter_matrose: 1960
+  gedenkstein_aufstellung: 1948
+  gedenkstein_grund: 100-jähriges Bestehen des Friedhofs
+  grab_bestaende: 18 Grabplatten, 3 eiserne Grabkreuze, 1 Stele, 2 Grabdenkmäler aus Gusseisen
+  beisetzungen_maerzgefallene: 255
+  beisetzungen_novemberrevolution: 33
+  status: Gedenkstätte und Gartendenkmal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: bahnhof
+BEZEICHNUNG: Postbahnhof am Ostbahnhof
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Postbahnhof_am_Ostbahnhof | Wikipedia
+EIGENSCHAFTEN:
+  betriebszeit: 1907 bis nach Ende Zweiter Weltkrieg
+  funktionszeitraum_ende: Nach deutscher Wiedervereinigung
+  bedeutung: Wichtiger Knotenpunkt des Bahnpostverkehrs in Preußen und östlichem Deutschland
+  status_heute: Außer Dienst
+  erhaltene_teile: Packkammern, Wasserturm, Rangier-Drehscheibe für Lokomotiven
+  denkmalstatus: 4 historische Ensemblebestandteile unter Denkmalschutz
+  umbau_planung: Schrittweise Umgestaltung und Integration in Unternehmenscampus
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: The Wall Museum Berlin
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/The_Wall_Museum_Berlin | Wikipedia
+EIGENSCHAFTEN:
+  typ: Privates Museum
+  thema: Geschichte der Berliner Mauer und jahrzehntelange Teilung
+  eroeffnung: März 2016
+  betreiber: Jaka Bizilj
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: gruenanlage
+BEZEICHNUNG: Wühlischplatz
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Wühlischplatz | Wikipedia
+EIGENSCHAFTEN:
+  ursprung_zeit: 19. Jahrhundert
+  begrenzung: Sonntagstraße, Wühlischstraße, Holteistraße
+  form: Annähernd dreieckig
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: denkmal
+BEZEICHNUNG: Denkmal des polnischen Soldaten und deutschen Antifaschisten
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Denkmal_des_polnischen_Soldaten_und_deutschen_Antifaschisten | Wikipedia
+EIGENSCHAFTEN:
+  standort: Volkspark Friedrichshain
+  typ: Denkmal und Gedenkstätte
+  urspruengliche_bezeichnung: Denkmal für den gemeinsamen Kampf der polnischen Soldaten und der deutschen Antifaschisten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: platz
+BEZEICHNUNG: Platz der Vereinten Nationen
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Platz_der_Vereinten_Nationen_(Berlin) | Wikipedia
+EIGENSCHAFTEN:
+  vorgeschichte_start: 1864
+  fruehere_bezeichnung_1: Landsberger Platz
+  anlage_jahr: 1864
+  krieg_folgen: Bebauung im Zweiten Weltkrieg weitgehend zerstört
+  neubenennung_1: Leninplatz
+  neubenennung_1_jahr: 1950
+  neugestaltung_ab: 1968
+  neugestaltung_planer: Hermann Henselmann
+  neugestaltung_durchfuehrer: Heinz Mehlan
+  praegende_bebauung: Ensemble von Plattenbauten (DDR-Städtebau)
+  superlativ: Einer der Höhepunkte des DDR-Städtebaus
+  denkmalschutz_ab: 1995
+  sanierung: 1995-2001
+  aktuelle_bezeichnung_ab: 1992
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Berlin Warschauer Straße
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Bahnhof_Berlin_Warschauer_Straße | Wikipedia
+EIGENSCHAFTEN:
+  funktion: Umsteigestation
+  s_bahn_lage: Unterhalb Warschauer Brücke
+  u_bahn_lage: Südlich Warschauer Brücke
+  u_bahn_typ: Hochbahn
+  u_bahn_route: Endbahnhof
+  verkehrsknotenpunkt: Warschauer Straße mit U-Bahn, Straßenbahn
+  umsteiger_tagesaufkommen: 85000 (2012)
+  denkmalschutz: U-Bahnhof und anschließende Hochbahnstrecke
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: friedhof
+BEZEICHNUNG: Friedhöfe Friedenstraße / Landsberger Allee
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Friedhöfe_Friedenstraße_/_Landsberger_Allee | Wikipedia
+EIGENSCHAFTEN:
+  anzahl: Friedhöfe dreier evangelischer Kirchengemeinden
+  anlage_zeit: 19. Jahrhundert
+  anlage_typ: Begräbnisstätten
+  beschreibung: Parkähnliche Anlage
+  denkmalschutz_gesamt: Gartendenkmal
+  denkmalschutz_teile: Friedhofskapellen und einige Grabanlagen
+  gewicht: Zahlreiche verdiente Bürger der Stadt bestattet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: bruecke
+BEZEICHNUNG: Schillingbrücke
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Friedrichshain
+QUELLE: https://de.wikipedia.org/wiki/Schillingbrücke | Wikipedia
+EIGENSCHAFTEN:
+  fluss: Spree
+  verbindet: Friedrichshain (Norden) mit Kreuzberg und Mitte (Süden)
+  bedeutung: Wichtige Verbindung
+  bauweise: Ziegelgewölbebrücke
+  nachbarbrücken: Oberbaumbrücke (Osten), Michaelbrücke (Westen)
+  verlaengerung: Andreasstraße über die Spree
+  verbindung: Holzmarktstraße und Köpenicker Straße
+  denkmalschutz_ab: 1990
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95

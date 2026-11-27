@@ -5620,251 +5620,6 @@ window.QA_DATEN = {
 "lon": 7.85,
 "karten": [
 {
-"facette": "FREIZEIT",
-"charakteristikum": "Zinnfigurenmuseum im mittelalterlichen Stadttor",
-"rang": 25,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
-"frage": "Ein Museum der Altstadt steckt in einem alten Wehrbau. Welches dieser vier gibt es dort?",
-"optionen": [
-"Ein Glockenmuseum im Pulverturm",
-"Ein Zinnfigurenmuseum im Schwabentor",
-"Ein Waffenmuseum im Martinstor",
-"Ein Uhrenmuseum in der Alten Wache"
-],
-"art": "richtig",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Ein Waffenmuseum im Martinstor läge nahe, denn Stadttore dienten der Verteidigung. Im Schwabentor aber, einem ehemaligen Wehrturm, zeigt die Zinnfigurenklause bemalte Zinnfiguren in Dioramen, also kleinen Schaubildern: Badische Revolution, Hexenverfolgung, Märchen und Sagen. Gegossen und bemalt hat sie eine Freiburger Gruppe in Kleinstarbeit. Von außen sieht man nur das Tor, drinnen stecken Geschichten aus Baden im Kleinformat. Richtig war 2.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/zinnfigurenklause; OpenStreetMap",
-"faktencheck": "bestätigt",
-"id": "444-altstadt-freiburg/v0.9-tief2/1",
-"punkt": [
-47.99303,
-7.85429,
-"Zinnfigurenklause"
-],
-"tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "Witwensitz einer Gräfin auf Bastion",
-"rang": 27,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
-"frage": "Das Colombischlössle steht auf einer ehemaligen französischen Bastion. Wofür ließ eine Gräfin die Villa bauen?",
-"optionen": [
-"Sie baute es als Jagdschloss für Ausritte.",
-"Sie baute es als Schule für Adelstöchter.",
-"Sie baute es als Witwensitz.",
-"Sie baute es als Gästehaus für Fürsten."
-],
-"art": "richtig",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Schlössle klingt nach Jagdschloss. Bauen ließ die Villa aber die Gräfin von Zea Bermudez y Colombi als Witwensitz, also als Wohnsitz einer Witwe, auf einer ehemaligen französischen Bastion. Heute zeigt dort das Archäologische Museum Funde von der Steinzeit bis zum Mittelalter. Ringsum liegt eine weitläufige Parkanlage mit Blumenbeeten, Springbrunnen und Skulpturen. Richtig war 3.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/colombischloessle-archaeologisches-museum",
-"faktencheck": "korrigiert",
-"id": "444-altstadt-freiburg/v0.9-tief2/2",
-"punkt": [
-47.99774,
-7.84615,
-"Colombischlössle – Archäologisches Museum"
-],
-"tisch": false
-},
-{
-"facette": "FREIZEIT",
-"charakteristikum": "Fasnetmuseum im Zunfthaus der Narren",
-"rang": 29,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
-"frage": "Hinter den Fassaden der Altstadt liegen viele Sammlungen. Welches dieser vier Dinge gibt es dort?",
-"optionen": [
-"Ein Orgelmuseum in einer Kirche",
-"Ein Bergbaumuseum im Gewölbekeller",
-"Ein Weihnachtsmuseum mit Krippen",
-"Ein Fasnetmuseum im Zunfthaus der Narren"
-],
-"art": "richtig",
-"loesung": 4,
-"rueckseite": "Du hattest [Option] getippt. Ein Weihnachtsmuseum mit Krippen läge nahe, denn am Münster erwartet man kirchliche Sammlungen. Das Haus zum Grünen Jaspis ist aber das Zunfthaus der Narren. Sein Fasnetmuseum zeigt Häs, also Narrenkostüme, benäht mit Stroh, Schindeln oder Korken, dazu handgeschnitzte Holzmasken. An den Kostümen kann man ablesen, zu welcher Zunft jemand gehört. So ist in der Altstadt das ganze Jahr Fasnet. Richtig war 4.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/fasnetmuseum-im-zunfthaus-der-narren; OpenStreetMap",
-"faktencheck": "bestätigt",
-"id": "444-altstadt-freiburg/v0.9-tief2/3",
-"punkt": [
-47.9965,
-7.84818,
-"Fasnetmuseum im Zunfthaus der Narren"
-],
-"tisch": false
-},
-{
-"facette": "LAGE",
-"charakteristikum": "geschwungene Handwerkergasse unter Blauregen",
-"rang": 30,
-"familie": "B",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
-"frage": "Die Konviktstraße ist eine alte Handwerkergasse der Altstadt. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
-"optionen": [
-"Viele ihrer Häuser wurden wegen schlechter Bausubstanz abgerissen.",
-"Beim Wiederaufbau wurde ihr Verlauf schnurgerade begradigt.",
-"Im Sommer rankt Blauregen wie eine Girlande."
-],
-"art": "luege",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Ein begradigter Verlauf klingt plausibel, denn beim Wiederaufbau alter Straßen wurde oft Platz für den Verkehr geschaffen. In der Konviktstraße wurden zwar viele Häuser wegen schlechter Bausubstanz abgerissen, doch der Neubau nahm Rücksicht auf die historische Struktur und behielt den geschwungenen Verlauf bei. So wirkt die alte Handwerkergasse wie gewachsen, auch wo die Häuser jünger sind. Die Lüge war 2.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/konviktstrasse",
-"faktencheck": "bestätigt",
-"id": "444-altstadt-freiburg/v0.9-tief2/4",
-"punkt": [
-47.99403,
-7.85459,
-"Konviktstraße"
-],
-"tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "Neues Rathaus war einst Universität",
-"rang": 22,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
-"frage": "Das Neue Rathaus ist älter als das Alte Rathaus. Wofür dienten seine Häuser, bevor die Stadt dort einzog?",
-"optionen": [
-"Sie waren das Kornhaus der Stadt.",
-"Die Universität lehrte in ihren Räumen.",
-"Sie waren das Zeughaus der Stadtwache.",
-"Sie dienten als Gästehaus für Kaiserbesuche."
-],
-"art": "richtig",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Ein Zeughaus klingt plausibel, denn Freiburg wurde zur Festungsstadt ausgebaut. Die Renaissance-Häuser mit ihrem Säulenportal wurden aber zum zentralen Gebäude der Universität; vorher war sie auf mehrere Häuser der Stadt verteilt. Erst spät zog zusätzlich das Rathaus ein, daher der Name. Man erkennt das Neue Rathaus an der weiß getünchten Fassade mit großen Erkern und Balkonen. Richtig war 2.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/alte-universitaet-1",
-"faktencheck": "korrigiert",
-"id": "444-altstadt-freiburg/v0.9-tief2/5",
-"punkt": [
-47.99539,
-7.84832,
-"Universität Freiburg - Alte Universität"
-],
-"tisch": false
-},
-{
-"facette": "INFRA",
-"charakteristikum": "blaue Stahlbrücke über die Bahngleise",
-"rang": 28,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
-"frage": "Eine Brücke führt von der Altstadt über die Gleise des Hauptbahnhofs. Wie nennen viele Freiburger die Wiwili-Brücke?",
-"optionen": [
-"Sie heißt im Volksmund Rote Brücke.",
-"Sie heißt im Volksmund Schwarze Brücke.",
-"Sie heißt im Volksmund Blaue Brücke.",
-"Sie heißt im Volksmund Grüne Brücke."
-],
-"art": "richtig",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Schwarz läge nahe, denn stählerne Eisenbahnbrücken sind oft dunkel gestrichen. Die Wiwili-Brücke von Max Meckel ist aber eine auffällig blaue Fachwerkbrücke, ein Gerüst aus Stahlstreben; im Volksmund heißt sie Blaue Brücke. Sie steht unter Denkmalschutz und verbindet die Altstadt über die Gleise des Hauptbahnhofs mit dem Stühlinger. Wer mit dem Zug in Freiburg ankommt, fährt unter dem blauen Stahlgerüst hindurch. Richtig war 3.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/wiwili-bruecke",
-"faktencheck": "bestätigt",
-"id": "444-altstadt-freiburg/v0.9-tief2/6",
-"punkt": [
-47.99601,
-7.84003,
-"Wiwili-Brücke"
-],
-"tisch": false
-},
-{
-"facette": "FREIZEIT",
-"charakteristikum": "Planetarium mitten im Stadtzentrum",
-"rang": 23,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
-"frage": "Für Regentage bietet die Altstadt mehr als Museen. Welches dieser vier Dinge gibt es dort?",
-"optionen": [
-"Eine Eislaufhalle",
-"Ein Aquarium",
-"Eine Kletterhalle",
-"Ein Planetarium"
-],
-"art": "richtig",
-"loesung": 4,
-"rueckseite": "Du hattest [Option] getippt. Eine Kletterhalle läge nahe, denn sie passt in eine Stadt mit vielen Studierenden. In der Altstadt steht aber das Planetarium Freiburg. Unter seiner Kuppel läuft ein Fulldome-Videosystem, eine Projektion über die ganze Kuppel, und macht den Saal zum Kosmoskino rundum. Für einen Stadtteil mit knapp 7.800 Einwohnern ist ein Planetarium ungewöhnlich; als Zentrum einer Großstadt bekommt die Altstadt auch solche Einrichtungen. Richtig war 4.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/planetarium-freiburg; OpenStreetMap",
-"faktencheck": "bestätigt",
-"id": "444-altstadt-freiburg/v0.9-tief2/7",
-"punkt": [
-47.99914,
-7.84304,
-"Planetarium Freiburg"
-],
-"tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "Siegesgöttin aus französischen Geschützrohren",
-"rang": 24,
-"familie": "B",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
-"frage": "Das Siegesdenkmal in der Altstadt wurde 1876 eingeweiht. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
-"optionen": [
-"Sein Metall stammt aus französischen Geschützrohren.",
-"Oben steht eine Siegesgöttin mit Lorbeerkranz.",
-"Es feiert einen Sieg über die Schweden."
-],
-"art": "luege",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Die Schweden klingen plausibel, weil viele Denkmäler an weit zurückliegende Kriege erinnern. Das Siegesdenkmal feiert aber den Deutsch-Französischen Krieg; Badener sammelten dafür Spenden, und Bildhauer Karl Friedrich Moest gewann den öffentlichen Wettbewerb. Dazu passen die französischen Geschützrohre im Metall. Auch Sedan-, Moltke- und Wilhelmstraße im Sedanviertel erinnern in der Altstadt an diesen Krieg. Die Lüge war 3.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/siegesdenkmal",
-"faktencheck": "bestätigt",
-"id": "444-altstadt-freiburg/v0.9-tief2/8",
-"punkt": [
-47.99784,
-7.85293,
-"Siegesdenkmal"
-],
-"tisch": false
-},
-{
-"facette": "LAGE",
-"charakteristikum": "Stadtbezirk der Alleinlebenden",
-"rang": 26,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
-"frage": "Altstadt-Mitte ist einer von zwei Stadtbezirken der Altstadt. Was hat er mehr als jeder andere Freiburger Stadtbezirk?",
-"optionen": [
-"Hier leben anteilig die meisten Familien mit Kindern.",
-"Hier gibt es je Einwohner die meisten Privatautos.",
-"Hier gibt es anteilig die meisten Einpersonenhaushalte.",
-"Hier bleiben die Bewohner am längsten wohnen."
-],
-"art": "richtig",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Autos liegen nahe, weil im Zentrum viel Verkehr herrscht; bei privaten Pkw steht Altstadt-Mitte aber auf dem vorletzten Platz. Spitze ist der Bezirk bei den Einpersonenhaushalten: 74,9 Prozent, der höchste Wert Freiburgs. Familien mit Kindern sind dort so selten wie nirgends sonst. Das passt zu einem Zentrum mit Universität, Läden und Lokalen, in dem viele allein und nur wenige Jahre wohnen. Richtig war 3.",
-"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E-369397302/2463694/Stadtbezirksatlas%202025.pdf, Stand 31.12.2024",
-"faktencheck": "bestätigt",
-"id": "444-altstadt-freiburg/v0.9-tief2/10",
-"tisch": false
-},
-{
 "facette": "ALLTAG",
 "charakteristikum": "Markt auf dem einstigen Friedhof",
 "rang": 2,
@@ -6401,6 +6156,251 @@ window.QA_DATEN = {
 7.84892,
 "Martinstor"
 ],
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Zinnfigurenmuseum im mittelalterlichen Stadttor",
+"rang": 25,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
+"frage": "Ein Museum der Altstadt steckt in einem alten Wehrbau. Welches dieser vier gibt es dort?",
+"optionen": [
+"Ein Glockenmuseum im Pulverturm",
+"Ein Zinnfigurenmuseum im Schwabentor",
+"Ein Waffenmuseum im Martinstor",
+"Ein Uhrenmuseum in der Alten Wache"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Waffenmuseum im Martinstor läge nahe, denn Stadttore dienten der Verteidigung. Im Schwabentor aber, einem ehemaligen Wehrturm, zeigt die Zinnfigurenklause bemalte Zinnfiguren in Dioramen, also kleinen Schaubildern: Badische Revolution, Hexenverfolgung, Märchen und Sagen. Gegossen und bemalt hat sie eine Freiburger Gruppe in Kleinstarbeit. Von außen sieht man nur das Tor, drinnen stecken Geschichten aus Baden im Kleinformat. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/zinnfigurenklause; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "444-altstadt-freiburg/v0.9-tief2/1",
+"punkt": [
+47.99303,
+7.85429,
+"Zinnfigurenklause"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Witwensitz einer Gräfin auf Bastion",
+"rang": 27,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
+"frage": "Das Colombischlössle steht auf einer ehemaligen französischen Bastion. Wofür ließ eine Gräfin die Villa bauen?",
+"optionen": [
+"Sie baute es als Jagdschloss für Ausritte.",
+"Sie baute es als Schule für Adelstöchter.",
+"Sie baute es als Witwensitz.",
+"Sie baute es als Gästehaus für Fürsten."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Schlössle klingt nach Jagdschloss. Bauen ließ die Villa aber die Gräfin von Zea Bermudez y Colombi als Witwensitz, also als Wohnsitz einer Witwe, auf einer ehemaligen französischen Bastion. Heute zeigt dort das Archäologische Museum Funde von der Steinzeit bis zum Mittelalter. Ringsum liegt eine weitläufige Parkanlage mit Blumenbeeten, Springbrunnen und Skulpturen. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/colombischloessle-archaeologisches-museum",
+"faktencheck": "korrigiert",
+"id": "444-altstadt-freiburg/v0.9-tief2/2",
+"punkt": [
+47.99774,
+7.84615,
+"Colombischlössle – Archäologisches Museum"
+],
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Fasnetmuseum im Zunfthaus der Narren",
+"rang": 29,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
+"frage": "Hinter den Fassaden der Altstadt liegen viele Sammlungen. Welches dieser vier Dinge gibt es dort?",
+"optionen": [
+"Ein Orgelmuseum in einer Kirche",
+"Ein Bergbaumuseum im Gewölbekeller",
+"Ein Weihnachtsmuseum mit Krippen",
+"Ein Fasnetmuseum im Zunfthaus der Narren"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Weihnachtsmuseum mit Krippen läge nahe, denn am Münster erwartet man kirchliche Sammlungen. Das Haus zum Grünen Jaspis ist aber das Zunfthaus der Narren. Sein Fasnetmuseum zeigt Häs, also Narrenkostüme, benäht mit Stroh, Schindeln oder Korken, dazu handgeschnitzte Holzmasken. An den Kostümen kann man ablesen, zu welcher Zunft jemand gehört. So ist in der Altstadt das ganze Jahr Fasnet. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/fasnetmuseum-im-zunfthaus-der-narren; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "444-altstadt-freiburg/v0.9-tief2/3",
+"punkt": [
+47.9965,
+7.84818,
+"Fasnetmuseum im Zunfthaus der Narren"
+],
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "geschwungene Handwerkergasse unter Blauregen",
+"rang": 30,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
+"frage": "Die Konviktstraße ist eine alte Handwerkergasse der Altstadt. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Viele ihrer Häuser wurden wegen schlechter Bausubstanz abgerissen.",
+"Beim Wiederaufbau wurde ihr Verlauf schnurgerade begradigt.",
+"Im Sommer rankt Blauregen wie eine Girlande."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein begradigter Verlauf klingt plausibel, denn beim Wiederaufbau alter Straßen wurde oft Platz für den Verkehr geschaffen. In der Konviktstraße wurden zwar viele Häuser wegen schlechter Bausubstanz abgerissen, doch der Neubau nahm Rücksicht auf die historische Struktur und behielt den geschwungenen Verlauf bei. So wirkt die alte Handwerkergasse wie gewachsen, auch wo die Häuser jünger sind. Die Lüge war 2.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/konviktstrasse",
+"faktencheck": "bestätigt",
+"id": "444-altstadt-freiburg/v0.9-tief2/4",
+"punkt": [
+47.99403,
+7.85459,
+"Konviktstraße"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Neues Rathaus war einst Universität",
+"rang": 22,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
+"frage": "Das Neue Rathaus ist älter als das Alte Rathaus. Wofür dienten seine Häuser, bevor die Stadt dort einzog?",
+"optionen": [
+"Sie waren das Kornhaus der Stadt.",
+"Die Universität lehrte in ihren Räumen.",
+"Sie waren das Zeughaus der Stadtwache.",
+"Sie dienten als Gästehaus für Kaiserbesuche."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Zeughaus klingt plausibel, denn Freiburg wurde zur Festungsstadt ausgebaut. Die Renaissance-Häuser mit ihrem Säulenportal wurden aber zum zentralen Gebäude der Universität; vorher war sie auf mehrere Häuser der Stadt verteilt. Erst spät zog zusätzlich das Rathaus ein, daher der Name. Man erkennt das Neue Rathaus an der weiß getünchten Fassade mit großen Erkern und Balkonen. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/alte-universitaet-1",
+"faktencheck": "korrigiert",
+"id": "444-altstadt-freiburg/v0.9-tief2/5",
+"punkt": [
+47.99539,
+7.84832,
+"Universität Freiburg - Alte Universität"
+],
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "blaue Stahlbrücke über die Bahngleise",
+"rang": 28,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
+"frage": "Eine Brücke führt von der Altstadt über die Gleise des Hauptbahnhofs. Wie nennen viele Freiburger die Wiwili-Brücke?",
+"optionen": [
+"Sie heißt im Volksmund Rote Brücke.",
+"Sie heißt im Volksmund Schwarze Brücke.",
+"Sie heißt im Volksmund Blaue Brücke.",
+"Sie heißt im Volksmund Grüne Brücke."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Schwarz läge nahe, denn stählerne Eisenbahnbrücken sind oft dunkel gestrichen. Die Wiwili-Brücke von Max Meckel ist aber eine auffällig blaue Fachwerkbrücke, ein Gerüst aus Stahlstreben; im Volksmund heißt sie Blaue Brücke. Sie steht unter Denkmalschutz und verbindet die Altstadt über die Gleise des Hauptbahnhofs mit dem Stühlinger. Wer mit dem Zug in Freiburg ankommt, fährt unter dem blauen Stahlgerüst hindurch. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/wiwili-bruecke",
+"faktencheck": "bestätigt",
+"id": "444-altstadt-freiburg/v0.9-tief2/6",
+"punkt": [
+47.99601,
+7.84003,
+"Wiwili-Brücke"
+],
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Planetarium mitten im Stadtzentrum",
+"rang": 23,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
+"frage": "Für Regentage bietet die Altstadt mehr als Museen. Welches dieser vier Dinge gibt es dort?",
+"optionen": [
+"Eine Eislaufhalle",
+"Ein Aquarium",
+"Eine Kletterhalle",
+"Ein Planetarium"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Eine Kletterhalle läge nahe, denn sie passt in eine Stadt mit vielen Studierenden. In der Altstadt steht aber das Planetarium Freiburg. Unter seiner Kuppel läuft ein Fulldome-Videosystem, eine Projektion über die ganze Kuppel, und macht den Saal zum Kosmoskino rundum. Für einen Stadtteil mit knapp 7.800 Einwohnern ist ein Planetarium ungewöhnlich; als Zentrum einer Großstadt bekommt die Altstadt auch solche Einrichtungen. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/planetarium-freiburg; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "444-altstadt-freiburg/v0.9-tief2/7",
+"punkt": [
+47.99914,
+7.84304,
+"Planetarium Freiburg"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Siegesgöttin aus französischen Geschützrohren",
+"rang": 24,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
+"frage": "Das Siegesdenkmal in der Altstadt wurde 1876 eingeweiht. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Sein Metall stammt aus französischen Geschützrohren.",
+"Oben steht eine Siegesgöttin mit Lorbeerkranz.",
+"Es feiert einen Sieg über die Schweden."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Die Schweden klingen plausibel, weil viele Denkmäler an weit zurückliegende Kriege erinnern. Das Siegesdenkmal feiert aber den Deutsch-Französischen Krieg; Badener sammelten dafür Spenden, und Bildhauer Karl Friedrich Moest gewann den öffentlichen Wettbewerb. Dazu passen die französischen Geschützrohre im Metall. Auch Sedan-, Moltke- und Wilhelmstraße im Sedanviertel erinnern in der Altstadt an diesen Krieg. Die Lüge war 3.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/siegesdenkmal",
+"faktencheck": "bestätigt",
+"id": "444-altstadt-freiburg/v0.9-tief2/8",
+"punkt": [
+47.99784,
+7.85293,
+"Siegesdenkmal"
+],
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Stadtbezirk der Alleinlebenden",
+"rang": 26,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Stadtteil von Freiburg im Breisgau mit knapp 7.800 Einwohnern, direkt in der Stadtmitte.",
+"frage": "Altstadt-Mitte ist einer von zwei Stadtbezirken der Altstadt. Was hat er mehr als jeder andere Freiburger Stadtbezirk?",
+"optionen": [
+"Hier leben anteilig die meisten Familien mit Kindern.",
+"Hier gibt es je Einwohner die meisten Privatautos.",
+"Hier gibt es anteilig die meisten Einpersonenhaushalte.",
+"Hier bleiben die Bewohner am längsten wohnen."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Autos liegen nahe, weil im Zentrum viel Verkehr herrscht; bei privaten Pkw steht Altstadt-Mitte aber auf dem vorletzten Platz. Spitze ist der Bezirk bei den Einpersonenhaushalten: 74,9 Prozent, der höchste Wert Freiburgs. Familien mit Kindern sind dort so selten wie nirgends sonst. Das passt zu einem Zentrum mit Universität, Läden und Lokalen, in dem viele allein und nur wenige Jahre wohnen. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E-369397302/2463694/Stadtbezirksatlas%202025.pdf, Stand 31.12.2024",
+"faktencheck": "bestätigt",
+"id": "444-altstadt-freiburg/v0.9-tief2/10",
 "tisch": false
 }
 ],
@@ -102244,30 +102244,835 @@ window.QA_DATEN = {
 "tisch": false
 },
 {
-"facette": "INFRA",
-"charakteristikum": "frühes städtisches Krankenhaus am Volkspark",
-"rang": 23,
+"facette": "FREIZEIT",
+"charakteristikum": "genossenschaftliches Dorf an der Spree",
+"rang": 31,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Welches dieser vier Dinge gibt es in Friedrichshain?",
+"optionen": [
+"Ein Freibad",
+"Ein genossenschaftliches Stadtquartier am Spreeufer",
+"Eine Windmühle",
+"Eine Wassermühle"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Freibad und Mühle wären an einem Fluss naheliegend. Belegt ist aber Holzmarkt 25: ein genossenschaftlich organisiertes Quartier zwischen Holzmarktstraße und Spree, hervorgegangen aus der Bar 25 und dem Kater Holzig, mit Technoclub, Künstlern, Gastronomie und Uferpark. Es nennt sich selbst „Urbanes Dorf“. Mitten im dicht bewohnten Friedrichshain ist ein Dorf am Wasser eine kleine Gegenwelt. Richtig war 2.",
+"quelle": "Tagesspiegel; taz",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief2/1",
+"punkt": [
+52.51139,
+13.42669,
+"Holzmarkt 25"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Lenin in der Sandgrube vergraben",
+"rang": 26,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Das Lenindenkmal am Leninplatz wurde 1991 nach heftigen Debatten abgerissen. Was geschah danach mit seinen Teilen?",
+"optionen": [
+"Sie wurden nach Moskau zurückgeschickt.",
+"Sie wurden zu Schotter zermahlen.",
+"Sie wurden in einer Sandgrube vergraben.",
+"Sie wurden an Sammler versteigert."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Moskau liegt nahe, schließlich war Lenin ein sowjetisches Symbol. Doch der Berliner Senat ließ das Denkmal nach der Wiedervereinigung abreißen, und die Teile kamen in eine Sandgrube. Den Kopf holte man später wieder heraus; er liegt heute in der Zitadelle Spandau. Der Platz heißt heute Platz der Vereinten Nationen; wer vorbeifährt, sieht Plattenbauten, aber keinen Lenin mehr. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Lenindenkmal_(Berlin)",
+"faktencheck": "bestätigt",
+"id": "518-friedrichshain/v0.9-tief2/2",
+"punkt": [
+52.5236,
+13.4304,
+"Lenindenkmal (Berlin)"
+],
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Bremsenfabrik von Georg Knorr",
+"rang": 25,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Ab 1904 baute Georg Knorr an der Ringbahn in Boxhagen-Rummelsburg eine Fabrik. Was wurde dort hergestellt?",
+"optionen": [
+"Dort entstanden Suppenwürfel und Brühen.",
+"Dort wurden Glühlampen gefertigt.",
+"Dort wurden Nähmaschinen gebaut.",
+"Dort wurden Bremsen hergestellt."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Beim Namen Knorr denkt man an Suppe, doch das ist eine andere Firma. Georg Knorr baute hier die Fabrik der Knorr-Bremse; zu DDR-Zeiten hieß sie VEB Berliner Bremsenwerk. Die Gebäude stehen heute unter Denkmalschutz. Für den alten Arbeiterstadtteil passt das: An der Ringbahn wurde gefertigt, nicht nur gewohnt. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain",
+"faktencheck": "unsicher",
+"id": "518-friedrichshain/v0.9-tief2/3",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Stralauer Platz liegt nicht in Stralau",
+"rang": 43,
 "familie": "B",
 "sorte": "Geschichte",
 "ort": "Friedrichshain",
-"steckbrief": "Berliner Ortsteil mit gut 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
 "frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
 "optionen": [
-"Das Krankenhaus im Friedrichshain begann als Privatklinik.",
-"Der Wriezener Bahnhof existiert heute nicht mehr.",
-"Die Stadtbahn wurde auf einem alten Stadtgraben gebaut."
+"Der Strausberger Platz ist ein ovaler Kreisverkehr.",
+"Der Stralauer Platz liegt auf der Halbinsel Stralau.",
+"Die Schillingbrücke verlängert die Andreasstraße über die Spree."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Der Name lockt auf die Halbinsel, doch der Stralauer Platz liegt zwischen Ostbahnhof und Nordufer der Spree. Benannt ist er nach der Richtung zur Halbinsel Stralau. Am Strausberger Platz fährt der Verkehr dagegen wirklich um ein Oval, und die Schillingbrücke verlängert die Andreasstraße über die Spree. Wer am Ostbahnhof aussteigt, kann auf dem Stralauer Platz stehen, aber noch nicht in Stralau. Die Lüge war 2. (Vermerk: Namensherkunft nur Wikipedia)",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Stralauer_Platz",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief2/4",
+"punkt": [
+52.50952,
+13.4322,
+"Stralauer Platz"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Königsdenkmal, vom Hofschneider bezahlt",
+"rang": 28,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Im Revolutionsjahr 1848 sammelten Berliner Bürger Geld für ein Denkmal Friedrichs des Großen im Volkspark. Einer der Stifter war J. S. Freytag. Was war er von Beruf?",
+"optionen": [
+"Er war ein reicher Bankier.",
+"Er war ein ehemaliger Hofschneider.",
+"Er war ein Offizier außer Dienst.",
+"Er war ein Fabrikant aus der Vorstadt."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Bei einem Königsdenkmal lägen ein Bankier oder ein Offizier nahe. J. S. Freytag war aber ein ehemaliger Hofschneider. Gesammelt hatten Bürger Berlins, eine erhebliche Spende kam von den Hohenzollern. Noch im selben Sommer weihte Oberbürgermeister Franz Christian Naunyn das Denkmal ein. Es steht unweit des kleinen Teichs nahe der Friedenstraße: ein Königsdenkmal ausgerechnet im Volkspark. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Denkmal_Friedrich_II._von_Preu%C3%9Fen_(Berlin-Friedrichshain)",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief2/5",
+"punkt": [
+52.52581,
+13.43445,
+"Denkmal Friedrich II. von Preußen (Berlin-Friedrichshain)"
+],
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Wasserturm für Dampflokomotiven",
+"rang": 36,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Am Postbahnhof nahe dem Ostbahnhof steht ein Wasserturm aus den 1880er Jahren. Wofür wurde er gebaut?",
+"optionen": [
+"Er versorgte die Mietshäuser mit Trinkwasser.",
+"Er hielt Löschwasser für die Feuerwehr bereit.",
+"Er versorgte Dampflokomotiven mit Wasser.",
+"Er diente als Ausguck über die Gleise."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Wassertürme kennt man aus Wohnvierteln, deshalb liegt Trinkwasser nahe. Bauherr war aber die Königliche Eisenbahndirektion: Der Turm sicherte die Wasserversorgung der Dampflokomotiven. Später entstand ringsum der zentrale Postbahnhof Berlins. Wasserturm, Packkammern und Drehscheibe stehen unter Denkmalschutz; das Gelände wird schrittweise zu einem Unternehmenscampus, ein Rest Dampfzeit zwischen Neubauten. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Wasserturm_am_Postbahnhof",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief2/6",
+"punkt": [
+52.5081,
+13.4384,
+"Wasserturm am Postbahnhof"
+],
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "DDR-Freizeitpalast, nach der Wende geschlossen",
+"rang": 27,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Das Sport- und Erholungszentrum SEZ an der Landsberger Allee war ein Prestigeobjekt der DDR. Wer wurde mit der Wende neuer Eigentümer?",
+"optionen": [
+"Der Bund übernahm es als Sportstätte.",
+"Der Landessportbund Berlin übernahm es.",
+"Ein Verein der Belegschaft übernahm es.",
+"Der Berliner Senat übernahm es."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Sportverband oder der Bund lägen nahe, das SEZ war schließlich ein großer Sportbau. Eigentümer wurde aber der Berliner Senat. Für die dringende Sanierung gab es kein Geld, nach und nach schlossen alle Bereiche, Ende 2002 ganz. Bei der Eröffnung galt der Bau in seiner Größe als einzigartig, der Eintritt war hoch subventioniert. Richtig war 4.",
+"quelle": "Berliner Zeitung",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief2/7",
+"punkt": [
+52.52667,
+13.44556,
+"Sport- und Erholungszentrum"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Kirchen auf altem Friedhofsgrund",
+"rang": 40,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Die Verheißungskirche war ursprünglich eine Friedhofskapelle.",
+"Die Auferstehungskirche entstand auf einem früheren Armenfriedhof.",
+"Die Kirche St. Bartholomäus entstand erst zu DDR-Zeiten."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Der Armenfriedhof klingt erfunden, weil man ungern auf Gräbern baut; er stimmt aber, ebenso die Kapelle des Georgen-Parochial-Friedhofs IV, heute eine Spielstätte. Gelogen ist die DDR-Zeit: Die neugotische Kirche St. Bartholomäus gegenüber dem Volkspark entstand Mitte des 19. Jahrhunderts. Im alten Friedrichshain lagen Friedhöfe und Kirchen dicht beieinander. Die Lüge war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/St._Bartholom%C3%A4us_(Berlin)",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief2/8",
+"punkt": [
+52.52742,
+13.42439,
+"St. Bartholomäus (Berlin)"
+],
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Verlagshaus der SED-Zeitung",
+"rang": 32,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Am Franz-Mehring-Platz steht das Bürogebäude FMP1. Wer hatte dort zu DDR-Zeiten seinen Sitz?",
+"optionen": [
+"Dort saß das Ministerium für Staatssicherheit.",
+"Dort saß die SED-Zeitung „Neues Deutschland“.",
+"Dort saß das Fernsehen der DDR.",
+"Dort saß die Deutsche Reichsbahn."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Bei einem DDR-Bürohaus denkt man schnell an die Stasi. Hier saß aber das Neue Deutschland, das Zentralorgan der SED, mit Redaktion, Verlag und Druckerei. Heute sitzt hier unter anderem die DEFA-Stiftung mit dem Filmerbe der DDR. So blieb am Franz-Mehring-Platz ein Stück DDR-Medienwelt erhalten. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Verlagsgebäude_Neues_Deutschland",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief2/9",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Tor-Name ohne Tor am Ort",
+"rang": 29,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Der Platz Frankfurter Tor am Ostende der Karl-Marx-Allee trägt den Namen des ehemaligen Frankfurter Tores. Wo stand dieses Tor?",
+"optionen": [
+"Es stand genau auf dem heutigen Platz.",
+"Es stand etwa 800 Meter weiter östlich.",
+"Es stand etwa 800 Meter weiter westlich.",
+"Es stand etwa zwei Kilometer weiter nördlich."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Der Name lässt vermuten, dass das Tor genau hier stand. Doch das ehemalige Frankfurter Tor lag etwa 800 Meter weiter westlich. Heute ist der Platz ein Umsteigeknoten mit U-Bahnhof, gerahmt von Hermann Henselmanns Turmbauten. Wer die Türme sieht, steht also an einem Tor, das hier nie stand. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Frankfurter_Tor",
+"faktencheck": "unsicher",
+"id": "518-friedrichshain/v0.9-tief2/10",
+"punkt": [
+52.51583,
+13.45397,
+"Frankfurter Tor"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Vatergruppe ohne ihre Muttergruppe",
+"rang": 37,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "An der Andreasstraße steht die Marmorgruppe „Handwerker mit Sohn“. Zu ihr gehörte einst ein Gegenstück. Welches?",
+"optionen": [
+"Ein Bauer mit Pflug.",
+"Eine Fischerin mit Netz.",
+"Ein Soldat mit Fahne.",
+"Eine Mutter mit Kind."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Bauer oder Soldat würde zum Handwerker passen, doch das Gegenstück hieß „Mutter mit Kind“. Die beiden werden auch Vatergruppe und Muttergruppe genannt. Sie gehörten zu einer Denkmalanlage mit Exedra, einem halbrunden Bau, auf dem Andreasplatz; die Anlage wurde zerstört. Der Vater kam später auf einen eigenen Sockel, gegenüber dem alten Standort. So erzählt die Marmorgruppe vom früheren Andreasplatz. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Handwerker_mit_Sohn",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief2/11",
+"punkt": [
+52.51435,
+13.43218,
+"Handwerker mit Sohn"
+],
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "verschwundene und umgenutzte Bahnanlagen",
+"rang": 41,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Vom Wriezener Bahnhof fahren bis heute Züge ab.",
+"Der Osthafen wurde nach dem Mauerbau eingeschränkt genutzt.",
+"Der Postbahnhof war ein Knoten der Bahnpost."
 ],
 "art": "luege",
 "loesung": 1,
-"rueckseite": "Du hattest [Option] getippt. Das Städtische Krankenhaus Am Friedrichshain war das erste städtische Krankenhaus Berlins. Eine Privatklinik liegt nahe, weil große Häuser früher oft von Orden oder Stiftungen gegründet wurden. Wer die Landsberger Allee entlangfährt, sieht das denkmalgeschützte Bauensemble am Rand des Volksparks. Die Lüge war 1.",
-"quelle": "Wikipedia, de.wikipedia.org/wiki/Vivantes_Klinikum_im_Friedrichshain",
+"rueckseite": "Du hattest [Option] getippt. Der Osthafen klingt verdächtig, doch er lag im Grenzgebiet zu West-Berlin und wurde nach dem Mauerbau nur eingeschränkt genutzt. Auch der Postbahnhof stimmt: Er war ein Knotenpunkt des Bahnpostverkehrs. Gelogen ist der Wriezener Bahnhof: Es gibt ihn nicht mehr, auf dem Gelände liegen heute ein Park und ein neues Büro- und Gewerbequartier. Bahnhöfe prägen Friedrichshain, aber nicht jeder hat überlebt. Die Lüge war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain",
 "faktencheck": "korrigiert",
-"id": "518-friedrichshain/v0.9-tief/24",
-"punkt": [
-52.52496,
-13.43904,
-"Vivantes Klinikum im Friedrichshain"
+"id": "518-friedrichshain/v0.9-tief2/12",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Kneipenmeile nach einem Liederdichter",
+"rang": 34,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Die Simon-Dach-Straße ist eine bekannte Kneipenmeile. Wer war ihr Namensgeber Simon Dach?",
+"optionen": [
+"Er war ein Berliner Bierbrauer.",
+"Er war ein Liederdichter.",
+"Er war der Baumeister des Viertels.",
+"Er war Bürgermeister von Boxhagen."
 ],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. In einer Kneipenmeile liegt ein Bierbrauer nahe. Simon Dach war aber Liederdichter. Heute bildet die Straße mit ihren Nachbarstraßen den Simon-Dach-Kiez: Clubs, Gaststätten, Pensionen und Szenekneipen, viele mit Sitzplätzen auf breiten Gehsteigen. Der Ruf reicht über Berlin hinaus, samt Lärm und sogenanntem Ballermann-Tourismus. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Simon-Dach-Stra%C3%9Fe",
+"faktencheck": "bestätigt",
+"id": "518-friedrichshain/v0.9-tief2/13",
+"punkt": [
+52.51167,
+13.45694,
+"Simon-Dach-Straße"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Straßenschlacht um Wohnungsnot",
+"rang": 35,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Im Juli 1872 lieferten sich Anwohner und Polizei drei Tage lang Straßenschlachten, die Blumenstraßenkrawalle. Welchen Grund nennt die Ortsgeschichte?",
+"optionen": [
+"Sie wehrten sich gegen den Militärdienst.",
+"Sie feierten den Sieg über Frankreich.",
+"Sie protestierten gegen die Missstände im Wohnungswesen.",
+"Sie kämpften für ein freies Wahlrecht."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Kurz nach dem Krieg gegen Frankreich denkt man an Politik oder Militär. Der Grund lag näher: Die Anwohner protestierten militant gegen die Missstände im Berliner Wohnungswesen. Wohnungsnot und Straßenkampf gehören zur Geschichte des Arbeiterstadtteils Friedrichshain. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain",
+"faktencheck": "bestätigt",
+"id": "518-friedrichshain/v0.9-tief2/14",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Gärtnervorstadt vor den Mietskasernen",
+"rang": 38,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Der überwiegende Teil Friedrichshains war einst die Stralauer Vorstadt, östlich der alten Stadtgrenze. Wovon lebte sie bis ins 19. Jahrhundert vor allem?",
+"optionen": [
+"Die Vorstadt lebte vor allem vom Weinbau.",
+"Die Vorstadt lebte vor allem vom Torfstechen.",
+"Die Vorstadt lebte vor allem von Ziegeleien.",
+"Die Vorstadt lebte vor allem vom Gartenbau."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Weinbau klingt nach alter Zeit, doch die Stralauer Vorstadt lebte bis ins 19. Jahrhundert vor allem vom Gartenbau. Der Umbruch kam mit dem Frankfurter Bahnhof: Danach entstanden Mietskasernen und Fabriken. Wo heute Mietshäuser dicht an dicht stehen, lagen einst Gärten. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief2/15",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Kieze zwischen Frankfurter Allee und Ringbahn",
+"rang": 39,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Das Ring-Center steht auf beiden Seiten der Ringbahn.",
+"Der Nordkiez liegt südlich der Frankfurter Allee.",
+"Die Boxhagener Straße führt bis zur Ringbahn."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Einkaufszentrum beiderseits einer Bahnlinie wirkt erfunden, stimmt aber: Das Ring-Center hat Gebäude beiderseits der Ringbahn, die hier Friedrichshain und Lichtenberg trennt. Auch die Boxhagener Straße läuft von der Warschauer Straße bis zur Ringbahn. Gelogen ist der Nordkiez: Das Samariterviertel, wie er auch heißt, liegt nördlich der Frankfurter Allee, rund um Samariterkirche und Samariterstraße. Die Lüge war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Samariterviertel",
+"faktencheck": "bestätigt",
+"id": "518-friedrichshain/v0.9-tief2/16",
+"punkt": [
+52.51722,
+13.46722,
+"Samariterviertel"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Räumungsschlacht stürzte Rot-Grün",
+"rang": 30,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Im November 1990 kam es in der Mainzer Straße zu einer schweren Straßenschlacht. Worum ging es?",
+"optionen": [
+"Um ein verbotenes Konzert einer Punkband.",
+"Um die Räumung besetzter Häuser.",
+"Um den Abriss einer alten Brauerei.",
+"Um Krawalle nach einem Fußballspiel."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Bei Straßenschlachten denkt man an Fußball oder Konzerte. In der Mainzer Straße räumte die Polizei aber besetzte Häuser. Die Folgen reichten bis in die Landespolitik: Die rot-grüne Koalition im Senat zerbrach. Auch das Wohnprojekt Liebigstraße 14 ging aus einer Hausbesetzung hervor und wurde später geräumt. Hausbesetzer gehören zur jüngeren Geschichte Friedrichshains. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Räumung_der_Mainzer_Straße",
+"faktencheck": "bestätigt",
+"id": "518-friedrichshain/v0.9-tief2/17",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Bahnhof wurde zum Großvarieté",
+"rang": 33,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Der alte Ostbahnhof von 1867, nicht der heutige, lag am heutigen Franz-Mehring-Platz. Was zog ab 1929 in sein Empfangsgebäude?",
+"optionen": [
+"Dort zog eine Markthalle ein.",
+"Dort zog ein Polizeirevier ein.",
+"Dort zog ein Großvarieté ein.",
+"Dort zog eine Kaserne ein."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Eine Markthalle liegt nahe, alte Bahnhofshallen bieten viel Platz. Doch nach dem Ende des Personenverkehrs zog das Großvarieté Plaza ein. Der Kopfbahnhof, inoffiziell Küstriner Bahnhof genannt, lag an der Ostbahn nach Küstrin. Im Krieg wurde er zerstört und später abgerissen, die Fläche ist teils überbaut. Friedrichshain hatte also nacheinander zwei Bahnhöfe dieses Namens. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin_Ostbahnhof_(1867)",
+"faktencheck": "bestätigt",
+"id": "518-friedrichshain/v0.9-tief2/18",
+"punkt": [
+52.51222,
+13.44111,
+"Berlin Ostbahnhof (1867)"
+],
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "DDR-Großkino wurde Veranstaltungsort",
+"rang": 44,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Das Kino Kosmos öffnete 1962 nahe dem Frankfurter Tor und wurde 1996 zum Multiplex erweitert. Was wurde Ende 2005 daraus?",
+"optionen": [
+"Es wurde abgerissen und neu bebaut.",
+"Es wurde ein Kaufhaus.",
+"Es wurde eine Kirche.",
+"Es wurde ein Veranstaltungsort."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Viele Großkinos verschwanden nach der Wende, deshalb liegt der Abriss nahe. Das Kosmos wurde aber zum Veranstaltungsort umgewandelt. Bei seiner Eröffnung war es das größte Kino der DDR. Nahe dem Frankfurter Tor steht also das einstige Aushängeschild des DDR-Kinos. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief2/19",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Straßennamen als Geschichtsbuch",
+"rang": 42,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Die Straße der Pariser Kommune hieß früher Fruchtstraße.",
+"Der Boxhagener Platz hieß früher schlicht Platz D.",
+"Die Friedenstraße wurde nach dem Ersten Weltkrieg benannt."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Platz D klingt nach Scherz, stimmt aber: So hieß der Boxhagener Platz, bevor er nach dem Vorwerk Boxhagen benannt wurde. Auch die Fruchtstraße ist echt; umbenannt wurde sie zum 100. Jahrestag der Pariser Kommune. Gelogen ist die Friedenstraße: Ihr Name von 1872 erinnert an das Ende des Deutsch-Französischen Kriegs. Friedrichshains Straßennamen sind ein Geschichtsbuch zum Vorbeifahren. Die Lüge war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Friedenstraße_(Berlin)",
+"faktencheck": "unsicher",
+"id": "518-friedrichshain/v0.9-tief2/20",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Großkunstwerk aus den USA",
+"rang": 49,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Ortsteil von Berlin mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "In der Spree, wo Friedrichshain, Kreuzberg und Treptow aneinandergrenzen, steht das Monumentalkunstwerk „Molecule Man“. Aus welchem Land stammt sein Künstler?",
+"optionen": [
+"Er stammt aus Großbritannien.",
+"Er stammt aus den USA.",
+"Er stammt aus Japan.",
+"Er stammt aus Polen."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Der englische Name lässt an Großbritannien denken. Doch geschaffen hat das Werk der amerikanische Künstler Jonathan Borofsky. Die 30 Meter hohe Figur aus Aluminium steht seit 1999 in der Spree, genau dort, wo Friedrichshain, Kreuzberg und Treptow zusammentreffen. Richtig war 2.",
+"quelle": "berlin.de, Molecule Man; Einwohner: Wikidata P1082, Stand 2015-06-30",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief3/1",
+"punkt": [
+52.49697,
+13.45906,
+"Molecule Man"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "polnisch-deutsches Gedenken im Volkspark",
+"rang": 50,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Ortsteil von Berlin mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Im Volkspark Friedrichshain steht ein Denkmal für den gemeinsamen Kampf zweier Gruppen. Wer sind sie?",
+"optionen": [
+"Es ehrt sowjetische Soldaten und Berliner Arbeiter.",
+"Es ehrt französische Widerstandskämpfer und Berliner Bürger.",
+"Es ehrt polnische Soldaten und deutsche Antifaschisten.",
+"Es ehrt amerikanische Soldaten und Berliner Gewerkschafter."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Beim Kampf gegen den Faschismus in Berlin denken viele zuerst an die Rote Armee, daher liegt die sowjetische Theorie nahe. Das Denkmal im Volkspark ehrt aber den gemeinsamen Kampf polnischer Soldaten und deutscher Antifaschisten; das sagt schon sein Name. Eingeweiht wurde es 1972. Neben seinen Brunnen ist der Volkspark damit auch ein Ort politischen Gedenkens. Richtig war 3.",
+"quelle": "Bezirksamt Pankow, berlin.de/ba-pankow, Denkmal des polnischen Soldaten",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief3/2",
+"punkt": [
+52.52875,
+13.43762,
+"Denkmal des polnischen Soldaten und deutschen Antifaschisten"
+],
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "privates Mauermuseum",
+"rang": 54,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Ortsteil von Berlin mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "In Friedrichshain eröffnete 2016 das The Wall Museum über die Geschichte der Berliner Mauer. Wer trägt es?",
+"optionen": [
+"Es ist ein Museum des Bundes.",
+"Es ist ein Museum des Landes Berlin.",
+"Es ist ein Museum des Bezirks.",
+"Es ist ein privates Museum."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Bei einem Thema wie der Berliner Mauer erwartet man ein staatliches Haus, daher liegen Bund, Land oder Bezirk nahe. Das The Wall Museum ist aber ein privates Museum über die Mauer und die jahrzehntelange Teilung. So kann man in Friedrichshain die Teilung der Stadt auch in einem privaten Haus nachverfolgen. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/The_Wall_Museum_Berlin",
+"faktencheck": "unsicher",
+"id": "518-friedrichshain/v0.9-tief3/3",
+"punkt": [
+52.50266,
+13.44531,
+"The Wall Museum Berlin"
+],
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Kreisverkehr an der Grenze zu Mitte",
+"rang": 51,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Ortsteil von Berlin mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Am Strausberger Platz beginnt der Bezirk Mitte.",
+"Der Strausberger Platz ist eine autofreie Fußgängerzone.",
+"Vom Strausberger Platz führt die Karl-Marx-Allee zum Alexanderplatz."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Große Plätze laden zum Flanieren ein, daher klingt eine Fußgängerzone glaubhaft. Doch der Strausberger Platz ist ein ovaler Kreisverkehr: Die Karl-Marx-Allee führt zum Alexanderplatz, die Lichtenberger Straße zum Platz der Vereinten Nationen. Der Platz markiert zugleich die Grenze zum Bezirk Mitte. Wer auf der Allee stadteinwärts fährt, verlässt hier Friedrichshain. Die Lüge war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Strausberger_Platz",
+"faktencheck": "bestätigt",
+"id": "518-friedrichshain/v0.9-tief3/4",
+"punkt": [
+52.51861,
+13.42833,
+"Strausberger Platz"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Kiezplatz „Boxi“ nach altem Vorwerk",
+"rang": 45,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Ortsteil von Berlin mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Der Boxhagener Platz ist Markt, Spielplatz und Treffpunkt. Wonach ist er benannt?",
+"optionen": [
+"Er ist nach einer Familie Boxhagen benannt.",
+"Er ist nach dem Vorwerk Boxhagen benannt.",
+"Er ist nach der Stadt Boxhagen benannt.",
+"Er ist nach dem Boxclub Hagen benannt."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Grünberger und Krossener Straße am Platz klingen nach Städten, daher liegt eine Stadt Boxhagen nahe. Benannt ist der Platz aber nach dem Vorwerk Boxhagen, einem Gutshof. Vorher hieß er schlicht Platz D, heute nennen ihn viele Boxi. Die Wiese mit Spielplatz und Markt ist Treffpunkt ganz verschiedener Menschen und steht als Gartendenkmal unter Schutz. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Boxhagener_Platz",
+"faktencheck": "unsicher",
+"id": "518-friedrichshain/v0.9-tief3/5",
+"punkt": [
+52.5108,
+13.4597,
+"Boxhagener Platz"
+],
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "gemauerte Spreebrücke nach Süden",
+"rang": 53,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Ortsteil von Berlin mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Die Schillingbrücke verbindet Friedrichshain über die Spree mit Kreuzberg und Mitte. Wie ist sie gebaut?",
+"optionen": [
+"Sie ist eine genietete Stahlbrücke.",
+"Sie ist eine Hängebrücke an Stahlseilen.",
+"Sie ist eine gemauerte Ziegelgewölbebrücke.",
+"Sie ist eine Spannbetonbrücke aus Fertigteilen."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Viele Berliner Brücken sind aus Stahl, daher liegt die genietete Stahlbrücke nahe. Die Schillingbrücke ist aber eine Ziegelgewölbebrücke. Sie verlängert die Andreasstraße über die Spree und verbindet Holzmarktstraße und Köpenicker Straße. Für Friedrichshain, das im Süden an der Spree liegt, ist sie eine wichtige Verbindung; sie steht unter Denkmalschutz. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Schillingbrücke",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief3/6",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Märchenbrunnen als Parkeingang",
+"rang": 47,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Ortsteil von Berlin mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Der Märchenbrunnen liegt an der Westspitze des Volksparks.",
+"Ludwig Hoffmann entwarf die Anlage des Märchenbrunnens.",
+"Der Märchenbrunnen wurde erst zu DDR-Zeiten angelegt."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Weil in Friedrichshain viel DDR-Städtebau steht, wirkt die dritte Aussage glaubhaft. Doch der Märchenbrunnen wurde schon 1913 eröffnet. Ludwig Hoffmann entwarf ihn, Bildhauer wie Ignatius Taschner und Georg Wrba schufen den Schmuck. Als denkmalgeschützte Anlage bildet er den Eingang zum Volkspark und lädt zum Besuch ein; wer an der Westspitze vorbeikommt, sieht ihn zuerst. Die Lüge war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Märchenbrunnen_im_Volkspark_Friedrichshain",
+"faktencheck": "bestätigt",
+"id": "518-friedrichshain/v0.9-tief3/8",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Kirche in Häuserzeile eingebaut",
+"rang": 46,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Ortsteil von Berlin mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Die katholische Dreifaltigkeitskirche steht in der Böcklinstraße. Was ist an ihrem Standort besonders?",
+"optionen": [
+"Sie steht frei mitten auf einem Platz.",
+"Sie steht allein in einer Parkanlage.",
+"Sie ist in eine geschlossene Häuserzeile eingebaut.",
+"Sie steht frei an einer Straßenkreuzung."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Große Kirchen stehen oft frei auf einem Platz, daher liegt das nahe. Die Dreifaltigkeitskirche fügt sich aber in die geschlossene Blockrandbebauung ein, also in die Häuserfront der Straße. Entworfen hat sie Wilhelm J. Frydag im Stil der beginnenden Moderne. Im dicht bebauten Friedrichshain mit rund 12.800 Einwohnern je Quadratkilometer übersieht man sie vom Auto aus leicht. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Dreifaltigkeitskirche_(Berlin-Friedrichshain); Dichte: berechnet aus Wikidata P1082 (Stand 2015-06-30) und P2046",
+"faktencheck": "unsicher",
+"id": "518-friedrichshain/v0.9-tief3/10",
+"punkt": [
+52.5065,
+13.46631,
+"Dreifaltigkeitskirche (Berlin-Friedrichshain)"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Platz mit drei Namen",
+"rang": 52,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Ortsteil von Berlin mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Der Platz der Vereinten Nationen wurde 1864 angelegt und hieß ab 1950 Leninplatz. Wie hieß er zuerst?",
+"optionen": [
+"Er hieß zuerst Friedrichsplatz.",
+"Er hieß zuerst Königsplatz.",
+"Er hieß zuerst Kaiser-Wilhelm-Platz.",
+"Er hieß zuerst Landsberger Platz."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. In Friedrichshain liegt ein Königs- oder Friedrichsname nahe, doch der Platz hieß zuerst Landsberger Platz. Seit 1992 trägt er den Namen der Vereinten Nationen. Im Zweiten Weltkrieg wurde seine Bebauung weitgehend zerstört; heute prägt ihn ein Ensemble aus DDR-Plattenbauten nach Plänen von Hermann Henselmann. Wer vorbeifährt, sieht an diesem Platz, wie oft sich Friedrichshain neu erfunden hat. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Platz_der_Vereinten_Nationen_(Berlin)",
+"faktencheck": "unsicher",
+"id": "518-friedrichshain/v0.9-tief3/11",
+"punkt": [
+52.52306,
+13.42972,
+"Platz der Vereinten Nationen (Berlin)"
+],
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "stillgelegter Knoten der Bahnpost",
+"rang": 48,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Ortsteil von Berlin mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Der Postbahnhof fertigt bis heute Postzüge ab.",
+"Der Postbahnhof war ein Knoten der Bahnpost.",
+"Teile des Postbahnhofs stehen unter Denkmalschutz."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Bahnhof mitten in der Stadt wirkt, als müsste er noch arbeiten. Doch der Postbahnhof am Ostbahnhof ist außer Dienst. Er war ein wichtiger Knoten des Bahnpostverkehrs in Preußen und im östlichen Deutschland; Briefe und Pakete fuhren damals im Zug mit. Erhalten sind Packkammern und eine Drehscheibe für Lokomotiven. Er zeigt, wie stark die Bahn Friedrichshain prägte. Die Lüge war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Postbahnhof_am_Ostbahnhof",
+"faktencheck": "bestätigt",
+"id": "518-friedrichshain/v0.9-tief3/12",
+"punkt": [
+52.50863,
+13.43639,
+"Postbahnhof am Ostbahnhof"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Großhalle mit wechselnden Firmennamen",
+"rang": 55,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Friedrichshain hat rund 125.000 Einwohner und liegt 3 km östlich der Berliner Stadtmitte.",
+"frage": "Die große Mehrzweckhalle Uber Arena hieß früher anders, zuletzt bis 2024 Mercedes-Benz Arena. Wie hieß sie bis 2015?",
+"optionen": [
+"Sie hieß Spree-Arena Berlin.",
+"Sie hieß Vodafone Arena Berlin.",
+"Sie hieß O2 World Berlin.",
+"Sie hieß Eastside Arena Berlin."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Spree-Arena liegt nahe, weil in Berlin vieles nach dem Fluss heißt. Tatsächlich hieß die Halle bis 2015 O2 World Berlin, danach Mercedes-Benz Arena und seit 2024 Uber Arena. Drei Firmennamen für dieselbe Halle, in der Eishockey, Basketball und Konzerte stattfinden. Wer heute vorbeifährt, liest den jüngsten davon. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Uber_Arena",
+"faktencheck": "bestätigt",
+"id": "518-friedrichshain/v0.9-tief4/2",
+"punkt": [
+52.50556,
+13.44333,
+"Uber Arena"
+],
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "dreieckiger Kiezplatz zwischen drei Straßen",
+"rang": 56,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Friedrichshain ist ein dicht bebauter Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Die Oberbaumbrücke führt über die Spree nach Kreuzberg.",
+"Der Wühlischplatz ist eine annähernd runde Grünanlage.",
+"Der Wühlischplatz grenzt an Sonntag-, Wühlisch- und Holteistraße."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Platz klingt nach Kreis, doch drei Straßen als Ränder ergeben eher ein Dreieck: Der Wühlischplatz ist eine annähernd dreieckige Grünanlage. Die Oberbaumbrücke über die Spree verbindet Friedrichshain tatsächlich mit Kreuzberg. In einem so dicht bebauten Altbauviertel ist so ein grünes Dreieck zwischen den Straßen eine kleine Atempause. Die Lüge war 2.",
+"quelle": "Landesdenkmalamt Berlin, denkmaldatenbank.berlin.de/daobj.php?obj_dok_nr=09070025; berlin.de/sehenswuerdigkeiten/3559975-3558930-oberbaumbruecke.html (Vermerk: Die Grenzstraßen in Aussage 3 sind nur über Wikipedia wörtlich belegt.)",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9-tief4/4",
 "tisch": false
 }
 ],
