@@ -1,0 +1,998 @@
+```
+ENTITÄT: ort
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  lage: vorwiegend südlich der Havel, zwischen Brandenburg an der Havel und Werder (Havel), im Westen des Landes Brandenburg
+  grenzt_an: Brandenburg an der Havel, Gemeinde Beetzsee, Stadt Werder (Havel), Kloster Lehnin
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ort
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  gemeindeart: amtsfreie Gemeinde
+  landkreis: Potsdam-Mittelmark
+  bundesland: Brandenburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ort
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 8943 [Einwohner] (Stand 31.12.2025)
+GUELTIG_AB: 2025
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://www.gross-kreutz.de/immobilienmarkt.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  alter: 700 [Jahre] (genauigkeit: "über")
+  charakter: trotz behutsamem Ausbau der internen Infrastruktur erhalten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ENTITÄT: ort
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  verkehr_bundesstrasse: Bundesstraße 1 führt von Brandenburg an der Havel über Jeserig nach Groß Kreutz
+  verkehr_autobahn: Anschlussstelle Groß Kreutz der BAB 10 (westlicher Berliner Ring) am östlichen Ortsausgang; liegt auf den Gemarkungen von Derwitz und Plötzin
+  verkehr_autobahn_2: BAB 2 etwa 8 [km] südlich, Anschlussstelle Lehnin
+  verkehr_landesstrasse: L 86 zwischen Ketzin und Lehnin, Nord-Süd-Richtung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: gemeindeneugliederung
+BEZEICHNUNG: Zusammenschluss zu Groß Kreutz/Emster
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  entstehung: per Gesetz verordneter Zusammenschluss von acht Gemeinden (Bochow, Deetz, Groß Kreutz, Krielow, Schmergow aus dem Amt Groß Kreutz; Götz, Jeserig, Schenkenberg aus dem Amt Emster-Havel)
+  datum_gruendung: 26.10.2003
+  name_bei_gruendung: Groß Kreutz/Emster
+  umbenennung: zum 1. Juli 2004 in Groß Kreutz (Havel)
+GUELTIG_AB: 2003
+GUELTIG_BIS: 2004
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: verwaltungszugehoerigkeit
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  kreis_ab_1817: Zauch-Belzig (preußische Provinz Brandenburg, Regierungsbezirk Potsdam)
+  kreis_1952: Potsdam-Land (Groß Kreutz, Bochow, Krielow, Schmergow) bzw. Brandenburg-Land (Deetz, Götz, Jeserig, Schenkenberg), DDR-Bezirk Potsdam
+  kreis_seit_1993: Potsdam-Mittelmark
+GUELTIG_AB: 1817
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: ortsgliederung
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  ortsteile: Bochow (mit Bochow Bruch und Neu Bochow), Deetz, Götz (mit Götzer Berge), Groß Kreutz (mit Groß Kreutz Ausbau), Jeserig, Krielow, Schenkenberg, Schmergow (mit Ketziner Siedlung)
+  weitere_gemeindeteile: Phöbener Chaussee, Phöbener Siedlung
+  wohnplaetze: Deetzer Siedlung, Havelufer
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: bahnstrecke
+BEZEICHNUNG: Bahnstrecke Berlin–Magdeburg
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  bahnhoefe: Götz, Groß Kreutz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: bahnstrecke
+BEZEICHNUNG: Bahnstrecke Groß Kreutz–Lehnin
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  laenge: 12 [km]
+  zweck: Anschluss des Ortes an die Hauptstrecke Berlin–Genthin–Magdeburg
+  personenverkehr_eingestellt: 19.12.1965
+  gueterverkehr_eingestellt: 09.10.1967
+  zustand: Gleisanlagen abgebaut
+GUELTIG_BIS: 1967
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: rittergut
+BEZEICHNUNG: Rittergut Groß Kreutz
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Groß Kreutz
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  besitz_1604: Familie von Hake (Hacke), vertreten durch Wolf Dietrich von Ha(c)ke
+  besitz_1801_bis_1875: Familie von Arnstedt
+  besitz_ab_1875: Familie von der Marwitz (Franziska von der Marwitz-Friedersdorf, Ehefrau von Albert von Arnstedt-Demker)
+  flaeche_1929: 1602 [ha] (Rittergut mit Forstgut Hackenhausen, vor der Wirtschaftskrise 1929)
+  ende_1945_1946: Enteignung der Marwitz in der Bodenreform
+GUELTIG_AB: 1604
+GUELTIG_BIS: 1946
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  namensherkunft: Der slawische Name wurde volksetymologisch zu „Kreuz“ umgedeutet
+  erstnennung_angeblich: 1275 (Verkauf an Kloster Lehnin); genauigkeit: "angeblich", bezog sich aber auf Wendisch-Kreutz; Verwechslungen mit Klein-Kreutz möglich
+  ersterwaehnung_kirchdorf: 1300 (als „Groß-Kreutz“ Kirchdorf)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Groß Kreutz
+FACETTE: GESCHICHTE
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/gross-kreutz.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: typisches Straßendorf
+  besiedlung: Nachweise aus Jungstein-, Bronze- und Eiszeit; Besiedlung durch Slawen im 6./7. Jahrhundert
+  erste_urkunde: 1300
+  gutsherrschaft: bis Anfang des 17. Jahrhunderts im Besitz derer von Rochow; danach Gutsherrschaft neben Bauern und Kossäten
+  heerstrasse: gepflasterte Heerstraße, heute Bundesstraße 1, gebaut 1799-1805, Ort vergrößerte sich dadurch
+  bahn: Eröffnung der Eisenbahnstrecke Berlin–Magdeburg mit nachhaltigem Einfluss; Handwerker und Gewerbetreibende siedelten sich an
+  einwohner: 1853 [Einwohner] (Stand 31.12.2022)
+  ortsvorsteher: Thomas Becker
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: kirche
+BEZEICHNUNG: Dorfkirche Groß Kreutz
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Groß Kreutz
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/gross-kreutz.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  alter: 600 [Jahre] (genauigkeit: "über")
+  umbau: 1775 im barocken Stil erweitert
+  bedeutung_fuer_ort: sehenswerter Zeuge der Historie
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: herrenhaus
+BEZEICHNUNG: Gutshaus Groß Kreutz
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Groß Kreutz
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/gross-kreutz.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1763 (Herrenhaus mit Gartensaal)
+  stil: friderizianischer Rokokostil
+  bedeutung_fuer_ort: „eine Perle“
+  besichtigung: nicht zu besichtigen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+---
+ENTITÄT: herrenhaus
+BEZEICHNUNG: Gutshaus Groß Kreutz
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Groß Kreutz
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1765 [Errichtung für Carl Gottfried von Ha(c)ke (1733–1801)]
+  stil: Friderizianisches Rokoko
+  architekt: Friedrich Wilhelm Diterichs (genauigkeit: "vermutlich", nach Ansicht von Hans Kania; Vorbild Schloss Sanssouci)
+  ausstattung: Wanddekorationen Carl Friedrich Fechhelm, Ausmalung des Gartensaals Bernhard Rode
+  wappen: in der Schlusssteinkartusche über dem Türbogen
+  superlativ: „ein Kleinod der friderizianischen Zeit, wie wir kein zweites mehr besitzen“
+  rueckkauf_1994: Herrenhaus, Hofstelle, Park und etwa 70 [ha] Wiesengelände durch die Enkel Borries und Donat von Müller von der Treuhandanstalt zurückgekauft
+GUELTIG_AB: 1765
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: versuchs_und_lehrgut
+BEZEICHNUNG: Versuchs- und Lehrgut Groß Kreutz
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Groß Kreutz
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/gross-kreutz.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  entstehung: auf dem Besitz des Rittergutes der Familie von der Marwitz
+  zweck: maßgeblicher Anteil an Forschung und Lehre für Diplomlandwirte und Tierärzte
+  ausbildung: über drei Jahrzehnte Ausbildung junger Menschen zu Tierpflegern und -züchtern (Berufschule und Stallanlagen)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ENTITÄT: museum
+BEZEICHNUNG: Rinderzuchtmuseum Groß Kreutz
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Groß Kreutz
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/gross-kreutz.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  thema: über 100-jährige Geschichte der organisierten Rinderzucht in Brandenburg
+  exponate: zahlreiche Exponate zur Rinderzucht
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: ortszentrum
+BEZEICHNUNG: Neues Ortszentrum Groß Kreutz
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Groß Kreutz
+QUELLE: https://www.gross-kreutz.de/immobilienmarkt.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bestandteile: Wohngebiet „Scheunenplatz“, freiwillige Feuerwehr, Kommunikationszentrum „Strohhaus“, Einzelhandel
+  status: fertiggestellt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: ortsmitte
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Groß Kreutz
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/gross-kreutz.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  massnahmen: erhaltenswerte Gebäude des ehemaligen Gutes und Gutsarbeiterhäuser saniert; Straßenräume und Platzbereich neu gestaltet
+  zweck: Erhöhung der Attraktivität der Ortsmitte
+  seniorenwohnungen: an der Bochower Straße auf dem früheren Gutsgelände
+  feuerwehr: in historischen Gebäuden
+  kommunikationszentrum: Strohhaus, rekonstruiertes Strohdachhaus, Kommunikations- und Begegnungszentrum von besonderem Flair
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ENTITÄT: gewerbegebiet
+BEZEICHNUNG: Frucht- und Frachthof
+FACETTE: ALLTAG
+QUELLE: https://www.gross-kreutz.de/immobilienmarkt.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  status: erfolgreich entwickelt, komplett belegt
+  rang: erstes Gewerbegebiet der Gemeinde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: buergermeister
+BEZEICHNUNG: Reth Kalsow
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  partei: CDU
+  amtsantritt: 2003
+  wiederwahl: 1. September 2019 ohne Gegenkandidat mit 73,4 [%] der gültigen Stimmen
+  amtszeit: 8 [Jahre]
+GUELTIG_AB: 2003
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: buergermeister
+BEZEICHNUNG: Erhard Rennewerth
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  amtszeit: 1998–2003
+GUELTIG_AB: 1998
+GUELTIG_BIS: 2003
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: gemeindevertretung
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  groesse: 18 [Gemeindevertreter] plus hauptamtlicher Bürgermeister
+  kommunalwahl: 09.06.2024, Wahlbeteiligung 70,5 [%]
+  cdu_2024: 30,5 [%], 6 Sitze (stärkste Kraft)
+  interessengemeinschaft_havel_2024: 18,2 [%], 3 Sitze
+  afd_2024: 14,8 [%], 1 Sitz laut Tabelle; der Text nennt drei Sitze, davon zwei unbesetzt
+GUELTIG_AB: 2024
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Jeserig
+FACETTE: LAGE
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/jeserig.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: westlicher Rand des Gemeindegebietes, Hauptgebiet südlich der Bundesstraße 1
+  ortsform: Angerdorf
+  erstmals_erwaehnt: 1368 als „Jeserick“
+  namensherkunft: „Ort am See“, abgeleitet vom slawischen Wort „Jezar“ (genauigkeit: "vermutlich")
+  charakter: ehemalige Landgemeinde mit weitläufigem Waldsiedlungscharakter
+  einwohner: 1368 [Einwohner] (Stand 31.12.2022)
+  ortsvorsteher: Andreas Gohlke
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: brand
+BEZEICHNUNG: Großbrand 1812
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Jeserig
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/jeserig.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  betroffen: Kirche, Pfarrhaus und viele Wohnhäuser zerstört
+  folge: Kirche wiedererrichtet; historische Dorfanlage erkennbar
+GUELTIG_AB: 1812
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kirche
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Jeserig
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/jeserig.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauform: dreiteilige Anlage aus Schiff, eingezogenem Chor und relativ stark ausgewölbter Apsis, Feldsteinkirche
+  status: nach dem Brand von 1812 wiedererrichtet
+  umgebung: Friedhofanlage
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: kirche
+BEZEICHNUNG: St. Josef
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Jeserig
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  konfession: katholisch
+  bauzeit: frühe 1950er Jahre, in der DDR errichtet
+  stil: Kirchenbau der Moderne
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: gewaesser
+BEZEICHNUNG: Jeseriger See
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Jeserig
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/jeserig.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: nördlich des Dorfes
+  zustand: zum Teil verlandet
+  umgebung: von Erlengehölz umgeben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: NSG Rietzer See
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Jeserig
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/jeserig.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Salzwiese im Jeseriger Bruch, im Südwesten der Gemeinde
+  superlativ: „Eine der bedeutendsten sehr gut erhaltenen Salzwiesen“ der Gemeinde
+  einzigartigkeit: „Dieser Strand-Aster-Bestand ist für die Mark einzigartig“
+  flaeche: 10 [ha] (genauigkeit: "mehr als")
+  pflanzen: Strand-Dreizack, Salz-Binse, mehrere hunderttausend Strand-Astern
+  projekt: Teil eines EU-Life-Projektes im Land
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: verwaltung
+BEZEICHNUNG: Gemeindeverwaltung Groß Kreutz (Havel)
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Jeserig
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/jeserig.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  sitz: Jeserig
+GUELTIG_AB: 2008
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: baumkreis
+BEZEICHNUNG: Havelländischer Baumkreis
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Jeserig
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  zweck: zeigt Besuchern anhand des keltischen Baumhoroskops ihre persönlichen Eigenschaften
+  lage: direkt an der Bundesstraße 1
+  umfasst: große Brauchtumsfeuerstelle Jeserigs
+  brauch: regelmäßig Osterfeuer und zu Jahresbeginn ein Tannenbaumverbrennen durch die Feuerwehr Jeserig
+GUELTIG_AB: 2005
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: wanderweg
+BEZEICHNUNG: Baumkreiswanderweg
+FACETTE: FREIZEIT
+QUELLE: https://www.gross-kreutz.de/tourismus/baumkreisbroschuere-neu.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  charakter: Wanderweg der besonderen Art
+  thema: Bedeutung der Bäume; Bäume aus dem keltischen Baumkreis am Wegesrand
+  bedeutung_fuer_ort: Groß Kreutz und Kloster Lehnin sind seit Jahren bemüht, die Gemeinden „wanderbar“ zu machen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: radweg
+BEZEICHNUNG: Havel-Radweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Deetz
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/deetz.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eroeffnung: 2008 eingeweiht
+  nutzung: Erkunden von Flora und Fauna
+GUELTIG_AB: 2008
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: gewaesser
+BEZEICHNUNG: Havel
+FACETTE: LAGE
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/goetz.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Götz liegt an der Havel, mit Havelniederung und Osthavelniederung
+  freizeit: Wochenendhaussiedlungen am Havelufer, in der Vergangenheit entstanden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Deetz
+FACETTE: LAGE
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/deetz.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: am Havelknie, hügelige Landschaft; unterscheidet sich dadurch von den Nachbarorten
+  erstmals_erwaehnt: 1193 als „detzig“
+  archaeologie: Spuren bis in die Jungsteinzeit; Ausgrabungen einer slawischen Burg auf dem Eichelberg
+  abhaengigkeit: tributpflichtig an das Kloster Lehnin (1315-1542)
+  wohlstand: günstige Lage verhalf den Bauern zu relativem Wohlstand
+  landschaft: ehemalige Tongruben heute mit Wasser gefüllt; dichter Baumbestand; Refugium für Angler und Naturfreunde
+  einwohner: 891 [Einwohner] (Stand 31.12.2022)
+  ortsvorsteher: Burghard Süring
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ziegelei
+BEZEICHNUNG: Ziegeleien Deetz
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Deetz
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/deetz.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  anzahl: 7
+  zeitraum: Mitte des 19. Jahrhunderts
+  bedeutung_fuer_ort: wirtschaftlicher Wohlstand; Steine für das aufblühende Berlin gebrannt
+  arbeiter: Landarbeiter und später Ziegelarbeiter siedelten sich um die großen Höfe an
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: burg
+BEZEICHNUNG: slawische Burg auf dem Eichelberg
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Deetz
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/deetz.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  epoche: slawisch
+  befund: Ausgrabungen besonders aufschlussreich
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: kirche
+BEZEICHNUNG: Feldsteinkirche Deetz
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Deetz
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/deetz.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauform: mittelalterliche Feldsteinkirche
+  umbau: 1728 erweitert; 1901 vollständig umgebaut
+  besonderheit: Storchennest auf dem Dach
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: backofen
+BEZEICHNUNG: Dorfbackofen
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Deetz
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/deetz.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  status: neu erbaut
+  lage: Alte Dorfstraße
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: museum
+BEZEICHNUNG: Heimatmuseum Deetz
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Deetz
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/deetz.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bestand: ausführliche Infos zur Geschichte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: wanderweg
+BEZEICHNUNG: Ziegeleirundwanderweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Deetz
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/deetz.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bezug: führt zu den ehemaligen Tongruben der Ziegelei-Zeit
+  bedeutung_fuer_ort: trägt mit zu Deetz als Refugium für Angler und Naturfreunde bei
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ENTITÄT: wanderweg
+BEZEICHNUNG: Mühlenrundweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Deetz
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/deetz.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: reizvoller Wanderweg, der mit zu Deetz als Refugium für Angler und Naturfreunde beiträgt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Götz
+FACETTE: LAGE
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/goetz.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: westlich von Deetz an der Havel, Gemarkung erstreckt sich nach Süden über die B1 hinaus
+  landschaft: Hügelkette der Götzer Berge zwischen Osthavelniederung und Götzer Berg
+  gemeindeteil: Götzer Berge
+  erstmals_erwaehnt: 1193 als „Gotiz“ in einer Schenkungsurkunde
+  tongruben: ehemalige Tongruben, heute mit Wasser gefüllt; Refugium für Angler und Naturfreunde
+  einwohner: 1399 [Einwohner] (Stand 31.12.2022)
+  ortsvorsteherin: Renate Dannenberg
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: kirche
+BEZEICHNUNG: Dorfkirche Götz
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Götz
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/goetz.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauform: Breitturm aus behauenen Feldsteinen, Kirchenschiff als kreuzförmiger Putzbau
+  umbauten: mehrmals, zuletzt 1955
+  lage: erhöht stehend, gut sichtbar, von einem Friedhof umgeben
+GUELTIG_AB: 1250
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: berg
+BEZEICHNUNG: Götzer Berg
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Götz
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/goetz.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hoehe: 109 [m]
+  zugehoerigkeit: Hügelkette der Götzer Berge
+  besonderheit: mit Aussichtsturm
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ENTITÄT: aussichtsturm
+BEZEICHNUNG: Aussichtsturm auf dem Götzer Berg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Götz
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: Neubau 2012
+  eroeffnung: 13. Juni 2012
+  gestalt: soll an die früher hier vorhandenen trigonometrischen Signal- und Beobachtungstürme aus Holz erinnern (genauigkeit: "vermutlich")
+GUELTIG_AB: 2012
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: fest
+BEZEICHNUNG: Götzer Hofadvent
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Götz
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/goetz.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  charakter: Adventsveranstaltung mit Namen
+  auflage: 13 (laut Gemeinde „13. Götzer Hofadvent“)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Martin Lipenius
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Götz
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1630-1692
+  beruf: Bibliograph
+  geburtsort: Götz
+GUELTIG_AB: 1630
+GUELTIG_BIS: 1692
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Bochow
+FACETTE: LAGE
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/bochow.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ortsform: märkisches Angerdorf
+  dorfanger: mit Kirche und Dorfteich
+  bebauung: alte Bauerngehöfte der 2. Hälfte des 19. Jahrhunderts prägen den Anger
+  gemeindeteile: Bochow Bruch und Neu Bochow, Ende des 19./Anfang des 20. Jahrhunderts an den Straßen Potsdam–Brandenburg und Groß Kreutz–Lehnin entstanden
+  abhaengigkeit: seit 1224 waren die Bauern dem Kloster Lehnin tributpflichtig
+  landschaft: kleinere Waldgebiete, weitläufige Obstplantagen, Ackerflächen und -brachen
+  einwohner: 592 [Einwohner] (Stand 31.12.2022)
+  ortsvorsteher: Robert Plamann
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: kirche
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Bochow
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/bochow.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  stil: neuromanisch
+  bauzeit: 1861-1862
+  bauform: Feldsteinbau mit Backsteingliederung und eingezogenem Westturm aus Backstein
+  einfluss: unter Einfluss des Architekten Friedrich August Stühler
+  superlativ: „das interessanteste Bauwerk“ des Ortes
+GUELTIG_AB: 1861
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: wald
+BEZEICHNUNG: Bochower Fichten
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Bochow
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/bochow.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: im Südwesten der Gemarkung
+  entstehung: im 19. Jahrhundert angepflanzt
+  grund: auf Kuppen und anderen ertragsschwachen Flächen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: obstanbau
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Bochow
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/bochow.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beginn: gewerblicher Obstanbau nach 1900
+  auspraegung: großflächige Apfelplantagen umgeben den alten Ortskern
+  traeger: einige engagierte Obstbauern führen diese Tradition fort
+  bedeutung_fuer_ort: prägt das Bild der Gemarkung
+GUELTIG_AB: 1900
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Krielow
+FACETTE: LAGE
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/krielow.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Südosten der Gemeinde, umgeben von Wiesen, Feldern und Wald in sandiger Hügellandschaft
+  ortsform: kurzes Straßendorf auf inselartiger Erhebung in der Bruchniederung
+  besiedlung: Siedlungsplatz schon in der Jungsteinzeit
+  bahn: die 1846 in Betrieb genommene Bahnlinie Berlin–Potsdam–Magdeburg trennt südlich der Dorflage den östlichen Siedlungsteil vom eigentlichen Dorf
+  einwohner: 393 [Einwohner] (Stand 31.12.2022)
+  ortsvorsteher: Christian Barm
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: brand
+BEZEICHNUNG: Brand 1795
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Krielow
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/krielow.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  betroffen: Südzeile des Ortes fast vollständig zerstört
+  folge: heute nur noch wenige Gebäude mit historischem Charakter
+GUELTIG_AB: 1795
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kirche
+BEZEICHNUNG: Krielower Kirche
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Krielow
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/krielow.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauform: im 17. Jahrhundert als Fachwerkbau errichtet
+  turm: 1817 massiver, höherer Kirchturm
+  sanierung: Mitte der 1960er Jahre
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: kirche
+BEZEICHNUNG: Dorfkirche Krielow
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Krielow
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  bauform: verputzte Fachwerkkirche
+  bauzeit: 1698
+  umbau: 1964 und 1965 erheblich erneuert
+  ausstattung: Kanzel aus der Bauzeit der Kirche
+GUELTIG_AB: 1698
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: absprungstelle
+BEZEICHNUNG: Absprungstelle Otto Lilienthal
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Krielow
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/krielow.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ort: Lilienthal'sche Sandgrube nordwestlich vom ehemaligen Spitzberg
+  entstehung: Sandgrube 1846 für die Eisenbahnstrecke Berlin–Magdeburg entstanden
+  anlass: Lilienthal sah die Sandgrube auf der Fahrt zu Verwandten in Derwitz aus der Eisenbahn
+  grund: Abbruchkanten boten ideale Absprungstellen bei verschiedenen Windrichtungen
+  erste_gleitfluege: 1891, bis 25 [m] Weite
+  bedeutung_fuer_ort: „Weltgeschichte hat Krielow geschrieben“
+  gedenkstein: seit Februar 2016
+GUELTIG_AB: 1891
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: denkmal
+BEZEICHNUNG: Lilienthal-Denkmal
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Krielow
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  kuenstler: Bildhauer Wilfried Statt
+  einweihung: 21. September 1991
+  standort: Windmühlenberg zwischen Krielow und Derwitz
+  zweck: Erinnerung an den Flugpionier Otto Lilienthal
+GUELTIG_AB: 1991
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: berg
+BEZEICHNUNG: Windmühlenberg
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Krielow
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: laut Wikipedia unternahm Lilienthal hier seine ersten Gleitflüge (die Gemeinde verortet diese an der Sandgrube)
+  standort: Lilienthal-Denkmal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ENTITÄT: berg
+BEZEICHNUNG: Spitzberg (Spitzer Berg)
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Krielow
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/krielow.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  status: 1904–1906 für die Bahn in Potsdam-Charlottenhof abgetragen
+  bezug: nordöstlich der Lilienthal'schen Sandgrube
+GUELTIG_BIS: 1906
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Otto Lilienthal
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Krielow
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/krielow.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  rolle: Flugpionier
+  erste_gleitfluege: 1891 in Krielow
+GUELTIG_AB: 1891
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Schmergow
+FACETTE: GESCHICHTE
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/schmergow.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: zwischen Trebelberg und Trebelsee
+  besiedlung: Mittel- und Jungsteinzeit (8000–3000 Jahre vor unserer Zeitrechnung); Funde am Trebelberg
+  erstmals_erwaehnt: 1217 (Domherr „Heinricus de Smergowe“); 1273 im Brandenburgischen Namensverzeichnis
+  verkauf: 1305 an das Kloster Lehnin; ab 1542 dem Amt Kloster Lehnin unterstellt
+  weltkriege: von den Wirren des 1. und 2. Weltkrieges nicht verschont
+  wirtschaft: nach 1948 mehrere Betriebe der Tier- und Pflanzenproduktion
+  aussicht: Havelradweg bietet Ausblicke auf die Ortslage, Wasser- und Hügellandschaft
+  einwohner: 832 [Einwohner] (Stand 31.12.2022)
+  ortsvorsteher: Reinhard Keding
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: brand
+BEZEICHNUNG: Feuersbrünste im 18. und 19. Jahrhundert
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Schmergow
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/schmergow.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  betroffen: viele der mit Stroh- und Schilf gedeckten Häuser
+  grund: Stroh- und Schilfdächer
+  verschont: Feldsteinkirche
+GUELTIG_AB: 1700
+GUELTIG_BIS: 1899
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: kirche
+BEZEICHNUNG: Feldsteinkirche Schmergow
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Schmergow
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/schmergow.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauform: mittelalterliche Feldsteinkirche mit quadratischem Westturm
+  bauzeit: 1450 (Westturm)
+  besonderheit: von den Feuersbrünsten des 18./19. Jahrhunderts verschont
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: gewaesser
+BEZEICHNUNG: Erdelöcher
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Schmergow
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/schmergow.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  entstehung: ehemalige Tongruben, ab Mitte des 19. Jahrhunderts Tonabbau für zwei Ziegeleien
+  heute: Anglerparadies
+  zeugnis: daneben eine Ruine als weiteres Zeugnis der Ziegeleizeit (laut Text)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: museum
+BEZEICHNUNG: Dauerausstellung des Heimatvereins
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Schmergow
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/schmergow.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ort: Gemeindehaus „Heuberg 7“
+  traeger: Heimatverein
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: berg
+BEZEICHNUNG: Trebelberg
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Schmergow
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/schmergow.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  funde: Siedlungsfunde aus der Mittel- und Jungsteinzeit
+  lage: zwischen Trebelberg und Trebelsee
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Schenkenberg
+FACETTE: GESCHICHTE
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/schenkenberg.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  superlativ: „jüngster Ort der Gemeinde Groß Kreutz (Havel)“
+  erstmals_erwaehnt: um 1827 als Vorwerk zwischen Jeserig und Trechwitz
+  gruendung: 1928 offiziell als Landgemeinde gegründet
+  wohngebiet: Kirschbergsiedlung, modernes Wohngebiet
+  landschaft: obst- und ackerbaulich genutzte Flächen
+  einwohner: 1606 [Einwohner] (Stand 31.12.2022)
+  ortsvorsteher: Pierre Bergmann
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: telegrafenstation
+BEZEICHNUNG: Optische Telegrafenstation Schenkenberg (Nr. 6)
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Schenkenberg
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/schenkenberg.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  linie: Berlin–Koblenz
+  errichtung: 1833
+  ende: 1848 eingestellt, weil ein elektrischer Telegraf diese Aufgabe übernahm
+GUELTIG_AB: 1833
+GUELTIG_BIS: 1848
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: erinnerungsstaette
+BEZEICHNUNG: Telegraphenstation Nr. 6 Schenkenberg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Schenkenberg
+QUELLE: https://www.gross-kreutz.de/tourismus/telegraphenstation-nr-6-schenkenberg.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zweck: Erinnerung an die Königlich-Preußische Optische Telegraphenlinie von 1832–1849
+  ausstattung: Informationsturm mit Signalmast, Schautafeln zur Optischen Telegraphie und zum Telegraphenradweg
+  lage: auf dem „Telegraphenberg“ in der Ortsmitte
+GUELTIG_AB: 2016
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: berg
+BEZEICHNUNG: Telegraphenberg
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Schenkenberg
+QUELLE: https://www.gross-kreutz.de/tourismus/telegraphenstation-nr-6-schenkenberg.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: in der Ortsmitte
+  standort: Erinnerungsstätte zur Optischen Telegraphie
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: aussichtspunkt
+BEZEICHNUNG: Vogelbeobachtungsturm am Streng
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Schenkenberg
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/schenkenberg.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zweck: Beobachtung der Vogelwelt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: NSG Rietzer See
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Schenkenberg
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/schenkenberg.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bekannt_durch: überaus beeindruckenden Vogelreichtum
+  brutvogelarten: 160 [Arten] (genauigkeit: "mehr als")
+  durchzug: viele tausend Vögel im Herbst und Frühjahr
+  besonderheiten: Seeadler, Eisvögel, Bartmeisen, viele Entenarten
+  schutzstatus: Europäisches Vogelschutzgebiet in unmittelbarer Nähe
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: vogelschutzstation
+BEZEICHNUNG: Vogelschutzstation Rietzer See
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Schenkenberg
+QUELLE: https://www.gross-kreutz.de/gemeinde/ortsteile/schenkenberg.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: in unmittelbarer Nähe des Europäischen Vogelschutzgebiets
+  bedeutung: für Wissenschaftler und Naturliebhaber von großem Interesse
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Dana Golombek
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Schenkenberg
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  beruf: Schauspielerin
+  geburtsjahr: 1970
+  bezug: in Schenkenberg aufgewachsen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Theodor von Rochow
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Jeserig
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1794-1854
+  beruf: preußischer Generalleutnant
+  geburtsort: Jeserig
+GUELTIG_AB: 1794
+GUELTIG_BIS: 1854
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Minna Herm
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Deetz
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1906-1993
+  beruf: Widerstandskämpferin gegen den Nationalsozialismus, Politikerin (SED)
+  geburtsort: Deetz
+GUELTIG_AB: 1906
+GUELTIG_BIS: 1993
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Bodo von der Marwitz
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Groß Kreutz
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1893-1982
+  beruf: Gutsbesitzer
+  bezug: letzter Eigentümer des Rittergutes Groß Kreutz, 1945/1946 in der Bodenreform enteignet
+  zugehoerigkeit: Söhne und Töchter der Gemeinde
+GUELTIG_AB: 1893
+GUELTIG_BIS: 1982
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Karl-Heinrich Marschalleck
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Groß_Kreutz_(Havel) | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1904-1981
+  beruf: Prähistoriker
+  zugehoerigkeit: Söhne und Töchter der Gemeinde
+GUELTIG_AB: 1904
+GUELTIG_BIS: 1981
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+```

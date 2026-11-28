@@ -1,0 +1,50 @@
+{
+ "stufe": "extraktion",
+ "ort": "550-wusterwitz",
+ "prompt": "prompt-stufe1-v0.7.txt",
+ "modell_wunsch": "haiku",
+ "modelle": [
+  "claude-haiku-5-5"
+ ],
+ "eingabe_zeichen": 25823,
+ "token_ein": 30845,
+ "token_aus": 75340,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23426,
+  "cache_read_input_tokens": 7417,
+  "output_tokens": 75340,
+  "output_tokens_details": {
+   "thinking_tokens": 55269
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 23426,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 75340,
+    "cache_read_input_tokens": 7417,
+    "cache_creation_input_tokens": 23426,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 23426
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 0.04242957,
+ "sekunden": 289,
+ "fehler": false,
+ "zeit": "2026-11-28T23:22:23"
+}

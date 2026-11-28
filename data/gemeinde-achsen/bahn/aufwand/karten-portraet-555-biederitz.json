@@ -1,0 +1,50 @@
+{
+ "stufe": "karten-portraet",
+ "ort": "555-biederitz",
+ "prompt": "prompt-karten-v0.9.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5"
+ ],
+ "eingabe_zeichen": 53327,
+ "token_ein": 47220,
+ "token_aus": 47177,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 39801,
+  "cache_read_input_tokens": 7417,
+  "output_tokens": 47177,
+  "output_tokens_details": {
+   "thinking_tokens": 36961
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 39801,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 47177,
+    "cache_read_input_tokens": 7417,
+    "cache_creation_input_tokens": 39801,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 39801
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 1.2634394,
+ "sekunden": 409,
+ "fehler": false,
+ "zeit": "2026-11-28T23:59:16"
+}

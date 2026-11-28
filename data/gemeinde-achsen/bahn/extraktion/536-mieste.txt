@@ -1,0 +1,689 @@
+```
+ENTITÄT: ort
+BEZEICHNUNG: Mieste
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  ortsart: Straßenangerdorf mit Kirche
+  lage_region: in der Altmark zwischen dem Drömling und der Colbitz-Letzlinger Heide
+  entfernung_zu_gardelegen: 14 [km]
+  richtung_zu_gardelegen: südwestlich der Stadt Gardelegen
+  entfernung_zu_oebisfelde: 17 [km]
+  richtung_zu_oebisfelde: nordöstlich von Oebisfelde
+  ist_ortsteil_von: Ortschaft Mieste der Hansestadt Gardelegen (Altmarkkreis Salzwedel)
+  bundesland: Sachsen-Anhalt
+  ortschaft_mitglieder: Mieste und Ortsteil Wernitz
+  nachbarorte: Miesterhorst (Südwesten), Peckfitz (Nordwesten), Siems (Norden), Sichau (Nordosten), Wernitz und Sachau (Osten)
+GUELTIG_AB: 2011
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsname
+BEZEICHNUNG: Mieste
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  namensherkunft: Nach Franz Mertens von dravänisch „müöst“ oder „müst“ für „Dammstraße, Knüppeldamm, Brücke“ abgeleitet; er deutet den Namen als „Weg durch den Drömling“
+  namensschreibweisen: 1420 myest, myste; 1471 Myst; 1541 Myst; 1687 Miest
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: ersterwaehnung
+BEZEICHNUNG: Nennung „Mösde“ in der Urkunde von 959
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 959 [Jahr], genauigkeit: vermutlich
+  urkunde: Schenkung von Besitzungen in Buxtehude durch König Otto I. am 2. Juli 959 an die Stiftskirche Magdeburg, mit Besitz in „Helinge et Moside“
+  deutung: Manche deuten „Mösde“ als erste Erwähnung des Dorfes Mieste; Max Ebeling schrieb „Mösde (=Mieste?)“, Samuel Walther sah darin 1737 ein Dorf Mösde
+  superlativ: erste Erwähnung des Dorfes Mieste (nur von manchen so gedeutet)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ENTITÄT: ereignis
+BEZEICHNUNG: Viehdiebstahl in der Fehdezeit
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  kontext: Fehdezeit
+  art: Diebstahl von Schafen und Rindvieh aus dem Dorf Mieste
+  belegt_in: Schadensrechnungen des Markgrafen Friedrich I.
+GUELTIG_AB: 1414
+GUELTIG_BIS: 1415
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: dorfanlage
+BEZEICHNUNG: Dorfanlage Mieste
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  form_anfangs: rund
+  form_nach_1808: geradlinig aufgebaut und erweitert
+  grund_der_umgestaltung: großer Brand im Jahr 1808
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: brand
+BEZEICHNUNG: großer Brand
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 1808 [Jahr]
+  folge: Dorfanlage wurde danach geradlinig aufgebaut und erweitert
+GUELTIG_AB: 1808
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: verwaltungseinheit
+BEZEICHNUNG: Kanton Mieste
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Territorium des napoleonischen Königreichs Westphalen
+  bedeutung_fuer_ort: Namensgeber des Kantons Mieste
+GUELTIG_AB: 1807
+GUELTIG_BIS: 1813
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: landkreis
+BEZEICHNUNG: Salzwedelischer Kreis
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: ursprünglich zugehörig
+GUELTIG_BIS: 1818
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: landkreis
+BEZEICHNUNG: Kreis Gardelegen (später Landkreis Gardelegen)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Kreis Gardelegen nach der Reform in Preußen nach dem Wiener Kongress
+  umgegliedert: am 25. Juli 1952 in den neuen kleineren Kreis Gardelegen
+GUELTIG_AB: 1818
+GUELTIG_BIS: 1994
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: landkreis
+BEZEICHNUNG: Altmarkkreis Salzwedel
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: seit 1. Juli 1994, nach Auflösung des Kreises Gardelegen
+GUELTIG_AB: 1994
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: verwaltungsgemeinschaft
+BEZEICHNUNG: Verwaltungsgemeinschaft Mieste
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  sitz: Mieste
+  mitgliedsgemeinden: 10 [Gemeinden]
+  bedeutung_fuer_ort: Sitz der Verwaltungsgemeinschaft für einige Jahre
+  nachfolger: Verwaltungsgemeinschaft Südliche Altmark (2005)
+GUELTIG_BIS: 2005
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: eingemeindung
+BEZEICHNUNG: Eingemeindung nach Gardelegen
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  datum: 1. Januar 2011
+  rechtsgrundlage: Landesgesetz
+  betroffen: Gemeinde Mieste und 17 weitere Mitgliedsgemeinden der Verwaltungsgemeinschaft Südliche Altmark
+  zielgemeinde: Gardelegen
+GUELTIG_AB: 2011
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: buergermeister
+BEZEICHNUNG: Horst Hacke
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  amt: Bürgermeister der Gemeinde Mieste
+GUELTIG_AB: 1990
+GUELTIG_BIS: 1994
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: buergermeister
+BEZEICHNUNG: Dirk Schütze
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  amt: Bürgermeister der Gemeinde Mieste
+GUELTIG_AB: 1994
+GUELTIG_BIS: 2008
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: buergermeister
+BEZEICHNUNG: Kai-Michael Neubüser
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  amt: Bürgermeister der ehemals selbstständigen Gemeinde Mieste
+  superlativ: letzter Bürgermeister der ehemals selbstständigen Gemeinde Mieste
+  partei: CDU
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ortsbuergermeister
+BEZEICHNUNG: Sandra Sobainski
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  amt: Ortsbürgermeisterin
+  status: derzeit im Amt (Stand: Oktober 2026)
+  partei: CDU
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ENTITÄT: ortsbuergermeister
+BEZEICHNUNG: Andy Neubauer
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  amt: Ortsbürgermeister, bei der letzten Ortsratswahl gewählt
+  partei: CDU
+  ende: Amt Ende August 2022 niedergelegt
+GUELTIG_BIS: 2022
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsbuergermeister
+BEZEICHNUNG: Steffen Rötz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  amt: Ortsbürgermeister, übernahm das Amt zunächst nach Andy Neubauer
+  partei: CDU
+GUELTIG_AB: 2022
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ortschaftsrat
+BEZEICHNUNG: Ortschaftsrat Mieste
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  wahldatum: 26. Mai 2019
+  sitzverteilung: Wählergemeinschaft Feuerwehr 4 [Sitze]; CDU 2 [Sitze]; Freie Liste 1 [Sitz]
+  anzahl_raete: 7 [Personen]
+  zusammensetzung: sieben Männer
+GUELTIG_AB: 2019
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen von Mieste
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  gestaltet_von: Heraldiker Uwe Reipert
+  beschreibung: In Grün ein stehender golden bewehrter silberner Reiher zwischen zwei im Wellenschnitt gespaltenen Flanken, die vordere von Schwarz und Gold, die hintere von Gold und Schwarz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Wernitz
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Ortsteil der Ortschaft Mieste
+  lage: im Osten, Nachbarort von Mieste
+  eingemeindung_1974: Gemeinde Wernitz am 15. März 1974 aus dem Kreis Gardelegen in die Gemeinde Lindstedt eingemeindet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: kolonie
+BEZEICHNUNG: Breiteiche
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Kolonie von Mieste
+  lage: im Süden des Dorfes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kolonie
+BEZEICHNUNG: Himmelreich
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Kolonie von Mieste
+  lage: nördlich des Dorfes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kolonie
+BEZEICHNUNG: Hopfenhorst
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Kolonie von Mieste
+  lage: im Süden des Dorfes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kolonie
+BEZEICHNUNG: Krügerhorst
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Kolonie von Mieste
+  lage: im Südwesten des Dorfes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kolonie
+BEZEICHNUNG: Lenz
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Kolonie von Mieste
+  lage: östlich an der Bundesstraße 188, zwischen Mieste und Miesterhorst
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kolonie
+BEZEICHNUNG: Werder
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Kolonie von Mieste
+  lage: im Südwesten des Dorfes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: nachbarort
+BEZEICHNUNG: Miesterhorst
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  lage: im Südwesten, Nachbarort von Mieste
+  entstehung: als Kolonie von Mieste auf einem der Horste im Drömling
+  entstehungszeit: 1700-1799, genauigkeit: vermutlich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: gewaesser
+BEZEICHNUNG: Sichauer Bäke
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  lage: im Osten des Dorfes
+  verlauf: fließt nach Süden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: landschaft
+BEZEICHNUNG: Drömling
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: bis zu seiner Trockenlegung im 18. und 19. Jahrhundert eine unzugängliche Sumpfniederung
+  lage_bezug: Mieste liegt zwischen dem Drömling und der Colbitz-Letzlinger Heide
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: landschaft
+BEZEICHNUNG: Colbitz-Letzlinger Heide
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  lage_bezug: Mieste liegt zwischen ihr und dem Drömling
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: flaeche
+BEZEICHNUNG: landwirtschaftliche Flächen um Mieste
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  bodenpunkte: 37 [Bodenpunkte], genauigkeit: durchschnittlich
+  ertragsfaehigkeit: nur mäßig ertragreich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kanal
+BEZEICHNUNG: Mittellandkanal
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  entfernung: 6 [km], genauigkeit: etwa
+  richtung: südlich des Ortes
+  naechste_umschlagsstelle_fuer_schiffsfracht: Calvörde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Mieste
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  strecke: Bahnstrecke Berlin–Lehrte
+  bedienung: meist im Stundentakt durch die Regionalbahn-Linie Stendal–Wolfsburg
+  anschluss_eisenbahnnetz: 1871 [Jahr]
+GUELTIG_AB: 1871
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: strasse
+BEZEICHNUNG: Bundesstraße 188
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: Burgdorf – Friesack
+  lage_mieste: Mieste liegt an der Bundesstraße 188
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: verkehrsbetreiber
+BEZEICHNUNG: PVGS (Personenverkehrsgesellschaft Altmarkkreis Salzwedel mbH)
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  sitz: Salzwedel
+  betreibt: öffentlicher Linienverkehr in der Kernstadt Gardelegen und im Ortsteil Mieste
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: wirtschaftswandel
+BEZEICHNUNG: Wandel von der Landwirtschaft zu Handwerk und Gewerbe
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  vorher: landwirtschaftlich ausgerichtete Infrastruktur
+  nachher: Ort mit vielen Handwerks- und Gewerbefirmen
+  zeitraum: 1901-2000, genauigkeit: ungefähr
+GUELTIG_AB: 1901
+GUELTIG_BIS: 2000
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: betrieb
+BEZEICHNUNG: Kartoffelflockenfabrik
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  traeger: Bauern aus der Umgebung
+  produkt: Kartoffelflocken
+  gruendung: 1923 [Jahr] (errichtet)
+  jahresverarbeitung: 5000 [Tonnen]
+  verarbeitung: Kartoffelmenge aus der Umgebung zu Flocken
+  ende: 1944 [Jahr]
+  grund_der_schliessung: kriegsbedingt
+GUELTIG_AB: 1923
+GUELTIG_BIS: 1944
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kirche
+BEZEICHNUNG: Evangelische Dorfkirche Mieste
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  konfession: evangelisch
+  bauform: rechteckiger Fachwerkbau
+  bauzeit: 1801-1900, genauigkeit: ungefähr
+  turm_baujahr: 1884 [Jahr]
+  turm_material: Sandstein
+  turm_stil: rheinische Romanik
+  turm_proportion: überproportioniert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kirche
+BEZEICHNUNG: St.-Elisabeth-Kirche
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  konfession: katholisch
+  baujahr: 1959 [Jahr]
+  bauform: Fachwerkhaus mit einem Turm
+  lage: an einem Seitenweg der Riesebergstraße
+  zugehoerige_kuratie: Katholische Kuratie Mieste (1947 errichtet)
+  betreuung: Pfarrei St. Hildegard in Gardelegen (Dekanat Stendal, Bistum Magdeburg)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kirchspiel
+BEZEICHNUNG: Kirchspiel Mieste
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  zusammensetzung: evangelische Kirchengemeinden Mieste und Dannefeld
+  vorher: Kirchengemeinde Mieste gehörte früher mit Miesterhorst und Sichau zur Pfarrei Mieste
+  betreuung: Pfarrbereich Mieste im Kirchenkreis Salzwedel, Propstsprengel Stendal-Magdeburg der Evangelischen Kirche in Mitteldeutschland
+  superlativ: älteste überlieferte Kirchenbücher für Mieste
+  aeltestes_kirchenbuch: 1634 [Jahr]
+GUELTIG_AB: 2003
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: friedhof
+BEZEICHNUNG: Ortsfriedhof
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  lage: am südwestlichen Ortsausgang
+  enthaelt: Grabanlage mit Gedenkstein für KZ-Häftlinge; Denkmal für die Gefallenen des Zweiten Weltkrieges
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: gedenkstaette
+BEZEICHNUNG: Grabanlage mit Gedenkstein für KZ-Häftlinge
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  ort: Ortsfriedhof Mieste
+  opfer_anzahl: 80 [Personen], genauigkeit: mehr als
+  zeitpunkt: April 1945
+  hintergrund: Räumungstransporte und Todesmärsche aus dem KZ-Außenlager Hannover-Stöcken und aus mehreren Außenlagern des KZ Mittelbau-Dora, im Zusammenhang mit dem Massaker von Gardelegen
+  taeter: SS-Männer
+GUELTIG_AB: 1945
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: denkmal
+BEZEICHNUNG: Denkmal für die Gefallenen des Zweiten Weltkrieges
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  lage: auf dem Ortsfriedhof
+  gestaltung: Wände aus Natursteinen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: denkmal
+BEZEICHNUNG: Denkmal für die Gefallenen des Ersten Weltkrieges
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  lage: vor der Kirche Mieste
+  gestaltung: Sarkophag mit aufgesetzter Nischenarkade, mit trauernder Frau und einem Soldaten
+  gestaltet_von: Hermann Hosaeus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: denkmal
+BEZEICHNUNG: Denkmal für Bartholomaeus Rieseberg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  lage: nahe der Kirche
+  bezug: Bartholomaeus Rieseberg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: schulgebaeude
+BEZEICHNUNG: Schulgebäude Mieste
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  bauform: zweigeschossig, neoklassizistisch
+  baujahr: 1956 [Jahr]
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: museum
+BEZEICHNUNG: Heimatstube
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  art: Traditionszimmer
+  lage: im Obergeschoss der Touristinformation in Mieste
+  traeger: Fremdenverkehrsverein Mieste e. V.
+  eroeffnung: 2011 [Jahr]
+GUELTIG_AB: 2011
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: sammlung
+BEZEICHNUNG: Sagen, Märchen, Zauber und Festtagsbräuche aus Mieste
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  sammler: Philipp Wegener (Sprachwissenschaftler)
+  veroeffentlicht: 1880 [Jahr]
+  inhalt: Hexen, Kobolde und Sprüche
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: sage
+BEZEICHNUNG: Die Mahr
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  sagenwesen: Mahr, Marte oder Nachtalb; lastet nachts auf Menschen
+  handlung: Ein Mann in Mieste findet das Bohrloch, das der Zimmermann nicht zugenagelt hatte, und verschließt es, sodass die Mahr gefangen ist; sie ist seine Liebste aus Amerika; er heiratet sie; als beim Mistauswerfen das Loch wieder geöffnet wird, verschwindet die Frau für immer; jeden Sonntagmorgen liegt ein weißes Hemd vor dem Bett der Kinder
+  ueberliefert_durch: Philipp Wegener, 1880
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: sage
+BEZEICHNUNG: Der Schatz im Schnipp
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  ort: Haus im Dorf mit dem Namen „Schnipp“
+  inhalt: Gold und Silber im Keller verborgen
+  bedingung: Gehoben werden kann der Schatz nur von jemandem, der drei volle Tage und Nächte wachend im Keller verbringt
+  scheitern: Wagemutige schliefen beim Lesen eines Buches ein, das unterirdische Geister brachten, und wurden danach hinweggeführt
+  ueberliefert_durch: Lehrer Lehrmann, 1908 im „Altmärkischen Sagenschatz“
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Bartholomaeus Rieseberg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1492-1566
+  beruf: evangelischer Theologe
+  wirkung: Schüler Martin Luthers und Reformator in der Altmark
+  geburtsort: Mieste
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Karl Ludolf Friedrich Lachmann
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1756-1823
+  beruf: Pädagoge und Theologe
+  wirkung: wichtiger Vertreter der Industrieschulbewegung
+  geburtsort: Mieste
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Joachim Kummert
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1834-1914
+  beruf: deutscher Politiker
+  geburtsort: Mieste
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Adolf Matthias Hildebrandt
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1844-1918
+  beruf: deutscher Genealoge, Heraldiker und Publizist
+  geburtsort: Mieste
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Wilhelm Neumann
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1929-2022
+  beruf: Agrarwissenschaftler
+  geburtsort: Mieste
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Horst Hacke
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1949 [Jahr]
+  beruf: Politiker der CDU
+  geburtsort: Mieste
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: einwohnerentwicklung
+BEZEICHNUNG: Einwohnerzahl Mieste
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  einwohner_1734: 306 [Einwohner]
+  einwohner_1774: 372 [Einwohner]
+  einwohner_1789: 443 [Einwohner]
+  einwohner_1798: 407 [Einwohner]
+  einwohner_1801: 419 [Einwohner]
+  einwohner_1818: 546 [Einwohner]
+  einwohner_1840: 755 [Einwohner]
+  einwohner_1864: 955 [Einwohner]
+  einwohner_1871: 862 [Einwohner]
+  einwohner_1885: 1148 [Einwohner]
+  einwohner_1895: 1051 [Einwohner]
+  einwohner_1905: 1185 [Einwohner]
+  einwohner_1910: 1559 [Einwohner]
+  einwohner_1925: 1617 [Einwohner]
+  einwohner_1939: 1821 [Einwohner]
+  einwohner_1946: 2671 [Einwohner]
+  einwohner_1964: 2446 [Einwohner]
+  einwohner_1981: 2609 [Einwohner]
+  einwohner_1993: 2531 [Einwohner]
+  einwohner_2006: 2276 [Einwohner]
+  einwohner_2012: 1931 [Einwohner]
+  einwohner_2017: 1944 [Einwohner]
+  einwohner_2021: 1905 [Einwohner]
+  einwohner_2022: 1891 [Einwohner]
+GUELTIG_AB: 1734
+GUELTIG_BIS: 2022
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+```

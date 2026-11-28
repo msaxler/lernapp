@@ -1,0 +1,51 @@
+{
+ "stufe": "stufe2-portraet",
+ "ort": "555-biederitz",
+ "prompt": "prompt-stufe2-v0.1.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "eingabe_zeichen": 24744,
+ "token_ein": 1041493,
+ "token_aus": 16935,
+ "usage": {
+  "input_tokens": 36,
+  "cache_creation_input_tokens": 70121,
+  "cache_read_input_tokens": 971336,
+  "output_tokens": 16935,
+  "output_tokens_details": {
+   "thinking_tokens": 8504
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 70121,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 7431,
+    "cache_read_input_tokens": 75592,
+    "cache_creation_input_tokens": 1946,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1946
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 1.3056678999999995,
+ "sekunden": 270,
+ "fehler": false,
+ "zeit": "2026-11-29T00:21:08"
+}

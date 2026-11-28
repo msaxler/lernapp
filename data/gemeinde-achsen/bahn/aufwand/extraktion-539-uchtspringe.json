@@ -1,0 +1,50 @@
+{
+ "stufe": "extraktion",
+ "ort": "539-uchtspringe",
+ "prompt": "prompt-stufe1-v0.7.txt",
+ "modell_wunsch": "haiku",
+ "modelle": [
+  "claude-haiku-5-5"
+ ],
+ "eingabe_zeichen": 18390,
+ "token_ein": 26488,
+ "token_aus": 57065,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 19069,
+  "cache_read_input_tokens": 7417,
+  "output_tokens": 57065,
+  "output_tokens_details": {
+   "thinking_tokens": 45064
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 19069,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 57065,
+    "cache_read_input_tokens": 7417,
+    "cache_creation_input_tokens": 19069,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 19069
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 0.03242067,
+ "sekunden": 214,
+ "fehler": false,
+ "zeit": "2026-11-28T15:11:50"
+}

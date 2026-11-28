@@ -1,0 +1,650 @@
+ID: 555-biederitz/001
+```text
+ENTITÄT: ort
+BEZEICHNUNG: Biederitz
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  ist_einheitsgemeinde: true
+  landkreis: Jerichower Land
+  bundesland: Sachsen-Anhalt
+  lage: wenige Kilometer östlich der Stadtgrenze Magdeburgs, getrennt durch den Umflutkanal
+  entfernung_kreisstadt_burg: 20 [km], genauigkeit: "rund"
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 555-biederitz/002
+ENTITÄT: ort
+BEZEICHNUNG: Biederitz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  zusammenschluss: "Am 1. Januar 2010 schlossen sich Biederitz (mit Ortsteil Heyrothsberge), Gerwisch, Gübs, Königsborn und Woltersdorf zur Einheitsgemeinde zusammen"
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 555-biederitz/003
+ENTITÄT: ort
+BEZEICHNUNG: Biederitz
+FACETTE: LAGE
+QUELLE: https://www.gemeinde-biederitz.de/Bauen-und-Wirtschaft/Bauen/Bauleitpläne/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ortsteile: "Biederitz, Heyrothsberge, Gerwisch, Königsborn, Woltersdorf, Gübs"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 555-biederitz/004
+ENTITÄT: ort
+BEZEICHNUNG: Biederitz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 8458 [Einwohner], stichtag: "31.12.2025"
+GUELTIG_AB: 2025
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/005
+ENTITÄT: ort
+BEZEICHNUNG: Biederitz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  einwohner_1990: 3163 [Einwohner]
+  einwohner_2005: 4652 [Einwohner]
+  einwohner_2010: 8453 [Einwohner]
+  einwohner_2020: 8590 [Einwohner]
+  einwohner_2024: 8508 [Einwohner]
+  grund_anstieg_2005_2010: "Eingemeindungen"
+GUELTIG_AB: 1990
+GUELTIG_BIS: 2024
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/006
+ENTITÄT: ort
+BEZEICHNUNG: Biederitz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  konfession_evangelisch_anteil: 11,7 [%]
+  konfession_katholisch_anteil: 3,5 [%]
+  konfessionslos: "Mehrheit der Einwohner"
+GUELTIG_AB: 2011
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 555-biederitz/007
+ENTITÄT: ort
+BEZEICHNUNG: Biederitz
+FACETTE: ALLTAG
+QUELLE: https://www.gemeinde-biederitz.de/Bauen-und-Wirtschaft/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  wirtschaftsstruktur: "kleine Handwerksbetriebe, mittelständische Unternehmen, Einzelhändler, Agrargenossenschaften sowie selbständige Rechtsanwälte, Apotheker und Ärzte"
+  ortschaften: "sechs Ortschaften in der Einheitsgemeinde"
+  kaufkraft_entwicklung: "gestiegen durch Zuzug von Magdeburgern und Zugezogenen in die Ortsteile"
+  bedeutung_fuer_ort: "Wirtschaft und Arbeitsplätze sichern die Attraktivität und Lebensqualität der Einheitsgemeinde (laut Verwaltung)"
+GUELTIG_AB: 1989
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 555-biederitz/008
+ENTITÄT: ort
+BEZEICHNUNG: Biederitz
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  gewerbegebiete_gross: 3 [Stück]
+  autobahnanbindung: "A2 über die Auffahrten Lostau und Burg-Zentrum"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/009
+ENTITÄT: ort
+BEZEICHNUNG: Biederitz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  name: Kay Gericke
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+---
+ID: 555-biederitz/010
+ENTITÄT: buergermeister
+BEZEICHNUNG: Kay Gericke
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  amtsbeginn: 2010
+  partei: "SPD (bis 2024), danach Freie Wähler"
+  wiederwahl: "16. Oktober 2016"
+  bestaetigung_2023: "57,1 [%] der gültigen Stimmen am 17. September 2023"
+  amtszeit: 7 [Jahre]
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/011
+ENTITÄT: gemeinderat
+BEZEICHNUNG: Gemeinderat Biederitz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  mitglieder: 20 [Mitglieder], zzgl. Bürgermeister
+  wahlbeteiligung_2024: 67,3 [%]
+  sitze_2024: "Aktiv für Bürger 5, CDU 5, AfD 4, SPD 3, Gemeinde mit Zukunft 1, Die Linke 1, Bündnis 90/Die Grünen 1"
+GUELTIG_AB: 2024
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 555-biederitz/012
+ENTITÄT: gemeinderat
+BEZEICHNUNG: Gemeinderat Biederitz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  sitze_2019: "Aktiv für Bürger 6, CDU 6, SPD 3, Die Linke 2, Bündnis 90/Die Grünen 2, UWG 1"
+GUELTIG_AB: 2019
+GUELTIG_BIS: 2024
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 555-biederitz/013
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen der Gemeinde Biederitz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  genehmigt: 2010 [Jahr], genehmigt durch den Landkreis am 12. Oktober 2010
+  blasonierung: "Geviert von Grün und Silber; Feld 1 und 3: drei silberne Eicheln (2:1), Feld 2 und 4: ein blauer Wellenbalken"
+  bedeutung: "sechs Eicheln für die sechs Ortschaften, Wellenbalken für die Flüsse Elbe und Ehle"
+  entwurf: "Kommunalheraldiker Jörg Mantzsch"
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 555-biederitz/014
+ENTITÄT: flagge
+BEZEICHNUNG: Gemeindeflagge
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  aufbau: "grün-weiß-grün (1:4:1) gestreift, mittig mit dem Gemeindewappen belegt"
+  farben: "Grün und Weiß"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 555-biederitz/015
+ENTITÄT: partnergemeinde
+BEZEICHNUNG: Vechelde
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  bundesland: Niedersachsen
+  partnerschaft_seit: 1990
+GUELTIG_AB: 1990
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 555-biederitz/016
+ENTITÄT: partnergemeinde
+BEZEICHNUNG: Lemwerder
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  bundesland: Niedersachsen
+  partnerschaft_seit: 2001
+  bemerkung: "Mit dem Zusammenschluss zur Einheitsgemeinde Biederitz wurde die Partnerschaft übertragen und fortgeführt"
+GUELTIG_AB: 2001
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 555-biederitz/017
+ENTITÄT: fest
+BEZEICHNUNG: Biederitzer Musiksommer
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  gegruendet_von: "Kantor Michael Scholl"
+  bedeutung_fuer_ort: "überregionale Bedeutung; Konzerte in Biederitz, im Jerichower Land und im Magdeburger Umland"
+  hauptakteur: "Biederitzer Kantorei"
+  konzertreihen: "Biederitzer Tastennacht, Blech am Fluss (Freiluftkonzert an der Ehle)"
+  gaeste: "regelmäßig national und international bekannte Künstler"
+GUELTIG_AB: 1990
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 555-biederitz/018
+ENTITÄT: fest
+BEZEICHNUNG: Biederitzer Ehlefest
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  seit: "Anfang der 1980er Jahre"
+  ort_des_festes: "Ortsmitte, Kantorwiese"
+GUELTIG_AB: 1980
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/019
+ENTITÄT: fest
+BEZEICHNUNG: Dorf- und Reitfest Königsborn
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Königsborn
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  schwerpunkt: "Reitsport mit Wettbewerben wie Springen, Dressur und Reitprüfungen sowie jährlichem Schauprogramm"
+  veranstaltungsorte: "Reitplatz, Dressuranlage und Königsborner Park"
+  beteiligt: "Ortsfeuerwehr Königsborn, Bäcker aus Königsborn"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/020
+ENTITÄT: ensemble
+BEZEICHNUNG: Biederitzer Kantorei
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  rolle: "Hauptakteur des Biederitzer Musiksommers"
+  traegerverein: "Förderkreis Biederitzer Kantorei e.V."
+  bedeutung_fuer_ort: "überörtliche Bekanntheit durch den Musiksommer"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 555-biederitz/021
+ENTITÄT: strandbad
+BEZEICHNUNG: Strandbad 1
+FACETTE: FREIZEIT
+QUELLE: https://www.gemeinde-biederitz.de/Leben-und-Umwelt/Leben-und-Kultur/Vereine/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  verein: "Erholung im Strandbad 1 e.V."
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ID: 555-biederitz/022
+ENTITÄT: sporthalle
+BEZEICHNUNG: Ehlesporthalle Biederitz
+FACETTE: INFRA
+QUELLE: https://www.gemeinde-biederitz.de/Bauen-und-Wirtschaft/Bauen/Gemeindliche-Baumaßnahmen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  sanierung: "Erneuerung des Sportbodens mit neuer Fußbodenheizung und Beschattung der nordwestlichen Fensterfront"
+  gesamtkosten: 422292 [€]
+  eigenmittel: 211146 [€]
+  landeszuwendung: 211146 [€], Anteilsfinanzierung 50 %
+  durchfuehrungszeitraum: 2022-2024
+GUELTIG_AB: 2022
+GUELTIG_BIS: 2024
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 555-biederitz/023
+ENTITÄT: saal
+BEZEICHNUNG: Lentges Saal
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Gerwisch
+QUELLE: https://www.gemeinde-biederitz.de/Bauen-und-Wirtschaft/Bauen/Gemeindliche-Baumaßnahmen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  sanierung: "Fassadendämmung, neue Fenster, Dachsanierung, komplette Haustechnik und Sanitärzellen, wiederhergestellte Bühne, neu gepflasterter Hof (genauigkeit: geplant)"
+  nutzung: "Heimatverein, Tanzgruppen von Feuerwehr und Karnevalverein, Konzerte, Ausstellungen, kleinere Kinovorführungen, Märkte (genauigkeit: geplant)"
+  bedeutung_fuer_ort: "Ort der Gemeinschaft und Zusammenkunft für Kinder, junge Familien und ältere Menschen; stärkt die Dorfgemeinschaft"
+GUELTIG_AB: 2022
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 555-biederitz/024
+ENTITÄT: grundschule
+BEZEICHNUNG: Grundschule Biederitz
+FACETTE: INFRA
+QUELLE: https://www.gemeinde-biederitz.de/Bauen-und-Wirtschaft/Bauen/Gemeindliche-Baumaßnahmen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gebaeude: "Typenbau H-Schule, Typ Erfurt (DDR), zwei viergeschossige Gebäudeteile und dreigeschossiger Verbindungsbau"
+  sanierung: "Teilsanierung in Bauabschnitten: Dämmung von oberster und unterster Geschossdecke, LED-Beleuchtung mit Präsenz- und Tageslichtsteuerung, Akustik-Unterdecken, neue Heizkörper, Sonnenschutz"
+  grund: "Energieeinsparung und Verringerung des CO₂-Ausstoßes"
+  bauabschnitt_2_jahr: 2021
+GUELTIG_AB: 2021
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/025
+ENTITÄT: strasse
+BEZEICHNUNG: B1
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: "Hauptverkehrsader der Gemeinde"
+  verlauf: "durch Gerwisch und Heyrothsberge; verbindet die Gemeinde mit Magdeburg und Burg über Möser"
+  radweg: "Fahrradweg anliegend"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 555-biederitz/026
+ENTITÄT: strasse
+BEZEICHNUNG: B184
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: "von Heyrothsberge über Königsborn in Richtung Gommern"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/027
+ENTITÄT: bahnhof
+BEZEICHNUNG: Biederitz
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  typ: Keilbahnhof
+  lage: "am Abzweig der Bahnstrecke Biederitz–Trebnitz (–Dessau–Leipzig) von der Bahnstrecke Berlin–Magdeburg"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 555-biederitz/028
+ENTITÄT: bahnstrecke
+BEZEICHNUNG: Biederitz–Altengrabow
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  personenverkehr: "seit 2011 nicht mehr bedient"
+GUELTIG_AB: 2011
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/029
+ENTITÄT: fernradweg
+BEZEICHNUNG: Elberadweg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: "von Tschechien nach Hamburg"
+  bedeutung_fuer_ort: "führt an den Ortschaften Biederitz und Gerwisch vorbei"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 555-biederitz/030
+ENTITÄT: gewaesser
+BEZEICHNUNG: Umflutehle
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  funktion: "Trennlinie zwischen Biederitz und Magdeburg (im Text: Umflutkanal)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 555-biederitz/031
+ENTITÄT: gewaesser
+BEZEICHNUNG: Ehle
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  wappen_symbol: "Wellenbalken im Gemeindewappen, zusammen mit der Elbe"
+  veranstaltung: "Freiluftkonzert „Blech am Fluss“ an der Ehle"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/032
+ENTITÄT: bruecke
+BEZEICHNUNG: Schweinebrücke
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  verbindet: "Biederitz und Magdeburg über den Umflutkanal"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 555-biederitz/033
+ENTITÄT: ereignis
+BEZEICHNUNG: Entsorgung von Aschen an der Schweinebrücke
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Biederitz
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "Am 5. April 1970 wurde die Asche von Adolf und Eva Hitler, der Familie Goebbels und des Generalstabschefs Hans Krebs von der Schweinebrücke in die Ehle entsorgt, nach der Vernichtung der Überreste in Schönebeck (Elbe)"
+GUELTIG_AB: 1970
+GUELTIG_BIS: 1970
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 555-biederitz/034
+ENTITÄT: ortsteil
+BEZEICHNUNG: Heyrothsberge
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  status: "gleichwertige Ortschaft der Einheitsgemeinde; früher Ortsteil"
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/035
+ENTITÄT: ortsteil
+BEZEICHNUNG: Woltersdorf (mit Bruch)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: "Ortsteil der Einheitsgemeinde, mit dem Bruch"
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 555-biederitz/036
+ENTITÄT: gewerbegebiet
+BEZEICHNUNG: Parkweg
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  lage: "am Parkweg in Biederitz"
+  bedeutung_fuer_ort: "eines von drei großen Gewerbegebieten der Gemeinde"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/037
+ENTITÄT: gewerbegebiet
+BEZEICHNUNG: Gerwisch
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Gerwisch
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: "eines von drei großen Gewerbegebieten der Gemeinde"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 555-biederitz/038
+ENTITÄT: gewerbegebiet
+BEZEICHNUNG: Am Fuchsberg
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Heyrothsberge
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: "eines von drei großen Gewerbegebieten der Gemeinde"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/039
+ENTITÄT: kirche
+BEZEICHNUNG: Evangelische Kirche Biederitz
+FACETTE: GESCHICHTE
+QUELLE: https://www.gemeinde-biederitz.de/Leben-und-Umwelt/Leben-und-Kultur/Kirchen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  konfession: evangelisch
+  zugehoerigkeit: "Ev. Pfarramt Biederitz (Kirchspiel Biederitz)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/040
+ENTITÄT: kirche
+BEZEICHNUNG: Evangelische Kirche Gerwisch
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Gerwisch
+QUELLE: https://www.gemeinde-biederitz.de/Leben-und-Umwelt/Leben-und-Kultur/Kirchen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  konfession: evangelisch
+  zugehoerigkeit: "Ev. Pfarramt Biederitz"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/041
+ENTITÄT: kirche
+BEZEICHNUNG: Evangelische Kirche Woltersdorf
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Woltersdorf
+QUELLE: https://www.gemeinde-biederitz.de/Leben-und-Umwelt/Leben-und-Kultur/Kirchen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  konfession: evangelisch
+  zugehoerigkeit: "Ev. Pfarramt Biederitz"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/042
+ENTITÄT: kirche
+BEZEICHNUNG: Katholische Pfarrvikarie „Heilig Kreuz“ Biederitz
+FACETTE: GESCHICHTE
+QUELLE: https://www.gemeinde-biederitz.de/Leben-und-Umwelt/Leben-und-Kultur/Kirchen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  konfession: katholisch
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/043
+ENTITÄT: kirche
+BEZEICHNUNG: Sankt Andreas Kirche zu Gübs
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Gübs
+QUELLE: https://www.gemeinde-biederitz.de/Leben-und-Umwelt/Leben-und-Kultur/Kirchen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: "Dorfstraße"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 555-biederitz/044
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Johann Gottfried Tympe
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1699-1768
+  beruf: orientalischer Philologe
+  bezug: "Sohn der Gemeinde"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/045
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Friedrich Elchlepp
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1924-2002
+  beruf: Konteradmiral der Volksmarine der DDR
+  bezug: "Sohn der Gemeinde"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/046
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Gustav-Adolf „Täve“ Schur
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Heyrothsberge
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1931
+  beruf: Radrennfahrer
+  geburtsort: Heyrothsberge
+  bezug: "Sohn der Gemeinde"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 555-biederitz/047
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Horst Strobel
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Woltersdorf
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1936-2023
+  beruf: Professor für Verkehrsautomatisierung
+  geburtsort: Woltersdorf
+  bezug: "Sohn der Gemeinde"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 555-biederitz/048
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Christiane Nüsslein-Volhard
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1942
+  beruf: Biochemikerin
+  auszeichnung: Nobelpreis für Medizin
+  bezug: "Tochter der Gemeinde"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/049
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Carl Leberecht Meßow
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1759-1825
+  funktion: Superintendent und Schulinspektor in Biederitz
+  bezug: "mit Biederitz verbunden"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/050
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Friedrich Wilhelm Elchlepp
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1897-1956
+  funktion: Leiter der Hartsteinwerke Heyrothsberge
+  bezug: "mit Biederitz verbunden"
+GUELTIG_AB: 1923
+GUELTIG_BIS: 1929
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/051
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Susi Spiegel
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Heyrothsberge
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1932
+  titel: Badmintonmeisterin
+  bezug: "lebt in Heyrothsberge"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/052
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Eva Wybrands
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Biederitz | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1951
+  beruf: Politikerin (CDU)
+  bezug: "lebt in Biederitz"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 555-biederitz/053
+ENTITÄT: foerderregion
+BEZEICHNUNG: LEADER/CLLD-Region Elbe-Saale
+FACETTE: POLITIK
+QUELLE: https://www.gemeinde-biederitz.de/Bauen-und-Wirtschaft/Bauen/LEADER-Projekte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  mitglieder: "Gemeinde Biederitz, Städte Barby, Calbe, Gommern und Schönebeck (Elbe)"
+  foerdermittel_gesamt: 11,6 [Mio. Euro]
+  umsetzungszeitraum_bis: 2027
+GUELTIG_AB: 2021
+GUELTIG_BIS: 2027
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+```

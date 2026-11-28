@@ -1,0 +1,1261 @@
+ENTITÄT: ort
+BEZEICHNUNG: Magdeburg
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  status: Hauptstadt des Landes Sachsen-Anhalt
+  ist_landeshauptstadt: true (seit 1990)
+  ist_oberzentrum: true (eines der drei Oberzentren des Landes)
+  einwohnerzahl: 244494 [Einwohner] (Stand 31.12.2025)
+  superlativ: "größte Stadt Sachsen-Anhalts"
+  superlativ: "viertgrößte Stadt der neuen Bundesländer"
+  regiopole: "als Regiopole eingestuft; großer Entwicklungsmotor für die umliegende Region"
+  flaeche: 201 [km²], genauigkeit: "etwa"
+  anzahl_stadtteile: 40
+  erste_erwaehnung: 805 (als Magadoburg im Diedenhofer Kapitular Karls des Großen)
+  namensherkunft: "Grundwort Burg; im Bestimmungswort vermutet Jürgen Udolph ein nicht belegtes germanisches Adjektiv *magaþ ('groß, mächtig'), also 'mächtige Burg'; Harald Bichlmeier (2010) weist diese Deutung zurück", genauigkeit: "vermutlich"
+  wirtschaft: "Industrie- und Handelszentrum mit bedeutendem Binnenhafen; Schwerpunkte Maschinen- und Anlagenbau, Gesundheitswirtschaft, Umwelttechnologien, Logistik"
+GUELTIG_AB: 1990
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ort
+BEZEICHNUNG: Magdeburg
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  lage: "am westlichen Hochufer der Elbe an einer Geländestufe; teils auf einer langgestreckten Insel zwischen Strom-Elbe und Alter Elbe"
+  lage_landschaft: "am Ostrand der Magdeburger Börde"
+  hoechste_erhebung: 124 [m ü. NHN] (Hängelsberge)
+  niedrigste_stelle: 40.8 [m ü. NHN]
+  jahresniederschlag: 500 [mm], genauigkeit: "etwa"
+  regenschatten: "liegt im Regenschatten des Harzes; deshalb niedrig gemessener Niederschlag"
+  durchschnittstemperatur: 8.8 [°C]
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: felsen
+BEZEICHNUNG: Domfelsen
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  gestein: "Sand- und Schluffsteine des Rotliegenden"
+  bedeutung_fuer_ort: "bildet die Geländestufe, an der sich die Stadt erstreckt; Grund für die seltene Gründung auf Fels in der Norddeutschen Tiefebene"
+  besonderheit: "eine der wenigen Städte der Norddeutschen Tiefebene, die auf Fels gegründet sind"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: fluss
+BEZEICHNUNG: Elbe
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  laenge_im_stadtgebiet: 21.1 [km] (Stromelbe)
+  laenge_im_stadtgebiet: 5.3 [km] (Alte Elbe)
+  badeverbot: "Magdeburg ist die einzige Stadt an der Elbe, in der das Baden in der Elbe verboten ist"
+  bedeutung_fuer_ort: "Wassertourismus; mehr Sportboote und Fahrgastschiffe als Güterschiffe"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: fernradweg
+BEZEICHNUNG: Elberadweg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  laenge: 1200 [km]
+  superlativ: "einer der beliebtesten Radwege Deutschlands"
+  verlauf: "führt durch die Stadt entlang der Elbe"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: themenstrasse
+BEZEICHNUNG: Straße der Romanik
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: "Nord- und Südroute treffen sich in Magdeburg; Vielzahl mittelalterlicher Bauwerke"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: themenstrasse
+BEZEICHNUNG: Straße der Technik
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "informiert über ingenieurtechnische Bauwerke der Region"
+  besonderheit: "letztes betriebsfähiges Zwei-Schwimmer-Hebewerk Europas, letzte original erhaltene Telegrafenstation Deutschlands, ehemals längstes geradliniges Gradierwerk Europas"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: dom
+BEZEICHNUNG: Magdeburger Dom
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  wahrzeichen: "Wahrzeichen der Stadt"
+  bauzeit: 1209-1520
+  architektur: "dreischiffige Basilika; gotischer Grundriss, aber älteste Gebäudeteile romanisch"
+  vorgaengerbau: "Ottonischer Dom, 1207 bei einem Stadtbrand niedergebrannt"
+  grab: "Kaiser Otto I., beigesetzt neben seiner ersten Frau Editha"
+  superlativ: "größte Orgel Sachsen-Anhalts (Schuke-Hauptorgel, seit 2008)"
+  besucher: 100000 [Besucher/Jahr], genauigkeit: "über"
+  bischofskirche: "Bischofskirche der Evangelischen Kirche in Mitteldeutschland"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Otto I. (Otto der Große)
+FACETTE: GESCHICHTE
+QUELLE: https://www.magdeburg.de/Bürger-Stadt/Stadt/Geschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  titel: "erster deutscher Kaiser"
+  lieblingspfalz_magdeburg: 805-965
+  bedeutung_fuer_ort: "Lieblingspfalz des ersten deutschen Kaisers in Magdeburg"
+GUELTIG_AB: 805
+GUELTIG_BIS: 965
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Otto I. (Otto der Große)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  titel: "Kaiser des Heiligen Römischen Reiches"
+  namenspatron: "Namenspatron der Stadt-Kampagne 'Ottostadt Magdeburg'"
+  grab: "Magdeburger Dom, neben seiner ersten Frau Editha"
+GUELTIG_AB: 973
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: bistum
+BEZEICHNUNG: Erzbistum Magdeburg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: "durch Otto I. begründet"
+  erhebung: "Erzbistum erhoben nach der Synode von Ravenna (967) im Folgejahr"
+  erster_erzbischof: Adalbert von Magdeburg (später als Apostel der Slawen heiliggesprochen)
+  bedeutung_fuer_ort: "Kirchenprovinz mit Bistümern Brandenburg, Havelberg, Meißen, Merseburg, Posen, Zeitz-Naumburg, Lebus"
+GUELTIG_AB: 968
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: bistum
+BEZEICHNUNG: Bistum Magdeburg (römisch-katholisch)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  status: "Bistum; zusammen mit der Evangelischen Kirche ist Magdeburg Bischofssitz beider Konfessionen"
+  kathedrale: "St. Sebastian"
+GUELTIG_AB: 1994
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: kirche
+BEZEICHNUNG: Evangelische Kirche in Mitteldeutschland (EKM)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  bischofssitz: "Magdeburg; Bischofssitz der EKM"
+  bedeutung_fuer_ort: "mitgliederstärkste sakrale Einrichtung in Magdeburg"
+GUELTIG_AB: 2009
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: denkmal
+BEZEICHNUNG: Magdeburger Reiter
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  aufgestellt: 1240, genauigkeit: "um"
+  superlativ: "erstes freistehendes Reiterstandbild nördlich der Alpen"
+  original: "im Kulturhistorischen Museum"
+  nachbau: "auf dem Alten Markt"
+  dargestellt: "Kaiser Otto I.", genauigkeit: "wahrscheinlich"
+  bedeutung_fuer_ort: "symbolisiert die Tributpflicht des Kaisers", genauigkeit: "vermutlich"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: denkmal
+BEZEICHNUNG: Magdeburger Roland
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  standort: "Alter Markt, Eingang Ratskeller"
+  bedeutung_fuer_ort: "symbolisiert das Streben der Stadt nach Unabhängigkeit", genauigkeit: "vermutlich"
+  besonderheit: "an der Rückseite eine kleine Figur von Till Eulenspiegel"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: denkmal
+BEZEICHNUNG: Hirschsäule
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  standort: "Alter Markt"
+  wiederaufstellung: 2012 (komplettiert das historische Dreigestirn am Alten Markt)
+  bedeutung_fuer_ort: "verkörpert die Verheißung des Paradieses"
+GUELTIG_AB: 2012
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: brunnen
+BEZEICHNUNG: Hasselbachbrunnen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "einer der monumentalsten Brunnen der Stadt; steht heute auf dem Haydnplatz"
+  grund_standortwechsel: "bis 1927 auf dem Hasselbachplatz; musste aus verkehrstechnischen Gründen weichen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: brunnen
+BEZEICHNUNG: Eulenspiegelbrunnen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  standort: "Alter Markt"
+  beschreibung: "zeigt Till Eulenspiegel, der auf einer Säule über dem Volk steht und es verspottet"
+GUELTIG_AB: 1970
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: brunnen
+BEZEICHNUNG: Märchenbrunnen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  standort: "Neustädter Platz"
+  beschreibung: "einer der markantesten Brunnen der Stadt"
+  deutung: "soll an russische Märchen und die Form russischer Basiliken erinnern", genauigkeit: "vermutlich"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: kirche
+BEZEICHNUNG: Johanniskirche
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1207-1238
+  nutzung: "heute Festsaal und Konzerthalle"
+  skulptur: "Trauernde Magdeburg in der Vorhalle, 1945 aus den Trümmern gerettet"
+  bedeutung_fuer_ort: "Skulptur gemahnt an die Eroberung und Verwüstung der Stadt 1631"
+  besonderheit: "Luther-Denkmal davor erinnert an seine Predigt in dieser Kirche (26. Juni 1524)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kloster
+BEZEICHNUNG: Kloster Unser Lieben Frauen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1063-1064 (Beginn)
+  superlativ: "eines der ältesten Gebäude der Stadt"
+  nutzung: "heute Kunstmuseum (eröffnet 1974) und Konzerthalle 'Georg Philipp Telemann'"
+  bedeutung_fuer_ort: "wichtigster Ausstellungsort für Skulpturen in Sachsen-Anhalt"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: kirche
+BEZEICHNUNG: St. Sebastian
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1015
+  funktion: "seit 1994 Kathedrale des römisch-katholischen Bistums Magdeburg"
+  zwischenzeitlich: "nach etwa hundert Jahren als Lagerhalle wieder katholische Pfarrkirche (seit 1873)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: stadtbild
+BEZEICHNUNG: Silhouette mit sieben Doppelturmkirchen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "seit dem Mittelalter Silhouette mit sieben Doppelturmkirchen"
+  superlativ: "einmalig in Europa"
+  verlust: "durch Bombardierung im Zweiten Weltkrieg und Abrisse in der DDR; danach nur drei Turmpaare vollständig erhalten"
+  wiederherstellung: "viertes Turmpaar (Johanniskirche) nach 1990 vervollständigt"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ereignis
+BEZEICHNUNG: Eroberung und Verwüstung der Stadt (Magdeburger Hochzeit)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  datum: 1631 (20. Mai)
+  durchfuehrung: "kaiserliche Truppen der Katholischen Liga unter Tilly im Dreißigjährigen Krieg"
+  folge: "Stadt nahezu vollständig zerstört; Festung fast vollständig zerstört"
+GUELTIG_AB: 1631
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ereignis
+BEZEICHNUNG: Luftangriff auf Magdeburg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  datum: 16. Januar 1945
+  durchfuehrung: "britische Royal Air Force"
+  zerstoerung: 90 [% der Altstadt], genauigkeit: "etwa"
+  kirchen_zerstoert: 15
+  opfer: "mindestens etwa 2000 Tote", genauigkeit: "mindestens"
+  folge: "Breiter Weg und 'Nordfront' fast völlig zerstört"
+GUELTIG_AB: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ereignis
+BEZEICHNUNG: Brückeneinsturz
+FACETTE: GESCHICHTE
+QUELLE: https://www.magdeburg.de/Bürger-Stadt/Leben-in-Magdeburg/Verkehr/Ersatzneubau-Strombrückenzug/Geschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  datum: 13. Juli 1275
+  beschreibung: "Einsturz einer Holzbrücke, laut einem Chronisten"
+  opfer: 300
+GUELTIG_AB: 1275
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: brücke
+BEZEICHNUNG: Lange Brücke
+FACETTE: GESCHICHTE
+QUELLE: https://www.magdeburg.de/Bürger-Stadt/Leben-in-Magdeburg/Verkehr/Ersatzneubau-Strombrückenzug/Geschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ueberquerung: "über die Alte Elbe, damals Hauptstrom"
+  zerstoert_durch: "Brand im 30-jährigen Krieg"
+  wiederinbetriebnahme: 1666 (unter Otto von Guericke)
+  besonderheit: "Holzpfähle der Gründung bei Niedrigwasser noch sichtbar"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: brücke
+BEZEICHNUNG: Neue Strombrücke
+FACETTE: INFRA
+QUELLE: https://www.magdeburg.de/Bürger-Stadt/Leben-in-Magdeburg/Verkehr/Ersatzneubau-Strombrückenzug/Geschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit: 1962-1965
+  eroeffnung: 7. Oktober 1965
+  laenge: 260 [m], genauigkeit: "knapp"
+  breite: 30 [m], genauigkeit: "etwa"
+  besonderheit: "zwei Straßenbahngleise mittig auf der Brücke"
+  stahlueberbau: 2800 [t]
+  vorgaenger: "eiserne Strombrücke (1862), 1945 gesprengt"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: brücke
+BEZEICHNUNG: Hubbrücke im Handelshafen
+FACETTE: GESCHICHTE
+QUELLE: https://www.magdeburg.de/Wissenschaft-Bildung/Wissenschaft/Wissenschaftshafen/Quartier/Historie/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  superlativ: "älteste Hubbrücke Deutschlands"
+  bauzeit: 1894
+  zweck: "Schifffahrt auch bei Hochwasser gewährleisten und das Hafenvorland an die Hafenbahn anschließen"
+GUELTIG_AB: 1894
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: hafen
+BEZEICHNUNG: Handelshafen (heute Wissenschaftshafen)
+FACETTE: GESCHICHTE
+QUELLE: https://www.magdeburg.de/Wissenschaft-Bildung/Wissenschaft/Wissenschaftshafen/Quartier/Historie/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit: 1888-1893
+  bedeutung_fuer_ort: "in seiner Blütezeit einer der modernsten Binnenhäfen Deutschlands"
+  umschlag: 1400000 [t] (Getreide, Zucker, Kali), genauigkeit: "bis zu"
+  zerstoerung: "16. Januar 1945, größter Bombenangriff auf die Stadt im Zweiten Weltkrieg; Hafenanlagen fast vollständig zerstört"
+  aufgabe: "nach 1990 als Umschlagplatz aufgegeben (Güterumschlag bis 1990 stetig gesunken)"
+  bedeutung_heute: "einzigartiges Zeugnis der historischen Binnenschifffahrt und Hafenwirtschaft"
+GUELTIG_AB: 1888
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: schiff
+BEZEICHNUNG: Kettenschleppdampfer Gustav Zeuner
+FACETTE: GESCHICHTE
+QUELLE: https://www.magdeburg.de/Bürger-Stadt/System/Adressen/Areal-historischer-Schiffe.php?ModID=9&FID=557.72.1 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bau: "1894 in Dresden-Übigau"
+  einsatz: 1895-1931
+  superlativ: "einziger originalgetreu restaurierter Kettenschleppdampfer Deutschlands"
+  laenge: 55 [m]
+  einsatzstrecke: 843 [km] (auf der Elbe)
+  standort: "Magdeburger Wissenschaftshafen"
+  restaurierung: "ab 2006, fünf Jahre Rekonstruktion"
+GUELTIG_AB: 1894
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: brauch
+BEZEICHNUNG: Elbeflößerei (Elbefloß)
+FACETTE: GESCHICHTE
+QUELLE: https://www.magdeburg.de/Bürger-Stadt/System/Adressen/Areal-historischer-Schiffe.php?ModID=9&FID=557.72.1 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Über Jahrhunderte wurden Baumstämme aus den böhmischen Wäldern auf der Elbe bis Hamburg geflößt"
+  floss_groesse: "bis zu 130 m lang und 13 m breit; etwa fünf Mann Besatzung"
+  grund_bedeutungsverlust: "Ausbau der Eisenbahn"
+  anerkennung: "heute in Traditionsveranstaltungen fortgeführt; UNESCO-Immaterielles Kulturerbe"
+  besichtigung: "ein Elbefloß kann im Areal historischer Schiffe besichtigt werden"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: muehle
+BEZEICHNUNG: Historische Schiffmühle am Petriförder
+FACETTE: GESCHICHTE
+QUELLE: https://www.magdeburg.de/Bürger-Stadt/System/Adressen/Historische-Schiffmühle.php?ModID=9&FID=115.346.1 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  vorbild_baujahr: 1874
+  nachbau_fertig: 1999
+  erste_nachweisbare_schiffmuehle: "1297 auf der Elbe"
+  bedeutung_fuer_ort: "erinnert an eine lange Magdeburger Mühlentradition"
+  verbreitung: "im 17. Jahrhundert einige Dutzend Schiffmühlen"
+  grund_ende: "mit dem Aufleben der Elbe-Schifffahrt verschwunden, weil die Mühlen mitten auf dem Fluss schwammen und den Schiffsverkehr behinderten"
+  betreiber: "nach zwischenzeitlicher Schließung neuer Betreiber (Musiker)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: gebaeude
+BEZEICHNUNG: Gesellschaftshaus im Klosterbergegarten
+FACETTE: GESCHICHTE
+QUELLE: https://www.magdeburg.de/Kultur-Sport/Zur-Geschichte-des-Gesellschaftshauses.php?object=tx,37.50874.1 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  entwurf: "Friedrich Wilhelm Wolff, basierend auf Ideen und Plänen von Karl Friedrich Schinkel"
+  bauzeit: 1825-1829
+  anbau: 1896 (heutiges architektonisches Gesamtbild)
+  bedeutung_fuer_ort: "entwickelte sich mit Restaurant, Gartenlokal und Konzertgarten zu einem der beliebtesten Ausflugsziele der Region"
+  nutzung_1950_1990: "Haus der Jungen Pioniere"
+  telemann: "seit 2002 Zentrum für Telemann-Pflege und -Forschung"
+  wiedereroeffnung: "14. Oktober 2005 als 'Haus der Musik', damals jüngste kulturelle Einrichtung der Landeshauptstadt"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: park
+BEZEICHNUNG: Klosterbergegarten
+FACETTE: GESCHICHTE
+QUELLE: https://www.magdeburg.de/Kultur-Sport/Zur-Geschichte-des-Gesellschaftshauses.php?object=tx,37.50874.1 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erwerb: "1824 durch die Stadt Magdeburg"
+  grund_entstehung: "Gelände des 1813 von Napoleons Truppen zerstörten Klosters Berge; Gestaltung als Volksgarten durch Peter Joseph Lenné beauftragt"
+  name_wandel: "1821 'Klosterbergegarten', 1826 'Friedrich-Wilhelms-Garten', 1921 wieder 'Klosterbergegarten', 1950 'Pionierpark', 1990 wieder 'Klosterbergegarten'"
+  sanierung: "Sanierungsgebiet ab 1990; 1998 in das Landestourismusprojekt Gartenträume aufgenommen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Otto von Guericke
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  beruf: "Bürgermeister der Stadt, Erfinder, Politiker"
+  bedeutung: "Begründer der Vakuumtechnik"
+  erfindungen: "Barometer, Luftpumpe"
+  namensgeber: "Otto-von-Guericke-Universität, da er durch seine Forschungen zu Vakuum und Luftdruck weltweit berühmt wurde"
+  denkmal: "1907 zwischen Altem und Neuem Rathaus errichtet"
+  museum: "Otto-von-Guericke-Museum in der Lukasklause (eröffnet 1995)"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Georg Philipp Telemann
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  beruf: "bedeutender Komponist des Barock; Magdeburger Komponist"
+  veranstaltung: "Magdeburger Telemann-Festtage, seit 1990 in geraden Jahren"
+  denkmal: "Figurentreppe 'Telemann und die vier Temperamente' (1981) neben dem Kloster Unser Lieben Frauen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Bruno Taut
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  beruf: "Architekt und Stadtbaurat"
+  zeitraum_baustadtrat: 1921-1924
+  bedeutung_fuer_ort: "prägte das 'Neue Bauen' in Magdeburg; Wohnviertel wie die Beimssiedlung entstanden in dieser Zeit"
+  Stadt_Kampagne: "Auftrag, Magdeburg in eine bunte Stadt zu verwandeln"
+GUELTIG_AB: 1921
+GUELTIG_BIS: 1924
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: strasse
+BEZEICHNUNG: Otto-Richter-Straße
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Sudenburg
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  auszeichnung: "2004 mit dem Deutschen Fassadenpreis ausgezeichnet"
+  bedeutung_fuer_ort: "letztes Überbleibsel der bunten Architektur von Bruno Taut in Magdeburg"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: gebaeude
+BEZEICHNUNG: Grüne Zitadelle
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  architekt: "Friedensreich Hundertwasser (sein letztes Architekturprojekt)"
+  lage: "Breiter Weg, in der Nähe des Domes"
+  fertigstellung: 2005
+  umstritten: "Bau war nicht unumstritten"
+  nutzung: "Hotel, Mietwohnungen, Geschäfte, Restaurants, Cafés, Theater"
+  superlativ: "weltweit einziges Theater in einem Hundertwasser-Haus"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: gebaeude
+BEZEICHNUNG: Jahrtausendturm (Elbauenpark)
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  hoehe: 60 [m]
+  superlativ: "höchstes Leimholzgebäude der Welt"
+  bauanlass: "Bundesgartenschau 1999"
+  nutzung: "Museum zur Geschichte von Wissenschaft und Technik; Foucaultsches Pendel; astronomisches Fernrohr auf die Domuhr"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: gebaeude
+BEZEICHNUNG: Hyparschale
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Rotehorn
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1969
+  besonderheit: "selbsttragende Konstruktion"
+  bedeutung_fuer_ort: "architektonischer Vorzeigebau der Stadt"
+  sanierung: "nach langem Leerstand bis 2024 saniert"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: park
+BEZEICHNUNG: Elbauenpark
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  anlass: "Bundesgartenschau 1999"
+  superlativ: "laut dem Magazin Stern die beste Freizeitattraktion in Sachsen-Anhalt"
+  bedeutung_fuer_ort: "zu den beliebtesten Parks der Stadt"
+  attraktion: "Schmetterlingshaus, 14 Themengärten, Irrgarten, Jahrtausendturm"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: park
+BEZEICHNUNG: Stadtpark Rotehorn
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: "größter Park der Stadt"
+  bestandteil: "Stadthalle, Hyparschale, Aussichtsturm, Pferdetor, Fort XII"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: strasse
+BEZEICHNUNG: Magdeburger Ring
+FACETTE: INFRA
+QUELLE: https://www.magdeburg.de/Bürger-Stadt/Leben-in-Magdeburg/Verkehr/Ersatzneubau-Ringbrücken/Geschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge: 17 [km], genauigkeit: "ca."
+  verbindung: "A 14 im Süden und A 2 im Norden (als B 81 bzw. B 189)"
+  bauzeit: "Anfang bis Mitte der 1970er Jahre"
+  besonderheit: "Hochstraße mit Kreuzungsbauwerken über Straßen, Gewässer, Gleise; im Volksmund 'Tangente'"
+  beginn_verkehr: "August 1975 Südwestrampe freigegeben; Oktober 1975 gesamter Ring befahrbar"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: brücke
+BEZEICHNUNG: Sternbrücke
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  verbindung: "verbindet die Altstadt mit der Elbinsel Rotehorn"
+  vorgaenger: "Alte Sternbrücke, 1922 eingeweiht, 1945 gesprengt"
+  einweihung: 2005
+  nutzung: "Fußgänger, Radfahrer, Busse des ÖPNV und Taxis"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: brücke
+BEZEICHNUNG: Kaiser-Otto-Brücke
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  bauart: "Schrägseilbrücke mit einem Pylon"
+  grund: "denkmalgeschützte Anna-Ebert-Brücke in maroden Zustand"
+  lage: "östliche Verlängerung der Strombrücke, am Westufer der Alten Elbe"
+  hochwasser: "Schrägseil statt Pfeilerbrücke wegen Hochwassergefahr, wie im Juni 2013"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: gebaeude
+BEZEICHNUNG: Elbbahnhof
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1838-1839
+  superlativ: "Deutschlands ältestes noch stehendes Bahnhofsgebäude"
+  bedeutung_fuer_ort: "erster Bahnhof in Magdeburg"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Wasserstraßenkreuz Magdeburg
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  fertigstellung: 2003-10-10
+  bestandteile: "Trogbrücke über die Elbe (fast 1 km lang), Sparschleuse Rothensee, Schleuse Niegripp, Schleuse Hohenwarthe"
+  bedeutung_fuer_ort: "verbindet Nord-Süd-Verbindung Elbe mit Ost-West-Verbindung Mittellandkanal und Elbe-Havel-Kanal"
+  lage: "im Norden der Stadt"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: hafen
+BEZEICHNUNG: Magdeburger Binnenhafen
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: "größter Binnenhafen in den neuen Bundesländern"
+  aufbau: "vier Häfen: Kanalhafen, Industriehafen, Hansehafen, Handelshafen"
+  flaeche: 655 [ha]
+  umschlag: 2.4 [Mio. t] (2018)
+  umbau_plan: "Umbau des Handelshafens zum Museums- und Wissenschaftshafen geplant"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: flugplatz
+BEZEICHNUNG: Flugplatz Magdeburg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1936
+  lage: "am südlichen Stadtrand"
+  nutzung: "Luftsport, Privatflieger, Rundflüge (Ballonfahrten)"
+  ereignis: "1968 Weltmeisterschaften im Motorkunstflug"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: festung
+BEZEICHNUNG: Festung Magdeburg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: "unter brandenburgisch-preußischer Herrschaft zur stärksten Festung des Königreichs Preußen ausgebaut"
+  superlativ: "eine der stärksten Festungen Preußens"
+  zerstoerung: "1631 fast vollständig zerstört"
+  besonderheit: "Festungsanlagen (Zitadelle, Kiek in de Köken, Lukasklause u. a.) teils noch erhalten"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: gebaeude
+BEZEICHNUNG: Zitadelle Magdeburg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1702
+  bedeutung_fuer_ort: "zentraler Bestandteil der Festung"
+  nutzung: "später gefürchtetes Gefängnis in Preußen"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: gebaeude
+BEZEICHNUNG: Kiek in de Köken
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1431
+  beschreibung: "Stadtmauerturm der mittelalterlichen Stadtbefestigung"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: platz
+BEZEICHNUNG: Hasselbachplatz
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: "wohl bekannteste Platz Magdeburgs"
+  bedeutung_fuer_ort: "Zentrum des Magdeburger Nachtlebens und Kneipenzentrum"
+  besonderheit: "hoher Anteil gut erhaltener Gründerzeithäuser"
+  kriminalitaet: "als Kriminalitätsschwerpunkt eingestuft und videoüberwacht"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: strasse
+BEZEICHNUNG: Breiter Weg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: "einst eine der längsten und schönsten Barockstraßen Europas"
+  laenge: 2.2 [km], genauigkeit: "etwa"
+  bedeutung_fuer_ort: "zentrale Achse der Stadt; Einkaufsmeile"
+  zerstoerung: "im Zweiten Weltkrieg im Nordabschnitt fast komplett zerstört"
+  besonderheit: "Nordabschnitt Fußgängerzone; 2007 erster 'Sports Walk of Fame' Deutschlands"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: hochschule
+BEZEICHNUNG: Otto-von-Guericke-Universität
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: "1993 aus der Hochschule für Schwermaschinenbau, der Medizinischen Akademie und der Pädagogischen Hochschule hervorgegangen"
+  studierende: 14000 [Studierende], genauigkeit: "knapp"
+  fakultaeten: 9
+  exzellenz: "Neurowissenschaften, Dynamische Systeme, Automotive"
+  bedeutung_fuer_ort: "Sitz der Universität; Standort von Universitätsklinikum und Universitätsbibliothek"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: klinik
+BEZEICHNUNG: Universitätsklinikum Magdeburg
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  status: "Maximalversorger"
+  betten: 1128
+  arbeitgeber_rang: "zweitgrößter Arbeitgeber der Stadt (Stand Dezember 2020, 3795 Beschäftigte)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: klinik
+BEZEICHNUNG: Kinderhospiz der Pfeifferschen Stiftungen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: "erstes Kinderhospiz Sachsen-Anhalts und erstes evangelisches Kinderhospiz in den neuen Bundesländern"
+  eroeffnung: 2013 (März)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: theater
+BEZEICHNUNG: Theater Magdeburg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  sparten: "Viersparten-Theater: Musiktheater, Philharmonie, Ballett, Schauspiel"
+  spielstaetten: "Opernhaus am Universitätsplatz und Schauspielhaus in der Otto-von-Guericke-Straße"
+  besucher: 175000 [Besucher/Jahr] (2013), genauigkeit: "über"
+  auslastung: "über 80 %"
+  bedeutung_fuer_ort: "Domplatz-Open-Air im Sommer mit knapp 23000 Besuchern"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: theater
+BEZEICHNUNG: Puppentheater Magdeburg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1958
+  superlativ: "eines der größten und modernsten Puppentheater in Europa"
+  superlativ: "letztes eigenständiges Stadttheater Deutschlands mit Schwerpunkt Figurenspiel"
+  besonderheit: "Villa p. mit FigurenSpielSammlung (über 1000 Puppen und Objekte)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: museum
+BEZEICHNUNG: Kulturhistorisches Museum Magdeburg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 1906 (als Kaiser-Friedrich-Museum)
+  beschreibung: "befasst sich mit Geschichte und Kunsthandwerk der Stadt und Region"
+  highlight: "Original des Magdeburger Reiters; Monumentalgemälde im Kaiser-Otto-Saal (Arthur Kampf)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: museum
+BEZEICHNUNG: Museum für Naturkunde
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1869 (Naturwissenschaftlicher Verein Magdeburgs)
+  superlativ: "älteste Museum der Stadt"
+  bestand: 250000 [Objekte], genauigkeit: "rund"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: museum
+BEZEICHNUNG: Technikmuseum Magdeburg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  standort: "denkmalgeschützte Fabrikhalle des früheren Krupp-Gruson-Werkes"
+  exponate: "erste Magdeburger Straßenbahn (1899), Flugzeug von Hans Grade"
+  superlativ: "Hans Grade flog 1908 den ersten Motorflug Deutschlands auf dem Cracauer Anger"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: museum
+BEZEICHNUNG: Freilichtmuseum Steinzeithaus Randau
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Randau
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "Nachbau eines dort ausgegrabenen 4500 Jahre alten Pfostenhauses und eines Lehmbackofens"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: museum
+BEZEICHNUNG: Slawisches Dorf Pechau
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Pechau
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "zeigt die Besiedlung des ostelbischen Raumes vom 8. bis 12. Jahrhundert"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: kabarett
+BEZEICHNUNG: Magdeburger Zwickmühle
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  spielstaette: "Theater in der Leiterstraße"
+  bekanntheit: "im gesamten deutschsprachigen Raum bekannt, u. a. durch die MDR-Sendung 'Die 3 von der Zankstelle'"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: verein
+BEZEICHNUNG: 1. FC Magdeburg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  bekanntheit: "durch zahlreiche Titel zu den erfolgreichsten Fußballclubs der DDR"
+  spielstaette: "Avnet Arena"
+  liga: "2. Bundesliga (Saison 2026/27)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: verein
+BEZEICHNUNG: SC Magdeburg (Handball)
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  liga: "Handball-Bundesliga"
+  superlativ: "erster deutscher Verein, der 2002 die Champions League des Handballs gewann"
+  spielstaette: "GETEC Arena"
+  bedeutung_fuer_ort: "Kanuten des SC Magdeburg mit mehreren Weltmeistern"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: verein
+BEZEICHNUNG: SES Sport (Profi-Boxstall)
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: "einziger Profi-Boxstall Ostdeutschlands"
+  gruendung: 2000
+  bedeutung_fuer_ort: "drittgrößter deutscher Boxpromotor"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: brauch
+BEZEICHNUNG: Magdeburger Herbstmesse
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: "ältestes Volksfest Deutschlands"
+  ursprung: "Fest der Thebäischen Legion (Erzbischof Tagino, 1010), ab 1220 mit dem Jahrmarkt auf dem Domplatz verschmolzen"
+  ort: "Kleiner Stadtmarsch"
+  name_wandel: "früher Herrenmesse"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: brauch
+BEZEICHNUNG: Magdeburger Weihnachtsmarkt
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: "größte Veranstaltung des Jahres"
+  besucher: 1500000 [Besucher/Jahr], genauigkeit: "über"
+  ort: "Alter Markt"
+  besonderheit: "gilt als einer der kinderfreundlichsten Weihnachtsmärkte Deutschlands"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ereignis
+BEZEICHNUNG: Anschlag auf den Weihnachtsmarkt
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  datum: 2024-12-20
+  ort: "Alter Markt"
+  opfer: 6 [Tote]
+  verletzte: 299 [Verletzte], genauigkeit: "mindestens"
+GUELTIG_AB: 2024
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: brauch
+BEZEICHNUNG: Kaiser Otto Fest
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  turnus: "seit 2011 jährlich, dreitägig im Sommer"
+  ort: "Historisches Viertel am Dom, u. a. Bastion Cleve, Kloster Unser Lieben Frauen"
+  bedeutung: "soll an die Bedeutung der Stadt als Wiege der deutschen Nation erinnern", genauigkeit: "vermutlich"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: kampagne
+BEZEICHNUNG: Ottostadt Magdeburg
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  beginn: "Februar 2010"
+  zweck: "Vermarktung gegenüber Touristen und Investoren, Identifikation der Bürger"
+  auszeichnung: "2013 'Stadtmarke des Jahres' in Berlin"
+  kritik: "Reduktion der Stadtgeschichte auf die beiden Ottos"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Sarajevo
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  land: Bosnien und Herzegowina
+  bedeutung_fuer_ort: "Magdeburg half nach dem Bosnienkrieg beim Wiederaufbau der Stadt"
+GUELTIG_AB: 1977
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Braunschweig
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  land: Deutschland
+  bedeutung_fuer_ort: "unterstützte nach der Wiedervereinigung den Aufbau einer kommunalen Selbstverwaltung in Magdeburg"
+GUELTIG_AB: 1987
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Saporischschja
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  land: Ukraine
+  beschluss: "Stadtrat 13. März 2008, vertraglich besiegelt 29. Mai 2008"
+GUELTIG_AB: 2008
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: mitgliedschaft
+BEZEICHNUNG: Die Hanse (Städtebund)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  mitglied_seit: "1295 nachweislich; Mitgliedschaft in der Kaufmannsgemeinschaft seit Beginn"
+  austritt_geplant: true
+  begruendung: "Stellungnahme der Verwaltung vom 21. Januar 2025: kein relevantes touristisches Thema"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: oberbuergermeister
+BEZEICHNUNG: Simone Borris
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  parteizugehoerigkeit: parteilos
+  amtszeit_beginn: "1. Juli 2022 (Nachfolge von Lutz Trümper)"
+GUELTIG_AB: 2022
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: wappen
+BEZEICHNUNG: Stadtwappen Magdeburg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "Burg mit zwei spitzbedachten Türmen und Magdeburger Jungfrau mit grünem Kranz"
+  wappenbegruendung: "redendes Wappen: Jungfrau (Mägdelein) und Burg weisen auf den Namen der Stadt"
+  status: "rechtsgültig, aber nicht genehmigt; geduldet"
+  grund_status: "Genehmigungsverfahren 1994 umgangen; Landesregierung bescheinigte, dass die Stadt ein Wappen führe"
+  stadtfarben: "grün-rot"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ort
+BEZEICHNUNG: Magdeburg
+FACETTE: POLITIK
+QUELLE: https://www.magdeburg.de/Bürger-Stadt/Verwaltung-Service/BürgerService/Online-Services/Gewerbesteuer-zahlen.php?ModID=10&FID=37.1607.1 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gewerbesteuer_hebesatz: 450 [v.H.]
+GUELTIG_AB: 2005
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: bevoelkerungsentwicklung
+BEZEICHNUNG: Einwohnerentwicklung Magdeburg
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  hoechststand: 346600 [Einwohner] (1940)
+  verlust: "1989 bis 2010 rund 60000 Einwohner"
+  entwicklung_seit_2010: "wieder leicht gewachsen"
+  konfession_2025: "6,6 % evangelisch, 3,4 % römisch-katholisch, 90,0 % konfessionslos oder sonstige (Stand Ende Dezember 2025, Fowid)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: synagoge
+BEZEICHNUNG: Neue Synagoge
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: "erstmals seit der Zerstörung der Alten Synagoge im Dritten Reich wieder eine Synagoge in Magdeburg"
+  gemeinde: "Synagogengemeinde mit etwa 500 Mitgliedern, eine der größten jüdischen Gemeinden Ostdeutschlands"
+GUELTIG_AB: 2023
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ereignis
+BEZEICHNUNG: Einführung der Reformation in Magdeburg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  datum: 1524-07-17
+  vorlauf: "Martin Luther predigte ab dem 26. Juni 1524 mehrfach in Magdeburg"
+  bedeutung_fuer_ort: "Magdeburg als Zentrum der Reformation und gegen die Rekatholisierung im Schmalkaldischen Bund"
+GUELTIG_AB: 1524
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ereignis
+BEZEICHNUNG: Demonstrationen 1989 (Friedliche Revolution)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  beginn: "Montagsgebete im Dom ab 18. September 1989 (zuerst 130 Teilnehmer)"
+  teilnehmer: 80000 [Demonstranten], genauigkeit: "drei Tage vor dem Mauerfall"
+GUELTIG_AB: 1989
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ereignis
+BEZEICHNUNG: Magdeburger Himmelfahrtskrawalle
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "ausländerfeindliche Ausschreitungen; rechtsextreme Jugendliche jagten eine Gruppe Schwarzer durch die Innenstadt"
+  verletzte: 6 [Personen]
+GUELTIG_AB: 1994
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: gedenkstaette
+BEZEICHNUNG: KZ-Außenlager 'KZ Magda'
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Rothensee
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1944 (durch die Brabag als Außenlager)
+  beschreibung: "eines von sechs KZ-Außenlagern der Brabag"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: gedenkzeichen
+BEZEICHNUNG: Stolpersteine
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  anzahl: 650 [Steine] (Stand Oktober 2022)
+  zweck: "erinnern an im Nationalsozialismus ermordete Menschen"
+GUELTIG_AB: 2022
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: friedhof
+BEZEICHNUNG: Feld der Vereinten Nationen
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Westerhüsen
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "Grabanlage und Gedenkstätte für Opfer des Nationalsozialismus; 1941 als Ausländerfriedhof abgetrennt"
+  belegung: 766 [Menschen], genauigkeit: "vermutlich"
+  herkunft: "aus 11 Nationen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: friedhof
+BEZEICHNUNG: Westfriedhof
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: "größter Friedhof Magdeburgs"
+  flaeche: 62.5 [ha]
+  eroeffnung: 1898
+  besonderheit: "Kriegsgräberstätte mit Opfern der Luftangriffe"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ereignis
+BEZEICHNUNG: Elbhochwasser 2002
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  datum: 2002
+  hoechststand: 6.72 [m]
+  schaden: 22 [Mio. Euro], genauigkeit: "über"
+  grund_glimpflich: "entging dank des Elbe-Umflutkanals und des Pretziener Wehrs einer Katastrophe"
+GUELTIG_AB: 2002
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ereignis
+BEZEICHNUNG: Elbhochwasser 2013
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  datum: 2013-06-09 (Scheitel)
+  hoechststand: 7.46 [m]
+  superlativ: "übertraf den Stand von 2002 deutlich"
+  folge: "mehrtägiger Katastrophenalarm"
+GUELTIG_AB: 2013
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: landschaft
+BEZEICHNUNG: Naturschutzgebiet Kreuzhorst
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "einer der wenigen verbliebenen naturnahen Auenwaldkomplexe in der mittleren Elbeniederung, überwiegend Stieleichen-Eschenwald"
+  artenvielfalt: "32 Säugetierarten, darunter Hirschkäfer, Heldbock, Steinbeißer, Elbebiber"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: landschaft
+BEZEICHNUNG: Magdeburger Börde
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  lage: "Ostrand der Börde; Magdeburg liegt auf altem Kulturboden"
+  bedeutung_fuer_ort: "Voraussetzung für die Ernährungswirtschaft; Anbau von Raps für Biodiesel"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: gartenanlage
+BEZEICHNUNG: Zoo Magdeburg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  flaeche: 16 [ha]
+  tiere: 1400 [Tiere], genauigkeit: "ca."
+  tierarten: 210 [Arten], genauigkeit: "ca."
+  lage: "im Vogelgesangpark Neue Neustadt"
+  besucher: 300000 [Besucher/Jahr], genauigkeit: "über"
+  wandel: "vom klassischen Zoo zum Erlebniszoo"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: freizeiteinrichtung
+BEZEICHNUNG: Aerosol-Arena (Rothensee)
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Rothensee
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: "größte legale Hall of Fame Deutschlands"
+  flaeche: 30000 [m²]
+  besonderheit: "Wände bis 60 × 2 m, freigegeben für Graffiti- und Streetart-Künstler"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: gebaeude
+BEZEICHNUNG: Schloss Randau
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Randau
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1885
+  stil: "spätklassizistisch"
+  beschreibung: "schlossähnliches Gutshaus"
+  schicksal: "Bildungsnutzung Anfang der 1990er scheiterte durch Insolvenz des Investors; heute leer"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Salbke
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung: 1910-04-01
+  besonderheit: "Salbker Seen; 'Salbker Lesezeichen' (öffentlicher Bücherschrank, Veranstaltungsbühne und Lärmschutzwand)"
+  kirche: "St.-Gertraud-Kirche"
+GUELTIG_AB: 1910
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Sudenburg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung: 1867-07-01 (als Stadt)
+  besonderheit: "Otto-Richter-Straße; Scala-Filmtheater; Museumsdepot mit historischen Straßenbahnen"
+  kirche: "St.-Ambrosius-Kirche"
+GUELTIG_AB: 1867
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Rothensee
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung: 1908-04-01 (aus dem Kreis Wolmirstedt)
+  besonderheit: "Schiffshebewerk Rothensee (1938), 2013 nach Schließung wieder in Betrieb genommen"
+  bedeutung_fuer_ort: "Industriehafen- und Gewerbestandort"
+GUELTIG_AB: 1908
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Westerhüsen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung: 1910-04-01 (aus dem Kreis Wanzleben)
+  besonderheit: "Feld der Vereinten Nationen; Gierfähre Westerhüsen; Sportkomplex 'Tonschacht' der Poor Pigs"
+GUELTIG_AB: 1910
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Buckau
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung: 1887-04-01 (als Stadt)
+  besonderheit: "Indoor-Go-Kart-Strecke 'Rennring Magdeburg', größte Kartbahn Sachsen-Anhalts; Thiemplatz als kulturelles Zentrum Buckaus"
+  kirche: "St.-Gertrauden-Kirche"
+GUELTIG_AB: 1887
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Pechau
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung: 1994-07-01
+  besonderheit: "Slawisches Dorf Pechau (Freilichtmuseum)"
+GUELTIG_AB: 1994
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ENTITÄT: ort
+BEZEICHNUNG: Magdeburg
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Magdeburg | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: "Anziehungspunkt für Tagesbesucher: Dom (über 100000 Besucher jährlich), Elbauenpark, Zoo"
+  verkehr: "Knotenpunkt von Autobahnen A 2 und A 14; Hauptbahnhof als wichtiger Knoten im Eisenbahnverkehr im nördlichen Sachsen-Anhalt"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7

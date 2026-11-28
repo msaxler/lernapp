@@ -1,0 +1,175 @@
+Orte: 546-werder 547-gross-kreutz 548-brandenburg 549-kirchmoeser 550-wusterwitz 551-genthin 552-guesen 553-burg 554-moeser 555-biederitz 556-magdeburg
+== OSM-Zeugen 15:45:53
+  Overpass: HTTP Error 502: Bad Gateway - warte
+  Overpass: HTTP Error 502: Bad Gateway - warte
+546-werder               Gemeindegrenze 120 Objekte, 64 Zeugen im Block
+  Overpass: HTTP Error 502: Bad Gateway - warte
+  Overpass: HTTP Error 502: Bad Gateway - warte
+547-gross-kreutz         Gemeindegrenze  60 Objekte, 42 Zeugen im Block
+  Overpass: HTTP Error 502: Bad Gateway - warte
+548-brandenburg          nichts           0 Objekte,  0 Zeugen im Block
+  Overpass: HTTP Error 502: Bad Gateway - warte
+549-kirchmoeser          Gemeindegrenze  30 Objekte, 23 Zeugen im Block
+550-wusterwitz           Gemeindegrenze  17 Objekte, 14 Zeugen im Block
+551-genthin              Gemeindegrenze 130 Objekte, 51 Zeugen im Block
+552-guesen               Gemeindegrenze  18 Objekte, 13 Zeugen im Block
+  Overpass: HTTP Error 502: Bad Gateway - warte
+  Overpass: HTTP Error 502: Bad Gateway - warte
+553-burg                 Gemeindegrenze 146 Objekte, 51 Zeugen im Block
+  Overpass: HTTP Error 502: Bad Gateway - warte
+554-moeser               Gemeindegrenze  65 Objekte, 46 Zeugen im Block
+  Overpass: HTTP Error 502: Bad Gateway - warte
+  Overpass: [WinError 10054] Eine vorhandene Verbindung wurde vom Remotehost geschlossen - warte
+  Overpass: HTTP Error 502: Bad Gateway - warte
+555-biederitz            Gemeindegrenze  37 Objekte, 26 Zeugen im Block
+  Overpass: The read operation timed out - warte
+  Overpass: The read operation timed out - warte
+  Overpass: HTTP Error 502: Bad Gateway - warte
+  Overpass: HTTP Error 502: Bad Gateway - warte
+556-magdeburg            nichts           0 Objekte,  0 Zeugen im Block
+== Gemeinde-Webseiten 16:23:04
+Traceback (most recent call last):
+  File "D:\programme\py\Lib\urllib\request.py", line 1321, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\programme\py\Lib\http\client.py", line 1358, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\programme\py\Lib\http\client.py", line 1404, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\programme\py\Lib\http\client.py", line 1353, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\programme\py\Lib\http\client.py", line 1113, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "D:\programme\py\Lib\http\client.py", line 1057, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "D:\programme\py\Lib\http\client.py", line 1492, in connect
+    super().connect()
+    ~~~~~~~~~~~~~~~^^
+  File "D:\programme\py\Lib\http\client.py", line 1023, in connect
+    self.sock = self._create_connection(
+                ~~~~~~~~~~~~~~~~~~~~~~~^
+        (self.host,self.port), self.timeout, self.source_address)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\programme\py\Lib\socket.py", line 846, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\programme\py\Lib\socket.py", line 983, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\claude-code\LernApp\scripts\data-fetch\gemeinde_achsen_quellen_amtlich.py", line 234, in <module>
+    main()
+    ~~~~^^
+  File "D:\claude-code\LernApp\scripts\data-fetch\gemeinde_achsen_quellen_amtlich.py", line 217, in main
+    cfg['webseite'] = webseite_aus_wikidata(titel)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "D:\claude-code\LernApp\scripts\data-fetch\gemeinde_achsen_quellen_amtlich.py", line 196, in webseite_aus_wikidata
+    _, s = holen(q)
+           ~~~~~^^^
+  File "D:\claude-code\LernApp\scripts\data-fetch\gemeinde_achsen_quellen_amtlich.py", line 60, in holen
+    u, roh, _ = holen_roh(url, n, versuche)
+                ~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\claude-code\LernApp\scripts\data-fetch\gemeinde_achsen_quellen_amtlich.py", line 56, in holen_roh
+    raise fehler
+  File "D:\claude-code\LernApp\scripts\data-fetch\gemeinde_achsen_quellen_amtlich.py", line 51, in holen_roh
+    r = urllib.request.urlopen(urllib.request.Request(adresse(url), headers=UA), timeout=40)
+  File "D:\programme\py\Lib\urllib\request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\programme\py\Lib\urllib\request.py", line 487, in open
+    response = self._open(req, data)
+  File "D:\programme\py\Lib\urllib\request.py", line 504, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "D:\programme\py\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "D:\programme\py\Lib\urllib\request.py", line 1369, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\programme\py\Lib\urllib\request.py", line 1324, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 11001] getaddrinfo failed>
+546-werder           20 Gemeinde-Seiten, 0 Portal,  78757 Zeichen, 108 s 
+547-gross-kreutz     18 Gemeinde-Seiten, 0 Portal,  30758 Zeichen,  87 s 
+548-brandenburg      20 Gemeinde-Seiten, 0 Portal,  97248 Zeichen,  29 s 
+549-kirchmoeser       0 Gemeinde-Seiten, 0 Portal,      0 Zeichen,   0 s 
+550-wusterwitz        5 Gemeinde-Seiten, 0 Portal,  12156 Zeichen,  13 s 
+551-genthin           2 Gemeinde-Seiten, 0 Portal,   7309 Zeichen, 123 s 
+== Extraktion v0.7 (Haiku) 16:29:27
+546-werder           extraktion ein      0  aus      0   0.00 USD   185 s  
+547-gross-kreutz     extraktion ein      0  aus      0   0.00 USD   185 s  
+548-brandenburg      extraktion ein      0  aus      0   0.00 USD   191 s  
+549-kirchmoeser      extraktion ein      0  aus      0   0.00 USD   184 s  
+550-wusterwitz       extraktion ein      0  aus      0   0.00 USD   182 s  
+551-genthin          extraktion ein      0  aus      0   0.00 USD   181 s  
+Traceback (most recent call last):
+  File "D:\claude-code\LernApp\scripts\data-build\gemeinde_achsen_direkt.py", line 229, in <module>
+    main()
+    ~~~~^^
+  File "D:\claude-code\LernApp\scripts\data-build\gemeinde_achsen_direkt.py", line 219, in main
+    for slug, a in ex.map(lambda o: lauf(stufe, o[0], o[1], o[2], modell), orte):
+                   ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\programme\py\Lib\concurrent\futures\_base.py", line 639, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\programme\py\Lib\concurrent\futures\_base.py", line 311, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "D:\programme\py\Lib\concurrent\futures\_base.py", line 443, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "D:\programme\py\Lib\concurrent\futures\_base.py", line 395, in __get_result
+    raise self._exception
+  File "D:\programme\py\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "D:\programme\py\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "D:\claude-code\LernApp\scripts\data-build\gemeinde_achsen_direkt.py", line 219, in <lambda>
+    for slug, a in ex.map(lambda o: lauf(stufe, o[0], o[1], o[2], modell), orte):
+                                    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\claude-code\LernApp\scripts\data-build\gemeinde_achsen_direkt.py", line 142, in lauf
+    slug_, a = lauf_einmal(stufe, slug, name, titel, modell)
+               ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\claude-code\LernApp\scripts\data-build\gemeinde_achsen_direkt.py", line 166, in lauf_einmal
+    eingabe(stufe, slug, name, titel))
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\claude-code\LernApp\scripts\data-build\gemeinde_achsen_direkt.py", line 89, in eingabe
+    t = lies(os.path.join(RAUM, 'quellen-amtlich', slug + '.txt'))
+  File "D:\claude-code\LernApp\scripts\data-build\gemeinde_achsen_direkt.py", line 81, in lies
+    with io.open(p, encoding='utf-8') as f:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\claude-code\\LernApp\\data\\gemeinde-achsen\\bahn\\quellen-amtlich\\552-guesen.txt'
+zusammen: 24334 Fakten · 0 Berichtigungen an 0 Fakten · 0 an Grunddaten · Befunde des Faktenchecks ohne Fakt: 0
+== Eingabe v0.9 16:35:46
+Traceback (most recent call last):
+  File "D:\claude-code\LernApp\scripts\data-build\gemeinde_achsen_karten_eingabe.py", line 315, in <module>
+    main()
+    ~~~~^^
+  File "D:\claude-code\LernApp\scripts\data-build\gemeinde_achsen_karten_eingabe.py", line 297, in main
+    'FAKTEN (Zielort %s):' % o['name'], lies(os.path.join(ITER, 'fakten', o['slug'] + '.txt')), '']
+                                        ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\claude-code\LernApp\scripts\data-build\gemeinde_achsen_karten_eingabe.py", line 242, in lies
+    with io.open(pfad, encoding='utf-8') as f:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\claude-code\\LernApp\\data\\gemeinde-achsen\\bahn\\fakten\\552-guesen.txt'
+546-werder         12763 Zeichen
+547-gross-kreutz   11511 Zeichen
+548-brandenburg    10457 Zeichen
+549-kirchmoeser    10935 Zeichen
+550-wusterwitz     10612 Zeichen
+551-genthin        12058 Zeichen
+ABBRUCH: keine Eingabe für 552-guesen
+Fertig mit Abbruch 16:35:46

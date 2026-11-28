@@ -73,6 +73,12 @@ def hole(url):
             warte = int(e.headers.get('Retry-After') or 0) or 10 * (versuch + 1)
             print('  429, warte %d s' % warte)
             time.sleep(warte)
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            # 28.11.2026: Zug-WLAN – Verbindungsabbrüche nicht gleich als Fehler werten
+            if versuch == 5:
+                raise
+            print('  Netz: %s, neuer Versuch in %d s' % (str(e)[:60], 15 * (versuch + 1)))
+            time.sleep(15 * (versuch + 1))
 
 
 def artikel(titel):

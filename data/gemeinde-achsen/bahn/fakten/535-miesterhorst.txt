@@ -1,0 +1,504 @@
+ID: 535-miesterhorst/001
+ENTITÄT: ortsteil
+BEZEICHNUNG: Miesterhorst
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  ist_ortsteil_von_ortschaft: Miesterhorst
+  ist_ortsteil_von_stadt: Hansestadt Gardelegen
+  kreis: Altmarkkreis Salzwedel
+  bundesland: Sachsen-Anhalt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 535-miesterhorst/002
+ENTITÄT: ort
+BEZEICHNUNG: Miesterhorst
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  ortstyp: altmärkisches Straßenangerdorf mit Kirche
+  entfernung_zu_oebisfelde: 11 [km]
+  richtung_zu_oebisfelde: nordöstlich
+  naturraum: Niederungsgebiet des Naturparks Drömling
+  verkehrsanbindung: an der Bundesstraße 188 (Burgdorf – Wolfsburg – Stendal – Rathenow)
+  farben: Grün-Silber (Weiß)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 535-miesterhorst/003
+ENTITÄT: ort
+BEZEICHNUNG: Miesterhorst
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  entstehung_jahr: 1000 (genauigkeit: "um das Jahr, vermutlich")
+  entstehung_als: Kolonie von Mieste (genauigkeit: "vermutlich")
+  gruendungsort: auf einem der Horste im Drömling errichtet
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 535-miesterhorst/004
+ENTITÄT: ort
+BEZEICHNUNG: Miesterhorst
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  erste_erwaehnung: 1367 (in Verbindung mit einem Knüppeldamm)
+  erste_urkundliche_erwaehnung_als_horst: 1541 (laut Historiker Peter P. Rohrlach)
+  namensform_1554: Dorff Horst
+  namensform_1687: Miesterhorst
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 535-miesterhorst/005
+ENTITÄT: knueppeldamm
+BEZEICHNUNG: Knüppeldamm
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  erwaehnt: 1367 (im Zusammenhang mit Miesterhorst)
+  verlauf: in westlicher Richtung über den Taterberg nach Bergfriede
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 535-miesterhorst/006
+ENTITÄT: kirche
+BEZEICHNUNG: Evangelische Dorfkirche Miesterhorst
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  konfession: evangelisch
+  lage: im Kern des Dorfes
+  bauzeit: 1725
+  bauform: Fachwerklanghaus mit Backsteinturm
+  langhaus_baujahr: Mitte des 18. Jahrhunderts
+  turm_baujahr: 1926
+  hinweis: Baujahr 1725 (Geschichte) und Langhaus "Mitte des 18. Jahrhunderts" (Kulturabschnitt) stehen im Text nebeneinander
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 535-miesterhorst/007
+ENTITÄT: postgebaeude
+BEZEICHNUNG: Postgebäude
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1928
+  nutzung: Gemeindebüro bis zur Eingemeindung
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 535-miesterhorst/008
+ENTITÄT: kindertagesstaette
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  ausbau_jahr: 1993
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 535-miesterhorst/009
+ENTITÄT: verein
+BEZEICHNUNG: Männergesangverein 1853 e. V. Miesterhorst
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  art: Männergesangverein
+  rechtsform: e. V.
+  aufgeloest: 2011
+GUELTIG_BIS: 2011
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 535-miesterhorst/010
+ENTITÄT: kreiszugehoerigkeit
+BEZEICHNUNG: Salzwedelischer Kreis
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerig_zu: Salzwedelischer Kreis der Mark Brandenburg in der Altmark
+  zeitraum_hinweis: ursprünglich
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 535-miesterhorst/011
+ENTITÄT: kanton
+BEZEICHNUNG: Kanton Mieste
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  teil_von: napoleonisches Königreich Westphalen
+  zugehoerig_zu: Ort Miesterhorst
+GUELTIG_AB: 1807
+GUELTIG_BIS: 1813
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 535-miesterhorst/012
+ENTITÄT: kreiszugehoerigkeit
+BEZEICHNUNG: Kreis Gardelegen
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerig_zu: Kreis Gardelegen (später Landkreis Gardelegen)
+GUELTIG_AB: 1816
+GUELTIG_BIS: 1952
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 535-miesterhorst/013
+ENTITÄT: kreiszugehoerigkeit
+BEZEICHNUNG: Kreis Klötze
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  umgegliedert_am: 25. Juli 1952
+GUELTIG_AB: 1952
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 535-miesterhorst/014
+ENTITÄT: kreiszugehoerigkeit
+BEZEICHNUNG: Altmarkkreis Salzwedel
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerig_zu: Altmarkkreis Salzwedel
+  datum_hinweis: Der Text nennt 1944, obwohl die Angabe nach der Umgliederung 1952 steht; Datum daher unsicher
+GUELTIG_AB: 1944
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.4
+---
+ID: 535-miesterhorst/015
+ENTITÄT: eingemeindung
+BEZEICHNUNG: Eingemeindung in die Hansestadt Gardelegen
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  datum: 1. Januar 2011
+  rechtsgrundlage: Gesetz
+  zusammen_mit: 17 weiteren Gemeinden
+  eingemeindet_in: Hansestadt Gardelegen
+  vorher: selbstständige Gemeinde Miesterhorst
+  mitgenommene_teile: Ortsteil Taterberg; Wohnplätze Bahnhof Miesterhorst, Kolonie Birkhorst und Kolonie Miesterhorst
+GUELTIG_AB: 2011
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 535-miesterhorst/016
+ENTITÄT: ortschaft
+BEZEICHNUNG: Ortschaft Miesterhorst
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  gehoert_zu: hansestadt Gardelegen
+  ortsteile: Miesterhorst; Taterberg (genauigkeit: "wahrscheinlich")
+  wohnplaetze: Am Bahnhof; Birkhorst; Kolonie Miesterhorst
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 535-miesterhorst/017
+ENTITÄT: ortsteil
+BEZEICHNUNG: Taterberg
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  ist_ortsteil_von: Hansestadt Gardelegen
+  gehoert_zu_ortschaft_miesterhorst: ja (genauigkeit: "wahrscheinlich")
+  grund: früher gehörte er zur Gemeinde Miesterhorst
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 535-miesterhorst/018
+ENTITÄT: wohnplatz
+BEZEICHNUNG: Am Bahnhof
+ORTSTEIL_BEZUG: Miesterhorst
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  status: Wohnplatz im Ortsteil Miesterhorst
+  beschreibung: früherer Bahnhof Miesterhorst
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 535-miesterhorst/019
+ENTITÄT: wohnplatz
+BEZEICHNUNG: Birkhorst
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  status: Wohnplatz
+  frueherer_status: Kolonie Birkhorst
+  gehoert_zu_ortschaft: Miesterhorst
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 535-miesterhorst/020
+ENTITÄT: wohnplatz
+BEZEICHNUNG: Kolonie Miesterhorst
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  lage: 3 km östlich des Dorfes
+  entfernung_zu_dorf: 3 [km]
+  richtung_zu_dorf: östlich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 535-miesterhorst/021
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Miesterhorst
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  strecke: Bahnstrecke Berlin–Lehrte
+  linie: RB 35 (Regionalbahn) in Richtung Stendal und Wolfsburg
+  takt: Stundentakt (genauigkeit: "meist")
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 535-miesterhorst/022
+ENTITÄT: wasserstrasse
+BEZEICHNUNG: Mittellandkanal
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  lage: in der Nähe von Miesterhorst
+  naechste_umschlagsstelle: Calvörde
+  entfernung_zu_umschlagsstelle: 19 [km]
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 535-miesterhorst/023
+ENTITÄT: verkehrsbetrieb
+BEZEICHNUNG: Personenverkehrsgesellschaft Altmarkkreis Salzwedel mbH (PVGS)
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  sitz: Salzwedel
+  betreibt: öffentlichen Linienverkehr in der Kernstadt Gardelegen und im Ortsteil Miesterhorst
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 535-miesterhorst/024
+ENTITÄT: naturpark
+BEZEICHNUNG: Drömling
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  art: Naturpark (Niederungsgebiet)
+  lage_von_ort: Miesterhorst liegt im Niederungsgebiet des Naturparks
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 535-miesterhorst/025
+ENTITÄT: naturschutzgebiet
+BEZEICHNUNG: Ohre-Drömling
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  lage_von_ort: Miesterhorst liegt im Naturschutzgebiet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 535-miesterhorst/026
+ENTITÄT: gewaesser
+BEZEICHNUNG: Bullengraben
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  lage: fließt im Nordosten am Ort vorbei
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 535-miesterhorst/027
+ENTITÄT: gewaesser
+BEZEICHNUNG: Wilhelmskanal
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  lage: im Südosten am Ort vorbei
+  verlauf: fließt nach Süden zur Ohre
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 535-miesterhorst/028
+ENTITÄT: kirchengemeinde
+BEZEICHNUNG: Evangelische Kirchengemeinde Miesterhorst
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  frueher_pfarrei: Pfarrei Mieste (zusammen mit Mieste und Sichau)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 535-miesterhorst/029
+ENTITÄT: kirchspiel
+BEZEICHNUNG: Kirchspiel Mieste
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  entstanden_aus: Zusammenlegung der Kirchengemeinden Miesterhorst und Dannefeld
+  gehoert_heute_zu: Pfarrbereich Mieste im Kirchenkreis Salzwedel, Propstsprengel Stendal-Magdeburg der Evangelischen Kirche in Mitteldeutschland
+GUELTIG_AB: 2003
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 535-miesterhorst/030
+ENTITÄT: ortsbuergermeisterin
+BEZEICHNUNG: Grit Oelze
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  amt: Ortsbürgermeisterin der Ortschaft Miesterhorst
+GUELTIG_AB: 2014
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 535-miesterhorst/031
+ENTITÄT: buergermeister
+BEZEICHNUNG: Edith Dreher
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  amt: ehrenamtliche Bürgermeisterin der Gemeinde Miesterhorst
+  superlativ: "letzte ehrenamtliche Bürgermeisterin der Gemeinde"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 535-miesterhorst/032
+ENTITÄT: wahl
+BEZEICHNUNG: Ortschaftsratswahl 2019
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  wahltag: 26. Mai 2019
+  sieger: Wählergruppe Miesterhorst
+  sitze_gewonnen: 7 (alle Sitze)
+  davon_ortschaftsraetinnen: 3
+  davon_raete: 4
+GUELTIG_AB: 2019
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 535-miesterhorst/033
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen von Miesterhorst
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  genehmigt: 7. Juli 1997 durch das Regierungspräsidium Magdeburg
+  gestaltet_von: Erika Fiedler (Magdeburger Heraldikerin)
+  blasonierung: in Silber auf grünem Rasen über blauem Wellenschildgrund eine grüne Eiche mit acht goldenen Früchten, der Stamm beseitet von zwei grünen Ähren
+  bedeutung_fuer_ort: Eiche als "Friedenseiche" des Ortes; blauer Wellenschildgrund für die Flüsse und Kanäle des Drömlings; grüner Schildfuß und Ähren für Weiden, Wiesen und Wälder und den ländlichen Charakter
+GUELTIG_AB: 1997
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 535-miesterhorst/034
+ENTITÄT: denkmal
+BEZEICHNUNG: Denkmal für die Gefallenen in der Ortsmitte
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  standort: Ortsmitte
+  gedenkt: Gefallene des Ersten Weltkrieges, des Krieges 1870/71 und einen Gefallenen aus den napoleonischen Kriegen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 535-miesterhorst/035
+ENTITÄT: gedenktafel
+BEZEICHNUNG: Namenstafel an der Kirche
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  standort: an der Kirche
+  gedenkt: Kriegstote des Zweiten Weltkriegs
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 535-miesterhorst/036
+ENTITÄT: friedhof
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  lage: am nordwestlichen Ortsausgang
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 535-miesterhorst/037
+ENTITÄT: verein
+BEZEICHNUNG: FSV 77 Miesterhorst e. V.
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  rechtsform: e. V.
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 535-miesterhorst/038
+ENTITÄT: verein
+BEZEICHNUNG: Förderverein der Freiwilligen Feuerwehr Miesterhorst e. V.
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  art: Förderverein der Freiwilligen Feuerwehr
+  rechtsform: e. V.
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 535-miesterhorst/039
+ENTITÄT: verein
+BEZEICHNUNG: Jagdgesellschaft Miesterhorst e. V.
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  art: Jagdgesellschaft
+  rechtsform: e. V.
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 535-miesterhorst/040
+ENTITÄT: verein
+BEZEICHNUNG: Ländlicher Reit- und Fahrverein Miesterhorst e. V.
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  art: Reit- und Fahrverein (ländlich)
+  rechtsform: e. V.
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 535-miesterhorst/041
+ENTITÄT: ort
+BEZEICHNUNG: Miesterhorst
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 184
+GUELTIG_AB: 1734
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 535-miesterhorst/042
+ENTITÄT: ort
+BEZEICHNUNG: Miesterhorst
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 1253 (höchster Wert der Tabelle)
+GUELTIG_AB: 1946
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 535-miesterhorst/043
+ENTITÄT: ort
+BEZEICHNUNG: Miesterhorst
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Miesterhorst | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 600
+GUELTIG_AB: 2022
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.6

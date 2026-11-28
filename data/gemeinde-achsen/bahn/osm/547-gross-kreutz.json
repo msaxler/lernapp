@@ -1,0 +1,576 @@
+{
+ "ort": "547-gross-kreutz",
+ "gebiet": "Gemeindegrenze",
+ "kategorien": {
+  "Bahnhof": [
+   {
+    "name": "Götz",
+    "zusatz": "",
+    "wikipedia": "en:Götz station",
+    "website": "https://www.bahnhof.de/goetz",
+    "tags": {
+     "railway": "halt"
+    }
+   },
+   {
+    "name": "Groß Kreutz",
+    "zusatz": "",
+    "wikipedia": "en:Groß Kreutz station",
+    "website": "https://www.bahnhof.de/gross-kreutz",
+    "tags": {
+     "railway": "station"
+    }
+   }
+  ],
+  "Freizeit": [
+   {
+    "name": "Fichtner Hafen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "http://www.fichtner-hafen.de",
+    "tags": {
+     "leisure": "marina"
+    }
+   },
+   {
+    "name": "Luthereiche",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Backofen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "baking_oven",
+     "tourism": "attraction"
+    }
+   }
+  ],
+  "Aussicht": [
+   {
+    "name": "Havelblick",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   },
+   {
+    "name": "Mühlenberg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   },
+   {
+    "name": "Aussichtsturm \"Götzer Berg\"",
+    "zusatz": "",
+    "wikipedia": "de:Götzer Berg#Aussichtsturm",
+    "website": null,
+    "tags": {
+     "man_made": "tower",
+     "tourism": "viewpoint"
+    }
+   }
+  ],
+  "Gipfel": [
+   {
+    "name": "Windmühlenberg",
+    "zusatz": "51 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Götzer Berg",
+    "zusatz": "108 m",
+    "wikipedia": "de:Götzer Berg",
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Golmberg",
+    "zusatz": "42 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Telegraphenberg",
+    "zusatz": "56 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Trebelberg",
+    "zusatz": "68 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   }
+  ],
+  "Burg/Denkmal": [
+   {
+    "name": "1914-1918",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Albert Einstein",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "monument"
+    }
+   },
+   {
+    "name": "Johannes Kepler",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "monument"
+    }
+   },
+   {
+    "name": "Nikolaus Kopernikus",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "monument"
+    }
+   },
+   {
+    "name": "Claudius Ptolemäus",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "monument"
+    }
+   },
+   {
+    "name": "Absprungstelle Otto Lilienthal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "monument"
+    }
+   },
+   {
+    "name": "Gutshaus Groß Kreutz",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "manor"
+    }
+   },
+   {
+    "name": "Lilienthal-Denkmal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   }
+  ],
+  "Sportstätte": [
+   {
+    "name": "FC Deetz e.V.",
+    "zusatz": "soccer",
+    "wikipedia": null,
+    "website": "https://www.fcdeetz.de/",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "soccer"
+    }
+   },
+   {
+    "name": "FSV Groß Kreutz",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.fsvgrosskreutz.de/",
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "Armin Bach Sportplatz",
+    "zusatz": "9pin;chess;soccer;table tennis",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "9pin;chess;soccer;table_tennis"
+    }
+   },
+   {
+    "name": "Tennisanlage Schenkenberg",
+    "zusatz": "tennis",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "tennis"
+    }
+   }
+  ],
+  "Museum": [
+   {
+    "name": "Heimatmuseum",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "museum"
+    }
+   }
+  ],
+  "Gewässer": [
+   {
+    "name": "Havel Nebenarm",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Havel",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Fliederhavel",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Schmergower Havel",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Graben L 084",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   }
+  ],
+  "Betrieb": [
+   {
+    "name": "Kläranlage Götz",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial",
+     "man_made": "wastewater_plant"
+    }
+   },
+   {
+    "name": "Märkische Entsorgungsanlagen-Betriebsgesellschaft mbH",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "NAWARO Götz GmbH",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   }
+  ],
+  "Schutzgebiet": [
+   {
+    "name": "Krielower See",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   },
+   {
+    "name": "NSG Rietzer See",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   },
+   {
+    "name": "Ketziner Havelinseln",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   }
+  ],
+  "Radweg": [
+   {
+    "name": "Havel-Radweg",
+    "zusatz": "396 km",
+    "wikipedia": "de:Havelradweg",
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Panoramaweg Werderobst",
+    "zusatz": "22 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Radroute F3",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Radroute F3.2",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Historische Stadtkerne Route 4",
+    "zusatz": "300 km",
+    "wikipedia": null,
+    "website": "https://www.hoher-flaeming-naturpark.de/themen/routen-touren/radroute-historische-stadtkerne-route-4/",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Tour Brandenburg 18",
+    "zusatz": "73 km",
+    "wikipedia": "de:Tour Brandenburg",
+    "website": "https://www.reiseland-brandenburg.de/poi/flaeming/radtouren/18-etappe-tour-brandenburg-bad-belzig-brandenburg-an-der-havel/",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Fontane.Rad Variante",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "http://www.fontanerad.de",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Fontane.Rad Hauptroute - 7. Etappe",
+    "zusatz": "32 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Rund um Berlin Teil 3 [Ketzin↔Mittenwalde]",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Telegraphenradweg (Abschnitt Brandenburg)",
+    "zusatz": "",
+    "wikipedia": "de:Telegraphenradweg",
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Knotenpunktwegweisung Potsdam-Mittelmark",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   }
+  ],
+  "Wanderweg": [
+   {
+    "name": "Europäischer Fernwanderweg E10, Deutschland, Brandenburg",
+    "zusatz": "",
+    "wikipedia": "en:E10 European long distance path",
+    "website": "https://www.era-ewv-ferp.org/e-paths/e10/e10-in-germany/",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Kloster-Havel-Wanderweg",
+    "zusatz": "30 km",
+    "wikipedia": null,
+    "website": "https://www.klosterlehnin.de/verzeichnis/visitenkarte.php?mandat=150397",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Baumkreiswanderweg",
+    "zusatz": "62.6 km",
+    "wikipedia": null,
+    "website": "https://www.klosterlehnin.de/verzeichnis/objekt.php?mandat=60298",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Mühlenrundweg",
+    "zusatz": "3.7 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Telegraphenrundweg",
+    "zusatz": "6.3 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Ziegeleirundwanderweg",
+    "zusatz": "8.3 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Birnenrundweg",
+    "zusatz": "6.1 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Rundweg Götzer Berg",
+    "zusatz": "8.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Götz - Götzer Berge",
+    "zusatz": "3.3 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Wanderweg Götz - Jeserig - Trechwitz",
+    "zusatz": "9.1 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Wanderweg Götz - Gollwitz",
+    "zusatz": "6.3 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Wanderweg Jeserig - Trechwitz - Netzen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   }
+  ]
+ }
+}

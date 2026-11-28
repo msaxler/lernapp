@@ -1,0 +1,516 @@
+ENTITÄT: ort
+BEZEICHNUNG: Uchtspringe
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  ist_ortsteil_von: Ortschaft Uchtspringe der Hansestadt Stendal
+  landkreis: Landkreis Stendal
+  bundesland: Sachsen-Anhalt
+  lage_zwischen: Gardelegen (Westen) und Stendal (Osten)
+  entfernung_stendal: 25 [km] (genauigkeit: rund)
+  naturraum: Übergang von der Altmark (Norden) zur Colbitz-Letzlinger Heide (Süden)
+  lage_quelle: an der Quelle der Uchte
+  gepraegt_von: Salus-Fachklinikum Uchtspringe und Landeskrankenhaus für Forensische Psychiatrie Uchtspringe
+  bedeutung_fuer_ort: Der Ort ist unmittelbar mit dem Fachkrankenhaus verbunden; die Gründung des Ortes hängt mit der Anstalt zusammen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsname
+BEZEICHNUNG: Modderkuhl
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung: niederdeutsch für „Schlammmulde“
+  namensherkunft: weist auf das im Ort liegende Quellgebiet der Uchte hin
+GUELTIG_BIS: 1892
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsname
+BEZEICHNUNG: Uchtspringe
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  namensherkunft: Ort, in dem die Uchte entspringt (weist auf das Quellgebiet der Uchte hin)
+  namensaenderung: 1892 (der künftige Name wurde auf Uchtspringe geändert)
+GUELTIG_AB: 1892
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: verwaltungszugehoerigkeit
+BEZEICHNUNG: Tangermündescher Kreis der Mark Brandenburg in der Altmark
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: ursprünglich Tangermündescher Kreis der Mark Brandenburg in der Altmark
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: verwaltungszugehoerigkeit
+BEZEICHNUNG: Kanton Lüderitz (Königreich Westphalen)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Kanton Lüderitz auf dem Territorium des napoleonischen Königreichs Westphalen
+GUELTIG_AB: 1807
+GUELTIG_BIS: 1813
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: verwaltungszugehoerigkeit
+BEZEICHNUNG: Kreis Gardelegen (später Landkreis Gardelegen)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Kreis Gardelegen
+GUELTIG_AB: 1816
+GUELTIG_BIS: 1952
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: verwaltungszugehoerigkeit
+BEZEICHNUNG: Gemeindebezirk Börgitz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Der Ort gehörte 1840 zum Gemeindebezirk Börgitz
+GUELTIG_AB: 1840
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: verwaltungseinheit
+BEZEICHNUNG: Gutsbezirk Uchtspringe
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  gebildet_aus: 214,4 [Hektar] (von den Gemeindebezirken Börgitz und Staats abgetrennt)
+  umgewandelt: 17. Oktober 1928 in die Landgemeinde Uchtspringe
+GUELTIG_AB: 1900
+GUELTIG_BIS: 1928
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: verwaltungseinheit
+BEZEICHNUNG: Landgemeinde (ab 1928 Gemeinde) Uchtspringe
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  entstanden: 1928 aus dem Gutsbezirk Uchtspringe
+  ortsteile: Uchtspringe, Börgitz, Wilhelmshof
+  selbstaendig_bis: 2009 (bis 31. Dezember 2009)
+GUELTIG_AB: 1928
+GUELTIG_BIS: 2009
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: verwaltungseinheit
+BEZEICHNUNG: Landkreis Stendal (1952 Kreis Stendal)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  einordnung: Dezember 1952 Umgliederung aus dem Kreis Gardelegen in den Kreis Stendal
+GUELTIG_AB: 1952
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: verwaltungseinheit
+BEZEICHNUNG: Hansestadt Stendal (Ortschaft Uchtspringe)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  eingegliedert_in: Hansestadt Stendal (Gemeinderatsbeschluss vom 3. Juni 2009, genehmigt durch den Landkreis als untere Kommunalaufsichtsbehörde)
+  inkrafttreten_eingliederung: 1. Januar 2010
+  ortschaft_bestehend_aus: Uchtspringe, Börgitz, Wilhelmshof
+  ortschaftsverfassung: eingeführt nach §§ 86 ff. der Gemeindeordnung Sachsen-Anhalts
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Börgitz
+ORTSTEIL_BEZUG: Börgitz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  ersterwaehnung: 1270 (erstmals urkundlich erwähnt)
+  ursprung: slawische Ortsgründung
+  umfasst: Wendisch Börgitz, Wilhelmseiche (Exklave)
+  wilhelmseiche: 1928 mit der Landgemeinde Börgitz vereinigt
+  eingemeindung: 1. Januar 1957 aus dem Kreis Stendal in die Gemeinde Uchtspringe
+  ist_ortsteil_der_ortschaft: Uchtspringe
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Wilhelmshof
+ORTSTEIL_BEZUG: Wilhelmshof
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  urspruenglich: Vorwerk im Gutsbezirk Uchtspringe
+  umgegliedert: 1908 aus dem Gemeindebezirk Deetz in den Gutsbezirk Uchtspringe, dort als Wohnplatz von Uchtspringe geführt
+  gruendung: 1909 (laut Abschnitt Wappen; der Abschnitt Eingemeindungen nennt 1908 für die Umgliederung)
+  ortsteil_seit: 1986 als Ortsteil der Gemeinde Uchtspringe geführt, so auch 2008
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ENTITÄT: muehle
+BEZEICHNUNG: Wassermühle Modderkuhl (Mahl- und Walkmühle)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  erste_erwaehnung: 1686 (Urkunde, „Wasser Mühle die Modder=Kuhle“)
+  zuordnung_1686: Wendisch Börgitz
+  besitzer_1686: Herren Scharden Erben (hatten die Mühle von der Obrigkeit)
+  streit: Gegen Ende des 17. Jahrhunderts Streit des Besitzers Meister Friedrich Knackmußen mit der Gemeinde Börgitz um einen Acker (genauigkeit: gegen Ende)
+  1745: Müller Knakemuß walkt mit der Wassermühle in zwei Gängen auf der Flur von Käthen
+  1801: dem Domänenamt Neuendorf zugeordnet
+  1818: zum Gut Käthen gehörig
+  niedergang: Mit zunehmender Industrialisierung geriet das Mühlenwesen in eine Krise; das Gut Modderkuhl wurde verkauft
+  standort: an der heutigen Uchtebrüche, Straße „Zum Alten Gut“, am südöstlichen Ortsrand
+  chronik: Adolf Schenck, Hauptlehrer, „Modderkuhl, die Mühle im Grund“, in den 1920er Jahren in der Uchtspringer Anstaltszeitung veröffentlicht
+GUELTIG_AB: 1686
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: fliessgewaesser
+BEZEICHNUNG: Uchte
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  art: Flüsschen
+  quellgebiet: im Ort gelegen
+  bedeutung_fuer_ort: Namensgeber; Modderkuhl und Uchtspringe weisen beide auf das Quellgebiet der Uchte hin
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: naturdenkmal
+BEZEICHNUNG: Quelltrichter der Uchte
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  lage: südlich des Ortes
+  schutzstatus: Flächennaturdenkmal
+GUELTIG_AB: 1989
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: naturdenkmal
+BEZEICHNUNG: Schäferwald
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  lage: im Nordosten des Ortes
+  schutzstatus: Flächennaturdenkmal
+GUELTIG_AB: 1989
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: landschaftsschutzgebiet
+BEZEICHNUNG: Uchte-Tangerquellen und Waldgebiete
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  lage: Der Ortsteil liegt im Landschaftsschutzgebiet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: friedhof
+BEZEICHNUNG: Ortsfriedhof
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  lage: im Nordosten des Dorfes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: grabstaette
+BEZEICHNUNG: Grabstätten für KZ-Häftlinge auf dem Ortsfriedhof
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  anzahl: 66 [Personen]
+  herkunft: KZ-Häftlinge, die im April 1945 aus einem Transportzug aus einem Außenlager des KZ Neuengamme herausgeworfen wurden
+  zunaechst: in einem Massengrab verscharrt
+  umbettung: auf den Ortsfriedhof, auf alliierten Befehl
+GUELTIG_AB: 1945
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: kirche
+BEZEICHNUNG: Evangelische Kirche Uchtspringe (Anstaltskirche)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  stil: neogotisch
+  bauweise: Backsteinbau
+  errichtet: 1899 als Kirche der Landes-Heil- und Pflegeanstalt
+GUELTIG_AB: 1899
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kirchengemeinde
+BEZEICHNUNG: Evangelische Kirchengemeinde Uchtspringe
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  heute_betreut_durch: Pfarrbereich Kloster Neuendorf im Kirchenkreis Salzwedel, Bischofssprengel Magdeburg der Evangelischen Kirche in Mitteldeutschland
+  frueher: Pfarrei Uchtspringe (Altmark), Landes-Heil- und Pflegeanstalt
+  aelteste_kirchenbuecher: 1894
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: kirchengemeinde
+BEZEICHNUNG: Katholische Kuratie Uchtspringe
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  vorgeschichte: Seit der Anfangszeit der Anstalt gelegentlich katholische Gottesdienste durch Geistliche aus Gardelegen in der evangelischen Anstaltskirche
+  gruendung: 16. September 1946 durch einen Vikar aus Gardelegen, mit Sitz in der Heilanstalt
+  grund_der_gruendung: Flucht und Vertreibung Deutscher 1945–1950 ließen sich wieder Katholiken im Raum Uchtspringe nieder
+  umfang_1946: rund 1600 Katholiken in 18 Ortschaften
+  aufteilung_1951: Kuratie auf die Kirchengemeinden Bismark, Gardelegen und Stendal aufgeteilt; grund: wenige Arbeitsplätze in den Orten, die Katholikenzahl sank stark
+GUELTIG_AB: 1946
+GUELTIG_BIS: 1951
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: pfarrei
+BEZEICHNUNG: Pfarrei St. Hildegard (Gardelegen)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  zustaendig_fuer: katholische Christen in Uchtspringe
+  dekanat: Stendal
+  bistum: Magdeburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ereignis
+BEZEICHNUNG: Evakuierung der saarländischen Bevölkerung
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  ausloeser: Frankreich hatte Deutschland infolge des deutschen Überfalls auf Polen den Krieg erklärt und am 5. September 1939 eine Offensive gegen das Saargebiet begonnen
+  art: vorübergehende Evakuierung
+  folge: Eine Anzahl Katholiken aus dem Saarland kam in den Raum Uchtspringe
+  seelsorge: Das Bistum Trier sandte einen Kaplan nach Uchtspringe
+GUELTIG_AB: 1939
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Karl-Heinz Pahling
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1927–1999
+  rolle: Streikführer beim Volksaufstand vom 17. Juni 1953 in der DDR
+  bezug_zum_ort: Uchtspringer
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Elvira Manthey
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1931
+  rolle: „Euthanasie“-Überlebende
+  werk: Autorin des Buches „Die Hempelsche“
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: sage
+BEZEICHNUNG: Die 70 Quellen der Uchte (Siebzig Quellen)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  ueberlieferung: 1908 von Lehrer Otto Legel nacherzählt; 1994 von Hanns H. F. Schmidt zu „Siebzig Quellen“ zusammengefasst
+  zeitbezug: vor tausend Jahren
+  inhalt: Mönche auf Missionszug über die damals unbewaldete Letzlinger Heide nach Norden in die Altmark verirrten sich, fanden kein Wasser und beteten um ein Zeichen
+  entstehung: Unter jedem der 70 Mönche quoll Wasser aus dem Boden und vereinigte sich zu einem Bächlein (genauigkeit: vermutlich; der Sage nach)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: bahnstrecke
+BEZEICHNUNG: Bahnstrecke Berlin–Lehrte
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: Ost-West-Richtung
+  entfernung_zum_ort: 1 [km] nördlich (genauigkeit: rund)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: bahnstrecke
+BEZEICHNUNG: Schnellfahrstrecke Hannover–Berlin
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: Ost-West-Richtung
+  entfernung_zum_ort: 1 [km] nördlich (genauigkeit: rund)
+  bau: in den 1990er Jahren; die Bahntrasse wurde nördlich um Uchtspringe herumgeführt
+  grund: Umgehung, um eine wechselseitige Störung mit dem Fachklinikum Uchtspringe auszuschließen
+GUELTIG_AB: 1990
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: strasse
+BEZEICHNUNG: Bundesstraße 188
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: Burgdorf – Wolfsburg – Stendal – Rathenow
+  entfernung_zum_ort: 1 [km] nördlich (genauigkeit: rund)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: bahnhof
+BEZEICHNUNG: Haltepunkt Uchtspringe (neuer Haltepunkt)
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  lage: nördlich des Ortes, an der Bahnstrecke Berlin–Lehrte
+  bedienung: meist im Stundentakt von Regionalbahnen in Richtung Stendal und Wolfsburg
+  errichtung: etwa 1997 (genauigkeit: etwa)
+  grund: Neubau der Schnellfahrstrecke Hannover–Berlin
+GUELTIG_AB: 1997
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: bahnhof
+BEZEICHNUNG: Alter Bahnhof Uchtspringe
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  lage: im Nordwesten des Ortes
+  geschlossen: etwa 1997 (genauigkeit: etwa)
+  grund: Neubau der Schnellfahrstrecke Hannover–Berlin
+GUELTIG_BIS: 1997
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: klinik
+BEZEICHNUNG: Salus-Fachklinikum Uchtspringe
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  frueherer_name: Landes-Heil- und Pflege-Anstalt (auch „Provinzial-, Heil- und Pflegeanstalt“ Uchtspringe)
+  art: Nervenheilanstalt, heute Fachklinikum
+  bauzeit: 1893-1894
+  eroeffnung: 1894 (Oktober)
+  grund: Gründung auf Veranlassung der preußischen Staatsregierung
+  gepraegt_den_ort: Der Ort ist geprägt vom Salus-Fachklinikum
+  bedeutung_fuer_ort: Der Ort ist unmittelbar mit dem Fachkrankenhaus verbunden
+GUELTIG_AB: 1894
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: klinik
+BEZEICHNUNG: Landeskrankenhaus für Forensische Psychiatrie Uchtspringe
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  fachgebiet: forensische Psychiatrie
+  gepraegt_den_ort: Der Ort ist geprägt vom Landeskrankenhaus (zusammen mit dem Salus-Fachklinikum)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: betrieb
+BEZEICHNUNG: Provinzialgut Uchtspringe
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  art: bewirtschaftetes Provinzialgut
+  betreiber: Landarmenverband der Provinz Sachsen
+  flaeche: 263 [Hektar]
+GUELTIG_AB: 1928
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: gremium
+BEZEICHNUNG: Ortschaftsrat Uchtspringe
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  mitglieder: 9 (einschließlich Ortsbürgermeister)
+  zusammensetzung: 1 Frau und 8 Männer
+  letzte_wahl: 9. Juni 2024
+  wahlberechtigte: 1016
+  stimmabgaben: 416 (Wahlbeteiligung 40,49 [Prozent])
+  wahlvorschlag: nur die Wählergemeinschaft „Uchtspringe, Börgitz, Wilhelmshof“ trat an
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: buergermeister
+BEZEICHNUNG: Jürgen Schlafke
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  amt: Ortsbürgermeister der Ortschaft Uchtspringe
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: buergermeister
+BEZEICHNUNG: Siegmund Löser
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  amt: letzter Bürgermeister der Gemeinde Uchtspringe
+GUELTIG_BIS: 2009
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: wappen
+BEZEICHNUNG: Ortswappen Uchtspringe
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  genehmigt: 14. April 2008 durch den Landkreis
+  blasonierung: „Gespalten von Silber und Blau, vorn ein halber golden bewehrter schwarzer Adler am Spalt, hinten ein silberner Äskulapstab mit goldener Schlange.“
+  symbolik_adler: Preußenadler, verweist auf die Gründung auf Veranlassung der preußischen Staatsregierung
+  symbolik_aeskulapstab: Symbol des ärztlichen und pharmazeutischen Standes, verweist auf die Klinik
+  farben: Blau-Silber (Weiß)
+  bedeutung_fuer_ort: Die Symbolik nimmt Bezug auf die Gründung des Ortes, der unmittelbar mit dem Fachkrankenhaus verbunden ist
+GUELTIG_AB: 2008
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: flagge
+BEZEICHNUNG: Ortsflagge Uchtspringe
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  muster: Blau-Weiß (1:1) gestreift
+  wappen: mittig mit dem Ortswappen belegt
+  streifenverlauf: waagerecht im Querformat, senkrecht im Längsformat
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ort
+BEZEICHNUNG: Uchtspringe
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  einwohner_1905: 1377 [Einwohner]
+  einwohner_1925: 1395 [Einwohner]
+  einwohner_1939: 2193 [Einwohner]
+  einwohner_1946: 1834 [Einwohner]
+  einwohner_1964: 2513 [Einwohner]
+  einwohner_1971: 2123 [Einwohner]
+  einwohner_1981: 1990 [Einwohner]
+  einwohner_1993: 1740 [Einwohner]
+  einwohner_2006: 1385 [Einwohner]
+  einwohner_2013: 747 [Einwohner]
+  einwohner_2014: 713 [Einwohner]
+  einwohner_2018: 660 [Einwohner]
+  einwohner_2019: 649 [Einwohner]
+  einwohner_2021: 690 [Einwohner]
+  einwohner_2022: 677 [Einwohner]
+  einwohner_2023: 671 [Einwohner]
+GUELTIG_AB: 1905
+GUELTIG_BIS: 2023
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.6

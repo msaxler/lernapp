@@ -1,0 +1,1954 @@
+ID: 548-brandenburg/001
+ENTITÄT: ort
+FACETTE: LAGE
+QUELLE: https://www.stadt-brandenburg.de/rathaus/buergerbeteiligung | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  rechtsstatus: kreisfreie Stadt
+  kreisfrei_seit: 1881
+GUELTIG_AB: 1881
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 548-brandenburg/002
+ENTITÄT: ort
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: im Westen des Landes Brandenburg, Metropolregion Berlin-Brandenburg
+  entfernung_berlin: 70 [km], genauigkeit: ca.
+  flaeche: 229,71 [km²]
+  superlativ: größte kreisfreie Stadt des Landes (gemessen an der Fläche)
+  bevoelkerungsrang: drittgrößte Stadt des Landes (gemessen an den Einwohnern)
+  zentralörtlicher_rang: eines der vier Oberzentren des Landes
+  wichtigster_fluss: Havel
+  umgebung: fast vollständig vom Landkreis Potsdam-Mittelmark umgeben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/003
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  spitzname: Branne
+  beiname: Wiege der Mark
+  beiname_grund: Lange Geschichte und namensgebende Rolle für das Land Brandenburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/004
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://www.stadt-brandenburg.de/rathaus/grusswort-des-ob | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Ausgangspunkt der Mark Brandenburg ("Von hier nahm die Mark Brandenburg ihren Anfang")
+  geschichte_alter: mehr als 1000 [Jahre]
+  namensgeber_fuer: Brandenburger Tor in Berlin (dessen Name auf Brandenburg an der Havel zurückgeht)
+  namensgeber_fuer_land: Land Brandenburg
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 548-brandenburg/005
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  titel: Chur- und Hauptstadt der Mark Brandenburg (1521 durch Kurfürst Joachim I. offiziell bestätigt)
+  hansemitgliedschaft: bis 1518
+  staedtebund: 1431 mit Berlin, Kölln und Frankfurt (Oder) gegen Beeinträchtigungen durch die Landesherren
+  stadtrecht: Altstadt wurde im 12. Jahrhundert Stadt deutschen Rechts
+GUELTIG_AB: 1521
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/006
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  namensherkunft: mögliche Deutungen: slawisch "bran" (Sumpf, Morast), germanisch "branda" (Brand) oder indogermanisch *brendh- (quellen/schwellen, Gewässerbezeichnung mit Endung -burg); genauigkeit: vermutlich
+  superlativ: älteste schriftliche Erwähnung des Namens ist die Stiftungsurkunde des Bistums (948)
+  chronikalische_ersterwaehnung: 967 (Widukind von Corvey: "Brennaburg")
+  name_mit_bezug_zu_brennabor: Der Name "Brennabor" ist aller Wahrscheinlichkeit nach frei erfunden; er konnte sich vor allem dadurch festsetzen, dass seit 1892 das Unternehmen Brennabor in der Stadt unter diesem Namen Fahrräder produzierte
+  offizielle_bezeichnung_seit: 1993
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 548-brandenburg/007
+ENTITÄT: ort
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 73945 [Einwohner], stichtag: 31.12.2025
+  einwohner_drittgroesste_stadt: true
+GUELTIG_AB: 2025
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 548-brandenburg/008
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  einwohner_hoechststand: 95000 [Einwohner], genauigkeit: rund (bis 1988)
+  einwohner_1600: 10000 [Einwohner], genauigkeit: rund
+  einwohner_1648: 3000 [Einwohner] (Folge des Dreißigjährigen Krieges)
+GUELTIG_BIS: 1988
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/009
+ENTITÄT: ort
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  konfession_evangelisch: 7,8 [%] (Zensus 2022)
+  konfession_katholisch: 2,7 [%] (Zensus 2022)
+  konfessionslos_oder_sonstige: 89,5 [%] (Zensus 2022)
+GUELTIG_AB: 2022
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/010
+ENTITÄT: stadtverordnetenversammlung
+BEZEICHNUNG: Stadtverordnetenversammlung Brandenburg an der Havel
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  mitglieder: 46
+  amtsperiode: 5 [Jahre]
+  fraktionen: jede zur Wahl angetretene Liste bildet eine eigene Fraktion
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/011
+ENTITÄT: oberbuergermeister
+BEZEICHNUNG: Daniel Keip
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  partei: SPD
+  wahl: Stichwahl am 23.11.2025 mit 60,4 [%] der gültigen Stimmen
+  amtsantritt: März 2026
+  amtszeit: 8 [Jahre]
+  zusatz: Mitglied der Stadtverordnetenversammlung
+GUELTIG_AB: 2026
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 548-brandenburg/012
+ENTITÄT: oberbuergermeister
+BEZEICHNUNG: Helmut Schliesing
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  partei: SPD
+  wahl: 1990 bei der ersten freien Wahl nach der politischen Wende
+GUELTIG_AB: 1990
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/013
+ENTITÄT: klima
+BEZEICHNUNG: Stadtklima Brandenburg an der Havel
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  klimatyp: gemäßigt, Übergang zwischen Kontinental- und atlantischem Seeklima
+  jahresmitteltemperatur: 9,1 [°C]
+  jahresniederschlag: 539 [mm]
+  trockenster_monat: Februar (32 [mm])
+  niederschlagsreichster_monat: Juni (64 [mm])
+  bezugszeitraum: 1991-2021
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/014
+ENTITÄT: landschaft
+BEZEICHNUNG: Stadtgebiet Brandenburg an der Havel
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  anteil_landwirtschaft_sumpf_wasser: 75 [%] (landwirtschaftliche Nutzfläche, Sumpfgebiete oder Wasserfläche)
+  anteil_wald: etwa 20 [%], genauigkeit: etwa
+  bestandsbaum: Kiefer (monokulturell, zunehmend Mischvegetation)
+  landschaftsräume: Die Havel trennt das Havelland im Norden und die Zauche im Süden; die Stadt hat Anteile an beiden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/015
+ENTITÄT: fluss
+BEZEICHNUNG: Havel
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: wichtig für die Binnenschifffahrt; Stadt liegt an ihr zwischen Potsdam und der Einmündung in die Elbe
+  verzweigung: verzweigt sich im Stadtgebiet in Seitenarme und Kanäle
+  bedeutung_fuer_ort_2: bildet Inseln, die das Stadtbild prägen
+  mühlenstau: Dämme bei der Dominsel (siehe Mühlenstau)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/016
+ENTITÄT: kanal
+BEZEICHNUNG: Silokanal
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  zweck: Umfahrung der Innenstadt
+  eröffnung: 1910
+  anbindung: Verbindung zum Elbe-Havel-Kanal (Europäisches Wasserstraßennetz)
+  bedeutung_fuer_ort: Standort mehrerer Häfen und des Opelwerks
+GUELTIG_AB: 1910
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/017
+ENTITÄT: see
+BEZEICHNUNG: Riewendsee
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: nordöstlich des Beetzsees
+  ist_exklave: true (vollständig von anderen Gemeinde- bzw. Stadtgebieten umgeben)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/018
+ENTITÄT: see
+BEZEICHNUNG: Plauer See
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: größter See im Stadtgebiet
+  flaeche: 640 [ha], genauigkeit: etwa
+  bedeutung_fuer_ort: Industriehafen Kirchmöser liegt am Plauer See
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/019
+ENTITÄT: see
+BEZEICHNUNG: Beetzsee
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: einer der größten Seen im Stadtgebiet
+  lage: nordöstlicher Zipfel des Stadtgebiets
+  bedeutung_fuer_ort: Standort der Regattastrecke Beetzsee
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/020
+ENTITÄT: see
+BEZEICHNUNG: Gördensee
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: im Norden des Stadtgebiets, im Altstädtischen Forst
+  entstehung: glaziale Rinne (Bohnenland-Görden-Rinne)
+  abfluss: kein natürlicher Abfluss; Entwässerung über den Quenzgraben
+  zustand: "sterbender See" durch fortschreitende Verlandung
+  grund_verlandung: Anlage des Quenzgrabens als Abflussgraben
+  flaechenverlust: Ende des 18. Jahrhunderts etwa 50 [%] größere Wasserfläche als zu Beginn des 21. Jahrhunderts
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/021
+ENTITÄT: see
+BEZEICHNUNG: Bohnenländer See
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: im Norden des Stadtgebiets, Bohnenland-Görden-Rinne
+  abfluss: kein natürlicher Abfluss; Entwässerung über den Eisengraben aus der Butter Laake
+  zustand: "sterbender See" durch fortschreitende Verlandung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/022
+ENTITÄT: berg
+BEZEICHNUNG: Marienberg
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  hoehe: 68 [m], genauigkeit: fast
+  lage: Stadtmitte, am Universitätsklinikum
+  superlativ: bis zur Eingemeindung von Schmerzke 1993 die höchste Erhebung des Stadtgebiets
+  geschichte: historisch als Telegrafenberg genutzt
+  bauwerke: Friedenswarte, Leue-Park, Marienbad, Freilichtbühne
+GUELTIG_BIS: 1993
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/023
+ENTITÄT: berg
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: am Südende des Stadtgebiets, südlich der Autobahn
+  hoehe: über 70 [m]
+  superlativ: höchste Erhebung im Stadtgebiet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 548-brandenburg/024
+ENTITÄT: weinberg
+BEZEICHNUNG: Weinberg bei Klein Kreutz
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Klein Kreutz
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  hoehe: 63 [m], genauigkeit: etwa
+  entstehung: eiszeitliche Randlage 2 der Brandenburg-Phase
+  nutzung: früher für den Weinbau genutzt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/025
+ENTITÄT: bodendenkmal
+BEZEICHNUNG: Schwedenschanzen (Schwedenwälle)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: Stadtgrenze zur Gemeinde Beetzsee, zwischen nördlichem Bohnenländer See und Grönschen Bruch Brielow
+  art: spätmittelalterliche bzw. frühneuzeitliche Verteidigungsanlage (zwei Wälle, drei Gräben)
+  anlage: als Landwehr der Altstadt Brandenburg
+  benennung: Der heutige Name wurde im Dreißigjährigen Krieg vom Volksmund vergeben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/026
+ENTITÄT: bodendenkmal
+BEZEICHNUNG: Motte von Mahlenzien
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: Südwesten des Stadtgebiets
+  art: Burgstall einer Holzburg (mittelalterlich)
+  einordnung: in der Denkmalliste der Stadt als slawischer Burgwall ausgewiesen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 548-brandenburg/027
+ENTITÄT: stadtbefestigung
+BEZEICHNUNG: Mittelalterliche Stadtmauern von Altstadt und Neustadt
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  zustand: Mauerringe von Alt- und Neustadt sind in Teilen erhalten; völlig voneinander getrennt
+  stadttortuerme_erhalten: 4
+  tortuerme: Rathenower Torturm und Plauer Torturm (Altstadt), Steintorturm und Neustädtischer Mühlentorturm (Neustadt)
+  benennung: Plauer und Rathenower Torturm nach den Zielen der hier beginnenden Landstraßen
+  funktion_mühlentorturm: überwachte die Ausfahrt über den Mühlendamm zum Dom
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/028
+ENTITÄT: torturm
+BEZEICHNUNG: Steintorturm
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: größter Brandenburger Torturm
+  funktion_historisch: kontrollierte den Verkehr Richtung Südwesten über die Heerstraße nach Magdeburg
+  nutzung_heute: Museum im Steintorturm mit Ausstellungen zur Brandenburger Havelschifffahrt; zugleich Aussichtsturm mit Blick über die Stadt
+  zugehörigkeit: Stadtmuseum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/029
+ENTITÄT: muehlenstau
+BEZEICHNUNG: Brandenburger Mühlenstau
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  zweck: Betrieb von Wassermühlen
+  ort: Dämme bei der Dominsel; südlich der Mühlendamm zwischen Dominsel und Neustadt, nördlich drei Dämme im Verlauf der Krakauer Straße
+  folge_wasserstand: ließ den Wasserspiegel noch 64 km flussaufwärts in Spandau um mehr als einen Meter ansteigen
+  folge_landschaft: entstanden Feuchtgebiete von Menschenhand an der mittleren Havel
+  heute: Schleusen führen Schiffe über die im Mittelalter angelegten Mühlenstaue
+GUELTIG_AB: 1180
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/030
+ENTITÄT: bruecke
+BEZEICHNUNG: Jahrtausendbrücke
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  bisheriger_name: Lange Brücke (bis 1928)
+  funktion_historisch: Hauptverbindung zwischen Alt- und Neustadt
+  superlativ: eine der größten der 58 Brücken der Stadt
+GUELTIG_BIS: 1928
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/031
+ENTITÄT: bruecke
+BEZEICHNUNG: Gottfried-Krüger-Brücke ("Bauchschmerzenbrücke")
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: am Südufer der Havel, über den Pumpergraben
+  form: halbrund
+  spitzname: "Bauchschmerzenbrücke" (volkstümlich wegen der Form)
+  grund_form: Fabrikant Krüger wählte die Form, damit der Lieferverkehr zu Wasser zwischen der Havel und der Mostrichmühle am Pumpergraben möglich war
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 548-brandenburg/032
+ENTITÄT: bruecke
+BEZEICHNUNG: Albrecht Schönherr-Brücke
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  verbindet: Grillendamm und Dominsel
+  bau: 1996 errichtet als "Himmelsbrücke"
+  umbenennung: 2011 in "Albrecht Schönherr-Brücke"
+  grund_namensgebung: zum Andenken an das Wirken von Albrecht Schönherr
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/033
+ENTITÄT: naturdenkmal
+BEZEICHNUNG: Sumpfzypressenallee am Grillendamm
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: botanisches Wahrzeichen der Stadt
+  pflanzung: erste Zypressen 1841
+  besonderheit: Diese Baumart kommt heute in der Natur nur noch in Nordamerika vor
+  geschichte: Anfang des 21. Jahrhunderts durch Stürme erheblich beschädigt, einige Bäume gefällt und unter erheblichem Kostenaufwand nachgepflanzt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 548-brandenburg/034
+ENTITÄT: naturschutzgebiet
+BEZEICHNUNG: Möweninsel Buhnenwerder
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: Insel im Beetzsee
+  superlativ: ältestes Naturschutzgebiet der Stadt Brandenburg
+  grund_unterschutzstellung: große Brutkolonie Lachmöwen auf der Insel
+  geschichte_krieg: im Zweiten Weltkrieg Plünderung der Gelege und Nutzung als Truppenübungsgelände; die Brutkolonie verschwand
+  heute: Bestände seit Ende der 1950er Jahre rückläufig
+GUELTIG_AB: 1930
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/035
+ENTITÄT: park
+BEZEICHNUNG: Humboldthain
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: entlang der mittelalterlichen Stadtmauer vom Salzhofufer bis zum Plauer Torturm
+  entstehung: auf dem ehemaligen doppelläufigen Stadtgraben im Südwesten der Altstadt
+  namensherkunft: erhielt den Namen anlässlich des 100. Geburtstags von Alexander von Humboldt (vorher "Johannispromenade")
+  besonderheit: dendrologische Besonderheiten mit Schrifttafeln, u. a. Ginkgo biloba
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/036
+ENTITÄT: park
+BEZEICHNUNG: Krugpark
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Wilhelmsdorf
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  anlage: 1825 auf Initiative des Stadtrats Johann Gottfried Bröse
+  namensherkunft: benannt nach der nahegelegenen Gaststätte "Zum Neuen Krug"
+  besonderheit: besonders naturnah, ähnelt einem Laub-Mischwald
+  ausstattung: Naturschutzzentrum auf dem Gelände
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/037
+ENTITÄT: park
+BEZEICHNUNG: Leue-Park
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: auf dem Marienberg, höchste Erhebung der Stadt (bis 1993)
+  art: Volkspark, in den 1970er Jahren umgestaltet
+  ausstattung: terrassenförmiger Aufgang mit Wasserspielen (u. a. Muschelgrotte); Freilichtbühne, 1956 erbaut, 2007 rekonstruiert
+  nachbarschaft: Friedenswarte und Ausflugsgaststätte aus der Kaiserzeit
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/038
+ENTITÄT: park
+BEZEICHNUNG: Schlosspark Plaue
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Plaue
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  art: englischer Landschaftsgarten
+  superlativ: weltweit ältester erhaltener Tontaubenschießstand
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 548-brandenburg/039
+ENTITÄT: bistum
+BEZEICHNUNG: Bistum Brandenburg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 948 durch Otto I. (nach einigen Quellen 949 oder 965)
+  reichsfuerstentum: Hochstift Brandenburg
+  hauptort: Dom Brandenburg (Dominsel)
+  reformation: Bistum um 1536-1555 säkularisiert
+  eingliederung: 1571 Hochstift dem Kurfürstentum Brandenburg eingegliedert
+GUELTIG_AB: 948
+GUELTIG_BIS: 1571
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/040
+ENTITÄT: burg
+BEZEICHNUNG: Slawische Festungsanlage Brandenburg (Brendanburg)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: Dominsel
+  eroberung: 929 durch König Heinrich I.
+  herrschaft_danach: letzter Hevellerfürst Pribislaw-Heinrich herrschte von der Burg mit Petrikirche
+GUELTIG_BIS: 1157
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 548-brandenburg/041
+ENTITÄT: stadtteil
+BEZEICHNUNG: Dom (Dominsel)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: ältester Siedlungskern der Stadt
+  bestandteile: Dom, St.-Petri-Kapelle, Domklausur, Domkurien, Reste der Burg
+  eigenstaendigkeit: Dom Brandenburg war bis 1929 eine selbständige Gemeinde
+  bedeutung_fuer_ort: Sitz des Bistums Brandenburg (Hauptort des kirchlichen Hochstifts)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/042
+ENTITÄT: kirche
+BEZEICHNUNG: Domkirche St. Peter und Paul
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Dom
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: Dominsel
+  baubeginn: 1165 (Errichtung durch die Prämonstratenser)
+  ereignis: Die Preußische Nationalversammlung tagte vom 8. November bis 5. Dezember 1848 im Dom
+  grund_ereignis: Die Nationalversammlung war vom König aus Berlin vertrieben worden
+  erste_pfarrkirche_des_dorfes: St.-Petri-Kapelle diente seit 1320 als Pfarrkirche der weltlichen Bewohner von Dom Brandenburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/043
+ENTITÄT: gedenkstaette
+BEZEICHNUNG: Gedenkstätte für ermordete evangelische Christen (Krypta des Doms)
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Dom
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: Krypta des Doms St. Peter und Paul
+  initiator: Albrecht Schönherr (1953)
+  grund: Die DDR-Propaganda bezichtigte die Kirchen, Handlanger der NATO zu sein
+  superlativ: möglicherweise älteste Gedenkstätte für kirchlichen Widerstand in der NS-Zeit
+  bedeutung: stellte klar, dass es nicht nur kommunistischen Widerstand gegeben hat
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 548-brandenburg/044
+ENTITÄT: kirche
+BEZEICHNUNG: St. Gotthardt
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  art: evangelische Stadtpfarrkirche der Altstadt
+  superlativ: eine der ältesten Kirchenbauten der Stadt
+  funktion_historisch: diente vor der Errichtung des Doms auch als Bischofskirche
+  baustile: Portal romanisch, Kirchenschiff gotisch, Turm barock
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/045
+ENTITÄT: kirche
+BEZEICHNUNG: St.-Katharinen-Kirche
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Neustadt
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  art: evangelische Pfarrkirche der Neustadt
+  bauweise: herausragendes Beispiel der Backsteingotik aus dem 15. Jahrhundert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/046
+ENTITÄT: kirche
+BEZEICHNUNG: St. Nikolai
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: knapp 300 m vor dem Plauer Tor der Altstadt
+  bauweise: romanische Backsteinbasilika mit offenem Dachstuhl
+  bauzeit: 1170-1956 (Errichtung ab 1170; Wiederaufbau 1953-1956)
+  zerstoerung: 31. März 1945 teilzerstört (Luftangriff)
+  grund_errichtung: vermutlich für die nur urkundlich belegte Siedlung Luckenberg vorgesehen
+  genauigkeit_grund: vermutlich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/047
+ENTITÄT: kirche
+BEZEICHNUNG: Kapelle St. Jakob ("Verrückte Kapelle")
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: etwa 400 m westlich des Steintores der Neustadt
+  besonderheit: 1892 im Zuge einer Straßenerweiterung um elf Meter nach Westen verschoben
+  volkstuemlicher_name: "Verrückte Kapelle" (wegen der Verschiebung)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 548-brandenburg/048
+ENTITÄT: wallfahrtskirche
+BEZEICHNUNG: Marienkirche auf dem Harlunger- bzw. Marienberg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  bauform: viertürmig
+  bedeutung: bekannte Wallfahrtskirche mit angeschlossenem Prämonstratenser-Chorherrenstift
+  zeitraum: bestand 1220 bis 1722
+GUELTIG_AB: 1220
+GUELTIG_BIS: 1722
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/049
+ENTITÄT: kirche
+BEZEICHNUNG: Katholische Pfarrkirche Heilige Dreifaltigkeit
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: Neustadt
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  weihe: 1851
+  ausstattung: 2005/2006 mit modernen Glasfenstern des Londoner Künstlers Graham Jones ("creation. from dark to light")
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/050
+ENTITÄT: kirche
+BEZEICHNUNG: St. Johannis
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: südwestlicher Rand der Altstadt, am Salzhof am Nordufer der Havel
+  geschichte: war die Kirche des Franziskanerklosters
+  bedeutung_fuer_ort: diente während der Bundesgartenschau 2015 als Blumenhalle
+  restaurierung: 2015
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/051
+ENTITÄT: kirche
+BEZEICHNUNG: Pfarrkirche Plaue
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Plaue
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  bauweise: anfangs spätromanisch (Anfang 13. Jahrhundert), im 16. Jahrhundert als zweischiffige Hallenkirche der Backsteingotik ausgebaut
+  grablege: mehrerer adliger Besitzerfamilien des Schloss Plaue, u. a. Grabmal von Lily Gräfin von Koenigsmarck
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/052
+ENTITÄT: kirche
+BEZEICHNUNG: Dorfkirche Mahlenzien
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Mahlenzien
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  bauweise: romanische Feldsteinkirche
+  alter: 13. Jahrhundert
+  ausstattung: barocke Innenausstattung aus dem 18. Jahrhundert; Kanzelaltar, Patronatsgestühl und Empore ohne Farbanstrich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/053
+ENTITÄT: rathaus
+BEZEICHNUNG: Altstädtisches Rathaus
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: Altstädtischer Markt
+  stil: herausragendes Beispiel der Backsteingotik des 15. Jahrhunderts
+  superlativ: blieb im Zweiten Weltkrieg unbeschädigt
+  sitz: Stadtverordnetenversammlung und Oberbürgermeister
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/054
+ENTITÄT: profanbau
+BEZEICHNUNG: Ordonnanzhaus (Schusterstraße 6)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  stil: gotisch
+  alter: älteste Teile aus dem 14. Jahrhundert
+  superlativ: ältester bürgerlicher Profanbau der Mark Brandenburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/055
+ENTITÄT: profanbau
+BEZEICHNUNG: Gotisches Haus (Ritterstraße Ecke Johanneskirchgasse)
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Altstadt
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  erhaltung: in beinahe vollständig original erhaltener spätmittelalterlicher Kubatur und Bausubstanz
+  bedeutung: eines der wichtigsten Zeugnisse märkischer Profanbauweise innerhalb der norddeutschen Backsteingotik
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/056
+ENTITÄT: profanbau
+BEZEICHNUNG: Quitzowhaus (Bäckerstraße Ecke Schusterstraße)
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Altstadt
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: einziger erhaltener Renaissance-Fachwerkbau mit Schmuckfachwerk niedersächsischer Prägung in Brandenburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/057
+ENTITÄT: profanbau
+BEZEICHNUNG: Carpzowsches Haus (Steinstraße 57)
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Neustadt
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1563
+  bauform: giebelständiger Renaissancebau
+  bedeutung: Stammsitz der Gelehrtenfamilie Carpzov
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/058
+ENTITÄT: museum
+BEZEICHNUNG: Stadtmuseum Brandenburg (Stadthistorisches Museum im Frey-Haus)
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: Altstadt
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: Ritterstraße 96 (ehemaliges Stadtpalais Frey-Haus)
+  besonderheit: beherbergt das sogenannte Katte-Schwert
+  dauerausstellung: "Der Kletteraffe Tom" mit in Brandenburg gefertigtem mechanischem Blechspielzeug, u. a. aus der Spielzeugfabrik Lehmanns
+  geschichte: Ernst Paul Lehmann stellte das Gebäude 1922 zur Verfügung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/059
+ENTITÄT: museum
+BEZEICHNUNG: Archäologisches Landesmuseum im Paulikloster
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: Dominikanerkloster St. Pauli in der Neustadt
+  eröffnung: 24. September 2008
+  thema: rund 130.000 Jahre Geschichte der brandenburgischen Region
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/060
+ENTITÄT: museum
+BEZEICHNUNG: Industriemuseum Brandenburg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: im ehemaligen VEB Stahl- und Walzwerk am Silokanal
+  superlativ: das letzte Stahlwerk in Westeuropa, in dem bis 1993 Stahl im Siemens-Martin-Verfahren hergestellt wurde
+  ausstellung: "Brennabor in Brandenburg" zur Firmengeschichte
+  zugehoerigkeit: Europäische Route der Industriekultur
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/061
+ENTITÄT: freilichtmuseum
+BEZEICHNUNG: Freilichtmuseum Slawendorf
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: rechtes Havelufer, flussabwärts der Altstadt
+  inhalt: nachgebildete dörfliche und andere Bauten der slawischen Zeit vor 1157
+  betrieb: Zeitreise Brandenburg UG und BAS
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/062
+ENTITÄT: denkmal
+BEZEICHNUNG: Roland von Brandenburg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  hoehe: 5,35 [m]
+  aufstellung: 1474 auf dem Marktplatz der Neustadt
+  standort_heute: seit 1946 neben dem Portal des Altstädtischen Rathauses
+  umsetzung_grund: 1716 zum Rathaus umgesetzt, weil er die preußischen Garnisonstruppen beim Exerzieren störte
+  vorgaenger: vermutlich hölzerner Vorgänger aus dem Jahr 1402 (erster Roland erwähnt 1402)
+  bedeutung_fuer_ort: Ausdruck städtischer Eigenständigkeit und wirtschaftlicher Prosperität
+  kopie: 1905 für das Märkische Museum Berlin hergestellt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 548-brandenburg/063
+ENTITÄT: aussichtsturm
+BEZEICHNUNG: Friedenswarte
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: Marienberg
+  hoehe: 32 [m]
+  geschichte: in der DDR-Zeit wurde die alte Bismarckwarte gesprengt; 1974 wurde auf ihrem Fundament der neue Turm errichtet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/064
+ENTITÄT: denkmal
+BEZEICHNUNG: Hohenzollernstein
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: Neustädter Heide, an der damaligen Grenze der Mark
+  grund: Errichtet zu Ehren des Einzugs von Friedrich I., Burggraf von Nürnberg, am 21./22. Juni 1412
+GUELTIG_AB: 1412
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/065
+ENTITÄT: skulptur
+BEZEICHNUNG: Waldmops-Plastiken
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  verteilung: seit 2015 über die ganze Stadt verteilt
+  kuenstlerin: Clara Walter
+  bezug: Die Figur geht auf den Brandenburger Humoristen Loriot zurück
+GUELTIG_AB: 2015
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 548-brandenburg/066
+ENTITÄT: stadtteil
+BEZEICHNUNG: Altstadt
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  entstehung: Siedlung um die Gotthardtkirche weitete sich nach 1160 zur Altstadt aus
+  erwaehnung_als_stadt: 1170 (Urkunde von Markgraf Otto I.)
+  stadtrecht: im 12. Jahrhundert Stadt deutschen Rechts
+  superlativ: ältester Stadtkern (zusammen mit der Dominsel)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/067
+ENTITÄT: stadtteil
+BEZEICHNUNG: Neustadt
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  entstehung: Ende des 12. Jahrhunderts auf der Havelseite gegenüber der Altstadt gegründet und planmäßig um die Katharinenkirche angelegt
+  erste_urkundliche_erwaehnung: 1196
+  bedeutung_fuer_ort: nach Verlegung der markgräflichen Residenz ein Sitz der Markgrafen am südwestlichen Rand
+  eingliederung_ortsteile: Göttin und Schmerzke seit 1993
+GUELTIG_AB: 1196
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/068
+ENTITÄT: stadtteil
+BEZEICHNUNG: Görden
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  entstehung: in den 1920er Jahren planmäßig im Norden der Altstädter Gemarkung angelegt
+  wichtige_einrichtungen: Asklepios Fachklinikum, Justizvollzugsanstalt, Zuchthaus Brandenburg-Görden
+  kirche: evangelische Auferstehungskirche
+GUELTIG_AB: 1920
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/069
+ENTITÄT: stadtteil
+BEZEICHNUNG: Nord
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  entstehung: ab 1959 planmäßig angelegt im Norden der Altstädter Gemarkung
+  bedeutung_fuer_ort: Standort der Dreifelderhalle am Marienberg (Austragungsort der Sumo-Kadetten-EM 2016)
+GUELTIG_AB: 1959
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/070
+ENTITÄT: stadtteil
+BEZEICHNUNG: Hohenstücken
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  entstehung: ab 1972 als Plattenbaugebiet angelegt
+  einrichtung: Reha-Klinik Hohenstücken
+GUELTIG_AB: 1972
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/071
+ENTITÄT: stadtteil
+BEZEICHNUNG: Plaue
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung: 1952 als Stadt Plaue Stadtteil (heute Stadt- und Ortsteil)
+  wahrzeichen: Schloss Plaue und Schlosspark
+  veranstaltung: Fischerjakobi, ein Volksfest in Plaue
+  bruecke: Alte Plauer Brücke, ein schönes Beispiel einer genieteten Stahlträgerkonstruktion (heute für Fuß- und Radverkehr gesperrt)
+GUELTIG_AB: 1952
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/072
+ENTITÄT: stadtteil
+BEZEICHNUNG: Kirchmöser
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung: 1952 als Gemeinde Kirchmöser Stadtteil (heute Stadt- und Ortsteil)
+  eingegliedert: Mahlenzien seit 1993
+  bedeutung_fuer_ort: Bahnbetriebe der Deutschen Reichsbahn und das Walzwerk wurden Symbole der Stadt
+  industriehafen: Industriehafen am Plauer See
+GUELTIG_AB: 1952
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/073
+ENTITÄT: verwaltungsvereinigung
+BEZEICHNUNG: Vereinigung der Stadt Brandenburg Alt- und Neustadt
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  beteiligte: Altstadt und Neustadt
+  anordnung: auf Befehl des preußischen Königs Friedrich Wilhelm I.
+  folge: gemeinsame Stadtverwaltung; jede Stadt behielt ihre Ratsmannen
+  kataster: erstes Kataster mit Stadtplan von Christoph Gottlieb Hedemann, 1722-1724
+  ausnahme: Dom Brandenburg blieb bis 1929 selbständig
+GUELTIG_AB: 1715
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/074
+ENTITÄT: ortsteil
+BEZEICHNUNG: Neuendorf
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung: 1929 nach Brandenburg eingemeindet
+  bedeutung_fuer_ort: Standort des Arado-Zweigwerks für Wasserflugzeuge ab 1934
+  kirche: Dorfkirche Neuendorf, kleine barocke Saalkirche
+  faehre: Seilfähre nach Buhnenhaus
+GUELTIG_AB: 1929
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/075
+ENTITÄT: ortsteil
+BEZEICHNUNG: Wilhelmsdorf
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung: 1937 nach Brandenburg eingemeindet
+  kirche: neubarockes Schul- und Bethaus
+  park: Krugpark
+GUELTIG_AB: 1937
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/076
+ENTITÄT: ortsteil
+BEZEICHNUNG: Gollwitz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung: 26. Oktober 2003 in die Stadt eingegliedert (zu Dom)
+  kulturdenkmal: Gutshaus Gollwitz, barocker Bau aus der zweiten Hälfte des 18. Jahrhunderts
+GUELTIG_AB: 2003
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/077
+ENTITÄT: ortsteil
+BEZEICHNUNG: Klein Kreutz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung: 1993 mit Saaringen in die Stadt eingegliedert (zu Dom)
+  kirche: Dorfkirche Klein Kreutz; gotischer Turmunterbau, Kirchenbau 19. Jahrhundert im Mischstil aus Neuromanik und Neugotik
+GUELTIG_AB: 1993
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/078
+ENTITÄT: ortsteil
+BEZEICHNUNG: Mahlenzien
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung: 1993 als Ortsteil von Kirchmöser
+  kulturdenkmal: Gutshaus Mahlenzien, klassizistischer Bau des frühen 19. Jahrhunderts
+GUELTIG_AB: 1993
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/079
+ENTITÄT: faehre
+BEZEICHNUNG: Fähre Neuendorf
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Neuendorf
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  art: Seilfähre, nicht frei fahrende Autofähre, an einem Stahlseil geführt
+  verbindet: Dorf Neuendorf und den Wohnplatz Buhnenhaus über die Havel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/080
+ENTITÄT: betrieb
+BEZEICHNUNG: Arado-Zweigwerk Neuendorf
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Neuendorf
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  betreiber: Flugzeugbauer Arado
+  produkt: Wasserflugzeuge
+  beginn: ab 1934
+  grund: Im Zuge der Aufrüstung der Wehrmacht
+GUELTIG_AB: 1934
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/081
+ENTITÄT: betrieb
+BEZEICHNUNG: Opelwerk Brandenburg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: am Silokanal
+  eröffnung: 1935
+  produkt: Opel-"Blitz"-Lkw für die Wehrmacht
+  grund: Aufrüstung
+  schicksal: nach 1945 von der Sowjetunion demontiert bzw. abgerissen
+GUELTIG_AB: 1935
+GUELTIG_BIS: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/082
+ENTITÄT: betrieb
+BEZEICHNUNG: Brandenburgische Flugzeugwerke (später Hansa-Brandenburg)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  produkt: Flugzeuge des Typs Etrich Taube
+  eröffnung: kurz vor Ausbruch des Ersten Weltkriegs, am späteren Flugplatz Brandenburg-Briest
+  fusion: 1914 zu Hansa-Brandenburg fusioniert
+  schicksal: nach dem Zweiten Weltkrieg Aufgabe des Flugzeugbaus
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/083
+ENTITÄT: betrieb
+BEZEICHNUNG: Stahl- und Walzwerk Brandenburg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  geschichte: 1913 Stahl- und Walzwerk am Silokanal; ab 1950 Bau des Stahl- und Walzwerks Brandenburg
+  bedeutung_fuer_ort: wichtigster und größter Arbeitgeber der Stadt (bis 1990)
+  schicksal: nach 1990 weitgehende Deindustrialisierung; aus dem Stahlwerk wurde der SWB Gewerbe- und Industriepark
+GUELTIG_BIS: 1990
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/084
+ENTITÄT: betrieb
+BEZEICHNUNG: Elektrostahlwerk des Riva-Konzerns
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  branche: Stahlindustrie
+  konzern: Riva
+  bedeutung_fuer_ort: eines der nach 1990 erhaltenen Werke der Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/085
+ENTITÄT: betrieb
+BEZEICHNUNG: Brennabor-Werke
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1871 durch die Gebrüder Reichstein
+  produkte: zunächst Kinderwagen, später vor allem Fahrräder und Autos
+  bedeutung_fuer_ort: prägte den Namen der Stadt im Volksmund (siehe Namensherkunft)
+GUELTIG_AB: 1871
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/086
+ENTITÄT: betrieb
+BEZEICHNUNG: Walzwerk Kirchmöser
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Kirchmöser
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  bau_beginn: 1949
+  bedeutung_fuer_ort: Stahl-, Maschinenbau- und Bauindustrie sowie Reichsbahnbetriebe in Kirchmöser wurden Symbole der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 548-brandenburg/087
+ENTITÄT: hafen
+BEZEICHNUNG: Öffentlicher Hafen am Silokanal
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: größter Hafen der Stadt
+  flaeche: 36000 [m²]
+  kailaenge: 400 [m]
+  tiefgang: 3,8 [m]
+  kranlast: 50 [t]
+  lage: auf dem Areal des SWB-Gewerbeparks
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/088
+ENTITÄT: bahnhof
+BEZEICHNUNG: Brandenburg Hauptbahnhof
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: größter Bahnhof der Stadt
+  lage: im Süden der Neustadt an der Bahnstrecke Berlin–Magdeburg
+  bedeutung_fuer_ort: Bahnknotenpunkt seit 1904 (Eröffnung der Brandenburgischen Städtebahn)
+  erstanschluss: 1846 an die Bahnstrecke Berlin–Magdeburg
+  verbindung: Regionalbahn nach Rathenow; Regional-Express RE 1 nach Frankfurt (Oder) und Berlin
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/089
+ENTITÄT: strassenbahn
+BEZEICHNUNG: Brandenburger Straßenbahn
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  geschichte: 1897 als Pferdebahn eröffnet, 1911 auf elektrischen Betrieb umgestellt
+  spurweite: Meterspur
+  streckenlaenge: 18,9 [km]
+  bedeutung_fuer_ort: zwei Drittel der Fahrgäste im ÖPNV nutzen die Straßenbahn
+  linien: zwei Linien (1 und 6), beginnen am Hauptbahnhof
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/090
+ENTITÄT: bundesstrasse
+BEZEICHNUNG: Bundesstraßen B 1 und B 102
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Schnittpunkt der Bundesstraßen B 1 und B 102 in der Stadt
+  autobahn: Bundesautobahn 2 tangiert die Stadt südlich in rund 10 [km] Entfernung
+  alleenstrasse: Deutsche Alleenstraße führt durch die Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/091
+ENTITÄT: flugplatz
+BEZEICHNUNG: Flugplatz Brandenburg/Mühlenfeld
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Klein Kreutz
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: östlich der Krakower Vorstadt, westlich des Ortsteils Klein Kreutz
+  art: Sonderlandeplatz
+  nutzung: vorrangig Segelfliegerei
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/092
+ENTITÄT: flugplatz
+BEZEICHNUNG: Flugplatz Brandenburg-Briest
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: zwischen Stadtteil Görden und Ortsteil Plaue, nördlich der B 1
+  geschichte: seit 1914 genutzter Militärflugplatz; militärische Nutzung Anfang der 1990er aufgegeben
+  potential: hatte das Potenzial zum Regionalflughafen
+  status: 2009 entwidmet; Wiederinbetriebnahme nicht vorgesehen
+GUELTIG_BIS: 2009
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/093
+ENTITÄT: rettungshubschrauber
+BEZEICHNUNG: Christoph 35
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  standort: Marienberg (hinter dem Universitätsklinikum), seit 1990 Standort eines Rettungshubschraubers
+  muster: Eurocopter EC 135
+  betreiber: Bundesministerium des Innern
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/094
+ENTITÄT: photovoltaikanlage
+BEZEICHNUNG: Solarpark Brandenburg-Briest
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  leistung: 86 [MW] (Freiflächen-Photovoltaik, Stand 2023)
+  bedeutung_fuer_ort: größte Photovoltaik-Freiflächenanlage der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/095
+ENTITÄT: krankenhaus
+BEZEICHNUNG: Universitätsklinikum Brandenburg an der Havel
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  art: Krankenhaus der Schwerpunktversorgung
+  bedeutung_fuer_ort: größte medizinische Einrichtung der Region
+  eroeffnung: 1. Juli 1901 am Fuß des Marienbergs in der Altstadt
+  bau: Hauptgebäude von Berliner Baurat Heino Schmieden im Stil der norddeutschen Neo-Renaissance
+  zugehoerigkeit: eine von fünf Hochschulkliniken der Medizinischen Hochschule Brandenburg
+  anzahl_krankenhaeuser_stadt: 4
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/096
+ENTITÄT: universitaetszahnklinik
+BEZEICHNUNG: Universitätsklinik für Zahnmedizin der Medizinischen Hochschule Brandenburg
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: erste und einzige Universitätszahnklinik des Landes Brandenburg
+  kapazitaet: bis zu 40.000 Behandlungsfälle pro Jahr
+GUELTIG_AB: 2026
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/097
+ENTITÄT: krankenhaus
+BEZEICHNUNG: Asklepios Fachklinikum Brandenburg
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Görden
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  art: neurologische und psychiatrische Fachklinik
+  errichtung: 1911 bis 1915
+  besonderheit: beherbergt die Klinik für Forensische Psychiatrie (Maßregelvollzug Brandenburg/Havel)
+  museum: Psychiatriemuseum, öffentlich zugänglich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/098
+ENTITÄT: krankenhaus
+BEZEICHNUNG: Caritas-Klinik Sankt-Marien-Krankenhaus
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  traeger: katholisch-konfessionelle Caritas
+  art: geriatrisches Spezialkrankenhaus
+  lage: unterhalb des Marienbergs
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/099
+ENTITÄT: krankenhaus
+BEZEICHNUNG: Reha-Klinik Hohenstücken
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Hohenstücken
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  art: neurologisches Rehabilitationszentrum für Kinder und Jugendliche
+  eroeffnung: 2000
+  betrieb: zunächst Helios-Gruppe, seit 2018 Vamed-Gruppe
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/100
+ENTITÄT: klinik
+BEZEICHNUNG: Landesanstalt Görden (Brandenburgische Psychiatrische Landesanstalt)
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Görden
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  direktor_ns_zeit: Professor Hans Heinze, einer der Haupttäter der Krankenmorde im Nationalsozialismus
+  grund_taetigkeit: unmittelbar in die Euthanasie-Aktion T4 eingebunden
+  toetungsanstalt: In der Brandenburger Tötungsanstalt (vor der Altstadt) wurden 9772 Patienten ermordet
+  kinderabteilung: In der Kinderfachabteilung der Landesanstalt wurde systematisch gemordet
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/101
+ENTITÄT: haftanstalt
+BEZEICHNUNG: Zuchthaus Brandenburg-Görden
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Görden
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  bau: 1927 bis 1935 errichtet
+  nutzung_1933_1934: eines der ersten Konzentrationslager (im Alten Zuchthaus)
+  befreiung: 27. April 1945 durch sowjetische Truppen
+  funktion: Zentrale Hinrichtungsstätte für den Vollstreckungsbezirk IV
+  hinrichtungen: 1772 Menschen 1940-1945; insgesamt 2743 Männer unter den Nazis hingerichtet (davon 1789 "Politische")
+  bedeutung_fuer_ort: Am Nordhang des Marienbergs erinnert ein Ehrenmal an die hingerichteten Widerstandskämpfer
+GUELTIG_BIS: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 548-brandenburg/102
+ENTITÄT: gedenkstaette
+BEZEICHNUNG: Gedenkstätte Zuchthaus Brandenburg-Görden
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Görden
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  traeger: Stiftung Brandenburgische Gedenkstätten
+  nutzung: beherbergt eine Dokumentationsstelle für die Opfer der NS-Justiz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/103
+ENTITÄT: juedische_gemeinde
+BEZEICHNUNG: Jüdische Gemeinde Brandenburg an der Havel
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  verfolgungen_mittelalter: um 1350, 1446 und 1510 auf das Schwerste verfolgt
+  boykott: 1. April 1933 Boykott jüdischer Geschäfte
+  gotteshaus_zerstoert: Reichspogromnacht 9./10. November 1938, Gotteshaus geplündert und niedergebrannt
+  organisator: Oberbürgermeister Wilhelm Sievers
+  deportation: letzte Gemeindemitglieder am 13. April 1942 deportiert
+  ueberlebende: von etwa 200 Juden, die 1933 in der Stadt lebten, überlebten etwa zehn
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/104
+ENTITÄT: luftangriffe
+BEZEICHNUNG: Luftangriffe 1944/1945 (8. US-Luftflotte)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  anzahl: 7 (April 1944 bis 20. April 1945)
+  bombenlast: über 2000 [t]
+  tote: über 1650 nach den Angriffen vom 31. März und 20. April 1945
+  wohnungen: von 23.800 Wohnungen vor dem Krieg 10.000 zerstört oder beschädigt
+  industrie: 70 [%] der Industriebetriebe zerstört oder beschädigt
+  bodenkaempfe: zusammen mit Bodenkämpfen der Roten Armee Ende April 1945
+GUELTIG_AB: 1944
+GUELTIG_BIS: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/105
+ENTITÄT: ereignis
+BEZEICHNUNG: Französische Besetzung der Stadt
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  anlass: Niederlage der preußischen Armee bei Jena und Auerstedt
+  folge: Napoleon zwang die besetzten Städte zu hoher Verschuldung
+  tilgung: Schulden erst mit der Industrialisierung in der zweiten Hälfte des 19. Jahrhunderts getilgt
+GUELTIG_AB: 1806
+GUELTIG_BIS: 1808
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/106
+ENTITÄT: ereignis
+BEZEICHNUNG: Erstürmung der Stadt im Niedersächsisch-Dänischen Krieg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  anlass: Verheerung des Kurfürstentums durch kaiserliche und dänische Truppen
+  verhalten_altstadt: Altstadt öffnete den Kaiserlichen die Tore
+  verhalten_neustadt: Neustadt zerstörte die Brücken zwischen den Stadtteilen und verbarrikadierte die Tore
+  folge: Brandenburg wurde gestürmt und in allen Stadtteilen schwer geplündert
+  einwohner_folge: von 10.000 Einwohnern vor dem Krieg lebten 1648 noch 3.000
+GUELTIG_AB: 1627
+GUELTIG_BIS: 1648
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/107
+ENTITÄT: ereignis
+BEZEICHNUNG: Ansiedlung der Hugenotten
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  folge: wirtschaftliche Belebung durch Gerberei und Lederverarbeitung
+  bedeutung_fuer_ort: eine reformierte Gemeinde entstand
+GUELTIG_AB: 1685
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/108
+ENTITÄT: institution
+BEZEICHNUNG: Schöppenstuhl Brandenburg
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: von weither angerufenes Rechtsgremium
+  erstbezeugung: seit 1326
+  einordnung: Teil des Spätmittelalterlichen Zentrums zwischen Elbe und Oder
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 548-brandenburg/109
+ENTITÄT: schule
+BEZEICHNUNG: Altstädtische Lateinschule Saldria
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  zeitraum: von der frühen Neuzeit bis zum Ende des Zweiten Weltkriegs
+  nachfolge: Das von-Saldern-Gymnasium sieht sich in ihrer Tradition
+  bauliches_zeugnis: Renaissanceportal des Carpzowschen Hauses wurde Anfang des 20. Jahrhunderts in das alte Schulgebäude eingefügt
+GUELTIG_AB: 1500
+GUELTIG_BIS: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 548-brandenburg/110
+ENTITÄT: hochschule
+BEZEICHNUNG: Technische Hochschule Brandenburg
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  art: Fachhochschule
+  gruendung: 1992 als erste Hochschule der Stadt
+  lage: Westen der Altstadt, auf einem über 100 Jahre alten ehemaligen Kasernengebiet
+  studienangebot: vorrangig Betriebswirtschaftslehre, Ingenieur- und Informatikstudiengänge
+GUELTIG_AB: 1992
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/111
+ENTITÄT: hochschule
+BEZEICHNUNG: Medizinische Hochschule Brandenburg
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  art: private Hochschule
+  gruendung: 28. Oktober 2014 mit den Standorten Neuruppin und Brandenburg
+  studienbeginn: Sommersemester 2015 (Psychologie und Humanmedizin)
+  studierende: 2024 fast 1000
+  bedeutung_fuer_ort: Universitätsstadt seit 2014
+GUELTIG_AB: 2014
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/112
+ENTITÄT: theater
+BEZEICHNUNG: Brandenburger Theater
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  traeger: städtisch
+  besonderheit: seit Mitte der 1990er Jahre kein eigenes Ensemble mehr
+  heimstaette: Brandenburger Symphoniker; das CulturCongressCentrum ist die Heimstätte des Theaters
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/113
+ENTITÄT: orchester
+BEZEICHNUNG: Brandenburger Symphoniker
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  art: Symphonieorchester, auch Opernaufführungen und Kammeroper Schloss Rheinsberg
+  gastspiele: USA, Japan, Südafrika, Spanien, China
+  bedeutung_fuer_ort: ein Bestandteil des Brandenburger Kulturlebens
+  festival: regelmäßiger Gast beim Festival MúsicaMallorca
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/114
+ENTITÄT: halle
+BEZEICHNUNG: Stahlpalast
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: Brandenburgs größte Mehrzweckveranstaltungshalle
+  geschichte: früher Spielstätte der Handballmannschaft Stahl Brandenburg, u. a. drei Spiele der Handball-WM der Männer 1974
+  nutzung: Konzerte, Billard-Europameisterschaften
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/115
+ENTITÄT: fest
+BEZEICHNUNG: Havelfest
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: Neustadt
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  art: großes Volksfest mit Bühnen an beiden Seiten der Havel
+  brauch: Wahl der Havelkönigin
+  besucherrekord: 2005 etwa 200.000 Besucher in drei Tagen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/116
+ENTITÄT: fest
+BEZEICHNUNG: Rolandfest
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  art: mittelalterliches Spektakel
+  ort: im Slawendorf
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/117
+ENTITÄT: verein
+BEZEICHNUNG: SG Stahl Brandenburg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: größter Verein der Stadt
+  abteilungen: Behindertensport, Bowling, Billard, Tischtennis, Kraftsport, Flossenschwimmen, Boxen, Gymnastik und Rugby
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/118
+ENTITÄT: stadion
+BEZEICHNUNG: Stadion am Quenz
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  art: Leichtathletik- und Fußballstadion
+  geschichte: Austragungsort von Fußball- und Rugby-Länderspielen, einem nationalen Pokalendspiel und UEFA-Pokalspielen
+  heimstaette: FC Stahl
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/119
+ENTITÄT: verein
+BEZEICHNUNG: BSG Stahl Brandenburg (zuvor FC Stahl Brandenburg)
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: nach der Insolvenz des BSV Stahl Brandenburg gegründet
+  umbenennung: 2022 in BSG Stahl Brandenburg
+  geschichte: Die frühere Fußballabteilung spielte lange in der DDR-Oberliga und nahm 1986 am UEFA-Pokal teil
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/120
+ENTITÄT: verband
+BEZEICHNUNG: Deutscher Sumo-Bund
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  sitz: offizieller Sitz in Brandenburg an der Havel
+  veranstaltung: Roland-Cup, ein regelmäßiges internationales Punkte-Turnier
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/121
+ENTITÄT: wettkampfstaette
+BEZEICHNUNG: Regattastrecke Beetzsee
+FACETTE: FREIZEIT
+QUELLE: https://www.stadt-brandenburg.de/stadt/tourismus | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  art: internationale, beliebte Wassersport-Wettkampfstätte
+  bekanntheit: weltweite Bekanntheit
+  bedeutung_fuer_ort: sportliche Höhepunkte machen die Stadt zu einem attraktiven Ziel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 548-brandenburg/122
+ENTITÄT: wettkampfstaette
+BEZEICHNUNG: Regattastrecke Beetzsee (Veranstaltungen)
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  austragungen: Junioren-Weltmeisterschaften im Rudern 1985 und 2005; U23-Weltmeisterschaften im Rudern 2008; Europameisterschaften im Kanurennsport 2009
+  bedeutung_fuer_ort: international bedeutende Wettkampfstätte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/123
+ENTITÄT: bad
+BEZEICHNUNG: Marienbad
+FACETTE: FREIZEIT
+QUELLE: https://www.stadt-brandenburg.de/stadt/tourismus | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  art: Badelandschaft
+  ausstattung: Erlebnissauna, Funbad und verschiebbares Dach für das Freibecken
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 548-brandenburg/124
+ENTITÄT: bad
+BEZEICHNUNG: Marienbad (ehemaliges Volksbad am Marienberg)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  vorgaenger: ehemaliges Volksbad am Marienberg
+  veranstaltung: 1979 DDR-Meisterschaften im Schwimmen
+  sport: Spielstätte des ASC Brandenburg (Wasserball)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/125
+ENTITÄT: hochhaus
+BEZEICHNUNG: Buchhochhaus
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: größtes der Brandenburger Hochhäuser
+  bauform: elfgeschossig, Plattenbauweise, 108 Wohneinheiten
+GUELTIG_AB: 1977
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/126
+ENTITÄT: quartier
+BEZEICHNUNG: Temnitzquartier
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  lage: zwischen Sankt-Annen-Straße und Paulikloster
+  bauzeit: 1952-1958 als kompaktes, stileinheitliches Ensemble neugebaut (Wiederaufbau nach dem Zweiten Weltkrieg)
+  stil: Ausrichtung an der Berliner Stalinallee; lokale Traditionen berücksichtigt
+  bildhauer: Hans Klakow
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/127
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Plaue
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Plaue
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  stil: Barock, Anfang des 18. Jahrhunderts
+  ursprung: mittelalterliche Burg, deren Ursprünge in einem slawischen Burgwall liegen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/128
+ENTITÄT: gutshaus
+BEZEICHNUNG: Gutshaus Gollwitz
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Gollwitz
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  stil: Barock
+  alter: zweite Hälfte des 18. Jahrhunderts
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/129
+ENTITÄT: gutshaus
+BEZEICHNUNG: Gutshaus Mahlenzien
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Mahlenzien
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  stil: Klassizismus, frühes 19. Jahrhundert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/130
+ENTITÄT: bundesgartenschau
+BEZEICHNUNG: Bundesgartenschau 2015
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  rolle: Brandenburg an der Havel war eine der Ausrichterstädte
+  gestaltung: temporär angelegter Park zwischen dem ehemaligen Packhof und der Havel; Parkflächen auf dem Marienberg; Johanniskirche als Blumenhalle
+GUELTIG_AB: 2015
+GUELTIG_BIS: 2015
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/131
+ENTITÄT: auszeichnung
+BEZEICHNUNG: Ort der Vielfalt
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  verleihung: am 25. Mai 2009 durch die Bundesregierung
+GUELTIG_AB: 2009
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/132
+ENTITÄT: wirtschaftsstandort
+BEZEICHNUNG: Wirtschaftsstandort Brandenburg an der Havel
+FACETTE: ALLTAG
+QUELLE: https://www.stadt-brandenburg.de/wirtschaft | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  selbstverstaendnis: Wirtschaftsstandort mit Tradition und Zukunft
+  zusatz: Wirtschaftsförderung und Gründerangebote über das TGZ
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/133
+ENTITÄT: wirtschaftsstandort
+BEZEICHNUNG: Wirtschaftsstandort Brandenburg an der Havel (Kennzahlen)
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  wachstumskern: einer von 15 Regionalen Wachstumskernen im Land Brandenburg
+  bip_2016: 2,16 [Mrd. €] (Bruttoinlandsprodukt innerhalb der Stadtgrenzen)
+  bip_je_einwohner_2016: 30164 [€]
+  erwerbstaetige_2016: etwa 38400
+  arbeitslosenquote: 8,1 [%] (Dezember 2018)
+GUELTIG_AB: 2016
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/134
+ENTITÄT: wohnungsbaugesellschaft
+BEZEICHNUNG: wobra Wohnungsbaugesellschaft der Stadt Brandenburg an der Havel mbH
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Hauptträger des kommunalen Wohnungsbaus
+  geschichte: Rechtsnachfolger des ehemaligen VEB Gebäudewirtschaft; sanierte ab den 1990er Jahren Hochhäuser
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/135
+ENTITÄT: betrieb
+BEZEICHNUNG: Tesla Manufacturing Brandenburg SE
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  sitz: Brandenburg an der Havel
+  grund_gruendung: im Zuge der Errichtung der Tesla-Automobilfabrik in Grünheide
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/136
+ENTITÄT: einrichtung
+BEZEICHNUNG: Technologie- und Gründerzentrum (TGZ) Brandenburg an der Havel
+FACETTE: ALLTAG
+QUELLE: https://www.stadt-brandenburg.de/behoerden | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  art: Technologie- und Gründerzentrum
+  lage: Friedrich-Franz-Straße 19
+  leistung: Unterstützung für Gründer und Netzwerke, mit Lotsendienst
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/137
+ENTITÄT: behoerde
+BEZEICHNUNG: Brandenburgisches Oberlandesgericht
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  sitz: Dienstsitz in Brandenburg an der Havel
+  zusatz: Arbeitsgericht Brandenburg an der Havel und Generalstaatsanwaltschaft des Landes Brandenburg ebenfalls ansässig
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/138
+ENTITÄT: behoerde
+BEZEICHNUNG: Bundesamt für Auswärtige Angelegenheiten (Standort)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  einrichtung: eingerichtet am 1. Januar 2021 in Brandenburg an der Havel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/139
+ENTITÄT: bevoelkerungsentwicklung
+BEZEICHNUNG: Bevölkerungsrückgang nach 1989
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  ursachen: Abwanderung und Geburtenrückgang, nach der Deindustrialisierung der Treuhand-Zeit
+  verlust: bis Ende 2013 etwa 24 [%] (über 22.000 Personen)
+  trendwende: ab 2014 stabilisiert, danach wieder Zunahme
+GUELTIG_AB: 1989
+GUELTIG_BIS: 2013
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/140
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Ivry-sur-Seine (Frankreich)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  partnerschaft_seit: 1963
+GUELTIG_AB: 1963
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/141
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Kaiserslautern (Deutschland)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  partnerschaft_seit: 1988
+GUELTIG_AB: 1988
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/142
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Magnitogorsk (Russland)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  partnerschaft_seit: 1989
+GUELTIG_AB: 1989
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/143
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Ballerup Kommune (Dänemark)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  partnerschaft_seit: 2017
+GUELTIG_AB: 2017
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/144
+ENTITÄT: wappen
+BEZEICHNUNG: Doppelwappen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  aufbau: aus den historischen Wappen der Altstadt (rote Burg mit vier Türmen, Adler) und der Neustadt (rote Burg, bewaffneter Silberner im Torbogen, roter Adler im Schild)
+  gewaehlt: 1990
+  genehmigt: 1995 (13. März)
+  bedeutung: Allianzwappen, das die Vereinigung von Alt- und Neustadt im Jahr 1715 verdeutlichen soll (genauigkeit: vermutlich)
+  vorgaenger: 1950 bis 1990 Wappen mit Stadtsilhouette und Schornsteinen
+GUELTIG_AB: 1995
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/145
+ENTITÄT: wahlspruch
+BEZEICHNUNG: Inoffizielle Devise "Hie guet Brandenburg allewege"
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  offizieller_wahlspruch: keiner vorhanden
+  inoffizielle_devise: "Hie guet Brandenburg allewege" (auch Titel eines gleichnamigen Marsches)
+  herkunft: entstammt wohl einer Landsknechtsparole aus der Zeit der Konsolidierung der Hohenzollern-Herrschaft (genauigkeit: vermutlich)
+  inschrift: wird unter den Inschriften der Bismarckwarte genannt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 548-brandenburg/146
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Birgit Fischer
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  beruf: Kanutin
+  ehrung: Ehrenbürgerin der Stadt
+  olympia: achtmal Gold und viermal Silber bei Olympischen Spielen
+  superlativ: erfolgreichste deutsche Olympionikin der Geschichte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 548-brandenburg/147
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Loriot (Vicco von Bülow)
+FACETTE: KULTUR
+QUELLE: https://www.stadt-brandenburg.de/stadt/tourismus | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beruf: Humorist
+  bezug_zur_stadt: Brandenburger Humorist; die Musikschule Brandenburg trägt den Namen "Vicco von Bülow"
+  bedeutung_fuer_ort: Figur des Waldmops in den Waldmops-Plastiken der Stadt geht auf ihn zurück
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/148
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Albrecht der Bär
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  geschlecht: Askanier
+  erbe: 1150 erhielt er das Land durch Erbvertrag von Pribislaw-Heinrich
+  grundung: begründete 1157 die Mark Brandenburg
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 548-brandenburg/149
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Pribislaw-Heinrich
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  rang: letzter Hevellerfürst
+  bedeutung_fuer_ort: rief die Prämonstratenser nach Brandenburg
+  herrschaftssitz: Burg mit Petrikirche auf der Dominsel
+GUELTIG_BIS: 1150
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/150
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Friedrich I., Burggraf von Nürnberg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  rolle: Statthalter des Kurfürsten Sigismund; 1415 erster brandenburgischer Markgraf und Kurfürst aus dem Haus Hohenzollern
+  bezug_zur_stadt: zog am 21. und 22. Juni 1412 in die Stadt ein (Hohenzollernstein)
+  tod: 1440 in Cadolzburg
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/151
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Ernst Paul Lehmann
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  beruf: Fabrikant (Industrieller)
+  bedeutung_fuer_ort: sein Wohnhaus an der Plauer Straße ist ein herausragendes Beispiel für Jugendstil-Architektur (Umbau durch Bruno Möhring)
+  zeugnis: stellte 1922 das Frey-Haus dem Stadtmuseum zur Verfügung
+  spielzeug: Spielzeugfabrik Lehmanns
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 548-brandenburg/152
+ENTITÄT: einheit
+BEZEICHNUNG: Lehrregiment Brandenburg z. b. V. 800
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Brandenburg_an_der_Havel | Wikipedia
+EIGENSCHAFTEN:
+  stationierung: seit 25. Oktober 1939 in Brandenburg a. d. Havel (zunächst Baulehrkompanie)
+  umbenennung: 1. Juni 1940 zum Lehrregiment
+  bedeutung: Die Bezeichnung "Brandenburger" wurde zum Synonym für deutsche Kommandoeinheiten
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8

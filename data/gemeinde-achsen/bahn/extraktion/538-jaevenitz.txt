@@ -1,0 +1,551 @@
+```
+ENTITÄT: ort
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  typ: Ortsteil
+  ist_ortsteil_von: Hansestadt Gardelegen
+  landkreis: Altmarkkreis Salzwedel
+  bundesland: Sachsen-Anhalt
+GUELTIG_AB: 2011
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ENTITÄT: ort
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  lage: am nördlichen Rand der Colbitz-Letzlinger Heide, etwa in der Mitte der Altmark
+  naturraum: Talsandinsel in der Niederung des Laugebachs
+  gewaesser: Laugebach, fließt in die Milde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ort
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  nachbarorte: Kloster Neuendorf (Westen), Trüstedt (Norden), Hottendorf (Osten)
+  hinweis: Trüstedt ist seit 1973 nach Jävenitz eingemeindet; die Angabe stammt wohl aus einer älteren Fassung
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ENTITÄT: siedlungsform
+BEZEICHNUNG: Rundplatzdorf
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  typ: Rundplatzdorf
+  besonderheit: Kirche auf dem Platz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: siedlungsform
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  haeuseranordnung: früher fächerförmige Anlage
+  hofform: früher Trapezform
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: moor
+BEZEICHNUNG: Jävenitzer Hochmoor
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  typ: Hochmoor
+  entstehung: Eiszeit
+  bedeutung_fuer_ort: prägt zusammen mit den Moordämmen das heutige, durch die Eiszeit entstandene charakteristische Landschaftsbild
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: moordamm
+BEZEICHNUNG: Moordämme
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: prägt zusammen mit dem Jävenitzer Hochmoor das charakteristische Landschaftsbild
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: wohnplatz
+BEZEICHNUNG: Jäskau
+ORTSTEIL_BEZUG: Jäskau
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: zugehöriger Wohnplatz von Jävenitz
+  lage: nordöstlich des Dorfes
+  entfernung_zum_dorf: 3,5 [km]
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: wohnplatz
+BEZEICHNUNG: Jäskau
+ORTSTEIL_BEZUG: Jäskau
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung: 2011 mit der Gemeinde Jävenitz in die Hansestadt Gardelegen eingemeindet
+GUELTIG_AB: 2011
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  ersterwaehnung: 1291 als "Slavicalem Jevenitze" in einer Schenkungsurkunde der Markgrafen Otto und Konrad von Brandenburg an das Kloster Neuendorf
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  namensschreibweisen: 1316 "in uilla Gheveniz", um 1420 "jebenicze", 1499 "Geuenitze", 1541 "Gebenitz", 1687 "Gevenitz", 1804 "Jevenitz" und "Jävenitz"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  namensherkunft: Weidental
+  herleitung: aus slawisch "jeve, jiva" (Weidenbaum) und "neiz, nize" (Niederung)
+  deutung_durch: Franz Mertens, der 1331 "jevenitze" übersetzt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  namensherkunft: altslawisch "jama" für "Grube"
+  deutung_durch: Aleksander Brückner, der 1291 "Slavicalem Jevenitze" und 1506 "jeuenize" erkennt
+  hinweis: abweichend von der Deutung Franz Mertens' (Weidental)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: grundherrschaft
+BEZEICHNUNG: Zisterzienserinnenkloster Neuendorf
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  grundherr: Zisterzienserinnenkloster Neuendorf
+  bestaetigung: 1457 durch Markgraf Friedrich den Jüngeren als Klostereigentum
+  belastungen: Abgaben, Hand- und Spanndienste an das Kloster und an den Vogt der Hansestadt Gardelegen
+  ablösung: nach der Reformation im 16. Jahrhundert auf Bemühung des damaligen Landvogts in Gardelegen
+GUELTIG_AB: 1457
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: epidemie
+BEZEICHNUNG: Pest
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  zeitraum: 16. und 17. Jahrhundert
+  folge: so viele Einwohner gestorben, dass nur noch vier Haushalte übrig blieben
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kriegsereignis
+BEZEICHNUNG: Dreißigjähriger Krieg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  folge: Jävenitz von lüneburgischen, brandenburgischen, französischen und schwedischen Truppen ausgeplündert
+GUELTIG_AB: 1618
+GUELTIG_BIS: 1648
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kriegsereignis
+BEZEICHNUNG: Siebenjähriger Krieg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  folge: Jävenitz von lüneburgischen, brandenburgischen, französischen und schwedischen Truppen ausgeplündert
+GUELTIG_AB: 1756
+GUELTIG_BIS: 1763
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kriegsereignis
+BEZEICHNUNG: Zeit der Franzosen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  zeitraum: Beginn des 19. Jahrhunderts
+  folge: Truppendurchmärsche, Rekrutierungen und Plünderungen ließen die Einwohnerzahl merklich schrumpfen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 308 [Einwohner]
+  haushaltungen: 59
+  krüge: 2
+  schmiede: 1
+  stellmacher: 1
+  erster_briefkasten: 1853
+GUELTIG_AB: 1840
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: hofjagd
+BEZEICHNUNG: Hofjagden der Hohenzollern
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  ort: Letzlinger Heide
+  bedeutung_fuer_ort: sorgten für Verdienstmöglichkeiten der Einwohner
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: bahnstrecke
+BEZEICHNUNG: Berlin-Lehrter Eisenbahn (Bahnstrecke Berlin–Lehrte)
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  bau: 1870
+  bedeutung_fuer_ort: Einwohnerzahl wuchs bis 1885 auf 585; die meisten Einwohner arbeiteten bei der Eisenbahn
+GUELTIG_AB: 1870
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: saegewerk
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  anzahl: 2
+  entstehung: zu Beginn des 20. Jahrhunderts, nach der Abholzung Tausender Morgen Wald der Heide
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: oberfoersterei
+BEZEICHNUNG: Königliche Oberförsterei Jävenitz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  aufloesung: 1932
+  aufteilung: große Teile an die Oberförsterei Letzlingen; Förstereien Vogelsang und Salchau an Colbitz, Papenberg an Planken, Hirschberge an Burgstall
+GUELTIG_BIS: 1932
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: gutsbezirk
+BEZEICHNUNG: Gutsbezirk Forst Jävenitz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  entstehung: gegen Ende des 19. Jahrhunderts aus der Oberförsterei Jävenitz, der königlichen Försterei, dem Gasthaus Schnöggersburg sowie der Försterei und dem Chausseehaus Zienau
+  aufteilung: 30. September 1929
+  an_landgemeinde_jaevenitz: Förstereigehöft Barriere-Zienau und Chausseewärterstellen
+GUELTIG_BIS: 1929
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: jagdhaus
+BEZEICHNUNG: Schnöggersburg (auch Schnöchertsburg)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  erbaut: 1694
+  bauherr: Oberforstmeister von Borstell
+  namensherkunft: benannt nach dem ersten Bewohner, dem Förster Schnöchert
+  berichtet_laut: Wilhelm Zahn
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  farben: Grün und Gelb
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: wappen
+BEZEICHNUNG: ehemaliges Gemeindewappen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  genehmigt: 8. Dezember 1998 durch das Regierungspräsidium Magdeburg
+  blasonierung: In Grün ein aus dem unteren Schildrand wachsender goldener Hirschrumpf mit zwölfendigem Geweih
+  gestaltet_von: Heraldiker Lutz Döring aus Erdeborn
+  status: ehemalig
+GUELTIG_AB: 1998
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: flagge
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  streifung: Grün-Gelb-Grün (1:4:1), Streifen von oben nach unten
+  wappen: aufgelegtes Gemeindewappen auf dem breiteren gelben Mittelstreifen
+  status: ehemals
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: verwaltungszugehoerigkeit
+BEZEICHNUNG: Tangermündescher Kreis
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  gebiet: Mark Brandenburg in der Altmark
+  zeitraum: ursprünglich
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: verwaltungszugehoerigkeit
+BEZEICHNUNG: Landkanton Gardelegen (Königreich Westphalen)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+GUELTIG_AB: 1807
+GUELTIG_BIS: 1810
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: verwaltungszugehoerigkeit
+BEZEICHNUNG: Kreis Gardelegen (später Landkreis Gardelegen)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  umgliederung: 25. Juli 1952 in den kleineren Kreis Gardelegen
+  ende: 1. Juli 1994, Wechsel zum neuen Altmarkkreis Salzwedel
+GUELTIG_AB: 1816
+GUELTIG_BIS: 1994
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: eingemeindung
+BEZEICHNUNG: Trüstedt (nach Jävenitz)
+ORTSTEIL_BEZUG: Trüstedt
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  datum: 15. April 1973
+  eingemeindet_in: Jävenitz
+GUELTIG_AB: 1973
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: eingemeindung
+BEZEICHNUNG: Eingemeindung in die Hansestadt Gardelegen
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  datum: 1. Januar 2011
+  rechtsgrundlage: Landesgesetz, zusammen mit 17 weiteren Gemeinden
+  eingebracht: Wohnplatz Jäskau und Ortsteil Trüstedt
+  vorher: selbstständige Gemeinde Jävenitz
+GUELTIG_AB: 2011
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: buergermeister
+BEZEICHNUNG: Christian Matthies
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  amt: Ortsbürgermeister
+  amtsbeginn: 2024
+GUELTIG_AB: 2024
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kirchengemeinde
+BEZEICHNUNG: Evangelische Kirchengemeinde Jävenitz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  errichtet: 1. April 1929
+  vorher: Evangelische waren nach Kloster Neuendorf eingekircht
+GUELTIG_AB: 1929
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: kirchspiel
+BEZEICHNUNG: Kirchspiel Kloster Neuendorf
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  mitglieder: Kirchengemeinden Jävenitz, Kloster Neuendorf, Hottendorf und Trüstedt
+  betreut_durch: Pfarrbereich Neuendorf im Kirchenkreis Salzwedel, Propstsprengel Stendal-Magdeburg der Evangelischen Kirche in Mitteldeutschland
+GUELTIG_AB: 2000
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: kirche
+BEZEICHNUNG: Evangelische Dorfkirche Jävenitz
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  bauform: gotisierender Backsteinsaal mit eingezogenem Rechteckchor und quadratischem Turm über dem Westteil
+  bauzeit: 1914-1918
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: gedenkstaette
+BEZEICHNUNG: KZ-Reihengrabanlage auf dem Ortsfriedhof
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  anzahl_begrabene: 28 [Personen]
+  herkunft: unbekannte KZ-Häftlinge aus einem Räumungstransport des KZ Mittelbau-Dora
+  zusammenhang: Massaker von Gardelegen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ereignis
+BEZEICHNUNG: Todesmarsch und Ermordung von KZ-Häftlingen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  zeit: April 1945, gegen Ende des Zweiten Weltkrieges
+  verlauf: Transport bis nach Letzlingen, danach Todesmarsch zu Fuß in Richtung Jävenitz
+  ort: in der Umgebung von Jävenitz ermordet
+  taeter: Wachleute von SS und Wehrmacht, mit lokalen Wehrmachts- und Volkssturmeinheiten
+  zusammenhang: nationalsozialistisches Endphaseverbrechen im Zusammenhang mit dem Massaker von Gardelegen
+GUELTIG_AB: 1945
+GUELTIG_BIS: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: schule
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  neubau: 1971 eingeweiht
+GUELTIG_AB: 1971
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: medizinisches_betreuungszentrum
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  funktion: medizinisches Betreuungszentrum für die umliegenden Dörfer
+  ausstattung: Arzt- und Zahnarztpraxis, Gemeindeschwesternstation
+GUELTIG_AB: 1981
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: lpg
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1953 (die erste)
+  weitere_zusammenschluesse: 1958 und 1964
+  folge: Viehbestände erhöht, Erträge der Pflanzenproduktion gesteigert
+GUELTIG_AB: 1953
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kulturleben
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  angebote: Laienspielgruppe, Schalmeienkapelle, Dorfclub, Sportlerheim
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: verein
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  art: Sportverein
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: verein
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  art: Schützenverein
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: feuerwehr
+BEZEICHNUNG: Freiwillige Feuerwehr
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  art: freiwillig
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: wende
+BEZEICHNUNG: Wende und Wiedervereinigung
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 1989 (Wende), 3. Oktober 1990 (Wiedervereinigung)
+  bedeutung_fuer_ort: brachte einen neuen Umbruch
+GUELTIG_AB: 1989
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: wohngebiet
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  entwicklung: neue Wohngebiete im Ort, nach Wende und Wiedervereinigung, nicht näher datiert
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ENTITÄT: strasse
+BEZEICHNUNG: Bundesstraße 188
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  lage: verläuft durch den Ort
+  verlauf: Burgdorf – Wolfsburg – Stendal – Rathenow
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Jävenitz
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  halte: Regionalbahnen meist im Stundentakt Richtung Stendal und Wolfsburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: versorgung
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  elektrisches_licht: 1910
+  wasserleitung: 1922-1924
+  strassenbeleuchtung: 1927
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ort
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 906 [Einwohner]
+  stichjahr: 2022
+GUELTIG_AB: 2022
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ENTITÄT: ort
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 1327 [Einwohner]
+  zeitpunkt: nach 1945, durch Umsiedler
+  hinweis: Die Tabelle des Artikels nennt für 1946 den Wert 1308
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.6
+```

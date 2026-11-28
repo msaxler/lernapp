@@ -1,0 +1,786 @@
+```text
+ENTITÄT: ort
+BEZEICHNUNG: Kirchmöser
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  typ: Stadt- und Ortsteil
+  lage: im Westen der Stadt Brandenburg an der Havel, am Havelknick
+  kern_lage: Halbinsel in den Havelseen
+  gliederung: Bereiche Kirchmöser West, Kirchmöser Ost und historischer Ortskern Kirchmöser Dorf
+  ist_ortsteil_von: Stadt Brandenburg an der Havel
+  eingemeindet_am: 25. Juli 1952
+  charakter: Die räumliche Abgeschiedenheit der Halbinsellage verleiht Kirchmöser einen besonderen Charakter
+GUELTIG_AB: 1952
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ort
+BEZEICHNUNG: Kirchmöser
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  entwicklung: vom kleinen Bauerndorf zum Industrierevier
+  entwicklungsgrund: Krieg (laut Text "Motor der Entwicklung")
+GUELTIG_AB: 1916
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: ortsname
+BEZEICHNUNG: Kirchmöser
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  umbenennung: am 11. April 1916 nach Genehmigung im königlichen Erlass vom 22. März
+  amtlich_seit: Fertigstellung des Bahnhofs im März 1916
+  vorheriger_name: Möser
+  grund_des_namens: Verwechslungen mit dem Ort Möser in Sachsen-Anhalt vermeiden (ebenfalls an der Bahnstrecke Berlin–Magdeburg)
+GUELTIG_AB: 1916
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsname
+BEZEICHNUNG: Möser
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  namensherkunft: slawisch, bedeutet Moor
+  verwandt_mit: Masuren [genauigkeit: möglicherweise]
+GUELTIG_BIS: 1916
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: dorf
+BEZEICHNUNG: Möser
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  typ: kleines und abgelegenes Bauerndorf im Jerichower Land
+  erste_erwaehnung: 1358 (als "Moser"); der Text nennt daneben eine Urkunde von 1387 als "erste bekannte Erwähnung" (Widerspruch im Text)
+  zerstoerung: im Dreißigjährigen Krieg schwer zerstört
+  besitz: 1446 Kloster Lehnin (Verkauf durch einen Herrn von Werder); 1542 Kurfürst; 1560 Matthias von Saldern; 1577 Herren auf Schloss Plaue (Familie von Arnim); 1620 Familie von Görne (über das Städtchen Plaue)
+  herrensitz: Adam von Görne (ab 1680) errichtete einen Herrensitz östlich der Kirche von Möser
+  verkauf_1819: Die Familie von Görne verkaufte das Dorf für 42.000 Reichstaler an 18 ansässige Bauern, die eine Gemeinde bildeten und einen Gemeindevorsteher bestellten
+GUELTIG_BIS: 1916
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ENTITÄT: brand
+BEZEICHNUNG: Großfeuer in Möser
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  datum: 15. September 1832
+  folge: vernichtete einen erheblichen Teil des Dorfes
+GUELTIG_AB: 1832
+GUELTIG_BIS: 1832
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: pulverfabrik
+BEZEICHNUNG: Königlich-Preußische Pulverfabrik bei Plaue Havel
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  beschluss: 2. November 1914, auf abgelegener Halbinsel zwischen dem Dorf Möser und der Stadt Plaue
+  flaeche: 550 [Hektar]
+  bauzeit: 1914-1915 [genauigkeit: ca.]
+  fabrikbauten: 400
+  wohnungen: 172
+  bauleiter: Bruno Taut
+  beschaeftigte: 4000 Arbeiter und Beamte, zusätzlich 2000 Kriegsgefangene
+  produktion_eingestellt: 1918
+  ueberbleibsel: Wasserturm (1916), Bahnhof und Wohnungen (siehe jeweilige Einträge)
+GUELTIG_AB: 1914
+GUELTIG_BIS: 1918
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Bruno Taut
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  rolle: Bauleiter der Pulverfabrik
+  grund: fungierte als Bauleiter, um dem Kriegsdienst zu entgehen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: wasserturm
+BEZEICHNUNG: Wasserturm
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  hoehe: 65 [m]
+  fertigstellung: 1916
+  bedeutung_fuer_ort: Wahrzeichen Kirchmösers
+  aussicht: weiter Blick über die Landschaft im Westen Brandenburgs
+GUELTIG_AB: 1916
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: reichsbahnwerk
+BEZEICHNUNG: Reichsbahnausbesserungswerk Brandenburg-West
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  vorgaenger: ehemalige Pulverfabrik; ab Oktober 1919 durch die Deutschen Werke genutzt (Güterwagen, Lokomotiven)
+  uebernahme: 23. Februar 1920 durch die Reichseisenbahnverwaltung, zunächst als Reichsbahnwerk Plaue
+  name_ab_1921: Eisenbahnwerk Brandenburg-West
+  name_ab_1926: Reichsbahnausbesserungswerk Brandenburg-West
+  lokwerk: 1924 eröffnetes Werk für die Instandhaltung von Lokomotiven
+  superlativ: "europaweit modernstes seiner Art" (Lokinstandhaltung, 1924)
+  beschaeftigte: 2500
+  technik: Instandsetzung nach modernsten Methoden, teilweise am Fließband
+  weitere_einrichtungen: Instandhaltungswerk, Weichenwerkstatt, Chemische Versuchsanstalt, zentrale Schulungseinrichtung der Reichsbahn im ehemaligen Feuerwerkslaboratorium
+GUELTIG_AB: 1920
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: panzerwerk
+BEZEICHNUNG: Panzerwerk (Brandenburger Eisenwerke GmbH)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  1942_demontage: Lokwerk komplett demontiert und auf 276 Waggons Richtung Ukraine abtransportiert; dort nie wieder aufgebaut
+  produktion: Panzerteile und Panzer, mit Kriegsgefangenen und Fremdarbeitern
+  nach_kriegsende: Fertigungsanlagen sofort demontiert und in die UdSSR verbracht
+  nachfolge: sowjetisches Panzerreparaturwerk, von der Roten Armee kurz nach der Wende aufgelöst
+GUELTIG_AB: 1942
+GUELTIG_BIS: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: walzwerk
+BEZEICHNUNG: Walzwerk Willy Becker
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  standort: in der Halle des Panzerwerks der Sowjetarmee eingerichtet
+  zugehoerigkeit: ab 1954 Teil des Stahl- und Walzwerks Brandenburg
+  ende: 1992 abgewickelt
+GUELTIG_BIS: 1992
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: betrieb
+BEZEICHNUNG: Werk für Gleisbaumechanik
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  name_1965_1990: RAW Werk für Gleisbaumechanik Brandenburg-Kirchmöser
+  aufgabe: Wartung sämtlicher Gleisbaumaschinen und Krane der Reichsbahn
+  privatisierung: von Spezialtechnik Dresden übernommen
+  bedeutung_fuer_ort: einer der Kristallisationskerne des Eisenbahnmaterial-Wirtschaftszweigs
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: betrieb
+BEZEICHNUNG: Weichenwerk Brandenburg
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  im_text_genannt: Weichenwerk Kirchmöser
+  produkt: Weichen für Bahnen in aller Welt
+  privatisierung: von der Butzbacher Weichenbau Gesellschaft übernommen, die 1998 in die VOEST-Alpine Eisenbahntechnik überging
+  bedeutung_fuer_ort: einer der Kristallisationskerne des Eisenbahnmaterial-Wirtschaftszweigs
+GUELTIG_AB: 1952
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: betrieb
+BEZEICHNUNG: Betonschwellenwerk
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  status: Traditionsbetrieb, nach 1990 in der Marktwirtschaft behauptet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ENTITÄT: betrieb
+BEZEICHNUNG: Feuerverzinkerei
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  standort: in der Halle des Lok- bzw. Panzerwerks
+  status: nach 1990 neu entstanden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: betrieb
+BEZEICHNUNG: Leitplankenfabrik
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  standort: in der Halle des Lok- bzw. Panzerwerks
+  status: nach 1990 neu entstanden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: betrieb
+BEZEICHNUNG: Bahnstromkraftwerk Kirchmöser
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  betreiber: Uniper
+  status: nach 1990 neu entstanden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: betrieb
+BEZEICHNUNG: DB Systemtechnik (Standort Kirchmöser)
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung: einer der drei Hauptstandorte der DB Systemtechnik der Deutschen Bahn AG
+  mitarbeiter: 100 [genauigkeit: über]
+  schwerpunkte: Materialprüfung, Brandschutz, zerstörungsfreie Prüfung, Instandhaltungshandbücher, Optimierung von Instandhaltungsprozessen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: betrieb
+BEZEICHNUNG: Bahn-Umweltzentrum
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  betreiber: Deutsche Bahn AG
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ENTITÄT: industriegebiet
+BEZEICHNUNG: Industriegebiet Kirchmöser
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  anteil_ortsflaeche: ein großer Teil des Ortes ist Industrie- und Gewerbefläche
+  spiegelt: die deutsche Geschichte der letzten 100 Jahre wider
+  niedergang: nach 1990 massiver Verlust wirtschaftlicher Substanz
+  wiederbelebung: wird derzeit schrittweise wieder aktiviert
+  anschlussgleise: dichtes Netz
+  staedtebau: hervorragende städtebauliche Grundstrukturen aus den 1920er Jahren
+  grund_attraktivitaet: Anbindung an die Eisenbahnstrecke Magdeburg–Berlin macht den Standort besonders attraktiv für Produzenten von Eisenbahnmaterial
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: revitalisierungsprogramm
+BEZEICHNUNG: Revitalisierung des Industriestandorts Kirchmöser
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  uebernahme: 1. Januar 2003 durch die Stadt Brandenburg an der Havel, insgesamt rund 400 [Hektar], Ziel Revitalisierung
+  nva_flaeche: rund 10 [Hektar], 2003/2004 übernommen
+  altlasten: 285000 [Tonnen] belastetes Erdreich zu beseitigen (laut Text "Mammutaufgabe")
+  erster_teil: 2006 abgeschlossen
+  stand: laufend; nicht mehr brauchbare Bauten werden abgerissen, neue Verkehrswege entstehen, brauchbare Bauten werden renoviert
+GUELTIG_AB: 2003
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: wusterau_halbinsel
+BEZEICHNUNG: Wusterau
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  ereignis: 1918 wurden hier die Sprengstoffvorräte der preußischen Pulverfabriken vernichtet
+GUELTIG_AB: 1918
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: wasserstrasse
+BEZEICHNUNG: Elbe-Havel-Kanal
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  einstufung: Europäische Wasserstraße
+  lage_bezug: Kirchmöser liegt direkt an dieser Wasserstraße
+  hafen: kleiner Hafen für den Güterumschlag auf Binnenschiffe
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: sportbootanlagen
+BEZEICHNUNG: Sportboothäfen und Badestellen am Ufer
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  anzahl: mehrere Häfen für Sportboote und Badestellen an der langen Uferlinie
+  uferlinie: 18 [km], geschützt
+  bedeutung_fuer_ort: ziehen Erholungssuchende an
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: naherholungsort
+BEZEICHNUNG: Kirchmöser
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Naherholungsort; bereits im Dritten Reich trotz der gewaltigen Eisenbahnanlagen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: naturschutzgebiet
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  flaeche: 190 [Hektar]
+  lage: der Ort liegt inmitten des Naturschutzgebiets
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: themenweg
+BEZEICHNUNG: Industrielehrpfad
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  fuehrt_zu: den bedeutendsten Bauten im Industriegebiet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ausstellung
+BEZEICHNUNG: Ausstellung im Torhaus des Nordtores
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  inhalt: Modell und Ausstellung zu Geschichte und Gegenwart des Geländes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Kirchmöser
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  lage: in Kirchmöser-Dorf, an der Strecke Berlin–Magdeburg
+  namensbezug: Den Ortsnamen Kirchmöser erhielt der Ort nach Fertigstellung des Bahnhofs
+  verkehr: stündlich Regionalexpress-Verbindungen der Linie RE 1 Richtung Berlin und Magdeburg
+GUELTIG_AB: 1916
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: bahnstrecke
+BEZEICHNUNG: Eisenbahnstrecke Berlin–Magdeburg
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  erste_fahrt: seit 12. Juli 1846 fährt eine Eisenbahn durch Möser
+GUELTIG_AB: 1846
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: haltepunkt
+BEZEICHNUNG: Haltepunkt Gränert
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  einrichtung: 1. Mai 1905, in der Nähe des Dorfes
+GUELTIG_AB: 1905
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: strassenbahnlinie
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: Brandenburg Hauptbahnhof bis Kirchmöser-West
+  ende: im September 2002 eingestellt
+GUELTIG_BIS: 2002
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: strassenanbindung
+BEZEICHNUNG: Straßenanbindung des Standorts Kirchmöser
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  schwachpunkt: Straßenanbindung des Standorts
+  norden: führt über die Seegartenbrücke zur Bundesstraße 1
+  sueden: Verbindung zur Bundesautobahn 2 weniger gut ausgebaut
+  anschlussstelle_wollin: 13 [km, genauigkeit: etwa]
+  anschlussstelle_ziesar: 20 [km, genauigkeit: etwa]
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: bruecke
+BEZEICHNUNG: Seegartenbrücke
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  verbindung: Straße von Kirchmöser nach Norden zur Bundesstraße 1
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: radweg
+BEZEICHNUNG: Elbe-Havel-Radweg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  verbindung: Magdeburg und Berlin
+  muendet_in: in Kirchmöser in den Havelradweg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: radweg
+BEZEICHNUNG: Havel-Radweg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  muendung: nimmt in Kirchmöser den Elbe-Havel-Radweg auf
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: see
+BEZEICHNUNG: Heiliger See
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  lage: auf der Halbinsel
+  flaeche: nimmt eine beachtliche Fläche der Halbinsel ein
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: see
+BEZEICHNUNG: Wusterwitzer See
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  lage: umgibt den Ort (Seenkranz)
+  geschichte: 1387 Urkunde über die Trennung des Großwusterwitzer Sees zwischen Großwusterwitz und Kirchmöser; der See zu Wusterwitz und Möser wurde unter Erzbischof Albrecht III. an Probst und Kapitel Brandenburg verkauft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: see
+BEZEICHNUNG: Wendsee
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  lage: umgibt den Ort (Seenkranz)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: see
+BEZEICHNUNG: Plauer See
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  lage: umgibt den Ort (Seenkranz)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: see
+BEZEICHNUNG: Möserscher See
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  lage: umgibt den Ort (Seenkranz); am Rand des Sees wurde 1906 das Sommerhaus der Familie Blell erbaut
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: hochflaeche
+BEZEICHNUNG: Karower Platte
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  entstehung: eiszeitlich gebildet
+  lage: reicht an Kirchmöser Dorf heran
+  teil: Mühlenberg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: berg
+BEZEICHNUNG: Mühlenberg
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  im_text_genannt: Kirchmöseraner Mühlenberg
+  zugehoerigkeit: gehört zur Karower Platte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: siedlung
+BEZEICHNUNG: Gränert
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Kirchmöser
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Siedlung im Ortsteil Kirchmöser
+  holz_1387: Holz "der Grenre (Gränert)" in der Urkunde von 1387 genannt
+  verkauf_1446: ein Herr von Werder verkaufte Möser und Gränert an das Kloster Lehnin
+  kurfuerst_1542: Besitzer von Dorf und Gut Gränert nach Auflösung des Klosters
+  verkauf_1560: an den kurfürstlichen Kämmerer Matthias von Saldern
+  eingemeindung: 30. September 1928, Gutsbezirk Gränert mit der Landgemeinde Kirchmöser vereinigt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: siedlung
+BEZEICHNUNG: Bergenhof
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Kirchmöser
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Siedlung im Ortsteil Kirchmöser
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: ortsbereich
+BEZEICHNUNG: Kirchmöser Dorf (historischer Ortskern)
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  kennzeichen: historischer Ortskern
+  lage: Bahnhof Kirchmöser und Dorfkirche liegen hier
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: wohnsiedlung
+BEZEICHNUNG: Wohnsiedlung Kirchmöser-West und -Ost
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Kirchmöser West, Kirchmöser Ost
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  errichtet_von: Reichsbahn, viele Wohnungen
+  stil: zeittypischer Eisenbahnstil
+GUELTIG_AB: 1920
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: kirche
+BEZEICHNUNG: Dorfkirche Kirchmöser
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Kirchmöser Dorf
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  herkunft: geht auf das 14. Jahrhundert zurück
+  lage: im historischen Ortskern
+  gemeinde: Kirchengemeinde Kirchmöser (evangelisch)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: kirche
+BEZEICHNUNG: Westkirche
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Kirchmöser West
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1928-1929
+  architekt: Hugo Röttcher
+  gemeinde: Kirchengemeinde Kirchmöser (evangelisch)
+GUELTIG_AB: 1928
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kirche
+BEZEICHNUNG: Steinbaracke
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  bau: 1917, im Zuge der Errichtung der Pulverfabrik
+  nutzung: zunächst gemeinsam von evangelischer und katholischer Kirche genutzt, danach nur von der katholischen Gemeinde bis zum Bau der Heilig-Geist-Kirche
+GUELTIG_AB: 1917
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: kirche
+BEZEICHNUNG: Heilig-Geist-Kirche
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1996-1998 (Grundsteinlegung 1996, Weihe 1998)
+  konfession: katholisch, nach dem Heiligen Geist benannt
+  vorgaenger: katholischer Gottesdienstraum gegen Ende des 19. Jahrhunderts
+  grund_pfarrvikarie: Zuzug von Katholiken im Zuge von Flucht und Vertreibung 1945–1950
+  pfarrvikarie: 1948 gegründet (Pfarrvikarie Brandenburg-Kirchmöser, zur Pfarrei Genthin gehörend)
+  glockenturm: 2002 freistehender Glockenturm erhalten
+  zugehoerigkeit: heute Pfarrei Genthin im Bistum Magdeburg
+GUELTIG_AB: 1996
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: kirchengemeinde
+BEZEICHNUNG: Kirchengemeinde Kirchmöser (evangelisch)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  kirchenkreis: Kirchenkreis Mittelmark-Brandenburg der Evangelischen Kirche Berlin-Brandenburg-schlesische Oberlausitz
+  kirchen: Dorfkirche und Westkirche
+  reformation: Gebiet im 16. Jahrhundert durch die Reformation protestantisch geprägt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ferienstaette
+BEZEICHNUNG: Familienferienstätte St. Ursula
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  lage: neben der Kirche
+  ursprung: Sommerhaus von Richard Blell, 1906 am Rand des Möserschen Sees erbaut
+  pension: 1924 als Pension Haus Blell am See eröffnet (Witwe Gertrud Blell)
+  nach_1945: Tochter Ursula Dübelt und ihr Ehemann führten die Pension; 1950 an den Caritas-Verband Magdeburg überlassen
+  benannt_nach: Ursula von Köln, Namenspatronin der Tochter von Richard Blell; benannt durch Weihbischof Wilhelm Weskamm
+  ddr: Erholungsheim St. Ursula des Caritasverbandes Magdeburg
+  nach_wende: erweitert und modernisiert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: klinik
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  umbau: 1957, ehemaliges Verwaltungsgebäude der Pulverfabrik zu einer Klinik umgebaut
+  traeger: Augenklinik und Orthopädie der Städtischen Klinik Brandenburg an der Havel
+  ende: bis 2003 ansässig
+GUELTIG_AB: 1957
+GUELTIG_BIS: 2003
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kulturhaus
+BEZEICHNUNG: Klubhaus der Eisenbahner
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  ursprung: 1915/16 als Offizierskasino errichteter Bau
+  bedeutung_fuer_ort: in der DDR wichtiger Ort für kulturelle Veranstaltungen
+  zustand: verfiel nach der deutschen Wiedervereinigung
+GUELTIG_AB: 1915
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: film
+BEZEICHNUNG: Barbara
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  regie: Christian Petzold
+  drehort: Teile des Films wurden in Kirchmöser gedreht
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: verwaltungszugehoerigkeit
+BEZEICHNUNG: Kirchmöser
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  landkreis: Landkreis Jerichow II bzw. Kreis Genthin im Land Sachsen-Anhalt (der Text nennt beide Bezeichnungen)
+  amtsbezirk: Kirchmöser wurde selbstständiger Amtsbezirk (Zeitpunkt im Text nicht eindeutig angegeben)
+GUELTIG_BIS: 1950
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.65
+---
+ENTITÄT: verwaltungszugehoerigkeit
+BEZEICHNUNG: Kirchmöser
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  landkreis: Landkreis Westhavelland, Land Brandenburg
+GUELTIG_AB: 1950
+GUELTIG_BIS: 1952
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: einwohnerentwicklung
+BEZEICHNUNG: Kirchmöser
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  einwohner_1842: 232 [Einwohner]
+  einwohner_1900: 286 [Einwohner]
+  einwohner_1916: 600 [Einwohner]
+  einwohner_1933: 4593 [Einwohner]
+  einwohner_1939: 5314 [Einwohner]
+  einwohner_1946: 6826 [Einwohner]
+  einwohner_1952: 5402 [Einwohner]
+  einwohner_2006: 4300 [Einwohner]
+  einwohner_2008: 4156 [Einwohner]
+  einwohner_2014: 3930 [Einwohner]
+  einwohner_2020: 3794 [Einwohner]
+  einwohner_2022: 3600 [Einwohner, genauigkeit: rund] (Ortsteil)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Willi Dieker
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1904–1980
+  beruf: Politiker (KPD, SED)
+  amt: im Sommer 1945 einige Monate Bürgermeister von Kirchmöser
+GUELTIG_AB: 1945
+GUELTIG_BIS: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Gerhard Hasse
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1925–2001
+  beruf: Chirurg, vorwiegend in Eisenach tätig
+  rolle: Bürgerrechtler 1989/90
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Friedrich Hasse
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  rolle: 1926 als erster evangelischer Pfarrer in Kirchmöser eingesetzt
+  werk: verfasste eine Chronik, in der er die Namen Moser, Kirchmosern und Möser nennt
+GUELTIG_AB: 1926
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Richard Blell
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1879–1923
+  beruf: Tuchhändler aus Brandenburg
+  handlung: ließ 1906 ein Sommerhaus am Rand des Möserschen Sees erbauen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Kurt Groot-Wassink
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1928–1999
+  beruf: Krankenpfleger und Arzt in Berlin
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Reiner Kurth
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: *1951
+  beruf: Rennkanute
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Henrietta Ebert
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: *1954
+  beruf: Ruderin
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Maximilian Beier
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Kirchmöser | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: *2002
+  beruf: Fußballer
+  verein: Borussia Dortmund (laut Text aktuell)
+  liga: 1. Bundesliga
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+```

@@ -110554,6 +110554,2604 @@ window.QA_DATEN = {
 "km_vom_vorigen": 10.0
 },
 {
+"slug": "546-werder",
+"name": "Werder (Havel)",
+"lat": 52.37806,
+"lon": 12.935,
+"karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Ziegelbrennen in Glindow seit Klosterzeit",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Werder (Havel)",
+"steckbrief": "Rund 27.000 Einwohner, 9 km westlich von Potsdam.",
+"frage": "Im Werderaner Ortsteil Glindow zeigt ein Museum Tonstechen und Ziegelbrennen. Wer brannte dort laut ältestem Nachweis Ziegel?",
+"optionen": [
+"Zisterziensermönche brannten die ersten belegten Ziegel.",
+"Holländische Siedler brannten die ersten belegten Ziegel.",
+"Preußische Soldaten brannten die ersten belegten Ziegel.",
+"Berliner Bauunternehmer brannten die ersten belegten Ziegel."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Holländer liegen nahe, denn mit Backstein verbindet man in der Mark oft holländische Baumeister. Doch der älteste Nachweis führt zu Zisterziensermönchen, und aus Glindower Ziegeln wurde das Kloster Lehnin gebaut. Heute zeigt eine historische Ringofenziegelei als Märkisches Ziegeleimuseum, wie in Glindow Ton gestochen und Ziegel gebrannt wurden. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.werder-havel.de/freizeit-tourismus/erleben/mit-kind-kegel/",
+"faktencheck": "unsicher",
+"id": "546-werder/v0.9/1",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Baumblütenfest der Blütenstadt",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Werder (Havel)",
+"steckbrief": "Rund 27.000 Einwohner, 9 km westlich von Potsdam.",
+"frage": "Das Baumblütenfest in Werder ist eines der bekannten Volksfeste Deutschlands. Wie ist es entstanden?",
+"optionen": [
+"Ein preußischer König stiftete es als Dankfest.",
+"Berliner Ausflügler fuhren zur Baumblüte nach Werder.",
+"Die Obstbauern feierten damit das Ende der Ernte.",
+"Eine Kirchengemeinde lud zur Segnung der Bäume."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Fest der Obstbauern liegt nahe, denn Werder ist für sein Obst bekannt. Doch es waren Berliner, die zur Baumblüte herausfuhren; Ausflugsgaststätten wie die Bismarckhöhe und die Friedrichshöhe nahmen sie auf. Bis heute ist das Fest der Besuchermagnet der Blütenstadt; rund um die Altstadt liegen Obstgärten. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Werder_(Havel)",
+"faktencheck": "unsicher",
+"id": "546-werder/v0.9/2",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Altstadt auf einer Havelinsel",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Werder (Havel)",
+"steckbrief": "Rund 27.000 Einwohner, 9 km westlich von Potsdam.",
+"frage": "Die Altstadt von Werder hat Kopfsteinpflaster, hübsche Altstadthäuser und eine echte Windmühle. Was ist an ihrer Lage besonders?",
+"optionen": [
+"Sie liegt auf einer Halbinsel.",
+"Sie liegt auf einer Anhöhe abseits des Wassers.",
+"Sie liegt auf einer Flussinsel.",
+"Sie liegt auf einer Landenge zwischen zwei Seen."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Eine Halbinsel liegt nahe, denn rund um Werder reihen sich Havelseen wie der Schwielowsee. Doch die Altstadt ist eine echte Flussinsel, ganz von der Havel umspült, und daher hat die Stadt ihren Namen: Ein „Werder“ ist eine Flussinsel. Von hier aus wuchs die Stadt über Jahrhunderte entlang der Havelarme. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.werder-havel.de/mein-werder/unsere-stadt/stadtportraet/",
+"faktencheck": "bestätigt",
+"id": "546-werder/v0.9/3",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "sagenumwobene Hungersteine im Zernsee",
+"rang": 9,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Werder (Havel)",
+"steckbrief": "Rund 27.000 Einwohner, 9 km westlich von Potsdam.",
+"frage": "Am Zernseeufer in Werder liegen die sagenumwobenen Hungersteine, Findlinge. Wann wurden sie früher sichtbar?",
+"optionen": [
+"Sie tauchten bei extremer Trockenheit auf.",
+"Sie tauchten nur bei zugefrorenem See auf.",
+"Sie tauchten nach schweren Herbststürmen auf.",
+"Sie tauchten nach dem Frühjahrshochwasser auf."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein zugefrorener See liegt nahe, denn übers Eis käme man an die Steine heran. Doch sichtbar wurden die sagenumwobenen Findlinge früher bei extremer Trockenheit, wenn das Wasser sank. Sonst liegen sie unter Wasser verborgen. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.werder-havel.de/neuigkeiten/neue-geschichten-aus-werders-vergangenheit/",
+"faktencheck": "korrigiert",
+"id": "546-werder/v0.9/5",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Bahnhof mit Pferdebahn-Vergangenheit und Kamin",
+"rang": 6,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Werder (Havel)",
+"steckbrief": "Rund 27.000 Einwohner, 9 km westlich von Potsdam.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Einst fuhr eine Pferdebahn vom Bahnhof zum Marktplatz.",
+"Der Bahnhof liegt an der Strecke Berlin–Hamburg.",
+"Nördlich des Bahnhofs ragt ein hoher Heizwerkskamin auf."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Hamburg klingt plausibel, denn große Fernstrecken verlassen Berlin nach Westen. Doch durch Werder führt die Strecke von Berlin nach Magdeburg. Wahr sind die Pferdebahn, die einst zum Marktplatz und nach Glindow fuhr, und der Kamin des Heizwerks, der „Lange Heinrich“, zugleich Funkturm. Ihn sieht man beim Vorbeifahren schon von Weitem. Die Lüge war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Werder_(Havel)",
+"faktencheck": "unsicher",
+"id": "546-werder/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "weites Stadtgebiet mit acht Ortsteilen",
+"rang": 8,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Werder (Havel)",
+"steckbrief": "Rund 27.000 Einwohner, 9 km westlich von Potsdam.",
+"frage": "Zu Werder gehören die Kernstadt und acht Ortsteile. Wie groß ist das Stadtgebiet?",
+"optionen": [
+"unter 50 km²",
+"50 bis unter 100 km²",
+"100 bis unter 130 km²",
+"130 km² und mehr"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Weniger liegt nahe, denn eine Stadt dieser Größe stellt man sich kompakt vor. Doch die acht Ortsteile reichen von Töplitz bis Bliesendorf, dazwischen liegen Seen und Obstgärten. Rund 117 Quadratkilometer für gut 27.000 Einwohner ergeben nur gut 230 Einwohner je Quadratkilometer. Richtig war 3.",
+"quelle": "Wikidata P2046; Einwohner Wikidata P1082, Stand 2025-12-31; Dichte berechnet aus Einwohner und Fläche",
+"faktencheck": "bestätigt",
+"id": "546-werder/v0.9/7",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Cricket-Leistungszentrum in Bliesendorf",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Werder (Havel)",
+"steckbrief": "Rund 27.000 Einwohner, 9 km westlich von Potsdam.",
+"frage": "Im Werderaner Ortsteil Bliesendorf liegt ein großer Naturrasenplatz von mehr als 100 Metern Durchmesser. Für welchen Sport wurde er angelegt? 1. Der Platz wurde für Rugby angelegt. 2. Der Platz wurde für Cricket angelegt. 3. Der Platz wurde für Feldhockey angelegt. 4. Der Platz wurde für Baseball angelegt.",
+"optionen": [
+"Die Anlage dient dem Rugby.",
+"Die Anlage dient dem Cricket.",
+"Die Anlage dient dem Feldhockey.",
+"Die Anlage dient dem Baseball."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Rugby liegt nahe, weil man Cricket in Brandenburg kaum erwartet. Doch in Bliesendorf spielt der Havelländische Cricket Club Werder auf einem ovalen Naturrasenplatz von rund 13.000 Quadratmetern. Solche Rasenplätze sind auf dem europäischen Festland selten. Für einen Ortsteil einer Stadt mit gut 27.000 Einwohnern ist das ein Stück Weltsport. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Werder_(Havel)",
+"faktencheck": "korrigiert",
+"id": "546-werder/v0.9/8",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Derwitz, Wiege von Lilienthals Flugtraum",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Werder (Havel)",
+"steckbrief": "Rund 27.000 Einwohner, 9 km westlich von Potsdam.",
+"frage": "Im Werderaner Ortsteil Derwitz steht ein Gedenkhaus. Woran erinnert es?",
+"optionen": [
+"Hier begann die Geschichte des Fernsehens.",
+"Hier wurde ein frühes Automobil gebaut.",
+"Hier erprobte man frühe Telefonleitungen.",
+"Hier begann ein Traum vom Fliegen."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Das Auto liegt nahe, denn Erfindergeist verbindet man oft mit Motoren. Doch das Gedenkhaus in Derwitz erinnert an Otto Lilienthal: Hier begann sein Traum vom Fliegen. Der Panoramaweg Werderobst führt bis zum Lilienthaldenkmal, so verbindet eine Radtour Obstland und Fluggeschichte. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.werder-havel.de/freizeit-tourismus/erleben/kunst-kultur/; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "546-werder/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "265-potsdam",
+"anschluss": [
+"Potsdam hat fast siebenmal so viele Einwohner wie Werder.",
+"In Werder gewann 2025 die AfD, in Potsdam die Linke."
+],
+"anschluesse": {
+"265-potsdam": [
+"Potsdam hat fast siebenmal so viele Einwohner wie Werder.",
+"In Werder gewann 2025 die AfD, in Potsdam die Linke."
+]
+},
+"ags": "12069656",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Stadt mit rund 27.000 Einwohnern auf rund 117 km², 9 km westlich von Potsdam, Altstadt auf einer Havelinsel."
+},
+{
+"facette": "GESCHICHTE",
+"text": "1317 erstmals als „insula Werder“ erwähnt; die Mönche von Kloster Lehnin prägten Landbau, Weinbau und Kultur."
+},
+{
+"facette": "ALLTAG",
+"text": "Obst, Wein und Fischerei stehen für die Stadt; dazu Betriebe wie das Pektinwerk Herbstreith & Fox, Miele und Hako."
+},
+{
+"facette": "FREIZEIT",
+"text": "Baumblütenfest, Havel-Therme, Glindower Strandbad, Bismarckhöhe, Schloss Petzow mit Lennépark, Havel-Radweg und viele Marinas."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof Werder (Havel) an der Strecke Berlin–Magdeburg; Landkreis Potsdam-Mittelmark, Kennzeichen PM."
+},
+{
+"facette": "POLITIK",
+"text": "Bei der Bundestagswahl 2025 lag die AfD vorn; die Wahlbeteiligung lag drei Punkte über dem Landeswert."
+}
+],
+"km_vom_vorigen": 8.8
+},
+{
+"slug": "547-gross-kreutz",
+"name": "Groß Kreutz",
+"lat": 52.41019,
+"lon": 12.6964,
+"karten": [
+{
+"facette": "ALLTAG",
+"charakteristikum": "Ziegelei-Tongruben als heutige Angelteiche",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Groß Kreutz (Havel)",
+"steckbrief": "Gemeinde mit rund 8.900 Einwohnern, 25 km westlich von Potsdam.",
+"frage": "Mitte des 19. Jahrhunderts brachten sieben Betriebe dem Ortsteil Deetz Wohlstand. Ihre Gruben sind heute mit Wasser gefüllt. Was taten sie?",
+"optionen": [
+"Sie stachen Torf als Brennstoff.",
+"Sie förderten Raseneisenerz für Eisenhütten.",
+"Sie bauten Kalk für Mörtel ab.",
+"Sie brannten Ziegel aus dem örtlichen Ton."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Torf liegt nahe, denn auch alte Torfstiche füllen sich mit Wasser. Die Gruben bei Deetz sind aber ehemalige Tongruben: Ziegeleien brannten Steine für das aufblühende Berlin, und Ziegelarbeiter siedelten sich um die großen Höfe an. Wer heute an den Teichen angelt, steht mitten in der Ziegelei-Zeit; Wanderwege wie der Ziegeleirundweg machen Deetz zum Refugium für Angler und Naturfreunde. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.gross-kreutz.de/gemeinde/ortsteile/deetz.html",
+"faktencheck": "korrigiert",
+"id": "547-gross-kreutz/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Lilienthals erste Gleitflüge in Krielow",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Groß Kreutz (Havel)",
+"steckbrief": "Gemeinde mit rund 8.900 Einwohnern, 25 km westlich von Potsdam.",
+"frage": "Otto Lilienthal gelangen 1891 an einer Sandgrube zwischen Derwitz und dem Ortsteil Krielow seine ersten erfolgreichen Gleitflüge. Wie stieß er laut Ortsgeschichte auf diese Grube?",
+"optionen": [
+"Er sah sie aus dem Zugfenster.",
+"Ein Gutsherr bot ihm das Gelände an.",
+"Er fand sie auf einer Militärkarte.",
+"Er ließ dort als Junge Drachen steigen."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Gutsherr liegt nahe, denn große Güter prägten die Gegend. Doch Lilienthal sah die Grube auf der Fahrt zu Verwandten in Derwitz aus der Eisenbahn. Ihre Abbruchkanten boten ideale Absprungstellen bei verschiedenen Windrichtungen. Nach Worten der Gemeinde hat Krielow damit Weltgeschichte geschrieben; heute erinnert ein Gedenkstein an die Absprungstelle. Für ein kurzes Straßendorf ist das ein großer Name. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.gross-kreutz.de/gemeinde/ortsteile/krielow.html",
+"faktencheck": "korrigiert",
+"id": "547-gross-kreutz/v0.9/2",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Station der preußischen optischen Telegrafenlinie",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Groß Kreutz (Havel)",
+"steckbrief": "Gemeinde mit rund 8.900 Einwohnern, 25 km westlich von Potsdam.",
+"frage": "Im Ortsteil Schenkenberg steht auf einer Anhöhe in der Ortsmitte ein Turm mit Signalmast und Schautafeln. Woran erinnert er?",
+"optionen": [
+"An einen Feuerwachturm gegen Waldbrände.",
+"An eine Station einer optischen Telegrafenlinie.",
+"An einen Signalposten der Eisenbahn.",
+"An eine Flugwache aus dem Zweiten Weltkrieg."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Bahnsignal liegt nahe, denn der Mast sieht danach aus und die Bahn führt durch die Gemeinde. Der Turm erinnert aber an die Königlich-Preußische Optische Telegraphenlinie von Berlin nach Koblenz; Schenkenberg war eine ihrer Stationen, bis ein elektrischer Telegraf die Aufgabe übernahm. Heute erklärt der Turm auf dem Telegraphenberg mit Schautafeln die Technik und den Telegraphenradweg. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.gross-kreutz.de/tourismus/telegraphenstation-nr-6-schenkenberg.html",
+"faktencheck": "bestätigt",
+"id": "547-gross-kreutz/v0.9/3",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Bahnhöfe an der Strecke Berlin–Magdeburg",
+"rang": 9,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Groß Kreutz (Havel)",
+"steckbrief": "Gemeinde mit rund 8.900 Einwohnern, 25 km westlich von Potsdam.",
+"frage": "Welche dieser vier Dinge gibt es in der Gemeinde Groß Kreutz (Havel)?",
+"optionen": [
+"eine Klinik",
+"ein Hallenbad",
+"ein Bahnhof",
+"eine Brauerei"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Eine Klinik klingt für eine Gemeinde dieser Größe plausibel. Belegt sind aber Bahnhöfe: Götz und Groß Kreutz liegen an der Strecke Berlin–Magdeburg. Deren Eröffnung hatte nachhaltigen Einfluss: Handwerker und Gewerbetreibende siedelten sich in Groß Kreutz an. Für knapp 9.000 Einwohner ist ein eigener Bahnanschluss viel wert; der Bahnhof zeigt, wie die Bahn den Ort einst prägte. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.gross-kreutz.de/gemeinde/ortsteile/gross-kreutz.html; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "547-gross-kreutz/v0.9/4",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Salzwiese mit Strand-Astern im Binnenland",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Groß Kreutz (Havel)",
+"steckbrief": "Gemeinde mit rund 8.900 Einwohnern, 25 km westlich von Potsdam.",
+"frage": "Im Naturschutzgebiet Rietzer See blühen mehrere hunderttausend Strand-Astern, weit weg von jeder Küste. Was für ein Lebensraum ist das?",
+"optionen": [
+"Es ist ein früherer Truppenübungsplatz mit Sand.",
+"Es ist ein Hochmoor auf saurem Torf.",
+"Es ist ein Trockenrasen auf einer Binnendüne.",
+"Es ist eine Salzwiese im Binnenland."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Moor liegt nahe, denn ein Bruch ist eine nasse Niederung. Die Strand-Astern verraten aber Salz: Im Jeseriger Bruch im Südwesten der Gemeinde liegt eine Salzwiese, auf der auch Strand-Dreizack und Salz-Binse wachsen. Dass eine Gemeinde zwischen Havel und Obstplantagen Küstenpflanzen beherbergt, macht das Schutzgebiet besonders. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.gross-kreutz.de/gemeinde/ortsteile/jeserig.html",
+"faktencheck": "bestätigt",
+"id": "547-gross-kreutz/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "slawischer Name, umgedeutet zu „Kreuz“",
+"rang": 7,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Groß Kreutz (Havel)",
+"steckbrief": "Gemeinde mit rund 8.900 Einwohnern, 25 km westlich von Potsdam.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Bochows Bauern waren dem Kloster Lehnin abgabepflichtig.",
+"Schmergows Feldsteinkirche blieb von den großen Dorfbränden verschont.",
+"Groß Kreutz wird erst im 18. Jahrhundert erstmals erwähnt."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Eine späte Erstnennung klingt plausibel, der Ort wirkt heute eher jung. Doch Groß Kreutz wird schon 1300 als Kirchdorf erwähnt. Damals gehörte auch Klein Kreutz mit einer Tochterkirche dazu, ein Dorf, das später wüst fiel. Wahr ist: Bochows Bauern waren dem Kloster Lehnin abgabepflichtig, und Schmergows Feldsteinkirche überstand die Brände, die viele stroh- und schilfgedeckte Häuser trafen. Die Lüge war 3.",
+"quelle": "Brandenburgisches Landesamt für Denkmalpflege, Denkmaltopographie Potsdam-Mittelmark (Dorfkirche Groß Kreutz); Gemeinde-Webseite, www.gross-kreutz.de/gemeinde/ortsteile/bochow.html und …/schmergow.html",
+"faktencheck": "korrigiert",
+"id": "547-gross-kreutz/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "tiefe Havelniederung unter einzelnen Kuppen",
+"rang": 8,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Groß Kreutz (Havel)",
+"steckbrief": "Gemeinde mit rund 8.900 Einwohnern, 25 km westlich von Potsdam, vorwiegend südlich der Havel.",
+"frage": "Auf welcher Höhe über dem Meeresspiegel liegt Groß Kreutz?",
+"optionen": [
+"unter 20 m",
+"20 bis unter 60 m",
+"60 bis unter 120 m",
+"120 m und mehr"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Wer an den Götzer Berg mit seinem Aussichtsturm denkt, schätzt leicht höher. Groß Kreutz selbst liegt aber auf 33 Metern, südlich der Havel. Das ist typisch für die Mark: weite, flache Niederungen, aus denen einzelne Kuppen herausragen. Richtig war 2.",
+"quelle": "GRUNDDATEN, Wikidata P2044; dewiki Infobox",
+"faktencheck": "bestätigt",
+"id": "547-gross-kreutz/v0.9/7",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Hügel für die Bahn abgetragen",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Groß Kreutz (Havel)",
+"steckbrief": "Gemeinde mit rund 8.900 Einwohnern, 25 km westlich von Potsdam.",
+"frage": "Bei Krielow, einem Ortsteil von Groß Kreutz, stand einst ein Hügel namens Spitzberg. Warum gibt es ihn heute nicht mehr?",
+"optionen": [
+"Havelhochwasser spülten ihn nach und nach fort.",
+"Er war eine Wanderdüne und wehte fort.",
+"Er wurde für einen Bahnbau abgetragen.",
+"Er wurde für ein Flugfeld eingeebnet."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Eine Wanderdüne liegt nahe, denn Krielow liegt in sandiger Hügellandschaft. Doch der Spitzberg verschwand durch Menschenhand: Er wurde für die Bahn in Potsdam-Charlottenhof abgetragen. In einer Gegend, in der jede Kuppe auffällt, ist das bemerkenswert: Bei Krielow hat die Eisenbahn einen ganzen Berg verbraucht. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.gross-kreutz.de/gemeinde/ortsteile/krielow.html",
+"faktencheck": "bestätigt",
+"id": "547-gross-kreutz/v0.9/8",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Rinderzuchtmuseum auf früherem Lehrgut",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Groß Kreutz (Havel)",
+"steckbrief": "Gemeinde mit rund 8.900 Einwohnern, 25 km westlich von Potsdam.",
+"frage": "Im Ortsteil Groß Kreutz gibt es ein Fachmuseum mit zahlreichen Exponaten. Wovon erzählt es?",
+"optionen": [
+"Es erzählt von der Rinderzucht in Brandenburg.",
+"Es erzählt von der Havelfischerei.",
+"Es erzählt von der preußischen Post.",
+"Es erzählt von den märkischen Glashütten."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Die Havelfischerei liegt nahe, denn der Fluss prägt die Gemeinde. Doch das Museum erzählt die Geschichte der organisierten Rinderzucht in Brandenburg. Auf dem Rittergut der Familie von der Marwitz entstand ein Versuchs- und Lehrgut, das an Forschung und Lehre für Diplomlandwirte und Tierärzte beteiligt war und junge Menschen zu Tierpflegern und -züchtern ausbildete. Die sanierten Gutsgebäude der Ortsmitte erinnern an die Gutszeit. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.gross-kreutz.de/gemeinde/ortsteile/gross-kreutz.html",
+"faktencheck": "bestätigt",
+"id": "547-gross-kreutz/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "546-werder",
+"anschluss": [],
+"anschluesse": {},
+"ags": "12069249",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Rund 8.900 Einwohner an der Havel, 25 Kilometer westlich von Potsdam, 33 Meter hoch; darüber ragt der Götzer Berg."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Acht frühere Gemeinden, 2003 zusammengeschlossen; Otto Lilienthal machte bei Krielow erste Gleitflüge."
+},
+{
+"facette": "ALLTAG",
+"text": "Einst Ziegeleien und ein Lehrgut für Tierzucht, heute Apfelplantagen um Bochow und das Gewerbegebiet Frucht- und Frachthof."
+},
+{
+"facette": "FREIZEIT",
+"text": "Havel-Radweg, Baumkreiswanderweg, Telegraphenrundweg, Aussichtsturm auf dem Götzer Berg, Rinderzuchtmuseum und Heimatmuseum."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhöfe Groß Kreutz und Götz an der Strecke Berlin–Magdeburg, Bundesstraße 1, Autobahnanschluss am Berliner Ring."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: AfD 33,4 Prozent vor CDU 18,5; Wahlbeteiligung 84,8 Prozent, über dem Landesschnitt."
+}
+],
+"km_vom_vorigen": 16.6
+},
+{
+"slug": "548-brandenburg",
+"name": "Brandenburg an der Havel",
+"lat": 52.41414,
+"lon": 12.55408,
+"karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Waldmops-Plastiken nach Loriot",
+"rang": 1,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Brandenburg an der Havel",
+"steckbrief": "Rund 74.000 Einwohner, 35 km westlich von Potsdam.",
+"frage": "In der Stadt stehen Plastiken einer Tierfigur, die auf einen berühmten Brandenburger Humoristen zurückgeht. Welches Tier zeigen sie?",
+"optionen": [
+"Die Steinlaus",
+"Den Dackel",
+"Den Waldmops",
+"Den Elch"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Die Steinlaus liegt nahe, denn auch sie stammt von Loriot. Die Plastiken in der Stadt zeigen aber den Waldmops, eine Figur des Brandenburger Humoristen Vicco von Bülow. Auch die Musikschule trägt seinen Namen. Wer durch Brandenburg an der Havel geht, kann nach den Möpsen Ausschau halten. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.stadt-brandenburg.de/stadt/tourismus",
+"faktencheck": "unsicher",
+"id": "548-brandenburg/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Roland, der Soldaten im Weg stand",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Brandenburg an der Havel",
+"steckbrief": "Rund 74.000 Einwohner, 35 km westlich von Potsdam.",
+"frage": "Der Roland stand einst auf dem Markt der Neustadt. Warum wurde er 1716 von dort zum Rathaus umgesetzt?",
+"optionen": [
+"Ein Sturm hatte ihn vom Sockel gestürzt.",
+"Die Bürger hielten ihn für ein Unglückszeichen.",
+"Ein Gelehrter erklärte ihn für ein Götzenbild.",
+"Er störte die Soldaten beim Exerzieren."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Sturm oder ein böses Omen klingen nach üblichen Gründen, eine Figur zu versetzen. Hier aber störte der Roland die preußischen Garnisonstruppen beim Exerzieren. Ein Roland ist eine Standfigur, Ausdruck städtischer Eigenständigkeit und wirtschaftlichen Wohlstands. Heute steht er neben dem Portal des Altstädtischen Rathauses. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Brandenburg_an_der_Havel",
+"faktencheck": "unsicher",
+"id": "548-brandenburg/v0.9/2",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Brennabor: vom Kinderwagen zum Auto",
+"rang": 7,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Brandenburg an der Havel",
+"steckbrief": "Rund 74.000 Einwohner, 35 km westlich von Potsdam.",
+"frage": "Die Brennabor-Werke der Gebrüder Reichstein bauten später vor allem Fahrräder und Autos. Womit fingen sie an?",
+"optionen": [
+"Mit Kinderwagen",
+"Mit Nähmaschinen",
+"Mit Kutschen",
+"Mit Taschenuhren"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Nähmaschinen liegen nahe, denn mit ihnen begannen manche Fahrradbauer. Die Gebrüder Reichstein aber bauten ab 1871 zunächst Kinderwagen. Ab 1875 kamen Fahrräder hinzu, ab 1902 Motorräder und schließlich Autos. Aus dem Kinderwagenbau in Brandenburg an der Havel wuchs so eine Marke, die man bald im ganzen Land kannte. Richtig war 1.",
+"quelle": "museum-digital, sachsen.museum-digital.de/pdf/object/113617.pdf",
+"faktencheck": "korrigiert",
+"id": "548-brandenburg/v0.9/3",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Sumpfzypressenallee als botanisches Wahrzeichen",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Brandenburg an der Havel",
+"steckbrief": "Rund 74.000 Einwohner, 35 km westlich von Potsdam.",
+"frage": "Am Grillendamm steht eine Sumpfzypressenallee, das botanische Wahrzeichen der Stadt. Wo kommt diese Baumart heute noch in der Natur vor?",
+"optionen": [
+"Sie kommt wild nur noch am Mittelmeer vor.",
+"Sie kommt wild nur noch in Nordamerika vor.",
+"Sie kommt wild nur noch im Kaukasus vor.",
+"Sie kommt wild nur noch in Südamerika vor."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Bei Zypressen denkt man ans Mittelmeer, daher liegt das nahe. Die Sumpfzypresse aber kommt in der Natur nur noch in Nordamerika vor. Nach erheblichen Sturmschäden wurden Bäume der Allee mit erheblichem Kostenaufwand nachgepflanzt; so viel ist der Stadt ihr botanisches Wahrzeichen wert. Wer über den Grillendamm zur Dominsel kommt, sieht die fremden Bäume. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Brandenburg_an_der_Havel",
+"faktencheck": "unsicher",
+"id": "548-brandenburg/v0.9/4",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Sitz der Landesjustiz statt Hauptstadt",
+"rang": 6,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Brandenburg an der Havel",
+"steckbrief": "Rund 74.000 Einwohner, 35 km westlich von Potsdam.",
+"frage": "Potsdam ist Landeshauptstadt, doch manche Landeseinrichtung sitzt woanders. Welche dieser vier Einrichtungen gibt es in Brandenburg an der Havel?",
+"optionen": [
+"Einen Regionalflughafen",
+"Die Tesla-Autofabrik",
+"Das Oberlandesgericht des Landes",
+"Den Landtag des Landes"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Der Landtag liegt nahe, denn die Stadt gab dem Land seinen Namen; er tagt aber in der Landeshauptstadt Potsdam. Hier hat dagegen das Brandenburgische Oberlandesgericht seinen Dienstsitz. Auch die Generalstaatsanwaltschaft des Landes sitzt hier, also ein Stück Landesjustiz, das man eher in der Hauptstadt suchen würde. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Brandenburg_an_der_Havel",
+"faktencheck": "bestätigt",
+"id": "548-brandenburg/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Doppelstadt mit zwei getrennten Mauerringen",
+"rang": 5,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Brandenburg an der Havel",
+"steckbrief": "Rund 74.000 Einwohner, 35 km westlich von Potsdam.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Alt- und Neustadt lagen hinter derselben Stadtmauer.",
+"Im Dom tagte einst die preußische Nationalversammlung.",
+"Eine Kapelle wurde für eine Straßenerweiterung verschoben."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Eine Stadt, eine Mauer: Das klingt selbstverständlich. Doch die Neustadt wurde gegenüber der Altstadt auf der anderen Havelseite gegründet, und beide bekamen eigene Mauerringe, die völlig voneinander getrennt sind. An den Tortürmen erkennt man die Doppelstadt noch heute: Rathenower und Plauer Torturm gehören zur Altstadt, Steintorturm und Mühlentorturm zur Neustadt. Die Lüge war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Brandenburg_an_der_Havel",
+"faktencheck": "bestätigt",
+"id": "548-brandenburg/v0.9/6",
+"tisch": false
+},
+{
+"facette": "POLITIK",
+"charakteristikum": "Wahlbeteiligung deutlich unter dem Land",
+"rang": 9,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Brandenburg an der Havel",
+"steckbrief": "Rund 74.000 Einwohner, 35 km westlich von Potsdam.",
+"frage": "Bei der Bundestagswahl 2025 lag die Wahlbeteiligung im Land Brandenburg bei 81,6 Prozent. Wie hoch war sie in Brandenburg an der Havel?",
+"optionen": [
+"unter 78 %",
+"78 bis unter 81,6 %",
+"81,6 bis unter 84 %",
+"84 % und mehr"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Wert knapp am Landesschnitt liegt nahe, wenn man nur die Landeszahl kennt. Tatsächlich gingen bei der Bundestagswahl 2025 nur 75 Prozent wählen, 6,6 Punkte weniger als im Land. In Städten mit rund 74.000 Einwohnern bleibt oft ein größerer Teil zuhause als in den Dörfern ringsum. Richtig war 1.",
+"quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23; Landeswert: Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes; Einwohner: Wikidata P1082, Stand 2025-12-31",
+"faktencheck": "bestätigt",
+"id": "548-brandenburg/v0.9/7",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Sitz des Deutschen Sumo-Bunds",
+"rang": 3,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Brandenburg an der Havel",
+"steckbrief": "Rund 74.000 Einwohner, 35 km westlich von Potsdam.",
+"frage": "Der Roland-Cup ist ein regelmäßiges internationales Punkteturnier, ausgerichtet vom nationalen Verband mit Sitz in Brandenburg an der Havel. In welcher Sportart?",
+"optionen": [
+"Ringen",
+"Judo",
+"Karate",
+"Sumo"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ringen oder Judo liegen nahe, denn beide kennt man aus fast jeder Sporthalle; Sumo verbindet man eher mit Japan. Doch der Deutsche Sumo-Bund hat in Brandenburg an der Havel seinen offiziellen Sitz und richtet den Roland-Cup aus. In der Dreifelderhalle am Marienberg wurde sogar eine Europameisterschaft der Sumo-Kadetten ausgetragen. Für eine Stadt mit rund 74.000 Einwohnern ist das ein ungewöhnliches Aushängeschild. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Brandenburg_an_der_Havel",
+"faktencheck": "unsicher",
+"id": "548-brandenburg/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "547-gross-kreutz",
+"anschluss": [
+"Groß Kreutz hat 9.000 Einwohner, Brandenburg an der Havel 74.000."
+],
+"anschluesse": {
+"547-gross-kreutz": [
+"Groß Kreutz hat 9.000 Einwohner, Brandenburg an der Havel 74.000."
+]
+},
+"ags": "12051000",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Kreisfreie Stadt an der Havel, 35 km westlich von Potsdam, fast ganz vom Landkreis Potsdam-Mittelmark umgeben."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Gab dem Land Brandenburg und dem Brandenburger Tor den Namen; Alt- und Neustadt waren lange eigene Städte."
+},
+{
+"facette": "ALLTAG",
+"text": "Einst Stahl, Brennabor-Fahrräder und Blechspielzeug; heute Elektrostahlwerk und Gewerbepark auf dem alten Stahlwerksgelände."
+},
+{
+"facette": "FREIZEIT",
+"text": "Regattastrecke Beetzsee, Marienbad mit verschiebbarem Dach, Slawendorf, Havelfest; Ehrenbürgerin ist die Kanutin Birgit Fischer."
+},
+{
+"facette": "INFRA",
+"text": "Sieben Bahnhöfe und Haltepunkte, Hauptbahnhof an der Strecke Berlin–Magdeburg, Straßenbahn, Universitätsklinikum, zwei Hochschulen."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: AfD vor SPD und CDU; Partnerstädte Ivry-sur-Seine, Kaiserslautern, Magnitogorsk und Ballerup."
+}
+],
+"km_vom_vorigen": 9.7
+},
+{
+"slug": "549-kirchmoeser",
+"name": "Kirchmöser",
+"lat": 52.374,
+"lon": 12.4232,
+"karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Ortsname wegen der Bahn",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Kirchmöser",
+"steckbrief": "Ortsteil von Brandenburg an der Havel mit rund 3.600 Einwohnern, 44 km westlich von Potsdam.",
+"frage": "Kirchmöser hieß früher schlicht Möser. Warum bekam der Ort einen neuen Namen?",
+"optionen": [
+"Möser wurde mit einem Nachbardorf vereinigt.",
+"Ein gleichnamiger Ort lag an derselben Bahnstrecke.",
+"Der slawische Name galt im Krieg als unpatriotisch.",
+"Ein neuer Gutsherr gab dem Dorf seinen Namen."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Eine Zusammenlegung liegt nahe, weil viele zusammengesetzte Namen so entstanden sind – das Gut Gränert kam aber erst später dazu. Den Ausschlag gab die Bahn: An der Strecke Berlin–Magdeburg lag ein zweites Möser, in Sachsen-Anhalt. Um Verwechslungen zu vermeiden, wurde mit dem neuen Bahnhof der Name Kirchmöser amtlich. Der Ortsname ist also ein Kind der Eisenbahn, die den Ort seither prägt. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Kirchmöser",
+"faktencheck": "unsicher",
+"id": "549-kirchmoeser/v0.9/1",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Halbinsel im Seenkranz",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Kirchmöser",
+"steckbrief": "Ortsteil von Brandenburg an der Havel mit rund 3.600 Einwohnern, 44 km westlich von Potsdam.",
+"frage": "Wie liegt der Kern von Kirchmöser?",
+"optionen": [
+"Der Kern liegt, wo Havel und Elbe zusammenfließen.",
+"Der Kern liegt auf einer Lichtung im Kiefernwald.",
+"Der Kern liegt in einer Talaue ohne Seen.",
+"Der Kern liegt auf einer Halbinsel zwischen Havelseen."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Die Elbe liegt nahe, denn der Elbe-Havel-Kanal führt direkt an Kirchmöser vorbei. Der Kern des Orts liegt aber auf einer Halbinsel, umgeben von einem Kranz aus Seen: Wusterwitzer See, Wendsee, Plauer See und Möserscher See. Diese Abgeschiedenheit verleiht dem Ort einen besonderen Charakter; beim Vorbeifahren sieht man fast überall Wasser. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Kirchmöser",
+"faktencheck": "unsicher",
+"id": "549-kirchmoeser/v0.9/3",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Weichen für die ganze Welt",
+"rang": 2,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Kirchmöser",
+"steckbrief": "Ortsteil von Brandenburg an der Havel mit rund 3.600 Einwohnern, 44 km westlich von Potsdam.",
+"frage": "Wofür steht Kirchmöser?",
+"optionen": [
+"Weichen für Bahnen in aller Welt",
+"Orgeln aus eigener Werkstatt",
+"Glas aus einer Glashütte",
+"Porzellan aus eigener Manufaktur"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Glas liegt nahe, denn in der Mark gab es viele Glashütten. Kirchmöser aber steht für die Eisenbahn: Das Weichenwerk Brandenburg baut Weichen für Bahnen in aller Welt. Es ist einer der Kerne des Wirtschaftszweigs für Eisenbahnmaterial im Ort; dazu gehört ein dichtes Netz von Anschlussgleisen. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Kirchmöser; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "549-kirchmoeser/v0.9/4",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Schiene stark, Straße schwach",
+"rang": 6,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Kirchmöser",
+"steckbrief": "Ortsteil von Brandenburg an der Havel mit rund 3.600 Einwohnern, 44 km westlich von Potsdam.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Bis Kirchmöser-West fuhr einst eine Straßenbahn.",
+"Eine Autobahnauffahrt liegt direkt am Ortsrand.",
+"Der Bahnhof liegt im historischen Dorfkern."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Die Straßenbahn wirkt unwahrscheinlich für einen Ortsteil am Rand, doch sie fuhr bis Kirchmöser-West, ehe sie eingestellt wurde. Gelogen war die Autobahn: Bis zur Anschlussstelle Wollin sind es etwa 13 Kilometer, und die Verbindung nach Süden ist weniger gut ausgebaut. Kirchmöser ist ein Ort der Schiene; die Straßenanbindung ist sein Schwachpunkt. Die Lüge war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Kirchmöser",
+"faktencheck": "unsicher",
+"id": "549-kirchmoeser/v0.9/6",
+"tisch": false
+},
+{
+"facette": "POLITIK",
+"charakteristikum": "Wahlbeteiligung deutlich unter Landeswert",
+"rang": 9,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Kirchmöser",
+"steckbrief": "Ortsteil von Brandenburg an der Havel mit rund 3.600 Einwohnern, 44 km westlich von Potsdam.",
+"frage": "Bundestagswahl 2025: Im Land Brandenburg gingen 81,6 Prozent wählen. Wie lag die Wahlbeteiligung der Stadt Brandenburg an der Havel, zu der Kirchmöser gehört?",
+"optionen": [
+"gleich hoch oder höher als im Land",
+"bis unter 3 Prozentpunkte niedriger",
+"3 bis unter 6 Prozentpunkte niedriger",
+"6 Prozentpunkte oder mehr niedriger"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Drei bis sechs Punkte klingen schon nach viel – es waren noch mehr. Die Stadt Brandenburg an der Havel, zu der Kirchmöser gehört, kam auf 75 Prozent, das Land auf 81,6 Prozent: 6,6 Punkte weniger. Ein eigener Wert für Kirchmöser liegt nicht vor; die Zahl gilt für die ganze Stadt. Richtig war 4.",
+"quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23; Landeswert: Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes.",
+"faktencheck": "korrigiert",
+"id": "549-kirchmoeser/v0.9/7",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Drehort eines Petzold-Films",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Kirchmöser",
+"steckbrief": "Ortsteil von Brandenburg an der Havel mit rund 3.600 Einwohnern, 44 km westlich von Potsdam.",
+"frage": "Teile des Films „Barbara“ wurden in Kirchmöser gedreht. Wer führte bei diesem Film Regie?",
+"optionen": [
+"Regie führte Andreas Dresen.",
+"Regie führte Leander Haußmann.",
+"Regie führte Christian Petzold.",
+"Regie führte Florian Henckel von Donnersmarck."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Florian Henckel von Donnersmarck liegt nahe, weil sein Film über die DDR weltberühmt wurde. ‚Barbara‘ stammt aber von Christian Petzold, und Teile davon entstanden in Kirchmöser. Für einen kleinen Ortsteil ist ein Film dieses Regisseurs eine Spur, die hängen bleibt. Richtig war 3.",
+"quelle": "filmportal.de; Falter, 14.03.2012.",
+"faktencheck": "korrigiert",
+"id": "549-kirchmoeser/v0.9/8",
+"tisch": false
+}
+],
+"anschluss_von": "548-brandenburg",
+"anschluss": [
+"Seit 1952 gehört Kirchmöser zu Brandenburg an der Havel.",
+"Die Stadt Brandenburg an der Havel übernahm 2003 Kirchmösers Industriegelände."
+],
+"anschluesse": {
+"548-brandenburg": [
+"Seit 1952 gehört Kirchmöser zu Brandenburg an der Havel.",
+"Die Stadt Brandenburg an der Havel übernahm 2003 Kirchmösers Industriegelände."
+]
+},
+"ags": "12051000",
+"ortsteil": true,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Ortsteil im Westen von Brandenburg an der Havel, auf einer Halbinsel zwischen Havelseen, 32 Meter hoch, Mühlenberg 60 Meter."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Früher das Bauerndorf Möser; die Pulverfabrik im Ersten Weltkrieg machte es zum Industrierevier, seit 1952 Teil der Stadt."
+},
+{
+"facette": "ALLTAG",
+"text": "Eisenbahnindustrie: Weichenwerk, Betonschwellenwerk, Bahnstromkraftwerk und ein Hauptstandort der DB Systemtechnik."
+},
+{
+"facette": "FREIZEIT",
+"text": "18 Kilometer Ufer mit Sportboothäfen und Badestellen, Industrielehrpfad, Aussichtsturm Mühlenberg, Museumslok, Wasserturm als Wahrzeichen."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof Kirchmöser an der Strecke Berlin–Magdeburg; Straße über die Seegartenbrücke nach Norden zur Bundesstraße 1."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025 in der Stadt Brandenburg an der Havel: AfD vorn mit 29,6 Prozent, vor SPD und CDU."
+}
+],
+"km_vom_vorigen": 9.9
+},
+{
+"slug": "550-wusterwitz",
+"name": "Wusterwitz",
+"lat": 52.37083,
+"lon": 12.38472,
+"karten": [
+{
+"facette": "ALLTAG",
+"charakteristikum": "Holländerwindmühle im Dorf am See",
+"rang": 7,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Wusterwitz",
+"steckbrief": "Rund 2.850 Einwohner, 46 km westlich von Potsdam.",
+"frage": "Welches dieser vier Dinge gibt es in Wusterwitz?",
+"optionen": [
+"eine Holländerwindmühle",
+"eine Brauerei",
+"ein Weingut",
+"ein Technikmuseum"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Eine Brauerei liegt nahe, denn viele Dörfer brauten früher eigenes Bier. Wusterwitz aber hat eine Holländerwindmühle: Bei diesem Typ dreht sich nur die Haube mit den Flügeln in den Wind. 1876 entstanden zwei, am Eggersberg und an der Mühlenstraße. Eine steht noch am Mühlenweg und ist heute Baudenkmal. Richtig war 1.",
+"quelle": "Gemeinde-Webseite amt-wusterwitz.de/seite/91349/geschichte.html; Brandenburgisches Landesamt für Denkmalpflege (Denkmal 09190547)",
+"faktencheck": "korrigiert",
+"id": "550-wusterwitz/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Dorf, an einen Siedlungsunternehmer übergeben",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wusterwitz",
+"steckbrief": "Rund 2.850 Einwohner, 46 km westlich von Potsdam.",
+"frage": "Wie begann laut Ortsgeschichte die deutsche Besiedlung von Wusterwitz?",
+"optionen": [
+"Ein Kurfürst holte Glaubensflüchtlinge aus Frankreich ins Land.",
+"Ein Erzbischof übergab das Dorf einem Siedlungsunternehmer.",
+"Ein Ritter siedelte Bauern um seine Burg an.",
+"Der König schickte ausgediente Soldaten als Siedler."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Ritter mit Burg liegt nahe, denn viele Dörfer entstanden im Schutz einer Burg. Wusterwitz aber gab es schon: Erzbischof Wichmann von Magdeburg übergab das eroberte Dorf Wosterwitze an Heinrich den Flamländer, einen Lokator, also Unternehmer, der Siedler anwarb. Das gehörte zur Eindeutschung des Gebiets unter Wichmann. Das Dorf am See ist damit älter als seine deutsche Geschichte. Richtig war 2.",
+"quelle": "Gemeinde-Webseite amt-wusterwitz.de/seite/91349/geschichte.html",
+"faktencheck": "korrigiert",
+"id": "550-wusterwitz/v0.9/2",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Wanderweg, benannt nach dem Fiener Bruch",
+"rang": 9,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Wusterwitz",
+"steckbrief": "Rund 2.850 Einwohner, 46 km westlich von Potsdam.",
+"frage": "Welches dieser vier Dinge gibt es in Wusterwitz?",
+"optionen": [
+"ein Hallenbad mit Saunalandschaft",
+"ein Freilichtmuseum mit Bauernhäusern",
+"ein Wanderweg, benannt nach einem Bruch",
+"ein Thermalbad mit Solebecken"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Bad liegt nahe, denn Wusterwitz liegt an einem großen See. Es gibt aber den Fiener-Bruch-Havel-Wanderweg. Ein Bruch ist eine sumpfige Niederung; das Fiener Bruch wurde einst trockengelegt. Der Weg verbindet dem Namen nach Bruchland und Havel. Für einen Ort mit knapp 3.000 Einwohnern liegt so Landschaftsgeschichte direkt vor der Haustür. Richtig war 3.",
+"quelle": "Gemeinde-Webseite amt-wusterwitz.de/seite/91349/geschichte.html; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "550-wusterwitz/v0.9/3",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Kanalbrücke, gesprengt von eigenen Truppen",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wusterwitz",
+"steckbrief": "Rund 2.850 Einwohner, 46 km westlich von Potsdam.",
+"frage": "Am 5. Mai 1945 wurde die Kanalbrücke von Wusterwitz zerstört. Wie kam es dazu?",
+"optionen": [
+"Sowjetische Artillerie zerstörte sie beim Vormarsch.",
+"Alliierte Bomber trafen sie bei einem Luftangriff.",
+"Dorfbewohner rissen sie gegen Plünderer ab.",
+"Offiziere der Wehrmacht sprengten sie."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Sowjetischer Beschuss liegt nahe, denn die Rote Armee rückte damals vor. Gesprengt haben die Kanalbrücke aber Offiziere der Wehrmacht, mitten in der Nacht: Abziehende Truppen zerstörten oft Brücken, um Verfolger aufzuhalten. Danach behalf man sich mit einer hölzernen Notbrücke. In einem Ort am Kanal ist eine Brücke kein Nebenschauplatz, sondern der Weg zum Nachbarn. Richtig war 4.",
+"quelle": "Gemeinde-Webseite amt-wusterwitz.de/seite/91349/geschichte.html",
+"faktencheck": "bestätigt",
+"id": "550-wusterwitz/v0.9/4",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Grenzort zu Sachsen-Anhalt",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wusterwitz",
+"steckbrief": "Rund 2.850 Einwohner, 46 km westlich von Potsdam.",
+"frage": "Was findet man an der Westgrenze der Gemeinde Wusterwitz?",
+"optionen": [
+"Dort beginnt das Land Sachsen-Anhalt.",
+"Dort liegt das Ufer des Wusterwitzer Sees.",
+"Dort bildet der Elbe-Havel-Kanal die Grenze.",
+"Dort fließt die Havel als Grenzfluss."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Der See liegt nahe, er trägt ja den Ortsnamen. Im Westen grenzt Wusterwitz aber an das Land Sachsen-Anhalt, im Norden an den Elbe-Havel-Kanal, im Süden an die alte Heerstraße. Wusterwitz ist damit ein brandenburgischer Grenzort: Wer westwärts weiterfährt, wechselt bald das Bundesland. Richtig war 1.",
+"quelle": "Gemeinde-Webseite amt-wusterwitz.de/seite/91349/geschichte.html",
+"faktencheck": "bestätigt",
+"id": "550-wusterwitz/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "romanische Feldsteinkirche als Wahrzeichen",
+"rang": 8,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Wusterwitz",
+"steckbrief": "Rund 2.850 Einwohner, 46 km westlich von Potsdam.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Am Roten Platz wurden einst Friedenseichen gepflanzt.",
+"Das Neue Forum gründete sich unter dem Dach der Kirche.",
+"Die alte Dorfkirche ist aus rotem Backstein gemauert."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Backstein liegt nahe, denn viele Kirchen der Mark sind rot gemauert. Die Dorfkirche von Wusterwitz ist aber aus Feldsteinen, einst als Wehrkirche gebaut. Friedenseichen und Neues Forum stimmen. Neben dem See nennt die Gemeinde gerade diese Feldsteinkirche charakteristisch für den Ort. Die Lüge war 3.",
+"quelle": "Gemeinde-Webseite amt-wusterwitz.de/seite/91349/geschichte.html",
+"faktencheck": "korrigiert",
+"id": "550-wusterwitz/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "viel Fläche für knapp 3.000 Menschen",
+"rang": 10,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Wusterwitz",
+"steckbrief": "Rund 2.850 Einwohner, 46 km westlich von Potsdam.",
+"frage": "Wie groß ist das Gemeindegebiet von Wusterwitz?",
+"optionen": [
+"unter 10 km²",
+"10 bis unter 20 km²",
+"20 bis unter 30 km²",
+"30 km² und mehr"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Weniger liegt nahe, denn ein Ort mit knapp 3.000 Einwohnern wirkt klein. Die Gemeinde misst aber 23,77 Quadratkilometer. Bei rund 2.850 Einwohnern sind das etwa 120 Menschen je Quadratkilometer: dörflich dünn besiedelt, mit viel Raum um den Ort. Richtig war 3.",
+"quelle": "GRUNDDATEN, Wikidata P2046; Einwohner Wikidata P1082, Stand 2025-12-31; Dichte berechnet",
+"faktencheck": "bestätigt",
+"id": "550-wusterwitz/v0.9/7",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Nervenheilanstalt im Dorf",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wusterwitz",
+"steckbrief": "Rund 2.850 Einwohner, 46 km westlich von Potsdam.",
+"frage": "Dr. Bünger ließ in Wusterwitz eine Heilanstalt bauen, eröffnet 1905. Für wen war sie gedacht?",
+"optionen": [
+"Sie nahm Lungenkranke zur Liegekur auf.",
+"Sie behandelte Nerven- und Gemütskranke.",
+"Sie versorgte Augenkranke nach Operationen.",
+"Sie diente Wöchnerinnen als Entbindungsheim."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Lungenkranke liegen nahe, denn um die Jahrhundertwende entstanden viele Heilstätten in Kiefernwäldern. Dr. Büngers Anstalt aber behandelte Nerven- und Gemütskranke; gemütskrank sagte man damals für seelisch krank. Ländliche Ruhe galt damals als heilsam. So war das Ziegeleidorf am See auch ein Ort der Heilung. Richtig war 2.",
+"quelle": "Gemeinde-Webseite amt-wusterwitz.de/seite/91349/geschichte.html",
+"faktencheck": "bestätigt",
+"id": "550-wusterwitz/v0.9/8",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Festwiese auf altem Ziegeleigelände",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wusterwitz",
+"steckbrief": "Rund 2.850 Einwohner, 46 km westlich von Potsdam.",
+"frage": "Auf dem Gelände der heutigen Festwiese von Wusterwitz entstand 1860 ein Betrieb. Welcher?",
+"optionen": [
+"Dort lag eine Gerberei am Wasser.",
+"Dort verarbeitete eine Zuckerfabrik Rüben.",
+"Dort sägte ein Sägewerk Stämme zu Brettern.",
+"Dort brannte eine Ziegelei Ziegel."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Sägewerk liegt nahe, solche Betriebe gab es früher in vielen Dörfern. Auf dem Gelände der heutigen Festwiese entstand aber eine Ziegelei. Die Ortsgeschichte nennt mehrere Ziegeleien, eine davon an der Südspitze des Sees. Wo Wusterwitz heute feiert, wurden einst Ziegel gebrannt. Richtig war 4.",
+"quelle": "Gemeinde-Webseite amt-wusterwitz.de/seite/91349/geschichte.html",
+"faktencheck": "korrigiert",
+"id": "550-wusterwitz/v0.9/9",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Grundschule nach einem Puppenspieler benannt",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wusterwitz",
+"steckbrief": "Rund 2.850 Einwohner, 46 km westlich von Potsdam.",
+"frage": "Die Grundschule von Wusterwitz trägt den Namen eines Mannes aus dem Ort. Was war er?",
+"optionen": [
+"Er war ein Puppenspieler.",
+"Er war ein Chronist der Mark.",
+"Er war Arzt und Urgeschichtsforscher.",
+"Er war als „komischer Radfahrer“ bekannt."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Der Chronist liegt nahe, Geschichtsschreiber sind beliebte Namensgeber für Schulen. Die Wilhelm-Götze-Schule ehrt aber einen Puppenspieler, 1871 in Großwusterwitz geboren, wie der Ort früher hieß. Er zog mit einem Wandertheater übers Land und war auch Holzschnitzer. Ein Chronist und ein Arzt und Urgeschichtsforscher gehören ebenfalls zur Ortsgeschichte. Für knapp 3.000 Einwohner eine bunte Reihe. Richtig war 1.",
+"quelle": "Volksstimme (Genthin); Schulportal Brandenburg; Wikipedia de.wikipedia.org/wiki/Wusterwitz",
+"faktencheck": "korrigiert",
+"id": "550-wusterwitz/v0.9/10",
+"tisch": false
+}
+],
+"anschluss_von": "549-kirchmoeser",
+"anschluss": [
+"Die Pulverfabrik Kirchmöser war wichtiger Arbeitgeber für Wusterwitz."
+],
+"anschluesse": {
+"549-kirchmoeser": [
+"Die Pulverfabrik Kirchmöser war wichtiger Arbeitgeber für Wusterwitz."
+]
+},
+"ags": "12069688",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Rund 2.850 Einwohner auf knapp 24 Quadratkilometern, am 175 Hektar großen Wusterwitzer See, dazu der Spitzer Berg (47 m)."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Ab 1159 deutsch besiedelt, früher Groß Wusterwitz genannt; im Wappen schwimmt ein silberner Schwan."
+},
+{
+"facette": "ALLTAG",
+"text": "Früher Ziegeleien, eine Schiffswerft und Holländermühlen; heute Sitz des Amtes Wusterwitz mit Bensdorf und Rosenau."
+},
+{
+"facette": "FREIZEIT",
+"text": "Vereine fürs Segeln und Angeln, eine Marina am See, Elbe-Havel-Radweg, Bunter Dörferweg, Historische Stadtkerne Route 4."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof Wusterwitz an der Strecke Berlin–Magdeburg, Schleuse am Elbe-Havel-Kanal, Partnergemeinde Erlensee in Hessen."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025 im Amt Wusterwitz: AfD vorn mit 36,2 Prozent, Wahlbeteiligung 85,3 Prozent, im Land 81,6."
+}
+],
+"km_vom_vorigen": 2.6
+},
+{
+"slug": "551-genthin",
+"name": "Genthin",
+"lat": 52.40667,
+"lon": 12.15917,
+"karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Kreismuseum mit Sammlung eines Landarztes",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Genthin",
+"steckbrief": "Rund 13.400 Einwohner, 47 km nordöstlich von Magdeburg.",
+"frage": "Das Kreismuseum Jerichower Land besitzt die Sammlung Stimming mit Urnen und Grabbeigaben aus dem Havelland. Wie kam sie ins Museum?",
+"optionen": [
+"Der Sammler vermachte sie testamentarisch.",
+"Sie wurde bei der Bodenreform beschlagnahmt.",
+"Das Landesmuseum in Halle lieh sie aus.",
+"Das Museum kaufte sie dem Sammler ab."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Das Museum kaufte Ende der 1920er Jahre die Privatsammlung des Wusterwitzer Sammlers Richard Stimming an. Ein Vermächtnis liegt nahe, denn viele Museen leben von Erbschaften; Stimming starb aber erst 1936. Seine Funde reichen von der Bronzezeit bis in die Völkerwanderungszeit und stammen aus Orten an der Havel wie Wusterwitz und Schermen. Richtig war 4.",
+"quelle": "Kreismuseum Jerichower Land, st.museum-digital.de (Sammlung Stimming)",
+"faktencheck": "korrigiert",
+"id": "551-genthin/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "schwerstes Eisenbahnunglück Deutschlands",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Genthin",
+"steckbrief": "Rund 13.400 Einwohner, 47 km nordöstlich von Magdeburg.",
+"frage": "Im Bahnhof Genthin geschah das Unglück, das als schwerstes der deutschen Eisenbahngeschichte gilt. Wann?",
+"optionen": [
+"Es geschah kurz vor Weihnachten 1939.",
+"Es geschah im Revolutionsjahr 1848.",
+"Es geschah im Sommer 1912.",
+"Es geschah im Nachkriegswinter 1946."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Das Unglück geschah am 22. Dezember 1939 auf dem Bahnhof Genthin, kurz vor Weihnachten im ersten Kriegswinter. Die frühe Dampfzeit liegt nahe, weil man schwere Unglücke mit junger Technik verbindet; doch dieses Unglück geschah erst im Zweiten Weltkrieg. Am selben Tag verunglückte auch bei Kluftern am Bodensee ein Zug, ein schwarzer Tag für die deutsche Eisenbahn. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.stadt-genthin.de/seite/44370/stadtgeschichte.html; Landesarchiv Sachsen-Anhalt; Schwäbische Zeitung",
+"faktencheck": "korrigiert",
+"id": "551-genthin/v0.9/2",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Waschmittelstadt mit Persil-Tradition",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Genthin",
+"steckbrief": "Rund 13.400 Einwohner, 47 km nordöstlich von Magdeburg.",
+"frage": "Auf dem Genthiner Marktplatz steht eine Uhr mit dem Bild einer Dame. Woran erinnert sie?",
+"optionen": [
+"Sie ehrt eine Wohltäterin der Stadt.",
+"Sie erinnert an die Waschmittelherstellung der Stadt.",
+"Sie zeigt die Weiße Frau einer Ortssage.",
+"Sie ehrt die Schwestern des früheren Krankenhauses."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Es ist die Persil-Uhr mit der Persil-Dame, einer Werbefigur von 1922. Henkel stellte solche Uhren in Städten auf, in denen Persil hergestellt wurde. Eine Dame auf dem Markt lässt an eine Wohltäterin denken, doch diese ist eine Werbeikone. Henkel gründete 1921 in Genthin ein Werk, ab 1923 entstand hier Persil; zu DDR-Zeiten hieß es VEB Waschmittelwerk Genthin. Richtig war 2.",
+"quelle": "Volksstimme; Landesarchiv Sachsen-Anhalt",
+"faktencheck": "korrigiert",
+"id": "551-genthin/v0.9/3",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Großtrappen-Brutgebiet im Fiener Bruch",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Genthin",
+"steckbrief": "Rund 13.400 Einwohner, 47 km nordöstlich von Magdeburg.",
+"frage": "Das Fiener Bruch im Genthiner Stadtgebiet ist eines von nur noch drei deutschen Brutgebieten eines bedrohten Vogels. Welches?",
+"optionen": [
+"Der Kranich hat hier eines seiner letzten Brutgebiete.",
+"Der Schwarzstorch hat hier eines seiner letzten Brutgebiete.",
+"Die Großtrappe hat hier eines ihrer letzten Brutgebiete.",
+"Der Seeadler hat hier eines seiner letzten Brutgebiete."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Im Fiener Bruch brütet die Großtrappe, einer der schwersten flugfähigen Vögel und in Deutschland stark bedroht. Der Kranich liegt nahe, weil man feuchte Niederungen mit Kranichen verbindet. Die beiden anderen Brutgebiete liegen in Brandenburg, im Havelländischen Luch und in den Belziger Landschaftswiesen. Das Bruch ist EU-Vogelschutzgebiet. Richtig war 3.",
+"quelle": "Landesamt für Umwelt Brandenburg, lfu.brandenburg.de",
+"faktencheck": "korrigiert",
+"id": "551-genthin/v0.9/4",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Kanal mitten durch die Stadt",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Genthin",
+"steckbrief": "Rund 13.400 Einwohner, 47 km nordöstlich von Magdeburg.",
+"frage": "Der Plauer Kanal durch Genthin verkürzte im 18. Jahrhundert einen Schiffsweg erheblich. Welchen?",
+"optionen": [
+"Er verkürzte den Weg von Stettin nach Berlin.",
+"Er verkürzte den Weg von Magdeburg nach Hamburg.",
+"Er verkürzte den Weg von Breslau nach Berlin.",
+"Er verkürzte den Weg von Berlin nach Magdeburg."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Der Plauer Kanal, gebaut 1743 bis 1746, verkürzte den Schiffsweg zwischen Berlin und Magdeburg. Magdeburg–Hamburg liegt nahe, weil beide Städte an der Elbe liegen; doch dazwischen fahren Schiffe einfach flussabwärts. Ab 1865 bekam der Kanal Anschluss an den Ihlekanal, um 1930 wurde er bei Altenplathow begradigt. Schon 1885 gründete Adolph Schütze hier die erste Genthiner Werft. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.stadt-genthin.de/seite/44370/stadtgeschichte.html; Volksstimme",
+"faktencheck": "korrigiert",
+"id": "551-genthin/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Gottesmutter im Stadtwappen",
+"rang": 6,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Genthin",
+"steckbrief": "Rund 13.400 Einwohner, 47 km nordöstlich von Magdeburg.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Das Stadtwappen zeigt einen Schiffer am Steuerruder.",
+"Schwedische Soldaten brannten die Stadt einst völlig nieder.",
+"Eine Kreisreform kostete Genthin seine Rolle als Kreisstadt."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Das Wappen zeigt im roten, goldbordierten Schild die goldgekrönte Gottesmutter mit dem Kind auf dem Arm. Ein Schiffer liegt nahe, weil der Bau des Plauer Kanals zur Stadtgeschichte gehört. Wahr sind die anderen: Schwedische Soldaten äscherten die Stadt gänzlich ein, und als sich die Landkreise Genthin und Burg vereinigten, wurde Burg Kreisstadt. Die Gottesmutter steht auch mitten auf der rot-gelben Stadtfahne. Die Lüge war 1.",
+"quelle": "Gemeinde-Webseite, www.stadt-genthin.de/seite/44490/wappen.html; Gemeinde-Webseite, www.stadt-genthin.de/seite/44370/stadtgeschichte.html",
+"faktencheck": "korrigiert",
+"id": "551-genthin/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "riesiges, dünn besiedeltes Stadtgebiet",
+"rang": 7,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Genthin",
+"steckbrief": "Rund 13.400 Einwohner, 47 km nordöstlich von Magdeburg; zur Stadt gehören mehrere Dörfer.",
+"frage": "Wie groß ist das gesamte Stadtgebiet von Genthin?",
+"optionen": [
+"unter 150 km²",
+"150 bis unter 300 km²",
+"300 bis unter 450 km²",
+"450 km² und mehr"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Genthin umfasst gut 230 Quadratkilometer. Unter 150 liegt nahe, weil eine Kleinstadt selten so viel Fläche hat; doch zur Stadt gehören Dörfer wie Tucheim, Parchen, Gladau, Paplitz und Mützel. Mit rund 58 Einwohnern je Quadratkilometer ist Genthin dünn besiedelt; zum Stadtgebiet gehört auch das Fiener Bruch. Richtig war 2.",
+"quelle": "Wikidata P2046; Altbestand staedte.json; Dichte berechnet aus Einwohnern (Wikidata P1082, Stand 2025-12-31) und Fläche; Ortsteile: Gemeinde-Webseite, www.stadt-genthin.de/seite/44370/stadtgeschichte.html; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "551-genthin/v0.9/7",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Industrie begann mit Zichorie",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Genthin",
+"steckbrief": "Rund 13.400 Einwohner, 47 km nordöstlich von Magdeburg.",
+"frage": "In Altenplathow, heute ein Teil Genthins, gründete ein Magdeburger Kaufmann die Fabrik, mit der Genthins Industrialisierung begonnen haben soll. Was stellte sie her?",
+"optionen": [
+"Sie webte Tuch für das Militär.",
+"Sie brannte Ziegel für neue Häuser.",
+"Sie stellte Zichorie her.",
+"Sie goss Glocken für die Kirchen."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Der Magdeburger Kaufmann Karl Pieschel gründete eine Zichorienfabrik; aus Zichorie machte man Kaffee-Ersatz. Tuch liegt nahe, weil Genthin Garnisonsstadt war und Soldaten Uniformen brauchten. Pieschel besaß in Altenplathow auch eine Windmühle, und später nennen Akten einen Rittergutsbesitzer „von Pieschel“. Der Pieschelsche Mühlturm trägt den Namen bis heute. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.stadt-genthin.de/seite/44370/stadtgeschichte.html; Landesarchiv Sachsen-Anhalt",
+"faktencheck": "korrigiert",
+"id": "551-genthin/v0.9/8",
+"tisch": false
+}
+],
+"anschluss_von": "550-wusterwitz",
+"anschluss": [
+"Genthin hat fast fünfmal so viele Einwohner wie Wusterwitz.",
+"Wusterwitz gehört zu Potsdam-Mittelmark, Genthin zum Jerichower Land."
+],
+"anschluesse": {
+"550-wusterwitz": [
+"Genthin hat fast fünfmal so viele Einwohner wie Wusterwitz.",
+"Wusterwitz gehört zu Potsdam-Mittelmark, Genthin zum Jerichower Land."
+]
+},
+"ags": "15086040",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Genthin liegt östlich der Elbe am Elbe-Havel-Kanal, 47 km nordöstlich von Magdeburg, gut 230 Quadratkilometer groß."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Erstmals 1171 urkundlich erwähnt, bis zur Kreisreform 1994 Kreisstadt; im Stadtgebiet liegt die Alte Burg."
+},
+{
+"facette": "ALLTAG",
+"text": "Rund 13.400 Einwohner, nur 58 je Quadratkilometer; Industriepark Waschmittelwerk, Werft am Kanal, Gewerbegebiete Nord und Süd."
+},
+{
+"facette": "FREIZEIT",
+"text": "Sport- und Schwimmhalle, Kreismuseum, Waschmittelmuseum, Union-Kino, Radrennbahn, Elbe-Havel-Radweg, Parchener Windmühle und Sportboothafen."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof an der Strecke Berlin–Magdeburg, Kreuzung von B 1 und B 107; Partnerstädte Datteln und Radlin."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: AfD 36,4 Prozent vor CDU 18,6 Prozent; Wahlbeteiligung 74,6 Prozent, unter dem Landeswert 77,7."
+}
+],
+"km_vom_vorigen": 15.8
+},
+{
+"slug": "552-guesen",
+"name": "Güsen",
+"lat": 52.34833,
+"lon": 11.97639,
+"karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Bürgerverein kaufte den Bahnhof",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Güsen",
+"steckbrief": "Güsen hat rund 1.800 Einwohner und liegt als Ortsteil von Elbe-Parey 34 km nordöstlich von Magdeburg.",
+"frage": "Das Empfangsgebäude des Bahnhofs Güsen hat einen neuen Besitzer gefunden. Wer hat es gekauft?",
+"optionen": [
+"Die Gemeinde kaufte es als Bürgerhaus.",
+"Ein Investor kaufte es für Ferienwohnungen.",
+"Ein Künstlerpaar kaufte es als Atelier.",
+"Ein Eisenbahnverein aus dem Ort kaufte es."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Dass die Gemeinde zugreift, liegt nahe, denn so retten manche Orte ihre alten Bahnhöfe. In Güsen aber kaufte 2022 der Verein Bürgerbahnhof Güsen das Empfangsgebäude, kurz bevor es versteigert werden sollte. Der Verein hat dort heute seine Räume. Für einen Ort mit rund 1.800 Einwohnern ist das bemerkenswert: Hier nehmen Bürger ihren Bahnhof selbst in die Hand. Richtig war 4.",
+"quelle": "Volksstimme, 30.03.2022; Einwohner: dewiki Infobox, Stand 2023-12",
+"faktencheck": "korrigiert",
+"id": "552-guesen/v0.9/2",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Name heißt „mitten im Wald“",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Güsen",
+"steckbrief": "Güsen ist ein Ortsteil von Elbe-Parey mit rund 1.800 Einwohnern, 34 km nordöstlich von Magdeburg.",
+"frage": "Slawen gaben Güsen seinen Namen; Anfang des 13. Jahrhunderts hieß der Ort „Gusne“. Was bedeutet der Name?",
+"optionen": [
+"Er bedeutet „mitten im Wald“.",
+"Er bedeutet „Ort an der Furt“.",
+"Er bedeutet „Siedlung auf dem Sand“.",
+"Er bedeutet „Ort bei den Linden“."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. „Ort an der Furt“ klingt plausibel, denn viele Ortsnamen erzählen von Flussübergängen. Doch der slawische Name meint „mitten im Wald“: Güsen entstand als Rodungsstätte, also auf freigeschlagenem Waldboden. Noch heute ist der Ort in Laub- und Mischwälder eingebettet; der Name passt also bis heute. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Güsen",
+"faktencheck": "unsicher",
+"id": "552-guesen/v0.9/3",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Sprengstoffwerk lieferte Grundstoff für Kunstseide",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Güsen",
+"steckbrief": "Güsen hat rund 1.800 Einwohner und liegt 34 km nordöstlich von Magdeburg.",
+"frage": "Südlich von Güsen lag eine Sprengstoff-Fabrik. Was stellte sie nach dem Ersten Weltkrieg her?",
+"optionen": [
+"Sie stellte Kunstdünger für die Landwirtschaft her.",
+"Sie lieferte Grundstoff für Fotochemie und Kunstseide.",
+"Sie stellte Seife und Waschmittel her.",
+"Sie fertigte Streichhölzer für den Haushalt."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Kunstdünger liegt nahe, denn aus Sprengstoffwerken wurden nach Kriegen oft Düngerfabriken. Bei Güsen aber lieferte das Werk der Deutschen Sprengstoff AG Nitrozellulose, einen aus Zellstoff gewonnenen Grundstoff, für Fotochemie und Kunstseide. Es siedelte sich wegen der günstigen Verkehrslage zwischen Berlin und Magdeburg an. Mehrere Hundert Beschäftigte sind viel für einen Ort, der heute rund 1.800 Einwohner hat. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Güsen; Einwohner: dewiki Infobox, Stand 2023-12",
+"faktencheck": "unsicher",
+"id": "552-guesen/v0.9/4",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Munitionsfabrik, danach sowjetisches Treibstofflager",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Güsen",
+"steckbrief": "Güsen ist ein Ortsteil von Elbe-Parey mit rund 1.800 Einwohnern, 34 km nordöstlich von Magdeburg.",
+"frage": "Die Sowjetunion demontierte die Munitionsfabrik bei Güsen nach dem Zweiten Weltkrieg vollständig. Wofür nutzten ihre Streitkräfte das Gelände danach?",
+"optionen": [
+"Sie legten dort einen Flugplatz an.",
+"Sie richteten dort ein Lazarett ein.",
+"Sie lagerten dort Treibstoff und Schmierstoffe.",
+"Sie bauten dort eine Abhörstation."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Flugplatz klingt plausibel, denn sowjetische Truppen unterhielten in der DDR viele Stützpunkte. Doch aus dem Zweigwerk der Dynamit AG wurde ein Tank- und Schmierstofflager. Das Werk hatte Hunderte Gebäude, getarnte Stahlbetonbunker und ein eigenes Gleisnetz. Südlich von Güsen blieb das Gelände so militärisch genutzt – viel Militärgeschichte für einen Ort mit heute rund 1.800 Einwohnern. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Güsen; Einwohner: dewiki Infobox, Stand 2023-12",
+"faktencheck": "unsicher",
+"id": "552-guesen/v0.9/5",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "kleiner Ort als früherer Bahnknoten",
+"rang": 4,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Güsen",
+"steckbrief": "Güsen hat rund 1.800 Einwohner und liegt als Ortsteil von Elbe-Parey 34 km nordöstlich von Magdeburg.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Güsen liegt an der Bahnstrecke Berlin–Magdeburg.",
+"Güsen bekam seinen Bahnhof erst zu DDR-Zeiten.",
+"Von Güsen führte einst eine Strecke nach Ziesar."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. DDR-Zeiten wirken plausibel, weil Güsen nur ein kleiner Ort ist. Doch Güsen hatte seinen Bahnhof an der Strecke Magdeburg–Berlin schon lange vorher, und um 1916 kam die Kleinbahn nach Ziesar hinzu. Heute hält hier der Regionalexpress nach Magdeburg und Berlin – für einen Ort mit rund 1.800 Einwohnern eine erstaunliche Eisenbahnrolle. Die Lüge war 2.",
+"quelle": "Volksstimme; Landesarchiv Sachsen-Anhalt, Kleinbahn Ziesar–Güsen (1916); Einwohner: dewiki Infobox, Stand 2023-12",
+"faktencheck": "korrigiert",
+"id": "552-guesen/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "dünn besiedelter Ort auf großer Fläche",
+"rang": 8,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Güsen",
+"steckbrief": "Güsen ist ein Ortsteil von Elbe-Parey mit rund 1.800 Einwohnern, 34 km nordöstlich von Magdeburg.",
+"frage": "Wie viele Einwohner leben in Güsen durchschnittlich auf einem Quadratkilometer?",
+"optionen": [
+"unter 100",
+"100 bis unter 250",
+"250 bis unter 500",
+"500 und mehr"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Rund 1.800 Einwohner klingen nach einem dichten Dorf, deshalb schätzen viele höher. Doch zu Güsen gehören gut 23 Quadratkilometer, und so kommen nur rund 76 Menschen auf einen Quadratkilometer. Das ist ein ländlicher Wert, wie er zu einem Dorf 34 Kilometer vor Magdeburg passt. Richtig war 1.",
+"quelle": "GRUNDDATEN, berechnet aus Einwohnern (dewiki Infobox, Stand 2023-12) und Fläche (Wikidata P2046)",
+"faktencheck": "bestätigt",
+"id": "552-guesen/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Fachwerkkirche mit spitzem Backsteinturm",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Güsen",
+"steckbrief": "Güsen ist ein Ortsteil von Elbe-Parey mit rund 1.800 Einwohnern, 34 km nordöstlich von Magdeburg.",
+"frage": "Die Dorfkirche Güsen ist ein rechteckiger Fachwerkbau. Wodurch wurde ihr ursprünglicher Fachwerkturm 1878/79 ersetzt?",
+"optionen": [
+"Durch einen verputzten Turm mit Zwiebelhaube.",
+"Durch einen Backsteinturm mit hohem achtseitigem Spitzhelm.",
+"Durch einen Backsteinturm mit niedrigem Satteldach.",
+"Durch einen Sandsteinturm mit Kuppel."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Zur schlichten barocken Ausstattung im Inneren würde eine Zwiebelhaube passen. Doch der ursprüngliche Fachwerkturm wich einem neoromanischen Backsteinturm mit hohem achtseitigem Spitzhelm. Das Kirchenschiff blieb ein Fachwerkbau, der Turm aber war nun aus Backstein. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.elbe-parey.de/tourismus/sehenswerte-orte/kirchen-unserer-gemeinde/",
+"faktencheck": "korrigiert",
+"id": "552-guesen/v0.9/8",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Fisch im Wappen für Elbe und Kanal",
+"rang": 9,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Güsen",
+"steckbrief": "Güsen hat rund 1.800 Einwohner und liegt 34 km nordöstlich von Magdeburg.",
+"frage": "Im Wappen von Güsen schwimmt unter einer Eiche ein silberner Fisch. Wofür steht er?",
+"optionen": [
+"Er erinnert an ein altes Fischereirecht.",
+"Er ist ein christliches Symbol der Kirche.",
+"Er erinnert an eine Sage vom Wassermann.",
+"Er verweist auf die Lage am Wasser."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein altes Fischereirecht liegt nahe, denn viele Dörfer zeigen im Wappen ihr früheres Gewerbe. Für Güsen verweist der Fisch aber auf die Lage im Stromgebiet der Elbe und am Elbe-Havel-Kanal. Wer über die Brücke nach Zerben fährt, quert genau dieses Wasser. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Güsen",
+"faktencheck": "unsicher",
+"id": "552-guesen/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "551-genthin",
+"anschluss": [
+"Zu DDR-Zeiten gehörte Güsen zum Kreis Genthin.",
+"Güsens Gemeinde Elbe-Parey wählte 2025 eifriger als Genthin."
+],
+"anschluesse": {
+"551-genthin": [
+"Zu DDR-Zeiten gehörte Güsen zum Kreis Genthin.",
+"Güsens Gemeinde Elbe-Parey wählte 2025 eifriger als Genthin."
+]
+},
+"ags": "15086035",
+"ortsteil": true,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Ortsteil von Elbe-Parey, 34 km nordöstlich von Magdeburg, am Elbe-Havel-Kanal, in Wald eingebettet; rund 1.800 Einwohner auf gut 23 km²."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Slawischer Name „Gusne“, lange Rittergut der Herren von Plotho, später erzbischöflich-magdeburgisch; im Wappen Eiche und Fisch."
+},
+{
+"facette": "ALLTAG",
+"text": "Früher Holzwirtschaft und Sprengstoffwerk; heute Leonhard Moll Betonwerke, Ziegelei Parey, ein Turmholländer und die Bockwindmühle Voigt."
+},
+{
+"facette": "FREIZEIT",
+"text": "Freilichtbühne, Sporthalle, Sportplatz, Handball-Club, SV Germania, Sportangler, Landfrauen, eine Diesellok als Denkmal und der ehemalige Lokschuppen."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof Güsen (b Genthin) an der Strecke Berlin–Magdeburg, Landesstraße 54 nach Parey, Grundschulzentrum der Gemeinde."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025 in Elbe-Parey: AfD 38,3 Prozent vor CDU 19,5 Prozent; Wahlbeteiligung 79,8 Prozent."
+}
+],
+"km_vom_vorigen": 14.0
+},
+{
+"slug": "553-burg",
+"name": "Burg",
+"lat": 52.2725,
+"lon": 11.855,
+"karten": [
+{
+"facette": "ALLTAG",
+"charakteristikum": "einst Europas größte Schuhfabrikation",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Burg",
+"steckbrief": "Kreisstadt mit knapp 23.000 Einwohnern, 22 km nordöstlich von Magdeburg.",
+"frage": "Ein Burger Betrieb gehörte bis in die 1930er Jahre zu den größten seiner Branche in Europa. Was wurde dort hergestellt?",
+"optionen": [
+"Dort wurden Zigarren gedreht.",
+"Dort wurden Schuhe gefertigt.",
+"Dort wurden Fahrräder montiert.",
+"Dort wurden Klaviere gebaut."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Gemeint ist die Schuhfabrik Conrad Tack & Cie. Conrad Tack begann 1883 in Burg mit der fabrikmäßigen Schuhproduktion. Bis 1938 gehörte der Betrieb zu den größten Schuhfabriken Europas; schon 1905 fertigte er rund 4000 Paar Schuhe am Tag. Fahrräder oder Zigarren liegen nahe, weil damals viele Kleinstädte solche Fabriken hatten. Für eine Stadt mit heute knapp 23.000 Einwohnern ist das ein erstaunlicher Rang. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Burg_(bei_Magdeburg)",
+"faktencheck": "korrigiert",
+"id": "553-burg/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "von Flamen gegründete Unterstadt",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Burg",
+"steckbrief": "Kreisstadt mit knapp 23.000 Einwohnern an der Ihle, 22 km nordöstlich von Magdeburg.",
+"frage": "Im Mittelalter gründeten Zuwanderer Burgs Unterstadt und bauten die romanische Nicolaikirche. Wer waren sie?",
+"optionen": [
+"Es waren Hugenotten aus Frankreich.",
+"Es waren Bergleute aus dem Harz.",
+"Es waren Siedler aus Flandern.",
+"Es waren Händler aus Lübeck."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Es waren flämische Siedler, geholt von Albrecht dem Bären und Erzbischof Wichmann, die so ihren Einfluss sichern wollten. Hugenotten liegen nahe, denn Burg hat ein Hugenottenkabinett; sie kamen aber erst unter Brandenburg-Preußen. Die Flamen bauten Deiche; Viehzucht, Bierbrauen und Wolltuch wurden Grundlage der Stadt. Beiderseits der Ihle entstanden Ober- und Unterstadt, einst getrennt verwaltet. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Burg_(bei_Magdeburg); OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "553-burg/v0.9/2",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Deutschlands ältester durchgängig betriebener Kinobau",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Burg",
+"steckbrief": "Kreisstadt mit knapp 23.000 Einwohnern, 22 km nordöstlich von Magdeburg.",
+"frage": "Ein Haus in Burg gilt als das älteste seiner Art in Deutschland, das bis heute durchgängig betrieben wird. Wofür wurde es gebaut?",
+"optionen": [
+"Es wurde als Markthalle gebaut.",
+"Es wurde als Feuerwache gebaut.",
+"Es wurde als Gasthaus mit Tanzsaal gebaut.",
+"Es wurde als Kino gebaut."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Es ist das Kino „Burg Theater“, früher Lichtspiele und Palast-Theater; es gilt als ältester durchgängig bis heute betriebener Kinozweckbau Deutschlands. Ein Tanzsaal liegt nahe, weil frühe Filme oft in Gasthaussälen liefen, doch dieses Haus war von Anfang an ein Kino. Dass ausgerechnet eine Kreisstadt diesen Rekord hält, macht jeden Kinoabend dort zu einem Stück Filmgeschichte. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Burg_(bei_Magdeburg)",
+"faktencheck": "unsicher",
+"id": "553-burg/v0.9/3",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Großsendeanlage für Lang- und Mittelwelle",
+"rang": 4,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Burg",
+"steckbrief": "Kreisstadt mit knapp 23.000 Einwohnern, 22 km nordöstlich von Magdeburg.",
+"frage": "Welches dieser vier Dinge gibt es in Burg?",
+"optionen": [
+"eine große Sendeanlage für Lang- und Mittelwelle",
+"ein Straßenbahnnetz",
+"eine Universität",
+"ein Autobahnkreuz"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Im Ortsteil Brehm entstand ab 1952 eine große Sendeanlage für Lang- und Mittelwelle mit einem 324 Meter hohen Mast. Zu DDR-Zeiten liefen von dort Propagandaprogramme wie der Soldatensender. Der Regelbetrieb endete in den 1990er Jahren, die Masten stehen aber noch. Ein Autobahnkreuz liegt nahe, weil die A 2 an Burg vorbeiführt; ein Kreuz bräuchte aber eine zweite Autobahn. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Burg_(bei_Magdeburg); OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "553-burg/v0.9/4",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Stadtpark, den die Ihle überflutet",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Burg",
+"steckbrief": "Kreisstadt mit knapp 23.000 Einwohnern, 22 km nordöstlich von Magdeburg.",
+"frage": "Der Flickschupark in Burg ist voller Teiche und steht bei Hochwasser unter Wasser. Welcher Fluss tritt dort über die Ufer?",
+"optionen": [
+"die Havel",
+"die Ihle",
+"die Saale",
+"die Ohre"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Es ist die Ihle, der Fluss, der mitten durch Burg fließt. Der Park mit seinen Teichen liegt in ihrer Aue und schließt an die Deichstraße an. Havel, Saale und Ohre sind Flüsse der Region, fließen aber nicht durch Burg. Die Stadt liegt am Höhenrand des Flämings über der Ihle- und Elbniederung; im Flickschupark sieht man, wie nah das Wasser kommt. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Burg_(bei_Magdeburg)",
+"faktencheck": "korrigiert",
+"id": "553-burg/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "kampflose Übergabe bei Kriegsende",
+"rang": 3,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Burg",
+"steckbrief": "Kreisstadt mit knapp 23.000 Einwohnern und mittelalterlichen Stadttürmen, 22 km nordöstlich von Magdeburg.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Carl von Clausewitz liegt in Burg begraben.",
+"Theodor Fontane arbeitete in Burg als Apothekenhelfer.",
+"Burg wurde Ende des Zweiten Weltkriegs heftig umkämpft."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Gelogen ist der Kampf: Burger Kommunisten, Sozialdemokraten und Bürgerliche verhandelten im Mai 1945 und übergaben die Stadt kampflos der sowjetischen Armee, um Blutvergießen und Zerstörung zu verhindern. Das Grab des Militärtheoretikers Clausewitz vermutet man eher in einer Hauptstadt, es liegt aber auf dem Burger Ostfriedhof. Eine Gedenktafel erinnert heute an die Verhandlungen zur Übergabe. Die Lüge war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Burg_(bei_Magdeburg); OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "553-burg/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Kreisstadt mit viel Land drumherum",
+"rang": 9,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Burg",
+"steckbrief": "Kreisstadt mit knapp 23.000 Einwohnern, 22 km nordöstlich von Magdeburg.",
+"frage": "Zu Burg gehören mehrere eingemeindete Ortsteile. Wie viele Einwohner kommen in der Stadt auf einen Quadratkilometer?",
+"optionen": [
+"unter 50",
+"50 bis unter 90",
+"90 bis unter 130",
+"130 bis unter 180"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Auf einen Quadratkilometer kommen rund 139 Einwohner: knapp 23.000 Menschen auf gut 164 Quadratkilometern. Mehr liegt nahe, weil man bei einer Kreisstadt an Häuser und Straßen denkt. Zum Stadtgebiet gehören aber auch die Elbaue, das Bürgerholz und der Niegripper See. Wer durch Burg fährt, ist schnell wieder im Grünen, ohne die Stadt verlassen zu haben. Richtig war 4.",
+"quelle": "GRUNDDATEN, berechnet aus Wikidata P1082 (Stand 2025-12-31) und Wikidata P2046; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "553-burg/v0.9/7",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Knäckebrotwerk mit Stadtnamen",
+"rang": 5,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Burg",
+"steckbrief": "Kreisstadt mit knapp 23.000 Einwohnern, 22 km nordöstlich von Magdeburg.",
+"frage": "Welches dieser vier Lebensmittel wird in Burg in einem eigenen Werk hergestellt?",
+"optionen": [
+"Senf",
+"Schokolade",
+"Knäckebrot",
+"Nudeln"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Die Burger Knäcke-Werke stellen Knäckebrot und Zwieback her. Gegründet hat sie der Ernährungswissenschaftler Wilhelm Kraft, der zuvor in Berlin-Lichterfelde begonnen hatte; sie gelten als die ersten ihrer Art in Deutschland. Nudeln liegen nahe, weil Burg Mühlen hat; die liefern aber Mehl, keine Nudeln. Neben Küchenmöbeln und Edelstahl zeigt das Knäckebrot, wie vielseitig Burgs Industrie ist. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Burg_(bei_Magdeburg); OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "553-burg/v0.9/8",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Rolandstadt mit erhaltenem Originalkopf",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Burg",
+"steckbrief": "Kreisstadt mit knapp 23.000 Einwohnern, 22 km nordöstlich von Magdeburg.",
+"frage": "Burg nennt sich Rolandstadt, doch der heutige Roland ist ein Nachbau. Wo befindet sich der Kopf des Originals?",
+"optionen": [
+"Er wird im Rathaus aufbewahrt.",
+"Er liegt in der Oberkirche Unser Lieben Frauen.",
+"Er ist im Hugenottenkabinett ausgestellt.",
+"Er ist im Sockel des Nachbaus eingemauert."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Der Kopf des originalen Rolands befindet sich im Historischen Rathaus. Die Figur war einst zerlegt worden; der Kopf saß ab 1861 als Büste in der Fassade des Gildehauses der Tuchmacher, bis das Haus 1970 abgerissen wurde. Eine Kirche liegt nahe, weil dort oft alte Bildwerke landen. Der heutige Roland wurde 1999 aus Sandstein neu angefertigt. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Burg_(bei_Magdeburg)",
+"faktencheck": "korrigiert",
+"id": "553-burg/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "552-guesen",
+"anschluss": [
+"Burg hat fast dreizehnmal so viele Einwohner wie Güsen.",
+"Güsens Gemeinde Elbe-Parey wählte 2025 eifriger als Burg."
+],
+"anschluesse": {
+"552-guesen": [
+"Burg hat fast dreizehnmal so viele Einwohner wie Güsen.",
+"Güsens Gemeinde Elbe-Parey wählte 2025 eifriger als Burg."
+]
+},
+"ags": "15086015",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Kreisstadt 22 km nordöstlich von Magdeburg, am Flämingrand über Ihle und Elbe; knapp 23.000 Einwohner auf 164 Quadratkilometern."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Erstmals 948 urkundlich erwähnt, von flämischen Siedlern geprägt, Geburtsort von Clausewitz und Brigitte Reimann; Beinamen Rolandstadt, Stadt der Türme."
+},
+{
+"facette": "ALLTAG",
+"text": "Früher Tuchmacherei und die riesige Schuhfabrik Tack, heute Burger Küchenmöbel, Burger Knäcke, Edelstahl und eine Bundeswehr-Garnison."
+},
+{
+"facette": "FREIZEIT",
+"text": "Kino Burg Theater, Clausewitz-Erinnerungsstätte, Hugenotten- und Zinnfigurenkabinett, Historische Gerberei, Planetarium, Schwimmhalle, Elbe-Havel-Radweg, Hexenturm und Berliner Torturm."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof Burg an der Strecke Berlin–Magdeburg, A 2, B 1, Elbe-Havel-Kanal, Helios-Klinik und die Sendeanlage Brehm."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: AfD mit 40,6 Prozent vor der CDU mit 18,8; Wahlbeteiligung 74,1 Prozent, unter dem Landeswert."
+}
+],
+"km_vom_vorigen": 11.8
+},
+{
+"slug": "554-moeser",
+"name": "Möser",
+"lat": 52.21667,
+"lon": 11.8,
+"karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Bahn wegen Schafen nach Möser verlegt",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Möser",
+"steckbrief": "Möser hat rund 8.400 Einwohner, liegt 15 km nordöstlich von Magdeburg und hat den Ortsteil Hohenwarthe.",
+"frage": "Nach dem Hochwasser 1873 wurde die Bahn Magdeburg–Burg von Hohenwarthe weg über Möser verlegt. Welchen Grund nennt die Ortsgeschichte?",
+"optionen": [
+"Hohenwarthe verlangte dafür einen eigenen Bahnhof.",
+"Die Hohenwarther sorgten sich um ihre Schafe.",
+"Hohenwarthes Fischer fürchteten um ihre Fanggründe.",
+"Ein Gutsherr wollte die Bahn an seinem Gut."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein eigener Bahnhof wäre ein typischer Dorfwunsch, doch die Ortsgeschichte nennt einen anderen Grund. Das Hochwasser hatte den Bahndamm zwischen Hohenwarthe und Niegripp durchbrochen. Die Hohenwarther weigerten sich, an der Wiederherstellung mitzuwirken, weil die Bahn so oft ihre Schafe überfahren oder erschreckt hatte. Darum wurde die Strecke von Biederitz über Möser nach Burg verlegt. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.gemeinde-moeser.de/de/gemeinde-buergerservice/ortschaften/hohenwarthe/zur-geschichte/",
+"faktencheck": "korrigiert",
+"id": "554-moeser/v0.9/2",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Fördertechnik-Hersteller zwischen Gärtnereien",
+"rang": 10,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Möser",
+"steckbrief": "Möser hat rund 8.400 Einwohner und liegt 15 km nordöstlich von Magdeburg.",
+"frage": "Welcher dieser vier Betriebe hat seinen Standort in der Gemeinde Möser?",
+"optionen": [
+"eine Brauerei",
+"ein Thermalbad",
+"ein Hersteller von Fördertechnik",
+"eine Sektkellerei"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Eine Brauerei würde man in einer Gemeinde dieser Größe am ehesten erwarten. Tatsächlich zählt Schmiedl Metall- & Fördertechnik zu den nennenswerten größeren Unternehmen von Möser; die Firma stellte Förder- und Krananlagen sowie Ausrüstung für Hüttenwerke her. Sonst prägen kleinere Handwerksbetriebe und vor allem Gärtnereien die Wirtschaft der Gemeinde mit rund 8.400 Einwohnern. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Möser; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "554-moeser/v0.9/3",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Hohenwarthe hoch über verlegter Elbe",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Möser",
+"steckbrief": "Möser hat rund 8.400 Einwohner, liegt 15 km nordöstlich von Magdeburg und hat den Ortsteil Hohenwarthe.",
+"frage": "Hohenwarthe besaß einst Land westlich der Elbe. Was trennte das Dorf davon?",
+"optionen": [
+"Ein Krieg machte die Elbe zur Grenze.",
+"Eisgang riss die Brücke über die Elbe fort.",
+"Ein Erdrutsch verschüttete den Weg ins Tal.",
+"Nach einer Flut verlegte die Elbe ihr Bett."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Eine Brücke liegt nahe, doch für seine Felder jenseits des Stroms brauchte Hohenwarthe eine Fähre. Getrennt hat das Dorf die Elbe: Nach einer außergewöhnlich großen Überschwemmung suchte sie sich ein anderes Bett. Das hochgelegene Dorf erlitt zunächst keinen Schaden, wurde aber von seinem westlichen Besitz getrennt. Hohenwarthe liegt hoch über der Elbe; Fähre, Deiche und Kanäle zeigen, wie sehr der Strom den Ort prägt. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.gemeinde-moeser.de/de/gemeinde-buergerservice/ortschaften/hohenwarthe/zur-geschichte/",
+"faktencheck": "korrigiert",
+"id": "554-moeser/v0.9/4",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Schleuse am Wasserstraßenkreuz",
+"rang": 2,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Möser",
+"steckbrief": "Möser hat rund 8.400 Einwohner und liegt 15 km nordöstlich von Magdeburg nahe der Elbe.",
+"frage": "Welches dieser vier Dinge gibt es in der Gemeinde Möser?",
+"optionen": [
+"eine Schleuse",
+"ein Hallenbad",
+"ein Schifffahrtsmuseum",
+"ein Eisenbahnmuseum"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Schifffahrtsmuseum liegt an Kanälen nahe, doch hier ist die Schifffahrt kein Museumsstück: Die Doppelsparschleuse Hohenwarthe verbindet den Mittellandkanal mit dem Elbe-Havel-Kanal und ist ein wichtiger Teil des Wasserstraßenkreuzes. Für eine Gemeinde mit rund 8.400 Einwohnern ist ein solcher Knoten der Binnenschifffahrt ungewöhnlich; die Gemeinde zählt die Schleuse zu ihren Ausflugszielen. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.gemeinde-moeser.de/de/tourismus-freizeit/ausflugsziele/; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "554-moeser/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Schloss Pietzpuhl, preußische Truppenrevue",
+"rang": 6,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Möser",
+"steckbrief": "Möser hat rund 8.400 Einwohner, liegt 15 km nordöstlich von Magdeburg und hat den Ortsteil Pietzpuhl.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Friedrich der Große hielt bei Pietzpuhl Pferderennen ab.",
+"Königin Luise war Gast im Schloss Pietzpuhl.",
+"Der Pietzpuhler Schlosspark ist im englischen Stil angelegt."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Königin Luise klingt nach Ausschmückung, doch sie war wirklich Gast im Schloss Pietzpuhl: Sie wurde dort zu einer Truppenrevue untergebracht. Gelogen waren die Pferderennen. Friedrich der Große hielt zwischen Pietzpuhl und Körbelitz jährlich eine Revue ab, eine Art Heerschau und Manöver. Pietzpuhl war Rittergut der Familie von Wulffen; Schloss und Park stehen heute unter Denkmalschutz. Die Lüge war 1.",
+"quelle": "Gemeinde-Webseite, www.gemeinde-moeser.de/de/gemeinde-buergerservice/ortschaften/pietzpuhl/zur-geschichte/",
+"faktencheck": "bestätigt",
+"id": "554-moeser/v0.9/6",
+"tisch": false
+},
+{
+"facette": "POLITIK",
+"charakteristikum": "Wahlbeteiligung weit über dem Land",
+"rang": 9,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Möser",
+"steckbrief": "Möser hat rund 8.400 Einwohner und liegt 15 km nordöstlich von Magdeburg.",
+"frage": "Bei der Bundestagswahl 2025 gingen in Sachsen-Anhalt 77,7 Prozent wählen. Wie hoch war die Wahlbeteiligung in Möser?",
+"optionen": [
+"unter 74 %",
+"74 bis unter 80 %",
+"80 bis unter 88 %",
+"88 % und mehr"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Naheliegend ist ein Wert nahe am Landesschnitt von 77,7 Prozent. Möser lag mit 86,3 Prozent aber fast neun Punkte darüber. Die Gemeinde mit rund 8.400 Einwohnern liegt nur 15 Kilometer vor Magdeburg; solche Umlandgemeinden wählen oft fleißiger als der Landesdurchschnitt. Richtig war 3.",
+"quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23",
+"faktencheck": "bestätigt",
+"id": "554-moeser/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Elbzoll in Hohenwarthe",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Möser",
+"steckbrief": "Möser hat rund 8.400 Einwohner, liegt 15 km nordöstlich von Magdeburg und hat den Ortsteil Hohenwarthe.",
+"frage": "Erzbischof Burchard III. ließ in Hohenwarthe an der Elbe ein Haus anlegen. Welchen Grund nennt die Ortsgeschichte dafür, dass die Magdeburger es angriffen?",
+"optionen": [
+"Es diente Raubrittern als Unterschlupf.",
+"Dort wurde Zoll auf ihre Elbwaren erhoben.",
+"Dort war eine Seuche ausgebrochen.",
+"Der Kaiser hatte es ihnen befohlen."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Bei einem Haus am Fluss denkt man an Raubritter. Hier aber stand ein Mauthaus: Die Zollstelle war aus Elbeu nach Hohenwarthe verlegt worden, und Burchard III. erhob dort Zoll auf Magdeburgische Güter, die auf der Elbe vorbeikamen. Deshalb griffen die Magdeburger das Haus bald an und zerstörten es. Burchard III. wurde später in einen Holzkäfig gesetzt und im Magdeburger Rathaus erschlagen. Die Elbe brachte Hohenwarthe schon im Mittelalter Streit ums Geld. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.gemeinde-moeser.de/de/gemeinde-buergerservice/ortschaften/hohenwarthe/zur-geschichte/",
+"faktencheck": "korrigiert",
+"id": "554-moeser/v0.9/8",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Hünengrab mit Riesensage",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Möser",
+"steckbrief": "Möser hat rund 8.400 Einwohner, liegt 15 km nordöstlich von Magdeburg und hat den Ortsteil Körbelitz.",
+"frage": "Bei Körbelitz liegt ein Hünengrab aus der Steinzeit. Worum stritten der Sage nach die beiden Hünen, von denen einer dort liegt?",
+"optionen": [
+"Beide wollten auf demselben Hügel bauen.",
+"Einer hatte dem anderen Vieh gestohlen.",
+"Sie stritten um einen Goldschatz.",
+"Beide wollten dieselbe Frau heiraten."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Der Bauplatz liegt nahe, denn in der Sage bauen beide Hünen bei Körbelitz Burgen. Gestritten haben sie der Sage nach um ein Hünenweib, das beide zur Frau wollten; einer schleuderte den anderen mit Findlingen nieder und begrub ihn in einer Kammer aus Steinen. Das Großsteingrab selbst ist echt: Es zeigt, dass die Gegend um Körbelitz schon in der Steinzeit besiedelt war. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.gemeinde-moeser.de/de/tourismus-freizeit/ausflugsziele/huehnengrab-koerbelitz/",
+"faktencheck": "bestätigt",
+"id": "554-moeser/v0.9/9",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Wassermühle mit Wasserrad, heute Ausflugslokal",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Möser",
+"steckbrief": "Möser hat rund 8.400 Einwohner und liegt 15 km nordöstlich von Magdeburg.",
+"frage": "Westlich von Schermen, einem Ortsteil von Möser, liegt die Bocksmühle. Woher hat sie ihren Namen?",
+"optionen": [
+"Ein Müller namens Bock mahlte hier Getreide.",
+"Am Bach weideten früher Ziegenböcke.",
+"Ein Ritter mit Bock im Wappen stiftete sie.",
+"Hier wurde Bockbier für die Bauern gebraut."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Bei „Bock“ denkt man an Ziegen oder Bockbier, doch benannt ist die Wassermühle nach dem Müller Bock, der vor allem für die Schermener Bauern Getreide mahlte. Die Beeke treibt ihr Wasserrad noch heute an. Schon früher war die Ausflugsgaststätte wegen der Nähe zum Külzauer Forst bei Besuchern aus Burg und Magdeburg beliebt; heute ist die Mühle wieder ein Ausflugslokal. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.gemeinde-moeser.de/de/tourismus-freizeit/ausflugsziele/bocksmuehle-bei-schermen/",
+"faktencheck": "korrigiert",
+"id": "554-moeser/v0.9/10",
+"tisch": false
+}
+],
+"anschluss_von": "553-burg",
+"anschluss": [
+"Möser wählte 2025 fleißiger als Burg: 86,3 gegen 74,1 Prozent.",
+"Burg hat fast dreimal so viele Einwohner wie Möser."
+],
+"anschluesse": {
+"553-burg": [
+"Möser wählte 2025 fleißiger als Burg: 86,3 gegen 74,1 Prozent.",
+"Burg hat fast dreimal so viele Einwohner wie Möser."
+]
+},
+"ags": "15086145",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Möser liegt 15 km nordöstlich von Magdeburg nahe der Elbe; Weinberg und Kapaunberg ragen aus der Flussauenlandschaft."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Sechs Dörfer bilden seit 2010 die Gemeinde; dazu gehören Schloss Pietzpuhl, das Hünengrab Körbelitz und eine optische Telegraphenstation."
+},
+{
+"facette": "ALLTAG",
+"text": "Rund 8.400 Einwohner leben auf 80 Quadratkilometern; die Wirtschaft prägen Gärtnereien, Handwerk und Fördertechnik, dazu die Lungenklinik Lostau."
+},
+{
+"facette": "FREIZEIT",
+"text": "Es gibt Elberadweg, Elbe-Havel-Radweg, Aller-Elbe-Radweg, Jakobus-Pilgerweg, Bocksmühle und einen Wildpark bei der Lungenklinik Lostau."
+},
+{
+"facette": "INFRA",
+"text": "Der Bahnhof Möser liegt an der Strecke Berlin–Magdeburg; dazu kommen B 1, A 2 und die Schleuse Hohenwarthe am Wasserstraßenkreuz."
+},
+{
+"facette": "POLITIK",
+"text": "Bei der Bundestagswahl 2025 lag die AfD mit 32 Prozent vor der CDU; die Wahlbeteiligung war mit 86,3 Prozent sehr hoch."
+}
+],
+"km_vom_vorigen": 7.2
+},
+{
+"slug": "555-biederitz",
+"name": "Biederitz",
+"lat": 52.16083,
+"lon": 11.71778,
+"karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Hitlers Asche von der Schweinebrücke",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Biederitz",
+"steckbrief": "Biederitz ist eine Gemeinde mit rund 8.500 Einwohnern, 7 km nordöstlich von Magdeburg.",
+"frage": "Biederitz ist eine Gemeinde mit rund 8.500 Einwohnern, 7 km nordöstlich von Magdeburg. 1970 wurde bei Biederitz die Asche von Adolf Hitler, Eva Braun und der Familie Goebbels entsorgt. Wo genau?",
+"optionen": [
+"Auf einem Acker bei Gübs",
+"Auf dem Telegraphenberg",
+"Im Woltersdorfer Bruch",
+"Von der Schweinebrücke in die Ehle"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Am Abend des 5. April 1970 schütteten drei sowjetische Soldaten die Asche an der Schweinebrücke am Ortsrand von Biederitz in die Ehle. Ein Versteck im Boden liegt nahe, weil man Tote begräbt; doch ein Grab lässt sich finden, ein Fluss trägt alles fort. An einer Brücke mit ganz alltäglichem Namen hängt so ein Stück Weltgeschichte. Richtig war 4.",
+"quelle": "Volksstimme, volksstimme.de/sachsen-anhalt/hitler-operation-mythos-1049237",
+"faktencheck": "korrigiert",
+"id": "555-biederitz/v0.9/1",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Musiksommer mit eigener Kantorei",
+"rang": 2,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Biederitz",
+"steckbrief": "Biederitz, rund 8.500 Einwohner, liegt 7 km nordöstlich von Magdeburg.",
+"frage": "Welches dieser vier Dinge gibt es in Biederitz?",
+"optionen": [
+"ein Musiksommer der örtlichen Kantorei",
+"ein Freilichtmuseum mit alten Bauernhöfen",
+"eine Wassermühle als Ausflugsziel",
+"eine Kurklinik mit Kurpark"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Richtig ist der Biederitzer Musiksommer: Kantor Michael Scholl hat ihn 1990 ins Leben gerufen, ein Jahr nach der Gründung der Biederitzer Kantorei. Welterbe, Nationalpark oder Talsperre klingen nach großem Ausflugsziel; die gibt es in Sachsen-Anhalt anderswo, etwa im Harz. Für eine Gemeinde mit rund 8.500 Einwohnern ist eine Konzertreihe, die seit über drei Jahrzehnten jedes Jahr stattfindet, etwas Besonderes. Richtig war 1.",
+"quelle": "Volksstimme",
+"faktencheck": "korrigiert",
+"id": "555-biederitz/v0.9/2",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "durch Umflutkanal von Magdeburg getrennt",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Biederitz",
+"steckbrief": "Biederitz, eine Gemeinde mit rund 8.500 Einwohnern, liegt 7 km nordöstlich von Magdeburg.",
+"frage": "Was trennt Biederitz von der Stadt Magdeburg?",
+"optionen": [
+"Die Elbe trennt Biederitz von Magdeburg.",
+"Der Umflutkanal trennt Biederitz von Magdeburg.",
+"Die Autobahn A2 bildet die Trennlinie.",
+"Die Bundesstraße 1 bildet die Trennlinie."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Getrennt sind beide durch den Umflutkanal, auch Ehle-Umflutkanal genannt. Bei Hochwasser leitet er einen Teil der Elbe östlich um Magdeburg herum. Der Elbe-Seitenkanal klingt ähnlich, liegt aber in Niedersachsen. Die Stadtmitte ist nur 7 km entfernt, und doch liegt Biederitz jenseits des Wassers: Wer aus Magdeburg kommt, fährt erst über den Kanal. Richtig war 2.",
+"quelle": "Volksstimme",
+"faktencheck": "korrigiert",
+"id": "555-biederitz/v0.9/3",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "drei große Gewerbegebiete vor Magdeburg",
+"rang": 8,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Biederitz",
+"steckbrief": "Biederitz, rund 8.500 Einwohner, liegt 7 km nordöstlich von Magdeburg.",
+"frage": "Was davon findet man in der Gemeinde Biederitz?",
+"optionen": [
+"eine Privatbrauerei mit eigenem Bier",
+"ein Weingut mit Straußwirtschaft",
+"mehrere große Gewerbegebiete",
+"eine Ölmühle mit Hofladen"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Richtig sind die Gewerbegebiete: Die Gemeinde selbst spricht von vielen kleineren und größeren Gewerbegebieten und nennt Handwerk, Mittelstand, Handel und Agrargenossenschaften. Brauerei, Weingut oder Mühle passen eher zum Bild eines Dorfs auf dem Land. Für einen Ort mit rund 8.500 Einwohnern ist das viel Gewerbe, gleich vor Magdeburg. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.gemeinde-biederitz.de/Bauen-und-Wirtschaft/",
+"faktencheck": "korrigiert",
+"id": "555-biederitz/v0.9/4",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Täve Schur aus Heyrothsberge",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Biederitz",
+"steckbrief": "Biederitz ist eine Gemeinde mit rund 8.500 Einwohnern, 7 km nordöstlich von Magdeburg.",
+"frage": "Gustav-Adolf „Täve“ Schur wurde in Heyrothsberge geboren, heute Teil der Gemeinde Biederitz. Was war er von Beruf?",
+"optionen": [
+"Er war Fußballtorwart.",
+"Er war Skispringer.",
+"Er war Boxer.",
+"Er war Radrennfahrer."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Täve Schur war Radrennfahrer und gilt als der bekannteste Radsportler der DDR. Wer den Spitznamen nicht kennt, tippt bei einem Sportler aus dem flachen Land an der Elbe eher auf Kraftsport oder Boxen; Skispringen passt kaum dazu. Er lebt in Heyrothsberge, heute ein Ortsteil der Gemeinde; für einen Ort mit rund 8.500 Einwohnern ist ein so bekannter Sohn ein Aushängeschild. Richtig war 4.",
+"quelle": "Deutsche Biographie; Volksstimme",
+"faktencheck": "korrigiert",
+"id": "555-biederitz/v0.9/5",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Keilbahnhof am Bahnabzweig",
+"rang": 6,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Biederitz",
+"steckbrief": "Biederitz, eine Gemeinde mit rund 8.500 Einwohnern, liegt 7 km nordöstlich von Magdeburg.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Die Bundesstraße nach Burg führt durch Gerwisch.",
+"Die Bahnstrecke Magdeburg–Berlin umfährt die Gemeinde.",
+"Eine Bundesstraße führt über Königsborn Richtung Gommern."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Die Bahn umfährt Biederitz nicht: Die Strecke Magdeburg–Berlin führt mitten durch die Gemeinde, mit einem Bahnhof in Biederitz und weiter über Gerwisch nach Möser und Burg. Die Straße über Königsborn klingt nach Nebenstrecke, ist aber die Bundesstraße 184 Richtung Gommern. Die B1 nach Burg führt durch Gerwisch; als sie 2024 dort gesperrt war, musste der Verkehr weit über Gommern ausweichen. Die Lüge war 2.",
+"quelle": "Volksstimme; Landesregierung Sachsen-Anhalt; Deutsche Bahn",
+"faktencheck": "korrigiert",
+"id": "555-biederitz/v0.9/6",
+"tisch": false
+},
+{
+"facette": "POLITIK",
+"charakteristikum": "Wahlbeteiligung weit über dem Land",
+"rang": 7,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Biederitz",
+"steckbrief": "Biederitz, eine Gemeinde mit rund 8.500 Einwohnern im Jerichower Land, liegt 7 km nordöstlich von Magdeburg.",
+"frage": "Bei der Bundestagswahl 2025 lag die Wahlbeteiligung in Sachsen-Anhalt bei 77,7 %. Wie hoch war sie in Biederitz?",
+"optionen": [
+"unter 77,7 %",
+"77,7 bis unter 85 %",
+"85 bis unter 90 %",
+"90 % und mehr"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. In Biederitz lag die Wahlbeteiligung bei 84,4 %, 6,7 Punkte über dem Landeswert. Ein Wert unter dem Land liegt nahe, weil der Osten oft als wahlmüde gilt; doch Umlandgemeinden großer Städte wählen häufig überdurchschnittlich. Biederitz, nur 7 km von Magdeburg entfernt, passt in dieses Bild. Richtig war 2.",
+"quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23",
+"faktencheck": "bestätigt",
+"id": "555-biederitz/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "sechs Eicheln für sechs Ortschaften",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Biederitz",
+"steckbrief": "Biederitz ist eine Gemeinde mit rund 8.500 Einwohnern, 7 km nordöstlich von Magdeburg.",
+"frage": "Im Wappen der Gemeinde Biederitz stehen sechs silberne Eicheln. Wofür stehen sie?",
+"optionen": [
+"Sie erinnern an sechs uralte Eichen.",
+"Sie stehen für sechs Gründerfamilien.",
+"Sie stehen für die sechs Ortschaften.",
+"Sie stehen für sechs Jahrhunderte Geschichte."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Die sechs Eicheln stehen für die sechs Ortschaften, die blauen Wellenbalken für Elbe und Ehle. Echte Eichen liegen nahe, weil Eicheln in Wappen oft für Wald stehen. Das Wappen ist so jung wie die Einheitsgemeinde und fasst Biederitz, Heyrothsberge, Gerwisch, Königsborn, Woltersdorf und Gübs in ein Bild. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Biederitz",
+"faktencheck": "unsicher",
+"id": "555-biederitz/v0.9/8",
+"tisch": false
+}
+],
+"anschluss_von": "554-moeser",
+"anschluss": [
+"Möser und Biederitz haben fast genau gleich viele Einwohner.",
+"Möser hat gut doppelt so viel Fläche wie Biederitz."
+],
+"anschluesse": {
+"554-moeser": [
+"Möser und Biederitz haben fast genau gleich viele Einwohner.",
+"Möser hat gut doppelt so viel Fläche wie Biederitz."
+]
+},
+"ags": "15086005",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Biederitz liegt 7 km nordöstlich von Magdeburg im Jerichower Land, rund 45 Meter hoch, auf gut 39 Quadratkilometern."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Einheitsgemeinde aus Biederitz, Heyrothsberge, Gerwisch, Gübs, Königsborn und Woltersdorf; der Radrennfahrer Täve Schur stammt aus Heyrothsberge."
+},
+{
+"facette": "ALLTAG",
+"text": "Viele sind aus Magdeburg zugezogen; im Ort gibt es Stenger Waffeln in Gerwisch und ein Braas-Betondachsteinwerk."
+},
+{
+"facette": "FREIZEIT",
+"text": "Biederitzer Musiksommer, Ehlefest, Dorf- und Reitfest in Königsborn, Elberadweg, Telegrafenstation 13 auf dem Telegraphenberg."
+},
+{
+"facette": "INFRA",
+"text": "Vier Bahnstationen in Biederitz, Gerwisch, Königsborn und Woltersdorf; dazu B1, B184 und das Institut für Brand- und Katastrophenschutz Heyrothsberge."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: AfD 30,6 Prozent vor CDU 23,1 Prozent, Wahlbeteiligung 84,4 Prozent."
+}
+],
+"km_vom_vorigen": 8.4
+},
+{
+"slug": "556-magdeburg",
+"name": "Magdeburg",
+"lat": 52.13159,
+"lon": 11.63996,
+"karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Kaisergrab im Dom",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Magdeburg",
+"steckbrief": "Landeshauptstadt von Sachsen-Anhalt an der Elbe, rund 245.000 Einwohner.",
+"frage": "Im Magdeburger Dom ruht Kaiser Otto I. An wessen Seite wurde er 973 beigesetzt?",
+"optionen": [
+"Er wurde neben seiner Mutter Mathilde beigesetzt.",
+"Er wurde neben seinem Sohn Otto II. beigesetzt.",
+"Er wurde neben seiner zweiten Frau Adelheid beigesetzt.",
+"Er wurde neben seiner ersten Frau Editha beigesetzt."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Naheliegend wäre die Kaiserin, die zuletzt an seiner Seite stand, oder sein Sohn und Nachfolger. Doch Otto wurde 973 an der Seite seiner ersten Frau Editha beigesetzt, die 946 gestorben war. Das geschah noch im Vorgängerbau. Heute steht sein Grabmal mitten im Binnenchor des gotischen Doms. Magdeburg war Ottos Lieblingspfalz. Richtig war 4.",
+"quelle": "Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt, idw-online.de/de/news872429",
+"faktencheck": "korrigiert",
+"id": "556-magdeburg/v0.9/2",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "spottender Eulenspiegel am Alten Markt",
+"rang": 6,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Magdeburg",
+"steckbrief": "Landeshauptstadt von Sachsen-Anhalt an der Elbe, rund 245.000 Einwohner.",
+"frage": "Am Rand des Alten Markts steht ein Brunnen mit Blick auf das Rathaus. Er erinnert an einen Spötter aus der Sage. Welcher Brunnen ist es?",
+"optionen": [
+"der Eulenspiegelbrunnen",
+"der Hasselbachbrunnen",
+"der Märchenbrunnen",
+"das Telemann-Denkmal"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Beim Märchenbrunnen denkt man an Sagengestalten, doch er steht am Neustädter Platz, der Hasselbachbrunnen auf dem Haydnplatz. Am Alten Markt steht seit 1970 der Eulenspiegelbrunnen von Heinrich Apel. Der Sage nach wollte Eulenspiegel vom Rathaus fliegen. Die Magdeburger kamen zusammen, doch er spottete nur über ihre Leichtgläubigkeit. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.magdeburg.de (Eulenspiegelbrunnen)",
+"faktencheck": "korrigiert",
+"id": "556-magdeburg/v0.9/3",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Hochstraße „Tangente“ durch die Stadt",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Magdeburg",
+"steckbrief": "Landeshauptstadt von Sachsen-Anhalt an der Elbe, rund 245.000 Einwohner.",
+"frage": "Der Magdeburger Ring ist eine Schnellstraße quer durch die Stadt. Auf vielen Brücken führt er über Straßen, Gleise und Gewässer. Wie nennen ihn die Magdeburger auch?",
+"optionen": [
+"Sie nennen ihn die Schlange.",
+"Sie nennen ihn die Tangente.",
+"Sie nennen ihn die Raupe.",
+"Sie nennen ihn den Bügel."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Schlange oder Bügel klingen bildhaft und passen zu einer langen Straße auf Brücken. Die Magdeburger sagen aber Tangente, so schreibt es auch die Lokalzeitung. Der Ring verbindet die A 14 im Süden mit der A 2 im Norden. Auf Kreuzungsbauwerken führt er über Straßen, Gewässer und Gleise. Richtig war 2.",
+"quelle": "Volksstimme, www.volksstimme.de/lokal/magdeburg/rot-fur-autofahrer-auf-dem-magdeburger-ring-darum-steht-eine-ampel-an-der-tangente-4316916; Gemeinde-Webseite, www.magdeburg.de/Bürger-Stadt/Leben-in-Magdeburg/Verkehr/Ersatzneubau-Ringbrücken/Geschichte/",
+"faktencheck": "korrigiert",
+"id": "556-magdeburg/v0.9/4",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Flussgeschichte der Elbe zum Anschauen",
+"rang": 5,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Magdeburg",
+"steckbrief": "Landeshauptstadt von Sachsen-Anhalt an der Elbe, rund 245.000 Einwohner.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Früher schwammen Mühlen mitten auf der Elbe.",
+"Flöße brachten Holz aus Böhmen bis Hamburg.",
+"Im Wissenschaftshafen liegt ein Kettendampfer vom Rhein."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Mühlen mitten im Strom klingen erfunden, doch es gab sie; sie verschwanden, weil sie den Schiffsverkehr behinderten. Gelogen war der Rhein: Die „Gustav Zeuner“ wurde in Dresden gebaut und fuhr auf der Elbe. Ein Kettendampfer zog sich an einer Kette im Flussbett voran. Dampfer, Elbefloß und die nachgebaute Schiffmühle am Petriförder halten diese Flussgeschichte sichtbar. Die Lüge war 3.",
+"quelle": "Gemeinde-Webseite, www.magdeburg.de/Bürger-Stadt/System/Adressen/Areal-historischer-Schiffe.php?ModID=9&FID=557.72.1",
+"faktencheck": "bestätigt",
+"id": "556-magdeburg/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "dichte Stadt auf kompakter Fläche",
+"rang": 10,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Magdeburg",
+"steckbrief": "Landeshauptstadt von Sachsen-Anhalt an der Elbe, rund 245.000 Einwohner.",
+"frage": "Wie groß ist die Fläche des Magdeburger Stadtgebiets?",
+"optionen": [
+"unter 300 km²",
+"300 bis unter 400 km²",
+"400 bis unter 600 km²",
+"600 km² und mehr"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Bei rund 245.000 Einwohnern denkt man leicht an eine weitläufige Fläche. Großstädte wie Berlin oder Hamburg umfassen ein Vielfaches. Magdeburg misst aber nur rund 201 Quadratkilometer. Mit gut 1.200 Einwohnern je Quadratkilometer wohnen die Magdeburger recht dicht beieinander. Richtig war 1.",
+"quelle": "GRUNDDATEN flaeche_km2 (Wikidata P2046; Altbestand staedte.json); Einwohner Wikidata P1082, Stand 2025-12-31; Dichte berechnet",
+"faktencheck": "bestätigt",
+"id": "556-magdeburg/v0.9/7",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Schiffe fahren über die Elbe",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Magdeburg",
+"steckbrief": "Landeshauptstadt von Sachsen-Anhalt an der Elbe, rund 245.000 Einwohner.",
+"frage": "Im Norden Magdeburgs treffen Elbe und Mittellandkanal aufeinander. Wie kommen die Kanalschiffe seit 2003 über den Fluss?",
+"optionen": [
+"Sie fahren durch einen Tunnel unter der Elbe.",
+"Sie fahren in einer Wasserbrücke über die Elbe.",
+"Sie fahren auf Waggons über eine Bahnbrücke.",
+"Ein Wehr staut die Elbe auf Kanalhöhe."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Tunnel liegt nahe, weil Straßen Flüsse oft so unterqueren. Hier fließt der Kanal aber in einer Trogbrücke, einem wassergefüllten Brückentrog, über die Elbe: Schiffe fahren auf einer Brücke über einen Fluss. Das Wasserstraßenkreuz nördlich der Stadt verbindet die Elbe mit Mittellandkanal und Elbe-Havel-Kanal. Richtig war 2.",
+"quelle": "Volksstimme, www.volksstimme.de/lokal/halberstadt/10-jahre-trogbrucke-in-hohenwarthe-das-aschenputtel-der-technischen-meisterwerke-565655",
+"faktencheck": "korrigiert",
+"id": "556-magdeburg/v0.9/8",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Jungfrau und Burg im Wappen",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Magdeburg",
+"steckbrief": "Landeshauptstadt von Sachsen-Anhalt an der Elbe, rund 245.000 Einwohner.",
+"frage": "Das Magdeburger Wappen spielt mit dem Namen der Stadt. Was zeigt es neben einer Burg mit zwei Türmen?",
+"optionen": [
+"Es zeigt einen Adler über der Burg.",
+"Es zeigt ein Schiff vor der Burg.",
+"Es zeigt einen Löwen auf der Burg.",
+"Es zeigt eine Jungfrau mit grünem Kranz."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Adler und Löwe sind die üblichen Wappentiere, und ein Schiff passte zur Elbstadt. Doch das Wappen ist redend, es spielt also mit dem Namen: Zwischen den Türmen der Burg steht die Jungfrau, die „Magd“, und hält einen grünen Kranz. Schon das älteste Stadtsiegel zeigt Jungfrau und Burg. Grün und Rot sind die Stadtfarben. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.magdeburg.de/Bürger-Stadt/Stadt/Stadtwappen/",
+"faktencheck": "korrigiert",
+"id": "556-magdeburg/v0.9/9",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Hundertwasser-Haus nahe dem Dom",
+"rang": 9,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Magdeburg",
+"steckbrief": "Landeshauptstadt von Sachsen-Anhalt an der Elbe, rund 245.000 Einwohner.",
+"frage": "An der Grünen Zitadelle am Breiten Weg nahe dem Dom arbeitete ein berühmter Künstler bis kurz vor seinem Tod im Jahr 2000. Von wem stammt sie?",
+"optionen": [
+"Sie stammt von Zaha Hadid.",
+"Sie stammt von Oscar Niemeyer.",
+"Sie stammt von Friedensreich Hundertwasser.",
+"Sie stammt von Gottfried Böhm."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Bei einem Neubau nahe dem Dom denkt man eher an Stararchitekten wie Zaha Hadid. Doch die Grüne Zitadelle ist eines der letzten Bauwerke von Friedensreich Hundertwasser. Sie wurde 2005 eröffnet und ist bis heute umstritten. Neben Wohnungen, Geschäften und einem Hotel beherbergt sie ein Theater, ein ungewöhnlicher Nachbar des Doms. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.magdeburg.de (Die grüne Zitadelle von Magdeburg)",
+"faktencheck": "korrigiert",
+"id": "556-magdeburg/v0.9/10",
+"tisch": false
+}
+],
+"anschluss_von": "555-biederitz",
+"anschluss": [
+"Magdeburg hat fast dreißigmal so viele Einwohner wie Biederitz.",
+"Biederitz hatte bei der Bundestagswahl 2025 höhere Wahlbeteiligung als Magdeburg."
+],
+"anschluesse": {
+"555-biederitz": [
+"Magdeburg hat fast dreißigmal so viele Einwohner wie Biederitz.",
+"Biederitz hatte bei der Bundestagswahl 2025 höhere Wahlbeteiligung als Magdeburg."
+]
+},
+"ags": "15003000",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Landeshauptstadt von Sachsen-Anhalt an der Elbe, rund 245.000 Einwohner auf gut 200 Quadratkilometern, am Ostrand der Magdeburger Börde."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Lieblingspfalz Ottos des Großen, erstmals 805 erwähnt, im Dreißigjährigen Krieg 1631 fast völlig zerstört."
+},
+{
+"facette": "ALLTAG",
+"text": "Industrie- und Handelsstadt mit großem Binnenhafen, dazu Maschinenbau, Gesundheitswirtschaft, Umwelttechnik und Logistik."
+},
+{
+"facette": "FREIZEIT",
+"text": "Dom, Elbauenpark mit Jahrtausendturm, Zoo, Elberadweg, Straße der Romanik, Herbstmesse und Weihnachtsmarkt auf dem Alten Markt."
+},
+{
+"facette": "INFRA",
+"text": "Knoten der A 2 und A 14, Hauptbahnhof und viele weitere Bahnhöfe, Otto-von-Guericke-Universität mit Uniklinikum."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: AfD mit 28 Prozent vor CDU mit 18,3; Wahlbeteiligung 78,6 Prozent, knapp über Landesschnitt."
+}
+],
+"km_vom_vorigen": 6.2
+},
+{
 "slug": "333-rheinbrohl",
 "name": "Rheinbrohl",
 "lat": 50.495,
@@ -110739,11 +113337,8 @@ window.QA_DATEN = {
 "tisch": false
 }
 ],
-"anschluss_von": "265-potsdam",
-"anschluss": [
-"Kennzeichen: In Rheinbrohl steht NR am Auto, in Potsdam P.",
-"Einwohner: Potsdam hat über vierzigmal so viele wie Rheinbrohl."
-],
+"anschluss_von": "556-magdeburg",
+"anschluss": [],
 "anschluesse": {
 "47-andernach": [
 "Kreisgrenze: Andernach gehört zum Landkreis Mayen-Koblenz, Rheinbrohl zum Landkreis Neuwied.",
@@ -110843,15 +113438,11 @@ window.QA_DATEN = {
 "417-wolfenacker": [
 "Kreisgrenze: Wolfenacker gehört zum Landkreis Landkreis Neuwied, Rheinbrohl zum Landkreis Neuwied.",
 "Wolfenacker liegt rund 190 Meter höher als Rheinbrohl."
-],
-"265-potsdam": [
-"Kennzeichen: In Rheinbrohl steht NR am Auto, in Potsdam P.",
-"Einwohner: Potsdam hat über vierzigmal so viele wie Rheinbrohl."
 ]
 },
 "ags": "07138063",
 "ortsteil": false,
-"km_vom_vorigen": 449.6
+"km_vom_vorigen": 350.1
 },
 {
 "slug": "334-leubsdorf",
