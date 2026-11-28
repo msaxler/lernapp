@@ -132,7 +132,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   <section class="scr rail" id="s-start">
     <div class="top"><!-- Build-Nummer (Mike 2026-11-14): bei jeder Veröffentlichung hochzählen, damit ein veralteter Stand sofort auffällt;
          gleiche Zählung für quizaway.pages.dev und das Artifact (Build 75 = Artifact vom Handy, 76 = erster Stand aus dem Repo) -->
-    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 78</span><button id="theme">System</button></div>
+    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 80</span><button id="theme">System</button></div>
     <div class="plate" style="font-size:1.6rem">QuizAway</div>
     <p class="meta">Ein Ort kommt näher. Erst die eigene Theorie, dann die Geschichte. Ein Urteil je Frage – allein oder nach der Diskussion im Auto.</p>
     <!-- Spielart (Mike 28.10.): Quiz oder Reiseführer (die Geschichten werden beim Erreichen erzählt statt gefragt) -->
@@ -523,7 +523,10 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
                   fuss_radius: 60, fuss_radius_max: 120, fuss_pause: 300, fuss_kmh: 5, fuss_nachlauf: 90,
                   // GPS-Ausreißer (Feldtest 28.10.: ein Fix 5 km versetzt mit 819 km/h hakte 13 Essener Stadtteile als „passiert“ ab):
                   // Fixe mit Genauigkeit über gps_genau_max Metern oder einem Sprung über gps_sprung_max m/s werden verworfen
-                  gps_genau_max: 50, gps_sprung_max: 70 };
+                  gps_genau_max: 50, gps_sprung_max: 70,
+                  // Build 80 (Mike 28.11.: Laptop/Handy im Haus ± 500 m, vor dem Filter lief das): auf der Fahrt zählt ein grober Fix
+                  // bis gps_grob_max als Position (Nähe-Regel), aber nicht für Fahrtrichtung und Tempo; zu Fuß bleibt gps_genau_max
+                  gps_grob_max: 1000 };
 
   // ---- Speicher (nur Komfort; die Seite läuft auch ohne) ----
   function laden(k, leer){ try{ var v = localStorage.getItem('qa3-'+k); return v ? JSON.parse(v) : leer; }catch(e){ return leer; } }
@@ -698,7 +701,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   }
 
   // ---- Position: Simulation oder GPS ----
-  var rt = null, pos = null, gpsId = null, gpsFehler = '', letzteFixe = [], rtF = null;
+  var rt = null, pos = null, gpsId = null, gpsFehler = '', letzteFixe = [], rtF = null, gpsGrob = null;
   function uhr(){ return fahrt.quelle === 'sim' ? fahrt.sim.t : Date.now() / 1000; }   // Fahrzeit in Sekunden
   // simulierter Spaziergang: Polygonzug durch die Punkte (fahrt.weg) in der Ebene von rt.ref
   function wegBauen(weg){
@@ -722,14 +725,28 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     var p = punktAuf(rt, fahrt.sim.s);
     pos = { x: p.x, y: p.y, hx: p.hx, hy: p.hy, v: fahrt.sim.s >= rt.laenge ? 0 : v };
   }
+  // Build 79: sagt, warum keine Position kommt (verworfene Fixe blieben sonst unsichtbar: „warte auf Position …“ ohne Ende)
+  function gpsWarteText(){
+    if(!gpsGrob) return 'warte auf Position …';
+    return gpsGrob.sprung ? 'Position springt, verworfen (' + (fahrt.gpsVerworfen || 0) + ')'
+                          : 'Signal zu ungenau: ± ' + gpsGrob.genau + ' m (Grenze ' + gpsGrob.max + ' m, ' + (fahrt.gpsVerworfen || 0) + ' verworfen) – ans Fenster oder ins Freie';
+  }
   function gpsStarten(){
     if(!navigator.geolocation){ gpsFehler = 'Dieses Gerät meldet kein GPS.'; return; }
     try{
       gpsId = navigator.geolocation.watchPosition(function(p){
         var c = p.coords, q = xy(c.latitude, c.longitude, rt.ref), now = Date.now() / 1000;
         // Ausreißer verwerfen (FENSTER.gps_genau_max / gps_sprung_max); gezählt fürs Protokoll
-        if(c.accuracy > FENSTER.gps_genau_max || (pos && pos.t && Math.hypot(q.x - pos.x, q.y - pos.y) / Math.max(1, now - pos.t) > FENSTER.gps_sprung_max)){
-          fahrt.gpsVerworfen = (fahrt.gpsVerworfen || 0) + 1; return;
+        var grob = c.accuracy > FENSTER.gps_genau_max, genauMax = fahrt.fuss ? FENSTER.gps_genau_max : FENSTER.gps_grob_max;
+        // Sprung: Weg über die Unschärfe beider Fixe hinaus, sonst würfe jeder grobe Fix den nächsten hinaus
+        var weg = pos && pos.t ? Math.max(0, Math.hypot(q.x - pos.x, q.y - pos.y) - c.accuracy - (pos.genau || 0)) : 0;
+        if(c.accuracy > genauMax || (pos && pos.t && weg / Math.max(1, now - pos.t) > FENSTER.gps_sprung_max)){
+          fahrt.gpsVerworfen = (fahrt.gpsVerworfen || 0) + 1;
+          gpsGrob = { genau: Math.round(c.accuracy), sprung: c.accuracy <= genauMax, max: genauMax, t: now }; gpsFehler = ''; return;
+        }
+        if(grob){   // grober Fix: nur der Ort; Richtung bleibt, Tempo nur wenn das Gerät eines meldet
+          pos = { x: q.x, y: q.y, hx: pos ? pos.hx : 0, hy: pos ? pos.hy : 0, v: (c.speed != null && c.speed >= 0) ? c.speed : 0, genau: Math.round(c.accuracy), t: now, grob: true };
+          gpsFehler = ''; gpsGrob = null; return;
         }
         letzteFixe.push({ x: q.x, y: q.y, t: now }); letzteFixe = letzteFixe.filter(function(f){ return now - f.t < 30; });
         var hx = 0, hy = 0, v = (c.speed != null && c.speed >= 0) ? c.speed : null;
@@ -738,7 +755,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
         if(d >= 30){ hx = dx / d; hy = dy / d; if(v === null) v = d / Math.max(1, now - alt.t); }
         else if(pos && pos.hx){ hx = pos.hx; hy = pos.hy; }
         pos = { x: q.x, y: q.y, hx: hx, hy: hy, v: v || 0, genau: Math.round(c.accuracy), t: now };
-        gpsFehler = '';
+        gpsFehler = ''; gpsGrob = null;
         // GPS-Spur alle 10 s fürs Protokoll (Feldtest 2026-10-19: Fahrtrichtung und Zeitfenster kippten im Wiedtal, ohne Spur
         // nicht messbar): Fahrzeit, Position, Tempo, Kurs, Genauigkeit
         var sp = fahrt.spur = fahrt.spur || [];
@@ -1016,12 +1033,12 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     if(fahrt.fuss){
       var np = naechsterPunkt();
       st = (fahrt.quelle === 'sim' ? 'Spaziergang simuliert · ' + FENSTER.fuss_kmh + ' km/h · ×' + fahrt.sim.f + ' · ' + fmtKm(fahrt.sim.s) + ' von ' + fmtKm(rtF ? rtF.laenge : 0) + (fahrt.sim.pause ? ' · angehalten' : '')
-                                   : (gpsFehler || (pos ? 'Zu Fuß · GPS · Genauigkeit ' + pos.genau + ' m' : 'Zu Fuß · GPS · warte auf Position …')))
+                                   : (gpsFehler || (pos && !gpsGrob ? 'Zu Fuß · GPS · Genauigkeit ' + pos.genau + ' m' : 'Zu Fuß · GPS · ' + gpsWarteText())))
          + (np ? ' · nächster Punkt: ' + np.name + ', ' + fmtM(np.dist) : '');
     }
     else if(fahrt.quelle === 'sim') st = 'Simulation · ' + fahrt.sim.kmh + ' km/h · ×' + fahrt.sim.f + ' · ' + fmtKm(fahrt.sim.s) + ' von ' + fmtKm(rt.laenge) + (fahrt.sim.pause ? ' · angehalten' : '');
     else if(fahrt.quelle === 'gps'){
-      st = gpsFehler || (pos ? 'GPS · ' + Math.round(pos.v * 3.6) + ' km/h · Genauigkeit ' + pos.genau + ' m' : 'GPS · warte auf Position …');
+      st = gpsFehler || (pos && !gpsGrob ? 'GPS · ' + Math.round(pos.v * 3.6) + ' km/h · Genauigkeit ' + pos.genau + ' m' + (pos.grob ? ' (grob: nur Nähe, keine Fahrtrichtung)' : '') : 'GPS · ' + gpsWarteText());
       if(route) st += posR ? ' · Route ' + fmtKm(posR.s) + ' von ' + fmtKm(route.laenge) : ' · neben der Route (Fahrtrichtung gilt)';
       else if(fahrt.routeFehler) st += ' · ' + fahrt.routeFehler;
     }
