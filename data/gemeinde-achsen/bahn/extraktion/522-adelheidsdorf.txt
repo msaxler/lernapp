@@ -1,0 +1,450 @@
+ENTITÄT: ort
+BEZEICHNUNG: Adelheidsdorf
+FACETTE: LAGE
+EIGENSCHAFTEN:
+  bundesland: Niedersachsen
+  landkreis: Celle
+  samtgemeinde: Wathlingen
+  einwohner: 2681
+  flaeche: 33.24 km²
+  entfernung_celle: ca. 7 km südlich
+  ortsteile: Adelheidsdorf, Dasselsbruch, Großmoor
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Adelheidsdorf
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  gruendung_als_siedlung: 1824-1839
+  grund_gruendung: Besiedlung des Wietzenbruchs durch 16 Siedlungswillige aus Königreich Hannover und Westfalen
+  benannt_nach: Adelheid von Sachsen-Meiningen, Königin von Hannover, Großbritannien und Irland
+  benennungsjahr: 1831
+  bedeutung_fuer_ort: Namenspatin der südaustralischen Hauptstadt Adelaide
+  neubildung_gemeinde: 1. Januar 1973
+  eingliederungen: Gemeinde Großmoor und Teile der Gemeinde Westercelle
+  bevoelkerung_bei_gruendung_samtgemeinde: 1.599
+  gueltig_ab_1973: 30. Juni 1973
+  wappensymbolik: Moorspaten und Hacke symbolisieren Torfabbau; grüne Wiesen dargestellt durch grünen Grund
+GUELTIG_AB: 1824
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteile
+BEZEICHNUNG: Dasselsbruch
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Dasselsbruch
+EIGENSCHAFTEN:
+  entstehung_ab: 1850
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ortsteile
+BEZEICHNUNG: Großmoor
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Großmoor
+EIGENSCHAFTEN:
+  erste_haeuser: 1915
+  anzahl: 3
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: schule
+BEZEICHNUNG: Grundschule Adelheidsdorf
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  einweihung: 12. August 1935
+  besonderheit_75_jahre: Fest am 12. September 2010 anlässlich 75-jähriges Bestehens
+  geschichte: Bis 1834 besuchten Kinder die Schule in Westercelle; Ende 1834 wurde ein eigener Lehrer in Adelheidsdorf angestellt
+  bedeutung_fuer_ort: Erste eigene Schuleinrichtung der Gemeinde
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kindergarten
+BEZEICHNUNG: Großmoorer Kindergarten
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Großmoor
+EIGENSCHAFTEN:
+  errichtung: 7. September 1970
+  betreuungsgebiete: Adelheidsdorf, Dasselsbruch, Großmoor (anfangs auch Ehlershausen)
+  beschreibung: eine der letzten Einrichtungen der Gemeinde Adelheidsdorf
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: institution
+BEZEICHNUNG: Hengstprüfungsanstalt des Niedersächsischen Landgestüts Celle
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  etablierung: seit 1975
+  bedeutung_fuer_ort: Prüfeinrichtung für Pferde mit überörtlicher Funktion
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Ostumgehung Celle
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  bauzeit: 2006-2009
+  abschnitt: 1. Abschnitt
+  fertigstellung: Sommer 2009
+  bedeutung_fuer_ort: Adelheidsdorf vom Durchgangsverkehr entlastet; Umwandlung der Bundesstraße 3 in Kreisstraße 84
+GUELTIG_AB: 2009
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: unternehmen
+BEZEICHNUNG: Stankiewicz GmbH / IAC / Auria
+FACETTE: ALLTAG
+EIGENSCHAFTEN:
+  gruendung: 1945
+  branche: Autozulieferer
+  beschaeftigte_weltweit: 2.100
+  standort_continental: bis 2006
+  verkaeufer_2006: Gilde Buy-Out Fund (Niederlande)
+  insolvenzverfahren_drohte: 13. November 2008
+  insolvenzverfahren_erstellung: 29. Dezember 2008
+  uebernahme_iac: Juli 2009
+  fusion_mit_shanghai_shenda: 2017
+  fusion_zu: Auria (Gemeinschaftsunternehmen)
+  bedeutung_fuer_ort: bedeutender Arbeitgeber der Region
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: betrieb
+BEZEICHNUNG: Hof Boldt
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Großmoor
+EIGENSCHAFTEN:
+  typ: Milchviehbetrieb
+  kuh_anzahl: 100
+  genauigkeit: ca.
+  angebot: Milchtankstelle mit Warenautomaten, eigene Milch, eigener Käse, regionale Produkte
+  adresse: Hauptstraße 149, 29352 Großmoor
+  bedeutung_fuer_ort: Direktvermarktung regionaler Produkte
+QUELLE: https://www.wathlingen.de/Freizeit-Kultur/Vereine-und-Verbände/Milchviehbetrieb-Hof-Boldt.php?ModID=9&FID=3668.421.1 | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: bauwerk
+BEZEICHNUNG: Herrenhaus Dasselsbruch
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Dasselsbruch
+EIGENSCHAFTEN:
+  baujahre: 1861 und 1906
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen Adelheidsdorf
+FACETTE: POLITIK
+EIGENSCHAFTEN:
+  hintergrund: grün
+  elemente: zwei schmale weiße Pfähle, Schildfuß mit zwei übereinander liegenden schmalen Balken, gekreuzte Moorhacke (Twicke) und Spaten mit goldenen Stielen
+  symbolik: stilisiert Torfabbau und grüne Wiesen der Gemeinde
+  blasonierung: "Das Wappen der Gemeinde Adelheidsdorf zeigt in Grün zwei schmale silberne Pfähle, in den Flanken ein Schildfuß mit zwei übereinander liegenden schmalen Balken vereint, im Freifeld gekreuzt Moorhacke (Twicke) und Spaten, beide mit goldenen Stielen."
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: gemeinderat
+BEZEICHNUNG: Gemeinderat Adelheidsdorf
+FACETTE: POLITIK
+EIGENSCHAFTEN:
+  mitglieder_anzahl: 13
+  amtszeit: 5 Jahre
+  sitzverteilung_2021_cdu: 5
+  sitzverteilung_2021_spd: 4
+  sitzverteilung_2021_gruene: 2
+  sitzverteilung_2021_bfa: 1
+  sitzverteilung_2021_fdp: 1
+  sitzverteilung_2021_gesamt: 13 Sitze
+GUELTIG_AB: 2021
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: person
+BEZEICHNUNG: Heike Behrens
+FACETTE: POLITIK
+EIGENSCHAFTEN:
+  position: Bürgermeisterin
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Erdöl-Route
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  typ: Themenweg
+  thema: Erdölfördergeschichte der Region Hannover
+  bedeutung_fuer_region: Verbindung zur Erdölfördergeschichte Niegehagens (20er Jahre Entdeckung, 30er/40er Jahre größtes deutsches Erdölfördergebiet)
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Regionsroute 10
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  laenge: 37 km
+QUELLE: OpenStreetMap (Zeugen)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Kulturroute Hannover, Hauptroute
+FACETTE: FREIZEIT
+QUELLE: OpenStreetMap (Zeugen)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Torfstich
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Großmoor
+EIGENSCHAFTEN:
+  thema: Torfabbau
+  bedeutung_fuer_ort: repräsentiert Wirtschaftsgeschichte und Kulturerbe der Moorlandschaft (im Wappen symbolisiert)
+QUELLE: OpenStreetMap (Zeugen)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.6
+
+---
+
+ENTITÄT: sportstätte
+BEZEICHNUNG: Fußballanlage Großmoor
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Großmoor
+QUELLE: OpenStreetMap (Zeugen)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: person
+BEZEICHNUNG: Angela Hoffmann
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  geboren: 1957
+  profession: Schriftstellerin, Übersetzerin, Biografin, Dozentin für Kreatives Schreiben
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: person
+BEZEICHNUNG: Lars Lehnhoff
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  geboren: 1986
+  profession: Handballspieler
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: person
+BEZEICHNUNG: Ernst Hartmut Reimerdes
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  geboren: 1937
+  profession: Professor für Lebensmittelchemie und Biotechnologie
+  position: Inhaber des Lehrstuhls für Lebensmittelchemie und -technologie der Universität/Gesamthochschule Wuppertal bis 1987
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: person
+BEZEICHNUNG: Heinrich Rostalski
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  geboren: 1933
+  gestorben: 2022
+  position: Ehrengemeindebrandmeister
+  auszeichnungen: Bundesverdienstkreuz am Bande (2003), Deutsches Feuerwehr-Ehrenkreuz in Gold (1994), Sängernadel in Gold vom Deutschen Chorverband für 60 Jahre Singen im Chor (2008)
+GUELTIG_AB: 1933
+GUELTIG_BIS: 2022
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: person
+BEZEICHNUNG: Kurt Kühme
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  geboren: 1885
+  gestorben: 1944
+  profession: Offizier, Freikorpsführer, Politiker der NSDAP, SA-Obergruppenführer
+  handlung: siedelte mit dem Freikorps Kühme 1920 im Gebiet des heutigen Ortsteils Großmoor (Jägerheide)
+GUELTIG_AB: 1920
+GUELTIG_BIS: 1944
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: person
+BEZEICHNUNG: Ernst Quietmeyer
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  geboren: 16. Dezember 1815
+  gestorben: 29. Juni 1896
+  position: Lehrer in Adelheidsdorf 1834–1838
+  spätere_tätigkeit: Lehrer in Hannover, danach Rendant der Spar- und Leihkasse des Landkreises Celle
+  bekannt_durch: Herausgabe von Lesebüchern für Töchter- und Bürgerschulen
+GUELTIG_AB: 1834
+GUELTIG_BIS: 1838
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: person
+BEZEICHNUNG: Hildegard von Rheden
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  geboren: 1895
+  gestorben: 1987
+  position: "Reichsbäuerin" (ab 1934)
+  spätere_position: niedersächsische DRP-Abgeordnete
+  bezug_adelheidsdorf: verlebte ihre letzten Lebensjahre in Adelheidsdorf
+GUELTIG_AB: 1934
+GUELTIG_BIS: 1987
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: verkehr
+BEZEICHNUNG: Bahnstrecke Lehrte–Hamburg-Harburg
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  verlauf: Durch die Gemeinde Adelheidsdorf
+  naechster_bahnhof: Ehlershausen
+  s_bahn_linien: 6, 7
+  fernverkehr_halt_celle: IC, einzelne ICE
+  fernverkehr_halt_hannover: ICE, IC
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: verkehr
+BEZEICHNUNG: Bahnstrecke Hannover–Celle
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  name_volkslang: "Hasenbahn"
+  verlauf: tangiert die Gemeinde am Westrand des Ortsteils Dasselsbruch
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: verkehr
+BEZEICHNUNG: Buslinien CeBus
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  haltestellen: Großmoor, Dasselsbruch, Adelheidsdorf Süd-West, Adelheidsdorf Nord, Adelheidsdorf Ost
+  verbindungen: nach Celle
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: strasse
+BEZEICHNUNG: Bundesstraße 3
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  verlauf: zwischen Hannover und Celle
+  aenderung_2009: Umwandlung in Kreisstraße 84 im Bereich Adelheidsdorf seit 23. August 2009
+  wirkung: Adelheidsdorf vom Durchgangsverkehr entlastet
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: strasse
+BEZEICHNUNG: Bundesautobahn 37
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  anschlussort: bei Burgdorf
+  entfernung_adelheidsdorf: relativ nah
+QUELLE: https://de.wikipedia.org/wiki/Adelheidsdorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: organisation
+BEZEICHNUNG: Samtgemeinde Wathlingen
+FACETTE: POLITIK
+EIGENSCHAFTEN:
+  gebildet: Januar 1973
+  mitgliedsgemeinden: Adelheidsdorf, Nienhagen, Wathlingen
+  flaeche: 68.52 km²
+  bevoelkerung_1973_06_30: 9.958 Einwohner
+  bevoelkerung_2008_06_30: 15.089 Einwohner
+  bevoelkerung_zuwachs_30_jahre: 5.131 Personen
+  bedeutung_fuer_ort: Neubildung der Gemeinde Adelheidsdorf erforderlich; offizielle Bildung der Samtgemeinde am 17. Januar 1973
+GUELTIG_AB: 1973
+QUELLE: https://www.wathlingen.de/Rathaus-Politik/Wir-über-uns/Geschichte/ | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95

@@ -1,0 +1,91 @@
+Lauf Celle fertig 15:01:16
+schon da: 535-miesterhorst
+schon da: 536-mieste
+schon da: 537-solpke
+schon da: 538-jaevenitz
+schon da: 539-uchtspringe
+schon da: 540-vinzelberg
+schon da: 541-staffelde
+schon da: 542-tangermuende
+schon da: 543-haemerten
+schon da: 544-schoenhausen
+schon da: 545-grosswudicke
+Orte: 545
+  - Faßberg: einwohner 5889 (Wikidata P1082) gegen 7299 (Altbestand geo.sqlite (GeoNames 2927750))
+  - Faßberg: hoehe_m 71 (Wikidata P2044) gegen 67 (Altbestand geo.sqlite (GeoNames 2927750))
+geschrieben: D:\claude-code\LernApp\data\gemeinde-achsen\bahn\grunddaten.json
+Ortsportr��t-Lauf gestartet, Log: D:\claude-code\LernApp\data\gemeinde-achsen\bahn\portraet-2026-11-28-altmark.log
+Lauf Altmark gestartet 15:03:11
+1358, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\programme\py\Lib\http\client.py", line 1404, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\programme\py\Lib\http\client.py", line 1353, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\programme\py\Lib\http\client.py", line 1113, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "D:\programme\py\Lib\http\client.py", line 1057, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "D:\programme\py\Lib\http\client.py", line 1492, in connect
+    super().connect()
+    ~~~~~~~~~~~~~~~^^
+  File "D:\programme\py\Lib\http\client.py", line 1023, in connect
+    self.sock = self._create_connection(
+                ~~~~~~~~~~~~~~~~~~~~~~~^
+        (self.host,self.port), self.timeout, self.source_address)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\programme\py\Lib\socket.py", line 870, in create_connection
+    raise exceptions[0]
+  File "D:\programme\py\Lib\socket.py", line 855, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+TimeoutError: [WinError 10060] Ein Verbindungsversuch ist fehlgeschlagen, da die Gegenstelle nach einer bestimmten Zeitspanne nicht richtig reagiert hat, oder die hergestellte Verbindung war fehlerhaft, da der verbundene Host nicht reagiert hat
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\claude-code\LernApp\scripts\data-fetch\gemeinde_achsen_quellen.py", line 249, in <module>
+    main()
+    ~~~~^^
+  File "D:\claude-code\LernApp\scripts\data-fetch\gemeinde_achsen_quellen.py", line 237, in main
+    eintrag.update(wikidata(qid))
+                   ~~~~~~~~^^^^^
+  File "D:\claude-code\LernApp\scripts\data-fetch\gemeinde_achsen_quellen.py", line 196, in wikidata
+    lab = hole('https://www.wikidata.org/w/api.php?' + urllib.parse.urlencode({
+        'action': 'wbgetentities', 'format': 'json', 'ids': '|'.join(einheiten), 'props': 'labels', 'languages': 'de'}))
+  File "D:\claude-code\LernApp\scripts\data-fetch\gemeinde_achsen_quellen.py", line 68, in hole
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\programme\py\Lib\urllib\request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\programme\py\Lib\urllib\request.py", line 487, in open
+    response = self._open(req, data)
+  File "D:\programme\py\Lib\urllib\request.py", line 504, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "D:\programme\py\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "D:\programme\py\Lib\urllib\request.py", line 1369, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\programme\py\Lib\urllib\request.py", line 1324, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [WinError 10060] Ein Verbindungsversuch ist fehlgeschlagen, da die Gegenstelle nach einer bestimmten Zeitspanne nicht richtig reagiert hat, oder die hergestellte Verbindung war fehlerhaft, da der verbundene Host nicht reagiert hat>
+535-miesterhorst    858 Wörter  Q696411  Einw. 721  Höhe 59.0  Gardelegen
+536-mieste         1512 Wörter  Q696352  Einw. 2335  Höhe 58.0  Gardelegen
+537-solpke          860 Wörter  Q676134  Einw. -  Höhe 59.0  Gardelegen
+538-jaevenitz      1384 Wörter  Q675920  Einw. -  Höhe 74.0  Gardelegen
+539-uchtspringe    1685 Wörter  Q704102  Einw. 1385  Höhe 80.0  Stendal
+  - Faßberg: einwohner 5889 (Wikidata P1082) gegen 7299 (Altbestand geo.sqlite (GeoNames 2927750))
+  - Faßberg: hoehe_m 71 (Wikidata P2044) gegen 67 (Altbestand geo.sqlite (GeoNames 2927750))
+geschrieben: D:\claude-code\LernApp\data\gemeinde-achsen\bahn\grunddaten.json
+Ortsportr��t-Lauf gestartet, Log: D:\claude-code\LernApp\data\gemeinde-achsen\bahn\portraet-2026-11-28-altmark.log
+Lauf Altmark gestartet 15:02:43

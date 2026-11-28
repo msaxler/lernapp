@@ -1,0 +1,920 @@
+{
+ "ort": "519-langenhagen",
+ "gebiet": "Gemeindegrenze",
+ "kategorien": {
+  "Bahnhof": [
+   {
+    "name": "Langenhagen Pferdemarkt",
+    "zusatz": "",
+    "wikipedia": "de:Bahnhof Langenhagen Pferdemarkt",
+    "website": null,
+    "tags": {
+     "railway": "station"
+    }
+   },
+   {
+    "name": "Langenhagen-Kaltenweide",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "station"
+    }
+   },
+   {
+    "name": "Langenhagen Mitte",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "station"
+    }
+   },
+   {
+    "name": "Hannover Flughafen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "station"
+    }
+   }
+  ],
+  "Kultur": [
+   {
+    "name": "Theatersaal Langenhagen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "theatre"
+    }
+   },
+   {
+    "name": "Cinemotion",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://langenhagen.cinemotion-kino.de",
+    "tags": {
+     "amenity": "cinema"
+    }
+   }
+  ],
+  "Bildung": [
+   {
+    "name": "Schornsteinfeger-Schule",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "college"
+    }
+   }
+  ],
+  "Museum": [
+   {
+    "name": "Kunstverein Langenhagen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.kunstverein-langenhagen.de/",
+    "tags": {
+     "amenity": "arts_centre",
+     "tourism": "museum"
+    }
+   },
+   {
+    "name": "K4art",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "gallery"
+    }
+   }
+  ],
+  "Sportstätte": [
+   {
+    "name": "Boulderblock",
+    "zusatz": "climbing",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "sport": "climbing"
+    }
+   },
+   {
+    "name": "SCL Sportclub Langenhagen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "LaserSports Hannover",
+    "zusatz": "lasertag;laser tag",
+    "wikipedia": null,
+    "website": "https://www.lasersports.de/hannover",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "lasertag;laser_tag"
+    }
+   },
+   {
+    "name": "Billiard Lounge",
+    "zusatz": "billiards;darts",
+    "wikipedia": null,
+    "website": "https://www.billardlounge.de/",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "billiards;darts"
+    }
+   },
+   {
+    "name": "Walter-Bettges-Stadion",
+    "zusatz": "multi",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "multi"
+    }
+   },
+   {
+    "name": "TSV Godshorn",
+    "zusatz": "multi",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "multi"
+    }
+   },
+   {
+    "name": "MTV Engelbostel-Schulenburg",
+    "zusatz": "multi",
+    "wikipedia": null,
+    "website": "https://www.mtv-engelbostel-schulenburg.de/",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "multi"
+    }
+   },
+   {
+    "name": "Alte IGS Sporthalle Langenhagen",
+    "zusatz": "multi",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "multi"
+    }
+   },
+   {
+    "name": "Sporthalle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "TSV Krähenwinkel-Kaltenweide",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "Pekohalle",
+    "zusatz": "multi",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "multi"
+    }
+   },
+   {
+    "name": "Tennisclub Langenhagen e.V.",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "http://www.tclangenhagen.de",
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "IKEP",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "Niedersächsischer Jagdclub",
+    "zusatz": "shooting",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "shooting"
+    }
+   },
+   {
+    "name": "Sport Center Kangarou",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "Kangarou Sportcenter Squash & Fitness",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "Reit-und Fahrverein Engelbostel e.V.",
+    "zusatz": "equestrian",
+    "wikipedia": null,
+    "website": "https://www.reitverein-engelbostel.de/",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "equestrian"
+    }
+   },
+   {
+    "name": "Soccerpark Langenhagen",
+    "zusatz": "soccer",
+    "wikipedia": null,
+    "website": "https://soccerpark-langenhagen.de/",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "soccer"
+    }
+   },
+   {
+    "name": "Sporthalle Langenhagen Neubau",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_hall"
+    }
+   },
+   {
+    "name": "Schießsportverein Schulenburg",
+    "zusatz": "shooting",
+    "wikipedia": null,
+    "website": "https://www.ssv-schulenburg.de/",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "shooting"
+    }
+   },
+   {
+    "name": "Galopprennbahn Neue Bult",
+    "zusatz": "horse racing",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "horse_racing"
+    }
+   }
+  ],
+  "Gipfel": [
+   {
+    "name": "Wietzeblick",
+    "zusatz": "79 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   }
+  ],
+  "Aussicht": [
+   {
+    "name": "Welt der Luftfahrt",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   },
+   {
+    "name": "Spotterhügel",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   }
+  ],
+  "Burg/Denkmal": [
+   {
+    "name": "Kriegsdenkmal 1. und 2. Weltkrieg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Hans Reusing",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Hermann Löns",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "GLIEM Tafel 49 Siedlungsentwicklung Wiesenau",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "GLIEM Tafel 79",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Fremdarbeiterlager Schulenburger Mühle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Kriegerdenkmal Flakstellung Langenhagen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Christa-Leske-Platz",
+    "zusatz": "seit 2025",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Alters- und Pflegeheim 'Feierabend'",
+    "zusatz": "seit 2025",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   }
+  ],
+  "Freizeit": [
+   {
+    "name": "Fahrwerk",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Jatho-Flieger",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Triebwerk",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Golfpark Hainhaus",
+    "zusatz": "golf",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "golf_course",
+     "sport": "golf"
+    }
+   },
+   {
+    "name": "Rutsche",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "track"
+    }
+   },
+   {
+    "name": "Minigolf am Silbersee",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "miniature_golf"
+    }
+   },
+   {
+    "name": "Vogelschutzgehölz Langenhagen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "animal_keeping",
+     "tourism": "zoo"
+    }
+   },
+   {
+    "name": "Bockwindmühle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "man_made": "windmill",
+     "tourism": "attraction"
+    }
+   }
+  ],
+  "Betrieb": [
+   {
+    "name": "Fox Bedachungen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.dachdecker-fox-langenhagen-hannover.de",
+    "tags": {
+     "craft": "roofer",
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Ziegelei",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "man_made": "chimney"
+    }
+   },
+   {
+    "name": "Brink-Hafen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Industriegebiet Langenforth",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Reemtsma",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Tanklager",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "http://www.afs.aero/kontakt/betriebe/#hannover",
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "TNT Express Road Hub",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Blockheizkraftwerk Kaltenweide",
+    "zusatz": "seit late",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Schenker",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Bäckerei Raute",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.baeckerei-raute.de/",
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Autobahnmeisterei Hannover",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "road_maintenance",
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "expert",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.expert.de/langenhagen/Footer/Unternehmen/Unser-Unternehmen",
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Betriebshof Langenhagen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.langenhagen.de/info/poi/betriebshof-langenhagen-900000032-30890.html",
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Klärwerk Langenhagen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial",
+     "man_made": "wastewater_plant"
+    }
+   }
+  ],
+  "Gewässer": [
+   {
+    "name": "Osterriede",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Flußgraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Auter",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Unterer Trentelgraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Mühlengraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Neuer Graben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Wietze",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Oberer Trentelgraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   }
+  ],
+  "Schutzgebiet": [
+   {
+    "name": "Bissendorfer Moor",
+    "zusatz": "",
+    "wikipedia": "de:Bissendorfer Moor",
+    "website": "https://www.nlwkn.niedersachsen.de/naturschutz/schutzgebiete/die_einzelnen_naturschutzgebiete/naturschutzgebiet-bissendorfer-moor-39494.html",
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   },
+   {
+    "name": "Kananohe",
+    "zusatz": "",
+    "wikipedia": "de:Kananohe (Naturschutzgebiet)",
+    "website": "https://www.nlwkn.niedersachsen.de/live/live.php?navigation_id=8062&article_id=39518&_psmand=26",
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   },
+   {
+    "name": "Schonungsfläche",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   }
+  ],
+  "Klinik": [
+   {
+    "name": "KRH Psychiatrie Langenhagen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://psychiatrie-langenhagen.krh.de/",
+    "tags": {
+     "amenity": "hospital"
+    }
+   },
+   {
+    "name": "Paracelsus Klinik am Silbersee",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.paracelsus-kliniken.de/langenhagen.html",
+    "tags": {
+     "amenity": "hospital"
+    }
+   },
+   {
+    "name": "Eickenhof Dialyse",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://eickenhof-dialyse.de/kontakt/",
+    "tags": {
+     "amenity": "clinic"
+    }
+   }
+  ],
+  "Bad": [
+   {
+    "name": "Wasserwelt Langenhagen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "recreation_ground",
+     "leisure": "water_park"
+    }
+   }
+  ],
+  "Radweg": [
+   {
+    "name": "Grüner Ring - Basisring",
+    "zusatz": "80 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Grüner Ring - Innenschleife Vahrenheide",
+    "zusatz": "10 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Herrenhäuser Gärten",
+    "zusatz": "7.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Mecklenheide",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Regionsroute 8",
+    "zusatz": "45 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Regionsroute 9",
+    "zusatz": "35 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Radfernweg Hannover-Lüneburg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Silbersee",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Roter Faden Langenhagen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Eichenkreuzburgweg",
+    "zusatz": "4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Hainhaus-Oegenbostel",
+    "zusatz": "23 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Von Moor zu Moor - Etappe 1",
+    "zusatz": "30 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Natura Trail 5",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Kulturroute Hannover, Hauptroute",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://de.netzwerk-ewh.de/kulturroute/tour-planen/index.php",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Veloroute 2 - Radschnellweg Hannover-Langenhagen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Von Moor zu Moor - Etappe 2",
+    "zusatz": "30 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Garbsener Radring",
+    "zusatz": "43 km",
+    "wikipedia": null,
+    "website": "https://www.garbsen.de/radring",
+    "tags": {
+     "route": "bicycle"
+    }
+   }
+  ]
+ }
+}

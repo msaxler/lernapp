@@ -1,0 +1,51 @@
+{
+ "stufe": "stufe2-portraet",
+ "ort": "528-wathlingen",
+ "prompt": "prompt-stufe2-v0.1.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "eingabe_zeichen": 20671,
+ "token_ein": 1251078,
+ "token_aus": 12390,
+ "usage": {
+  "input_tokens": 50,
+  "cache_creation_input_tokens": 62140,
+  "cache_read_input_tokens": 1188888,
+  "output_tokens": 12390,
+  "output_tokens_details": {
+   "thinking_tokens": 5849
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 62140,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4667,
+    "cache_read_input_tokens": 67384,
+    "cache_creation_input_tokens": 2173,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2173
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 1.1911962999999999,
+ "sekunden": 365,
+ "fehler": false,
+ "zeit": "2026-11-28T14:49:42"
+}

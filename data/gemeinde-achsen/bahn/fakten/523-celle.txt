@@ -1,0 +1,748 @@
+ID: 523-celle/001
+ENTITÄT: ort
+BEZEICHNUNG: Celle
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Celle | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 66930
+  einwohner_datum: 2025-12-31
+  flaeche_quadratkilometer: 176.02
+  entfernung_hannover_km: 40
+  entfernung_braunschweig_km: 55
+  entfernung_hamburg_km: 120
+  bundesland: Niedersachsen
+  status: Kreisstadt, selbständige Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/002
+ENTITÄT: ort
+BEZEICHNUNG: Celle
+FACETTE: LAGE
+QUELLE: https://www.celle.de/Wirtschaft/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Oberzentrum
+  einwohner: 70000
+  gewerbebetriebe: 5200
+  sozialversicherungspflichtig_beschaeftigte: 35000
+  einpendler_ueberschuss: 12000
+  tagesbesucher_tourismus_jaehrlich: 3000000
+  uebernachtungen_jaehrlich: 295000
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 523-celle/003
+ENTITÄT: ort
+BEZEICHNUNG: Celle
+FACETTE: GESCHICHTE
+QUELLE: https://www.celle.de/Stadt/Über-Celle/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ersterwahnung_urkundlich: 993
+  ersterwahnung_urkundlich_as_stadt: 1249
+  gruendung_neue_stadt: 1292
+  gruender: Herzog Otto der Strenge
+  stadtrecht_erhalten: 1301
+  beschreibung_bei_gruendung: Handelsort an einer Furt durch die Aller
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 993
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/004
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen der Stadt Celle
+FACETTE: FREIZEIT
+QUELLE: https://www.celle.de/Stadt/Über-Celle/Stadtgeschichte/Wappen-der-Stadt-Celle/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  grundfarbe_schild: blau
+  hauptelemente: silberne Mauer mit drei Türmen
+  dachfarbe_tuerme: rot
+  zentrales_symbol: blauer Löwe mit sieben roten Herzen
+  helmzier: zwei silberne Sicheln mit grünen Pfauenspiegeln
+  stadtfarben: blau-weiß
+  erstbenutzung_mutterstadt: 1288
+  superlativ: bereits 1288 von Altencelle verwendet
+  namensherkunft_loewe: aus dem Wappen der Helene von Dänemark, Gemahlin Herzog Wilhelms
+  namensherkunft_herzen: vermutlich Sinnbild für sieben Brüder (Ernst II., Christian, August, Friedrich, Magnus, Georg und Johann)
+  namensherkunft_sicheln: deuten auf regen Kornhandel Celles bis etwa 1600
+  genauigkeit_herzen: vermutlich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 523-celle/005
+ENTITÄT: schloss
+BEZEICHNUNG: Celler Schloss (Residenzschloss)
+FACETTE: GESCHICHTE
+QUELLE: https://www.celle.de/Stadt/Stadtverwaltung/Das-Neue-Rathaus/Zur-Vorgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ursprung: Wasserburg des frühen 14. Jahrhunderts
+  beschreibung: von Aller und Fuhse umflossen, herzoglicher Wohnturm
+  bedeutung_fuer_ort: Sitz der Herzöge von Braunschweig-Lüneburg ab 1433
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1300
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 523-celle/006
+ENTITÄT: kirche
+BEZEICHNUNG: St. Marien (Stadtkirche)
+FACETTE: GESCHICHTE
+QUELLE: https://www.celle.de/Stadt/Über-Celle/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  entstehung_baubeginn: 1301
+  bauzeit: 1301-1500
+  beschreibung: Pfarrkirche im Zentrum der Stadt
+  altar: Grabmäler der Herzöge im Chor besonders sehenswert
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1301
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 523-celle/007
+ENTITÄT: kloster
+BEZEICHNUNG: Franziskanerkloster
+FACETTE: GESCHICHTE
+QUELLE: https://www.celle.de/Stadt/Über-Celle/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 1452
+  gruender: Herzog Friedrich der Fromme
+  lage: Am heiligen Kreuz direkt an der Stadtmauer
+  papst_genehmigung: 1453-10-03
+  papst: Nikolaus V.
+  bedeutung_fuer_ort: Zeichen der Frömmigkeit am Vorabend der Reformation
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1452
+GUELTIG_BIS: 1527
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 523-celle/008
+ENTITÄT: event
+BEZEICHNUNG: Reformation in Celle
+FACETTE: GESCHICHTE
+QUELLE: https://www.celle.de/Stadt/Über-Celle/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ereignis: Einführung der Reformation
+  jahr: 1524
+  durchfuehrende_person: Herzog Ernst I. (der Bekenner)
+  bedeutung_fuer_ort: erste Stadt nach Wittenberg, die sich vollständig der Reformation anschloss
+  folge: Stadt wird zur Festung ausgebaut, Stadt wird erweitert
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1524
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/009
+ENTITÄT: schlosskapelle
+BEZEICHNUNG: Schlosskapelle Celle
+FACETTE: GESCHICHTE
+QUELLE: https://www.celle.de/Stadt/Über-Celle/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbauer: Herzog Wilhelm
+  bauzeit: 1565-1585
+  bauanlass: Umbau der Schlosskapelle durch Herzog Wilhelm
+  beschreibung: einzigartiges Denkmal der Renaissance
+  wert: Renaissancearchitektur mit Schlosskapelle
+  einweihung: 1585
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1565
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 523-celle/010
+ENTITÄT: garten
+BEZEICHNUNG: Französischer Garten
+FACETTE: FREIZEIT
+QUELLE: https://www.celle.de/Stadt/Über-Celle/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  entstehung: 1665-1705
+  entstehung_grund: barocke Ausgestaltung unter Herzog Georg Wilhelm
+  bedeutung_fuer_ort: barocke Residenzausstattung
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1665
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 523-celle/011
+ENTITÄT: garten
+BEZEICHNUNG: Italienischer Garten
+FACETTE: FREIZEIT
+QUELLE: https://www.celle.de/Stadt/Über-Celle/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  entstehung: 1665-1705
+  entstehung_grund: barocke Ausgestaltung unter Herzog Georg Wilhelm
+  bedeutung_fuer_ort: barocke Residenzausstattung
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1665
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 523-celle/012
+ENTITÄT: theater
+BEZEICHNUNG: Schlosstheater Celle
+FACETTE: FREIZEIT
+QUELLE: https://www.celle.de/Stadt/Über-Celle/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  entstehung: 1665-1705
+  gruendung_jahr: 1674
+  superlativ: ältestes noch bespieles Theater Deutschlands
+  superlativ_europa: ältestes Barocktheater Europas
+  bedeutung_fuer_ort: barockes Hoftheater, kulturelle Blüte
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1674
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/013
+ENTITÄT: gemeinde
+BEZEICHNUNG: jüdische Gemeinde Celle
+FACETTE: GESCHICHTE
+QUELLE: https://www.celle.de/Stadt/Über-Celle/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 1690
+  gruendungsgrund: barocke Residenz unter Herzog Georg Wilhelm und hugenottischer Gemahlin Eléonore Desmier d'Olbreuse
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1690
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 523-celle/014
+ENTITÄT: gemeinde
+BEZEICHNUNG: hugenottische Glaubensflüchtlinge
+FACETTE: GESCHICHTE
+QUELLE: https://www.celle.de/Stadt/Über-Celle/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ansiedlung: 1690
+  ansiedlung_grund: religiöse Verfolgung in Frankreich
+  beschreibung: circa 300 Hugenotten ließen sich nieder, viele arbeiteten im Schloss oder eröffneten Handwerksbetriebe
+  wirtschaftliche_bedeutung: sorgten für französische Mode und wirtschaftlichen Aufschwung
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1690
+GUELTIG_BIS: 1800
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 523-celle/015
+ENTITÄT: event
+BEZEICHNUNG: Ende der Residenzzeit Celles
+FACETTE: GESCHICHTE
+QUELLE: https://www.celle.de/Stadt/Über-Celle/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ereignis: Letzter Celler Herzog stirbt
+  jahr: 1705
+  todesjahr_herzog: 1705
+  nachfolger_ereignis: Tochter Dorothea Sophie heiratet hannoverschen Thronfolger Georg Ludwig, späteren König Georg I. von England
+  folge_oder_bedeutung: Fürstentum Braunschweig-Lüneburg fällt an Kurfürstentum Hannover
+  bedeutung_fuer_ort: Schlusspunkt von etwa 300 Jahren Geschichte als Residenz, Beginn neuer Phase mit Verwaltungseinrichtungen
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1705
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/016
+ENTITÄT: person
+BEZEICHNUNG: Albrecht Thaer
+FACETTE: GESCHICHTE
+QUELLE: https://www.celle.de/Stadt/Über-Celle/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Celles größter Sohn
+  gruendung: 1786
+  gruendung_was: erste deutsche landwirtschaftliche Versuchsanstalt
+  gruendung_wo: Dammaschwiesen (heute Thaers Garten)
+  bedeutung_fuer_ort: Namensgeber und bedeutende Persönlichkeit
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1786
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 523-celle/017
+ENTITÄT: event
+BEZEICHNUNG: Personenschaft: Caroline Mathilde von Dänemark
+FACETTE: GESCHICHTE
+QUELLE: https://www.celle.de/Stadt/Über-Celle/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  person: dänische Königin Caroline Mathilde
+  verband: Schwester König Georg III.
+  ereignis: Verbannung nach Celle
+  jahr_verbannung: 1772
+  verband_zu_schloss: bewohnte Räume im Schloss
+  todesjahr: 1775
+  beisetzung: Celler Fürstengruft
+  beschreibung: historische Persönlichkeit mit Bezug zum Ort
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1772
+GUELTIG_BIS: 1775
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/018
+ENTITÄT: museum
+BEZEICHNUNG: Bomann-Museum
+FACETTE: FREIZEIT
+QUELLE: https://www.celle.de/Stadt/Über-Celle/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 1892
+  gruendungsbeschreibung: ursprünglicher Name Vaterländisches Museum
+  sammlungen: volkskundlich, landesgeschichtlich, stadtgeschichtlich
+  bedeutung_fuer_ort: wichtige kulturelle Institution mit volkskundlichen Sammlungen
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1892
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/019
+ENTITÄT: architekt
+BEZEICHNUNG: Otto Haesler
+FACETTE: GESCHICHTE
+QUELLE: https://www.celle.de/Stadt/Über-Celle/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baustil: Funktionalismus, Neues Bauen
+  bauzeit: 1906-1930
+  werke: Villen, Wohn- und Geschäftshäuser
+  herausragende_werke: Altstädter Schule, Siedlung Georgsgarten, Blumläger Feld
+  bedeutung_fuer_ort: prägt Stadteentwicklung, Architekt des Funktionalismus
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1906
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 523-celle/020
+ENTITÄT: event
+BEZEICHNUNG: Zerstörung der Celler Synagoge
+FACETTE: GESCHICHTE
+QUELLE: https://www.celle.de/Stadt/Über-Celle/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ereignis: Pogromnacht
+  jahr: 1938
+  beschreibung: Zerstörung der Inneneinrichtung der Celler Synagoge
+  grund: Nationalsozialismus
+  folge_gebaeude: Gebäude bleibt erhalten, wird als Lagerraum weiter genutzt
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1938
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/021
+ENTITÄT: event
+BEZEICHNUNG: Bombardierung Celles
+FACETTE: GESCHICHTE
+QUELLE: https://www.celle.de/Stadt/Über-Celle/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ereignis: Bombardierung beim Güterbahnhof mit KZ-Häftlingen
+  datum: 1945-04-08
+  ziele: bei Güterbahnhof stehender Zug mit KZ-Häftlingen
+  folgen: überlebende Häftlinge fliehen, es kommt zu Erschießungen
+  mahnmal_ort: Trift
+  bedeutung_fuer_ort: dunkelste Kapitel der Stadtgeschichte (Massaker von Celle, auch "Celler Hasenjagd" genannt)
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1945
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/022
+ENTITÄT: industrie
+BEZEICHNUNG: Telefunken
+FACETTE: ALLTAG
+QUELLE: https://www.celle.de/Stadt/Über-Celle/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  betriebszeit: 1961-1997
+  produkt: Farbfernsehempfänger
+  standort: Ortsteil Klein Hehlen
+  bauzeit: ab 1964
+  betriebsbeginn: 1966-05
+  beschaeftigte_1970er: bis zu 2800
+  bedeutung_fuer_ort: größter Arbeitgeber der Stadt in den 1970ern
+  nachfolger: 1984 Teil französischer Konzern Thomson-Brandt
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1961
+GUELTIG_BIS: 1997
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/023
+ENTITÄT: industrie
+BEZEICHNUNG: Wasa (Knäckebrotfabrik)
+FACETTE: ALLTAG
+QUELLE: https://www.celle.de/Stadt/Über-Celle/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  betriebszeit: 1963-heute
+  gruendung: 1963
+  produkt: Knäckebrot
+  konzern: Barilla-Konzern
+  beschreibung: im Text genannt als "im Celler Schloss eingelagerten Bestände der Berliner Museen"
+  bedeutung_fuer_ort: bekannte Marke, internationales Unternehmen mit Sitz in Celle
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1963
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/024
+ENTITÄT: event
+BEZEICHNUNG: Jubiläum "700 Jahre Celle"
+FACETTE: GESCHICHTE
+QUELLE: https://www.celle.de/Stadt/Über-Celle/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  jahr: 1992
+  anlass: Stadtgründung 1292
+  beschreibung: Jubiläum unter dem Motto "700 Jahre junges Celle"
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1992
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 523-celle/025
+ENTITÄT: kunstmuseum
+BEZEICHNUNG: Kunstmuseum Celle
+FACETTE: FREIZEIT
+QUELLE: https://www.celle.de/Stadt/Über-Celle/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 1995
+  gruendungsbeschreibung: erstmalige Präsentation der Sammlung Robert Simon
+  grundstein_gelegt: 1995
+  umgestaltung: 2005-2006
+  besonderheit: erstes 24-Stunden-Kunstmuseum der Welt
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1995
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 523-celle/026
+ENTITÄT: kaserne
+BEZEICHNUNG: Heidekaserne (ehemalige Infanteriekaserne)
+FACETTE: INFRA
+QUELLE: https://www.celle.de/Stadt/Stadtverwaltung/Das-Neue-Rathaus/Zur-Vorgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1869
+  urname: Caserne auf dem Wildgarten
+  umgangssprachlicher_name: Heidekaserne
+  bauort: Wildgarten
+  bauzweck: Infanteriekaserne
+  baumeister: Maurermeister Heyer, Schulze, Ilse
+  laenge: 181 m
+  geschosse: 4,5-geschossig
+  baustoff: Backstein
+  kapazitaet: 1200 Personen in 300 Räumen
+  baustil: Neugotik
+  finanzierung_vermutung: Welfenfonds (Privatvermögen König Georgs V.)
+  aufloesung_heideregiment: 1919
+  nutzung_britische_besatzung: nach Zweitem Weltkrieg bis 1992
+  umnutzung: 1999 Neues Rathaus mit Stadtverwaltung
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1869
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/027
+ENTITÄT: event
+BESCHREIBUNG: Wildgarten-Geschichte
+FACETTE: GESCHICHTE
+QUELLE: https://www.celle.de/Stadt/Stadtverwaltung/Das-Neue-Rathaus/Zur-Vorgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Tiergarten des Celler Herzogshauses mit Heger auf Insel
+  jagdhaus_gruendung: 1664
+  jagdhaus_name: Lusthaus
+  eiskeller_gruendung: 1669
+  eiskeller_architekt: Lorenzo Bedogni
+  jagdhaus_abbruch: 1777
+  grund_abbruch: Welfen hatten englische Krone inne, kamen kaum in ihre Stammlande
+  nachnutzung_buerger: Viehweide
+  weideberechtigung_sicherung: 1777
+  truppenübungsplatz: Nutzung als Festplatz der Blumläger Schützen
+  ausflugsort_gastwirtschaft_portechaise: 1766 im ehemaligen Luntenspinnerhaus
+  ausflugsort_klub_kaffeewirtschaft: seit 1816 auf der Insel
+  ausflugsort_aufgabe: 1852
+  aufgabe_grund: hannoversche Kriegsministerium erwarb Insel für 1200 Taler
+  seidenraupenzucht_versuch: Versuch zur Etablierung einer Seidenraupenzucht
+  maulbeerbaeume_ergebnis: gingen trotz mehrfacher Versuche und bester Pflege ein
+  versuch_ende: 1860
+  straßenname_erinnering: Maulbeerallee erinnert an das Vorhaben
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1664
+GUELTIG_BIS: 1869
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 523-celle/028
+ENTITÄT: industrie
+BEZEICHNUNG: Hostmann-Steinberg'sche Schwärzefabrik
+FACETTE: ALLTAG
+QUELLE: https://www.celle.de/Stadt/Stadtverwaltung/Das-Neue-Rathaus/Zur-Vorgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 1823
+  produkt: Druckfarben
+  standort: Wildgarten
+  betriebszeit: 1823 bis mindestens 1869
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1823
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 523-celle/029
+ENTITÄT: markt
+BEZEICHNUNG: Markt (Straße in der Altstadt)
+FACETTE: ALLTAG
+QUELLE: https://www.celle.de/Tourismus/Das-ist-Celle/Rundgang-durch-die-Celler-Altstadt/Silly-Coats/Markt/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Straßenzug mit hervorgehobener Bedeutung schon bei Entstehung der Altstadt
+  frueherer_name_1: Marktstrate
+  frueherer_name_2: Markstraße
+  aktueller_name: Markt
+  bedeutung: Teil der Nord-Süd-Achse der Altstadt
+  historisches_datum_foto: vor 1904
+  grund_datierung: Bankhaus-Neubau 1904
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1292
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 523-celle/030
+ENTITÄT: glockenturm
+BEZEICHNUNG: Glockenturm der Stadtkirche
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Celle | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1913
+  hoehe: 74 m
+  glockenwerk_erneuerung: 2008
+  aufstieg_stufen: 235 Stufen
+  aussichtshoehe: 52 m
+  beschreibung: weithin sichtbares bauliches Wahrzeichen
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1913
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/031
+ENTITÄT: straßenbahn
+BEZEICHNUNG: Celler Straßenbahn
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Celle | Wikipedia
+EIGENSCHAFTEN:
+  betrieb_start: 1907
+  betrieb_ende: 1956
+  linienzahl: 2
+  aufloesung_grund: technische Überalterung, wirtschaftliche Unwirtschaftlichkeit
+  rückbau: 1954-1956
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1907
+GUELTIG_BIS: 1956
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/032
+ENTITÄT: event
+BEZEICHNUNG: Celler Loch
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Celle | Wikipedia
+EIGENSCHAFTEN:
+  ereignis: fingierter Sprengstoffanschlag
+  datum: 1978-07-25
+  ort: Außenmauer der Justizvollzugsanstalt
+  durchfuehrung: Verfassungsschutz
+  beschreibung: skandalöses Ereignis in der Stadtgeschichte
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1978
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 523-celle/033
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Fachwerk-Altstadt
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Celle | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Hauptattraktion der Stadt
+  fachwerkhaeuser_anzahl: ueber 400
+  epochen: 16. bis 19. Jahrhundert
+  schoetzen: 1907 eine der ersten Fachwerkschutzordnungen Deutschlands
+  bedeutung_fuer_ort: pittoresk, wohltuend von gesichtslosen Stadtbildern unterschieden
+  kriegsschaeden_zweiter_weltkrieg: unbeschaedigt geblieben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/034
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Schlosstheater Celle
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Celle | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1674
+  superlativ_deutschland: ältestes noch bespietes Theater Deutschlands
+  superlativ_europa: ältestes Barocktheater Europas
+  buehnenzahl: 1 Hauptbühne und 2 Studiobühnen
+  studiobühnen_namen: Malersaal, Turmbühne
+  spielstaette_externe: HALLE 19 (eröffnet 2015)
+  festanstellung_ensemble: seit 1950 ganzjährig
+  bundesweit_bedeutung: seit 1956/57-1972 unter Hannes Razum
+  bedeutung_fuer_ort: kulturelle Institution mit bundesweiter Bedeutung
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1674
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/035
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Kunstmuseum Celle mit Sammlung Robert Simon
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Celle | Wikipedia
+EIGENSCHAFTEN:
+  gruendung_sammlung: 1995
+  gruendung_museum: 2005-2006
+  besonderheit: erstes 24-Stunden-Kunstmuseum der Welt
+  bedeutung_fuer_ort: kulturelle Institution, Kunstsammlung
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1995
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/036
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Bomann-Museum
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Celle | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1892
+  sammlungen: Volkskunde Niedersachsens, Stadtgeschichte, hannoverschen Landesgeschichte
+  besonderheit: vollständiges niedersächsisches Bauernhaus
+  ausstellung_ur_fruegeschichte: Funde zur Ur- und Frühgeschichte
+  sammlung_tansey: bekannte deutsche Miniaturensammlung
+  kunstsammlung: Werke des Künstlers Eberhard Schlotter
+  bedeutung_fuer_ort: kulturelle Institution mit umfangreichen Sammlungen
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1892
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/037
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Nordische Erdöl- und Erdgasbohr- sowie Serviceindustrie
+FACETTE: ALLTAG
+QUELLE: https://www.celle.de/Wirtschaft/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Celle ist das "Houston Europas"
+  unternehmen_anzahl: ueber 50 Unternehmen in der Wertschöpfungskette
+  beschaeftigte: 8000
+  bedeutung_fuer_ort: bedeutendster Wirtschaftszweig
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/038
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Lüneburger Heide
+FACETTE: FREIZEIT
+QUELLE: https://www.celle.de/Leben/Sport-Freizeit/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Naherholungsgebiet direkt vor den Toren der Stadt
+  verkehrsnetz: großes Netz aus Rad-, Wander- und Reitwegen
+  bedeutung_fuer_ort: beliebtes Freizeitziel, Tor zur Lüneburger Heide
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/039
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Ferienpass Celle
+FACETTE: FREIZEIT
+QUELLE: https://www.celle.de/Stadt/Stadtverwaltung/Mitteilungen/50-Jahre-Ferienpass-Celle-Eine-Erfolgsgeschichte-für-Generationen.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 1976
+  gruendungsbeschreibung: visionäre Idee, Celle war Vorreiter in Deutschland
+  teilnehmer_50_jahre: ca. 250000 Kinder und Jugendliche
+  aktionen: ueber 10000 Ferienpass-Aktionen
+  aktuelle_teilnehmer_jaehrlich: ueber 2000
+  bedeutung_fuer_ort: wichtiges Freizeitan gebot, Teil gelebter Gemeinschaft
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1976
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/040
+ENTITÄT: event
+BEZEICHNUNG: Jubiläum "50 Jahre Ferienpass Celle"
+FACETTE: FREIZEIT
+QUELLE: https://www.celle.de/Stadt/Stadtverwaltung/Mitteilungen/50-Jahre-Ferienpass-Celle-Eine-Erfolgsgeschichte-für-Generationen.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  jahr: 2026
+  jubilaeum_datum: 2026-06-20
+  veranstaltungsort: Stadtpark vor dem Neuen Rathaus
+  eintritt: frei
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2026
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/041
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Archäologischer Rundweg Tsellis
+FACETTE: LAGE
+QUELLE: https://www.celle.de/Stadt/Stadtverwaltung/Mitteilungen/Eröffnung-archäologischer-Rundweg-Tsellis-Ein-neues-Museum-entsteht.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eröffnung: 2026-08-12
+  laenge_km: 1.7
+  standort: Altencelle
+  beschreibung: Rundwanderweg mit digitalen Inhalten
+  digitale_guide: mit Smartphone oder Tablet nutzbar
+  stationen_anzahl: 9 Schautafeln
+  audioskript_sprecher: Felix Kruttke (Ensemblemitglied des Schlosstheaters)
+  sprachen: Deutsch und Englisch
+  zielgruppe: Erwachsene und Kinder (Trudi und Hanno)
+  foerderung: LEADER-Region "Aller-Fuhse-Aue"
+  bedeutung_fuer_ort: neues Museum in der Entstehung, historische Ursprünge erlebbar gemacht
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2026
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/042
+ENTITÄT: event
+BEZEICHNUNG: Partnerschaft mit Ausbildungs- und Übungszentrum Luftbeweglichkeit
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Celle | Wikipedia
+EIGENSCHAFTEN:
+  beschluss: 2016-09-01
+  standort: Heeresflugplatz Celle, Stadtteil Wietzenbruch
+  beschreibung: Übernahme einer Patenschaft mit dem Ausbildungs- und Übungszentrum Luftbeweglichkeit
+  bedeutung_fuer_ort: militärischer Standort mit Ausbildungsfunktion
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2016
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 523-celle/043
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Wasa-Lauf
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Celle | Wikipedia
+EIGENSCHAFTEN:
+  start: 1983
+  regulaerigkeit: jaehrlich am zweiten Sonntag im März
+  bedeutung_fuer_ort: eine der größten Laufveranstaltungen Deutschlands unterhalb der Marathondistanz
+  distanzen: Kinderlauf 2.5 km, Läufe 5-20 km, Wandern 11 km, Walking/Nordic Walking
+  teilnehmerrekord: 2004 mit 11232 Sportlern
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1983
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/044
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Schlosspark
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Celle | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Park um die geschleiften Befestigungsanlagen des Celler Schlosses
+  besonderheit: Schlossgraben von Stadtgraben gespeist
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 523-celle/045
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Dammaschwiesen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Celle | Wikipedia
+EIGENSCHAFTEN:
+  lage: Rechts der Aller
+  beschreibung: gern als Ausflugsziel genutzt
+  anschluss: Heilpflanzengarten sowie Thaers Garten mit Herrenhaus (Sitz der Stiftung niedersächsische Gedenkstätten)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 523-celle/046
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Stadtpark am Neuen Rathaus
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Celle | Wikipedia
+EIGENSCHAFTEN:
+  anlage: 1999
+  grund: auf dem Gelände des früheren Exerzierplatzes
+  flaeche_hektar: ca. 1.7
+  standort: Südseite des Neuen Rathauses
+  verbuendung: verbindet Verwaltungsgebäude mit Jugend- und Sozialamt
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1999
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 523-celle/047
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Oberlandesgericht Celle
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Celle | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Justizeinrichtung mit überörtlicher Bedeutung, Sitz für größten Teil Niedersachsens zuständig
+  grund_ansiedlung: als Ersatz für Verlust des Status als Residenzstadt 1705
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1705
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 523-celle/048
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Landessozialgericht Niedersachsen-Bremen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Celle | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: überörtliche Justizeinrichtung
+  standort: in der 1940 fertiggestellten Hauptverwaltung der Mitteldeutschen Spinnhütte GmbH
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95

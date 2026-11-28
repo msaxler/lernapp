@@ -1,0 +1,46 @@
+{
+ "stufe": "extraktion",
+ "ort": "530-lachendorf",
+ "prompt": "prompt-stufe1-v0.7.txt",
+ "modell_wunsch": "haiku",
+ "modelle": [
+  "claude-haiku-4-5-20251001"
+ ],
+ "eingabe_zeichen": 24951,
+ "token_ein": 26858,
+ "token_aus": 11971,
+ "usage": {
+  "input_tokens": 9,
+  "cache_creation_input_tokens": 15844,
+  "cache_read_input_tokens": 11005,
+  "output_tokens": 11971,
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 15844,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "not_available",
+  "iterations": [
+   {
+    "input_tokens": 9,
+    "output_tokens": 11971,
+    "cache_read_input_tokens": 11005,
+    "cache_creation_input_tokens": 15844,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 15844
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard"
+ },
+ "kosten_usd": 0.09138550000000001,
+ "sekunden": 87,
+ "fehler": false,
+ "zeit": "2026-11-28T13:27:12"
+}

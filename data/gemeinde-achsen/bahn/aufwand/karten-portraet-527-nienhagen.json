@@ -1,0 +1,50 @@
+{
+ "stufe": "karten-portraet",
+ "ort": "527-nienhagen",
+ "prompt": "prompt-karten-v0.9.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5"
+ ],
+ "eingabe_zeichen": 56192,
+ "token_ein": 96758,
+ "token_aus": 52985,
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 40960,
+  "cache_read_input_tokens": 55794,
+  "output_tokens": 52985,
+  "output_tokens_details": {
+   "thinking_tokens": 42862
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 40960,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 52980,
+    "cache_read_input_tokens": 48377,
+    "cache_creation_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 1.5694548000000004,
+ "sekunden": 569,
+ "fehler": false,
+ "zeit": "2026-11-28T14:01:36"
+}

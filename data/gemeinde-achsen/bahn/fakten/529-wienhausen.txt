@@ -1,0 +1,501 @@
+ID: 529-wienhausen/001
+ENTITÄT: ort
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  lage: südöstlich von Celle an der Aller
+  kreis: Landkreis Celle
+  bundesland: Niedersachsen
+  verwaltungssitz_von: Samtgemeinde Flotwedel
+  grenzt_an: Nienhagen, Ahnsbeck, Lachendorf, Hohne
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/002
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  beiname: Klostergemeinde
+  beiname_seit: 12. August 2011
+  erste_urkundliche_erwaehnung: 1052
+  erste_erwaehnung_name: Huginhusen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/003
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  ereignis: Einnahme durch 335. und 333. Regiment der 84. U.S. Infanterie-Division
+  ereignis_datum: 12. April 1945
+GUELTIG_AB: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/004
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  ereignis_zustand: KZ-Transportzüge durchfuhren Wienhausen 6.–8. April 1945
+  beschreibung: Ein Zug wurde am 8. April 1945 bei alliierten Bombenangriff auf Celle getroffen; verstorbene Häftlinge vergraben, Hinweise auf Ermordung von noch Lebenden; Leichen im Mai 1947 exhumiert
+  bedeutung_fuer_ort: Massaker von Celle
+GUELTIG_AB: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 529-wienhausen/005
+ENTITÄT: ort
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  gemeinderat_sitze: 15
+  einwohnerzahl_range: 3001–5000
+  gemeinderat_sitzverteilung_2021: CDU 6, SPD 3, Grüne 3, LUB 1, UB 1, FDP 1
+  gemeinderat_sitzverteilung_2026: CDU 6, SPD 4, Grüne 2, AfD 1
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/006
+ENTITÄT: kloster
+BEZEICHNUNG: Kloster Wienhausen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  typ: ehemaliges Zisterzienserinnen-Kloster
+  grundung: um 1230
+  grunderin: Agnes von Landsberg
+  grunderin_beschreibung: Tochter Konrad II. von Landsberg, Schwiegertochter Heinrich des Löwen
+  lage: etwa 15 km von Celle, an der Aller
+  bedeutung_fuer_ort: Namensgebung der Gemeinde, Grund für Klostergemeinde-Beiname
+GUELTIG_AB: 1230
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/007
+ENTITÄT: kloster
+BEZEICHNUNG: Kloster Wienhausen
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  sammlung: gotische Bildteppiche 14.–15. Jahrhundert, gotische Truhen und Schränke
+  fund_ort: älteste bekannte Brillengestelle und Wienhäuser Liederbuch
+  bedeutung_fuer_ort: bedeutende Kunstsammlung, kulturelles Erbe
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/008
+ENTITÄT: kirche
+BEZEICHNUNG: St.-Marien-Kirche
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Kirche des Klosters mit getrennt stehender hölzerner Glockenturm
+  anfaenge_zeitraum: ausgehendes 1. Jahrtausend
+  genauigkeit: vermutlich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 529-wienhausen/009
+ENTITÄT: wassermühle
+BEZEICHNUNG: Wassermühle Wienhausen (ältere)
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1591
+  nutzung_als_rathaus: 1968–2003
+  nutzung_seit_2011: Kulturhaus Wienhausen
+  bedeutung_fuer_ort: bedeutsames historisches Bauwerk
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/010
+ENTITÄT: wassermühle
+BEZEICHNUNG: Wassermühle Wienhausen (jüngere)
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: Ende 18. Jahrhundert
+  genauigkeit: ca.
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 529-wienhausen/011
+ENTITÄT: kulturhaus
+BEZEICHNUNG: Kulturhaus Wienhausen
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: früheres Mühlengebäude von 1591, 1968–2003 Rathaus, seit 2011 Kulturhaus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/012
+ENTITÄT: naturdenkmal
+BEZEICHNUNG: Blasek-Eiche
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Stammstück vor dem Kulturhaus
+  anlass: erinnert an Geschenk Kaiser Heinrichs III. um 1052 an Bischof von Hildesheim
+  namensherkunft_bezug: Huginhusen = Wienhausen
+  bedeutung_fuer_ort: Wahrzeichen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 529-wienhausen/013
+ENTITÄT: naturdenkmal
+BEZEICHNUNG: Eiche auf der Allerwiese
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  brusthoehenumfang_m: 7.40
+  messjahr: 2016
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/014
+ENTITÄT: naturdenkmal
+BEZEICHNUNG: Fabianeiche
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  lage: beim Kloster
+  brusthoehenumfang_m: 6.90
+  messjahr: 2016
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/015
+ENTITÄT: ortsteil
+BEZEICHNUNG: Bockelskamp
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Bockelskamp
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: mit Flackenhorst
+  eingemeindung: 1. Januar 1973
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/016
+ENTITÄT: ortsteil
+BEZEICHNUNG: Nordburg
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Nordburg
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  niederdeutscher_name: O'erborch
+  eingemeindung: 1. Januar 1973
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/017
+ENTITÄT: ortsteil
+BEZEICHNUNG: Offensen
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Offensen
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  niederdeutscher_name: Uffenhusen
+  eingemeindung: 1. Januar 1973
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/018
+ENTITÄT: ortsteil
+BEZEICHNUNG: Oppershausen
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Oppershausen
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  niederdeutscher_name: Oppershusen
+  eingemeindung: 1. Januar 1973
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/019
+ENTITÄT: ortsteil
+BEZEICHNUNG: Schwachhausen
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Schwachhausen
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  niederdeutscher_name: Swachhusen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/020
+ENTITÄT: person
+BEZEICHNUNG: Ulf Pohlmann
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  funktion: ehrenamtlicher Bürgermeister
+  partei: CDU
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 529-wienhausen/021
+ENTITÄT: person
+BEZEICHNUNG: Christoph Harms
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  funktion: Stellvertreter des Bürgermeisters
+  partei: CDU
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 529-wienhausen/022
+ENTITÄT: person
+BEZEICHNUNG: Hanna Fueß
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  geboren: 1886
+  gestorben: 1972
+  profession: Heimatschriftstellerin
+  wohnort_dauer: 1951–1972 Damenstift Kloster Wienhausen
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1951
+GUELTIG_BIS: 1972
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/023
+ENTITÄT: person
+BEZEICHNUNG: Hans Jürgen Baden
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  geboren: 1911
+  gestorben: 1986
+  profession: evangelischer Theologe, Honorarprofessor, Schriftsteller
+  taetigkeitsort_dauer: bis 1951 Pfarrer in Wienhausen
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 1951
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/024
+ENTITÄT: person
+BEZEICHNUNG: Wilhelm Pahls
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  geboren: 1936
+  profession: Automechaniker, Kaufmann, Evangelist, Prediger, Gründer Missionswerk Die Bruderhand
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 529-wienhausen/025
+ENTITÄT: person
+BEZEICHNUNG: Albert Heinemann
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  geboren: 1938
+  gestorben: 2023
+  profession: Jurist, Landtagsabgeordneter
+  partei: CDU
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/026
+ENTITÄT: person
+BEZEICHNUNG: Frieder Gadesmann
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: Bockelskamp
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  geboren: 1943
+  gestorben: 2014
+  profession: evangelischer Theologe, Erziehungswissenschaftler
+  wohnort_dauer: 1949–1965 im Ortsteil Bockelskamp
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1949
+GUELTIG_BIS: 1965
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/027
+ENTITÄT: person
+BEZEICHNUNG: Karl-Heinrich Langspecht
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  geboren: 1950
+  gestorben: 2011
+  profession: Jurist, Landtagsabgeordneter
+  partei: CDU
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/028
+ENTITÄT: person
+BEZEICHNUNG: Edgar Bramstedt
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  geboren: 1937
+  profession: Brigadegeneral des Heeres der Bundeswehr
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 529-wienhausen/029
+ENTITÄT: person
+BEZEICHNUNG: Helmut Siuts
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  ehrenbuerger_seit: 1994
+  grund_ehrenbuergerwuerde: langjährige Pflege und Förderung der Chormusik, Ehrenchorleiter Männergesangverein Wienhausen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/030
+ENTITÄT: person
+BEZEICHNUNG: Georg Ludwig Charbonnier
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  profession: Gartenkünstler
+  anstellung_ort: Jagdschloss Wienhausen
+  anstellung_jahr: 1715
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1715
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 529-wienhausen/031
+ENTITÄT: bahnstrecke
+BEZEICHNUNG: Bahnstrecke Gifhorn Stadt – Celle
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  bahnhof_standort: Wienhausen
+  schienenpersonenverkehr_ende: 1981
+  weitere_haltepunkte: Offensen, Bockelskamp
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 1981
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/032
+ENTITÄT: gemeinde
+BEZEICHNUNG: Portbail
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  land: Frankreich
+  partnerschaft_mit: Wienhausen
+  partnerschaft_seit: Juli 1985
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/033
+ENTITÄT: samtgemeinde
+BEZEICHNUNG: Samtgemeinde Flotwedel
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  verwaltungssitz: Wienhausen
+  angehoerige_gemeinden: Wienhausen, Bröckel, Eicklingen, Langlingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/034
+ENTITÄT: bauwerk
+BEZEICHNUNG: Dorfkrug Mühlengrund
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  adresse: Mühlenstraße 1
+  baujahre: 1586, 1739
+  beschreibung: heute Braugasthof Mühlengrund
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 529-wienhausen/035
+ENTITÄT: bauwerk
+BEZEICHNUNG: Maria-Magdalenen-Kapelle
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: Oppershausen
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1657
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/036
+ENTITÄT: bauwerk
+BEZEICHNUNG: Probsteibrücke Wienhausen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1854
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/037
+ENTITÄT: person
+BEZEICHNUNG: Agnes von Landsberg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Tochter Konrad II. von Landsberg, Schwiegertochter Heinrich des Löwen
+  grund_erwaehnung: Gründerin des Klosters Wienhausen um 1230
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1230
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/038
+ENTITÄT: gewässer
+BEZEICHNUNG: Aller
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: durchfließt Gemeinde Wienhausen
+  ueberquerung: kann an vier Stellen auf Brücken überquert werden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/039
+ENTITÄT: strasse
+BEZEICHNUNG: Landesstraße 311
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: führt durch Wienhausen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/040
+ENTITÄT: strasse
+BEZEICHNUNG: Bundesstraße 214
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  strecke: von Celle nach Braunschweig
+  abstand_zu_wienhausen_km: 3.5
+  verlauf_beschreibung: im Westen auch das Gemeindegebiet nutzend
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/041
+ENTITÄT: sportanlage
+BEZEICHNUNG: Segelfluggelände Oppershausen
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Oppershausen
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  lage: etwa ein Kilometer nordöstlich des Ortsteils Oppershausen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 529-wienhausen/042
+ENTITÄT: wappen
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Wienhausen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: In Silber über grünem Schildfuß mit silbernem Bach, rote Kirche mit Stufengiebel, drei gotischen Fenstern und spitzbedachten Treppentürmen; Schildfuß und Portalstelle mit goldenem Schild belegt, darin rotbewehrter blauer Löwe mit rotem Herz (Wappen Landkreis Celle); Stufengiebel beseitet von zwei grünen Eichenblättern
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95

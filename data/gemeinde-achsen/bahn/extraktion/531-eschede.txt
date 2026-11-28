@@ -1,0 +1,442 @@
+ENTITÄT: ort
+BEZEICHNUNG: Eschede
+FACETTE: LAGE | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eschede | Wikipedia
+EIGENSCHAFTEN:
+  lage: 19 km nordöstlich von Celle, am Rand des Naturparks Südheide, in der Lüneburger Heide
+  landkreis: Celle
+  bundesland: Niedersachsen
+  verkehr_bundesstrasse: B 191
+  verkehr_bahnstrecke: Hannover–Hamburg
+  ortsteile: Habighorst, Höfer, Scharnhorst, Dalle, Endeholz, Marwede
+  urkundlich_erwaehnt_seit: 1227
+  bedeutung_fuer_ort: am Rand eines großen zentralen Waldgebiets
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: Johanniskirche Eschede
+FACETTE: GESCHICHTE | INFRA
+QUELLE: https://de.wikipedia.org/wiki/Eschede | Wikipedia
+EIGENSCHAFTEN:
+  baustil: barock
+  bauzeit: 1712-1713
+  fertigstellung: 1713
+  vorgaengerbau: Mittelalterliche Kirche, um 1220/30
+  sanierung: 1968
+  beschreibung: 1968 Glockenturm abgebrannt, Glocken zerstört, 1979 hölzerner Glockenturm wiederaufgebaut
+  namensgeber: ev.-lutherische Kirchengemeinde
+  namen_seit: 1969
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: badeanstalt
+BEZEICHNUNG: Heideschwimmbad Höfer
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Höfer
+QUELLE: https://www.eschede.de/seite/413263/freibad-höfer.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eroeffnung: 1957
+  beschreibung: Umgeben von Wald und Wiesen
+  ausstattung: Schwimmer-, Nichtschwimmer- und Kinderbecken, Beach-Volleyball- und Beach-Soccer-Feld, Tischtennisplatten, Trampoline
+  besonderheit: Beckenbeheizung durch Biogas-Fernwärme
+  betreiber: Betreibergesellschaft Heideschwimmbad Höfer gGmbH, Förderverein
+  eigentuemer: Gemeinde
+  bedeutung_fuer_ort: Freizeitangebot für Gemeinde und Tourismus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: badeanstalt
+BEZEICHNUNG: Freibad Eschede
+FACETTE: FREIZEIT
+QUELLE: https://www.eschede.de/seite/413262/freibad-eschede.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eroeffnung: 1963
+  beschreibung: beliebter Anlaufpunkt für Groß und Klein, für Jung und Alt
+  ausstattung: Schwimm- und Abkühlmöglichkeiten, Beachvolleyball- und Beachsoccer-Feld, Kinderspielplatz, Hüpfkissen, Tischtennisplatten, Bocciaspielfeld
+  betreiber: Betreibergesellschaft, Förderverein
+  eigentuemer: Gemeinde
+  sanierung: 1998/1999, 2020-2021
+  bedeutung_fuer_ort: Freizeitangebot und Schwimmunterricht für Kinder und Jugendliche, Wohn- und Tourismusort-Attraktivität
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: wassermühle
+BEZEICHNUNG: Flohrmühle Eschede
+FACETTE: GESCHICHTE | INFRA
+QUELLE: https://de.wikipedia.org/wiki/Eschede | Wikipedia
+EIGENSCHAFTEN:
+  bautyp: Erdholländerwindmühle mit rundem dreigeschossigem Backsteinturm
+  baujahr: 1874
+  umbau: Seit 1981 nach Sanierung durch Gemeinde
+  nutzung_ab_1981: Ausstellungen und Trauungen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: denkmal
+BEZEICHNUNG: Gedenkstein Zugunglück Eschede 03. Juni 1998
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eschede | Wikipedia
+EIGENSCHAFTEN:
+  anlass: ICE-Unfall von Eschede am 3. Juni 1998
+  beschreibung: schwerster Eisenbahnunfall in der Geschichte der Bundesrepublik Deutschland, 101 Tote
+  bedeutung_fuer_ort: Gedenkstätte für das Zugunglück
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: denkmal
+BEZEICHNUNG: Kriegerdenkmal
+FACETTE: GESCHICHTE
+QUELLE: https://www.eschede.de/seite/419028/jahrhundertchronik.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1922
+  beschreibung: Bau wurde zum Prestigeprojekt und geriet durch Inflation fast unter die Räder
+  standort: Kirchplatz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: denkmal
+BEZEICHNUNG: Jahrhundert Denkmal 1813-1913
+FACETTE: GESCHICHTE
+QUELLE: https://www.eschede.de/seite/419028/jahrhundertchronik.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1913
+  anlass: Jahrhundertfeier zur Erinnerung an die Völkerschlacht bei Leipzig
+  standort: Eingang Rebberlaher Straße
+  beschreibung: Einweihung wurde zum rauschenden Volksfest
+  gueltig_ab: 1913
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: freiwillige_feuerwehr
+BEZEICHNUNG: Freiwillige Feuerwehr Eschede
+FACETTE: INFRA | POLITIK
+QUELLE: https://www.eschede.de/seite/419028/jahrhundertchronik.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 1900
+  gruendungsdetail: als Turnerfeuerwehr des Turnvereins Einigkeit
+  erster_hauptmann: Stellmacher Marquardt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: molkerei
+BEZEICHNUNG: Molkerei Eschede
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Eschede | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1907
+  begruender: Holsteiner Diedrich Bornholdt
+  standort_original: Bahnhofstraße
+  umstrukturierung: 1923 August Strauß GmbH & Co. KG
+  bedeutung_fuer_ort: Wichtiger Betrieb für Milcherzeuger der Region
+  betriebe_1949: 170 Lieferbetriebe
+  betriebe_2018: 46 Lieferbetriebe
+  schließung: 31. Dezember 2018
+  gueltig_ab: 1907
+  gueltig_bis: 2018
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: hartsteinwerk
+BEZEICHNUNG: Hartsteinwerk Eschede
+FACETTE: ALLTAG
+QUELLE: https://www.eschede.de/seite/419028/jahrhundertchronik.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 1914
+  begruender: Schütze, Hoppenstedt und Lutterloh
+  anlass: Ziegelei von Schütze wegen Rohstoffmangel am Ende
+  gueltig_ab: 1914
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: konservenfabrik
+FACETTE: ALLTAG
+QUELLE: https://www.eschede.de/seite/419028/jahrhundertchronik.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 1939
+  begruender: Heinrich Kraul
+  standort: ehemalige Kieselgurfabrik
+  anlass: Kriegsbedingte Produktion
+  gueltig_ab: 1939
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: wasserschutzgebiet
+FACETTE: LAGE | INFRA
+QUELLE: https://de.wikipedia.org/wiki/Eschede | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Aschauteiche und Loher Teiche
+  flaeche: 348 Hektar
+  wasser_seit: 1982
+  vogelschutzgebiet_seit: 1987
+  eu_vogelschutzgebiet_seit: 2003
+  natura2000_fh_gebiet_seit: 2005
+  natura2000_gebiet_name: FFH-Gebiet 86 "Lachte-Lutter-Aschau"
+  bedeutung_fuer_ort: Naturschutzgebiet und Tourismusort-Attraktion
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: naturpark
+BEZEICHNUNG: Naturpark Südheide
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Eschede | Wikipedia
+EIGENSCHAFTEN:
+  lage_zu_eschede: Gemeinde liegt am Rand
+  beschreibung: großes zentrales Waldgebiet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Markmanns Spielzeugstuben
+FACETTE: FREIZEIT
+QUELLE: https://www.eschede.de/verzeichnis/index.php?mandatstyp=2 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Spielzeugmuseum
+  betreiber: Förderverein Markmanns Spielzeugmuseum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Eschede
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Eschede | Wikipedia
+EIGENSCHAFTEN:
+  bahnstrecke: Hannover–Hamburg
+  verkehrsfrequenz: Nahverkehrszüge halten im Stundentakt
+  bedeutung_fuer_ort: Verkehrsknotenpunkt für Region
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Albert König
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eschede | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1881-1944
+  profession: Maler und Graphiker
+  beschreibung: eine der schillernsten Figuren der jüngeren Escheder Geschichte
+  beteiligung: Entwurf von Notgeldscheinen 1919
+  verbleib: 1927 nach Unterlüß, dort verstorben und im Heimatdorf beigesetzt
+  ehrung: 1944 Marktstraße in Albert-König-Straße umbenannt
+  gueltig_ab: 1881
+  gueltig_bis: 1944
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Max Böcker
+FACETTE: GESCHICHTE
+QUELLE: https://www.eschede.de/seite/419028/jahrhundertchronik.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lebensdaten: 1883-1945
+  profession: Lehrer und Volkskundler
+  beschreibung: eine der schillernsten Figuren der jüngeren Escheder Geschichte, kulturelle Szene um 1907
+  tod: 1945 am Tage der Kapitulation Suizid
+  gueltig_ab: 1883
+  gueltig_bis: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Otto Rodehorst
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eschede | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1886-1917
+  profession: Lehrer und Schriftsteller
+  beschreibung: Bestseller-Kriegsroman "Und wenn die Welt voll Teufel wär´"
+  gueltig_ab: 1886
+  gueltig_bis: 1917
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Heinrich Albertz
+FACETTE: GESCHICHTE
+QUELLE: https://www.eschede.de/seite/419028/jahrhundertchronik.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  profession: später Regierender Bürgermeister in Berlin
+  aufenthalt_eschede: 1945 im Pfarrhaus Eschede
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Erich Schellhaus
+FACETTE: GESCHICHTE
+QUELLE: https://www.eschede.de/seite/419028/jahrhundertchronik.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lebensdaten: 1901-1983
+  profession: Niedersachsens Flüchtlingsminister, Verwaltungsbeamter und Politiker
+  aufenthalt_eschede: 1945 im Pfarrhaus Eschede
+  gueltig_ab: 1901
+  gueltig_bis: 1983
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: schule
+BEZEICHNUNG: Volksschule im Glockenkolk
+FACETTE: INFRA
+QUELLE: https://www.eschede.de/seite/419028/jahrhundertchronik.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit: 1902
+  beschreibung: Neubau löste Raumnot im Küsterhaus auf und setzte neuen Schwerpunkt jenseits des historischen Dorfkerns
+  entwicklung: 1922 um Gehobene Abteilung ergänzt, 1950 Wiedereinrichtung, 1962 Neubauerrichtung mit Blick auf Mittelpunktschule
+  gueltig_ab: 1902
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: sportstätte
+BEZEICHNUNG: Turnhalle Freie Turnerschaft
+FACETTE: FREIZEIT
+QUELLE: https://www.eschede.de/seite/419028/jahrhundertchronik.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbauung: 1929
+  bauweise: in Eigenleistung gebaute Turnhalle
+  standort: Rebberlaher Straße
+  umwandlung_1933: als Arbeitsdienstlager eingezogen
+  gueltig_ab: 1929
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: brandes_ereignis
+FACETTE: GESCHICHTE
+QUELLE: https://www.eschede.de/seite/419028/jahrhundertchronik.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Brand im Sommer 1975 in der Umgebung von Eschede in der Lüneburger Heide
+  umfang: großflächige Wald- und Heidebrände
+  gueltig_ab: 1975
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: unfall_eisenbahn
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eschede | Wikipedia
+EIGENSCHAFTEN:
+  datum: 3. Juni 1998
+  beschreibung: ICE 884 "Wilhelm Conrad Röntgen" entgleist auf Bahnstrecke Hannover–Hamburg in unmittelbarer Nähe des Bahnhofs von Eschede
+  tote: 101 Personen
+  schaeden: Brücke der Rebberlaher Straße zum Einsturz gebracht, ICE Totalschaden bis auf vorderen Triebkopf
+  ursache: abgerissener Radreifen, Verkettung unglücklicher Ereignisse, höchstwahrscheinlich mangelhafte Wartung der ICE-Räder
+  rang: bislang schwerster Eisenbahnunfall in der Geschichte der Bundesrepublik Deutschland
+  bedeutung_fuer_ort: bedeutender Unfall mit Gedenkkultur
+  gueltig_ab: 1998
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: munitionszug_explosion
+FACETTE: GESCHICHTE
+QUELLE: https://www.eschede.de/seite/419028/jahrhundertchronik.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  datum: 21. Februar 1945
+  beschreibung: vollbeladener Munitionszug explodiert am Bahnhof
+  folgen: mehrere Tote und Verletzte, kaum ein Haus bleibt von der Druckwelle verschont
+  gueltig_ab: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: gewerbegebiet
+BEZEICHNUNG: Gewerbegebiet Höhenberg
+FACETTE: INFRA | ALLTAG
+QUELLE: https://www.eschede.de/seite/372216/gewerbegebiet-eschede.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Norden der Gemeinde, ca. 500 m von B 191
+  gruendung: 1998
+  gruendungsanlass: Aussiedlung eines heimischen Unternehmens
+  flaeche: ca. 77.000 m²
+  bedeutung_fuer_ort: Arbeitsplatzschaffung für Jungunternehmer
+  entwicklung: alle Gewerbeflächen vergriffen, 2021 Erweiterung nach Norden geplant
+  gueltig_ab: 1998
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: waermenetzsystem
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Eschede | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: erstes größeres kaltes Nahwärmenetz im Landkreis Celle
+  startdatum: Februar 2023
+  standort: Baugebiet "Im Scheuer Felde" am Ortseingang von Eschede
+  energiequelle: geothermische Energie
+  versorgung: ca. 70 Baugrundstücke
+  gueltig_ab: 2023
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: rotwild_brunft
+FACETTE: FREIZEIT | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Eschede | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Brunft des Rotwildes in Starkshorn bei Eschede ist herbstliche, geräuschvolle Attraktion
+  tierpopulation: ca. 200 Hirschkühe versammeln sich jährlich auf den Wiesen
+  anziehung: Zuschauer aus ganz Niedersachsen
+  bedeutung_fuer_ort: Tourismusattraktion und Naturschauspiel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: wolfsrudel
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Eschede | Wikipedia
+EIGENSCHAFTEN:
+  nachweis: Februar 2014 anhand Fotofallenbild
+  tiere: zwei erwachsene Wölfe nachgewiesen
+  entwicklung: haben mittlerweile eigenes Rudel gebildet
+  grund_verbreitung: Waldreiche Verbindungen und Truppenübungsplätze
+  gueltig_ab: 2014
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85

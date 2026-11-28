@@ -23,6 +23,7 @@ import io
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -115,13 +116,23 @@ def auswahl(slug):
     return json.loads(lies(pfad)).get(slug, []) if os.path.exists(pfad) else []
 
 
+# 2026-11-28: Rechner ohne D:\Programme\Git und ohne npm-claude.cmd (Git unter C:\Program Files, claude.exe in ~/.local/bin)
+GIT_BASH = next((p for p in (r'D:\Programme\Git\bin\bash.exe', r'C:\Program Files\Git\bin\bash.exe') if os.path.exists(p)),
+                r'D:\Programme\Git\bin\bash.exe')
+CLAUDE = (shutil.which('claude.cmd') or shutil.which('claude')
+          or next((p for p in (os.path.expanduser(r'~\.local\bin\claude.exe'),) if os.path.exists(p)), 'claude.cmd'))
+
+
 def umgebung():
     env = dict(os.environ)
     for k in list(env):
         if (k.startswith('CLAUDE_CODE_') and k != 'CLAUDE_CODE_GIT_BASH_PATH') or k in (
-                'ANTHROPIC_BASE_URL', 'CLAUDECODE', 'CLAUDE_AGENT_SDK_VERSION'):
+                'ANTHROPIC_BASE_URL', 'CLAUDECODE', 'CLAUDE_AGENT_SDK_VERSION',
+                # 2026-11-28: auf diesem Rechner ist ANTHROPIC_API_KEY systemweit gesetzt; die Läufe gehen übers Abo
+                # (Tagesbudget in % Wochenlimit), nicht über API-Abrechnung
+                'ANTHROPIC_API_KEY'):
             del env[k]
-    env['CLAUDE_CODE_GIT_BASH_PATH'] = r'D:\Programme\Git\bin\bash.exe'
+    env['CLAUDE_CODE_GIT_BASH_PATH'] = GIT_BASH
     return env
 
 
@@ -163,7 +174,7 @@ def lauf_einmal(stufe, slug, name, titel, modell):
     verboten = VERBOTEN_STUFE2 if netz else VERBOTEN
     werkzeug = ['--allowedTools', 'WebSearch,WebFetch'] if netz else []
     try:
-        p = subprocess.run(['claude.cmd', '-p', '--model', modell, '--output-format', 'json', '--disallowedTools', verboten] + werkzeug,
+        p = subprocess.run([CLAUDE, '-p', '--model', modell, '--output-format', 'json', '--disallowedTools', verboten] + werkzeug,
                            input=text.encode('utf-8'), capture_output=True, cwd=arbeit, env=umgebung(), timeout=5400)
     except subprocess.TimeoutExpired:
         return slug, {'fehler': 'Zeitüberschreitung nach 90 min'}

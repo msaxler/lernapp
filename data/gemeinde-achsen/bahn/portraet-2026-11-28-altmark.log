@@ -1,0 +1,24 @@
+Orte: 535-miesterhorst 536-mieste 537-solpke 538-jaevenitz 539-uchtspringe 540-vinzelberg 541-staffelde 542-tangermuende 543-haemerten 544-schoenhausen 545-grosswudicke
+== OSM-Zeugen 15:03:11
+Traceback (most recent call last):
+  File "D:\claude-code\LernApp\scripts\data-fetch\gemeinde_achsen_osm.py", line 162, in <module>
+    main()
+    ~~~~^^
+  File "D:\claude-code\LernApp\scripts\data-fetch\gemeinde_achsen_osm.py", line 145, in main
+    o, g = orte[slug], grund[slug]
+                       ~~~~~^^^^^^
+KeyError: '535-miesterhorst'
+== Gemeinde-Webseiten 15:03:12
+535-miesterhorst      0 Gemeinde-Seiten, 0 Portal,      0 Zeichen,   2 s 
+536-mieste            0 Gemeinde-Seiten, 0 Portal,      0 Zeichen,   0 s 
+537-solpke            0 Gemeinde-Seiten, 0 Portal,      0 Zeichen,   0 s 
+538-jaevenitz         0 Gemeinde-Seiten, 0 Portal,      0 Zeichen,   0 s 
+539-uchtspringe       0 Gemeinde-Seiten, 0 Portal,      0 Zeichen,   0 s 
+540-vinzelberg        0 Gemeinde-Seiten, 0 Portal,      0 Zeichen,   0 s 
+541-staffelde         0 Gemeinde-Seiten, 0 Portal,      0 Zeichen,   0 s 
+542-tangermuende      0 Gemeinde-Seiten, 0 Portal,      0 Zeichen,  45 s <urlopen error [WinError 10060] Ein Verbindungsversuch ist fehlgeschlagen, da die Gegenstelle nach einer bestimmten Zeit
+543-haemerten         0 Gemeinde-Seiten, 0 Portal,      0 Zeichen,  83 s timed out
+544-schoenhausen      0 Gemeinde-Seiten, 0 Portal,      0 Zeichen,  19 s HTTP Error 404: Not Found
+545-grosswudicke      0 Gemeinde-Seiten, 0 Portal,      0 Zeichen,   0 s 
+== Extraktion v0.7 (Haiku) 15:05:51
+535-miesterhorst     extraktion ein  23459  aus  38029   0.02 USD   145 s  claude-haiku-5-5

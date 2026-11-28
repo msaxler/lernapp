@@ -1,0 +1,484 @@
+ENTITÄT: ort
+BEZEICHNUNG: Hambühren
+FACETTE: LAGE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  bundesland: Niedersachsen
+  landkreis: Landkreis Celle
+  lage_zu_celle: 6 km westlich vom Stadtzentrum
+  bundesstrasse: 214
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+DESIGNIERUNG: Hambühren
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  grue­ndung: 1. Januar 1970
+  grund_gruendung: Gebietsreform
+  ersterwahnung: 1235
+  ersterwahnung_als: Abbenbure
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Hambühren Dorf
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Hambühren Dorf
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  kennung: Hambühren I
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Hambühren Siedlung
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Hambühren Siedlung
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  kennung: Hambühren II
+  beschreibung: Entstanden nach WWII durch Umbauten von Munitionsbunkern zu Wohnhäusern
+  umsiedlung: 1950 Kriegsflüchtlinge aus Aufnahmelager Reinsehlen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Allerhop
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Allerhop
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Oldau
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Oldau
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  ersterwahnung: 1378
+  ersterwahnung_als: Abendbuhren
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Ovelgönne
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Ovelgönne
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  grue­ndung_grund: Errichtung eines Kalibergwerkes
+  ersterwahnung: früh 17. Jahrhundert
+  ersterwahnung_als: Försterei
+  ersterwahnung_genauigkeit: ca.
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Rixförde
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Rixförde
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Schönhop
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Schönhop
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: Ev.-luth. Auferstehungskirche
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  konfession: evangelisch-lutherisch
+  kirchenkreis: Celle
+  umgebaute_lagerhalle: Munitionsanstalt
+  umbau_jahr: 1950
+  glockenturm_erbaut: 1963
+  superlativ: letzte Bunker-Kirche Deutschlands
+  bedeutung_fuer_ort: Wahrzeichen als letzte Bunker-Kirche Deutschlands
+GUELTIG_AB: 1950
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: Heilige Schutzengel
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  konfession: katholisch
+  bistum: Hildesheim
+  notkirche_erbaut: 1950-1951
+  notkirche_in: Munitionslagerhalle
+  neubau_erbaut: 1987
+  neubau_standort: Eichendorffstraße
+GUELTIG_AB: 1987
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: wasserkraftwerk
+BEZEICHNUNG: Wasserkraftwerk Oldau
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Oldau
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  erbaut: 1911
+  lage: auf einer Insel
+  zweck: Stromerzeugung
+  stilllegung: 1972
+  reaktivierung: 1983
+  superlativ: einziges Wasserkraftwerk in Norddeutschland weitgehend in Originalzustand erhalten
+  bedeutung_fuer_ort: technisches Denkmal von überörtlicher Bedeutung
+GUELTIG_AB: 1911
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kanal
+BEZEICHNUNG: Aller-Fuhsekanal
+FACETTE: LAGE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  lage: Osten der Gemeinde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: bruecke
+BEZEICHNUNG: Rundbogenbrücke Aller-Fuhsekanal
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  erbaut: 1795
+  erneuert: 1995
+  superlativ: vermutlich älteste Rundbogenbrücke im Landkreis Celle
+  superlativ_genauigkeit: vermutlich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: eisenbahnstrecke
+BEZEICHNUNG: Allertalbahn
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  strecke: Celle–Hambühren–Oldau–Schwarmstedt
+  eingeweiht: 1903
+  stilllegung_personenverkehr: 1966
+  stilllegung_gueterverkehr: 1985
+  bahnhoefe: Hambühren, Oldau
+GUELTIG_AB: 1903
+GUELTIG_BIS: 1985
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: schule
+BEZEICHNUNG: Hölty-Gymnasium
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  standort_vorher: Celle (Kreisstadt)
+  standort_ab: 2025 vollständig in Hambühren
+GUELTIG_AB: 2025
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: gemeinderat
+DESIGNIERUNG: Gemeinderat Hambühren
+FACETTE: POLITIK
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  ratsmitglieder: 26
+  regel: NKomVG § 46 für Gemeinde mit Einwohnerzahl 10.001–11.000
+  wahlperiode: 5 Jahre
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: buergermeister
+BEZEICHNUNG: Carsten Kranz
+FACETTE: POLITIK
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  amtsantritt: 2019
+  wahl: Stichwahl 16. Juni 2019
+GUELTIG_AB: 2019
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: buergermeister
+BEZEICHNUNG: Thomas Herbst
+FACETTE: POLITIK
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  partei: parteilos
+  amtsantritt: 2011
+  wahl: 29. Mai 2011
+GUELTIG_AB: 2011
+GUELTIG_BIS: 2019
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: wappen
+DESIGNIERUNG: Wappen Hambühren
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: zwei weißgetünchte Fachwerkbauernhäuser (Niedersachsenhäuser) auf grünem Grund, silbernes Zahnrad, goldener Ring offen zum Zahnrad
+  entwerfer: Gustav Völker
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: gemeindepartnerschaft
+DESIGNIERUNG: Verson
+FACETTE: POLITIK
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  stadt: Verson
+  land: Frankreich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: gemeindepartnerschaft
+DESIGNIERUNG: Tourville-sur-Odon
+FACETTE: POLITIK
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  stadt: Tourville-sur-Odon
+  land: Frankreich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: gemeindepartnerschaft
+DESIGNIERUNG: Buk
+FACETTE: POLITIK
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  stadt: Buk
+  land: Polen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+DESIGNIERUNG: Paul Ohnsorge
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  beruf: Künstler
+  geburt: 1915
+  tod: 1975
+GUELTIG_AB: 1915
+GUELTIG_BIS: 1975
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+DESIGNIERUNG: Otto Stumpf
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  beruf: Kanute, Sportfunktionär, Politiker
+  geburt: 1940
+  tod: 2017
+GUELTIG_AB: 1940
+GUELTIG_BIS: 2017
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+DESIGNIERUNG: Klaus Schulze
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  beruf: Komponist, Pionier der elektronischen Musik
+  geburt: 1947
+  tod: 2022
+GUELTIG_AB: 1947
+GUELTIG_BIS: 2022
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+DESIGNIERUNG: Thomas Adasch
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  geburt: 1965
+  beruf: Politiker
+  partei: CDU
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+DESIGNIERUNG: Jörg Bode
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  geburt: 1970
+  beruf: Politiker
+  partei: FDP
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+DESIGNIERUNG: Carola Rackete
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  geburt: 1988
+  geburtsort: Preetz
+  beruf: Kapitänin
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+DESIGNIERUNG: Felix Burmeister
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  geburt: 1990
+  geburtsort: Würzburg
+  beruf: Fußballspieler
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+DESIGNIERUNG: Yvy Kazi
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  geburt: 1986
+  geburtsort: Hannover
+  beruf: Autorin
+  beschreibung: SPIEGEL-Bestseller Autorin
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: gewaesser
+DESIGNIERUNG: Aller
+FACETTE: LAGE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: fließt im Norden durch die Gemeinde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur_ereignis
+DESIGNIERUNG: Brand 1857
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  ereignis: Feuersbrunst
+  datum: 13. Oktober 1857
+GUELTIG_AB: 1857
+GUELTIG_BIS: 1857
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: bergwerk
+DESIGNIERUNG: Kalibergwerk
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Ovelgönne
+QUELLE: https://de.wikipedia.org/wiki/Hambühren | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Grund der Gründung Ovelgönnes
+  wirkungszeit: ab ca. 17. Jahrhundert
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85

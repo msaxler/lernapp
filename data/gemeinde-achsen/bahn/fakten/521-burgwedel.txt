@@ -1,0 +1,900 @@
+ID: 521-burgwedel/001
+ENTITÄT: ort
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  name_niederdeutsch: Borwee
+  region: Region Hannover
+  bundesland: Niedersachsen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 521-burgwedel/002
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  namensherkunft: Von niederdeutschen Namen Groten- und Lüttschen Borwe; Borwe vom Satz "Dat schollt Borch wedde" (Dies soll Burg werden)
+  ersterwähnung: 1324
+  ersterwähnung_als: Verwaltungsmittelpunkt der Grafschaft Burgwedel
+  stadtrechte: 26. August 2003
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 521-burgwedel/003
+ENTITÄT: ort
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 20328
+  gueltig_ab_jahr: 2025
+  ortsteile: Engensen, Fuhrberg, Großburgwedel, Kleinburgwedel, Oldhorst, Thönse, Wettmar
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 521-burgwedel/004
+ENTITÄT: ortsteil
+BEZEICHNUNG: Engensen
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 1479
+  unterteile: Lahberg
+  gueltig_ab_jahr: 2020
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/005
+ENTITÄT: ortsteil
+BEZEICHNUNG: Fuhrberg
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 2160
+  gueltig_ab_jahr: 2020
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/006
+ENTITÄT: ortsteil
+BEZEICHNUNG: Großburgwedel
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 9658
+  funktion: Verwaltungssitz
+  gueltig_ab_jahr: 2020
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/007
+ENTITÄT: ortsteil
+BEZEICHNUNG: Kleinburgwedel
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 2414
+  siedlungen: Heidewinkel, Wietze, Würmsee, ausgegliedert: Mühlenberg
+  gueltig_ab_jahr: 2020
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/008
+ENTITÄT: ortsteil
+BEZEICHNUNG: Oldhorst
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 164
+  gueltig_ab_jahr: 2020
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/009
+ENTITÄT: ortsteil
+BEZEICHNUNG: Thönse
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 1496
+  gueltig_ab_jahr: 2020
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/010
+ENTITÄT: ortsteil
+BEZEICHNUNG: Wettmar
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 3371
+  siedlungen: Texas, Wulfshorst
+  gueltig_ab_jahr: 2020
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/011
+ENTITÄT: naturschutzgebiet
+BEZEICHNUNG: Trunnenmoor
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/012
+ENTITÄT: naturschutzgebiet
+BEZEICHNUNG: Kienmoor
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/013
+ENTITÄT: landschaftsschutzgebiet
+BEZEICHNUNG: Forst Rundshorn-Fuhrberg
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/014
+ENTITÄT: landschaftsschutzgebiet
+BEZEICHNUNG: Hahle
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/015
+ENTITÄT: landschaftsschutzgebiet
+BEZEICHNUNG: Hastbruch
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/016
+ENTITÄT: landschaftsschutzgebiet
+BEZEICHNUNG: Heisterholz
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/017
+ENTITÄT: landschaftsschutzgebiet
+BEZEICHNUNG: Oldhorster Moor
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/018
+ENTITÄT: landschaftsschutzgebiet
+BEZEICHNUNG: Wietzetal
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/019
+ENTITÄT: landschaftsschutzgebiet
+BEZEICHNUNG: Wulbecktal
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/020
+ENTITÄT: staatsforst
+BEZEICHNUNG: Staatsforst Fuhrberg
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: hervorzuheben unter Waldflächen in der Gemarkung der Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/021
+ENTITÄT: fluss
+BEZEICHNUNG: Wietze
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  lage: berührt westlichen Rand des Gemeindegebietes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/022
+ENTITÄT: bach
+BEZEICHNUNG: Wulbeck
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  ursprung: Oldhorster Moor
+  grenzlage: Osten teilweise Grenze zu Burgdorf
+  auslauf: nördlich von Fuhrberg im Staatsforst, mündet bei Wieckenberg in die Aller
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/023
+ENTITÄT: bach
+BEZEICHNUNG: Hengstbeeke
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  lage: bis zur Mündung in die Wietze in der Nähe der Autobahnauffahrt Fuhrberg/Mellendorf
+  historischer_name_oberlauf: Möhlenbeeke
+  neuer_name_nach_deutung: die Wedel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/024
+ENTITÄT: see
+BEZEICHNUNG: Springhorstsee
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  entstehung: 1970
+  entstehungsursache: Sand- und Kiesabbau
+  nutzung: Nahtourismus
+GUELTIG_AB: 1970
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/025
+ENTITÄT: see
+BEZEICHNUNG: Würmsee
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  entstehung: Torfstechen
+  nutzung: Nahtourismus
+  besonderheit: zeitweise 2014, 2018, 2019, 2020, 2022 weitgehend trockengefallen; 2018 Entschlammung durch Ausbaggerung; seit Frühjahr 2016 Stadt Burgwedel Pächter von Teilen, pumpt im Sommer Grundwasser ein
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/026
+ENTITÄT: kirche
+BEZEICHNUNG: St.-Petri-Kirche
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Großburgwedel
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  lage: Dorfmitte
+  architektur: teils romanisch, teils gotisch
+  erbauung: ca. 1200
+  turmhoehe: 60 m
+  turmhoehe_detail: Mauerwerk 20 m, Turmhelm 38 m, Turmspitze 2 m
+  turmhelm_bekleidung: Kupfer
+  gemeinde: St.-Petri-Gemeinde
+  bedeutung_fuer_ort: größte religiöse Gemeinschaft in Burgwedel
+  genauigkeit_erbauung: ca.
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/027
+ENTITÄT: kirche
+BEZEICHNUNG: St.-Markus-Kirche
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Wettmar
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  erbauung: 1854-1855
+  architekt: Conrad Wilhelm Hase
+  kirchenkreis: Wettmar-Engensen-Thönse
+  gemeinde: St.-Marcus-Kirchengemeinde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 521-burgwedel/028
+ENTITÄT: kirche
+BEZEICHNUNG: Ludwig-Harms-Kirche
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Fuhrberg
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  lage: alter Dorfkern
+  gemeinde: Fuhrberger Kirchengemeinde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/029
+ENTITÄT: kirche
+BEZEICHNUNG: St.-Paulus-Kirche
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Großburgwedel
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  weihe: 5. Februar 1966
+  weihe_durch: Bischof Heinrich Maria Janssen
+  architekt: Karl-August Muth
+  architektur: sechseckig
+  kapazitaet: ca. 300 Gläubige
+  patron: Apostel Paulus
+  dioezese: Diözese Hildesheim
+  glasfenster: farbige Fenster von Claus Kilian, Kreuzweg
+  ausstattung: Triumphkreuz über Altar, plastische Arbeiten an Ambo und Kirchentüren
+  gemeinde: St.-Paulus-Pfarrgemeinde
+  bedeutung_fuer_ort: zweitgrößte religiöse Gemeinschaft der Stadt
+  gemeindeglieder: 3769
+  gemeindeglieder_datum: 1. Januar 2017
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 521-burgwedel/030
+ENTITÄT: kirche
+BEZEICHNUNG: Neuapostolische Kirche
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Großburgwedel
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  lage: Wohngebiet Osterwiesen, unmittelbare Nachbarschaft zur St.-Paulus-Kirche
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/031
+ENTITÄT: freikirche
+BEZEICHNUNG: Freistil
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Großburgwedel
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  grundung: Herbst 2005
+  konfession: evangelisch
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/032
+ENTITÄT: kirchenkreisamt
+BEZEICHNUNG: Kirchenkreisamt Burgdorfer Land
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Großburgwedel
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  zustaendigkeit: Kirchenkreise Burgdorf und Burgwedel-Langenhagen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/033
+ENTITÄT: burg
+BEZEICHNUNG: Burg Burgwedel
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  ersterwuehnung: 1371
+  erwuehnung_kontext: erste explizite Erwähnung in historischer Überlieferung
+  hochmittelalter_vermutung: höchstwahrscheinlich schon im Hochmittelalter vorhanden
+  genauigkeit_fruehe_existenz: vermutlich
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/034
+ENTITÄT: brand
+BEZEICHNUNG: Brand von 1828
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 1828
+  beschreibung: Ort wurde oft durch verheerende Brände fast ausgelöscht
+  zerstoerung: zwei Drittel des Ortes
+GUELTIG_BIS: 1828
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 521-burgwedel/035
+ENTITÄT: strassenbahn_linie
+BEZEICHNUNG: Straßenbahn Hannover Linie 17
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  bau: 1901
+  endhaltestelle: Großburgwedel
+  einstellung: 1956
+  umleitung: Fasanenkrug in Hannover
+GUELTIG_AB: 1901
+GUELTIG_BIS: 1956
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 521-burgwedel/036
+ENTITÄT: bahnstrecke
+BEZEICHNUNG: Bahnstrecke Hannover-Celle
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: wichtige Bahnstrecke durch Stadtgebiet
+  halt: Großburgwedel
+  bedienung_seit: Dezember 2005
+  betreiber: Metronom-Eisenbahngesellschaft
+  linie: Göttingen-Hannover-Uelzen
+  taktung: Stundentakt
+  fahrzeugtyp: Doppelstockwendezüge
+  fahrzeugpool: Landesnahverkehrsgesellschaft Niedersachsen mbH (LNVG)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/037
+ENTITÄT: versuchsstrecke
+BEZEICHNUNG: Reichsbahnstrecke Raketenschlitten-Versuch
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 1928
+  unternehmen: Opel
+  beschreibung: Versuchsstrecke für unbemannten Schlitten mit Raketenantrieb
+GUELTIG_AB: 1928
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/038
+ENTITÄT: drogeriemarktkette
+BEZEICHNUNG: Rossmann
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Drogeriemarktkette
+  sitz: Burgwedel (Unternehmenszentrale)
+  bedeutung_fuer_ort: Sitz der Drogeriemarktkette, wichtiger Arbeitgeber
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 521-burgwedel/039
+ENTITÄT: hoergeraete_unternehmen
+BEZEICHNUNG: KIND-Hörgeräte
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Filialunternehmen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/040
+ENTITÄT: impfstoff_hersteller
+BEZEICHNUNG: Burgwedel Biotech
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  branche: Tierimpfstoff-Hersteller
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/041
+ENTITÄT: backwaren_dekorhersteller
+BEZEICHNUNG: Pickerd
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  branche: Backwarendekorhersteller
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/042
+ENTITÄT: orthopadie_unternehmen
+BEZEICHNUNG: Thuasne Thämert
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  branche: Orthopädieunternehmen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/043
+ENTITÄT: kosmetik_hersteller
+BEZEICHNUNG: Hildegard Braukmann
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  branche: Kosmetik-Hersteller
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/044
+ENTITÄT: laborgeraete_hersteller
+BEZEICHNUNG: Lauda Dr. R. Wobser GmbH & Co. KG
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  branche: Hersteller für Temperier- und Messtechnik sowie Laborgeräte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/045
+ENTITÄT: moebel_einzelhandelskette
+BEZEICHNUNG: IKEA
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Möbelhaus
+  standort: unmittelbare Nähe zur Anschlussstelle 54 der Bundesautobahn 7
+  eroeffnung: 1976
+  rang_deutschland: zweitälteste noch existierende Filiale in Deutschland
+  bedeutung_fuer_ort: bedeutender Arbeitgeber, Anziehungspunkt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 521-burgwedel/046
+ENTITÄT: pestalozzi_stiftung
+BEZEICHNUNG: Evangelische Pestalozzi-Stiftung
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Großburgwedel
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  konfession: evangelisch
+  angebote: Schulung, Ausbildung, Kindergarten, Jugendhilfe, Behindertenhilfe
+  fachschule: Pestalozzi-Seminar (Fachschule Sozialassistent/Erzieher)
+  foerderschule: Förderschule für soziale und emotionale Entwicklung
+  reichweite: über Burgwedel hinaus wirkende Einrichtung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/047
+ENTITÄT: amtsgericht
+BEZEICHNUNG: Amtsgericht Burgwedel
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Großburgwedel
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  oberlandesgerichtsbezirk: Celle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/048
+ENTITÄT: agentur_fuer_arbeit
+BEZEICHNUNG: Agentur für Arbeit Celle (Geschäftsstelle)
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Großburgwedel
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/049
+ENTITÄT: wasserwerk
+BEZEICHNUNG: Wasserwerk Fuhrberg
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung: eines der wichtigsten Wasserversorgungswerke der Landeshauptstadt Hannover
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/050
+ENTITÄT: wasserwerk
+BEZEICHNUNG: Wasserwerk Wettmar
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Wettmar
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Wasserwerk für Nahversorgung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/051
+ENTITÄT: klinik
+BEZEICHNUNG: KRH Klinikum Großburgwedel
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Großburgwedel
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  verband: zum Klinikum Region Hannover gehörend
+  bedeutung_fuer_ort: bedeutende medizinische Einrichtung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/052
+ENTITÄT: tafel
+BEZEICHNUNG: Burgwedeler Tafel
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  grundung: Ende 2008
+  grundung_art: anerkannte Tafel
+  beschreibung: Tafel für Hilfsbedürftige
+GUELTIG_AB: 2008
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/053
+ENTITÄT: schule
+BEZEICHNUNG: Gymnasium Großburgwedel
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Großburgwedel
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/054
+ENTITÄT: schule
+BEZEICHNUNG: Integrierte Gesamtschule Großburgwedel
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Großburgwedel
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/055
+ENTITÄT: schule
+BEZEICHNUNG: Oberschule Großburgwedel
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Großburgwedel
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/056
+ENTITÄT: schule
+BEZEICHNUNG: Förderschule Großburgwedel (Schwerpunkt Lernen)
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Großburgwedel
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/057
+ENTITÄT: schule
+BEZEICHNUNG: Grundschule Großburgwedel
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Großburgwedel
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/058
+ENTITÄT: schule
+BEZEICHNUNG: Grundschule Fuhrberg
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Fuhrberg
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/059
+ENTITÄT: schule
+BEZEICHNUNG: Grundschule Thönse
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Thönse
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/060
+ENTITÄT: schule
+BEZEICHNUNG: Grundschule Kleinburgwedel
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Kleinburgwedel
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/061
+ENTITÄT: schule
+BEZEICHNUNG: Grundschule Wettmar
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Wettmar
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/062
+ENTITÄT: ganztagsschule_angebot
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Großburgwedel
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Offene Ganztagsschule
+  klassenstufen: 5, 6, 7
+  tage: Montag bis Donnerstag
+  leistungen: Mittagessen, Hausaufgabenbetreuung, Vereinsangebot
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/063
+ENTITÄT: buecherei
+BEZEICHNUNG: Gemeindebücherei Großburgwedel
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Großburgwedel
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  lage: Altes Haus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/064
+ENTITÄT: buecherei
+BEZEICHNUNG: Bücherei Fuhrberg
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Fuhrberg
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/065
+ENTITÄT: buecherei
+BEZEICHNUNG: Bücherei Kleinburgwedel
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Kleinburgwedel
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/066
+ENTITÄT: buecherei
+BEZEICHNUNG: Bücherei Thönse
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Thönse
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/067
+ENTITÄT: buecherei
+BEZEICHNUNG: Bücherei Wettmar
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Wettmar
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/068
+ENTITÄT: bundesautobahn
+BEZEICHNUNG: Bundesautobahn 7
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  anschlussstelle: 54 (Großburgwedel)
+  beschreibung: verläuft durch Stadtgebiet, bindet Gewerbegebiete direkt an
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/069
+ENTITÄT: umgehungsstrasse
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: in vergangenen Jahren ausgebautes Netz, entlastet Innenstadt vom Durchgangsverkehr, direkte Verbindung zur Anschlussstelle, zum Schul- und Sportzentrum sowie nach Burgdorf und Wedemark
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 521-burgwedel/070
+ENTITÄT: gemeindegebietsreform
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 1. März 1974
+  beschreibung: Zuge der Gebietsreform in Niedersachsen
+  gebildet_aus: Gemeinden Engensen, Fuhrberg, Großburgwedel, Kleinburgwedel, Oldhorst, Thönse, Wettmar
+  status_vorher: bis dahin selbständig
+GUELTIG_AB: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 521-burgwedel/071
+ENTITÄT: gemeinderat
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  name: Rat der Stadt Burgwedel
+  groesse: 34 Ratsfrauen und Ratsherren
+  begrenzung_grund: festgelegte Anzahl für Gemeinde mit Einwohnerzahl 20.001-25.000
+  amtszeit: 5 Jahre
+  frauen_anteil: 10 von 34
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 521-burgwedel/072
+ENTITÄT: ortsratsystem
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  anzahl_ortsratsmitglieder: 41
+  anzahl_ortsraete: 7
+  gueltig_seit: 2021
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/073
+ENTITÄT: buergermeister
+BEZEICHNUNG: Ortrud Wendt
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  amtsantrittsdatum: 26. September 2021
+  partei: CDU
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 521-burgwedel/074
+ENTITÄT: buergermeister_stellvertreter
+BEZEICHNUNG: Isa Huelsz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  partei: FDP
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/075
+ENTITÄT: buergermeister_stellvertreter
+BEZEICHNUNG: Michael Kranz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  partei: CDU
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/076
+ENTITÄT: buergermeister_stellvertreter
+BEZEICHNUNG: Bedri Özdemir
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  partei: SPD
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/077
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen der Stadt Burgwedel
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  entwerfer: Karl Wulf
+  genehmigung_datum: 20. April 1977
+  genehmigung_durch: Landkreis Hannover
+  blasonierung: Von Schwarz und Silber schrägrechts geteilt, oben ein einwärtsblickender silberner rot-bezungter Wolfskopf; unten eine schwarze zweispitzige Wolfsangel mit Mittelbolzen
+  wappenbegrundung: Bestandteile des ehemals bestehenden Landkreises Burgdorf; Wappenvorbild in Hermann Löns' Bauernchronik Der Wehrwolf
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 521-burgwedel/078
+ENTITÄT: staedtepartnerschaft
+BEZEICHNUNG: Domfront
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  stadt: Domfront
+  land: Frankreich
+  region: Normandie
+  department: Orne
+  partnerschaftszeichen: Rathausplatz im Herbst 2008 umgestaltet und zum Domfrontplatz erklärt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 521-burgwedel/079
+ENTITÄT: personlichkeit
+BEZEICHNUNG: Dirk Roßmann
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  geboren: ca. 1946
+  beschreibung: Gründer der Dirk Rossmann GmbH
+  bedeutung_fuer_ort: Gründer des wichtigsten Unternehmens in Burgwedel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 521-burgwedel/080
+ENTITÄT: personlichkeit
+BEZEICHNUNG: Christian Wulff
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  geboren: 1959
+  position_1: ehemaliger Bundespräsident
+  position_2: ehemaliger niedersächsischer Ministerpräsident
+  zusammenhang_burgwedel: machte sein Abitur in Burgwedel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 521-burgwedel/081
+ENTITÄT: schriftsteller
+BEZEICHNUNG: Hermann Löns
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Burgwedel | Wikipedia
+EIGENSCHAFTEN:
+  werk: Der Wehrwolf
+  werk_typ: Bauernchronik
+  werk_bezug: Handlung betrifft Bereich der jetzigen Gemeinde Burgwedel
+  wappenbezug: Wappenvorbild des Wappens der Stadt Burgwedel
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9

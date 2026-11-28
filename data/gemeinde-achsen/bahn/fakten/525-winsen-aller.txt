@@ -1,0 +1,610 @@
+ID: 525-winsen-aller/001
+ENTITÄT: ort
+FACETTE: LAGE | GESCHICHTE | POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  einwohnerzahl: 12720
+  landkreis: Celle
+  bundesland: Niedersachsen
+  lage: Südrand Lüneburger Heide, Ufer der Aller, westlich Zufluss Örtze
+  namensherkunft: Wynhausen (Wyn = Weideland)
+  gueltig_ab: ca. 800
+  genauigkeit_gueltig_ab: vermutlich
+  verwaltungsgeschichte: Allerübergang-Burg → Gohgericht → Amtsvogtei (bis 1859 → Amt Celle) → 1885 selbstständiger Gemeindeverband → 1928 Neuwinsen eingemeindet → 1971 Bannetze, Meißendorf, Stedden, Südwinsen, Thören, Walle, Wolthausen eingegliedert
+  luftkurort_1975_2010: wahr
+  gueltig_bis: 2010
+  befreiung_zweiter_weltkrieg: 13.–16. April 1945 britische Truppen
+  erste_freie_wahlen: 15. September 1946
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 525-winsen-aller/002
+ENTITÄT: ort
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  ortsteile: Bannetze, Meißendorf, Südwinsen, Thören, Walle, Wolthausen, Stedden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+---
+ID: 525-winsen-aller/003
+ENTITÄT: kirche
+BEZEICHNUNG: St. Johannes der Täufer
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  schutzpatron: Johannes der Täufer
+  gueltig_ab: ca. 800
+  genauigkeit_gueltig_ab: vermutlich
+  baustil: gotisches Langhaus (14. Jahrhundert), Erweiterung Nord (1597), Erweiterungsbau ab (1822)
+  bauzeit_erweiterung_nord: 1597
+  bauzeit_erweiterung: ab 1822
+  konfession: evangelisch-lutherisch
+  kirchenkreis: Celle
+  sprengel: Lüneburg
+  landeskirche: Evangelisch-lutherische Landeskirche Hannover
+  bemerkenswert: Winser Madonna befand sich bis ca. 1600 in der Kirche
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 525-winsen-aller/004
+ENTITÄT: kirche
+BEZEICHNUNG: Heilig Kreuz-Kirche
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  gueltig_ab: 1971
+  adresse: Stechinellistraße
+  konfession: katholisch
+  bistum: Hildesheim
+  pfarrgemeinde: Hambühren
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 525-winsen-aller/005
+ENTITÄT: burg
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  funktion: Sicherung Allerübergang
+  ersterwähnung: 1312
+  zerstoerung: nach 1459
+  bedeutung_fuer_ort: Mittelpunkt kleinerer welfischer Amtsbezirke
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 525-winsen-aller/006
+ENTITÄT: amtshaus
+FACETTE: GESCHICHTE | INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  erstes_amtshaus_bauzeit: 1592
+  erstes_amtshaus_brand: 1725
+  zweites_amtshaus_bauzeit: 1734
+  zweites_amtshaus_baustil: barock
+  uebergabe_forstfiskus: 1868
+  verkauf: 1906
+  seit_1972_rathaus: wahr
+  gueltig_ab: 1734
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 525-winsen-aller/007
+ENTITÄT: rathaus
+FACETTE: INFRA | POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  untergebracht_seit: 1972
+  gebaeude: ehemaliges Amtshaus (1734)
+  ratsgroesse: 30 Mitglieder
+  ratsmitglieder_wahl: alle 5 Jahre
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 525-winsen-aller/008
+ENTITÄT: buegermeister
+BEZEICHNUNG: Dirk Oelmann
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  amtsbeginn: 2011
+  partei: SPD
+  wahl_2011_stimmen: 50.7%
+  gegner_2011: Albrecht Hoppenstedt
+  bestaetigung_2018_stimmen: 56.5%
+  gegner_2018: Florian Hemme
+  gegner_2018_partei: CDU
+  gegner_2018_stimmen: 43.5%
+  amtszeit_ab_2019_bis: 2026
+  hauptamtlich: wahr
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 525-winsen-aller/009
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Johann Slüter
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  geburt: 1616
+  tod: 1686
+  tätigkeit: Hamburger Bürgermeister
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 525-winsen-aller/010
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Friedrich von Arentsschildt
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  geburt: 1755
+  tod: 1820
+  rang: britischer Oberst, kurhannoverischer Generalmajor
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 525-winsen-aller/011
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Theodor Lohmann
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  geburt: 1831
+  tod: 1905
+  beruf: Verwaltungsjurist, Sozialreformer
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 525-winsen-aller/012
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Eduard von der Brelie
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  geburt: 1817
+  tod: 1891
+  tätigkeit: Reichstagsabgeordneter, Gemeindevorstand
+  amtszeit_vorstand: 1846-1866
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 525-winsen-aller/013
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Adolf zum Berge
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  geburt: 1828
+  tod: 1889
+  beruf: Journalist, Chefredakteur
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 525-winsen-aller/014
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Hermann von Rautenkranz
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  geburt: 1883
+  tod: 1973
+  beruf: Unternehmer
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 525-winsen-aller/015
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Ernst Glaser-Gerhard
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  geburt: 1891
+  tod: 1973
+  beruf: Philologe, Pädagoge
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 525-winsen-aller/016
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Maximilian Schmidt
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  geburt: 1983
+  tätigkeit: Landtagsabgeordneter
+  aufwuchs_in: Winsen (Aller)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 525-winsen-aller/017
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Dustin Brown
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  geburt: 1984
+  sport: Tennisspieler
+  aufwuchs_in: Winsen (Aller)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 525-winsen-aller/018
+ENTITÄT: schützenverein
+FACETTE: KULTUR | ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1903
+  bemerkenswert: Schützenfeste fanden bereits zur Mitte des 15. Jahrhunderts statt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 525-winsen-aller/019
+ENTITÄT: schleuse
+BEZEICHNUNG: Bannetzer Schleuse
+FACETTE: LAGE | INFRA
+ORTSTEIL_BEZUG: Bannetze
+QUELLE: https://winsen-aller.de/freizeit-u-kultur/geschichtsblaetter.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Bau erwähnt in Geschichtsblättern
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.4
+---
+ID: 525-winsen-aller/020
+ENTITÄT: bahnstrecke
+BEZEICHNUNG: Allertalbahn
+FACETTE: INFRA | GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1903-1905
+  einweihung: 1903
+  bahnhof: Südwinsen
+  stilllegung_personenverkehr: 1966
+  stilllegung_gueterverkehr: 1985
+  bedeutung_fuer_ort: Bahnanschluss ermöglicht
+  bahnuebergang_denkmal: Oldauer Straße Südwinsen (Gleise, Prellbock, Informationstafel)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 525-winsen-aller/021
+ENTITÄT: bad
+BEZEICHNUNG: Freibad
+FACETTE: FREIZEIT | INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  bau: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 525-winsen-aller/022
+ENTITÄT: bad
+BEZEICHNUNG: Hallenbad
+FACETTE: FREIZEIT | INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  gueltig_ab: Anfang 1980er
+  bemerkenswert: Erweiterung zum Freibad (1974)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 525-winsen-aller/023
+ENTITÄT: gut
+BEZEICHNUNG: Gut Sunder
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: Meißendorf
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  entstehung: 1548
+  begruender: Balthasar Klaman
+  bemerkenswert: Familie von Schrader übernahm Hof Mitte 18. Jahrhundert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 525-winsen-aller/024
+ENTITÄT: muehle
+BEZEICHNUNG: Bockwindmühle
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  ersterwuehnung_mueller: 1589
+  bauzeit_heutig: 1732
+  betriebsende: 1929
+  gemeindeeigentum_seit: 1938
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 525-winsen-aller/025
+ENTITÄT: tor
+BEZEICHNUNG: Stechinelli-Tor (Junkerntor)
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1693
+  zweck: zu Rittergut
+  familie_belehnung: Stechinelli 1691-1729
+  bauwerk: Familien-Wappen auf linker Torsäule
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 525-winsen-aller/026
+ENTITÄT: wohnhaus
+BEZEICHNUNG: Junkernhof 6
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1715
+  baustil: Remise in Fachwerk
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 525-winsen-aller/027
+ENTITÄT: friedhof
+FACETTE: LAGE | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  adresse: Bannetzer Straße 1
+  bauzeit: 1820
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 525-winsen-aller/028
+ENTITÄT: wohnhaus
+BEZEICHNUNG: Hasseler Straße 7
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  baustil: Fachwerk
+  bauzeit: 1756
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 525-winsen-aller/029
+ENTITÄT: wohnhaus
+BEZEICHNUNG: Wolthäuser Straße 1
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1861
+  baustil: Fachwerk
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 525-winsen-aller/030
+ENTITÄT: wohnhaus
+BEZEICHNUNG: Celler Straße 21
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 19. Jahrhundert
+  bemerkenswert: mit Altenteilerhaus und Speicher (ca. 1780)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 525-winsen-aller/031
+ENTITÄT: wohnhaus
+BEZEICHNUNG: Am Glockenberg 2
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: ca. 1900
+  baustil: Fachwerk
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 525-winsen-aller/032
+ENTITÄT: wohnhaus
+BEZEICHNUNG: Am Glockenberg 3
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1850-1900
+  baustil: Fachwerk
+  funktion: Landarbeiterhaus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 525-winsen-aller/033
+ENTITÄT: hotel
+BEZEICHNUNG: Hotel zur Post
+FACETTE: GESCHICHTE | KULTUR | ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1648
+  funktion: Relais-Station für Postkutschen
+  abriss: 2013
+  grund_abriss: Platz für Sparkassen-Neubau
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 525-winsen-aller/034
+ENTITÄT: gaststaette
+BEZEICHNUNG: Gaststätte und Posthalterei Winsen
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: ca. 1850
+  adresse: Von-Reden-Straße 12
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 525-winsen-aller/035
+ENTITÄT: museum
+BEZEICHNUNG: Museumshof
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: bäuerliche Hofanlage der Südheide
+  gebaeude_bauzeit: 17.–19. Jahrhundert
+  haupthaus: Dat groode Hus (1795)
+  bauernhaus_dat_groode_hus: 1795
+  funktion: Kulturzentrum der Gemeinde
+  bedeutung_fuer_ort: Kulturzentrum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 525-winsen-aller/036
+ENTITÄT: kunstwerk
+BEZEICHNUNG: Prinzensteine
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  lage: Weg zwischen Winsen und Oldau
+  anlass: Erinnerung an Entscheidungsschlacht
+  ereignis: Lüneburger Erbfolgekrieg
+  ereignisdatum: 28. Mai 1388
+  sage: Zwei Prinzen verletzten sich tödlich, bevor sie sich als Brüder erkannten
+  genauigkeit_sage: vermutlich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 525-winsen-aller/037
+ENTITÄT: wettbewerb
+BEZEICHNUNG: Deutsche Meisterschaften der Ritterschaften
+FACETTE: FREIZEIT | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  gueltig_ab: 2012
+  zeitpunkt: jährlich, letztes volles Wochenende Mai
+  austragungsort: Allerwiesen
+  bemerkenswert: Austragung bis 2012 in Hermannsburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 525-winsen-aller/038
+ENTITÄT: sportstätte
+BEZEICHNUNG: Fallschirmsportplatz
+FACETTE: FREIZEIT | INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  betreiber: Fallschirmsportverein Hannover
+  lage: an K63 zwischen Winsen und Meißendorf
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 525-winsen-aller/039
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Meißendorfer Teiche
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  flaeche_gesamt: 815 ha
+  wasserfläche: 350 ha
+  superlativ: größte Wasserlandschaft der Lüneburger Heide
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 525-winsen-aller/040
+ENTITÄT: kunstwerk
+BEZEICHNUNG: Winser Madonna
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  lage_bis: Kirche St. Johannes der Täufer
+  gueltig_bis: ca. 1600
+  bemerkenswert: Gegenstand mehrerer Geschichtsblätter
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 525-winsen-aller/041
+ENTITÄT: reformationsereignis
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  ereignis: Einführung Reformation
+  gueltig_ab: 1527
+  landesherr: Herzog Ernst der Bekenner
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 525-winsen-aller/042
+ENTITÄT: unternehmen
+BEZEICHNUNG: Lindhorst Gruppe
+FACETTE: WIRTSCHAFT | ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: familiengeführter Unternehmensverbund
+  hauptsitz: Winsen (Aller)
+  bedeutung_fuer_ort: größter Arbeitgeber der Gemeinde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 525-winsen-aller/043
+ENTITÄT: wappen
+FACETTE: KULTUR | POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  motiv: Stechinelli-Tor (Baudenkmal)
+  bestandteile: Wappen Lüneburgs (goldenes Schild mit roten Herzen, blauer Löwe) eingelassen zwischen Torpfosten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 525-winsen-aller/044
+ENTITÄT: infrastruktur
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Buslinien CeBus erschließen Ortschaften, Verbindungen zu Wietze, Hambühren, Bergen, Celle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 525-winsen-aller/045
+ENTITÄT: infrastruktur
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Wolthausen
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Lage an Bundesstraße 3 zwischen Celle und Bergen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 525-winsen-aller/046
+ENTITÄT: wassersport
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Winsen_(Aller) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Aller genutzt für Sportschifffahrt und touristische Fahrgastschifffahrt in Sommermonaten, verbindet Ortschaften in Winsen und Celle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8

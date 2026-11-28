@@ -1,0 +1,51 @@
+{
+ "stufe": "stufe2-portraet",
+ "ort": "530-lachendorf",
+ "prompt": "prompt-stufe2-v0.1.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "eingabe_zeichen": 26131,
+ "token_ein": 513587,
+ "token_aus": 12764,
+ "usage": {
+  "input_tokens": 20,
+  "cache_creation_input_tokens": 61776,
+  "cache_read_input_tokens": 451791,
+  "output_tokens": 12764,
+  "output_tokens_details": {
+   "thinking_tokens": 5906
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 61776,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 6536,
+    "cache_read_input_tokens": 68295,
+    "cache_creation_input_tokens": 898,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 898
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 1.0236405999999998,
+ "sekunden": 287,
+ "fehler": false,
+ "zeit": "2026-11-28T14:50:42"
+}

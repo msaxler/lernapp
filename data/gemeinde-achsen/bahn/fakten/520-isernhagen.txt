@@ -1,0 +1,804 @@
+ID: 520-isernhagen/001
+ENTITÄT: ort
+BEZEICHNUNG: Isernhagen
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  lage_region: Region Hannover, Niedersachsen
+  grenzt_an: Burgwedel, Burgdorf, Lehrte, Hannover, Langenhagen, Wedemark
+  lage_naturraum: Südrand der Lüneburger Heide
+  ortschaften_anzahl: 7
+  ortschaften: Niedernhägener Bauerschaft, Kircher Bauerschaft, Farster Bauerschaft, Hohenhorster Bauerschaft, Altwarmbüchen, Neuwarmbüchen, Kirchhorst
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 520-isernhagen/002
+ENTITÄT: ort
+BEZEICHNUNG: Isernhagen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  namensherkunft: "Isern von Yser/Yserne (Eisen, Raseneisenstein in Wietzeniederung); Hagen von Waldstück/Einfriedung von Äckern"
+  siedlungsform_original: Hagenhufendorf, angelegt im 13. Jahrhundert, Form von Welfen und Grafen über dem Moore
+  erste_erwahnung: 1322, als "Yserenhaghe" im Bürgerbuch Hannover (Bernardus de Yserenhaghe)
+  bauerschaften_bildung: 15. Jahrhundert (Niedernhägener, Kircher, Farster, Hohenhorster Bauerschaft)
+  gemaindegründung: 1. März 1974 Zusammenschluss zu Gemeinde Warmbüchen, 1. Juni 1975 Umbenennung zu Isernhagen
+  region_hannover_zugehoerigkeit: 1. November 2001
+  bevölkerung_1821: 2278
+  bevölkerung_1925: 3097
+  bevölkerung_1955: 7155
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/003
+ENTITÄT: ort
+BEZEICHNUNG: Isernhagen
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: "2015 kaufkraftstärkste Gemeinde Niedersachsens"
+  charakteristische_architektur: "Fachhallenhaus, Fachwerkbauten mit verzierten Wirtschaftsgiebeln (16.–17. Jahrhundert)"
+  gueltig_ab: 2015
+  gueltig_bis: 2015
+  wohncharakter: "vornehme Wohnvororte von Hannover"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/004
+ENTITÄT: kirche
+BEZEICHNUNG: St. Marien
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  ort: Kircher Bauerschaft
+  baujahr: 1450
+  genauigkeit_baujahr: "ca."
+ORTSTEIL_BEZUG: Kircher Bauerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 520-isernhagen/005
+ENTITÄT: kirche
+BEZEICHNUNG: St. Marien
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  baumaterial: Raseneisenstein aus Wietzeniederung
+  weihedatum_bekannt: false
+  kunstgeschichtlicher_wert: true
+  weithin_erkennbar: true
+  grund_erkennbarkeit: "weit sichtbarer Turm"
+  bedeutung_fuer_ort: "verleiht der Umgebung ihr unverwechselbares Gepräge"
+ORTSTEIL_BEZUG: Kircher Bauerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/006
+ENTITÄT: kirche
+BEZEICHNUNG: St. Nikolai
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  ort: Kirchhorst
+  baujahr: 14. Jahrhundert
+ORTSTEIL_BEZUG: Kirchhorst
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 520-isernhagen/007
+ENTITÄT: kirche
+BEZEICHNUNG: St. Nikolai
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  grundlagen_aelter: true
+  grundlagen_beschreibung: "Grundmauern einer romanischen Kapelle"
+  ausstattung: "Freskenmalereien im Chor und an Innenwänden"
+  schutzheiliger: "St. Nikolaus"
+  kunsthistorischer_wert: true
+  bewertung: "eines der schönsten Baudenkmäler der Umgebung"
+ORTSTEIL_BEZUG: Kirchhorst
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/008
+ENTITÄT: badeanstalt
+BEZEICHNUNG: Altwarmbüchener See
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  flaeche_ha: 48
+  entstehungsjahr_start: 1978
+  entstehungsjahr_ende: 1981
+  entstehungsgrund: "Sandaufspülungen beim Bau der Bundesautobahn 37 (Moorautobahn)"
+  laenge_m: 1500
+  breite_max_m: 450
+  tiefe_m_min: 7
+  tiefe_m_max: 12
+  einweihung: Juni 1982
+  anteil_isernhagen_prozent: 25
+  anteil_hannover_prozent: 75
+  charakter: "Naherholungsgebiet"
+  ausstattung: "Sandstrände, Freizeitmöglichkeiten (Segeln, Rudern, Surfen), DLRG-Station, Segelschule, Bootsverleih, Steganlagen"
+ORTSTEIL_BEZUG: Altwarmbüchen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 520-isernhagen/009
+ENTITÄT: badeanstalt
+BEZEICHNUNG: Kirchhorster See
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  flaeche_ha: 4.8
+  tiefe_max_m: 7.5
+  entstehungsjahr_start: 1957
+  entstehungsjahr_ende: 1958
+  entstehungsgrund: "Sandentnahmen beim Ausbau der Bundesautobahn 7"
+  genauigkeit_entstehungsjahr: "ca."
+  einweihung: 17. Juni 1969
+  badestelle_oeffentlich: true
+  liegeflaeche_ha: 2
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/010
+ENTITÄT: badeanstalt
+BEZEICHNUNG: Parksee Lohne
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  flaeche_ha: 3.2
+  betriebsart: privat
+  lage: "Waldgebiet"
+  ausstattung: "Campingplatz, Minigolfplatz"
+ORTSTEIL_BEZUG: Neuwarmbüchen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/011
+ENTITÄT: naherholungsgebiet
+BEZEICHNUNG: Wietzepark
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  fertigstellung: 2005
+  lage: "Wietzeniederung, Gemeindegrenze zu Langenhagen"
+  fluss: Wietze
+  charakter: "Naherholungsgebiet"
+  gewässer: Hufeisensee
+  gewässer_beschreibung: "Baggersee"
+  ausstattung: "abgeteilte Badezone"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/012
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Altwarmbüchener Moor
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  flaeche_km2: 15
+  genauigkeit_flaeche: "ca."
+  ortschaften_grenzbezug: Altwarmbüchen, Kirchhorst
+  torfschichten_max_m: 2
+  schutzstatus: "teilweise Naturschutzgebiet, teilweise Landschaftsschutzgebiet"
+  torfabbau_history: "Mittelalter bis moderne Zeit; Torf als Heizmaterial und Marktware"
+  torfabbau_folgen: "starke Entwässerung, Moorvegetation geschädigt"
+  urkunde_abbaurechte: 1797
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/013
+ENTITÄT: museum
+BEZEICHNUNG: Bauernmuseum Wöhler-Dusche-Hof
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  ort: "Niedernhägener Bauerschaft"
+  gebäudetype: "Zweiständer-Fachhallenhaus"
+  erbaut: 16. Jahrhundert
+  offizieller_name: "Nordhannoversche Bauernhaus Museum Isernhagen e. V."
+ORTSTEIL_BEZUG: Niedernhägener Bauerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 520-isernhagen/014
+ENTITÄT: museum
+BEZEICHNUNG: Bauernmuseum Wöhler-Dusche-Hof
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  namensgeber: "frühere Bewohner"
+  denkmalsschutz: "ländliches Baudenkmal"
+  baujahr_baudenkmal: 16. Jahrhundert, ausgehend
+  hofensemble: "Haupthaus mit Schmuckgiebel, Unterfahrscheune, Bauerngarten, Weide, Backhaus, Korbimkerstand"
+  erhalten: "Fachwerkhaupthaus an ursprünglichem Standort"
+  museum_eroeffnung: 1994
+  sammlung: "bäuerliches Kulturgut 19. Jahrhundert"
+  ausstellungen: "wechselnde Ausstellungen in der Hausdiele"
+ORTSTEIL_BEZUG: Niedernhägener Bauerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/015
+ENTITÄT: sportverein
+BEZEICHNUNG: TSV Isernhagen von 1947
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  gründung_original: 1946
+  gründung_original_name: "Hohenhorster Anfänger"
+  gründung_original_detail: "Britische Militärregierung"
+  namenswechsel: 1947
+  gründungsjahr_official: 1947
+  sparten_original: Fußball
+  sparten_spaeteren: Turnen, Tennis, Segeln
+  sportgelaende: Hohenhorster Bauerschaft
+  ausstattung: "Tennisplätze, Vereinsgaststätte"
+  kooperationen: "Isernhagener Volkslauf"
+ORTSTEIL_BEZUG: Hohenhorster Bauerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/016
+ENTITÄT: sportverein
+BEZEICHNUNG: TuS Altwarmbüchen von 1954
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  gründung: 1954
+  lage: "Gelände nahe Altwarmbüchener See"
+  sporthallen_zugriff: "Bernhard-Rehkopf-Straße, Helleweg"
+  leichtathletikanlage: "Helleweg"
+  sparten: "Fußball, Handball, Tennis, Leichtathletik, Turnen, Tanzen, Tischtennis"
+ORTSTEIL_BEZUG: Altwarmbüchen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/017
+ENTITÄT: sportverein
+BEZEICHNUNG: FC Neuwarmbüchen
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  gründung: 1. September 1946
+  sparten: "Fußball, Leichtathletik, Tennis, Tanzen, Kampfkunst, Cheerleader"
+  beachvolleyball_anlage: 2004
+ORTSTEIL_BEZUG: Neuwarmbüchen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/018
+ENTITÄT: wassersportverein
+BEZEICHNUNG: WSV Altwarmbüchen
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  gründung: 1973
+  lage: "am Altwarmbüchener See"
+  sparten_start: Segeln
+  sparten_spaeter: Rudern seit 1983
+  rang_gemeinde: "zweitgrößter Sportverein der Gemeinde Isernhagen nach Mitgliederzahl"
+ORTSTEIL_BEZUG: Altwarmbüchen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 520-isernhagen/019
+ENTITÄT: sportverein
+BEZEICHNUNG: Steller Sportverein Kirchhorst
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  gründung: 1932
+  sparten_anzahl: 7
+  lage_beschreibung: "idyllisch und naturnah"
+ORTSTEIL_BEZUG: Kirchhorst
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/020
+ENTITÄT: kulturzentrum
+BEZEICHNUNG: Isernhagenhof
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  ort: Farster Bauerschaft
+  gebäudeart: "ehemaliger Bauernhof"
+  erhaltungszustand: "in ursprünglichem Zustand weitestgehend erhalten"
+  einrichtungen: "Musikschule, Kunstschule, Begegnungsstätte"
+  verein: "Isernhagenhof Kulturverein e. V."
+  nutzung: "Veranstaltungsstätte"
+  scheune: "enthält Kulturveranstaltungen (Konzerte)"
+  vermietung: "Räumlichkeiten anmietbar für Schulungen und Konzerte"
+ORTSTEIL_BEZUG: Farster Bauerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/021
+ENTITÄT: baudenkmal
+BEZEICHNUNG: Alter Riethof
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  gebäudeart: "landwirtschaftliche Hofanlage"
+  baujahr_haupthaus: 1561
+  denkmalsschutz: true
+ORTSTEIL_BEZUG: Hohenhorster Bauerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/022
+ENTITÄT: baudenkmal
+BEZEICHNUNG: Alter Riethof
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  besitzdauer_start: 15. Jahrhundert
+  besitzdauer_ende: 2001
+  besitzer_ursprung: "Familie Redeken"
+  nutzung_militaer: "Schmiede und Stall (königliches Reiterregiment)"
+  zeitraum_militaer: "zeitweise"
+  nutzung_19jhd: "bäuerliche Nutzung"
+  ab_1842: "mehrfache Eigentümerwechsel"
+  restauration: 2001
+  nutzung_modern: "Firmensitz"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 520-isernhagen/023
+ENTITÄT: pferdestall
+BEZEICHNUNG: Basselthof
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  ort: Isernhagen NB
+  gebäudeart: "historischer Bauernhof"
+  wurzeln_bis: 15. Jahrhundert
+  funktion_ursprung: "Pferdewechselstation an Postroute"
+  gebäude_baujahr: 18. Jahrhundert
+  gebäudeart_spez: "Fachwerkgebäude"
+ORTSTEIL_BEZUG: Niedernhägener Bauerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/024
+ENTITÄT: pferdestall
+BEZEICHNUNG: Basselthof
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  gründung_gestüt: 1972
+  gestüt_name: "Islandpferdegestüt Basselthof"
+  spezialisierung: "Zucht, Ausbildung, Turniersport"
+  zweiter_betrieb: "Hof Borstolde"
+  zweiter_betrieb_art: "Pensions- und Reitbetrieb"
+  zweiter_betrieb_ausstattung: "Offenstallhaltung, Reitplätze, Einrichtungen für artgerechte Pferdehaltung"
+  bedeutung_fuer_ort: "prägen das ländlich geprägte Ortsbild; Anlaufstellen für Reitsportbegeisterte"
+ORTSTEIL_BEZUG: Niedernhägener Bauerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/025
+ENTITÄT: denkmal
+BEZEICHNUNG: Isernhagener Mitte
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung: "geographischer Mittelpunkt zwischen den sieben Isernhagener Ortschaften"
+  standort: "Wegkreuzung in der Feldmark"
+  enthüllung: 29. Juni 2014
+  enthüllung_detail: "Bürgermeister Arpad Bogya und Vertreter der Bürgerstiftung Isernhagen"
+  anlass: "40-jähriges Bestehen der Gemeinde Isernhagen in ihrer jetzigen Form"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 520-isernhagen/026
+ENTITÄT: fest
+BEZEICHNUNG: Hopfenfest
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  monat: Juni
+  ort: "An der Marienkirche"
+ORTSTEIL_BEZUG: Kircher Bauerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 520-isernhagen/027
+ENTITÄT: fest
+BEZEICHNUNG: Moorfest Altwarmbüchen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  monat: August
+ORTSTEIL_BEZUG: Altwarmbüchen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 520-isernhagen/028
+ENTITÄT: fest
+BEZEICHNUNG: Schützenfest
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  monat: August
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 520-isernhagen/029
+ENTITÄT: fest
+BEZEICHNUNG: Zehntfest
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  monat: Juni
+  rhythmus: "nur in ungeraden Jahren"
+ORTSTEIL_BEZUG: Kirchhorst
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 520-isernhagen/030
+ENTITÄT: wappen
+BEZEICHNUNG: Kommunalwappen Isernhagen
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  entwurf: "Walter Pietschmann"
+  genehmigung_datum: 9. Januar 1978
+  genehmigung_durch: "Landkreis Hannover"
+  blasonierung: "Geteilt durch einen silbernen Schrägwellenbalken, oben links in Rot drei silberne Lilien (2 : 1), unten rechts in Grün vier aufgerichtete, einander deckende, silberne Hufeisen"
+  bedeutung_lilien: "dem Wappen der Herren von Cramm entliehen; Symbol für drei Ortschaften der ehemaligen Samtgemeinde Kirchwarmbüchen"
+  bedeutung_hufeisen: "vier Bauerschaften mit Pferdezucht tonangebend"
+  bedeutung_welle: "Wietze verbindet alle Ortschaften der Gemeinde miteinander"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 520-isernhagen/031
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Peacehaven
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  land: Vereinigtes Königreich
+  besonderheit: "liegt genau auf dem Nullmeridian"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/032
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Épinay-sous-Sénart
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  land: Frankreich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/033
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Suchy Las
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  land: Polen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/034
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Tamási
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  land: Ungarn
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/035
+ENTITÄT: unternehmen
+BEZEICHNUNG: Toyota Material Handling Deutschland
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  branche: "Gabelstapler, Hubwagen"
+  standorttyp: "Zentrale"
+  standortort: Hohenhorster Bauerschaft
+  bedeutung_fuer_ort: "Zentrale des Unternehmens"
+ORTSTEIL_BEZUG: Hohenhorster Bauerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/036
+ENTITÄT: unternehmen
+BEZEICHNUNG: Heinz von Heiden Massivhäuser
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  branche: "Massivhausbau"
+  standorttyp: "Sitz oder Niederlassung"
+ORTSTEIL_BEZUG: Hohenhorster Bauerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/037
+ENTITÄT: unternehmen
+BEZEICHNUNG: Saaten-Union GmbH
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  branche: "Saatgut/Landwirtschaft"
+  standorttyp: "Sitz oder Niederlassung"
+ORTSTEIL_BEZUG: Hohenhorster Bauerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 520-isernhagen/038
+ENTITÄT: schule
+BEZEICHNUNG: Gymnasium Isernhagen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  schultyp: Gymnasium
+  standort: Gemeindgebiet Isernhagen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/039
+ENTITÄT: schule
+BEZEICHNUNG: IGS Isernhagen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  schultyp: "Integrierte Gesamtschule"
+  standort: Gemeindgebiet Isernhagen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/040
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Isernhagen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  ort: Hohenhorster Bauerschaft
+  strecke: "Hannover–Celle"
+  betrieb: "stündlich von Regional-Express-Zügen bedient"
+  verbindungen: "RE 3 (Metronom Eisenbahngesellschaft) Hamburg–Hannover; RE 2 (DB Regio) Uelzen–Göttingen"
+  baubeginn_strecke: 1913
+  eroeffnung_strecke: 15. Mai 1938
+  bahnstrecke_name: "Hasenbahn"
+  zweigleisigkeit_ab: 2. November 1964
+ORTSTEIL_BEZUG: Hohenhorster Bauerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/041
+ENTITÄT: buergermeister
+BEZEICHNUNG: Tim Mithöfer
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  partei: CDU
+  amtsantritt: 2021
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 520-isernhagen/042
+ENTITÄT: gemeindeorgan
+BEZEICHNUNG: Rat der Gemeinde Isernhagen
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  mitglieder_anzahl: 35
+  frauen_anzahl: 12
+  wahl_datum: 12. September 2021
+  cdu_sitze: 13
+  spd_sitze: 9
+  gruene_sitze: 5
+  fdp_sitze: 2
+  diepartei_sitze: 1
+  bsi_sitze: 1
+  parteilose_sitze: 1
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/043
+ENTITÄT: ortschaft
+BEZEICHNUNG: Altwarmbüchen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  ursprung: "urkundlich erwähntes Werenboke/Warmbüchen"
+  erste_urkundliche_erwaehnung: 12. Jahrhundert
+  siedlungstyp: "mittelalterliches Rodungsdorf von wilder Wurzel"
+  gruender: "Adeliger"
+ORTSTEIL_BEZUG: Altwarmbüchen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/044
+ENTITÄT: ortschaft
+BEZEICHNUNG: Neuwarmbüchen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  ursprung: "Einzelhof nahe Wegtrasse des alten Postweges Hannover-Celle"
+  aufsiedelung: "durch Binnenkolonisten im Hochmittelalter"
+  erste_urkundliche_erwaehnung: 1437
+ORTSTEIL_BEZUG: Neuwarmbüchen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/045
+ENTITÄT: ortschaft
+BEZEICHNUNG: Kirchhorst
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  bestandteile: "Kirchhorst, Großhorst, Stelle"
+  gründung_zusammenschluss: 1929
+  einzelkomponenten_erste_erwaehnung: 1329
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/046
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Wilhelm Dusche
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  geb_todesdatum: 1863–1947
+  geburt_oder_wirkung: "Sohn der Gemeinde"
+  profession: "Politiker"
+  partei: DVP
+  funktion: MdR
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/047
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Willy Müller
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  geb_todesdatum: 1884–1973
+  geburt_oder_wirkung: "Sohn der Gemeinde"
+  profession: "Landwirt und Politiker"
+  funktion: "Mitglied des Preußischen und Niedersächsischen Landtags"
+  bürgermeister_1919_1933: true
+  bürgermeister_1945_1948: true
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/048
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Gustav Völker
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  geb_todesdatum: 1889–1974
+  geburt_oder_wirkung: "Sohn der Gemeinde"
+  profession: "Heraldiker"
+  bedeutung_fuer_ort: "erschuf Wappen von Isernhagen und zahlreiche Wappen in der Region Hannover"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/049
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Autobahnanschlüsse
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "Isernhagen liegt nahe dem Schnittpunkt dreier Autobahnen"
+  autobahnen: "A 2 (Berlin–Braunschweig–Hannover–Bielefeld–Dortmund), A 7 (Hamburg–Hannover–Kassel–Würzburg), A 37 (Hildesheim–Hannover–Celle)"
+  autobahnkreuz: "Hannover/Kirchhorst (A 7/A 37), teilweise auf Gemeindegebiet"
+  bedeutung_fuer_ort: "bedeutende Verbesserung der Verkehrsinfrastruktur seit 1930er Jahren"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/050
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Stadtbahnlinie 3
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "Linie 3 der Stadtbahn Hannover"
+  verbindung: "Altwarmbüchen–Hannover"
+ORTSTEIL_BEZUG: Altwarmbüchen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/051
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Buslinien GVH
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  anzahl_linien: 7
+  betreiber: "Großraum-Verkehr Hannover (GVH)"
+  verbindungen: "Isernhagen mit Nachbargemeinden"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 520-isernhagen/052
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Flugverkehr Hannover
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  flughafen_ort: Langenhagen
+  standort_isernhagen: "in der Einflugschneise des Flughafens"
+  beeinträchtigung: "Lärmbelastung insbesondere durch Nachtflüge"
+  bürgerinitiative: "BON-HA (Besser ohne Nachtflug-Hannover Airport)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/053
+ENTITÄT: gewässer
+BEZEICHNUNG: Wietze
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  lage: Wietzeniederung
+  geologische_besonderheit: "Raseneisenstein kam hier vor, im Mittelalter verhüttet, später als Baustoff verwendet"
+  bedeutung_fuer_ort: "Namensbestandteil, Baumaterial, Symbol im Wappen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/054
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Rasteneisenstein
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  vorkommen: Wietzeniederung
+  zeitraum_verhüttung: Mittelalter
+  nutzung: "Heizmaterial, später Baustoff"
+  baumaterial_kirchen: "St. Marien (Raseneisenstein)"
+  bedeutung_fuer_namensherkunft: true
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/055
+ENTITÄT: reformations_ereignis
+BEZEICHNUNG: Reformation in Isernhagen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  fuerstentum: "Lüneburg"
+  reformator: "Herzog Ernst der Bekenner"
+  reformationsjahr: 1527
+  erster_lutherischer_pfarrer: 1534
+  kirche_gründung: "St.-Marien-Kirche um 1450 (vor Reformation, daher katholisch gegründet)"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 520-isernhagen/056
+ENTITÄT: verwaltungsgeschichte
+BEZEICHNUNG: Gemeindegründung Isernhagen
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  gründungsdatum: 1. März 1974
+  gründung_vorgänger: "Altwarmbüchen, Kirchhorst, Neuwarmbüchen + vier Bauerschaften"
+  gebietserweiterung: "1. Januar 1975: Gebiet der Stadt Hannover (~100 Einwohner) hinzu"
+  namensvergabe: "1. Juni 1975: endgültiger Name Isernhagen"
+  region_hannover: "seit 1. November 2001"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 520-isernhagen/057
+ENTITÄT: baudenkmal
+BEZEICHNUNG: Haus Nr. 72 Hauptstraße Farster Bauerschaft
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Isernhagen | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1595
+  baujahr_genauigkeit: "inschriftlich"
+  alter_rang: "möglicherweise eines der ältesten Häuser des Ortes"
+  baustil: Renaissance
+  merkmale: "Fächerrosetten in der Fassade"
+ORTSTEIL_BEZUG: Farster Bauerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85

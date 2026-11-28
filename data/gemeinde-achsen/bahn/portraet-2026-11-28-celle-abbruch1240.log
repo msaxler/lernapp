@@ -1,0 +1,116 @@
+Orte: 519-langenhagen 520-isernhagen 521-burgwedel 522-adelheidsdorf 523-celle 524-hambuehren 525-winsen-aller 526-wietze 527-nienhagen 528-wathlingen 529-wienhausen 530-lachendorf 531-eschede 532-bergen 533-suedheide 534-fassberg
+== OSM-Zeugen 12:12:32
+  Overpass: HTTP Error 502: Bad Gateway - warte
+  Overpass: HTTP Error 502: Bad Gateway - warte
+  Overpass: HTTP Error 502: Bad Gateway - warte
+519-langenhagen          Gemeindegrenze  96 Objekte, 54 Zeugen im Block
+520-isernhagen           Gemeindegrenze  51 Objekte, 29 Zeugen im Block
+  Overpass: HTTP Error 502: Bad Gateway - warte
+521-burgwedel            Gemeindegrenze  40 Objekte, 23 Zeugen im Block
+522-adelheidsdorf        Gemeindegrenze  10 Objekte,  7 Zeugen im Block
+523-celle                Gemeindegrenze 187 Objekte, 75 Zeugen im Block
+524-hambuehren           Gemeindegrenze  22 Objekte, 14 Zeugen im Block
+525-winsen-aller         Gemeindegrenze  54 Objekte, 33 Zeugen im Block
+  Overpass: HTTP Error 502: Bad Gateway - warte
+  Overpass: HTTP Error 502: Bad Gateway - warte
+526-wietze               Gemeindegrenze  30 Objekte, 22 Zeugen im Block
+  Overpass: HTTP Error 502: Bad Gateway - warte
+527-nienhagen            Gemeindegrenze  11 Objekte, 10 Zeugen im Block
+528-wathlingen           Gemeindegrenze  10 Objekte,  6 Zeugen im Block
+  Overpass: HTTP Error 502: Bad Gateway - warte
+529-wienhausen           Gemeindegrenze  33 Objekte, 16 Zeugen im Block
+530-lachendorf           Gemeindegrenze  29 Objekte, 18 Zeugen im Block
+  Overpass: HTTP Error 502: Bad Gateway - warte
+  Overpass: HTTP Error 502: Bad Gateway - warte
+531-eschede              Gemeindegrenze  68 Objekte, 35 Zeugen im Block
+532-bergen               Gemeindegrenze  75 Objekte, 39 Zeugen im Block
+533-suedheide            Gemeindegrenze 121 Objekte, 52 Zeugen im Block
+534-fassberg             Gemeindegrenze  84 Objekte, 33 Zeugen im Block
+== Gemeinde-Webseiten 12:34:13
+519-langenhagen       0 Gemeinde-Seiten, 0 Portal,      0 Zeichen,   4 s <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.
+520-isernhagen        0 Gemeinde-Seiten, 0 Portal,      0 Zeichen,   3 s <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.
+521-burgwedel         0 Gemeinde-Seiten, 0 Portal,      0 Zeichen,   6 s <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.
+522-adelheidsdorf     4 Gemeinde-Seiten, 0 Portal,   7901 Zeichen,  88 s 
+523-celle            20 Gemeinde-Seiten, 0 Portal,  64381 Zeichen,  41 s 
+524-hambuehren        0 Gemeinde-Seiten, 0 Portal,      0 Zeichen,   4 s <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.
+525-winsen-aller      3 Gemeinde-Seiten, 0 Portal,   4752 Zeichen,  41 s 
+526-wietze           17 Gemeinde-Seiten, 0 Portal,  42514 Zeichen,  42 s 
+527-nienhagen        19 Gemeinde-Seiten, 0 Portal,  57715 Zeichen,  43 s 
+528-wathlingen        2 Gemeinde-Seiten, 0 Portal,   9917 Zeichen,   8 s 
+529-wienhausen        0 Gemeinde-Seiten, 0 Portal,      0 Zeichen,   4 s <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.
+530-lachendorf        4 Gemeinde-Seiten, 0 Portal,   9356 Zeichen,  13 s 
+531-eschede           8 Gemeinde-Seiten, 0 Portal,  27727 Zeichen,  21 s 
+532-bergen            0 Gemeinde-Seiten, 0 Portal,      0 Zeichen,   3 s <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.
+533-suedheide         0 Gemeinde-Seiten, 0 Portal,      0 Zeichen,   6 s <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.
+534-fassberg          0 Gemeinde-Seiten, 0 Portal,      0 Zeichen,   4 s <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.
+== Extraktion v0.7 (Haiku) 12:40:09
+Traceback (most recent call last):
+  File "D:\claude-code\LernApp\scripts\data-build\gemeinde_achsen_direkt.py", line 218, in <module>
+    main()
+    ~~~~^^
+  File "D:\claude-code\LernApp\scripts\data-build\gemeinde_achsen_direkt.py", line 208, in main
+    for slug, a in ex.map(lambda o: lauf(stufe, o[0], o[1], o[2], modell), orte):
+                   ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\programme\py\Lib\concurrent\futures\_base.py", line 639, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\programme\py\Lib\concurrent\futures\_base.py", line 311, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "D:\programme\py\Lib\concurrent\futures\_base.py", line 450, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "D:\programme\py\Lib\concurrent\futures\_base.py", line 395, in __get_result
+    raise self._exception
+  File "D:\programme\py\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "D:\programme\py\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "D:\claude-code\LernApp\scripts\data-build\gemeinde_achsen_direkt.py", line 208, in <lambda>
+    for slug, a in ex.map(lambda o: lauf(stufe, o[0], o[1], o[2], modell), orte):
+                                    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\claude-code\LernApp\scripts\data-build\gemeinde_achsen_direkt.py", line 131, in lauf
+    slug_, a = lauf_einmal(stufe, slug, name, titel, modell)
+               ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\claude-code\LernApp\scripts\data-build\gemeinde_achsen_direkt.py", line 166, in lauf_einmal
+    p = subprocess.run(['claude.cmd', '-p', '--model', modell, '--output-format', 'json', '--disallowedTools', verboten] + werkzeug,
+                       input=text.encode('utf-8'), capture_output=True, cwd=arbeit, env=umgebung(), timeout=5400)
+  File "D:\programme\py\Lib\subprocess.py", line 554, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\programme\py\Lib\subprocess.py", line 1038, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\programme\py\Lib\subprocess.py", line 1552, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Das System kann die angegebene Datei nicht finden
+zusammen: 22874 Fakten · 0 Berichtigungen an 0 Fakten · 0 an Grunddaten · Befunde des Faktenchecks ohne Fakt: 0
+== Eingabe v0.9 12:40:16
+Traceback (most recent call last):
+  File "D:\claude-code\LernApp\scripts\data-build\gemeinde_achsen_karten_eingabe.py", line 315, in <module>
+    main()
+    ~~~~^^
+  File "D:\claude-code\LernApp\scripts\data-build\gemeinde_achsen_karten_eingabe.py", line 297, in main
+    'FAKTEN (Zielort %s):' % o['name'], lies(os.path.join(ITER, 'fakten', o['slug'] + '.txt')), '']
+                                        ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\claude-code\LernApp\scripts\data-build\gemeinde_achsen_karten_eingabe.py", line 242, in lies
+    with io.open(pfad, encoding='utf-8') as f:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\claude-code\\LernApp\\data\\gemeinde-achsen\\bahn\\fakten\\519-langenhagen.txt'
+ABBRUCH: keine Eingabe für 519-langenhagen
+Fertig mit Abbruch 12:40:17

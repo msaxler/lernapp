@@ -1,0 +1,456 @@
+ENTITÄT: ort
+BEZEICHNUNG: Südheide
+FACETTE: LAGE | GESCHICHTE | POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  bundesland: Niedersachsen
+  landkreis: Celle
+  region_geografisch: Lüneburger Heide, nördlicher Teil des Naturparks Südheide
+  gegründet: 1. Januar 2015
+  gegründet_aus: Gemeinden Hermannsburg und Unterlüß
+  namensherkunft: leitet sich ab von der Südheide, dem zur Aller entwässernden Südwestteil der Lüneburger Heide
+  entwässerungsgebiet: Aller
+  einwohnerzahl_range: 11001-12000
+  gemeinderat_sitze: 28
+  ortschaften_anzahl: 8
+  ortschaften: Baven, Beckedorf, Bonstorf, Hermannsburg, Lutterloh, Oldendorf, Unterlüß, Weesen
+  nachbargemeinden: Faßberg, Eimke, Suderburg, Eschede, Bergen, Wietzendorf
+  grund_gemeindefusion: Bevölkerungsschwund und unterdurchschnittliche Steuereinnahmen drohten höhere Schulden
+  anlass_gemeindefusion: vermutlich Entschuldungshilfevertrag mit Land Niedersachsen
+  bedeutung_fuer_ort: 75% der Liquiditätskredite durch Land übernommen, stärkere finanzielle Zuweisungen bei höherer Einwohnerzahl
+GUELTIG_AB: 2015
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort_ortsteil
+BEZEICHNUNG: Hermannsburg
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Hermannsburg
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  lage_zu_celle: ca. 28,7 km nördlich
+  lage_zu_soltau: ca. 30,7 km südöstlich
+  position_in_gemeinde: Westen
+  verbindungsstrasse_zu_unterluss: K17
+  distanz_zu_unterluss: 16,5 km
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+
+---
+
+ENTITÄT: ort_ortsteil
+BEZEICHNUNG: Unterlüß
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Unterlüß
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  lage_zu_uelzen: ca. 29,2 km südwestlich
+  position_in_gemeinde: Osten
+  verbindungsstrasse_zu_hermannsburg: K17
+  distanz_zu_hermannsburg: 16,5 km
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+
+---
+
+ENTITÄT: ort_ortsteil
+BEZEICHNUNG: Neu-Lutterloh
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Lutterloh
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Bauernsiedlung
+  gegründet: 1955
+GUELTIG_AB: 1955
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort_ortsteil
+BEZEICHNUNG: Siedenholz
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: Siedenholz
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: ursprünglich Forsthaus, heute Jugendwaldheim
+  nutzung_frueher: Forsthaus
+  nutzung_aktuell: Jugendwaldheim
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Heinrich Cohrs
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  beruf: Landschaftsmaler
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Georg Haccius
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  beruf: Theologe
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Ludwig Harms
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  beruf: Theologe
+  gedenkstein: vorhanden (siehe ZEUGEN)
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Theodor Harms
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  beruf: Theologe
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Theodor Werner
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  beruf: Pfarrer
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Heinrich Lange
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  beruf: Vizeadmiral a. D.
+  geburtsjahr: 1955
+GUELTIG_AB: 1955
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Kirsten Lühmann
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  beruf: ehemalige Bundestagsabgeordnete
+  geburtsjahr: 1964
+GUELTIG_AB: 1964
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Jens-Christoph Brockmann
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  beruf: Politiker, Landtagsabgeordneter
+  geburtsjahr: 1987
+GUELTIG_AB: 1987
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: buergermeister
+BEZEICHNUNG: Axel Flader
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  partei: CDU
+  amtsantritt: 1. Januar 2015
+  amtsende: 30. September 2020
+  wahl_datum: 2. November 2014
+  wahl_stimmenanteil: 84,4%
+  wahl_gegenkandidaten: nein
+  wahlbeteiligung: 50,2%
+  frueheres_amt: Bürgermeister der Gemeinde Hermannsburg
+  nachfolgender_beruf: Sozialdezernent des Landkreises Celle
+GUELTIG_AB: 2015
+GUELTIG_BIS: 2020
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.98
+
+---
+
+ENTITÄT: buergermeister
+BEZEICHNUNG: Katharina Ebeling
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  amtsantritt: Februar 2021
+  wahl_kandidaten_anzahl: 1
+  wahl_einzige_kandidatin: true
+GUELTIG_AB: 2021
+GUELTIG_BIS: 
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen Südheide
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  heraldik: gespalten von Gold und Blau; links: schwarzer Querstab mit dreiwimpliger Fahne und schwarzer Weltkugel mit Kreuz; rechts: silbernes Kammrad und beflügeltes goldenes Schienenrad
+  symbolik_fahne: Kirchenfahne als Symbol der heiligen Dreifaltigkeit
+  symbolik_weltkugel: Bedeutung Hermannsburgs als Zentrum einer weltweiten Mission
+  symbolik_fahne_herkunft: Wappen der ehemals selbstständigen Gemeinde Hermannsburg
+  symbolik_kammrad: industrielle Entwicklung
+  symbolik_schienenrad: Entstehung Unterlüß mit Bau der Bahnstrecke Hannover-Hamburg
+  symbolik_schienenrad_herkunft: Wappen der ehemals selbstständigen Gemeinde Unterlüß
+GUELTIG_AB: 2015
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Auterive
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  land: Frankreich
+  partnerschaft_seit: 1979
+  partnerschaft_ursprung: Gemeinde Hermannsburg (heute Ortsteil von Südheide)
+  uebernahme_partnerschaft_durch_südheide: 1. Januar 2015 (mit Gemeindefusion)
+GUELTIG_AB: 1979
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+
+---
+
+ENTITÄT: gemeindeorganiisation
+BEZEICHNUNG: Gemeinderat Südheide
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  anzahl_sitze: 28
+  wahlperiode_jahre: 5
+  stimmberechtigt_buergermeister: true
+  buergermeister_hauptamtlich: true
+GUELTIG_AB: 2015
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: naturpark
+BEZEICHNUNG: Naturpark Südheide
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Naturpark mit Heide- und Heideflächen
+  lage_der_gemeinde: Gemeinde liegt im nördlichen Teil des Naturparks Südheide
+  bedeutung_fuer_ort: prägt Landschaft und Lage der Gemeinde
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: fernwanderweg
+BEZEICHNUNG: Europäischer Fernwanderweg E1
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Hermannsburg
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Früher Europäischer Fernwanderweg E1
+  status: historisch (nicht mehr als E1 markiert)
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: bahnstrecke
+BEZEICHNUNG: Bahnstrecke Hannover-Hamburg
+FACETTE: GESCHICHTE | INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Grund der Entstehung des Ortes Unterlüß (Wappensymbol)
+  symbolik_im_wappen: beflügeltes goldenes Schienenrad
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: landschaft_geologisch
+BEZEICHNUNG: Lüß
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Gemeindegebiet liegt auf dem Lüß
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: landschaft_geologisch
+BEZEICHNUNG: Lüßplateaus
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: ansteigende Gebiete des Lüßplateaus in Richtung Lutterloh und Unterlüß
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: landschaft_geologisch
+BEZEICHNUNG: Lüßwald
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Waldgebiet mit angrenzenden Wald- und Heideflächen
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: urstromtal
+BEZEICHNUNG: Urstromtal der Örtze
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: tieferes Gebiet des Urstromtals der Örtze
+  ortschaft_darin: Hermannsburg und umliegende Orte
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: waehler_sitzverteilung
+BEZEICHNUNG: Kommunalwahl 2021 Gemeinderat Südheide
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 2021
+  cdu_sitze: 12
+  cdu_prozent: 42,5%
+  spd_sitze: 6
+  spd_prozent: 20,6%
+  gruene_sitze: 4
+  gruene_prozent: 14,9%
+  fdp_sitze: 3
+  fdp_prozent: 9,9%
+  was_sitze: 2
+  was_prozent: 7,4%
+  afd_sitze: 1
+  afd_prozent: 4,8%
+  gesamt_sitze: 28
+GUELTIG_AB: 2021
+GUELTIG_BIS: 2026
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+
+---
+
+ENTITÄT: waehler_sitzverteilung
+BEZEICHNUNG: Kommunalwahl 2014 Gemeinderat Südheide
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Südheide_(Gemeinde) | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 2014
+  cdu_sitze: 15
+  cdu_prozent: 54,2%
+  spd_sitze: 7
+  spd_prozent: 24,4%
+  gruene_sitze: 2
+  gruene_prozent: 9,0%
+  fdp_sitze: 2
+  fdp_prozent: 5,8%
+  linke_sitze: 1
+  linke_prozent: 1,9%
+  afd_sitze: 1
+  afd_prozent: 4,8%
+  gesamt_sitze: 28
+GUELTIG_AB: 2014
+GUELTIG_BIS: 2021
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.98

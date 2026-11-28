@@ -1,0 +1,50 @@
+{
+ "stufe": "pruefung-portraet",
+ "ort": "529-wienhausen",
+ "prompt": "prompt-pruefung-v0.2.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5"
+ ],
+ "eingabe_zeichen": 46458,
+ "token_ein": 43796,
+ "token_aus": 6771,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 36377,
+  "cache_read_input_tokens": 7417,
+  "output_tokens": 6771,
+  "output_tokens_details": {
+   "thinking_tokens": 3653
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 36377,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 6771,
+    "cache_read_input_tokens": 7417,
+    "cache_creation_input_tokens": 36377,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 36377
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 0.4279274,
+ "sekunden": 66,
+ "fehler": false,
+ "zeit": "2026-11-28T14:25:24"
+}

@@ -1,0 +1,50 @@
+{
+ "stufe": "pruefung-portraet",
+ "ort": "528-wathlingen",
+ "prompt": "prompt-pruefung-v0.2.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5"
+ ],
+ "eingabe_zeichen": 56047,
+ "token_ein": 49636,
+ "token_aus": 7269,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 42217,
+  "cache_read_input_tokens": 7417,
+  "output_tokens": 7269,
+  "output_tokens_details": {
+   "thinking_tokens": 4388
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 42217,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 7269,
+    "cache_read_input_tokens": 7417,
+    "cache_creation_input_tokens": 42217,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 42217
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 0.4846074,
+ "sekunden": 67,
+ "fehler": false,
+ "zeit": "2026-11-28T14:24:33"
+}

@@ -1,0 +1,51 @@
+{
+ "stufe": "stufe2-portraet",
+ "ort": "521-burgwedel",
+ "prompt": "prompt-stufe2-v0.1.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "eingabe_zeichen": 26618,
+ "token_ein": 528294,
+ "token_aus": 15025,
+ "usage": {
+  "input_tokens": 16,
+  "cache_creation_input_tokens": 82088,
+  "cache_read_input_tokens": 446190,
+  "output_tokens": 15025,
+  "output_tokens_details": {
+   "thinking_tokens": 7519
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 82088,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 7680,
+    "cache_read_input_tokens": 88891,
+    "cache_creation_input_tokens": 614,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 614
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 1.3663004999999997,
+ "sekunden": 234,
+ "fehler": false,
+ "zeit": "2026-11-28T14:31:04"
+}

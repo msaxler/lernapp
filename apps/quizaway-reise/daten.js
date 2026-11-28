@@ -4981,6 +4981,135 @@ window.QA_DATEN = {
 "lon": 7.85194,
 "karten": [
 {
+"facette": "GESCHICHTE",
+"charakteristikum": "Kapelle als Gedenken an Schlacht",
+"rang": 16,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wiehre",
+"steckbrief": "Stadtteil mit rund 25.000 Einwohnern, 1 km südlich der Freiburger Stadtmitte.",
+"frage": "Auf dem Lorettoberg über der Wiehre steht die Lorettokapelle. Woran sollte sie bei ihrem Bau erinnern?",
+"optionen": [
+"Sie sollte an eine Schlacht um Freiburg erinnern.",
+"Sie sollte an ein Dreisam-Hochwasser erinnern.",
+"Sie sollte an einen großen Stadtbrand erinnern.",
+"Sie sollte an ein überstandenes Erdbeben erinnern."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Stadtbrand oder ein Hochwasser liegt nahe, denn für überstandene Unglücke stiftete man oft Kapellen. Die Lorettokapelle aber sollte an eine Schlacht um Freiburg erinnern; ihren Namen hat sie vom italienischen Wallfahrtsort Loreto. Unterhalb der dreiteiligen Kapelle führt ein Kreuzweg durch die Wiesenlandschaft. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/lorettoberg",
+"faktencheck": "korrigiert",
+"id": "439-wiehre/v0.9-tief/1",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Bio-Weingut mitten in der Stadt",
+"rang": 15,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wiehre",
+"steckbrief": "Stadtteil mit rund 25.000 Einwohnern, 1 km südlich der Freiburger Stadtmitte.",
+"frage": "Mitten in der Stadt, fußläufig zur Altstadt, liegt das Weingut Andreas Dilger. Was zeichnet es aus?",
+"optionen": [
+"Es keltert nur die klassischen Rebsorten der Region.",
+"Es setzt auf wenig bekannte, pilzwiderstandsfähige Rebsorten.",
+"Es ist ein Staatsbetrieb des Landes.",
+"Es handelt nur mit Wein, ohne eigenen Anbau."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Wer an Wein in der Wiehre denkt, landet schnell beim Staatsweingut; darum liegt der Staat als Besitzer nahe. Das Weingut Dilger hat aber Andreas Dilger selbst gegründet. Er baut ökologisch an und setzt auf pilzwiderstandsfähige Sorten wie Helios und Monarch, um Pestizide zu vermeiden. Ein Weingut mitten in der Stadt, fußläufig zur Altstadt: In der Wiehre treffen Weinbau und Stadtleben aufeinander. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/weingut-dilger",
+"faktencheck": "bestätigt",
+"id": "439-wiehre/v0.9-tief/2",
+"punkt": [
+47.98492,
+7.84825,
+"Weingut und Brennerei Andreas Dilger"
+],
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Stadtwald mit Gasthausnamen",
+"rang": 14,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wiehre",
+"steckbrief": "Stadtteil mit rund 25.000 Einwohnern, 1 km südlich der Freiburger Stadtmitte.",
+"frage": "Der Sternwald am Südrand der Wiehre ist ein beliebtes Naherholungsgebiet. Woher hat er seinen Namen?",
+"optionen": [
+"Er ist nach seinen sternförmigen Wegen benannt.",
+"Er ist nach einer früheren Sternwarte benannt.",
+"Er ist nach einem früheren Gasthaus benannt.",
+"Er ist nach einem Adelswappen mit Stern benannt."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Bei Stern im Namen denkt man an Himmelsbeobachtung oder an Wege, die sternförmig zusammenlaufen. Der Name stammt aber vom ehemaligen Ausflugsgasthaus „Zum Sternen“ nahe dem Alten Wiehrebahnhof. Der Wald an den Hängen des Brombergkopfs ist für die dicht bebaute Wiehre ein Rückzugsort: wenige Minuten von der Innenstadt, mit Sternwaldwiese, Wasserschlössle und Blick auf die Stadt. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/sternwald",
+"faktencheck": "bestätigt",
+"id": "439-wiehre/v0.9-tief/3",
+"punkt": [
+47.9848,
+7.86243,
+"Sternwald"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Zentrum des Freiburger Widerstands",
+"rang": 13,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Wiehre",
+"steckbrief": "Stadtteil mit rund 25.000 Einwohnern, 1 km südlich der Freiburger Stadtmitte.",
+"frage": "Es geht um die Wiehre im Dritten Reich. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Ökonomen planten hier heimlich ein Deutschland nach Hitler.",
+"Der Dichter Reinhold Schneider wohnte in der Mercystraße.",
+"Ein Widerstandskreis traf sich heimlich im Münster."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Kirchenräume boten im Dritten Reich manchem Kreis Schutz, darum klingt das Münster glaubhaft. Die Ökonomen des ordoliberalen Freiburger Kreises trafen sich aber in einem Bürgerhaus nahe der Christuskirche. Auch der katholische Widerstandskreis um Reinhold Schneider und Karl Färber war in der Wiehre zu Hause. Hinter den Fassaden dieses Wohnviertels lag damit das Zentrum des Freiburger Widerstands. Die Lüge war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Wiehre",
+"faktencheck": "unsicher",
+"id": "439-wiehre/v0.9-tief/4",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "nachts bemaltes Betonpferd",
+"rang": 11,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wiehre",
+"steckbrief": "Stadtteil mit rund 25.000 Einwohnern, 1 km südlich der Freiburger Stadtmitte.",
+"frage": "An der Ecke Günterstalstraße/Holbeinplatz steht ein kleines Betonpferd. Wer sorgt dafür, dass es immer wieder anders aussieht?",
+"optionen": [
+"Die Stadt lässt es jede Saison neu streichen.",
+"Unbekannte bemalen es heimlich in der Nacht.",
+"Schulklassen gestalten es im Kunstunterricht neu.",
+"Ein Bürgerverein schmückt es zu Stadtteilfesten."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Der ständige Wechsel klingt nach einem Pflegeplan der Stadt. Doch es sind Unbekannte, die das ursprünglich graue Betonpferd von Werner Gürtner nachts bemalen: mal als Fabelwesen, mal als prominente Person, mal mit saisonalen Motiven. Inoffiziell ist daraus eine Kulturtradition geworden. Wer an der Günterstalstraße vorbeikommt, sieht ein kleines Wahrzeichen Freiburgs, das heute als Symbol für den Humor der Stadt gilt. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/am-holbeinpferd",
+"faktencheck": "korrigiert",
+"id": "439-wiehre/v0.9-tief/6",
+"punkt": [
+47.97967,
+7.84763,
+"Holbeinpferd"
+],
+"tisch": false
+},
+{
 "facette": "FREIZEIT",
 "charakteristikum": "Freibad mit eigenem Damenbad",
 "rang": 5,
@@ -5185,135 +5314,6 @@ window.QA_DATEN = {
 "faktencheck": "korrigiert",
 "id": "439-wiehre/v0.9/10",
 "tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "Kapelle als Gedenken an Schlacht",
-"rang": 16,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Wiehre",
-"steckbrief": "Stadtteil mit rund 25.000 Einwohnern, 1 km südlich der Freiburger Stadtmitte.",
-"frage": "Auf dem Lorettoberg über der Wiehre steht die Lorettokapelle. Woran sollte sie bei ihrem Bau erinnern?",
-"optionen": [
-"Sie sollte an eine Schlacht um Freiburg erinnern.",
-"Sie sollte an ein Dreisam-Hochwasser erinnern.",
-"Sie sollte an einen großen Stadtbrand erinnern.",
-"Sie sollte an ein überstandenes Erdbeben erinnern."
-],
-"art": "richtig",
-"loesung": 1,
-"rueckseite": "Du hattest [Option] getippt. Ein Stadtbrand oder ein Hochwasser liegt nahe, denn für überstandene Unglücke stiftete man oft Kapellen. Die Lorettokapelle aber sollte an eine Schlacht um Freiburg erinnern; ihren Namen hat sie vom italienischen Wallfahrtsort Loreto. Unterhalb der dreiteiligen Kapelle führt ein Kreuzweg durch die Wiesenlandschaft. Richtig war 1.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/lorettoberg",
-"faktencheck": "korrigiert",
-"id": "439-wiehre/v0.9-tief/1",
-"tisch": false
-},
-{
-"facette": "ALLTAG",
-"charakteristikum": "Bio-Weingut mitten in der Stadt",
-"rang": 15,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Wiehre",
-"steckbrief": "Stadtteil mit rund 25.000 Einwohnern, 1 km südlich der Freiburger Stadtmitte.",
-"frage": "Mitten in der Stadt, fußläufig zur Altstadt, liegt das Weingut Andreas Dilger. Was zeichnet es aus?",
-"optionen": [
-"Es keltert nur die klassischen Rebsorten der Region.",
-"Es setzt auf wenig bekannte, pilzwiderstandsfähige Rebsorten.",
-"Es ist ein Staatsbetrieb des Landes.",
-"Es handelt nur mit Wein, ohne eigenen Anbau."
-],
-"art": "richtig",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Wer an Wein in der Wiehre denkt, landet schnell beim Staatsweingut; darum liegt der Staat als Besitzer nahe. Das Weingut Dilger hat aber Andreas Dilger selbst gegründet. Er baut ökologisch an und setzt auf pilzwiderstandsfähige Sorten wie Helios und Monarch, um Pestizide zu vermeiden. Ein Weingut mitten in der Stadt, fußläufig zur Altstadt: In der Wiehre treffen Weinbau und Stadtleben aufeinander. Richtig war 2.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/weingut-dilger",
-"faktencheck": "bestätigt",
-"id": "439-wiehre/v0.9-tief/2",
-"punkt": [
-47.98492,
-7.84825,
-"Weingut und Brennerei Andreas Dilger"
-],
-"tisch": false
-},
-{
-"facette": "LAGE",
-"charakteristikum": "Stadtwald mit Gasthausnamen",
-"rang": 14,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Wiehre",
-"steckbrief": "Stadtteil mit rund 25.000 Einwohnern, 1 km südlich der Freiburger Stadtmitte.",
-"frage": "Der Sternwald am Südrand der Wiehre ist ein beliebtes Naherholungsgebiet. Woher hat er seinen Namen?",
-"optionen": [
-"Er ist nach seinen sternförmigen Wegen benannt.",
-"Er ist nach einer früheren Sternwarte benannt.",
-"Er ist nach einem früheren Gasthaus benannt.",
-"Er ist nach einem Adelswappen mit Stern benannt."
-],
-"art": "richtig",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Bei Stern im Namen denkt man an Himmelsbeobachtung oder an Wege, die sternförmig zusammenlaufen. Der Name stammt aber vom ehemaligen Ausflugsgasthaus „Zum Sternen“ nahe dem Alten Wiehrebahnhof. Der Wald an den Hängen des Brombergkopfs ist für die dicht bebaute Wiehre ein Rückzugsort: wenige Minuten von der Innenstadt, mit Sternwaldwiese, Wasserschlössle und Blick auf die Stadt. Richtig war 3.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/sternwald",
-"faktencheck": "bestätigt",
-"id": "439-wiehre/v0.9-tief/3",
-"punkt": [
-47.9848,
-7.86243,
-"Sternwald"
-],
-"tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "Zentrum des Freiburger Widerstands",
-"rang": 13,
-"familie": "B",
-"sorte": "Geschichte",
-"ort": "Wiehre",
-"steckbrief": "Stadtteil mit rund 25.000 Einwohnern, 1 km südlich der Freiburger Stadtmitte.",
-"frage": "Es geht um die Wiehre im Dritten Reich. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
-"optionen": [
-"Ökonomen planten hier heimlich ein Deutschland nach Hitler.",
-"Der Dichter Reinhold Schneider wohnte in der Mercystraße.",
-"Ein Widerstandskreis traf sich heimlich im Münster."
-],
-"art": "luege",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Kirchenräume boten im Dritten Reich manchem Kreis Schutz, darum klingt das Münster glaubhaft. Die Ökonomen des ordoliberalen Freiburger Kreises trafen sich aber in einem Bürgerhaus nahe der Christuskirche. Auch der katholische Widerstandskreis um Reinhold Schneider und Karl Färber war in der Wiehre zu Hause. Hinter den Fassaden dieses Wohnviertels lag damit das Zentrum des Freiburger Widerstands. Die Lüge war 3.",
-"quelle": "Wikipedia, de.wikipedia.org/wiki/Wiehre",
-"faktencheck": "unsicher",
-"id": "439-wiehre/v0.9-tief/4",
-"tisch": false
-},
-{
-"facette": "FREIZEIT",
-"charakteristikum": "nachts bemaltes Betonpferd",
-"rang": 11,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Wiehre",
-"steckbrief": "Stadtteil mit rund 25.000 Einwohnern, 1 km südlich der Freiburger Stadtmitte.",
-"frage": "An der Ecke Günterstalstraße/Holbeinplatz steht ein kleines Betonpferd. Wer sorgt dafür, dass es immer wieder anders aussieht?",
-"optionen": [
-"Die Stadt lässt es jede Saison neu streichen.",
-"Unbekannte bemalen es heimlich in der Nacht.",
-"Schulklassen gestalten es im Kunstunterricht neu.",
-"Ein Bürgerverein schmückt es zu Stadtteilfesten."
-],
-"art": "richtig",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Der ständige Wechsel klingt nach einem Pflegeplan der Stadt. Doch es sind Unbekannte, die das ursprünglich graue Betonpferd von Werner Gürtner nachts bemalen: mal als Fabelwesen, mal als prominente Person, mal mit saisonalen Motiven. Inoffiziell ist daraus eine Kulturtradition geworden. Wer an der Günterstalstraße vorbeikommt, sieht ein kleines Wahrzeichen Freiburgs, das heute als Symbol für den Humor der Stadt gilt. Richtig war 2.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/am-holbeinpferd",
-"faktencheck": "korrigiert",
-"id": "439-wiehre/v0.9-tief/6",
-"punkt": [
-47.97967,
-7.84763,
-"Holbeinpferd"
-],
-"tisch": false
 }
 ],
 "anschluss_von": null,
@@ -5354,6 +5354,62 @@ window.QA_DATEN = {
 "lat": 47.98639,
 "lon": 7.88444,
 "karten": [
+{
+"facette": "LAGE",
+"charakteristikum": "wasserreicher Park über alten Quellfassungen",
+"rang": 11,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Waldsee",
+"steckbrief": "Freiburger Stadtteil mit rund 6.000 Einwohnern, 3 km südöstlich der Stadtmitte.",
+"frage": "Im Möslepark in Waldsee stehen alte Stieleichen und Hainbuchen. Was bedeutet sein Name „Mösle“?",
+"optionen": [
+"„Mösle“ bedeutet „kleiner Mooswald“.",
+"„Mösle“ bedeutet „kleiner Mostobstgarten“.",
+"„Mösle“ bedeutet „kleine Mühle“.",
+"„Mösle“ bedeutet „kleiner Messplatz“."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. „Mösle“ klingt nach Most, und Mostobst wächst in Baden auf vielen Wiesen. Doch „Mösle“ heißt „kleiner Mooswald“, und seinen Namen verdankt der Park seinem Wasserreichtum. Unter dem Park liegen nach Angaben der Stadt die ältesten Quellfassungen Freiburgs. Wer an den alten Stieleichen und Hainbuchen vorbeifährt, fährt also über ein frühes Stück Freiburger Wassergeschichte. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/moeslepark-und-waldsee",
+"faktencheck": "korrigiert",
+"id": "440-waldsee/v0.9-tief/1",
+"punkt": [
+47.98383,
+7.87762,
+"Möslepark und Waldsee"
+],
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Fußballstadion als Solarkraftwerk",
+"rang": 10,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Waldsee",
+"steckbrief": "Freiburger Stadtteil mit rund 6.000 Einwohnern, 3 km südöstlich der Stadtmitte.",
+"frage": "In Waldsee wird Strom erzeugt. Welche dieser vier Anlagen gibt es dort?",
+"optionen": [
+"eine Biogasanlage",
+"ein Erdwärmekraftwerk",
+"ein Fußballstadion mit Solaranlage",
+"ein Müllheizkraftwerk"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Bei Stromerzeugung denkt man eher an große Kraftwerke. In Waldsee liefert ausgerechnet das Dreisamstadion Strom: Schon 1995 kam die erste Solaranlage aufs Stadion, und die Stadt nennt es das erste komplette Solarstadion Deutschlands. Wer an der Dreisam vorbeifährt, sieht also nicht nur ein Fußballstadion, sondern auch ein Solarkraftwerk. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/dreisamstadion; pv-magazine.de; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "440-waldsee/v0.9-tief/3",
+"punkt": [
+47.98851,
+7.89174,
+"Dreisamstadion"
+],
+"tisch": false
+},
 {
 "facette": "GESCHICHTE",
 "charakteristikum": "Namensgeber war ein Eisweiher",
@@ -5514,62 +5570,6 @@ window.QA_DATEN = {
 "faktencheck": "korrigiert",
 "id": "440-waldsee/v0.9/9",
 "tisch": false
-},
-{
-"facette": "LAGE",
-"charakteristikum": "wasserreicher Park über alten Quellfassungen",
-"rang": 11,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Waldsee",
-"steckbrief": "Freiburger Stadtteil mit rund 6.000 Einwohnern, 3 km südöstlich der Stadtmitte.",
-"frage": "Im Möslepark in Waldsee stehen alte Stieleichen und Hainbuchen. Was bedeutet sein Name „Mösle“?",
-"optionen": [
-"„Mösle“ bedeutet „kleiner Mooswald“.",
-"„Mösle“ bedeutet „kleiner Mostobstgarten“.",
-"„Mösle“ bedeutet „kleine Mühle“.",
-"„Mösle“ bedeutet „kleiner Messplatz“."
-],
-"art": "richtig",
-"loesung": 1,
-"rueckseite": "Du hattest [Option] getippt. „Mösle“ klingt nach Most, und Mostobst wächst in Baden auf vielen Wiesen. Doch „Mösle“ heißt „kleiner Mooswald“, und seinen Namen verdankt der Park seinem Wasserreichtum. Unter dem Park liegen nach Angaben der Stadt die ältesten Quellfassungen Freiburgs. Wer an den alten Stieleichen und Hainbuchen vorbeifährt, fährt also über ein frühes Stück Freiburger Wassergeschichte. Richtig war 1.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/moeslepark-und-waldsee",
-"faktencheck": "korrigiert",
-"id": "440-waldsee/v0.9-tief/1",
-"punkt": [
-47.98383,
-7.87762,
-"Möslepark und Waldsee"
-],
-"tisch": false
-},
-{
-"facette": "INFRA",
-"charakteristikum": "Fußballstadion als Solarkraftwerk",
-"rang": 10,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Waldsee",
-"steckbrief": "Freiburger Stadtteil mit rund 6.000 Einwohnern, 3 km südöstlich der Stadtmitte.",
-"frage": "In Waldsee wird Strom erzeugt. Welche dieser vier Anlagen gibt es dort?",
-"optionen": [
-"eine Biogasanlage",
-"ein Erdwärmekraftwerk",
-"ein Fußballstadion mit Solaranlage",
-"ein Müllheizkraftwerk"
-],
-"art": "richtig",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Bei Stromerzeugung denkt man eher an große Kraftwerke. In Waldsee liefert ausgerechnet das Dreisamstadion Strom: Schon 1995 kam die erste Solaranlage aufs Stadion, und die Stadt nennt es das erste komplette Solarstadion Deutschlands. Wer an der Dreisam vorbeifährt, sieht also nicht nur ein Fußballstadion, sondern auch ein Solarkraftwerk. Richtig war 3.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/dreisamstadion; pv-magazine.de; OpenStreetMap",
-"faktencheck": "korrigiert",
-"id": "440-waldsee/v0.9-tief/3",
-"punkt": [
-47.98851,
-7.89174,
-"Dreisamstadion"
-],
-"tisch": false
 }
 ],
 "anschluss_von": "439-wiehre",
@@ -5619,212 +5619,6 @@ window.QA_DATEN = {
 "lat": 47.99472,
 "lon": 7.85,
 "karten": [
-{
-"facette": "ALLTAG",
-"charakteristikum": "Markt auf dem einstigen Friedhof",
-"rang": 2,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Die Altstadt ist der zentrale Stadtteil von Freiburg im Breisgau und hat knapp 7.800 Einwohner.",
-"frage": "Auf dem Münsterplatz ist heute Markt. Wozu diente der Platz ursprünglich?",
-"optionen": [
-"Er war ursprünglich ein Fischweiher der Stadt.",
-"Er war ursprünglich ein Turnierplatz der Ritter.",
-"Er war ursprünglich ein Klostergarten mit Gemüsebeeten.",
-"Er war ursprünglich ein Friedhof."
-],
-"art": "richtig",
-"loesung": 4,
-"rueckseite": "Du hattest [Option] getippt. Ein großer freier Platz mitten in der Stadt wirkt wie gemacht für Ritterturniere, und viele denken, dort sei schon immer Markt gewesen. Tatsächlich war der Münsterplatz ursprünglich ein Friedhof; der Marktbetrieb ist erst jüngeren Datums. Heute herrscht dort bunter Marktbetrieb, gesäumt von Bauten der Gotik bis zum Barock – wer dort einkauft, steht auf dem einstigen Friedhof. Richtig war 4.",
-"quelle": "Landesportal, www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/7705/Altstadt",
-"faktencheck": "korrigiert",
-"id": "444-altstadt-freiburg/v0.9/1",
-"tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "Schweizer Name, Freiburger Regierungssitz",
-"rang": 3,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Die Altstadt liegt mitten in Freiburg im Breisgau und hat knapp 7.800 Einwohner.",
-"frage": "Der Basler Hof an der Kaiserstraße trägt den Namen einer Schweizer Stadt. Wer hatte dort ab 1590 seinen Sitz?",
-"optionen": [
-"Das Domkapitel von Basel hatte dort seinen Sitz.",
-"Eine Basler Kaufmannsgilde unterhielt dort ihr Kontor.",
-"Der Gesandte der Stadt Basel residierte dort.",
-"Die Basler Rheinschiffer hatten dort ihre Zunftstube."
-],
-"art": "richtig",
-"loesung": 1,
-"rueckseite": "Du hattest [Option] getippt. Der Name lässt an Basler Kaufleute denken, Basel liegt ja nicht weit rheinaufwärts. Doch hier saß das Basler Domkapitel. Erbaut wurde das Palais für Kanzler Konrad Stürzel, später saß hier die vorderösterreichische Regierung. Nach der Zerstörung im Krieg wurde es wiederaufgebaut und ist heute Sitz des Regierungspräsidiums Freiburg. So ist die Altstadt nicht nur Geschäftszentrum, sondern auch Regierungssitz. Richtig war 1.",
-"quelle": "Landesportal, www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/7705/Altstadt",
-"faktencheck": "korrigiert",
-"id": "444-altstadt-freiburg/v0.9/2",
-"tisch": false
-},
-{
-"facette": "FREIZEIT",
-"charakteristikum": "Bächle durch die ganze Altstadt",
-"rang": 1,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Die Altstadt ist das Zentrum von Freiburg im Breisgau und hat knapp 7.800 Einwohner.",
-"frage": "Die Bächle durchfließen die ganze Altstadt. An welchem Bauwerk tritt ihr Wasser in die Altstadt ein?",
-"optionen": [
-"Am Martinstor.",
-"Am Schwabentor.",
-"Am Bertoldsbrunnen.",
-"Am Fischbrunnen."
-],
-"art": "richtig",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Ein Brunnen als Quelle liegt nahe, am ehesten der Bertoldsbrunnen im Stadtmittelpunkt. Doch das Wasser kommt von außen: Es wird aus der Dreisam abgeleitet, läuft in einem Stollen unter dem Schlossberg und unterquert das Schwabentor. Von dort durchziehen die Bächle die ganze Altstadt. Richtig war 2.",
-"quelle": "Landesdenkmalpflege Baden-Württemberg, Denkmalpflege in Baden-Württemberg (journals.ub.uni-heidelberg.de/index.php/nbdpfbw/article/view/77050/70908)",
-"faktencheck": "korrigiert",
-"id": "444-altstadt-freiburg/v0.9/3",
-"tisch": false
-},
-{
-"facette": "INFRA",
-"charakteristikum": "Universität prägt die Altstadt",
-"rang": 8,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Die Altstadt ist der innerste Stadtteil von Freiburg im Breisgau und hat knapp 7.800 Einwohner.",
-"frage": "Welches dieser vier Dinge gibt es in der Altstadt?",
-"optionen": [
-"ein Fußballstadion",
-"ein Messegelände",
-"das Zentrum der Universität",
-"eine Eissporthalle"
-],
-"art": "richtig",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Für die Mitte einer Großstadt klingen Stadion, Messe oder Eishalle nicht abwegig. Tatsächlich liegt in der Altstadt das Zentrum der Albert-Ludwigs-Universität: das Kollegiengebäude I am Platz der Universität, die Universitätsbibliothek und das Uniseum in der Alten Universität an der Bertoldstraße. Richtig war 3.",
-"quelle": "Universität Freiburg, uni-freiburg.de/en/maps/",
-"faktencheck": "korrigiert",
-"id": "444-altstadt-freiburg/v0.9/4",
-"tisch": false
-},
-{
-"facette": "LAGE",
-"charakteristikum": "Hauptachse auf dem Dreisam-Schwemmfächer",
-"rang": 4,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Die Altstadt ist der Stadtkern von Freiburg im Breisgau und hat knapp 7.800 Einwohner.",
-"frage": "Salz- und Bertoldstraße führen in einem geschwungenen S von Ost nach West durch die Altstadt. Welcher Linie folgen sie?",
-"optionen": [
-"Sie folgen dem Verlauf der alten Stadtmauer.",
-"Sie folgen einem zugeschütteten Seitenarm der Dreisam.",
-"Sie folgen einer trockengelegten Sumpfrinne.",
-"Sie folgen der höchsten Linie des Dreisamschwemmfächers."
-],
-"art": "richtig",
-"loesung": 4,
-"rueckseite": "Du hattest [Option] getippt. Die Dreisam am Südrand lässt an einen alten Flussarm denken. Doch es ist umgekehrt: Nach dem Ortslexikon des Landes folgen die Straßen der höchsten Linie des Schwemmfächers, also des flachen Kies- und Schuttkegels, den die Dreisam aufgeschüttet hat. Am Bertoldsbrunnen treffen sie auf die Kaiser-Joseph-Straße; dort kreuzen sich die beiden Hauptachsen der Stadt. Richtig war 4.",
-"quelle": "LEO-BW, leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/7705/Altstadt",
-"faktencheck": "korrigiert",
-"id": "444-altstadt-freiburg/v0.9/5",
-"tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "Erhaltenes neben Wiederaufgebautem",
-"rang": 7,
-"familie": "B",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Die Altstadt ist der zentrale Stadtteil von Freiburg im Breisgau und hat knapp 7.800 Einwohner.",
-"frage": "Im Zweiten Weltkrieg wurde die Altstadt schwer getroffen. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
-"optionen": [
-"Das Alte Rathaus wurde nach Kriegszerstörung wiederaufgebaut.",
-"Der Fischbrunnen wurde nach dem Krieg erneuert aufgestellt.",
-"Das Historische Kaufhaus wurde im Krieg schwer beschädigt."
-],
-"art": "luege",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Nach dem schweren Luftangriff liegt nahe, dass auch das Kaufhaus am Münsterplatz getroffen wurde. Doch das Historische Kaufhaus mit seinen wappengeschmückten Erkern blieb unbeschädigt erhalten, und auch das Münster wurde nur leicht beschädigt. Das Alte Rathaus wurde dagegen wiederaufgebaut, der Fischbrunnen in erneuerter Form aufgestellt. So stehen in der Altstadt Erhaltenes und Wiederaufgebautes nebeneinander. Die Lüge war 3.",
-"quelle": "Landesportal, www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/7705/Altstadt; Gemeinde-Webseite, www.freiburg.de/pb/231015.html",
-"faktencheck": "korrigiert",
-"id": "444-altstadt-freiburg/v0.9/6",
-"tisch": false
-},
-{
-"facette": "LAGE",
-"charakteristikum": "dichtes Zentrum auf kleiner Fläche",
-"rang": 9,
-"familie": "C",
-"sorte": "Klassiker",
-"ort": "Altstadt",
-"steckbrief": "Die Altstadt liegt im Herzen von Freiburg im Breisgau und hat knapp 7.800 Einwohner.",
-"frage": "Wie groß ist die Fläche des Stadtteils Altstadt?",
-"optionen": [
-"unter 0,5 km²",
-"0,5 bis unter 2 km²",
-"2 bis unter 5 km²",
-"5 km² und mehr"
-],
-"art": "richtig",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Wer an Münster, Universität und Sedanquartier denkt, schätzt leicht mehr. Doch die Altstadt misst nur 1,19 Quadratkilometer. Darauf wohnen knapp 7.800 Menschen, rund 6.500 je Quadratkilometer – dicht, wie es zum Stadt- und Geschäftszentrum Freiburgs passt. Richtig war 2.",
-"quelle": "Wikidata P2046 (Fläche); Wikidata P1082, Stand 2024 (Einwohner)",
-"faktencheck": "bestätigt",
-"id": "444-altstadt-freiburg/v0.9/7",
-"tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "Münster aus Buntsandstein",
-"rang": 5,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Die Altstadt ist der Stadtkern von Freiburg im Breisgau und hat knapp 7.800 Einwohner.",
-"frage": "Das Münster überragt die Altstadt und wurde fast ganz gotisch vollendet. Aus welchem Material ist es gebaut?",
-"optionen": [
-"Es ist aus Granit gebaut.",
-"Es ist aus Kalkstein gebaut.",
-"Es ist aus Buntsandstein gebaut.",
-"Es ist aus Backstein gebaut."
-],
-"art": "richtig",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Der nahe Schwarzwald lässt an Granit denken, gotische Kathedralen an hellen Kalkstein. Doch das Münster ist aus Buntsandstein gebaut, einem meist rötlichen Gestein. Es überragt die ganze Altstadt; beim Vorbeifahren sieht man seine filigrane Turmpyramide über den Dächern aufragen. Richtig war 3.",
-"quelle": "Landesportal, www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/7705/Altstadt; Gemeinde-Webseite, www.freiburg.de/pb/231015.html",
-"faktencheck": "korrigiert",
-"id": "444-altstadt-freiburg/v0.9/8",
-"tisch": false
-},
-{
-"facette": "ALLTAG",
-"charakteristikum": "Handwerkerviertel auf einer Bachinsel",
-"rang": 6,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Altstadt",
-"steckbrief": "Die Altstadt ist das Zentrum von Freiburg im Breisgau und hat knapp 7.800 Einwohner.",
-"frage": "Ein Viertel der Altstadt heißt Insel, mit den Straßen Fischerau und Gerberau. Woher kommt der Name Insel?",
-"optionen": [
-"Ein Gewerbebach gabelte sich und bildete eine Insel.",
-"Ein Gasthaus namens Insel gab ihm den Namen.",
-"Die Stadtmauer schloss es wie eine Insel ab.",
-"Es lag als Hügel über sumpfigem Gelände."
-],
-"art": "richtig",
-"loesung": 1,
-"rueckseite": "Du hattest [Option] getippt. Eine Insel mitten in der Stadt klingt nach einem Bild, etwa für ein von der Mauer abgeschlossenes Viertel. Doch der Name ist wörtlich gemeint: Ein Gewerbebach gabelte sich und bildete eine Insel. Früher arbeiteten hier Fischer und Gerber, heute ist das Viertel mit Gaststätten und Geschäften beliebt; im Bach liegt ein Krokodilskopf aus Stein. Richtig war 1.",
-"quelle": "Wikipedia, de.wikipedia.org/wiki/Altstadt_(Freiburg_im_Breisgau)",
-"faktencheck": "unsicher",
-"id": "444-altstadt-freiburg/v0.9/9",
-"tisch": false
-},
 {
 "facette": "FREIZEIT",
 "charakteristikum": "Schwimmbad mitten in der Innenstadt",
@@ -6402,6 +6196,212 @@ window.QA_DATEN = {
 "faktencheck": "bestätigt",
 "id": "444-altstadt-freiburg/v0.9-tief2/10",
 "tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Markt auf dem einstigen Friedhof",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Die Altstadt ist der zentrale Stadtteil von Freiburg im Breisgau und hat knapp 7.800 Einwohner.",
+"frage": "Auf dem Münsterplatz ist heute Markt. Wozu diente der Platz ursprünglich?",
+"optionen": [
+"Er war ursprünglich ein Fischweiher der Stadt.",
+"Er war ursprünglich ein Turnierplatz der Ritter.",
+"Er war ursprünglich ein Klostergarten mit Gemüsebeeten.",
+"Er war ursprünglich ein Friedhof."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein großer freier Platz mitten in der Stadt wirkt wie gemacht für Ritterturniere, und viele denken, dort sei schon immer Markt gewesen. Tatsächlich war der Münsterplatz ursprünglich ein Friedhof; der Marktbetrieb ist erst jüngeren Datums. Heute herrscht dort bunter Marktbetrieb, gesäumt von Bauten der Gotik bis zum Barock – wer dort einkauft, steht auf dem einstigen Friedhof. Richtig war 4.",
+"quelle": "Landesportal, www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/7705/Altstadt",
+"faktencheck": "korrigiert",
+"id": "444-altstadt-freiburg/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Schweizer Name, Freiburger Regierungssitz",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Die Altstadt liegt mitten in Freiburg im Breisgau und hat knapp 7.800 Einwohner.",
+"frage": "Der Basler Hof an der Kaiserstraße trägt den Namen einer Schweizer Stadt. Wer hatte dort ab 1590 seinen Sitz?",
+"optionen": [
+"Das Domkapitel von Basel hatte dort seinen Sitz.",
+"Eine Basler Kaufmannsgilde unterhielt dort ihr Kontor.",
+"Der Gesandte der Stadt Basel residierte dort.",
+"Die Basler Rheinschiffer hatten dort ihre Zunftstube."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Der Name lässt an Basler Kaufleute denken, Basel liegt ja nicht weit rheinaufwärts. Doch hier saß das Basler Domkapitel. Erbaut wurde das Palais für Kanzler Konrad Stürzel, später saß hier die vorderösterreichische Regierung. Nach der Zerstörung im Krieg wurde es wiederaufgebaut und ist heute Sitz des Regierungspräsidiums Freiburg. So ist die Altstadt nicht nur Geschäftszentrum, sondern auch Regierungssitz. Richtig war 1.",
+"quelle": "Landesportal, www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/7705/Altstadt",
+"faktencheck": "korrigiert",
+"id": "444-altstadt-freiburg/v0.9/2",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Bächle durch die ganze Altstadt",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Die Altstadt ist das Zentrum von Freiburg im Breisgau und hat knapp 7.800 Einwohner.",
+"frage": "Die Bächle durchfließen die ganze Altstadt. An welchem Bauwerk tritt ihr Wasser in die Altstadt ein?",
+"optionen": [
+"Am Martinstor.",
+"Am Schwabentor.",
+"Am Bertoldsbrunnen.",
+"Am Fischbrunnen."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Brunnen als Quelle liegt nahe, am ehesten der Bertoldsbrunnen im Stadtmittelpunkt. Doch das Wasser kommt von außen: Es wird aus der Dreisam abgeleitet, läuft in einem Stollen unter dem Schlossberg und unterquert das Schwabentor. Von dort durchziehen die Bächle die ganze Altstadt. Richtig war 2.",
+"quelle": "Landesdenkmalpflege Baden-Württemberg, Denkmalpflege in Baden-Württemberg (journals.ub.uni-heidelberg.de/index.php/nbdpfbw/article/view/77050/70908)",
+"faktencheck": "korrigiert",
+"id": "444-altstadt-freiburg/v0.9/3",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Universität prägt die Altstadt",
+"rang": 8,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Die Altstadt ist der innerste Stadtteil von Freiburg im Breisgau und hat knapp 7.800 Einwohner.",
+"frage": "Welches dieser vier Dinge gibt es in der Altstadt?",
+"optionen": [
+"ein Fußballstadion",
+"ein Messegelände",
+"das Zentrum der Universität",
+"eine Eissporthalle"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Für die Mitte einer Großstadt klingen Stadion, Messe oder Eishalle nicht abwegig. Tatsächlich liegt in der Altstadt das Zentrum der Albert-Ludwigs-Universität: das Kollegiengebäude I am Platz der Universität, die Universitätsbibliothek und das Uniseum in der Alten Universität an der Bertoldstraße. Richtig war 3.",
+"quelle": "Universität Freiburg, uni-freiburg.de/en/maps/",
+"faktencheck": "korrigiert",
+"id": "444-altstadt-freiburg/v0.9/4",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Hauptachse auf dem Dreisam-Schwemmfächer",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Die Altstadt ist der Stadtkern von Freiburg im Breisgau und hat knapp 7.800 Einwohner.",
+"frage": "Salz- und Bertoldstraße führen in einem geschwungenen S von Ost nach West durch die Altstadt. Welcher Linie folgen sie?",
+"optionen": [
+"Sie folgen dem Verlauf der alten Stadtmauer.",
+"Sie folgen einem zugeschütteten Seitenarm der Dreisam.",
+"Sie folgen einer trockengelegten Sumpfrinne.",
+"Sie folgen der höchsten Linie des Dreisamschwemmfächers."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Die Dreisam am Südrand lässt an einen alten Flussarm denken. Doch es ist umgekehrt: Nach dem Ortslexikon des Landes folgen die Straßen der höchsten Linie des Schwemmfächers, also des flachen Kies- und Schuttkegels, den die Dreisam aufgeschüttet hat. Am Bertoldsbrunnen treffen sie auf die Kaiser-Joseph-Straße; dort kreuzen sich die beiden Hauptachsen der Stadt. Richtig war 4.",
+"quelle": "LEO-BW, leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/7705/Altstadt",
+"faktencheck": "korrigiert",
+"id": "444-altstadt-freiburg/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Erhaltenes neben Wiederaufgebautem",
+"rang": 7,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Die Altstadt ist der zentrale Stadtteil von Freiburg im Breisgau und hat knapp 7.800 Einwohner.",
+"frage": "Im Zweiten Weltkrieg wurde die Altstadt schwer getroffen. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Das Alte Rathaus wurde nach Kriegszerstörung wiederaufgebaut.",
+"Der Fischbrunnen wurde nach dem Krieg erneuert aufgestellt.",
+"Das Historische Kaufhaus wurde im Krieg schwer beschädigt."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Nach dem schweren Luftangriff liegt nahe, dass auch das Kaufhaus am Münsterplatz getroffen wurde. Doch das Historische Kaufhaus mit seinen wappengeschmückten Erkern blieb unbeschädigt erhalten, und auch das Münster wurde nur leicht beschädigt. Das Alte Rathaus wurde dagegen wiederaufgebaut, der Fischbrunnen in erneuerter Form aufgestellt. So stehen in der Altstadt Erhaltenes und Wiederaufgebautes nebeneinander. Die Lüge war 3.",
+"quelle": "Landesportal, www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/7705/Altstadt; Gemeinde-Webseite, www.freiburg.de/pb/231015.html",
+"faktencheck": "korrigiert",
+"id": "444-altstadt-freiburg/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "dichtes Zentrum auf kleiner Fläche",
+"rang": 9,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Altstadt",
+"steckbrief": "Die Altstadt liegt im Herzen von Freiburg im Breisgau und hat knapp 7.800 Einwohner.",
+"frage": "Wie groß ist die Fläche des Stadtteils Altstadt?",
+"optionen": [
+"unter 0,5 km²",
+"0,5 bis unter 2 km²",
+"2 bis unter 5 km²",
+"5 km² und mehr"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Wer an Münster, Universität und Sedanquartier denkt, schätzt leicht mehr. Doch die Altstadt misst nur 1,19 Quadratkilometer. Darauf wohnen knapp 7.800 Menschen, rund 6.500 je Quadratkilometer – dicht, wie es zum Stadt- und Geschäftszentrum Freiburgs passt. Richtig war 2.",
+"quelle": "Wikidata P2046 (Fläche); Wikidata P1082, Stand 2024 (Einwohner)",
+"faktencheck": "bestätigt",
+"id": "444-altstadt-freiburg/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Münster aus Buntsandstein",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Die Altstadt ist der Stadtkern von Freiburg im Breisgau und hat knapp 7.800 Einwohner.",
+"frage": "Das Münster überragt die Altstadt und wurde fast ganz gotisch vollendet. Aus welchem Material ist es gebaut?",
+"optionen": [
+"Es ist aus Granit gebaut.",
+"Es ist aus Kalkstein gebaut.",
+"Es ist aus Buntsandstein gebaut.",
+"Es ist aus Backstein gebaut."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Der nahe Schwarzwald lässt an Granit denken, gotische Kathedralen an hellen Kalkstein. Doch das Münster ist aus Buntsandstein gebaut, einem meist rötlichen Gestein. Es überragt die ganze Altstadt; beim Vorbeifahren sieht man seine filigrane Turmpyramide über den Dächern aufragen. Richtig war 3.",
+"quelle": "Landesportal, www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/7705/Altstadt; Gemeinde-Webseite, www.freiburg.de/pb/231015.html",
+"faktencheck": "korrigiert",
+"id": "444-altstadt-freiburg/v0.9/8",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Handwerkerviertel auf einer Bachinsel",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Altstadt",
+"steckbrief": "Die Altstadt ist das Zentrum von Freiburg im Breisgau und hat knapp 7.800 Einwohner.",
+"frage": "Ein Viertel der Altstadt heißt Insel, mit den Straßen Fischerau und Gerberau. Woher kommt der Name Insel?",
+"optionen": [
+"Ein Gewerbebach gabelte sich und bildete eine Insel.",
+"Ein Gasthaus namens Insel gab ihm den Namen.",
+"Die Stadtmauer schloss es wie eine Insel ab.",
+"Es lag als Hügel über sumpfigem Gelände."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Eine Insel mitten in der Stadt klingt nach einem Bild, etwa für ein von der Mauer abgeschlossenes Viertel. Doch der Name ist wörtlich gemeint: Ein Gewerbebach gabelte sich und bildete eine Insel. Früher arbeiteten hier Fischer und Gerber, heute ist das Viertel mit Gaststätten und Geschäften beliebt; im Bach liegt ein Krokodilskopf aus Stein. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Altstadt_(Freiburg_im_Breisgau)",
+"faktencheck": "unsicher",
+"id": "444-altstadt-freiburg/v0.9/9",
+"tisch": false
 }
 ],
 "anschluss_von": "440-waldsee",
@@ -6451,6 +6451,140 @@ window.QA_DATEN = {
 "lat": 48.0011,
 "lon": 7.83806,
 "karten": [
+{
+"facette": "ALLTAG",
+"charakteristikum": "Schuhmacher-Weltmeister im Stadtteil",
+"rang": 12,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Stühlinger",
+"steckbrief": "Dicht bebauter Stadtteil mit gut 15.800 Einwohnern, 1 km nordwestlich der Freiburger Stadtmitte.",
+"frage": "Welchen dieser vier Betriebe gibt es im Stühlinger?",
+"optionen": [
+"eine Getreidemühle an der Dreisam",
+"ein Weingut mit eigener Kelter",
+"eine Sektkellerei mit Probierstube",
+"ein Schuhmacher mit Weltmeistertitel"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Mühle, Weingut und Sektkellerei klingen nach Baden, nach Gewerbe am Fluss oder am Hang. Im Stühlinger arbeitet aber Patrick Frei: Er fertigt Maßschuhe von Hand, mit Holznagelung und Handnaht, und wurde in London Weltmeister im Schuhmachen. Ein Weltmeister-Handwerk in einem Stadtteil mit knapp 16.000 Einwohnern: Wie die zwei Geigenbauer der Klarastraße zeigt es, dass im Stühlinger feines Handwerk zu Hause ist. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/massschuhe-patrick-frei",
+"faktencheck": "unsicher",
+"id": "445-stuehlinger/v0.9-tief/1",
+"punkt": [
+47.99466,
+7.83437,
+"Maßschuhe Patrick Frei"
+],
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "weniger Privatautos als jeder Bezirk",
+"rang": 10,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Stühlinger",
+"steckbrief": "Stadtteil mit gut 15.800 Einwohnern direkt hinter dem Freiburger Hauptbahnhof, 1 km nordwestlich der Stadtmitte.",
+"frage": "Was hat der Stadtbezirk Stühlinger-Eschholz laut Stadtbezirksatlas 2025 weniger als jeder andere Freiburger Stadtbezirk?",
+"optionen": [
+"Seine Haushalte besitzen kaum eigene Autos.",
+"Hier leben kaum Menschen allein.",
+"Hier stehen kaum Carsharing-Autos bereit.",
+"Hier gibt es kaum Krippenplätze."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Krippenplätze klingen nach typischem Großstadtmangel, doch mit Krippenplätzen und der Nähe zu Carsharing sind die Befragten im Nachbarbezirk Alt-Stühlinger besonders zufrieden, und in Stühlinger-Eschholz leben besonders viele Menschen allein. Den letzten Platz unter 41 Bezirken belegt Stühlinger-Eschholz bei privaten Autos: im Schnitt 0,4 je Haushalt, in ganz Freiburg 0,6. Bahnhof und Stadtmitte liegen nah, da kommt man gut ohne eigenes Auto aus. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E-369397302/2463694/Stadtbezirksatlas%202025.pdf (Stadtbezirksatlas 2025, Stand 31.12.2024)",
+"faktencheck": "korrigiert",
+"id": "445-stuehlinger/v0.9-tief/2",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Rathaus als Nullenergie-Bau",
+"rang": 11,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Stühlinger",
+"steckbrief": "Stadtteil mit gut 15.800 Einwohnern direkt hinter dem Freiburger Hauptbahnhof, 1 km nordwestlich der Stadtmitte.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Stühlingers Rathaus erzeugt weniger Energie, als es verbraucht.",
+"Die Radstation am Hauptbahnhof ist kreisrund gebaut.",
+"Unter einer Stadtbahnbrücke spuckt eine Figur ein Bächle."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Rathaus aus Stein klingt nach klassischem Amtsbau, darum wirkt die Lüge glaubhaft. Die Fassade des Rathauses im Stühlinger besteht aber aus Holz, Glas und Photovoltaik-Elementen, die Energie gewinnen. Der erste Bauabschnitt ist als Netto-Nullenergie-Gebäude gebaut und gilt als größtes Nullenergie-Verwaltungsgebäude Europas. In seinen ersten Betriebsjahren hat er das Ziel nur knapp verfehlt. Die Lüge war 1.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/rathaus-im-stuehlinger; Fraunhofer ISE",
+"faktencheck": "korrigiert",
+"id": "445-stuehlinger/v0.9-tief/4",
+"punkt": [
+48.0005,
+7.8323,
+"Rathaus im Stühlinger"
+],
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Theater mit schwarzem Humor",
+"rang": 14,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Stühlinger",
+"steckbrief": "Stadtteil mit gut 15.800 Einwohnern, 1 km nordwestlich der Freiburger Stadtmitte.",
+"frage": "Welches dieser vier Freizeitziele gibt es im Stühlinger?",
+"optionen": [
+"eine Burgruine",
+"ein Tierpark",
+"ein Naturschutzgebiet",
+"eine Bühne für schwarzen Humor"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Burgruine, Tierpark und Naturschutzgebiet klingen nach Freiburger Ausflugszielen, doch solche Ziele liegen eher am Stadtrand. Im dicht bebauten Stühlinger spielt dagegen das Theater der Immoralisten: energiegeladen, abgründig, absurd, mit schwarzem Humor. Mit dem E-Werk samt Kammertheater der Schauspielschule hat der Stadtteil mit knapp 16.000 Einwohnern gleich mehrere Bühnen. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/theater-der-immoralisten; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "445-stuehlinger/v0.9-tief/5",
+"punkt": [
+47.99491,
+7.83425,
+"Theater der Immoralisten"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Platz auf altem Pumpenfabrik-Gelände",
+"rang": 15,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Stühlinger",
+"steckbrief": "Stadtteil mit gut 15.800 Einwohnern, 1 km nordwestlich der Freiburger Stadtmitte.",
+"frage": "Woher hat der Lederleplatz im Stühlinger seinen Namen?",
+"optionen": [
+"Dort stand die Pumpenfabrik Lederle.",
+"Dort stand die Gerberei Lederle.",
+"Dort stand die Färberei Lederle.",
+"Dort stand die Ziegelei Lederle."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. „Lederle“ klingt nach Leder, und Gerbereien lagen früher oft am Stadtrand. Der Platz erinnert aber an die Pumpenfabrik Lederle, die hier ansässig war: Ein großer roter Pumpenbrunnen steht für sie. Heute verbindet der Lederleplatz die Industriegeschichte des Stühlingers mit einem gastronomischen Treffpunkt. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/lederleplatz",
+"faktencheck": "korrigiert",
+"id": "445-stuehlinger/v0.9-tief/6",
+"punkt": [
+47.99949,
+7.83899,
+"Lederleplatz"
+],
+"tisch": false
+},
 {
 "facette": "FREIZEIT",
 "charakteristikum": "Kulturhaus im alten Elektrizitätswerk",
@@ -6656,140 +6790,6 @@ window.QA_DATEN = {
 "faktencheck": "korrigiert",
 "id": "445-stuehlinger/v0.9/9",
 "tisch": false
-},
-{
-"facette": "ALLTAG",
-"charakteristikum": "Schuhmacher-Weltmeister im Stadtteil",
-"rang": 12,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Stühlinger",
-"steckbrief": "Dicht bebauter Stadtteil mit gut 15.800 Einwohnern, 1 km nordwestlich der Freiburger Stadtmitte.",
-"frage": "Welchen dieser vier Betriebe gibt es im Stühlinger?",
-"optionen": [
-"eine Getreidemühle an der Dreisam",
-"ein Weingut mit eigener Kelter",
-"eine Sektkellerei mit Probierstube",
-"ein Schuhmacher mit Weltmeistertitel"
-],
-"art": "richtig",
-"loesung": 4,
-"rueckseite": "Du hattest [Option] getippt. Mühle, Weingut und Sektkellerei klingen nach Baden, nach Gewerbe am Fluss oder am Hang. Im Stühlinger arbeitet aber Patrick Frei: Er fertigt Maßschuhe von Hand, mit Holznagelung und Handnaht, und wurde in London Weltmeister im Schuhmachen. Ein Weltmeister-Handwerk in einem Stadtteil mit knapp 16.000 Einwohnern: Wie die zwei Geigenbauer der Klarastraße zeigt es, dass im Stühlinger feines Handwerk zu Hause ist. Richtig war 4.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/massschuhe-patrick-frei",
-"faktencheck": "unsicher",
-"id": "445-stuehlinger/v0.9-tief/1",
-"punkt": [
-47.99466,
-7.83437,
-"Maßschuhe Patrick Frei"
-],
-"tisch": false
-},
-{
-"facette": "LAGE",
-"charakteristikum": "weniger Privatautos als jeder Bezirk",
-"rang": 10,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Stühlinger",
-"steckbrief": "Stadtteil mit gut 15.800 Einwohnern direkt hinter dem Freiburger Hauptbahnhof, 1 km nordwestlich der Stadtmitte.",
-"frage": "Was hat der Stadtbezirk Stühlinger-Eschholz laut Stadtbezirksatlas 2025 weniger als jeder andere Freiburger Stadtbezirk?",
-"optionen": [
-"Seine Haushalte besitzen kaum eigene Autos.",
-"Hier leben kaum Menschen allein.",
-"Hier stehen kaum Carsharing-Autos bereit.",
-"Hier gibt es kaum Krippenplätze."
-],
-"art": "richtig",
-"loesung": 1,
-"rueckseite": "Du hattest [Option] getippt. Krippenplätze klingen nach typischem Großstadtmangel, doch mit Krippenplätzen und der Nähe zu Carsharing sind die Befragten im Nachbarbezirk Alt-Stühlinger besonders zufrieden, und in Stühlinger-Eschholz leben besonders viele Menschen allein. Den letzten Platz unter 41 Bezirken belegt Stühlinger-Eschholz bei privaten Autos: im Schnitt 0,4 je Haushalt, in ganz Freiburg 0,6. Bahnhof und Stadtmitte liegen nah, da kommt man gut ohne eigenes Auto aus. Richtig war 1.",
-"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E-369397302/2463694/Stadtbezirksatlas%202025.pdf (Stadtbezirksatlas 2025, Stand 31.12.2024)",
-"faktencheck": "korrigiert",
-"id": "445-stuehlinger/v0.9-tief/2",
-"tisch": false
-},
-{
-"facette": "INFRA",
-"charakteristikum": "Rathaus als Nullenergie-Bau",
-"rang": 11,
-"familie": "B",
-"sorte": "Geschichte",
-"ort": "Stühlinger",
-"steckbrief": "Stadtteil mit gut 15.800 Einwohnern direkt hinter dem Freiburger Hauptbahnhof, 1 km nordwestlich der Stadtmitte.",
-"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
-"optionen": [
-"Stühlingers Rathaus erzeugt weniger Energie, als es verbraucht.",
-"Die Radstation am Hauptbahnhof ist kreisrund gebaut.",
-"Unter einer Stadtbahnbrücke spuckt eine Figur ein Bächle."
-],
-"art": "luege",
-"loesung": 1,
-"rueckseite": "Du hattest [Option] getippt. Ein Rathaus aus Stein klingt nach klassischem Amtsbau, darum wirkt die Lüge glaubhaft. Die Fassade des Rathauses im Stühlinger besteht aber aus Holz, Glas und Photovoltaik-Elementen, die Energie gewinnen. Der erste Bauabschnitt ist als Netto-Nullenergie-Gebäude gebaut und gilt als größtes Nullenergie-Verwaltungsgebäude Europas. In seinen ersten Betriebsjahren hat er das Ziel nur knapp verfehlt. Die Lüge war 1.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/rathaus-im-stuehlinger; Fraunhofer ISE",
-"faktencheck": "korrigiert",
-"id": "445-stuehlinger/v0.9-tief/4",
-"punkt": [
-48.0005,
-7.8323,
-"Rathaus im Stühlinger"
-],
-"tisch": false
-},
-{
-"facette": "FREIZEIT",
-"charakteristikum": "Theater mit schwarzem Humor",
-"rang": 14,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Stühlinger",
-"steckbrief": "Stadtteil mit gut 15.800 Einwohnern, 1 km nordwestlich der Freiburger Stadtmitte.",
-"frage": "Welches dieser vier Freizeitziele gibt es im Stühlinger?",
-"optionen": [
-"eine Burgruine",
-"ein Tierpark",
-"ein Naturschutzgebiet",
-"eine Bühne für schwarzen Humor"
-],
-"art": "richtig",
-"loesung": 4,
-"rueckseite": "Du hattest [Option] getippt. Burgruine, Tierpark und Naturschutzgebiet klingen nach Freiburger Ausflugszielen, doch solche Ziele liegen eher am Stadtrand. Im dicht bebauten Stühlinger spielt dagegen das Theater der Immoralisten: energiegeladen, abgründig, absurd, mit schwarzem Humor. Mit dem E-Werk samt Kammertheater der Schauspielschule hat der Stadtteil mit knapp 16.000 Einwohnern gleich mehrere Bühnen. Richtig war 4.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/theater-der-immoralisten; OpenStreetMap",
-"faktencheck": "bestätigt",
-"id": "445-stuehlinger/v0.9-tief/5",
-"punkt": [
-47.99491,
-7.83425,
-"Theater der Immoralisten"
-],
-"tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "Platz auf altem Pumpenfabrik-Gelände",
-"rang": 15,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Stühlinger",
-"steckbrief": "Stadtteil mit gut 15.800 Einwohnern, 1 km nordwestlich der Freiburger Stadtmitte.",
-"frage": "Woher hat der Lederleplatz im Stühlinger seinen Namen?",
-"optionen": [
-"Dort stand die Pumpenfabrik Lederle.",
-"Dort stand die Gerberei Lederle.",
-"Dort stand die Färberei Lederle.",
-"Dort stand die Ziegelei Lederle."
-],
-"art": "richtig",
-"loesung": 1,
-"rueckseite": "Du hattest [Option] getippt. „Lederle“ klingt nach Leder, und Gerbereien lagen früher oft am Stadtrand. Der Platz erinnert aber an die Pumpenfabrik Lederle, die hier ansässig war: Ein großer roter Pumpenbrunnen steht für sie. Heute verbindet der Lederleplatz die Industriegeschichte des Stühlingers mit einem gastronomischen Treffpunkt. Richtig war 1.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/lederleplatz",
-"faktencheck": "korrigiert",
-"id": "445-stuehlinger/v0.9-tief/6",
-"punkt": [
-47.99949,
-7.83899,
-"Lederleplatz"
-],
-"tisch": false
 }
 ],
 "anschluss_von": "444-altstadt-freiburg",
@@ -6839,6 +6839,112 @@ window.QA_DATEN = {
 "lat": 48,
 "lon": 7.85361,
 "karten": [
+{
+"facette": "LAGE",
+"charakteristikum": "kaum Haushalte mit Kindern",
+"rang": 12,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Neuburg",
+"steckbrief": "Rund 5.600 Einwohner, Innenstadtteil direkt nördlich der Freiburger Altstadt.",
+"frage": "Der Stadtbezirksatlas vergleicht 41 Freiburger Stadtbezirke. Welcher Anteil der Haushalte im Stadtbezirk Neuburg hat Kinder unter 18 Jahren?",
+"optionen": [
+"Etwa jeder vierte Haushalt hat Kinder.",
+"Etwa jeder sechste Haushalt hat Kinder.",
+"Etwa jeder elfte Haushalt hat Kinder.",
+"Etwa jeder zwanzigste Haushalt hat Kinder."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Nur 9,2 Prozent der Haushalte in Neuburg haben Kinder unter 18 Jahren, das ist Platz 39 von 41 im Freiburger Stadtbezirksatlas. Jeder sechste läge nahe, denn das entspricht ungefähr dem Freiburger Wert von 16,3 Prozent. In dem dicht bewohnten Stadtteil mit rund 5.600 Einwohnern sind Kinder im Haushalt also die Ausnahme. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E-369397302/2463694/Stadtbezirksatlas%202025.pdf (Stand 31.12.2024)",
+"faktencheck": "korrigiert",
+"id": "446-neuburg-freiburg/v0.9-tief/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Keramik-Erpel als Mahnmal im Stadtgarten",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Neuburg",
+"steckbrief": "Rund 5.600 Einwohner, Stadtteil direkt nördlich der Freiburger Altstadt.",
+"frage": "Im Neuburger Stadtgarten steht ein Erpel aus Keramik mitten in einem Weiher. Woran erinnert er?",
+"optionen": [
+"Studenten stifteten ihn als Scherz für die Universität.",
+"Ein Erpel soll einen Einbrecher verraten haben.",
+"Er erinnert an eine frühere Entenzucht am Weiher.",
+"Ein Erpel soll vor Fliegerbomben gewarnt haben."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Erpel soll die Freiburger durch lautes Geschnatter vor den Bomben der britischen Royal Air Force gewarnt haben; viele sollen sich so in Luftschutzbunker gerettet haben. Der Angriff zerstörte einen Großteil der Altstadt. An einen Studentenulk denkt man schnell, weil eine Keramikente verspielt wirkt. Im Weiher des Stadtgartens erinnert der Vogel an den Krieg und ist heute ein Mahnmal für den Weltfrieden. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/stadtgarten; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "446-neuburg-freiburg/v0.9-tief/2",
+"punkt": [
+47.99807,
+7.85765,
+"Stadtgarten und Erpeldenkmal"
+],
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "eigene Bergbahn im Innenstadtteil",
+"rang": 9,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Neuburg",
+"steckbrief": "Rund 5.600 Einwohner auf 1,64 Quadratkilometern, direkt nördlich der Freiburger Altstadt.",
+"frage": "Welches dieser vier Dinge hat der Innenstadtteil Neuburg?",
+"optionen": [
+"eine Bergbahn ab dem Stadtgarten",
+"eine eigene Autobahnauffahrt",
+"einen Flughafen mit Linienflügen",
+"einen Binnenhafen mit Schiffsanleger"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Vom Stadtgarten fährt die Schlossbergbahn hinauf auf den Schlossberg, die Talstation steht in Neuburg. An eine Autobahnauffahrt denkt man, weil Neuburg verkehrsgünstig liegt, doch die A5 verläuft weit westlich der Innenstadt. Für rund 5.600 Einwohner ist eine eigene Bergbahn ungewöhnlich: Mitten im Stadtteil beginnt die Fahrt nach oben. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/schlossbergbahn; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "446-neuburg-freiburg/v0.9-tief/3",
+"punkt": [
+47.99715,
+7.8574,
+"Schlossbergbahn"
+],
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Aussichtsturm mit Spendernamen auf Stufen",
+"rang": 11,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Neuburg",
+"steckbrief": "Rund 5.600 Einwohner, Stadtteil direkt nördlich der Freiburger Altstadt.",
+"frage": "Es geht um den Schlossbergturm. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"In die Stufen des Schlossbergturms sind Spendernamen eingraviert.",
+"Der Schlossbergturm diente früher als Wachturm der Festung.",
+"Vom Schlossbergturm reicht der Blick bis zu Weinbergen."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Gelogen ist der Wachturm: Der Schlossbergturm ist kein Rest der Festung, sondern ein Neubau, den hauptsächlich Spenden bezahlt haben; deshalb stehen Spendernamen auf den Stufen. Die Lüge liegt nahe, weil der Schlossberg einst Festungsberg war. Für Neuburg ist der Turm ein Aussichtspunkt vor der Haustür, mit Blick über die Stadt bis zu Weinbergen des Breisgaus. Die Lüge war 2.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/schlossbergturm; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "446-neuburg-freiburg/v0.9-tief/4",
+"punkt": [
+47.99509,
+7.86193,
+"Schlossbergturm"
+],
+"tisch": false
+},
 {
 "facette": "GESCHICHTE",
 "charakteristikum": "Vorstadt musste der Festung weichen",
@@ -6975,112 +7081,6 @@ window.QA_DATEN = {
 "faktencheck": "bestätigt",
 "id": "446-neuburg-freiburg/v0.9/7",
 "tisch": false
-},
-{
-"facette": "LAGE",
-"charakteristikum": "kaum Haushalte mit Kindern",
-"rang": 12,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Neuburg",
-"steckbrief": "Rund 5.600 Einwohner, Innenstadtteil direkt nördlich der Freiburger Altstadt.",
-"frage": "Der Stadtbezirksatlas vergleicht 41 Freiburger Stadtbezirke. Welcher Anteil der Haushalte im Stadtbezirk Neuburg hat Kinder unter 18 Jahren?",
-"optionen": [
-"Etwa jeder vierte Haushalt hat Kinder.",
-"Etwa jeder sechste Haushalt hat Kinder.",
-"Etwa jeder elfte Haushalt hat Kinder.",
-"Etwa jeder zwanzigste Haushalt hat Kinder."
-],
-"art": "richtig",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Nur 9,2 Prozent der Haushalte in Neuburg haben Kinder unter 18 Jahren, das ist Platz 39 von 41 im Freiburger Stadtbezirksatlas. Jeder sechste läge nahe, denn das entspricht ungefähr dem Freiburger Wert von 16,3 Prozent. In dem dicht bewohnten Stadtteil mit rund 5.600 Einwohnern sind Kinder im Haushalt also die Ausnahme. Richtig war 3.",
-"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E-369397302/2463694/Stadtbezirksatlas%202025.pdf (Stand 31.12.2024)",
-"faktencheck": "korrigiert",
-"id": "446-neuburg-freiburg/v0.9-tief/1",
-"tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "Keramik-Erpel als Mahnmal im Stadtgarten",
-"rang": 8,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Neuburg",
-"steckbrief": "Rund 5.600 Einwohner, Stadtteil direkt nördlich der Freiburger Altstadt.",
-"frage": "Im Neuburger Stadtgarten steht ein Erpel aus Keramik mitten in einem Weiher. Woran erinnert er?",
-"optionen": [
-"Studenten stifteten ihn als Scherz für die Universität.",
-"Ein Erpel soll einen Einbrecher verraten haben.",
-"Er erinnert an eine frühere Entenzucht am Weiher.",
-"Ein Erpel soll vor Fliegerbomben gewarnt haben."
-],
-"art": "richtig",
-"loesung": 4,
-"rueckseite": "Du hattest [Option] getippt. Ein Erpel soll die Freiburger durch lautes Geschnatter vor den Bomben der britischen Royal Air Force gewarnt haben; viele sollen sich so in Luftschutzbunker gerettet haben. Der Angriff zerstörte einen Großteil der Altstadt. An einen Studentenulk denkt man schnell, weil eine Keramikente verspielt wirkt. Im Weiher des Stadtgartens erinnert der Vogel an den Krieg und ist heute ein Mahnmal für den Weltfrieden. Richtig war 4.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/stadtgarten; OpenStreetMap",
-"faktencheck": "bestätigt",
-"id": "446-neuburg-freiburg/v0.9-tief/2",
-"punkt": [
-47.99807,
-7.85765,
-"Stadtgarten und Erpeldenkmal"
-],
-"tisch": false
-},
-{
-"facette": "INFRA",
-"charakteristikum": "eigene Bergbahn im Innenstadtteil",
-"rang": 9,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Neuburg",
-"steckbrief": "Rund 5.600 Einwohner auf 1,64 Quadratkilometern, direkt nördlich der Freiburger Altstadt.",
-"frage": "Welches dieser vier Dinge hat der Innenstadtteil Neuburg?",
-"optionen": [
-"eine Bergbahn ab dem Stadtgarten",
-"eine eigene Autobahnauffahrt",
-"einen Flughafen mit Linienflügen",
-"einen Binnenhafen mit Schiffsanleger"
-],
-"art": "richtig",
-"loesung": 1,
-"rueckseite": "Du hattest [Option] getippt. Vom Stadtgarten fährt die Schlossbergbahn hinauf auf den Schlossberg, die Talstation steht in Neuburg. An eine Autobahnauffahrt denkt man, weil Neuburg verkehrsgünstig liegt, doch die A5 verläuft weit westlich der Innenstadt. Für rund 5.600 Einwohner ist eine eigene Bergbahn ungewöhnlich: Mitten im Stadtteil beginnt die Fahrt nach oben. Richtig war 1.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/schlossbergbahn; OpenStreetMap",
-"faktencheck": "korrigiert",
-"id": "446-neuburg-freiburg/v0.9-tief/3",
-"punkt": [
-47.99715,
-7.8574,
-"Schlossbergbahn"
-],
-"tisch": false
-},
-{
-"facette": "FREIZEIT",
-"charakteristikum": "Aussichtsturm mit Spendernamen auf Stufen",
-"rang": 11,
-"familie": "B",
-"sorte": "Geschichte",
-"ort": "Neuburg",
-"steckbrief": "Rund 5.600 Einwohner, Stadtteil direkt nördlich der Freiburger Altstadt.",
-"frage": "Es geht um den Schlossbergturm. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
-"optionen": [
-"In die Stufen des Schlossbergturms sind Spendernamen eingraviert.",
-"Der Schlossbergturm diente früher als Wachturm der Festung.",
-"Vom Schlossbergturm reicht der Blick bis zu Weinbergen."
-],
-"art": "luege",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Gelogen ist der Wachturm: Der Schlossbergturm ist kein Rest der Festung, sondern ein Neubau, den hauptsächlich Spenden bezahlt haben; deshalb stehen Spendernamen auf den Stufen. Die Lüge liegt nahe, weil der Schlossberg einst Festungsberg war. Für Neuburg ist der Turm ein Aussichtspunkt vor der Haustür, mit Blick über die Stadt bis zu Weinbergen des Breisgaus. Die Lüge war 2.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/schlossbergturm; OpenStreetMap",
-"faktencheck": "unsicher",
-"id": "446-neuburg-freiburg/v0.9-tief/4",
-"punkt": [
-47.99509,
-7.86193,
-"Schlossbergturm"
-],
-"tisch": false
 }
 ],
 "anschluss_von": "445-stuehlinger",
@@ -7130,6 +7130,90 @@ window.QA_DATEN = {
 "lat": 48.0089,
 "lon": 7.86278,
 "karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "älteste Narrenzunft Freiburgs mit Brunnen",
+"rang": 13,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Herdern",
+"steckbrief": "Freiburger Stadtteil mit knapp 13.000 Einwohnern, 2 km nordöstlich der Stadtmitte.",
+"frage": "Herdern hat eine eigene Narrenzunft, die Lalli-Zunft. Was zeichnet sie unter Freiburgs Narrenzünften aus?",
+"optionen": [
+"Sie ist die jüngste Narrenzunft Freiburgs.",
+"Sie ist die älteste Narrenzunft Freiburgs.",
+"Sie hat als einzige keine Brunnenfigur.",
+"Winzer gründeten sie schon im Mittelalter."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Herderns Weinbau-Vergangenheit lässt an mittelalterliche Winzer denken, doch die Lalli-Zunft wurde 1930 gegründet. Laut Stadt gilt sie trotzdem als die älteste Narrenzunft Freiburgs. An der Ecke Sandstraße und Hebsackstraße steht der Lallibrunnen mit ihrer Figur. Für einen Stadtteil mit knapp 13.000 Einwohnern sind eigene Zunft und eigener Brunnen ein Stück Dorfidentität. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/lallibrunnen",
+"faktencheck": "korrigiert",
+"id": "447-herdern/v0.9-tief/1",
+"punkt": [
+48.00867,
+7.86643,
+"Lallibrunnen"
+],
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Antikensammlung der Universität im Herderbau",
+"rang": 11,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Herdern",
+"steckbrief": "Freiburger Stadtteil mit knapp 13.000 Einwohnern, 2 km nordöstlich der Stadtmitte.",
+"frage": "Welche dieser vier Sehenswürdigkeiten kann man in Herdern besuchen?",
+"optionen": [
+"eine Eissporthalle",
+"ein Planetarium",
+"ein Tierpark",
+"eine Sammlung antiker Kunst"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Planetarium würde zur Universitätsstadt passen, doch Herdern bietet Antike: Im Herderbau an der Habsburger Straße zeigt die Universität ihre Archäologische Sammlung, mit Porträts klassischer Philosophen und römischer Kaiser und Architekturfragmenten aus Baalbek. Als Lehr- und Studiensammlung bringt sie griechische, etruskische und römische Kunst in einen Stadtteil mit knapp 13.000 Einwohnern. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/archaeologische-sammlung-der-albert-ludwigs-universitaet-freiburg",
+"faktencheck": "bestätigt",
+"id": "447-herdern/v0.9-tief/3",
+"punkt": [
+48.0037,
+7.85448,
+"Archäologische Sammlung der Albert-Ludwigs-Universität Freiburg im Herderbau"
+],
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Bauernmarkt auf dem Kirchplatz als Dorfmitte",
+"rang": 14,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Herdern",
+"steckbrief": "Freiburger Stadtteil mit knapp 13.000 Einwohnern, 2 km nordöstlich der Stadtmitte.",
+"frage": "Die Stadt nennt den Kirchplatz das Herzstück von Herdern. Was gibt es dort?",
+"optionen": [
+"das Freiburger Planetarium",
+"einen Bauernmarkt",
+"das Tiergehege Mundenhof",
+"den Freiburger Hauptbahnhof."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Planetarium, Mundenhof und Hauptbahnhof gehören zu Freiburg, liegen aber in anderen Stadtteilen. Am Kirchplatz trifft man sich auf dem Bauernmarkt, und auch der Herdermer Wochenmarkt findet hier statt. Unter Linden und Kastanien ist der Platz Treffpunkt, jedes Jahr auch Schauplatz des Herdermer Hocks. So hat der Stadtteil mit knapp 13.000 Einwohnern eine richtige Dorfmitte. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/herdermer-kirchplatz",
+"faktencheck": "korrigiert",
+"id": "447-herdern/v0.9-tief/5",
+"punkt": [
+48.007,
+7.86364,
+"Herdermer Kirchplatz"
+],
+"tisch": false
+},
 {
 "facette": "ALLTAG",
 "charakteristikum": "Kulturzentrum in früherer Garnfabrik",
@@ -7334,90 +7418,6 @@ window.QA_DATEN = {
 "quelle": "Badische Zeitung, „Rasante Fahrten in Sperrholzkisten“, 01.10.2013; Wikipedia, de.wikipedia.org/wiki/Herdern_(Freiburg_im_Breisgau)",
 "faktencheck": "korrigiert",
 "id": "447-herdern/v0.9/10",
-"tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "älteste Narrenzunft Freiburgs mit Brunnen",
-"rang": 13,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Herdern",
-"steckbrief": "Freiburger Stadtteil mit knapp 13.000 Einwohnern, 2 km nordöstlich der Stadtmitte.",
-"frage": "Herdern hat eine eigene Narrenzunft, die Lalli-Zunft. Was zeichnet sie unter Freiburgs Narrenzünften aus?",
-"optionen": [
-"Sie ist die jüngste Narrenzunft Freiburgs.",
-"Sie ist die älteste Narrenzunft Freiburgs.",
-"Sie hat als einzige keine Brunnenfigur.",
-"Winzer gründeten sie schon im Mittelalter."
-],
-"art": "richtig",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Herderns Weinbau-Vergangenheit lässt an mittelalterliche Winzer denken, doch die Lalli-Zunft wurde 1930 gegründet. Laut Stadt gilt sie trotzdem als die älteste Narrenzunft Freiburgs. An der Ecke Sandstraße und Hebsackstraße steht der Lallibrunnen mit ihrer Figur. Für einen Stadtteil mit knapp 13.000 Einwohnern sind eigene Zunft und eigener Brunnen ein Stück Dorfidentität. Richtig war 2.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/lallibrunnen",
-"faktencheck": "korrigiert",
-"id": "447-herdern/v0.9-tief/1",
-"punkt": [
-48.00867,
-7.86643,
-"Lallibrunnen"
-],
-"tisch": false
-},
-{
-"facette": "FREIZEIT",
-"charakteristikum": "Antikensammlung der Universität im Herderbau",
-"rang": 11,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Herdern",
-"steckbrief": "Freiburger Stadtteil mit knapp 13.000 Einwohnern, 2 km nordöstlich der Stadtmitte.",
-"frage": "Welche dieser vier Sehenswürdigkeiten kann man in Herdern besuchen?",
-"optionen": [
-"eine Eissporthalle",
-"ein Planetarium",
-"ein Tierpark",
-"eine Sammlung antiker Kunst"
-],
-"art": "richtig",
-"loesung": 4,
-"rueckseite": "Du hattest [Option] getippt. Ein Planetarium würde zur Universitätsstadt passen, doch Herdern bietet Antike: Im Herderbau an der Habsburger Straße zeigt die Universität ihre Archäologische Sammlung, mit Porträts klassischer Philosophen und römischer Kaiser und Architekturfragmenten aus Baalbek. Als Lehr- und Studiensammlung bringt sie griechische, etruskische und römische Kunst in einen Stadtteil mit knapp 13.000 Einwohnern. Richtig war 4.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/archaeologische-sammlung-der-albert-ludwigs-universitaet-freiburg",
-"faktencheck": "bestätigt",
-"id": "447-herdern/v0.9-tief/3",
-"punkt": [
-48.0037,
-7.85448,
-"Archäologische Sammlung der Albert-Ludwigs-Universität Freiburg im Herderbau"
-],
-"tisch": false
-},
-{
-"facette": "ALLTAG",
-"charakteristikum": "Bauernmarkt auf dem Kirchplatz als Dorfmitte",
-"rang": 14,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Herdern",
-"steckbrief": "Freiburger Stadtteil mit knapp 13.000 Einwohnern, 2 km nordöstlich der Stadtmitte.",
-"frage": "Die Stadt nennt den Kirchplatz das Herzstück von Herdern. Was gibt es dort?",
-"optionen": [
-"das Freiburger Planetarium",
-"einen Bauernmarkt",
-"das Tiergehege Mundenhof",
-"den Freiburger Hauptbahnhof."
-],
-"art": "richtig",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Planetarium, Mundenhof und Hauptbahnhof gehören zu Freiburg, liegen aber in anderen Stadtteilen. Am Kirchplatz trifft man sich auf dem Bauernmarkt, und auch der Herdermer Wochenmarkt findet hier statt. Unter Linden und Kastanien ist der Platz Treffpunkt, jedes Jahr auch Schauplatz des Herdermer Hocks. So hat der Stadtteil mit knapp 13.000 Einwohnern eine richtige Dorfmitte. Richtig war 2.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/herdermer-kirchplatz",
-"faktencheck": "korrigiert",
-"id": "447-herdern/v0.9-tief/5",
-"punkt": [
-48.007,
-7.86364,
-"Herdermer Kirchplatz"
-],
 "tisch": false
 }
 ],
@@ -7700,6 +7700,113 @@ window.QA_DATEN = {
 "lon": 7.85083,
 "karten": [
 {
+"facette": "FREIZEIT",
+"charakteristikum": "Kunstmuseum im Industriestadtteil",
+"rang": 13,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Brühl",
+"steckbrief": "Brühl ist ein Freiburger Stadtteil mit rund 13.600 Einwohnern, 3 km nördlich der Stadtmitte.",
+"frage": "Welche dieser vier Dinge gibt es im Brühl?",
+"optionen": [
+"ein Hallenbad",
+"ein Kunstmuseum",
+"ein Planetarium",
+"ein Tierpark"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Kunstmuseum vermutet man eher in der Innenstadt als im Freiburger Norden. Im Brühl zeigt aber das PEAC Museum zeitgenössische Kunst aus der Paul Ege Art Collection, dazu Minimal- und Konzeptkunst sowie Farbmalerei. Für einen Stadtteil mit rund 13.600 Einwohnern ist ein Kunstmuseum mit eigener Sammlung bemerkenswert; die Tourismus-Gesellschaft nennt es einen Ort für kulturelle Bildung und Teilhabe. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/peac-museum; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "449-bruehl-freiburg/v0.9-tief/1",
+"punkt": [
+48.02965,
+7.85043,
+"PEAC Museum"
+],
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Mikrochiptechnik im Industriegebiet Nord",
+"rang": 12,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Brühl",
+"steckbrief": "Brühl ist ein Freiburger Stadtteil mit rund 13.600 Einwohnern, 3 km nördlich der Stadtmitte.",
+"frage": "Für welche dieser vier Branchen steht ein Betrieb im Industriegebiet Nord des Brühl?",
+"optionen": [
+"Zucker",
+"Glas",
+"Zement",
+"Mikrochiptechnik"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Zucker, Schiffbau oder Zement passen zum Bild klassischer Industrie und liegen deshalb nahe. Im Industriegebiet Nord sitzt aber TDK-Micronas an der Hans-Bunte-Straße. Der Betrieb stellt Halbleiter her, vor allem Magnetfeldsensoren für Autos, und zeigt, dass im Brühl mit rund 13.600 Einwohnern auch Hightech zu Hause ist. Richtig war 4.",
+"quelle": "micronas.tdk.com",
+"faktencheck": "korrigiert",
+"id": "449-bruehl-freiburg/v0.9-tief/3",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "preisgekröntes Independent-Kino Kandelhof",
+"rang": 11,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Brühl",
+"steckbrief": "Brühl ist ein Freiburger Stadtteil mit rund 13.600 Einwohnern, 3 km nördlich der Stadtmitte.",
+"frage": "Das Kandelhof-Kino im Brühl gehörte zu den ersten deutschen Kinos mit einer bestimmten Auszeichnung. Wofür?",
+"optionen": [
+"Es wurde für seine Kinoarchitektur ausgezeichnet.",
+"Es wurde für das beste Programm Europas ausgezeichnet.",
+"Es wurde als barrierefreies Kino ausgezeichnet.",
+"Es wurde als klimaneutrales Kino ausgezeichnet."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein klimaneutrales Kino würde gut zur Ökostadt Freiburg passen, deshalb liegt diese Theorie nahe. Das Independent-Kino Kandelhof gilt aber als eines der ersten deutschen Kinos, die für das beste Programm Europas ausgezeichnet wurden. Dazu zeigt es die Schwule Filmwoche, laut Tourismus-Gesellschaft das älteste durchgehend bestehende queere Filmfestival im deutschsprachigen Raum: ein Kino mit Ruf in einem Stadtteil, den viele nur von Industrie und Stadion kennen. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/kandelhof-kino; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "449-bruehl-freiburg/v0.9-tief/5",
+"punkt": [
+48.00786,
+7.8501,
+"Kandelhof Kino"
+],
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "größte Solaranlage Freiburgs am Eichelbuck",
+"rang": 10,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Brühl",
+"steckbrief": "Brühl ist ein Freiburger Stadtteil mit rund 13.600 Einwohnern, 3 km nördlich der Stadtmitte.",
+"frage": "Was steht heute auf der Südseite des Eichelbuck, eines Hügels im Brühl?",
+"optionen": [
+"Dort wachsen Reben eines Freiburger Weinguts.",
+"Dort steht ein Aussichtsturm für Spaziergänger.",
+"Dort steht eine große Solaranlage.",
+"Dort liegt ein öffentlicher Golfplatz."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Eine Südseite ruft am Oberrhein sofort nach Reben, deshalb liegt diese Theorie nahe. Auf der Südseite des Eichelbuck steht aber seit 2011 der „Energieberg Eichelbuck“, laut Tourismus-Gesellschaft die größte Solaranlage Freiburgs. Gebaut wurde sie für den Strom von rund 1.000 Haushalten: Der flache Industriestadtteil nutzt einen Hügel als Kraftwerk. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/eichelbuck",
+"faktencheck": "korrigiert",
+"id": "449-bruehl-freiburg/v0.9-tief/6",
+"punkt": [
+48.04924,
+7.83741,
+"Energieberg Eichelbuck"
+],
+"tisch": false
+},
+{
 "facette": "GESCHICHTE",
 "charakteristikum": "Hügel aus Bombentrümmern",
 "rang": 1,
@@ -7904,113 +8011,6 @@ window.QA_DATEN = {
 "faktencheck": "bestätigt",
 "id": "449-bruehl-freiburg/v0.9/9",
 "tisch": false
-},
-{
-"facette": "FREIZEIT",
-"charakteristikum": "Kunstmuseum im Industriestadtteil",
-"rang": 13,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Brühl",
-"steckbrief": "Brühl ist ein Freiburger Stadtteil mit rund 13.600 Einwohnern, 3 km nördlich der Stadtmitte.",
-"frage": "Welche dieser vier Dinge gibt es im Brühl?",
-"optionen": [
-"ein Hallenbad",
-"ein Kunstmuseum",
-"ein Planetarium",
-"ein Tierpark"
-],
-"art": "richtig",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Ein Kunstmuseum vermutet man eher in der Innenstadt als im Freiburger Norden. Im Brühl zeigt aber das PEAC Museum zeitgenössische Kunst aus der Paul Ege Art Collection, dazu Minimal- und Konzeptkunst sowie Farbmalerei. Für einen Stadtteil mit rund 13.600 Einwohnern ist ein Kunstmuseum mit eigener Sammlung bemerkenswert; die Tourismus-Gesellschaft nennt es einen Ort für kulturelle Bildung und Teilhabe. Richtig war 2.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/peac-museum; OpenStreetMap",
-"faktencheck": "unsicher",
-"id": "449-bruehl-freiburg/v0.9-tief/1",
-"punkt": [
-48.02965,
-7.85043,
-"PEAC Museum"
-],
-"tisch": false
-},
-{
-"facette": "ALLTAG",
-"charakteristikum": "Mikrochiptechnik im Industriegebiet Nord",
-"rang": 12,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Brühl",
-"steckbrief": "Brühl ist ein Freiburger Stadtteil mit rund 13.600 Einwohnern, 3 km nördlich der Stadtmitte.",
-"frage": "Für welche dieser vier Branchen steht ein Betrieb im Industriegebiet Nord des Brühl?",
-"optionen": [
-"Zucker",
-"Glas",
-"Zement",
-"Mikrochiptechnik"
-],
-"art": "richtig",
-"loesung": 4,
-"rueckseite": "Du hattest [Option] getippt. Zucker, Schiffbau oder Zement passen zum Bild klassischer Industrie und liegen deshalb nahe. Im Industriegebiet Nord sitzt aber TDK-Micronas an der Hans-Bunte-Straße. Der Betrieb stellt Halbleiter her, vor allem Magnetfeldsensoren für Autos, und zeigt, dass im Brühl mit rund 13.600 Einwohnern auch Hightech zu Hause ist. Richtig war 4.",
-"quelle": "micronas.tdk.com",
-"faktencheck": "korrigiert",
-"id": "449-bruehl-freiburg/v0.9-tief/3",
-"tisch": false
-},
-{
-"facette": "FREIZEIT",
-"charakteristikum": "preisgekröntes Independent-Kino Kandelhof",
-"rang": 11,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Brühl",
-"steckbrief": "Brühl ist ein Freiburger Stadtteil mit rund 13.600 Einwohnern, 3 km nördlich der Stadtmitte.",
-"frage": "Das Kandelhof-Kino im Brühl gehörte zu den ersten deutschen Kinos mit einer bestimmten Auszeichnung. Wofür?",
-"optionen": [
-"Es wurde für seine Kinoarchitektur ausgezeichnet.",
-"Es wurde für das beste Programm Europas ausgezeichnet.",
-"Es wurde als barrierefreies Kino ausgezeichnet.",
-"Es wurde als klimaneutrales Kino ausgezeichnet."
-],
-"art": "richtig",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Ein klimaneutrales Kino würde gut zur Ökostadt Freiburg passen, deshalb liegt diese Theorie nahe. Das Independent-Kino Kandelhof gilt aber als eines der ersten deutschen Kinos, die für das beste Programm Europas ausgezeichnet wurden. Dazu zeigt es die Schwule Filmwoche, laut Tourismus-Gesellschaft das älteste durchgehend bestehende queere Filmfestival im deutschsprachigen Raum: ein Kino mit Ruf in einem Stadtteil, den viele nur von Industrie und Stadion kennen. Richtig war 2.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/kandelhof-kino; OpenStreetMap",
-"faktencheck": "korrigiert",
-"id": "449-bruehl-freiburg/v0.9-tief/5",
-"punkt": [
-48.00786,
-7.8501,
-"Kandelhof Kino"
-],
-"tisch": false
-},
-{
-"facette": "INFRA",
-"charakteristikum": "größte Solaranlage Freiburgs am Eichelbuck",
-"rang": 10,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Brühl",
-"steckbrief": "Brühl ist ein Freiburger Stadtteil mit rund 13.600 Einwohnern, 3 km nördlich der Stadtmitte.",
-"frage": "Was steht heute auf der Südseite des Eichelbuck, eines Hügels im Brühl?",
-"optionen": [
-"Dort wachsen Reben eines Freiburger Weinguts.",
-"Dort steht ein Aussichtsturm für Spaziergänger.",
-"Dort steht eine große Solaranlage.",
-"Dort liegt ein öffentlicher Golfplatz."
-],
-"art": "richtig",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Eine Südseite ruft am Oberrhein sofort nach Reben, deshalb liegt diese Theorie nahe. Auf der Südseite des Eichelbuck steht aber seit 2011 der „Energieberg Eichelbuck“, laut Tourismus-Gesellschaft die größte Solaranlage Freiburgs. Gebaut wurde sie für den Strom von rund 1.000 Haushalten: Der flache Industriestadtteil nutzt einen Hügel als Kraftwerk. Richtig war 3.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/eichelbuck",
-"faktencheck": "korrigiert",
-"id": "449-bruehl-freiburg/v0.9-tief/6",
-"punkt": [
-48.04924,
-7.83741,
-"Energieberg Eichelbuck"
-],
-"tisch": false
 }
 ],
 "anschluss_von": "448-zaehringen",
@@ -8060,6 +8060,112 @@ window.QA_DATEN = {
 "lat": 47.99056,
 "lon": 7.86556,
 "karten": [
+{
+"facette": "LAGE",
+"charakteristikum": "dicht bewohnt nahe der Stadtmitte",
+"rang": 12,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Oberau",
+"steckbrief": "Freiburger Stadtteil mit gut 6.700 Einwohnern, 1 km südöstlich der Stadtmitte.",
+"frage": "Der Stadtbezirksatlas 2025 reiht 41 Freiburger Stadtbezirke nach Bewohnern je Hektar besiedelter Fläche, Platz 1 am dichtesten. Wo steht die Oberau?",
+"optionen": [
+"Die Oberau steht auf Platz 3.",
+"Die Oberau steht auf Platz 14.",
+"Die Oberau steht auf Platz 27.",
+"Die Oberau steht auf Platz 39."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Wer an das Gelände der Brauerei Ganter und das Ufer der Dreisam denkt, erwartet lockere Bebauung und tippt auf die Mitte der Tabelle. Doch die Oberau steht auf Platz 3: Nur zwei Freiburger Stadtbezirke sind dichter besiedelt. Gut 6.700 Menschen wohnen hier eng beieinander, nur einen Kilometer von der Stadtmitte entfernt. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E-369397302/2463694/Stadtbezirksatlas%202025.pdf, Stand 31.12.2024",
+"faktencheck": "korrigiert",
+"id": "450-oberau/v0.9-tief/1",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Tanzhaus mit Viertelmillion Besuchern",
+"rang": 9,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Oberau",
+"steckbrief": "Stadtteil mit gut 6.700 Einwohnern, 1 km südöstlich der Freiburger Stadtmitte.",
+"frage": "Das Ballhaus Freiburg in der Oberau ist eine Hochburg des Tanzes. Wie viele Besucher kommen etwa im Jahr?",
+"optionen": [
+"Es kommen etwa 50.000 Besucher im Jahr.",
+"Es kommen etwa 250.000 Besucher im Jahr.",
+"Es kommen etwa 600.000 Besucher im Jahr.",
+"Es kommen etwa 1,2 Millionen Besucher im Jahr."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Bei einem Tanzhaus denkt man an Tanzkurse und Bälle, also an überschaubare Zahlen. Doch das Ballhaus kommt auf etwa 250.000 Besucher im Jahr: Mehrere Säle lassen sich mit Faltwänden klein oder groß schalten. Das sind weit mehr Gäste, als die Oberau mit gut 6.700 Einwohnern selbst hat. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/ballhaus-freiburg",
+"faktencheck": "bestätigt",
+"id": "450-oberau/v0.9-tief/2",
+"punkt": [
+47.98984,
+7.85874,
+"Ballhaus Freiburg"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "norddeutsche Klinkerkirche im Breisgau",
+"rang": 10,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Oberau",
+"steckbrief": "Freiburger Stadtteil mit gut 6.700 Einwohnern, 1 km südöstlich der Stadtmitte.",
+"frage": "Die evangelische Friedenskirche an der Hirzbergstraße überrascht im Süden mit ihrem Baustil. Wie ist sie gebaut?",
+"optionen": [
+"Sie ist aus rotem Elsässer Sandstein gebaut.",
+"Sie zeigt Fachwerk nach Schwarzwälder Bauernart.",
+"Sie ist ein roter Klinkerbau nach norddeutscher Art.",
+"Sie ist ein heller Putzbau im Barockstil."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Im Breisgau denkt man bei einer Kirche eher an Sandstein oder Fachwerk. Die Friedenskirche aber ist ein roter Klinkerbau, wie er für den hohen Norden typisch ist: Ihr Architekt Alfred Giese war in Hamburg-Altona aufgewachsen. Für den Süden ist das ein überraschender Stil. Um ihre Hofanlage gruppieren sich Pfarrhaus, Gemeindehaus und Kindergarten. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/friedenskirche-freiburg",
+"faktencheck": "korrigiert",
+"id": "450-oberau/v0.9-tief/3",
+"punkt": [
+47.9892,
+7.87429,
+"Friedenskirche Freiburg"
+],
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Upcycling-Möbel aus gebrauchten Teilen",
+"rang": 11,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Oberau",
+"steckbrief": "Freiburger Stadtteil mit gut 6.700 Einwohnern, 1 km südöstlich der Stadtmitte.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Die Manufaktur Stückgut fertigt ihre Möbel in Serie.",
+"Am Haupteingang der Musikhochschule stehen „Die Lauschenden“.",
+"Die Brauerei Ganter geht auf Louis Ganter zurück."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Bei einer Möbel-Manufaktur denkt man an gleiche Stücke in größerer Zahl. Doch Stückgut ist eine Upcycling-Manufaktur: Aus gebrauchten Möbelteilen entstehen handgefertigte Unikate, jedes Stück ist einzigartig. Wahr sind die anderen: Louis Ganter gründete die Brauerei, und „Die Lauschenden“ sind Skulpturen von Karl-Henning Seemann. Die Manufaktur hat dieselbe Adresse an der Schwarzwaldstraße wie die Brauerei Ganter. Die Lüge war 1.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/stueckgut-moebel-manufaktur",
+"faktencheck": "korrigiert",
+"id": "450-oberau/v0.9-tief/4",
+"punkt": [
+47.99048,
+7.86041,
+"Stückgut Möbel-Manufaktur"
+],
+"tisch": false
+},
 {
 "facette": "ALLTAG",
 "charakteristikum": "Brauerei beherrscht das Stadtteilbild",
@@ -8219,112 +8325,6 @@ window.QA_DATEN = {
 "faktencheck": "unsicher",
 "id": "450-oberau/v0.9/8",
 "tisch": false
-},
-{
-"facette": "LAGE",
-"charakteristikum": "dicht bewohnt nahe der Stadtmitte",
-"rang": 12,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Oberau",
-"steckbrief": "Freiburger Stadtteil mit gut 6.700 Einwohnern, 1 km südöstlich der Stadtmitte.",
-"frage": "Der Stadtbezirksatlas 2025 reiht 41 Freiburger Stadtbezirke nach Bewohnern je Hektar besiedelter Fläche, Platz 1 am dichtesten. Wo steht die Oberau?",
-"optionen": [
-"Die Oberau steht auf Platz 3.",
-"Die Oberau steht auf Platz 14.",
-"Die Oberau steht auf Platz 27.",
-"Die Oberau steht auf Platz 39."
-],
-"art": "richtig",
-"loesung": 1,
-"rueckseite": "Du hattest [Option] getippt. Wer an das Gelände der Brauerei Ganter und das Ufer der Dreisam denkt, erwartet lockere Bebauung und tippt auf die Mitte der Tabelle. Doch die Oberau steht auf Platz 3: Nur zwei Freiburger Stadtbezirke sind dichter besiedelt. Gut 6.700 Menschen wohnen hier eng beieinander, nur einen Kilometer von der Stadtmitte entfernt. Richtig war 1.",
-"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E-369397302/2463694/Stadtbezirksatlas%202025.pdf, Stand 31.12.2024",
-"faktencheck": "korrigiert",
-"id": "450-oberau/v0.9-tief/1",
-"tisch": false
-},
-{
-"facette": "FREIZEIT",
-"charakteristikum": "Tanzhaus mit Viertelmillion Besuchern",
-"rang": 9,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Oberau",
-"steckbrief": "Stadtteil mit gut 6.700 Einwohnern, 1 km südöstlich der Freiburger Stadtmitte.",
-"frage": "Das Ballhaus Freiburg in der Oberau ist eine Hochburg des Tanzes. Wie viele Besucher kommen etwa im Jahr?",
-"optionen": [
-"Es kommen etwa 50.000 Besucher im Jahr.",
-"Es kommen etwa 250.000 Besucher im Jahr.",
-"Es kommen etwa 600.000 Besucher im Jahr.",
-"Es kommen etwa 1,2 Millionen Besucher im Jahr."
-],
-"art": "richtig",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Bei einem Tanzhaus denkt man an Tanzkurse und Bälle, also an überschaubare Zahlen. Doch das Ballhaus kommt auf etwa 250.000 Besucher im Jahr: Mehrere Säle lassen sich mit Faltwänden klein oder groß schalten. Das sind weit mehr Gäste, als die Oberau mit gut 6.700 Einwohnern selbst hat. Richtig war 2.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/ballhaus-freiburg",
-"faktencheck": "bestätigt",
-"id": "450-oberau/v0.9-tief/2",
-"punkt": [
-47.98984,
-7.85874,
-"Ballhaus Freiburg"
-],
-"tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "norddeutsche Klinkerkirche im Breisgau",
-"rang": 10,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Oberau",
-"steckbrief": "Freiburger Stadtteil mit gut 6.700 Einwohnern, 1 km südöstlich der Stadtmitte.",
-"frage": "Die evangelische Friedenskirche an der Hirzbergstraße überrascht im Süden mit ihrem Baustil. Wie ist sie gebaut?",
-"optionen": [
-"Sie ist aus rotem Elsässer Sandstein gebaut.",
-"Sie zeigt Fachwerk nach Schwarzwälder Bauernart.",
-"Sie ist ein roter Klinkerbau nach norddeutscher Art.",
-"Sie ist ein heller Putzbau im Barockstil."
-],
-"art": "richtig",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Im Breisgau denkt man bei einer Kirche eher an Sandstein oder Fachwerk. Die Friedenskirche aber ist ein roter Klinkerbau, wie er für den hohen Norden typisch ist: Ihr Architekt Alfred Giese war in Hamburg-Altona aufgewachsen. Für den Süden ist das ein überraschender Stil. Um ihre Hofanlage gruppieren sich Pfarrhaus, Gemeindehaus und Kindergarten. Richtig war 3.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/friedenskirche-freiburg",
-"faktencheck": "korrigiert",
-"id": "450-oberau/v0.9-tief/3",
-"punkt": [
-47.9892,
-7.87429,
-"Friedenskirche Freiburg"
-],
-"tisch": false
-},
-{
-"facette": "ALLTAG",
-"charakteristikum": "Upcycling-Möbel aus gebrauchten Teilen",
-"rang": 11,
-"familie": "B",
-"sorte": "Geschichte",
-"ort": "Oberau",
-"steckbrief": "Freiburger Stadtteil mit gut 6.700 Einwohnern, 1 km südöstlich der Stadtmitte.",
-"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
-"optionen": [
-"Die Manufaktur Stückgut fertigt ihre Möbel in Serie.",
-"Am Haupteingang der Musikhochschule stehen „Die Lauschenden“.",
-"Die Brauerei Ganter geht auf Louis Ganter zurück."
-],
-"art": "luege",
-"loesung": 1,
-"rueckseite": "Du hattest [Option] getippt. Bei einer Möbel-Manufaktur denkt man an gleiche Stücke in größerer Zahl. Doch Stückgut ist eine Upcycling-Manufaktur: Aus gebrauchten Möbelteilen entstehen handgefertigte Unikate, jedes Stück ist einzigartig. Wahr sind die anderen: Louis Ganter gründete die Brauerei, und „Die Lauschenden“ sind Skulpturen von Karl-Henning Seemann. Die Manufaktur hat dieselbe Adresse an der Schwarzwaldstraße wie die Brauerei Ganter. Die Lüge war 1.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/stueckgut-moebel-manufaktur",
-"faktencheck": "korrigiert",
-"id": "450-oberau/v0.9-tief/4",
-"punkt": [
-47.99048,
-7.86041,
-"Stückgut Möbel-Manufaktur"
-],
-"tisch": false
 }
 ],
 "anschluss_von": "449-bruehl-freiburg",
@@ -8374,6 +8374,131 @@ window.QA_DATEN = {
 "lat": 47.99056,
 "lon": 7.82028,
 "karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Marshallplan-Siedlung der Nachkriegszeit",
+"rang": 12,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Haslach",
+"steckbrief": "Freiburger Stadtteil mit rund 22.000 Einwohnern, 2 km westlich der Stadtmitte.",
+"frage": "Die ECA-Siedlung in Haslach wurde in den 1950er Jahren gebaut und ist heute abgerissen. Woher kam das Geld für ihren Bau?",
+"optionen": [
+"Das Geld kam aus dem Marshallplan.",
+"Das Geld kam aus dem Solidaritätszuschlag.",
+"Ausgewanderte Freiburger in Amerika spendeten das Geld.",
+"Die Europäische Union bezahlte sie aus ihrem Regionalfonds."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Spenden aus Amerika klingen nach Nachkriegsnot, als jede Geldquelle zählte. Doch das Kürzel verrät es: ECA hieß die amerikanische Behörde, die den Marshallplan verwaltete, und aus diesen Mitteln entstand die Siedlung. Wegen Sanierungsbedarf wurde sie abgerissen. Wer heute vorbeifährt, sieht an ihrer Stelle das neue Quartier Schildacker. Haslach zeigt so zwei Epochen des Wohnungsbaus an einem Fleck. Richtig war 1.",
+"quelle": "Freiburger Stadtbau, freiburger-stadtbau.de (Projektbroschüre und Pressemitteilungen Schildacker)",
+"faktencheck": "korrigiert",
+"id": "451-haslach-freiburg/v0.9-tief/1",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Bogenbauwerkstatt für Streichinstrumente",
+"rang": 11,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Haslach",
+"steckbrief": "Freiburger Stadtteil mit rund 22.000 Einwohnern, 2 km westlich der Stadtmitte.",
+"frage": "In der Haslacher Schönbergstraße arbeitet ein Bogenbaumeister, dessen Handwerk auf eine Tradition seit 1932 zurückgeht. Was für Bögen entstehen dort?",
+"optionen": [
+"Dort entstehen Sportbögen für Bogenschützen.",
+"Dort entstehen Bögen für Geigen, Bratschen und Celli.",
+"Dort entstehen steinerne Rundbögen für Portale.",
+"Dort entstehen gebogene Holzrahmen für Schaukelstühle."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Pfeil und Bogen liegen nahe, denn beim Wort Bogenbau denkt man zuerst ans Schießen. Doch die Werkstatt Norbert Seifert baut Bögen für Geigen, Bratschen und Celli, aus Fernambuk-Holz und mit Rosshaar bespannt. Mitten in Haslach lebt so ein seltenes Musikhandwerk, das man von der Straße aus kaum ahnt. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/norbert-seifert-bogenbaumeister",
+"faktencheck": "korrigiert",
+"id": "451-haslach-freiburg/v0.9-tief/2",
+"punkt": [
+47.98715,
+7.82814,
+"Norbert Seifert - Bogenbaumeister"
+],
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Freiburgs neubaureichster Stadtbezirk",
+"rang": 13,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Haslach",
+"steckbrief": "Freiburger Stadtteil mit rund 22.000 Einwohnern, 2 km westlich der Stadtmitte.",
+"frage": "Laut Stadtbezirksatlas 2025 führt der Haslacher Stadtbezirk Schildacker eine Freiburger Rangliste an. Worin liegt er vor allen anderen Bezirken?",
+"optionen": [
+"Er hat den höchsten Anteil an Elektroautos.",
+"Seine Wohnungen sind im Schnitt die größten.",
+"Er hat den höchsten Anteil an Neubauwohnungen.",
+"Seine Bewohner wohnen dort am längsten."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Viele Elektroautos lägen nahe, denn in Neubauvierteln erwartet man moderne Technik. Doch laut Stadtbezirksatlas hat Haslach-Schildacker den höchsten Neubauanteil aller 41 Freiburger Stadtbezirke und zugleich den niedrigsten Anteil an Elektroautos. Schildacker ist ein junger Bezirk: kleine Wohnungen, viele Familien, kurze Wohndauer. Gut drei Viertel der Wohnungen wurden nach 2009 gebaut. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E-369397302/2463694/Stadtbezirksatlas%202025.pdf, Stand 2024",
+"faktencheck": "korrigiert",
+"id": "451-haslach-freiburg/v0.9-tief/3",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "zurückgekehrte Straßenbahn",
+"rang": 14,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Haslach",
+"steckbrief": "Freiburger Stadtteil mit rund 22.000 Einwohnern, 2 km westlich der Stadtmitte.",
+"frage": "Seit 2002 fährt eine Straßenbahn durch die Haslacher Carl-Kistner-Straße. Welche Vorgeschichte hat die Straßenbahn in Haslach?",
+"optionen": [
+"Eine frühere Linie war Jahrzehnte zuvor eingestellt worden.",
+"Haslach hatte vorher noch nie eine Straßenbahn.",
+"Seit der Kaiserzeit fährt sie ohne Unterbrechung.",
+"Die erste Straßenbahn kam in den Fünfzigerjahren."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Eine ganz neue Strecke liegt nahe, denn viele Stadtteile bekamen ihre Straßenbahn erst in jüngerer Zeit. Doch nach Haslach fuhr schon ab 1913 eine Straßenbahn; um 1960 wurde sie eingestellt, danach kam jahrzehntelang keine. Seit 2002 ist sie zurück. Wer heute durch die Carl-Kistner-Straße fährt, folgt einer Verbindung, die Haslach schon einmal hatte. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Haslach_(Freiburg_im_Breisgau)",
+"faktencheck": "korrigiert",
+"id": "451-haslach-freiburg/v0.9-tief/5",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "freie Theaterszene in Haslach",
+"rang": 16,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Haslach",
+"steckbrief": "Freiburger Stadtteil mit rund 22.000 Einwohnern, 2 km westlich der Stadtmitte.",
+"frage": "Seit 2024 spielt das Cargo-Theater in der H15 an der Haslacher Straße. Was für eine Bühne ist das?",
+"optionen": [
+"Es ist eine Nebenbühne des städtischen Theaters.",
+"Es ist die feste Bühne eines freien Theaterkollektivs.",
+"Es ist ein Saal für Laientheater einer Kirchengemeinde.",
+"Es ist ein Puppentheater nur für kleine Kinder."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Eine Nebenbühne des städtischen Theaters liegt nahe, denn große Häuser spielen gern auch in kleinen Sälen. Doch hier hat ein freies Freiburger Theaterkollektiv seine feste Spielstätte: Kinder- und Jugendtheater, Abendstücke, interkulturelle Projekte, Improvisation. Mit dem Cargo-Theater und dem Schopf2 hat Haslach gleich zwei Orte der freien Szene, abseits der klassischen Bühnenhäuser. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/macromedia-theater; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "451-haslach-freiburg/v0.9-tief/6",
+"punkt": [
+47.99218,
+7.83502,
+"Cargo-Theater in der H15"
+],
+"tisch": false
+},
 {
 "facette": "FREIZEIT",
 "charakteristikum": "eigenes Hallenbad im Stadtteil",
@@ -8602,131 +8727,6 @@ window.QA_DATEN = {
 "faktencheck": "unsicher",
 "id": "451-haslach-freiburg/v0.9/10",
 "tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "Marshallplan-Siedlung der Nachkriegszeit",
-"rang": 12,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Haslach",
-"steckbrief": "Freiburger Stadtteil mit rund 22.000 Einwohnern, 2 km westlich der Stadtmitte.",
-"frage": "Die ECA-Siedlung in Haslach wurde in den 1950er Jahren gebaut und ist heute abgerissen. Woher kam das Geld für ihren Bau?",
-"optionen": [
-"Das Geld kam aus dem Marshallplan.",
-"Das Geld kam aus dem Solidaritätszuschlag.",
-"Ausgewanderte Freiburger in Amerika spendeten das Geld.",
-"Die Europäische Union bezahlte sie aus ihrem Regionalfonds."
-],
-"art": "richtig",
-"loesung": 1,
-"rueckseite": "Du hattest [Option] getippt. Spenden aus Amerika klingen nach Nachkriegsnot, als jede Geldquelle zählte. Doch das Kürzel verrät es: ECA hieß die amerikanische Behörde, die den Marshallplan verwaltete, und aus diesen Mitteln entstand die Siedlung. Wegen Sanierungsbedarf wurde sie abgerissen. Wer heute vorbeifährt, sieht an ihrer Stelle das neue Quartier Schildacker. Haslach zeigt so zwei Epochen des Wohnungsbaus an einem Fleck. Richtig war 1.",
-"quelle": "Freiburger Stadtbau, freiburger-stadtbau.de (Projektbroschüre und Pressemitteilungen Schildacker)",
-"faktencheck": "korrigiert",
-"id": "451-haslach-freiburg/v0.9-tief/1",
-"tisch": false
-},
-{
-"facette": "ALLTAG",
-"charakteristikum": "Bogenbauwerkstatt für Streichinstrumente",
-"rang": 11,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Haslach",
-"steckbrief": "Freiburger Stadtteil mit rund 22.000 Einwohnern, 2 km westlich der Stadtmitte.",
-"frage": "In der Haslacher Schönbergstraße arbeitet ein Bogenbaumeister, dessen Handwerk auf eine Tradition seit 1932 zurückgeht. Was für Bögen entstehen dort?",
-"optionen": [
-"Dort entstehen Sportbögen für Bogenschützen.",
-"Dort entstehen Bögen für Geigen, Bratschen und Celli.",
-"Dort entstehen steinerne Rundbögen für Portale.",
-"Dort entstehen gebogene Holzrahmen für Schaukelstühle."
-],
-"art": "richtig",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Pfeil und Bogen liegen nahe, denn beim Wort Bogenbau denkt man zuerst ans Schießen. Doch die Werkstatt Norbert Seifert baut Bögen für Geigen, Bratschen und Celli, aus Fernambuk-Holz und mit Rosshaar bespannt. Mitten in Haslach lebt so ein seltenes Musikhandwerk, das man von der Straße aus kaum ahnt. Richtig war 2.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/norbert-seifert-bogenbaumeister",
-"faktencheck": "korrigiert",
-"id": "451-haslach-freiburg/v0.9-tief/2",
-"punkt": [
-47.98715,
-7.82814,
-"Norbert Seifert - Bogenbaumeister"
-],
-"tisch": false
-},
-{
-"facette": "LAGE",
-"charakteristikum": "Freiburgs neubaureichster Stadtbezirk",
-"rang": 13,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Haslach",
-"steckbrief": "Freiburger Stadtteil mit rund 22.000 Einwohnern, 2 km westlich der Stadtmitte.",
-"frage": "Laut Stadtbezirksatlas 2025 führt der Haslacher Stadtbezirk Schildacker eine Freiburger Rangliste an. Worin liegt er vor allen anderen Bezirken?",
-"optionen": [
-"Er hat den höchsten Anteil an Elektroautos.",
-"Seine Wohnungen sind im Schnitt die größten.",
-"Er hat den höchsten Anteil an Neubauwohnungen.",
-"Seine Bewohner wohnen dort am längsten."
-],
-"art": "richtig",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Viele Elektroautos lägen nahe, denn in Neubauvierteln erwartet man moderne Technik. Doch laut Stadtbezirksatlas hat Haslach-Schildacker den höchsten Neubauanteil aller 41 Freiburger Stadtbezirke und zugleich den niedrigsten Anteil an Elektroautos. Schildacker ist ein junger Bezirk: kleine Wohnungen, viele Familien, kurze Wohndauer. Gut drei Viertel der Wohnungen wurden nach 2009 gebaut. Richtig war 3.",
-"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E-369397302/2463694/Stadtbezirksatlas%202025.pdf, Stand 2024",
-"faktencheck": "korrigiert",
-"id": "451-haslach-freiburg/v0.9-tief/3",
-"tisch": false
-},
-{
-"facette": "INFRA",
-"charakteristikum": "zurückgekehrte Straßenbahn",
-"rang": 14,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Haslach",
-"steckbrief": "Freiburger Stadtteil mit rund 22.000 Einwohnern, 2 km westlich der Stadtmitte.",
-"frage": "Seit 2002 fährt eine Straßenbahn durch die Haslacher Carl-Kistner-Straße. Welche Vorgeschichte hat die Straßenbahn in Haslach?",
-"optionen": [
-"Eine frühere Linie war Jahrzehnte zuvor eingestellt worden.",
-"Haslach hatte vorher noch nie eine Straßenbahn.",
-"Seit der Kaiserzeit fährt sie ohne Unterbrechung.",
-"Die erste Straßenbahn kam in den Fünfzigerjahren."
-],
-"art": "richtig",
-"loesung": 1,
-"rueckseite": "Du hattest [Option] getippt. Eine ganz neue Strecke liegt nahe, denn viele Stadtteile bekamen ihre Straßenbahn erst in jüngerer Zeit. Doch nach Haslach fuhr schon ab 1913 eine Straßenbahn; um 1960 wurde sie eingestellt, danach kam jahrzehntelang keine. Seit 2002 ist sie zurück. Wer heute durch die Carl-Kistner-Straße fährt, folgt einer Verbindung, die Haslach schon einmal hatte. Richtig war 1.",
-"quelle": "Wikipedia, de.wikipedia.org/wiki/Haslach_(Freiburg_im_Breisgau)",
-"faktencheck": "korrigiert",
-"id": "451-haslach-freiburg/v0.9-tief/5",
-"tisch": false
-},
-{
-"facette": "FREIZEIT",
-"charakteristikum": "freie Theaterszene in Haslach",
-"rang": 16,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Haslach",
-"steckbrief": "Freiburger Stadtteil mit rund 22.000 Einwohnern, 2 km westlich der Stadtmitte.",
-"frage": "Seit 2024 spielt das Cargo-Theater in der H15 an der Haslacher Straße. Was für eine Bühne ist das?",
-"optionen": [
-"Es ist eine Nebenbühne des städtischen Theaters.",
-"Es ist die feste Bühne eines freien Theaterkollektivs.",
-"Es ist ein Saal für Laientheater einer Kirchengemeinde.",
-"Es ist ein Puppentheater nur für kleine Kinder."
-],
-"art": "richtig",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Eine Nebenbühne des städtischen Theaters liegt nahe, denn große Häuser spielen gern auch in kleinen Sälen. Doch hier hat ein freies Freiburger Theaterkollektiv seine feste Spielstätte: Kinder- und Jugendtheater, Abendstücke, interkulturelle Projekte, Improvisation. Mit dem Cargo-Theater und dem Schopf2 hat Haslach gleich zwei Orte der freien Szene, abseits der klassischen Bühnenhäuser. Richtig war 2.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/macromedia-theater; OpenStreetMap",
-"faktencheck": "bestätigt",
-"id": "451-haslach-freiburg/v0.9-tief/6",
-"punkt": [
-47.99218,
-7.83502,
-"Cargo-Theater in der H15"
-],
-"tisch": false
 }
 ],
 "anschluss_von": "450-oberau",
@@ -8772,6 +8772,130 @@ window.QA_DATEN = {
 "lat": 47.98111,
 "lon": 7.80417,
 "karten": [
+{
+"facette": "ALLTAG",
+"charakteristikum": "Thermalbad mit eigener Quelle",
+"rang": 10,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Sankt Georgen",
+"steckbrief": "Rund 13.000 Einwohner, Stadtteil 4 km südwestlich der Freiburger Stadtmitte.",
+"frage": "Sankt Georgen ist mehr als ein Wohnviertel am Stadtrand. Wofür steht der Stadtteil auch?",
+"optionen": [
+"eine Großbrauerei",
+"eine Zuckerfabrik",
+"ein Stahlwerk",
+"ein Thermalbad"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Industriebetrieb läge nahe, denn große Werke stehen oft am Stadtrand. Sankt Georgen hat aber die KEIDEL Therme: Sie nutzt mineralhaltiges Thermalwasser aus eigener Quelle. Ein Thermalbad kennt man sonst aus Kurorten, hier gehört es zu einem Stadtteil mit knapp 13.000 Einwohnern; OpenStreetMap verzeichnet im Stadtteil auch Heilquellen. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/keidel-therme; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "452-sankt-georgen/v0.9-tief/1",
+"punkt": [
+47.98346,
+7.76743,
+"KEIDEL Therme"
+],
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Ruhe und Parkplätze im Urteil Befragter",
+"rang": 14,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Sankt Georgen",
+"steckbrief": "Rund 13.000 Einwohner, Stadtteil 4 km südwestlich der Freiburger Stadtmitte.",
+"frage": "Bei der Freiburg-Umfrage liegt der Stadtbezirk St. Georgen-Süd bei zwei Dingen auf Platz 1 aller 39 Stadtbezirke. Bei welchen?",
+"optionen": [
+"Es sind die Ruhe und das Parkplatzangebot.",
+"Es sind die Ruhe und die Kindergartenplätze.",
+"Es sind das Parkplatzangebot und die Schulkinderbetreuung.",
+"Es sind Kindergartenplätze und die Schulkinderbetreuung."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Die Kindergartenplätze liegen nahe: Auch sie bewerten die Befragten in St. Georgen-Süd gut, doch dort reicht es nur für Platz 2. Auf Platz 1 von 39 Stadtbezirken kommt St. Georgen-Süd bei der Ruhe und beim Parkplatzangebot. Das passt zu einem Bezirk am südwestlichen Stadtrand. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E-369397302/2463694/Stadtbezirksatlas%202025.pdf (Stadtbezirksatlas 2025, Stand 31.12.2024)",
+"faktencheck": "korrigiert",
+"id": "452-sankt-georgen/v0.9-tief/2",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "alte Dorfkapelle wurde Wohnhaus",
+"rang": 13,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Sankt Georgen",
+"steckbrief": "Rund 13.000 Einwohner, zu denen auch das alte Dorf Uffhausen gehört; 4 km südwestlich der Freiburger Stadtmitte.",
+"frage": "Die Kapelle Peter und Paul in Uffhausen ist seit dem 14. Jahrhundert erwähnt. Was geschah Ende des 18. Jahrhunderts mit ihr?",
+"optionen": [
+"Sie wurde abgetragen und das Grundstück bebaut.",
+"Sie wurde zu einem Wohnhaus umgebaut.",
+"Sie wurde zur Pfarrkirche ausgebaut.",
+"Sie wurde ins Freilichtmuseum versetzt."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Der Abriss liegt nahe, denn alte Kapellen verschwinden oft, wenn man sie nicht mehr braucht. Die Kapelle von Uffhausen wurde aber Ende des 18. Jahrhunderts zu einem Wohnhaus umgebaut, ebenso die Kapelle in Wendlingen. Eine eigene Pfarrkirche, wieder St. Peter und Paul geweiht, bekam Sankt Georgen erst sehr viel später. Richtig war 2.",
+"quelle": "Landesportal, leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/7738/Sankt%20Georgen",
+"faktencheck": "korrigiert",
+"id": "452-sankt-georgen/v0.9-tief/3",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Vereinshaus, Narrenbrunnen, Spielplatz am Dorfbach",
+"rang": 15,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Sankt Georgen",
+"steckbrief": "Rund 13.000 Einwohner, Stadtteil 4 km südwestlich der Freiburger Stadtmitte.",
+"frage": "Die Stadt sichert am Dorfbach in Sankt Georgen ein „Grünes Band“ über Bebauungspläne. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Der Spielplatz am Dorfbach musste neuen Wohnhäusern weichen.",
+"Die St. Georgener Stube dient Kultur und Vereinen.",
+"Am Uffhauser Platz steht wieder der renovierte Narrenbrunnen."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Die Stube wirkt verdächtig, denn der Name klingt nach Gaststube. Sie ist aber ein Kultur- und Vereinshaus. Gelogen war der Spielplatz: Er wurde saniert und erweitert und gehört zum Grünen Band am Dorfbach. Vereinshaus, Platz mit Narrenbrunnen und Spielplatz zeigen, wie ein Stadtteil mit knapp 13.000 Einwohnern seine Treffpunkte pflegt. Die Lüge war 1.",
+"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/435497.html",
+"faktencheck": "korrigiert",
+"id": "452-sankt-georgen/v0.9-tief/4",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Boulderhallen am Freiburger Stadtrand",
+"rang": 12,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Sankt Georgen",
+"steckbrief": "Rund 13.000 Einwohner, Stadtteil 4 km südwestlich der Freiburger Stadtmitte.",
+"frage": "Wofür steht Sankt Georgen bei Sportbegeisterten?",
+"optionen": [
+"eine Eissporthalle",
+"ein Golfplatz",
+"eine Radrennbahn",
+"Boulderhallen"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Eine Eissporthalle läge nahe, denn große Sporthallen stehen oft am Stadtrand. In Sankt Georgen sind es aber Boulderhallen: die Boulderkitchen und das Blockhaus. Bouldern ist Klettern ohne Seil in Absprunghöhe, über weichen Matten. Zusammen mit dem DAV-Kletterzentrum ballen sich so in einem Stadtteil mit knapp 13.000 Einwohnern gleich mehrere Kletteranlagen. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/boulderhalle-blockhaus-freiburg und visit.freiburg.de/boulderkitchen-fei; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "452-sankt-georgen/v0.9-tief/5",
+"punkt": [
+47.99426,
+7.79113,
+"Boulderhalle Blockhaus Freiburg"
+],
+"tisch": false
+},
 {
 "facette": "GESCHICHTE",
 "charakteristikum": "Name vom Patron der Hartkirche",
@@ -8907,130 +9031,6 @@ window.QA_DATEN = {
 "quelle": "Wikipedia, de.wikipedia.org/wiki/Sankt_Georgen_(Freiburg_im_Breisgau)",
 "faktencheck": "unsicher",
 "id": "452-sankt-georgen/v0.9/8",
-"tisch": false
-},
-{
-"facette": "ALLTAG",
-"charakteristikum": "Thermalbad mit eigener Quelle",
-"rang": 10,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Sankt Georgen",
-"steckbrief": "Rund 13.000 Einwohner, Stadtteil 4 km südwestlich der Freiburger Stadtmitte.",
-"frage": "Sankt Georgen ist mehr als ein Wohnviertel am Stadtrand. Wofür steht der Stadtteil auch?",
-"optionen": [
-"eine Großbrauerei",
-"eine Zuckerfabrik",
-"ein Stahlwerk",
-"ein Thermalbad"
-],
-"art": "richtig",
-"loesung": 4,
-"rueckseite": "Du hattest [Option] getippt. Ein Industriebetrieb läge nahe, denn große Werke stehen oft am Stadtrand. Sankt Georgen hat aber die KEIDEL Therme: Sie nutzt mineralhaltiges Thermalwasser aus eigener Quelle. Ein Thermalbad kennt man sonst aus Kurorten, hier gehört es zu einem Stadtteil mit knapp 13.000 Einwohnern; OpenStreetMap verzeichnet im Stadtteil auch Heilquellen. Richtig war 4.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/keidel-therme; OpenStreetMap",
-"faktencheck": "unsicher",
-"id": "452-sankt-georgen/v0.9-tief/1",
-"punkt": [
-47.98346,
-7.76743,
-"KEIDEL Therme"
-],
-"tisch": false
-},
-{
-"facette": "LAGE",
-"charakteristikum": "Ruhe und Parkplätze im Urteil Befragter",
-"rang": 14,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Sankt Georgen",
-"steckbrief": "Rund 13.000 Einwohner, Stadtteil 4 km südwestlich der Freiburger Stadtmitte.",
-"frage": "Bei der Freiburg-Umfrage liegt der Stadtbezirk St. Georgen-Süd bei zwei Dingen auf Platz 1 aller 39 Stadtbezirke. Bei welchen?",
-"optionen": [
-"Es sind die Ruhe und das Parkplatzangebot.",
-"Es sind die Ruhe und die Kindergartenplätze.",
-"Es sind das Parkplatzangebot und die Schulkinderbetreuung.",
-"Es sind Kindergartenplätze und die Schulkinderbetreuung."
-],
-"art": "richtig",
-"loesung": 1,
-"rueckseite": "Du hattest [Option] getippt. Die Kindergartenplätze liegen nahe: Auch sie bewerten die Befragten in St. Georgen-Süd gut, doch dort reicht es nur für Platz 2. Auf Platz 1 von 39 Stadtbezirken kommt St. Georgen-Süd bei der Ruhe und beim Parkplatzangebot. Das passt zu einem Bezirk am südwestlichen Stadtrand. Richtig war 1.",
-"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E-369397302/2463694/Stadtbezirksatlas%202025.pdf (Stadtbezirksatlas 2025, Stand 31.12.2024)",
-"faktencheck": "korrigiert",
-"id": "452-sankt-georgen/v0.9-tief/2",
-"tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "alte Dorfkapelle wurde Wohnhaus",
-"rang": 13,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Sankt Georgen",
-"steckbrief": "Rund 13.000 Einwohner, zu denen auch das alte Dorf Uffhausen gehört; 4 km südwestlich der Freiburger Stadtmitte.",
-"frage": "Die Kapelle Peter und Paul in Uffhausen ist seit dem 14. Jahrhundert erwähnt. Was geschah Ende des 18. Jahrhunderts mit ihr?",
-"optionen": [
-"Sie wurde abgetragen und das Grundstück bebaut.",
-"Sie wurde zu einem Wohnhaus umgebaut.",
-"Sie wurde zur Pfarrkirche ausgebaut.",
-"Sie wurde ins Freilichtmuseum versetzt."
-],
-"art": "richtig",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Der Abriss liegt nahe, denn alte Kapellen verschwinden oft, wenn man sie nicht mehr braucht. Die Kapelle von Uffhausen wurde aber Ende des 18. Jahrhunderts zu einem Wohnhaus umgebaut, ebenso die Kapelle in Wendlingen. Eine eigene Pfarrkirche, wieder St. Peter und Paul geweiht, bekam Sankt Georgen erst sehr viel später. Richtig war 2.",
-"quelle": "Landesportal, leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/7738/Sankt%20Georgen",
-"faktencheck": "korrigiert",
-"id": "452-sankt-georgen/v0.9-tief/3",
-"tisch": false
-},
-{
-"facette": "INFRA",
-"charakteristikum": "Vereinshaus, Narrenbrunnen, Spielplatz am Dorfbach",
-"rang": 15,
-"familie": "B",
-"sorte": "Geschichte",
-"ort": "Sankt Georgen",
-"steckbrief": "Rund 13.000 Einwohner, Stadtteil 4 km südwestlich der Freiburger Stadtmitte.",
-"frage": "Die Stadt sichert am Dorfbach in Sankt Georgen ein „Grünes Band“ über Bebauungspläne. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
-"optionen": [
-"Der Spielplatz am Dorfbach musste neuen Wohnhäusern weichen.",
-"Die St. Georgener Stube dient Kultur und Vereinen.",
-"Am Uffhauser Platz steht wieder der renovierte Narrenbrunnen."
-],
-"art": "luege",
-"loesung": 1,
-"rueckseite": "Du hattest [Option] getippt. Die Stube wirkt verdächtig, denn der Name klingt nach Gaststube. Sie ist aber ein Kultur- und Vereinshaus. Gelogen war der Spielplatz: Er wurde saniert und erweitert und gehört zum Grünen Band am Dorfbach. Vereinshaus, Platz mit Narrenbrunnen und Spielplatz zeigen, wie ein Stadtteil mit knapp 13.000 Einwohnern seine Treffpunkte pflegt. Die Lüge war 1.",
-"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/435497.html",
-"faktencheck": "korrigiert",
-"id": "452-sankt-georgen/v0.9-tief/4",
-"tisch": false
-},
-{
-"facette": "FREIZEIT",
-"charakteristikum": "Boulderhallen am Freiburger Stadtrand",
-"rang": 12,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Sankt Georgen",
-"steckbrief": "Rund 13.000 Einwohner, Stadtteil 4 km südwestlich der Freiburger Stadtmitte.",
-"frage": "Wofür steht Sankt Georgen bei Sportbegeisterten?",
-"optionen": [
-"eine Eissporthalle",
-"ein Golfplatz",
-"eine Radrennbahn",
-"Boulderhallen"
-],
-"art": "richtig",
-"loesung": 4,
-"rueckseite": "Du hattest [Option] getippt. Eine Eissporthalle läge nahe, denn große Sporthallen stehen oft am Stadtrand. In Sankt Georgen sind es aber Boulderhallen: die Boulderkitchen und das Blockhaus. Bouldern ist Klettern ohne Seil in Absprunghöhe, über weichen Matten. Zusammen mit dem DAV-Kletterzentrum ballen sich so in einem Stadtteil mit knapp 13.000 Einwohnern gleich mehrere Kletteranlagen. Richtig war 4.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/boulderhalle-blockhaus-freiburg und visit.freiburg.de/boulderkitchen-fei; OpenStreetMap",
-"faktencheck": "unsicher",
-"id": "452-sankt-georgen/v0.9-tief/5",
-"punkt": [
-47.99426,
-7.79113,
-"Boulderhalle Blockhaus Freiburg"
-],
 "tisch": false
 }
 ],
@@ -9287,6 +9287,85 @@ window.QA_DATEN = {
 "karten": [
 {
 "facette": "FREIZEIT",
+"charakteristikum": "kalifornischer Pool im Skatepark",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Weingarten",
+"steckbrief": "Freiburger Stadtteil mit rund 11.800 Einwohnern, 3 km westlich der Stadtmitte.",
+"frage": "Im Skatepark im Dietenbachpark steht eine Bowl, die einer berühmten Vorlage nachgebildet ist. Welcher?",
+"optionen": [
+"Sie kopiert eine Olympia-Wettkampfanlage aus Tokio.",
+"Sie kopiert ein altes Freibadbecken aus Freiburg.",
+"Sie kopiert einen Skatepark am Londoner Themseufer.",
+"Sie kopiert einen Hinterhof-Pool aus Kalifornien."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Vorbild der Bowl, eines Betonbeckens zum Fahren, ist die Arto Saari Bowl, ein Hinterhof-Pool aus Kalifornien. Olympia liegt nahe, weil Skateboarden inzwischen olympisch ist. Doch Skater verehren leere Hinterhofpools, in denen ihr Sport groß wurde. Für einen Stadtteil mit knapp 12.000 Einwohnern holt der Dietenbachpark damit ein Stück kalifornischer Skatekultur in den Westen Freiburgs. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/skatepark-im-dietenbachpark",
+"faktencheck": "bestätigt",
+"id": "454-weingarten-freiburg/v0.9-tief/1",
+"punkt": [
+48.00324,
+7.80691,
+"Skatepark im Dietenbachpark"
+],
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Stadtbezirk mit vielen Familienhaushalten",
+"rang": 9,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Weingarten",
+"steckbrief": "Freiburger Stadtteil mit rund 11.800 Einwohnern, 3 km westlich der Stadtmitte.",
+"frage": "Im Stadtbezirksatlas 2025 steht Weingarten bei den Haushalten mit Kindern auf Platz 3 von 41 Freiburger Stadtbezirken. Wie groß ist ihr Anteil dort?",
+"optionen": [
+"In knapp jedem vierten Haushalt leben Kinder.",
+"In gut jedem dritten Haushalt leben Kinder.",
+"In etwa jedem zweiten Haushalt leben Kinder.",
+"In fast zwei von drei Haushalten leben Kinder."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. In knapp jedem vierten Haushalt leben Kinder, genau 24,0 Prozent. Die Hälfte liegt nahe, weil Platz 3 nach sehr viel klingt. Doch in Großstädten haben die meisten Haushalte keine Kinder, viele Menschen wohnen allein. In ganz Freiburg sind es 16,3 Prozent; der Stadtbezirk Weingarten ist also deutlich familienreicher als die Stadt im Schnitt. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E-369397302/2463694/Stadtbezirksatlas%202025.pdf, Stand 2024",
+"faktencheck": "korrigiert",
+"id": "454-weingarten-freiburg/v0.9-tief/2",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Disc-Golf-Parcours im Stadtteilpark",
+"rang": 10,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Weingarten",
+"steckbrief": "Freiburger Stadtteil mit rund 11.800 Einwohnern, 3 km westlich der Stadtmitte.",
+"frage": "Welche dieser vier Anlagen gibt es im Dietenbachpark in Weingarten?",
+"optionen": [
+"Eine Minigolfanlage",
+"Einen Disc-Golf-Parcours",
+"Eine Eissporthalle",
+"Ein Freibad"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Im Park liegt ein Disc-Golf-Parcours, betreut vom Verein Heads Up Freiburg. Minigolf liegt nahe, weil beide Spiele Golf heißen; beim Disc Golf aber wirft man Frisbee-Scheiben in Fangkörbe. Die Bahnen ziehen sich über überwiegend flaches, weites Parkgelände – in einem Stadtteil mit rund 7.200 Einwohnern je Quadratkilometer ist so viel Wiese bemerkenswert. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/disc-golf-freiburg-dietenbachpark",
+"faktencheck": "unsicher",
+"id": "454-weingarten-freiburg/v0.9-tief/3",
+"punkt": [
+48.00112,
+7.80914,
+"Disc Golf Freiburg Dietenbachpark"
+],
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
 "charakteristikum": "drei Hektar See im dichten Stadtteil",
 "rang": 3,
 "familie": "A",
@@ -9422,85 +9501,6 @@ window.QA_DATEN = {
 "faktencheck": "bestätigt",
 "id": "454-weingarten-freiburg/v0.9/7",
 "tisch": false
-},
-{
-"facette": "FREIZEIT",
-"charakteristikum": "kalifornischer Pool im Skatepark",
-"rang": 8,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Weingarten",
-"steckbrief": "Freiburger Stadtteil mit rund 11.800 Einwohnern, 3 km westlich der Stadtmitte.",
-"frage": "Im Skatepark im Dietenbachpark steht eine Bowl, die einer berühmten Vorlage nachgebildet ist. Welcher?",
-"optionen": [
-"Sie kopiert eine Olympia-Wettkampfanlage aus Tokio.",
-"Sie kopiert ein altes Freibadbecken aus Freiburg.",
-"Sie kopiert einen Skatepark am Londoner Themseufer.",
-"Sie kopiert einen Hinterhof-Pool aus Kalifornien."
-],
-"art": "richtig",
-"loesung": 4,
-"rueckseite": "Du hattest [Option] getippt. Vorbild der Bowl, eines Betonbeckens zum Fahren, ist die Arto Saari Bowl, ein Hinterhof-Pool aus Kalifornien. Olympia liegt nahe, weil Skateboarden inzwischen olympisch ist. Doch Skater verehren leere Hinterhofpools, in denen ihr Sport groß wurde. Für einen Stadtteil mit knapp 12.000 Einwohnern holt der Dietenbachpark damit ein Stück kalifornischer Skatekultur in den Westen Freiburgs. Richtig war 4.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/skatepark-im-dietenbachpark",
-"faktencheck": "bestätigt",
-"id": "454-weingarten-freiburg/v0.9-tief/1",
-"punkt": [
-48.00324,
-7.80691,
-"Skatepark im Dietenbachpark"
-],
-"tisch": false
-},
-{
-"facette": "LAGE",
-"charakteristikum": "Stadtbezirk mit vielen Familienhaushalten",
-"rang": 9,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Weingarten",
-"steckbrief": "Freiburger Stadtteil mit rund 11.800 Einwohnern, 3 km westlich der Stadtmitte.",
-"frage": "Im Stadtbezirksatlas 2025 steht Weingarten bei den Haushalten mit Kindern auf Platz 3 von 41 Freiburger Stadtbezirken. Wie groß ist ihr Anteil dort?",
-"optionen": [
-"In knapp jedem vierten Haushalt leben Kinder.",
-"In gut jedem dritten Haushalt leben Kinder.",
-"In etwa jedem zweiten Haushalt leben Kinder.",
-"In fast zwei von drei Haushalten leben Kinder."
-],
-"art": "richtig",
-"loesung": 1,
-"rueckseite": "Du hattest [Option] getippt. In knapp jedem vierten Haushalt leben Kinder, genau 24,0 Prozent. Die Hälfte liegt nahe, weil Platz 3 nach sehr viel klingt. Doch in Großstädten haben die meisten Haushalte keine Kinder, viele Menschen wohnen allein. In ganz Freiburg sind es 16,3 Prozent; der Stadtbezirk Weingarten ist also deutlich familienreicher als die Stadt im Schnitt. Richtig war 1.",
-"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E-369397302/2463694/Stadtbezirksatlas%202025.pdf, Stand 2024",
-"faktencheck": "korrigiert",
-"id": "454-weingarten-freiburg/v0.9-tief/2",
-"tisch": false
-},
-{
-"facette": "FREIZEIT",
-"charakteristikum": "Disc-Golf-Parcours im Stadtteilpark",
-"rang": 10,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Weingarten",
-"steckbrief": "Freiburger Stadtteil mit rund 11.800 Einwohnern, 3 km westlich der Stadtmitte.",
-"frage": "Welche dieser vier Anlagen gibt es im Dietenbachpark in Weingarten?",
-"optionen": [
-"Eine Minigolfanlage",
-"Einen Disc-Golf-Parcours",
-"Eine Eissporthalle",
-"Ein Freibad"
-],
-"art": "richtig",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Im Park liegt ein Disc-Golf-Parcours, betreut vom Verein Heads Up Freiburg. Minigolf liegt nahe, weil beide Spiele Golf heißen; beim Disc Golf aber wirft man Frisbee-Scheiben in Fangkörbe. Die Bahnen ziehen sich über überwiegend flaches, weites Parkgelände – in einem Stadtteil mit rund 7.200 Einwohnern je Quadratkilometer ist so viel Wiese bemerkenswert. Richtig war 2.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/disc-golf-freiburg-dietenbachpark",
-"faktencheck": "unsicher",
-"id": "454-weingarten-freiburg/v0.9-tief/3",
-"punkt": [
-48.00112,
-7.80914,
-"Disc Golf Freiburg Dietenbachpark"
-],
-"tisch": false
 }
 ],
 "anschluss_von": "453-vauban",
@@ -9550,6 +9550,107 @@ window.QA_DATEN = {
 "lat": 48.0083,
 "lon": 7.81667,
 "karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Eishockeyhalle mit Namen für Klinikkinder",
+"rang": 12,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Betzenhausen",
+"steckbrief": "Betzenhausen ist ein Freiburger Stadtteil mit rund 15.500 Einwohnern, 3 km nordwestlich der Stadtmitte.",
+"frage": "Eine Sportstätte in Betzenhausen trägt einen Namen, der Solidarität mit Kindern in Freiburgs Kinderkliniken zeigt. Was für eine?",
+"optionen": [
+"Eine Pferderennbahn",
+"Eine Radrennbahn",
+"Eine Kartbahn",
+"Eine Eishockeyhalle"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Es ist die Echte Helden Arena, die Eishockeyhalle des EHC Freiburg, der Freiburger Wölfe. Ihr Name setzt ein Zeichen der Hoffnung und Solidarität mit Kindern und Jugendlichen der Freiburger Kinder- und Jugendkliniken. Das lässt an eine Kartbahn für Kinder denken, doch es ist die Heimstätte eines Eishockeyvereins. An derselben Straße, der Ensisheimer Straße, liegt auch das Westbad. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/echte-helden-arena; visit.freiburg.de/westbad-freiburg",
+"faktencheck": "korrigiert",
+"id": "455-betzenhausen/v0.9-tief/1",
+"punkt": [
+48.00878,
+7.82662,
+"Echte Helden Arena - EHC Freiburg"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Freiburgs erster Herrschaftsbesitz",
+"rang": 14,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Betzenhausen",
+"steckbrief": "Betzenhausen ist heute ein Freiburger Stadtteil mit rund 15.500 Einwohnern, 3 km nordwestlich der Stadtmitte.",
+"frage": "1381 verkaufte eine Familie das Dorf Betzenhausen an die Stadt Freiburg. Was wurde es damit für Freiburg?",
+"optionen": [
+"Es war das erste Stück ihres späteren Herrschaftsgebiets.",
+"Es wurde gleich als Stadtteil eingemeindet.",
+"Es diente ihr als Quarantäneort in Pestzeiten.",
+"Es wurde ihr Steinbruch für den Münsterbau."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Nach der Ortsgeschichte wurde Betzenhausen das erste Teilstück von Freiburgs späterem großen Herrschaftsgebiet. Naheliegend wäre, dass das Dorf mit dem Kauf gleich Stadtteil wurde, denn heute gehört es selbstverständlich dazu. Doch eingemeindet wurde es erst Jahrhunderte später. Der Stadtteil mit gut 15.500 Einwohnern gehörte Freiburg also schon, lange bevor er ein Teil von ihr wurde. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Betzenhausen",
+"faktencheck": "unsicher",
+"id": "455-betzenhausen/v0.9-tief/2",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "kleine Wohnungen in Bischofslinde",
+"rang": 13,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Betzenhausen",
+"steckbrief": "Betzenhausen ist ein Freiburger Stadtteil mit rund 15.500 Einwohnern, 3 km nordwestlich der Stadtmitte.",
+"frage": "Der Stadtbezirksatlas vergleicht 41 Freiburger Stadtbezirke, darunter Betzenhausen-Bischofslinde. Womit fällt dieser Bezirk auf?",
+"optionen": [
+"Die größten Wohnungen der Stadt",
+"Besonders kleine Wohnungen",
+"Wohnungen genau im Stadtdurchschnitt",
+"Befragte unzufrieden mit Sport und Freizeit"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Eine Wohnung in Betzenhausen-Bischofslinde hat im Schnitt 52,1 Quadratmeter, in ganz Freiburg sind es 70: Platz 39 von 41 Stadtbezirken im Atlas. Naheliegend wäre, dass Befragte bei so engem Wohnen über Sport- und Freizeitmöglichkeiten klagen. Doch sie bewerten diese besser als fast überall in Freiburg: Platz 3 von 39. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E-369397302/2463694/Stadtbezirksatlas%202025.pdf, Stand 31.12.2024 bzw. Freiburg-Umfrage 2024",
+"faktencheck": "korrigiert",
+"id": "455-betzenhausen/v0.9-tief/3",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Japangarten aus Schauinsland-Fels und Rheinkies",
+"rang": 11,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Betzenhausen",
+"steckbrief": "Betzenhausen ist ein Freiburger Stadtteil mit rund 15.500 Einwohnern, 3 km nordwestlich der Stadtmitte.",
+"frage": "Im Seepark liegt ein Japanischer Garten, geplant als Partnerschaftsgeschenk aus Freiburgs Partnerstadt Matsuyama. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Die Felssteine dort stammen vom Schauinsland.",
+"Die Steinlaternen dort sind Freiburger Nachbildungen.",
+"Die Kiesel stammen aus einem Kieswerk am Rhein."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Die Steinlaternen sind Originale aus Japan. Naheliegend wäre, die heimischen Steine für gelogen zu halten, denn in einem Geschenk aus Japan erwartet man japanisches Material. Doch der Fels stammt vom Schauinsland, die Kiesel aus einem Kieswerk am Rhein. Der Garten zeigt einen Wasserlauf von der Bergquelle bis ins Meer, gespielt vom Flückigersee: Betzenhausens Seepark wird so zur Landschaft im Kleinen. Die Lüge war 2.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/japanischer-garten",
+"faktencheck": "korrigiert",
+"id": "455-betzenhausen/v0.9-tief/4",
+"punkt": [
+48.01267,
+7.81422,
+"Japanischer Garten im Seepark"
+],
+"tisch": false
+},
 {
 "facette": "GESCHICHTE",
 "charakteristikum": "Internierungslager für NS-Funktionäre",
@@ -9777,107 +9878,6 @@ window.QA_DATEN = {
 "quelle": "Wikipedia, de.wikipedia.org/wiki/Betzenhausen; OpenStreetMap",
 "faktencheck": "bestätigt",
 "id": "455-betzenhausen/v0.9/10",
-"tisch": false
-},
-{
-"facette": "FREIZEIT",
-"charakteristikum": "Eishockeyhalle mit Namen für Klinikkinder",
-"rang": 12,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Betzenhausen",
-"steckbrief": "Betzenhausen ist ein Freiburger Stadtteil mit rund 15.500 Einwohnern, 3 km nordwestlich der Stadtmitte.",
-"frage": "Eine Sportstätte in Betzenhausen trägt einen Namen, der Solidarität mit Kindern in Freiburgs Kinderkliniken zeigt. Was für eine?",
-"optionen": [
-"Eine Pferderennbahn",
-"Eine Radrennbahn",
-"Eine Kartbahn",
-"Eine Eishockeyhalle"
-],
-"art": "richtig",
-"loesung": 4,
-"rueckseite": "Du hattest [Option] getippt. Es ist die Echte Helden Arena, die Eishockeyhalle des EHC Freiburg, der Freiburger Wölfe. Ihr Name setzt ein Zeichen der Hoffnung und Solidarität mit Kindern und Jugendlichen der Freiburger Kinder- und Jugendkliniken. Das lässt an eine Kartbahn für Kinder denken, doch es ist die Heimstätte eines Eishockeyvereins. An derselben Straße, der Ensisheimer Straße, liegt auch das Westbad. Richtig war 4.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/echte-helden-arena; visit.freiburg.de/westbad-freiburg",
-"faktencheck": "korrigiert",
-"id": "455-betzenhausen/v0.9-tief/1",
-"punkt": [
-48.00878,
-7.82662,
-"Echte Helden Arena - EHC Freiburg"
-],
-"tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "Freiburgs erster Herrschaftsbesitz",
-"rang": 14,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Betzenhausen",
-"steckbrief": "Betzenhausen ist heute ein Freiburger Stadtteil mit rund 15.500 Einwohnern, 3 km nordwestlich der Stadtmitte.",
-"frage": "1381 verkaufte eine Familie das Dorf Betzenhausen an die Stadt Freiburg. Was wurde es damit für Freiburg?",
-"optionen": [
-"Es war das erste Stück ihres späteren Herrschaftsgebiets.",
-"Es wurde gleich als Stadtteil eingemeindet.",
-"Es diente ihr als Quarantäneort in Pestzeiten.",
-"Es wurde ihr Steinbruch für den Münsterbau."
-],
-"art": "richtig",
-"loesung": 1,
-"rueckseite": "Du hattest [Option] getippt. Nach der Ortsgeschichte wurde Betzenhausen das erste Teilstück von Freiburgs späterem großen Herrschaftsgebiet. Naheliegend wäre, dass das Dorf mit dem Kauf gleich Stadtteil wurde, denn heute gehört es selbstverständlich dazu. Doch eingemeindet wurde es erst Jahrhunderte später. Der Stadtteil mit gut 15.500 Einwohnern gehörte Freiburg also schon, lange bevor er ein Teil von ihr wurde. Richtig war 1.",
-"quelle": "Wikipedia, de.wikipedia.org/wiki/Betzenhausen",
-"faktencheck": "unsicher",
-"id": "455-betzenhausen/v0.9-tief/2",
-"tisch": false
-},
-{
-"facette": "ALLTAG",
-"charakteristikum": "kleine Wohnungen in Bischofslinde",
-"rang": 13,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Betzenhausen",
-"steckbrief": "Betzenhausen ist ein Freiburger Stadtteil mit rund 15.500 Einwohnern, 3 km nordwestlich der Stadtmitte.",
-"frage": "Der Stadtbezirksatlas vergleicht 41 Freiburger Stadtbezirke, darunter Betzenhausen-Bischofslinde. Womit fällt dieser Bezirk auf?",
-"optionen": [
-"Die größten Wohnungen der Stadt",
-"Besonders kleine Wohnungen",
-"Wohnungen genau im Stadtdurchschnitt",
-"Befragte unzufrieden mit Sport und Freizeit"
-],
-"art": "richtig",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Eine Wohnung in Betzenhausen-Bischofslinde hat im Schnitt 52,1 Quadratmeter, in ganz Freiburg sind es 70: Platz 39 von 41 Stadtbezirken im Atlas. Naheliegend wäre, dass Befragte bei so engem Wohnen über Sport- und Freizeitmöglichkeiten klagen. Doch sie bewerten diese besser als fast überall in Freiburg: Platz 3 von 39. Richtig war 2.",
-"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E-369397302/2463694/Stadtbezirksatlas%202025.pdf, Stand 31.12.2024 bzw. Freiburg-Umfrage 2024",
-"faktencheck": "korrigiert",
-"id": "455-betzenhausen/v0.9-tief/3",
-"tisch": false
-},
-{
-"facette": "LAGE",
-"charakteristikum": "Japangarten aus Schauinsland-Fels und Rheinkies",
-"rang": 11,
-"familie": "B",
-"sorte": "Geschichte",
-"ort": "Betzenhausen",
-"steckbrief": "Betzenhausen ist ein Freiburger Stadtteil mit rund 15.500 Einwohnern, 3 km nordwestlich der Stadtmitte.",
-"frage": "Im Seepark liegt ein Japanischer Garten, geplant als Partnerschaftsgeschenk aus Freiburgs Partnerstadt Matsuyama. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
-"optionen": [
-"Die Felssteine dort stammen vom Schauinsland.",
-"Die Steinlaternen dort sind Freiburger Nachbildungen.",
-"Die Kiesel stammen aus einem Kieswerk am Rhein."
-],
-"art": "luege",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Die Steinlaternen sind Originale aus Japan. Naheliegend wäre, die heimischen Steine für gelogen zu halten, denn in einem Geschenk aus Japan erwartet man japanisches Material. Doch der Fels stammt vom Schauinsland, die Kiesel aus einem Kieswerk am Rhein. Der Garten zeigt einen Wasserlauf von der Bergquelle bis ins Meer, gespielt vom Flückigersee: Betzenhausens Seepark wird so zur Landschaft im Kleinen. Die Lüge war 2.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/japanischer-garten",
-"faktencheck": "korrigiert",
-"id": "455-betzenhausen/v0.9-tief/4",
-"punkt": [
-48.01267,
-7.81422,
-"Japanischer Garten im Seepark"
-],
 "tisch": false
 }
 ],
@@ -10137,6 +10137,57 @@ window.QA_DATEN = {
 "lon": 7.80889,
 "karten": [
 {
+"facette": "FREIZEIT",
+"charakteristikum": "Bouléplatz am Moosweiher",
+"rang": 11,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Landwasser",
+"steckbrief": "Landwasser ist ein Freiburger Stadtteil mit gut 7.000 Einwohnern, 4 km nordwestlich der Stadtmitte.",
+"frage": "Was wurde nach den Stadtteilleitlinien von 2015 am Moosweiher in Landwasser neu angelegt?",
+"optionen": [
+"eine Wasserskianlage",
+"ein öffentlicher Bouléplatz",
+"eine Freilichtbühne",
+"ein Hochseilgarten"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. An einem Weiher denkt man eher an Wassersport oder Klettern, wie es größere Badeseen bieten. Am Moosweiher wurde stattdessen ein öffentlicher Bouléplatz südlich des Weihers angelegt, und der Grillplatz wurde umgestaltet und erweitert. Bezahlt wurde das aus dem Umsetzungsfonds der Stadtteilleitlinien Landwasser, den der Gemeinderat 2015 beschlossen hatte. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/468809.html",
+"faktencheck": "korrigiert",
+"id": "457-landwasser/v0.9-tief/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Wahrzeichen, von den Bewohnern getauft",
+"rang": 10,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Landwasser",
+"steckbrief": "Landwasser ist ein Freiburger Stadtteil mit gut 7.000 Einwohnern, 4 km nordwestlich der Stadtmitte.",
+"frage": "In Landwasser steht die zwölf Meter hohe Skulptur „Roter Otto“. Wer gab ihr ihren Namen?",
+"optionen": [
+"Der Künstler benannte sie nach seinem Vater.",
+"Die Stadt benannte sie nach einem Bürgermeister.",
+"Der Kunstwettbewerb schrieb den Namen vor.",
+"Die Bewohner des Stadtteils wählten den Namen."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Name mit Vornamen klingt nach einer Widmung, etwa an den Künstler oder einen Stadtvater. Doch die Skulptur von Eberhard Rau war das Siegerprojekt eines Kunstwettbewerbs, und ihren Namen wählten die Bewohner von Landwasser. So trägt die markante Skulptur im Stadtbild einen Namen aus dem Stadtteil selbst; wer vorbeifährt, sieht ein Paar mit Kulleraugen und das quadratische Gesicht des Faunus. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/roter-otto",
+"faktencheck": "bestätigt",
+"id": "457-landwasser/v0.9-tief/2",
+"punkt": [
+48.02327,
+7.80893,
+"Roter Otto"
+],
+"tisch": false
+},
+{
 "facette": "GESCHICHTE",
 "charakteristikum": "roter Otto als Wahrzeichen",
 "rang": 1,
@@ -10317,57 +10368,6 @@ window.QA_DATEN = {
 "quelle": "Wikipedia, de.wikipedia.org/wiki/Landwasser_(Freiburg_im_Breisgau)",
 "faktencheck": "korrigiert",
 "id": "457-landwasser/v0.9/9",
-"tisch": false
-},
-{
-"facette": "FREIZEIT",
-"charakteristikum": "Bouléplatz am Moosweiher",
-"rang": 11,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Landwasser",
-"steckbrief": "Landwasser ist ein Freiburger Stadtteil mit gut 7.000 Einwohnern, 4 km nordwestlich der Stadtmitte.",
-"frage": "Was wurde nach den Stadtteilleitlinien von 2015 am Moosweiher in Landwasser neu angelegt?",
-"optionen": [
-"eine Wasserskianlage",
-"ein öffentlicher Bouléplatz",
-"eine Freilichtbühne",
-"ein Hochseilgarten"
-],
-"art": "richtig",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. An einem Weiher denkt man eher an Wassersport oder Klettern, wie es größere Badeseen bieten. Am Moosweiher wurde stattdessen ein öffentlicher Bouléplatz südlich des Weihers angelegt, und der Grillplatz wurde umgestaltet und erweitert. Bezahlt wurde das aus dem Umsetzungsfonds der Stadtteilleitlinien Landwasser, den der Gemeinderat 2015 beschlossen hatte. Richtig war 2.",
-"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/468809.html",
-"faktencheck": "korrigiert",
-"id": "457-landwasser/v0.9-tief/1",
-"tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "Wahrzeichen, von den Bewohnern getauft",
-"rang": 10,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Landwasser",
-"steckbrief": "Landwasser ist ein Freiburger Stadtteil mit gut 7.000 Einwohnern, 4 km nordwestlich der Stadtmitte.",
-"frage": "In Landwasser steht die zwölf Meter hohe Skulptur „Roter Otto“. Wer gab ihr ihren Namen?",
-"optionen": [
-"Der Künstler benannte sie nach seinem Vater.",
-"Die Stadt benannte sie nach einem Bürgermeister.",
-"Der Kunstwettbewerb schrieb den Namen vor.",
-"Die Bewohner des Stadtteils wählten den Namen."
-],
-"art": "richtig",
-"loesung": 4,
-"rueckseite": "Du hattest [Option] getippt. Ein Name mit Vornamen klingt nach einer Widmung, etwa an den Künstler oder einen Stadtvater. Doch die Skulptur von Eberhard Rau war das Siegerprojekt eines Kunstwettbewerbs, und ihren Namen wählten die Bewohner von Landwasser. So trägt die markante Skulptur im Stadtbild einen Namen aus dem Stadtteil selbst; wer vorbeifährt, sieht ein Paar mit Kulleraugen und das quadratische Gesicht des Faunus. Richtig war 4.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/roter-otto",
-"faktencheck": "bestätigt",
-"id": "457-landwasser/v0.9-tief/2",
-"punkt": [
-48.02327,
-7.80893,
-"Roter Otto"
-],
 "tisch": false
 }
 ],
@@ -11454,6 +11454,102 @@ window.QA_DATEN = {
 "lon": 7.69972,
 "karten": [
 {
+"facette": "GESCHICHTE",
+"charakteristikum": "einstiger Gutshof als Schlosshotel",
+"rang": 13,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Munzingen",
+"steckbrief": "Freiburger Stadtteil mit gut 3.000 Einwohnern, 12 km westlich der Stadtmitte.",
+"frage": "Schloss Reinach in Munzingen beherbergt heute Hotel und Restaurant. Was war das Anwesen früher?",
+"optionen": [
+"Es war ein Frauenkloster.",
+"Es war eine Kaserne.",
+"Es war ein Gutshof.",
+"Es war das Spital des Dorfs."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Kloster liegt nahe, denn aus manchem alten Kloster wurde ein Hotel. Schloss Reinach war aber ein Gutshof. Nach dem Tod der letzten Frau von Pforr teilten sich die Erben von Reinach und von Kageneck die Ortsherrschaft. Der einstige Gutshof steht in der Ortsmitte des Dorfs mit gut 3.000 Einwohnern; wer durch Munzingen fährt, kommt an ihm vorbei. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E1769667793/1447298/79098_150_03_20.pdf; LEO-BW, www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/7727/Munzingen",
+"faktencheck": "korrigiert",
+"id": "463-munzingen/v0.9-tief/1",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "größte Wohnungen aller Freiburger Stadtbezirke",
+"rang": 12,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Munzingen",
+"steckbrief": "Freiburger Stadtteil mit gut 3.000 Einwohnern, 12 km westlich der Stadtmitte.",
+"frage": "Laut Stadtbezirksatlas 2025 liegt Munzingen bei einem Wert vor allen anderen Freiburger Stadtbezirken. Welcher Satz stimmt?",
+"optionen": [
+"Hier leben anteilig die meisten Familien mit Kindern.",
+"Hier kommen auf jeden Haushalt die meisten Autos.",
+"Hier ist der Anteil an Wohneigentum am höchsten.",
+"Hier sind die Wohnungen im Schnitt am größten."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Die Autos liegen nahe, denn am Stadtrand braucht man eher ein eigenes. Doch bei den Autos ist Munzingen nur Zweiter, ebenso bei Familien mit Kindern; beim Wohneigentum Dritter. Vorn liegt es bei der Wohnfläche: 101,9 Quadratmeter je Wohnung. Das passt zu einem Stadtteil, der zu den am dünnsten besiedelten Freiburgs zählt: gut 3.000 Einwohner auf knapp sieben Quadratkilometern. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E-369397302/2463694/Stadtbezirksatlas%202025.pdf (Stadtbezirksatlas 2025, Stand 2024)",
+"faktencheck": "bestätigt",
+"id": "463-munzingen/v0.9-tief/2",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Mandeln, Aprikosen und Kiwis am Tuniberg",
+"rang": 10,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Munzingen",
+"steckbrief": "Freiburger Stadtteil am Tuniberg mit gut 3.000 Einwohnern, 12 km westlich der Stadtmitte.",
+"frage": "Welche drei Früchte gedeihen laut Tourismusportal der Stadt Freiburg neben Reben am Tuniberg bei Munzingen?",
+"optionen": [
+"Mandeln, Aprikosen und Kiwis gedeihen dort.",
+"Oliven, Zitronen und Granatäpfel gedeihen dort.",
+"Pistazien, Orangen und Avocados gedeihen dort.",
+"Datteln, Mangos und Papayas gedeihen dort."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Oliven und Zitronen liegen nahe, wenn von mildem Klima die Rede ist. Das Tourismusportal der Stadt Freiburg nennt aber Mandeln, Aprikosen und Kiwis. Das milde Klima ist dort von der Burgundischen Pforte geprägt, der Lücke zwischen Vogesen und Jura. Den Tuniberg bestimmen tiefgründige Löss-Lehm-Schichten. So wachsen bei Munzingen Früchte, die man eher weiter südlich vermutet. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, visit.freiburg.de/weingut-philipp-lang",
+"faktencheck": "korrigiert",
+"id": "463-munzingen/v0.9-tief/3",
+"punkt": [
+47.96496,
+7.69443,
+"Weingut Philipp Lang"
+],
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Kageneck-Schloss nach dem Dreißigjährigen Krieg",
+"rang": 11,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Munzingen",
+"steckbrief": "Freiburger Stadtteil am Tuniberg mit gut 3.000 Einwohnern, 12 km westlich der Stadtmitte.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Schloss Munzingen ersetzte ein zerstörtes altes Wasserhaus.",
+"Schloss Munzingen wurde im 17. Jahrhundert erbaut.",
+"Schloss Munzingen ließ ein Straßburger Bischof erbauen."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Der Bischof liegt nahe, denn Kirchenfürsten bauten am Oberrhein manches Schloss. Schloss Munzingen ließ jedoch Johann Friedrich von Kageneck errichten: 1672 entstand ein neues, geräumiges Schloss als Ersatz für das zerstörte alte Wasserhaus. Die Kagenecks teilten sich damals mit den Herren von Reinach die Ortsherrschaft. Wer durch die Ortsmitte fährt, kommt am Schloss vorbei. Die Lüge war 3.",
+"quelle": "LEO-BW, www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/7727/Munzingen",
+"faktencheck": "korrigiert",
+"id": "463-munzingen/v0.9-tief/4",
+"tisch": false
+},
+{
 "facette": "FREIZEIT",
 "charakteristikum": "Golfplatz am Rand des Dorfs",
 "rang": 3,
@@ -11657,102 +11753,6 @@ window.QA_DATEN = {
 "quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E1769667793/1447298/79098_150_03_20.pdf",
 "faktencheck": "korrigiert",
 "id": "463-munzingen/v0.9/9",
-"tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "einstiger Gutshof als Schlosshotel",
-"rang": 13,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Munzingen",
-"steckbrief": "Freiburger Stadtteil mit gut 3.000 Einwohnern, 12 km westlich der Stadtmitte.",
-"frage": "Schloss Reinach in Munzingen beherbergt heute Hotel und Restaurant. Was war das Anwesen früher?",
-"optionen": [
-"Es war ein Frauenkloster.",
-"Es war eine Kaserne.",
-"Es war ein Gutshof.",
-"Es war das Spital des Dorfs."
-],
-"art": "richtig",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Ein Kloster liegt nahe, denn aus manchem alten Kloster wurde ein Hotel. Schloss Reinach war aber ein Gutshof. Nach dem Tod der letzten Frau von Pforr teilten sich die Erben von Reinach und von Kageneck die Ortsherrschaft. Der einstige Gutshof steht in der Ortsmitte des Dorfs mit gut 3.000 Einwohnern; wer durch Munzingen fährt, kommt an ihm vorbei. Richtig war 3.",
-"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E1769667793/1447298/79098_150_03_20.pdf; LEO-BW, www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/7727/Munzingen",
-"faktencheck": "korrigiert",
-"id": "463-munzingen/v0.9-tief/1",
-"tisch": false
-},
-{
-"facette": "ALLTAG",
-"charakteristikum": "größte Wohnungen aller Freiburger Stadtbezirke",
-"rang": 12,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Munzingen",
-"steckbrief": "Freiburger Stadtteil mit gut 3.000 Einwohnern, 12 km westlich der Stadtmitte.",
-"frage": "Laut Stadtbezirksatlas 2025 liegt Munzingen bei einem Wert vor allen anderen Freiburger Stadtbezirken. Welcher Satz stimmt?",
-"optionen": [
-"Hier leben anteilig die meisten Familien mit Kindern.",
-"Hier kommen auf jeden Haushalt die meisten Autos.",
-"Hier ist der Anteil an Wohneigentum am höchsten.",
-"Hier sind die Wohnungen im Schnitt am größten."
-],
-"art": "richtig",
-"loesung": 4,
-"rueckseite": "Du hattest [Option] getippt. Die Autos liegen nahe, denn am Stadtrand braucht man eher ein eigenes. Doch bei den Autos ist Munzingen nur Zweiter, ebenso bei Familien mit Kindern; beim Wohneigentum Dritter. Vorn liegt es bei der Wohnfläche: 101,9 Quadratmeter je Wohnung. Das passt zu einem Stadtteil, der zu den am dünnsten besiedelten Freiburgs zählt: gut 3.000 Einwohner auf knapp sieben Quadratkilometern. Richtig war 4.",
-"quelle": "Gemeinde-Webseite, www.freiburg.de/pb/site/Freiburg/get/params_E-369397302/2463694/Stadtbezirksatlas%202025.pdf (Stadtbezirksatlas 2025, Stand 2024)",
-"faktencheck": "bestätigt",
-"id": "463-munzingen/v0.9-tief/2",
-"tisch": false
-},
-{
-"facette": "LAGE",
-"charakteristikum": "Mandeln, Aprikosen und Kiwis am Tuniberg",
-"rang": 10,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Munzingen",
-"steckbrief": "Freiburger Stadtteil am Tuniberg mit gut 3.000 Einwohnern, 12 km westlich der Stadtmitte.",
-"frage": "Welche drei Früchte gedeihen laut Tourismusportal der Stadt Freiburg neben Reben am Tuniberg bei Munzingen?",
-"optionen": [
-"Mandeln, Aprikosen und Kiwis gedeihen dort.",
-"Oliven, Zitronen und Granatäpfel gedeihen dort.",
-"Pistazien, Orangen und Avocados gedeihen dort.",
-"Datteln, Mangos und Papayas gedeihen dort."
-],
-"art": "richtig",
-"loesung": 1,
-"rueckseite": "Du hattest [Option] getippt. Oliven und Zitronen liegen nahe, wenn von mildem Klima die Rede ist. Das Tourismusportal der Stadt Freiburg nennt aber Mandeln, Aprikosen und Kiwis. Das milde Klima ist dort von der Burgundischen Pforte geprägt, der Lücke zwischen Vogesen und Jura. Den Tuniberg bestimmen tiefgründige Löss-Lehm-Schichten. So wachsen bei Munzingen Früchte, die man eher weiter südlich vermutet. Richtig war 1.",
-"quelle": "Gemeinde-Webseite, visit.freiburg.de/weingut-philipp-lang",
-"faktencheck": "korrigiert",
-"id": "463-munzingen/v0.9-tief/3",
-"punkt": [
-47.96496,
-7.69443,
-"Weingut Philipp Lang"
-],
-"tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "Kageneck-Schloss nach dem Dreißigjährigen Krieg",
-"rang": 11,
-"familie": "B",
-"sorte": "Geschichte",
-"ort": "Munzingen",
-"steckbrief": "Freiburger Stadtteil am Tuniberg mit gut 3.000 Einwohnern, 12 km westlich der Stadtmitte.",
-"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
-"optionen": [
-"Schloss Munzingen ersetzte ein zerstörtes altes Wasserhaus.",
-"Schloss Munzingen wurde im 17. Jahrhundert erbaut.",
-"Schloss Munzingen ließ ein Straßburger Bischof erbauen."
-],
-"art": "luege",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Der Bischof liegt nahe, denn Kirchenfürsten bauten am Oberrhein manches Schloss. Schloss Munzingen ließ jedoch Johann Friedrich von Kageneck errichten: 1672 entstand ein neues, geräumiges Schloss als Ersatz für das zerstörte alte Wasserhaus. Die Kagenecks teilten sich damals mit den Herren von Reinach die Ortsherrschaft. Wer durch die Ortsmitte fährt, kommt am Schloss vorbei. Die Lüge war 3.",
-"quelle": "LEO-BW, www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/7727/Munzingen",
-"faktencheck": "korrigiert",
-"id": "463-munzingen/v0.9-tief/4",
 "tisch": false
 }
 ],
@@ -101665,189 +101665,6 @@ window.QA_DATEN = {
 "lon": 13.45417,
 "karten": [
 {
-"facette": "ALLTAG",
-"charakteristikum": "früheres Reichsbahn-Ausbesserungswerk",
-"rang": 7,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Friedrichshain",
-"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
-"frage": "Welche dieser vier Anlagen gab es in Friedrichshain?",
-"optionen": [
-"ein Flughafen",
-"eine Trabrennbahn",
-"ein Ausbesserungswerk der Reichsbahn",
-"ein Forschungsreaktor"
-],
-"art": "richtig",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Ein Flughafen klingt nicht abwegig, denn Berlin hatte mit Tempelhof einen Flughafen mitten in der Stadt. In Friedrichshain aber lag das RAW-Gelände, ein Reichsbahnausbesserungswerk: eine Werkstatt, in der von 1867 bis 1994 Bahnfahrzeuge repariert wurden. Heute ist das Gelände ein Ort für Kultur und Feiern. Das passt zu einem Ortsteil mit Bahnhöfen wie Ostkreuz, Ostbahnhof und Warschauer Straße. Richtig war 3.",
-"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain; OpenStreetMap",
-"faktencheck": "korrigiert",
-"id": "518-friedrichshain/v0.9/1",
-"tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "Bauarbeiter lösten 17. Juni aus",
-"rang": 2,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Friedrichshain",
-"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
-"frage": "Am 17. Juni 1953 begann an der heutigen Karl-Marx-Allee ein Aufstand. Wer löste ihn aus?",
-"optionen": [
-"Es waren Studenten der Berliner Universität.",
-"Es waren Bauern aus dem Berliner Umland.",
-"Es waren Offiziere der Volkspolizei.",
-"Es waren Bauarbeiter an der Allee."
-],
-"art": "richtig",
-"loesung": 4,
-"rueckseite": "Du hattest [Option] getippt. Studenten liegen nahe, weil Proteste oft von Hochschulen ausgehen. Ausgelöst haben den Aufstand aber Bauarbeiter der damaligen Stalinallee: Am 16. Juni legten sie aus Protest gegen höhere Arbeitsnormen die Arbeit nieder, am Tag darauf erfasste der Aufstand die ganze DDR. Die Bauten der Allee stehen heute unter Denkmalschutz. Richtig war 4.",
-"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain",
-"faktencheck": "korrigiert",
-"id": "518-friedrichshain/v0.9/2",
-"tisch": false
-},
-{
-"facette": "FREIZEIT",
-"charakteristikum": "Großarena auf früherem Güterbahnhof",
-"rang": 5,
-"familie": "D",
-"sorte": "Geschichte",
-"ort": "Friedrichshain",
-"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
-"frage": "Welches dieser vier Ausflugsziele gibt es in Friedrichshain?",
-"optionen": [
-"eine große Multifunktionsarena",
-"ein Zoo",
-"ein Planetarium",
-"ein Freizeitpark"
-],
-"art": "richtig",
-"loesung": 1,
-"rueckseite": "Du hattest [Option] getippt. Ein Zoo liegt nahe, denn Berlin ist für seine Tiergärten bekannt. In Friedrichshain steht aber die Uber Arena, eine Multifunktionsarena auf dem ehemaligen Ostgüterbahnhof an der Mühlenstraße. Sie gehört zum Mediaspree-Projekt; der Uber-Platz ist Zentrum eines neuen Viertels. Wo einst Güterzüge hielten, liegt heute ein Ort für Großveranstaltungen. Richtig war 1.",
-"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain; OpenStreetMap",
-"faktencheck": "bestätigt",
-"id": "518-friedrichshain/v0.9/3",
-"tisch": false
-},
-{
-"facette": "INFRA",
-"charakteristikum": "Straßenbahntunnel unter der Spree",
-"rang": 1,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Friedrichshain",
-"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
-"frage": "Zwischen Stralau und Treptow fuhr bis 1932 eine Straßenbahn durch einen Tunnel unter der Spree. Was sollte der Bau beweisen?",
-"optionen": [
-"Beton wird auch unter Wasser fest.",
-"U-Bahnen lassen sich auch unter Flüssen bauen.",
-"Trinkwasser lässt sich unter Flüssen hindurchleiten.",
-"Gasleitungen bleiben auch unter Wasser dicht."
-],
-"art": "richtig",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Leitungen unter dem Fluss klingen nach einem typischen Ingenieursversuch. Der Spreetunnel sollte aber zeigen, dass U-Bahnen auch unter Flüssen gebaut werden können. Weil immer wieder Spreewasser eindrang, wurde der Verkehr eingestellt, und später wurde der Tunnel zugeschüttet. Heute erinnert vor allem die Tunnelstraße an ihn; wer auf Stralau vorbeikommt, muss genau hinsehen. Richtig war 2.",
-"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain",
-"faktencheck": "korrigiert",
-"id": "518-friedrichshain/v0.9/4",
-"tisch": false
-},
-{
-"facette": "LAGE",
-"charakteristikum": "Volkspark gab den Namen",
-"rang": 4,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Friedrichshain",
-"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
-"frage": "Wovon hat der Ortsteil Friedrichshain seinen Namen?",
-"optionen": [
-"Er stammt von einem königlichen Jagdwald.",
-"Er stammt von einem Gutshof vor der Stadt.",
-"Er stammt von einem Volkspark.",
-"Er stammt von einer Kaserne."
-],
-"art": "richtig",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Das „Hain“ im Namen lässt an einen alten Wald denken. Namensgebend war aber der Volkspark Friedrichshain im Norden, einer der ältesten städtischen Parks Berlins, angelegt zum 100. Jahrestag der Thronbesteigung Friedrichs II. und später um den Neuen Hain erweitert. In einem Ortsteil mit fast 12.800 Einwohnern je Quadratkilometer ist er das grüne Erkennungszeichen. Richtig war 3.",
-"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain",
-"faktencheck": "korrigiert",
-"id": "518-friedrichshain/v0.9/5",
-"tisch": false
-},
-{
-"facette": "GESCHICHTE",
-"charakteristikum": "Fischerdorf Stralau, wechselnde Namen",
-"rang": 6,
-"familie": "B",
-"sorte": "Geschichte",
-"ort": "Friedrichshain",
-"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
-"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
-"optionen": [
-"Die Karl-Marx-Allee hieß früher einmal Stalinallee.",
-"Friedrichshain hieß unter den Nationalsozialisten zeitweise Horst-Wessel-Stadt.",
-"Auf der Halbinsel Stralau lag einst ein Winzerdorf."
-],
-"art": "luege",
-"loesung": 3,
-"rueckseite": "Du hattest [Option] getippt. Winzer wirken in Berlin nicht abwegig, Weinberge gab es in der Mark tatsächlich. Stralau aber war ein mittelalterliches Fischerdorf, naheliegend auf einer Halbinsel zwischen Spree und Rummelsburger Bucht. Das Dorf gab der Stralauer Vorstadt den Namen; heute ist die Halbinsel eine teure Wohnlage am Wasser. Die Lüge war 3.",
-"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain",
-"faktencheck": "unsicher",
-"id": "518-friedrichshain/v0.9/6",
-"tisch": false
-},
-{
-"facette": "LAGE",
-"charakteristikum": "knapp 10 km², sehr dicht",
-"rang": 8,
-"familie": "C",
-"sorte": "Klassiker",
-"ort": "Friedrichshain",
-"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
-"frage": "Wie groß ist die Fläche des Ortsteils Friedrichshain?",
-"optionen": [
-"unter 15 km²",
-"15 bis unter 30 km²",
-"30 bis unter 60 km²",
-"60 km² und mehr"
-],
-"art": "richtig",
-"loesung": 1,
-"rueckseite": "Du hattest [Option] getippt. Wer an Berlin denkt, schätzt leicht zu groß; seine Ortsteile sind aber Stadtviertel. Friedrichshain misst 9,78 Quadratkilometer. Darauf lebten 2015 rund 125.000 Menschen, fast 12.800 je Quadratkilometer, so dicht, dass jeder Park auffällt. Richtig war 1.",
-"quelle": "Wikidata P2046 (Fläche); Wikidata P1082 (Einwohner, Stand 2015-06-30)",
-"faktencheck": "bestätigt",
-"id": "518-friedrichshain/v0.9/7",
-"tisch": false
-},
-{
-"facette": "ALLTAG",
-"charakteristikum": "Glühlampenwerk mit Tausenden Beschäftigten",
-"rang": 3,
-"familie": "A",
-"sorte": "Geschichte",
-"ort": "Friedrichshain",
-"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
-"frage": "In einem Werk im Rudolfkiez arbeiteten zeitweise bis zu 5000 Menschen. Was wurde dort zu DDR-Zeiten hergestellt?",
-"optionen": [
-"Dort wurden Schreibmaschinen gebaut.",
-"Dort wurden Glühlampen hergestellt.",
-"Dort wurden Nähmaschinen gebaut.",
-"Dort wurden Zigaretten gedreht."
-],
-"art": "richtig",
-"loesung": 2,
-"rueckseite": "Du hattest [Option] getippt. Schreibmaschinen klingen nach klassischer Berliner Industrie. Im Rudolfkiez stand aber das Berliner Glühlampenwerk, früher ein Osram-Werk, später Teil des Kombinats NARVA. Das sanierte Gelände heißt heute Oberbaum City und beherbergt vor allem Dienstleister. Wie ein Pilz überragt der Narva-Turm mit gläsernem Aufsatz die Häuser ringsum. Richtig war 2.",
-"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain",
-"faktencheck": "bestätigt",
-"id": "518-friedrichshain/v0.9/8",
-"tisch": false
-},
-{
 "facette": "FREIZEIT",
 "charakteristikum": "altes Programmkino mit eigener Kneipe",
 "rang": 16,
@@ -103073,6 +102890,189 @@ window.QA_DATEN = {
 "quelle": "Landesdenkmalamt Berlin, denkmaldatenbank.berlin.de/daobj.php?obj_dok_nr=09070025; berlin.de/sehenswuerdigkeiten/3559975-3558930-oberbaumbruecke.html (Vermerk: Die Grenzstraßen in Aussage 3 sind nur über Wikipedia wörtlich belegt.)",
 "faktencheck": "korrigiert",
 "id": "518-friedrichshain/v0.9-tief4/4",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "früheres Reichsbahn-Ausbesserungswerk",
+"rang": 7,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Welche dieser vier Anlagen gab es in Friedrichshain?",
+"optionen": [
+"ein Flughafen",
+"eine Trabrennbahn",
+"ein Ausbesserungswerk der Reichsbahn",
+"ein Forschungsreaktor"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Flughafen klingt nicht abwegig, denn Berlin hatte mit Tempelhof einen Flughafen mitten in der Stadt. In Friedrichshain aber lag das RAW-Gelände, ein Reichsbahnausbesserungswerk: eine Werkstatt, in der von 1867 bis 1994 Bahnfahrzeuge repariert wurden. Heute ist das Gelände ein Ort für Kultur und Feiern. Das passt zu einem Ortsteil mit Bahnhöfen wie Ostkreuz, Ostbahnhof und Warschauer Straße. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Bauarbeiter lösten 17. Juni aus",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Am 17. Juni 1953 begann an der heutigen Karl-Marx-Allee ein Aufstand. Wer löste ihn aus?",
+"optionen": [
+"Es waren Studenten der Berliner Universität.",
+"Es waren Bauern aus dem Berliner Umland.",
+"Es waren Offiziere der Volkspolizei.",
+"Es waren Bauarbeiter an der Allee."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Studenten liegen nahe, weil Proteste oft von Hochschulen ausgehen. Ausgelöst haben den Aufstand aber Bauarbeiter der damaligen Stalinallee: Am 16. Juni legten sie aus Protest gegen höhere Arbeitsnormen die Arbeit nieder, am Tag darauf erfasste der Aufstand die ganze DDR. Die Bauten der Allee stehen heute unter Denkmalschutz. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9/2",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Großarena auf früherem Güterbahnhof",
+"rang": 5,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Welches dieser vier Ausflugsziele gibt es in Friedrichshain?",
+"optionen": [
+"eine große Multifunktionsarena",
+"ein Zoo",
+"ein Planetarium",
+"ein Freizeitpark"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Zoo liegt nahe, denn Berlin ist für seine Tiergärten bekannt. In Friedrichshain steht aber die Uber Arena, eine Multifunktionsarena auf dem ehemaligen Ostgüterbahnhof an der Mühlenstraße. Sie gehört zum Mediaspree-Projekt; der Uber-Platz ist Zentrum eines neuen Viertels. Wo einst Güterzüge hielten, liegt heute ein Ort für Großveranstaltungen. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "518-friedrichshain/v0.9/3",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Straßenbahntunnel unter der Spree",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Zwischen Stralau und Treptow fuhr bis 1932 eine Straßenbahn durch einen Tunnel unter der Spree. Was sollte der Bau beweisen?",
+"optionen": [
+"Beton wird auch unter Wasser fest.",
+"U-Bahnen lassen sich auch unter Flüssen bauen.",
+"Trinkwasser lässt sich unter Flüssen hindurchleiten.",
+"Gasleitungen bleiben auch unter Wasser dicht."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Leitungen unter dem Fluss klingen nach einem typischen Ingenieursversuch. Der Spreetunnel sollte aber zeigen, dass U-Bahnen auch unter Flüssen gebaut werden können. Weil immer wieder Spreewasser eindrang, wurde der Verkehr eingestellt, und später wurde der Tunnel zugeschüttet. Heute erinnert vor allem die Tunnelstraße an ihn; wer auf Stralau vorbeikommt, muss genau hinsehen. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9/4",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Volkspark gab den Namen",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Wovon hat der Ortsteil Friedrichshain seinen Namen?",
+"optionen": [
+"Er stammt von einem königlichen Jagdwald.",
+"Er stammt von einem Gutshof vor der Stadt.",
+"Er stammt von einem Volkspark.",
+"Er stammt von einer Kaserne."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Das „Hain“ im Namen lässt an einen alten Wald denken. Namensgebend war aber der Volkspark Friedrichshain im Norden, einer der ältesten städtischen Parks Berlins, angelegt zum 100. Jahrestag der Thronbesteigung Friedrichs II. und später um den Neuen Hain erweitert. In einem Ortsteil mit fast 12.800 Einwohnern je Quadratkilometer ist er das grüne Erkennungszeichen. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain",
+"faktencheck": "korrigiert",
+"id": "518-friedrichshain/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Fischerdorf Stralau, wechselnde Namen",
+"rang": 6,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Die Karl-Marx-Allee hieß früher einmal Stalinallee.",
+"Friedrichshain hieß unter den Nationalsozialisten zeitweise Horst-Wessel-Stadt.",
+"Auf der Halbinsel Stralau lag einst ein Winzerdorf."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Winzer wirken in Berlin nicht abwegig, Weinberge gab es in der Mark tatsächlich. Stralau aber war ein mittelalterliches Fischerdorf, naheliegend auf einer Halbinsel zwischen Spree und Rummelsburger Bucht. Das Dorf gab der Stralauer Vorstadt den Namen; heute ist die Halbinsel eine teure Wohnlage am Wasser. Die Lüge war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain",
+"faktencheck": "unsicher",
+"id": "518-friedrichshain/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "knapp 10 km², sehr dicht",
+"rang": 8,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "Wie groß ist die Fläche des Ortsteils Friedrichshain?",
+"optionen": [
+"unter 15 km²",
+"15 bis unter 30 km²",
+"30 bis unter 60 km²",
+"60 km² und mehr"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Wer an Berlin denkt, schätzt leicht zu groß; seine Ortsteile sind aber Stadtviertel. Friedrichshain misst 9,78 Quadratkilometer. Darauf lebten 2015 rund 125.000 Menschen, fast 12.800 je Quadratkilometer, so dicht, dass jeder Park auffällt. Richtig war 1.",
+"quelle": "Wikidata P2046 (Fläche); Wikidata P1082 (Einwohner, Stand 2015-06-30)",
+"faktencheck": "bestätigt",
+"id": "518-friedrichshain/v0.9/7",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Glühlampenwerk mit Tausenden Beschäftigten",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Friedrichshain",
+"steckbrief": "Berliner Ortsteil mit rund 125.000 Einwohnern, 3 km östlich der Stadtmitte.",
+"frage": "In einem Werk im Rudolfkiez arbeiteten zeitweise bis zu 5000 Menschen. Was wurde dort zu DDR-Zeiten hergestellt?",
+"optionen": [
+"Dort wurden Schreibmaschinen gebaut.",
+"Dort wurden Glühlampen hergestellt.",
+"Dort wurden Nähmaschinen gebaut.",
+"Dort wurden Zigaretten gedreht."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Schreibmaschinen klingen nach klassischer Berliner Industrie. Im Rudolfkiez stand aber das Berliner Glühlampenwerk, früher ein Osram-Werk, später Teil des Kombinats NARVA. Das sanierte Gelände heißt heute Oberbaum City und beherbergt vor allem Dienstleister. Wie ein Pilz überragt der Narva-Turm mit gläsernem Aufsatz die Häuser ringsum. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Berlin-Friedrichshain",
+"faktencheck": "bestätigt",
+"id": "518-friedrichshain/v0.9/8",
 "tisch": false
 }
 ],
@@ -129593,6 +129593,3649 @@ window.QA_DATEN = {
 }
 ],
 "km_vom_vorigen": 4.8
+},
+{
+"slug": "519-langenhagen",
+"name": "Langenhagen",
+"lat": 52.43944,
+"lon": 9.74,
+"karten": [
+{
+"facette": "ALLTAG",
+"charakteristikum": "weltweit erste industrielle CD-Produktion",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Langenhagen",
+"steckbrief": "Stadt mit rund 54.000 Einwohnern, 8 km nördlich von Hannover.",
+"frage": "Ein Werk in Langenhagen schrieb 1982 Technikgeschichte. Womit?",
+"optionen": [
+"Dort liefen weltweit erstmals Videokassetten vom Band.",
+"Dort wurden weltweit erstmals Disketten industriell gefertigt.",
+"Dort entstanden weltweit erstmals Handys in Serie.",
+"Dort begann weltweit die erste industrielle CD-Produktion."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Videokassette und Diskette liegen nahe, weil sie frühe Datenträger waren, aber beide gab es damals längst. Das Werk von PolyGram, später Universal, nahm in Langenhagen die weltweit erste industrielle CD-Produktion auf; später kamen DVDs hinzu, inzwischen ist es geschlossen. Für eine Stadt mit rund 54.000 Einwohnern am Rand Hannovers ist das ein Stück Weltgeschichte der Unterhaltungstechnik. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Langenhagen",
+"faktencheck": "bestätigt",
+"id": "519-langenhagen/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Festnahme Ulrike Meinhofs an der Hauptstraße",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Langenhagen",
+"steckbrief": "Stadt mit rund 54.000 Einwohnern, 8 km nördlich von Hannover.",
+"frage": "1972 wurde das RAF-Mitglied Ulrike Meinhof in Langenhagen festgenommen. Wie kam die Polizei auf sie?",
+"optionen": [
+"Der Mieter ihrer Unterschlupf-Wohnung alarmierte die Polizei.",
+"Eine Nachbarin erkannte sie beim Einkaufen.",
+"Ein abgehörtes Telefonat verriet ihr Versteck.",
+"Ein Taxifahrer erkannte sie vom Fahndungsplakat."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Fahndungsplakat liegt nahe, weil die RAF damals bundesweit gesucht wurde. Tatsächlich wollte Meinhof in der Wohnung des Lehrers Fritz Rodewald an der Walsroder Straße unterkommen. Rodewald verständigte die Polizei, die sie am 15. Juni 1972 festnahm. So gehört die Stadt am Nordrand Hannovers zu einem Kapitel deutscher Zeitgeschichte. Richtig war 1.",
+"quelle": "taz, taz.de/Festnahme-von-Daniela-Klette/!5992296/; bpb, Deutschland-Chronik 1972",
+"faktencheck": "korrigiert",
+"id": "519-langenhagen/v0.9/2",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Polo-Zentrum mit Galopprennbahn",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Langenhagen",
+"steckbrief": "Stadt mit rund 54.000 Einwohnern, 8 km nördlich von Hannover.",
+"frage": "Im Langenhagener Ortsteil Maspe fand 2012 eine Europameisterschaft statt. In welcher Sportart? 1. im Fechten 2. im Polo 3. im Bogenschießen 4. im Ringen",
+"optionen": [
+"Langenhagen ist ein Zentrum des Fechtsports.",
+"Langenhagen ist ein Zentrum des Polo-Sports.",
+"Langenhagen ist ein Zentrum des Bogenschießens.",
+"Langenhagen ist ein Zentrum des Ringens."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Polo wirkt exotisch für eine Stadt vor den Toren Hannovers, doch es passt zu Langenhagens Pferden: Der Niedersächsische Polo-Club in Maspe richtete 2012 die Polo-Europameisterschaft aus, zuvor schon eine Deutsche Meisterschaft. Die Fechter trafen sich 2012 in Legnano, die Bogenschützen in Amsterdam, die Ringer in Belgrad. Dazu kommt die Galopprennbahn Neue Bult. Richtig war 2.",
+"quelle": "Polo+10, Ausgabe 2012/1; Deutscher Polo Verband, Jubiläumsbuch 2012",
+"faktencheck": "korrigiert",
+"id": "519-langenhagen/v0.9/3",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Landesschule der Schornsteinfeger",
+"rang": 7,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Langenhagen",
+"steckbrief": "Stadt mit rund 54.000 Einwohnern, 8 km nördlich von Hannover.",
+"frage": "Welche dieser vier Schulen gibt es in Langenhagen?",
+"optionen": [
+"eine Seefahrtschule",
+"eine Geigenbauschule",
+"eine Schornsteinfegerschule",
+"eine Uhrmacherschule"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Uhrmacher- und Geigenbauschulen verbindet man mit traditionsreichen Handwerksregionen, die Seefahrt mit der Küste – Langenhagen liegt weit davon. In Langenhagen steht dagegen die Schornsteinfegerschule, eine Innungsschule und Außenstelle der BBS 3 der Region Hannover. Lehrlinge aus Niedersachsen, Hamburg und Bremen lernen dort in Blockseminaren die Theorie, an Übungsschornsteinen und Modellheizungen. Richtig war 3.",
+"quelle": "Region Hannover, hannover.de (Berufsbild Schornsteinfeger)",
+"faktencheck": "korrigiert",
+"id": "519-langenhagen/v0.9/4",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Baggersee aus dem Autobahnbau",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Langenhagen",
+"steckbrief": "Stadt mit rund 54.000 Einwohnern, 8 km nördlich von Hannover.",
+"frage": "Der Silbersee ist ein wichtiges Naherholungsziel in Langenhagen. Wie ist er entstanden?",
+"optionen": [
+"Er blieb nach dem Torfstich im Moor zurück.",
+"Er ist ein natürlicher See aus der Eiszeit.",
+"Die Wietze wurde dort zu einem Stausee aufgestaut.",
+"Beim Autobahnbau wurden dort Sand und Kies entnommen."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Moorsee liegt nahe, denn auf dem Stadtgebiet gibt es Moore. Der Silbersee entstand aber 1934/35 beim Bau der Autobahn als Baggersee; in den 1960er-Jahren wurde er zu einer Seeanlage umgebaut. Seinen Namen sollen ihm Piloten gegeben haben, weil er beim Überflug silbrig glänzte. Er liegt im Osten der Stadt nördlich der A 2; eine Klinik und eine Minigolfanlage tragen seinen Namen. Richtig war 4.",
+"quelle": "Region Hannover, hannover.de (Bäderführer Silbersee)",
+"faktencheck": "korrigiert",
+"id": "519-langenhagen/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Stadtname vom kleineren Partner",
+"rang": 6,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Langenhagen",
+"steckbrief": "Stadt mit rund 54.000 Einwohnern, 8 km nördlich von Hannover.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Robert Koch arbeitete in Langenhagen als Assistenzarzt.",
+"Scorpions-Sänger Klaus Meine ging in Langenhagen zur Schule.",
+"Brink war beim Zusammenschluss kleiner als Langenhagen."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Dass eine Stadt nach dem größten Partner heißt, liegt nahe – hier war es umgekehrt. Brink war größer und einwohnerstärker, trotzdem erhielt die neue Gemeinde den Namen Langenhagen; Brinks Rathaus wurde ihr Rathaus. Der Zusammenschluss sollte Eingemeindungswünschen Hannovers entgegenwirken. Brink, Langenforth und Alt-Langenhagen bilden heute zusammen mit Langenhagen-Mitte die Kernstadt. Die Lüge war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Langenhagen",
+"faktencheck": "unsicher",
+"id": "519-langenhagen/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "weitläufige Stadt mit Flughafen und Mooren",
+"rang": 9,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Langenhagen",
+"steckbrief": "Stadt mit rund 54.000 Einwohnern, 8 km nördlich von Hannover.",
+"frage": "Wie viele Einwohner leben in Langenhagen auf einem Quadratkilometer?",
+"optionen": [
+"unter 500",
+"500 bis unter 1.000",
+"1.000 bis unter 2.000",
+"2.000 und mehr"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Direkt neben Hannover erwartet man großstädtische Dichte. Doch Langenhagen ist mit knapp 72 Quadratkilometern weitläufig: Zum Stadtgebiet gehören der Flughafen, Moore und mehrere Ortschaften. So kommen 751 Einwohner auf einen Quadratkilometer – die Dichte einer Mittelstadt, nicht eines Großstadtviertels. Richtig war 2.",
+"quelle": "GRUNDDATEN, berechnet aus Einwohnern (Wikidata P1082, Stand 2025-12-31) und Fläche (Wikidata P2046)",
+"faktencheck": "bestätigt",
+"id": "519-langenhagen/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Pflegeanstalt prägte Ruf des Dorfs",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Langenhagen",
+"steckbrief": "Stadt mit rund 54.000 Einwohnern, 8 km nördlich von Hannover.",
+"frage": "Heidedichter Hermann Löns schrieb, selbst Touristen mieden das Dorf Langenhagen. Was schreckte sie seiner Ansicht nach ab?",
+"optionen": [
+"Die schattenlosen Moorflächen rund um das Dorf.",
+"Die vielen Wirtshäuser voller betrunkener Fuhrleute.",
+"Der Anblick der Kinder der Pflegeanstalt.",
+"Der Rauch und Lärm der Eisenbahn."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Kahle Moore liegen nahe, doch ausgerechnet ein Heidedichter störte sich nicht an der Landschaft. Löns schrieb 1903 in der Hannoverschen Allgemeinen über die Pflegeanstalt: Touristen mieden das Dorf, weil es ihnen den Anblick von „Wesen in erbarmungswürdigem Zustand“ biete. Er sah in der Anstalt ein Hindernis, das jeden Aufschwung lähme. Aus ihr ging die heutige KRH Psychiatrie Langenhagen hervor. Richtig war 3.",
+"quelle": "KRH Psychiatrie Langenhagen, psychiatrie-langenhagen.krh.de/ueber-uns/geschichte",
+"faktencheck": "korrigiert",
+"id": "519-langenhagen/v0.9/8",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Yoko-Ono-Plakataktion in der Kunststadt",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Langenhagen",
+"steckbrief": "Stadt mit rund 54.000 Einwohnern, 8 km nördlich von Hannover.",
+"frage": "Yoko Ono schuf 1994 eine Kunstaktion exklusiv für Langenhagen: hunderte Plakatflächen mit einem Motiv. Welchem?",
+"optionen": [
+"Sie zeigten einen nackten Männerhintern in Schwarz-Weiß.",
+"Sie zeigten ein Friedenszeichen über dem Flughafen.",
+"Sie zeigten Fotos lachender Langenhagener Bürger.",
+"Sie zeigten nur das Wort YES in Großbuchstaben."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Friedens- oder YES-Motiv liegt bei Yoko Ono nahe, und der Titel „A celebration of human being“ klingt freundlich. Tatsächlich zeigten die Plakate in Schwarz-Weiß ein nacktes Männerhinterteil – das erregte bundesweit Aufmerksamkeit. Die Aktion passt zu einer Stadt, deren Mitte und Stadtpark ein Skulpturenpark mit Großskulpturen füllt. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Langenhagen",
+"faktencheck": "unsicher",
+"id": "519-langenhagen/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "495-freisenbruch",
+"anschluss": [
+"Langenhagen hat fast zwanzigmal so viel Fläche wie Freisenbruch.",
+"Die CDU holte 2025 in Langenhagen wie Essen 26,5 Prozent."
+],
+"anschluesse": {
+"495-freisenbruch": [
+"Langenhagen hat fast zwanzigmal so viel Fläche wie Freisenbruch.",
+"Die CDU holte 2025 in Langenhagen wie Essen 26,5 Prozent."
+]
+},
+"ags": "03241010",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Rund 54.000 Einwohner auf knapp 72 Quadratkilometern, 8 km nördlich von Hannover, mit Wietze, Bissendorfer Moor und Silbersee."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Erstmals 1312 als Nienhagen erwähnt, seit 1959 Stadt; im Wappen steht der welfische Löwe."
+},
+{
+"facette": "ALLTAG",
+"text": "Der Flughafen Hannover liegt auf Stadtgebiet und prägt die Wirtschaft; dazu Reemtsma, MTU Maintenance und viele Logistiker."
+},
+{
+"facette": "FREIZEIT",
+"text": "Wasserwelt, Golfpark Hainhaus, Minigolf am Silbersee, Welt der Luftfahrt, Spotterhügel, Bockwindmühle und ein großes Schützenfest."
+},
+{
+"facette": "INFRA",
+"text": "Vier Bahnhöfe: Flughafen, Pferdemarkt, Kaltenweide und Langenhagen Mitte; dazu A 2, A 352 und Stadtbahnlinie 1."
+},
+{
+"facette": "POLITIK",
+"text": "Bei der Bundestagswahl 2025 lag die CDU knapp vor der SPD, die Wahlbeteiligung betrug 81,5 Prozent."
+}
+],
+"km_vom_vorigen": 211.6
+},
+{
+"slug": "520-isernhagen",
+"name": "Isernhagen",
+"lat": 52.43417,
+"lon": 9.85722,
+"karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Bauernhof als Museum",
+"rang": 7,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Isernhagen",
+"steckbrief": "Rund 24.000 Einwohner, 11 km nordöstlich von Hannover.",
+"frage": "Welches dieser vier Dinge gibt es in Isernhagen?",
+"optionen": [
+"eine Sternwarte",
+"eine Pferderennbahn",
+"ein Bauernhaus-Museum",
+"ein Tierpark"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Tierpark läge bei einem Ort dieser Größe nahe, doch Isernhagen zeigt einen Bauernhof: Das Bauernmuseum Wöhler-Dusche-Hof in der Niedernhägener Bauerschaft ist ein Fachhallenhaus aus dem 16. Jahrhundert (Wohnung, Stall und Diele unter einem Dach), noch am ursprünglichen Standort. Dazu gehören Backhaus, Bauerngarten und Korbimkerstand. Der Hof zeigt, wie man in den Bauerschaften früher lebte und wirtschaftete. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Isernhagen; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "520-isernhagen/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Eisenerz im Ortsnamen",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Isernhagen",
+"steckbrief": "Rund 24.000 Einwohner, 11 km nordöstlich von Hannover.",
+"frage": "Woher kommt laut Gemeinde der erste Teil? …",
+"optionen": [
+"Von der Eisenbahn, die den Ort erschloss.",
+"Von Eisvögeln, die an der Wietze brüteten.",
+"Von einer eisernen Brücke über die Wietze.",
+"Vom Eisenerz im Boden der Wietzeniederung."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Die Eisenbahn liegt nahe, weil „Isern“ nach Eisen klingt, doch der Name ist viel älter als jede Bahn. Gemeint ist Raseneisenstein, ein Eisenerz aus der Wietzeniederung; „Hagen“ steht für die Hecken, die früher die Felder der Bauern begrenzten. Im Mittelalter wurde der Stein hier verhüttet, später verbaut: Isernhagen trägt seinen Bodenschatz im Namen. Richtig war 4.",
+"quelle": "Gemeinde Isernhagen, isernhagen.de („Isernhagen jetzt und früher“, „Wappen“)",
+"faktencheck": "korrigiert",
+"id": "520-isernhagen/v0.9/2",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Gabelstapler-Zentrale zwischen Bauerschaften",
+"rang": 4,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Isernhagen",
+"steckbrief": "Rund 24.000 Einwohner, 11 km nordöstlich von Hannover.",
+"frage": "Was davon findet man in Isernhagen?",
+"optionen": [
+"eine Deutschland-Zentrale für Gabelstapler",
+"eine Brauerei",
+"eine Wassermühle",
+"eine Kornbrennerei"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Eine Brauerei oder Mühle passt zum ländlichen Bild der alten Bauerschaften. Doch in der Hohenhorster Bauerschaft sitzt die Deutschland-Zentrale von Toyota Material Handling; die Firma steht für Gabelstapler und Hubwagen. Ein Weltkonzern zwischen Fachwerkhöfen: Das zeigt, dass in Isernhagen nicht nur gewohnt, sondern auch gearbeitet wird. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Isernhagen; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "520-isernhagen/v0.9/3",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Badesee aus Autobahnsand",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Isernhagen",
+"steckbrief": "Rund 24.000 Einwohner, 11 km nordöstlich von Hannover.",
+"frage": "Bei Altwarmbüchen liegt ein großer Badesee mit Sandstränden. Wie ist er entstanden?",
+"optionen": [
+"Ein Damm staut dort die Wietze auf.",
+"Für einen Autobahnbau wurde dort Sand gewonnen.",
+"Er füllt eine alte Torfstichgrube im Moor.",
+"Er ist ein natürlicher See aus der Eiszeit."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Torfstich liegt nahe, denn auch das Altwarmbüchener Moor grenzt an den Ort. Doch der Altwarmbüchener See verdankt sich der A 37, der „Moorautobahn“: Die Sandaufspülungen für ihren Bau hinterließen den See. Heute ist er ein Naherholungsgebiet mit Sandstränden, Segeln und Rudern. Nur ein Viertel davon gehört zu Isernhagen, der Rest zu Hannover. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Isernhagen",
+"faktencheck": "unsicher",
+"id": "520-isernhagen/v0.9/4",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Bahnhof an der „Hasenbahn“",
+"rang": 9,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Isernhagen",
+"steckbrief": "Rund 24.000 Einwohner, 11 km nordöstlich von Hannover.",
+"frage": "Was davon gibt es in Isernhagen?",
+"optionen": [
+"einen Binnenhafen",
+"einen Segelflugplatz",
+"einen Bahnhof",
+"eine Kaserne"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Segelflugplatz wäre in der flachen Landschaft rund um Hannover gut denkbar. Tatsächlich hat Isernhagen einen Bahnhof: in der Hohenhorster Bauerschaft, an der Strecke Hannover–Celle, die den Namen „Hasenbahn“ trägt. Typisch für eine Gemeinde aus mehreren Ortschaften: Altwarmbüchen fährt mit der Stadtbahn nach Hannover, die Hohenhorster Bauerschaft hat den Zug. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Isernhagen; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "520-isernhagen/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Hufeisen und Wietze im Wappen",
+"rang": 6,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Isernhagen",
+"steckbrief": "Rund 24.000 Einwohner, 11 km nordöstlich von Hannover.",
+"frage": "Das Gemeindewappen zeigt eine Welle, Lilien und Hufeisen. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Die Welle im Wappen steht für einen Mühlgraben.",
+"Die Hufeisen im Wappen stehen für Pferdezucht.",
+"Die Lilien im Wappen stammen von einem Adelsgeschlecht."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Mühlgraben klingt plausibel, denn Wellen stehen in Wappen für Wasser aller Art. Gemeint ist aber die Wietze, die alle Ortschaften der Gemeinde miteinander verbindet. Die vier Hufeisen stehen für die Bauerschaften mit ihrer tonangebenden Pferdezucht, die drei Lilien stammen aus dem Wappen der Herren von Cramm. Fluss, Adel und Pferde: Daran erkennt man Isernhagen wieder. Die Lüge war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Isernhagen",
+"faktencheck": "bestätigt",
+"id": "520-isernhagen/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "lockerer Vorort mit viel Land",
+"rang": 8,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Isernhagen",
+"steckbrief": "Rund 24.000 Einwohner, 11 km nordöstlich von Hannover.",
+"frage": "Wie viele Einwohner leben in Isernhagen je Quadratkilometer?",
+"optionen": [
+"unter 500",
+"500 bis unter 1.000",
+"1.000 bis unter 2.000",
+"2.000 und mehr"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Nah an Hannover und mit knapp 24.000 Einwohnern denkt man an dichte Vorstadt. Doch die Gemeinde ist knapp 60 Quadratkilometer groß, so kommen nur 401 Einwohner auf einen Quadratkilometer. Zwischen den Siedlungen bleibt also viel offenes Land, das man beim Vorbeifahren sieht. Richtig war 1.",
+"quelle": "Wikidata P1082 (Stand 2025-12-31) und P2046; Dichte berechnet",
+"faktencheck": "bestätigt",
+"id": "520-isernhagen/v0.9/7",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "kaufkraftstärkste Gemeinde des Landes",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Isernhagen",
+"steckbrief": "Rund 24.000 Einwohner, 11 km nordöstlich von Hannover.",
+"frage": "Welchen Platz belegt Isernhagen bei der Kaufkraft je Einwohner unter allen Städten und Gemeinden der Region Hannover? 8. 1.",
+"optionen": [
+"Isernhagen liegt auf Platz 20.",
+"Isernhagen liegt auf Platz",
+"Isernhagen liegt auf Platz",
+"Isernhagen liegt auf Platz 3."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein guter Platz liegt nahe, weil Vororte großer Städte oft wohlhabend sind; ganz vorn klingt zu kühn. Doch Isernhagen hat die höchste Kaufkraft je Einwohner unter allen Kommunen der Region Hannover, noch vor Burgwedel, der Wedemark und der Landeshauptstadt selbst. Wer hier wohnt, hat im Schnitt deutlich mehr Geld zum Ausgeben als der Durchschnitt der Region. Richtig war 3.",
+"quelle": "Region Hannover, Kommunalsteckbrief Isernhagen; IHK Hannover, Strukturanalyse Einzelhandel 2024",
+"faktencheck": "korrigiert",
+"id": "520-isernhagen/v0.9/8",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Gemeindemitte auf freiem Feld",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Isernhagen",
+"steckbrief": "Rund 24.000 Einwohner, 11 km nordöstlich von Hannover.",
+"frage": "Warum dort? 1. Dort mündet die Wietze in die Aller. 2. Dort liegt der Mittelpunkt der Gemeinde. 3. Dort endet die Stadtbahn aus Hannover. 4. Dort kreuzen sich zwei Autobahnen.",
+"optionen": [
+"Dort lag einst ein verlassenes Dorf.",
+"Dort liegt die Mitte zwischen allen Ortschaften.",
+"Dort stand die erste Kirche der Gemeinde.",
+"Dort trafen sich früher die Bauerschaften zum Gericht."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Ort, an dem Wege oder Verkehr zusammenlaufen, liegt nahe, doch hier treffen sich nur Feldwege. Der Findling markiert den Mittelpunkt der Gemeinde zwischen Kircher Bauerschaft, Farster Bauerschaft und Altwarmbüchen. Die Bürgerstiftung setzte ihn 2014 und pflanzte daneben sieben Bäume, einen für jede Ortschaft. Eine Mitte auf freiem Feld passt zu einer Gemeinde, die aus mehreren Dörfern zusammengewachsen ist. Richtig war 2.",
+"quelle": "Gemeinde Isernhagen, Broschüre Landschaftserlebnispfad (isernhagen.de); isernhagen.de „Wappen“",
+"faktencheck": "korrigiert",
+"id": "520-isernhagen/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "519-langenhagen",
+"anschluss": [
+"Isernhagens Wahlbeteiligung 2025 lag mit 87,7 Prozent über Langenhagens 81,5.",
+"Isernhagen liegt in der Einflugschneise des Flughafens in Langenhagen."
+],
+"anschluesse": {
+"519-langenhagen": [
+"Isernhagens Wahlbeteiligung 2025 lag mit 87,7 Prozent über Langenhagens 81,5.",
+"Isernhagen liegt in der Einflugschneise des Flughafens in Langenhagen."
+]
+},
+"ags": "03241008",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Rund 24.000 Einwohner auf knapp 60 Quadratkilometern, 58 Meter hoch, 11 Kilometer nordöstlich von Hannover, mit Wietze und Altwarmbüchener Moor."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Sieben Ortschaften, darunter vier alte Bauerschaften; die heutige Gemeinde entstand 1974 und hieß zuerst Warmbüchen."
+},
+{
+"facette": "ALLTAG",
+"text": "Deutschland-Zentrale von Toyota Material Handling, dazu das Islandpferdegestüt Basselthof und der Reitbetrieb Hof Borstolde."
+},
+{
+"facette": "FREIZEIT",
+"text": "Altwarmbüchener See, Hallenbad, Golfplätze, Hochseilgarten, Bauernmuseum, Kulturzentrum Isernhagenhof und Radrouten der Region Hannover."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof Isernhagen, Stadtbahnlinie 3 nach Altwarmbüchen, Autobahnkreuz Hannover/Kirchhorst nahe A 2, A 7 und A 37."
+},
+{
+"facette": "POLITIK",
+"text": "Bei der Bundestagswahl 2025 lag die CDU mit 35,4 Prozent vorn; die Wahlbeteiligung lag mit 87,7 Prozent deutlich über dem Landeswert von 83,4."
+}
+],
+"km_vom_vorigen": 8.0
+},
+{
+"slug": "521-burgwedel",
+"name": "Burgwedel",
+"lat": 52.49997,
+"lon": 9.86669,
+"karten": [
+{
+"facette": "ALLTAG",
+"charakteristikum": "Rossmann-Zentrale in der Kleinstadt",
+"rang": 1,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Burgwedel",
+"steckbrief": "Stadt mit gut 20.000 Einwohnern, 17 km nordöstlich von Hannover.",
+"frage": "Welches dieser vier Dinge gibt es in Burgwedel?",
+"optionen": [
+"ein Hallenbad",
+"einen Verkehrsflughafen",
+"die Zentrale einer Drogeriemarktkette",
+"eine Universität"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Hallenbad erwartet man in einer Stadt dieser Größe eher als eine Konzernzentrale, doch Burgwedel hat nur ein Freibad. Der Flughafen Hannover liegt in Langenhagen. In Burgwedel sitzt dagegen die Zentrale der Drogeriemarktkette Rossmann, gegründet von Dirk Roßmann. Für eine Stadt mit gut 20.000 Einwohnern ist das ein großer Name und ein wichtiger Arbeitgeber am Ort. Richtig war 3.",
+"quelle": "rossmann.de (Impressum); hannover.de (Bäderführer)",
+"faktencheck": "korrigiert",
+"id": "521-burgwedel/v0.9/2",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Ausflugssee aus altem Torfstich",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Burgwedel",
+"steckbrief": "Stadt mit gut 20.000 Einwohnern auf 61 m Höhe, 17 km nordöstlich von Hannover.",
+"frage": "Der Würmsee in Burgwedel dient Ausflüglern aus der Umgebung. Wie ist er entstanden?",
+"optionen": [
+"Er ist ein Baggersee aus dem Kiesabbau.",
+"Er wurde als Löschteich für das Dorf gegraben.",
+"Die Wietze wird dort hinter einem Wehr gestaut.",
+"Er entstand dort, wo Torf gestochen wurde."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Baggersee liegt nahe, denn Burgwedel hat auch einen: den Springhorstsee aus dem Sand- und Kiesabbau. Der Würmsee aber entstand durch Torfstechen und ist schon mehrfach weitgehend trockengefallen. Er passt in die Landschaft: Kienmoor, Trunnenmoor und Oldhorster Moor stehen in Burgwedel unter Schutz. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Burgwedel",
+"faktencheck": "unsicher",
+"id": "521-burgwedel/v0.9/3",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Opels Raketenschlitten auf Reichsbahngleisen",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Burgwedel",
+"steckbrief": "Stadt mit gut 20.000 Einwohnern, 17 km nordöstlich von Hannover.",
+"frage": "1928 nutzte Opel eine Reichsbahnstrecke bei Burgwedel für einen Versuch mit einem unbemannten Schlitten. Womit fuhr er?",
+"optionen": [
+"Er fuhr mit einem Opel-Automotor.",
+"Er fuhr mit einem Raketenantrieb.",
+"Er fuhr mit einem Elektromotor und Akkus.",
+"Er fuhr mit einer kleinen Dampfmaschine."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Bei Opel denkt man an Automotoren, doch für den Versuch auf der Reichsbahnstrecke bekam der Schlitten einen Raketenantrieb und fuhr ohne Menschen an Bord. Für eine Stadt vor den Toren Hannovers ist das ein unerwartetes Kapitel: Raketentechnik auf Gleisen bei Burgwedel. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Burgwedel",
+"faktencheck": "bestätigt",
+"id": "521-burgwedel/v0.9/5",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "an Hannover gehängt: Wasser, Autobahn",
+"rang": 3,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Burgwedel",
+"steckbrief": "Stadt mit gut 20.000 Einwohnern, 17 km nordöstlich von Hannover.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Eine Autobahn führt durch das Gebiet der Stadt.",
+"Eine Straßenbahn aus Hannover endet heute in Großburgwedel.",
+"Hannover bezieht Trinkwasser aus einem Wasserwerk in Fuhrberg."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Am Wasserwerk zweifelt man am ehesten, doch Fuhrberg gehört zu Hannovers wichtigsten Wasserwerken, und die Autobahn führt durchs Stadtgebiet. Gelogen ist die Straßenbahn: Sie fuhr früher wirklich von Hannover bis Großburgwedel, doch spätestens 1961 waren alle alten Außenstrecken auf Busse umgestellt. Heute hängt Burgwedel über Autobahn, Bahnhof und Trinkwasser an Hannover. Die Lüge war 2.",
+"quelle": "hannover.de (Geschichte der Straßenbahn); enercity",
+"faktencheck": "korrigiert",
+"id": "521-burgwedel/v0.9/6",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Kleinstadt mit viel Fläche",
+"rang": 7,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Burgwedel",
+"steckbrief": "Stadt in der Region Hannover, gut 150 km² groß, 17 km nordöstlich von Hannover.",
+"frage": "Wie viele Menschen leben in der Stadt Burgwedel?",
+"optionen": [
+"unter 10.000",
+"10.000 bis unter 15.000",
+"15.000 bis unter 20.000",
+"20.000 und mehr"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Wer bei Burgwedel an Dörfer vor Hannover denkt, schätzt leicht zu niedrig: Die Stadt hat 20.328 Einwohner (Stand 31.12.2025). Auf knapp 153 Quadratkilometern sind das nur rund 133 Menschen je Quadratkilometer – zwischen den Ortsteilen bleibt viel Platz. Richtig war 4.",
+"quelle": "Wikidata P1082, Stand 2025-12-31; Wikidata P2046",
+"faktencheck": "bestätigt",
+"id": "521-burgwedel/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Wolf im Wappen, Löns-Schauplatz",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Burgwedel",
+"steckbrief": "Stadt mit gut 20.000 Einwohnern, 17 km nordöstlich von Hannover.",
+"frage": "Das Stadtwappen zeigt einen Wolfskopf und eine Wolfsangel. Wo findet sich sein Vorbild?",
+"optionen": [
+"Es stammt aus einem Märchen der Brüder Grimm.",
+"Es stammt aus einer Bildergeschichte Wilhelm Buschs.",
+"Es stammt aus einer Bauernchronik von Hermann Löns.",
+"Es stammt aus einer Ballade der Droste-Hülshoff."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Beim Wolf denkt man zuerst an Grimms Märchen. Das Vorbild steht aber in Hermann Löns' Bauernchronik „Der Wehrwolf“, deren Handlung im Gebiet des heutigen Burgwedel spielt. Wolfskopf und Wolfsangel, ein alter Eisenhaken zum Wolfsfang, gehen zudem auf den früheren Landkreis Burgdorf zurück. So erinnert das Wappen daran, dass Burgwedel Schauplatz eines Buches ist. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Burgwedel",
+"faktencheck": "bestätigt",
+"id": "521-burgwedel/v0.9/8",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Domfrontplatz am Rathaus",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Burgwedel",
+"steckbrief": "Stadt mit gut 20.000 Einwohnern, 17 km nordöstlich von Hannover.",
+"frage": "In Burgwedel gibt es einen Domfrontplatz. Er trägt den Namen der französischen Partnerstadt. In welcher Region liegt sie?",
+"optionen": [
+"Sie liegt in der Normandie.",
+"Sie liegt in der Bretagne.",
+"Sie liegt im Elsass.",
+"Sie liegt in Burgund."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Das Elsass liegt nahe, weil es an Deutschland grenzt. Die Partnerstadt ist aber Domfront, heute Domfront en Poiraie, in der Normandie. Die Partnerschaft besteht seit 1996, und mit dem Domfrontplatz ist sie im Verwaltungssitz Großburgwedel mitten im Ort zu sehen. Richtig war 1.",
+"quelle": "Stadt Burgwedel (serviceportal.burgwedel.de, Städtepartnerschaft)",
+"faktencheck": "korrigiert",
+"id": "521-burgwedel/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "520-isernhagen",
+"anschluss": [
+"Burgwedel hat mehr als doppelt so viel Fläche wie Isernhagen.",
+"Isernhagen hat gut 3.600 Einwohner mehr als Burgwedel."
+],
+"anschluesse": {
+"520-isernhagen": [
+"Burgwedel hat mehr als doppelt so viel Fläche wie Isernhagen.",
+"Isernhagen hat gut 3.600 Einwohner mehr als Burgwedel."
+]
+},
+"ags": "03241004",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Stadt 17 km nordöstlich von Hannover, 61 m hoch, knapp 153 km², mit Wietze, Kienmoor, Trunnenmoor und Staatsforst Fuhrberg."
+},
+{
+"facette": "GESCHICHTE",
+"text": "1974 aus sieben Dörfern gebildet, darunter Groß- und Kleinburgwedel, Wettmar und Fuhrberg; seit 2003 Stadt."
+},
+{
+"facette": "ALLTAG",
+"text": "Rund 20.000 Einwohner, Rossmann-Zentrale, IKEA an der A7, dazu Firmen wie KIND-Hörgeräte und Lauda."
+},
+{
+"facette": "FREIZEIT",
+"text": "Freibad, Golfplatz, Bockwindmühle Wettmar, Springhorstsee und Würmsee, dazu Radrouten der Region Hannover."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof Großburgwedel an der Strecke Hannover–Celle, Autobahn A7, KRH Klinikum Großburgwedel, Gymnasium und Gesamtschule."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: Wahlbeteiligung 88,2 Prozent, fast fünf Punkte über Niedersachsen; CDU vorn mit 35,9 Prozent."
+}
+],
+"km_vom_vorigen": 7.3
+},
+{
+"slug": "522-adelheidsdorf",
+"name": "Adelheidsdorf",
+"lat": 52.56556,
+"lon": 10.06056,
+"karten": [
+{
+"facette": "ALLTAG",
+"charakteristikum": "Autozulieferer als großer Arbeitgeber",
+"rang": 3,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Adelheidsdorf",
+"steckbrief": "Gemeinde mit rund 2.700 Einwohnern, 31 km nordöstlich von Hannover.",
+"frage": "Welches dieser vier Dinge gibt es in Adelheidsdorf?",
+"optionen": [
+"ein Autozulieferer",
+"eine Brauerei",
+"eine Kurklinik",
+"eine Windmühle"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Eine Windmühle liegt im flachen Land nahe, ein Autozulieferer im Dorf weniger. Doch in Adelheidsdorf sitzt ein Autozulieferer: Er hieß lange Stankiewicz GmbH und wurde 2009 nach einer Insolvenz von IAC übernommen. Für ein Dorf mit rund 2.700 Einwohnern ist ein solches Werk ungewöhnlich. Richtig war 1.",
+"quelle": "Plasteurope, plasteurope.com/news/detail.asp?id=212983; European Rubber Journal; Einwohner: Wikidata P1082, Stand 2025-12-31",
+"faktencheck": "korrigiert",
+"id": "522-adelheidsdorf/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "dieselbe Namenspatin wie Adelaide",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Adelheidsdorf",
+"steckbrief": "Gemeinde mit rund 2.700 Einwohnern, 31 km nordöstlich von Hannover.",
+"frage": "Adelheidsdorfs Namenspatin gab auch der südaustralischen Hauptstadt ihren Namen. Wer war sie?",
+"optionen": [
+"Sie war die Frau des Dorfgründers.",
+"Sie war eine Königin von Hannover.",
+"Sie war eine Heilige des Mittelalters.",
+"Sie war die erste Lehrerin im Dorf."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Eine Heilige liegt nahe, denn viele Orte tragen den Namen eines Kirchenpatrons. Adelheidsdorf ist aber nach Adelheid von Sachsen-Meiningen benannt, Königin von Hannover, Großbritannien und Irland. Nach ihr ist auch die südaustralische Hauptstadt Adelaide benannt. So teilt ein Dorf mit rund 2.700 Einwohnern seine Namenspatin mit einer Großstadt am anderen Ende der Welt. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Adelheidsdorf; Einwohner: Wikidata P1082, Stand 2025-12-31",
+"faktencheck": "unsicher",
+"id": "522-adelheidsdorf/v0.9/2",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Hengstprüfung des Landgestüts Celle",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Adelheidsdorf",
+"steckbrief": "Gemeinde mit rund 2.700 Einwohnern, 31 km nordöstlich von Hannover.",
+"frage": "In Adelheidsdorf steht eine Einrichtung des Niedersächsischen Landgestüts Celle. Wozu dient sie?",
+"optionen": [
+"Dort werden Polizeipferde ausgebildet.",
+"Dort finden regelmäßig Galopprennen statt.",
+"Dort verbringen alte Pferde ihr Gnadenbrot.",
+"Dort werden Hengste geprüft."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Bei einem Landgestüt denkt man leicht an Rennen oder Polizeipferde. In Adelheidsdorf sitzt aber die Hengstprüfungsanstalt des Niedersächsischen Landgestüts Celle, eine Prüfeinrichtung für Pferde. Für ein Dorf mit rund 2.700 Einwohnern ist das ungewöhnlich: Die Anstalt erfüllt eine Aufgabe weit über den Ort hinaus. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Adelheidsdorf; Einwohner: Wikidata P1082, Stand 2025-12-31",
+"faktencheck": "bestätigt",
+"id": "522-adelheidsdorf/v0.9/4",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Siedlerdorf im Wietzenbruch",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Adelheidsdorf",
+"steckbrief": "Gemeinde mit rund 2.700 Einwohnern, 31 km nordöstlich von Hannover.",
+"frage": "Adelheidsdorf entstand, als Siedler den Wietzenbruch urbar machten. Woher kamen die ersten Siedler?",
+"optionen": [
+"Sie kamen aus Hannover und Westfalen.",
+"Sie kamen aus Schlesien und Pommern.",
+"Sie kamen aus der Pfalz und Hessen.",
+"Sie kamen aus Holland und Flandern."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Holland liegt nahe, denn Moore wurden oft von Niederländern urbar gemacht. Die Siedler im Wietzenbruch kamen aber aus dem Königreich Hannover und aus Westfalen. Ein Bruch ist feuchtes, oft sumpfiges Land; aus solchem Land entstand ein Dorf, das heute rund 2.700 Einwohner zählt. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Adelheidsdorf; Einwohner: Wikidata P1082, Stand 2025-12-31",
+"faktencheck": "korrigiert",
+"id": "522-adelheidsdorf/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "junges Siedlerdorf ohne eigene Schule",
+"rang": 5,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Adelheidsdorf",
+"steckbrief": "Gemeinde mit rund 2.700 Einwohnern, 31 km nordöstlich von Hannover.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Im heutigen Großmoor siedelte einst ein Freikorps.",
+"Ein früherer Dorflehrer gab später Lesebücher heraus.",
+"Die Siedlerkinder hatten von Anfang an eine Dorfschule."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Das Freikorps klingt erfunden, stimmt aber: Kurt Kühmes Freiwilligenverband aus der Zeit nach dem Ersten Weltkrieg siedelte im heutigen Großmoor. Auch Ernst Quietmeyer, einst Lehrer im Dorf, gab später Lesebücher heraus. Gelogen ist die Schule: Anfangs gingen die Kinder in Westercelle zur Schule, erst später bekam das Dorf einen eigenen Lehrer. Ein junges Siedlerdorf musste sich seine Einrichtungen erst schaffen. Die Lüge war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Adelheidsdorf",
+"faktencheck": "unsicher",
+"id": "522-adelheidsdorf/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "viel Fläche, wenige Einwohner",
+"rang": 8,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Adelheidsdorf",
+"steckbrief": "Gemeinde im Landkreis Celle mit rund 2.700 Einwohnern, 31 km nordöstlich von Hannover.",
+"frage": "Wie groß ist das Gemeindegebiet von Adelheidsdorf?",
+"optionen": [
+"unter 10 km²",
+"10 bis unter 25 km²",
+"25 bis unter 45 km²",
+"45 km² und mehr"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Bei knapp 2.700 Einwohnern denkt man an ein kleines Gemeindegebiet. Doch Adelheidsdorf umfasst 33,27 Quadratkilometer. Mit rund 81 Einwohnern je Quadratkilometer ist die Gemeinde weit dünner besiedelt als der deutsche Durchschnitt. Richtig war 3.",
+"quelle": "Wikidata P2046; Einwohner: Wikidata P1082, Stand 2025-12-31; Dichte berechnet aus Einwohnern und Fläche",
+"faktencheck": "bestätigt",
+"id": "522-adelheidsdorf/v0.9/7",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "alte Bundesstraße wurde zur Kreisstraße",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Adelheidsdorf",
+"steckbrief": "Gemeinde mit rund 2.700 Einwohnern, 31 km nordöstlich von Hannover.",
+"frage": "Die Bundesstraße 3 zwischen Hannover und Celle verlief früher durch Adelheidsdorf. Was geschah dort nach dem Bau der Ostumgehung Celle?",
+"optionen": [
+"Sie wurde auf vier Spuren ausgebaut.",
+"Sie wurde zur Kreisstraße herabgestuft.",
+"Sie wurde in einen Tunnel verlegt.",
+"Sie wurde zur Fahrradstraße umgebaut."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Ausbau liegt nahe, denn die Strecke verbindet Hannover und Celle. Seit der Ostumgehung Celle ist die alte Bundesstraße im Bereich Adelheidsdorf aber die Kreisstraße 84, und der Ort ist vom Durchgangsverkehr entlastet. Das Dorf an der alten Verbindung Hannover–Celle ist dadurch ruhiger geworden. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Adelheidsdorf",
+"faktencheck": "bestätigt",
+"id": "522-adelheidsdorf/v0.9/8",
+"tisch": false
+}
+],
+"anschluss_von": "521-burgwedel",
+"anschluss": [
+"Burgwedel und Adelheidsdorf hatten 2025 dieselbe Wahlbeteiligung: 88,2 Prozent.",
+"Burgwedel hat fast achtmal so viele Einwohner wie Adelheidsdorf."
+],
+"anschluesse": {
+"521-burgwedel": [
+"Burgwedel und Adelheidsdorf hatten 2025 dieselbe Wahlbeteiligung: 88,2 Prozent.",
+"Burgwedel hat fast achtmal so viele Einwohner wie Adelheidsdorf."
+]
+},
+"ags": "03351001",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Auf 41 Metern Höhe, 31 km nordöstlich von Hannover, rund 33 km² groß; die Aue fließt durchs Gemeindegebiet."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Siedlerdorf aus dem 19. Jahrhundert, benannt nach Königin Adelheid; Ortsteile Dasselsbruch und Großmoor, dazu das Herrenhaus Dasselsbruch."
+},
+{
+"facette": "ALLTAG",
+"text": "Autozulieferer IAC als bedeutender Arbeitgeber, Hengstprüfungsanstalt des Landgestüts Celle, Milchviehbetrieb Hof Boldt in Großmoor."
+},
+{
+"facette": "FREIZEIT",
+"text": "Museum Torfstich, Fußballanlage Großmoor, dazu die Radwege Regionsroute 10, Kulturroute Hannover und Erdöl-Route."
+},
+{
+"facette": "INFRA",
+"text": "Bahnstrecken Lehrte–Hamburg-Harburg und Hannover–Celle, nächster Bahnhof Ehlershausen; Busse nach Celle; Kennzeichen CE."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: CDU vorn, AfD auf Platz zwei; Wahlbeteiligung 88,2 Prozent, fast fünf Punkte über dem Landesschnitt."
+}
+],
+"km_vom_vorigen": 15.0
+},
+{
+"slug": "523-celle",
+"name": "Celle",
+"lat": 52.62556,
+"lon": 10.0825,
+"karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "barockes Hoftheater, noch bespielt",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Celle",
+"steckbrief": "Stadt mit rund 67.000 Einwohnern, 37 km nordöstlich von Hannover.",
+"frage": "Im Celler Schloss wird bis heute Theater gespielt. Wie hat dieses Schlosstheater angefangen?",
+"optionen": [
+"Celler Kaufleute stifteten es als Stadttheater.",
+"Die britische Garnison richtete es nach Kriegsende ein.",
+"Es begann als Schulbühne einer Lateinschule.",
+"Es entstand als barockes Hoftheater der Residenz."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Eine Stiftung von Kaufleuten liegt nahe, denn so entstanden viele Stadttheater. In Celle aber begann es als barockes Hoftheater, als die Herzöge noch im Schloss residierten. Wer am Schloss vorbeifährt, passiert also eine Bühne, deren Anfänge in der Barockzeit liegen. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.celle.de/Stadt/Über-Celle/Stadtgeschichte/",
+"faktencheck": "korrigiert",
+"id": "523-celle/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "vom Staat fingierter Anschlag",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Celle",
+"steckbrief": "Stadt mit rund 67.000 Einwohnern, 37 km nordöstlich von Hannover.",
+"frage": "1978 klaffte ein Loch in der Außenmauer der Celler Justizvollzugsanstalt, das „Celler Loch“. Wer steckte dahinter?",
+"optionen": [
+"Der Verfassungsschutz täuschte einen Anschlag vor.",
+"Eine Terrorgruppe wollte Gefangene befreien.",
+"Häftlinge sprengten sich mit Schmuggelsprengstoff frei.",
+"Bauarbeiter lösten versehentlich eine Sprengung aus."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Eine Terrorgruppe liegt nahe, denn genau so sollte es aussehen: wie ein Befreiungsversuch der RAF. Doch der Anschlag vom 25. Juli 1978 war fingiert. Der niedersächsische Verfassungsschutz hatte ihn inszeniert, um V-Leute in die RAF-Szene einzuschleusen. Als das 1986 herauskam, wurde es zum politischen Skandal, und ein Untersuchungsausschuss befasste sich damit. Richtig war 1.",
+"quelle": "taz, taz.de/Niedersachsen-vor-43-Jahren/!5804723/",
+"faktencheck": "korrigiert",
+"id": "523-celle/v0.9/2",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Erdölbohrbranche, „Houston Europas“",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Celle",
+"steckbrief": "Stadt mit rund 67.000 Einwohnern, 37 km nordöstlich von Hannover.",
+"frage": "Celle gilt als das „Houston Europas“. Wofür steht dieser Beiname?",
+"optionen": [
+"Der Beiname meint Celles Zulieferer der Raumfahrt.",
+"Der Beiname meint Celles Erdöl- und Erdgasbohrindustrie.",
+"Der Beiname meint die Rinderzucht der Allerniederung.",
+"Der Beiname meint Celles heiße, trockene Heidesommer."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Bei Houston denkt man schnell an die Raumfahrt, doch gemeint ist die andere Seite der texanischen Stadt: Erdöl und Erdgas. Laut Stadt gilt Celle wegen über 50 Unternehmen der Erdöl-, Erdgasbohr- und Serviceindustrie als „Houston Europas“. Sogar die TU Clausthal hat hier ihr Forschungszentrum Drilling Simulator. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.celle.de/Wirtschaft/",
+"faktencheck": "korrigiert",
+"id": "523-celle/v0.9/3",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Rathaus in ehemaliger Kaserne",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Celle",
+"steckbrief": "Stadt mit rund 67.000 Einwohnern, 37 km nordöstlich von Hannover.",
+"frage": "Celles Stadtverwaltung sitzt im Neuen Rathaus, einem langen neugotischen Backsteinbau. Als was wurde das Gebäude errichtet?",
+"optionen": [
+"Es entstand als Zuchthaus der Region.",
+"Es entstand als Fabrik für Druckfarben.",
+"Es entstand als Lehrerseminar mit Internat.",
+"Es entstand als Kaserne für Infanterie."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Zuchthaus liegt nahe, denn der lange, strenge Backsteinbau wirkt abweisend. Errichtet wurde er aber als Infanteriekaserne, nach dem Zweiten Weltkrieg nutzten ihn britische Streitkräfte, heute sitzt darin die Stadtverwaltung. Die meisten Celler nannten ihn Heidekaserne: Wo einst Soldaten wohnten, wird heute Celle verwaltet. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.celle.de/Stadt/Stadtverwaltung/Das-Neue-Rathaus/Zur-Vorgeschichte/",
+"faktencheck": "korrigiert",
+"id": "523-celle/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "früh evangelisch durch Ernst den Bekenner",
+"rang": 9,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Celle",
+"steckbrief": "Stadt mit rund 67.000 Einwohnern, 37 km nordöstlich von Hannover.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Ernst der Bekenner verhinderte die Reformation in Celle.",
+"Hugenotten aus Frankreich fanden in Celle Zuflucht.",
+"Albrecht Thaer gründete in Celle eine landwirtschaftliche Versuchsanstalt."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Thaer wirkt am ehesten erfunden, weil sein Name wenigen etwas sagt; die Stadt nennt ihn ihren größten Sohn. Gelogen war Satz 1: Ernst der Bekenner führte die Reformation in Celle durch und baute die Stadt zur Festung aus. Ein Denkmal erinnert bis heute an den Herzog. Die Lüge war 1.",
+"quelle": "Gemeinde-Webseite, www.celle.de/Stadt/Über-Celle/Stadtgeschichte/; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "523-celle/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "weites Stadtgebiet mit Moor und Heide",
+"rang": 10,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Celle",
+"steckbrief": "Stadt mit rund 67.000 Einwohnern, 37 km nordöstlich von Hannover.",
+"frage": "Zum Stadtgebiet gehören Bahnhöfe und Haltepunkte wie Scheuen, Hustedt und Altencelle. Wie groß ist das Stadtgebiet von Celle?",
+"optionen": [
+"unter 90 km²",
+"90 bis unter 180 km²",
+"180 bis unter 270 km²",
+"270 km² und mehr"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Wer nur an die Altstadt denkt, schätzt leicht zu klein. Celle umfasst rund 176 Quadratkilometer; dazu gehören Moore, Teile der Südheide und die Allerniederung. Bei knapp 67.000 Einwohnern kommen rund 380 auf jeden Quadratkilometer, für eine Stadt dieser Größe viel Platz. Richtig war 2.",
+"quelle": "Wikidata P2046; Einwohner Wikidata P1082, Stand 2025-12-31; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "523-celle/v0.9/7",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "unzerstörte Fachwerkaltstadt",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Celle",
+"steckbrief": "Stadt mit rund 67.000 Einwohnern, 37 km nordöstlich von Hannover.",
+"frage": "Celles Altstadt zählt über 400 Fachwerkhäuser. Wie kam sie durch den Zweiten Weltkrieg?",
+"optionen": [
+"Sie wurde zerstört und originalgetreu wieder aufgebaut.",
+"Ein Großbrand nach Bombenangriffen vernichtete ihren Kern.",
+"Sie überstand den Krieg unbeschädigt.",
+"Artilleriebeschuss bei Kriegsende beschädigte viele Häuser schwer."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Zerstörung liegt nahe, denn auch Celle wurde bombardiert: Beim Luftangriff vom 8. April 1945 fielen Bomben vor allem auf den Güterbahnhof. Die Altstadt aber blieb weitgehend unversehrt. Darum stehen dort bis heute Hunderte originale Fachwerkhäuser. Wer durch die Altstadt geht, läuft also durch echte, nicht nachgebaute Geschichte. Richtig war 3.",
+"quelle": "leinetal24, leinetal24.de (Artikel 94174338)",
+"faktencheck": "korrigiert",
+"id": "523-celle/v0.9/8",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Justizstadt statt Residenzstadt",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Celle",
+"steckbrief": "Stadt mit rund 67.000 Einwohnern, 37 km nordöstlich von Hannover.",
+"frage": "Celle ist Sitz eines Oberlandesgerichts. Warum kam das hohe Gericht in diese Stadt?",
+"optionen": [
+"Es war ein Ausgleich für die verlorene Residenz.",
+"Die Briten verlegten es nach dem Krieg hierher.",
+"Ein Celler Jurist stiftete es seiner Heimatstadt.",
+"Es sollte die Celler Gefängnisse beaufsichtigen."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Die Nachkriegszeit liegt nahe, denn damals wurden viele Behörden neu verteilt. Doch das Gericht kam als Ausgleich dafür, dass Celle nach dem Tod des letzten Herzogs seine Rolle als Residenz verlor; damals hieß es Oberappellationsgericht. Aus der Herzogsstadt wurde so eine Stadt der Justiz. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.celle.de/Stadt/Über-Celle/Stadtgeschichte/",
+"faktencheck": "korrigiert",
+"id": "523-celle/v0.9/9",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "verbannte dänische Königin im Schloss",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Celle",
+"steckbrief": "Stadt mit rund 67.000 Einwohnern, 37 km nordöstlich von Hannover.",
+"frage": "Im Celler Schloss wohnte einst Caroline Mathilde, Königin von Dänemark und Schwester König Georgs III. Warum kam sie nach Celle?",
+"optionen": [
+"Sie heiratete einen Herzog von Celle.",
+"Sie kam freiwillig zur Erholung an die Aller.",
+"Sie floh vor einer Seuche in Dänemark.",
+"Sie wurde nach Celle verbannt."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Eine Heirat liegt nahe, denn Celle war lange Sitz von Herzögen. Doch die Residenzzeit war da längst vorbei: Caroline Mathilde wurde nach Celle verbannt, bewohnte Räume im Schloss und starb wenige Jahre später. Sie liegt in der Celler Fürstengruft, und ein Denkmal erinnert in der Stadt an die verbannte Königin. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.celle.de/Stadt/Über-Celle/Stadtgeschichte/; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "523-celle/v0.9/10",
+"tisch": false
+}
+],
+"anschluss_von": "522-adelheidsdorf",
+"anschluss": [
+"Adelheidsdorf hatte 2025 neun Punkte mehr Wahlbeteiligung als Celle.",
+"Celles Stadtgebiet ist gut fünfmal so groß wie Adelheidsdorfs Gemeindegebiet."
+],
+"anschluesse": {
+"522-adelheidsdorf": [
+"Adelheidsdorf hatte 2025 neun Punkte mehr Wahlbeteiligung als Celle.",
+"Celles Stadtgebiet ist gut fünfmal so groß wie Adelheidsdorfs Gemeindegebiet."
+]
+},
+"ags": "03351006",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Rund 67.000 Einwohner auf 176 Quadratkilometern, 37 Kilometer nordöstlich von Hannover, an Aller und Fuhse, mit Anteil am Naturpark Südheide."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Celle war lange Residenz der Herzöge; Ernst der Bekenner führte früh die Reformation ein, später kamen Hugenotten."
+},
+{
+"facette": "ALLTAG",
+"text": "Celle nennt sich „Houston Europas“ wegen der Erdölbohrbranche; dazu kommen der Knäckebrothersteller Wasa und die Brauerei Carl Betz."
+},
+{
+"facette": "FREIZEIT",
+"text": "Es gibt Schlosstheater, Bomann-Museum, Kunstmuseum, Französischen Garten, Celler Badeland und Freibad Westercelle, dazu die Heide vor der Tür."
+},
+{
+"facette": "INFRA",
+"text": "Celle hat den Bahnhof Celle und Halte wie Celle Nord und Altencelle, ein Oberlandesgericht und das Allgemeine Krankenhaus."
+},
+{
+"facette": "POLITIK",
+"text": "Bei der Bundestagswahl 2025 lag die CDU mit 28 Prozent vorn; die Wahlbeteiligung war mit 79,2 Prozent niedriger als im Land."
+}
+],
+"km_vom_vorigen": 6.8
+},
+{
+"slug": "524-hambuehren",
+"name": "Hambühren",
+"lat": 52.63333,
+"lon": 9.98333,
+"karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Wohnhäuser aus umgebauten Munitionsbunkern",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Hambühren",
+"steckbrief": "Gemeinde mit rund 10.000 Einwohnern, 34 km nordöstlich von Hannover.",
+"frage": "Der Ortsteil Hambühren Siedlung entstand nach dem Zweiten Weltkrieg. Woraus wurden dort die Wohnhäuser umgebaut?",
+"optionen": [
+"Sie waren vorher Ställe eines Gutshofs.",
+"Sie waren vorher Baracken eines Sägewerks.",
+"Sie waren vorher Bunker für Munition.",
+"Sie waren vorher Hallen einer Papierfabrik."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ställe liegen nahe, denn nach dem Krieg wohnten viele Flüchtlinge in Scheunen und Ställen. In Hambühren Siedlung baute man aber Bunker der früheren Munitionsanstalt zu Wohnungen um. Mit dabei waren Vertriebene aus dem 1949 aufgelösten Lager Reinsehlen. Im September 1950 wurde der neue Ortsteil eingeweiht. So gaben Kriegsbauten Flüchtlingen ein Zuhause. Richtig war 3.",
+"quelle": "Gemeinde Hambühren, hambuehren.de",
+"faktencheck": "korrigiert",
+"id": "524-hambuehren/v0.9/1",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Kirche in ehemaliger Munitionshalle",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Hambühren",
+"steckbrief": "Gemeinde im Landkreis Celle mit rund 10.000 Einwohnern, 34 km nordöstlich von Hannover.",
+"frage": "Die evangelische Auferstehungskirche ist Hambührens Wahrzeichen. Was war ihr Gebäude, bevor es 1950 zur Kirche umgebaut wurde?",
+"optionen": [
+"Es war ein Lokschuppen der Kleinbahn.",
+"Es war ein Kinosaal im Dorf.",
+"Es war eine Werkhalle einer Molkerei.",
+"Es war eine Lagerhalle einer Munitionsanstalt."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Kinosaal liegt nahe, denn nach dem Krieg feierten viele Gemeinden in Sälen Gottesdienst. Die Auferstehungskirche war aber eine Lagerhalle der Munitionsanstalt. Im Oktober 1950 wurde sie eingeweiht, seit 1992 ist sie ein zeitgeschichtliches Baudenkmal. Auch die katholische Gemeinde feierte zuerst in einer Munitionshalle, bis sie 1987 eine neue Kirche bezog. Richtig war 4.",
+"quelle": "Ev.-luth. Auferstehungsgemeinde Hambühren; Kirchengemeindelexikon",
+"faktencheck": "korrigiert",
+"id": "524-hambuehren/v0.9/2",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Nachbargemeinde direkt westlich von Celle",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Hambühren",
+"steckbrief": "Gemeinde im Landkreis Celle mit rund 10.000 Einwohnern, 34 km nordöstlich von Hannover.",
+"frage": "Wo liegt Hambühren, von der Kreisstadt Celle aus gesehen?",
+"optionen": [
+"Es liegt etwa 6 km westlich von Celle.",
+"Es liegt etwa 6 km östlich von Celle.",
+"Es liegt etwa 20 km nördlich von Celle.",
+"Es liegt etwa 20 km südlich von Celle."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Östlich liegt nahe, wenn man meint, Celle liege näher an Hannover. Hambühren liegt aber etwa 6 Kilometer westlich vom Celler Stadtzentrum und damit sogar etwas näher an Hannover als die Kreisstadt. Mit rund 10.000 Einwohnern ist Hambühren eine große Nachbargemeinde direkt vor den Toren von Celle. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Hambühren",
+"faktencheck": "unsicher",
+"id": "524-hambuehren/v0.9/3",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Ortsteil, gegründet für ein Kalibergwerk",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Hambühren",
+"steckbrief": "Gemeinde mit rund 10.000 Einwohnern, 34 km nordöstlich von Hannover.",
+"frage": "Welchen Grund nennt die Ortsgeschichte für die Gründung des Hambührener Ortsteils Ovelgönne?",
+"optionen": [
+"Dort wurde eine Glashütte gegründet.",
+"Dort wurde ein Kalibergwerk errichtet.",
+"Dort wurde ein Torfwerk angelegt.",
+"Dort wurde eine Ziegelei gebaut."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Eine Ziegelei liegt nahe, denn im Flachland an Flüssen waren Ziegeleien verbreitet. Ovelgönne verdankt seine Gründung aber einem Kalibergwerk. Kali ist ein Salz, das vor allem als Dünger dient. So hat die flache Gemeinde an der Aller eine Bergbaugeschichte: Ein Ortsteil wuchs nicht um eine Kirche, sondern um ein Bergwerk. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Hambühren",
+"faktencheck": "bestätigt",
+"id": "524-hambuehren/v0.9/4",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "bekannte Kapitänin unter Hambührens Persönlichkeiten",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Hambühren",
+"steckbrief": "Gemeinde im Landkreis Celle mit rund 10.000 Einwohnern, 34 km nordöstlich von Hannover.",
+"frage": "Die Kapitänin Carola Rackete zählt zu den Persönlichkeiten Hambührens. Wo wurde sie geboren?",
+"optionen": [
+"Sie wurde in Hambühren geboren.",
+"Sie wurde in Bremen geboren.",
+"Sie wurde in Preetz geboren.",
+"Sie wurde in Kiel geboren."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Hambühren liegt nahe, denn wer zu den Persönlichkeiten eines Orts zählt, ist oft dort geboren. Carola Rackete kam aber in Preetz zur Welt und wuchs in Hambühren auf. Auch der Elektronikmusiker Klaus Schulze hatte hier sein Studio. Für eine Gemeinde mit rund 10.000 Einwohnern sind das erstaunlich bekannte Namen. Richtig war 3.",
+"quelle": "epd/evangelisch.de; dpa/web.de",
+"faktencheck": "korrigiert",
+"id": "524-hambuehren/v0.9/5",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Gymnasium zog aus der Kreisstadt her",
+"rang": 6,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Hambühren",
+"steckbrief": "Gemeinde im Landkreis Celle mit rund 10.000 Einwohnern, 34 km nordöstlich von Hannover.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Die Allertalbahn fuhr einst von Celle nach Schwarmstedt.",
+"Das Hölty-Gymnasium ist von Hambühren nach Celle gezogen.",
+"Eine Partnergemeinde von Hambühren liegt in Polen."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Gelogen ist der Umzug nach Celle: Das Hölty-Gymnasium kam aus der Kreisstadt und ist seit 2025 ganz in Hambühren. Glaubhaft wirkt die Lüge, weil Schulen eher in die größere Stadt ziehen. Die Allertalbahn fuhr wirklich bis Schwarmstedt, und Buk in Polen ist Partnergemeinde. Ein Gymnasium aus der Kreisstadt zu gewinnen, ist für rund 10.000 Einwohner ungewöhnlich. Die Lüge war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Hambühren",
+"faktencheck": "unsicher",
+"id": "524-hambuehren/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "flaches Land an der Aller",
+"rang": 9,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Hambühren",
+"steckbrief": "Gemeinde mit rund 10.000 Einwohnern an der Aller, 34 km nordöstlich von Hannover.",
+"frage": "Wie hoch liegt Hambühren über dem Meeresspiegel?",
+"optionen": [
+"unter 50 Meter",
+"50 bis unter 100 Meter",
+"100 bis unter 200 Meter",
+"200 Meter und mehr"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. 50 bis 100 Meter liegt nahe, wenn man an das Hügelland südlich von Hannover denkt. Hambühren liegt aber nur 35 bis 36 Meter hoch, je nach Quelle. Das passt zur Aller, die im Norden durch die Gemeinde fließt: Am Fluss ist das Land flach, und das Schutzgebiet Untere Allerniederung reicht bis in die Gemeinde. Richtig war 1.",
+"quelle": "Wikidata P2044; dewiki Infobox; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "524-hambuehren/v0.9/7",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Wasserkraftwerk von Oldau auf einer Insel",
+"rang": 5,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Hambühren",
+"steckbrief": "Gemeinde im Landkreis Celle mit rund 10.000 Einwohnern, 34 km nordöstlich von Hannover.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Das Wasserkraftwerk Oldau steht auf einer Insel.",
+"Das Wasserkraftwerk Oldau ist ein technisches Denkmal.",
+"Das Wasserkraftwerk Oldau wurde nie stillgelegt."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Gelogen ist der Dauerbetrieb: Das Kraftwerk wurde 1972 stillgelegt und 1982 wieder in Betrieb genommen. Glaubhaft wirkt die Lüge, weil es heute wieder in Betrieb ist. Insel und Denkmal stimmen. Es gilt als einziges Wasserkraftwerk Norddeutschlands, das weitgehend im Originalzustand erhalten ist. Für Oldau, einen Ortsteil von Hambühren, ist es ein Denkmal von überörtlicher Bedeutung. Die Lüge war 3.",
+"quelle": "Gemeinde Hambühren, hambuehren.de",
+"faktencheck": "korrigiert",
+"id": "524-hambuehren/v0.9/8",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Wappen mit Bauernhäusern und Zahnrad",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Hambühren",
+"steckbrief": "Gemeinde mit rund 10.000 Einwohnern, 34 km nordöstlich von Hannover.",
+"frage": "Hambührens Wappen zeigt zwei weiße Fachwerk-Bauernhäuser auf grünem Grund. Was ist außerdem darauf zu sehen?",
+"optionen": [
+"Daneben steht ein silberner Förderturm.",
+"Darüber schwimmt ein silberner Fisch.",
+"Darüber dreht sich ein goldenes Wasserrad.",
+"Dazu kommen silbernes Zahnrad und goldener Ring."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Der Förderturm liegt nahe, denn Wappen zeigen gern, wovon ein Ort lebt. Gustav Völker setzte aber ein silbernes Zahnrad unter die Fachwerkhäuser, dazu einen goldenen Ring, der unten offen ist. Die Häuser sind Niedersachsenhäuser. Häuser und Zahnrad verbinden das alte Dorf mit der Industriesiedlung Hambühren II. Richtig war 4.",
+"quelle": "Gemeinde Hambühren, hambuehren.de",
+"faktencheck": "korrigiert",
+"id": "524-hambuehren/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "523-celle",
+"anschluss": [
+"Die Wahlbeteiligung 2025 war in Hambühren höher als in Celle.",
+"Hambühren hat rund 10.000 Einwohner, Celle gut sechsmal so viele."
+],
+"anschluesse": {
+"523-celle": [
+"Die Wahlbeteiligung 2025 war in Hambühren höher als in Celle.",
+"Hambühren hat rund 10.000 Einwohner, Celle gut sechsmal so viele."
+]
+},
+"ags": "03351012",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Rund 10.100 Einwohner auf knapp 57 Quadratkilometern, nur 35 bis 36 Meter hoch, an Aller und Örtze."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Als Abbenbure 1235 erstmals erwähnt; die heutige Gemeinde entstand am 1. Januar 1970 durch die Gebietsreform."
+},
+{
+"facette": "ALLTAG",
+"text": "Ovelgönne entstand für ein Kalibergwerk; heute gibt es eine Biogasanlage und eine Firma für Wasseraufbereitung."
+},
+{
+"facette": "FREIZEIT",
+"text": "Bunker-Kirche als Wahrzeichen, Strandbad Ovelgönne, Bootsclub in Oldau, Energieroute und Kulturroute Hannover zum Radfahren."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhöfe Hambühren und Oldau an der stillgelegten Allertalbahn, Bundesstraße 214, Hölty-Gymnasium, Partnerorte in Frankreich und Polen."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: CDU vor AfD und SPD, Wahlbeteiligung 82,4 Prozent."
+}
+],
+"km_vom_vorigen": 6.7
+},
+{
+"slug": "525-winsen-aller",
+"name": "Winsen (Aller)",
+"lat": 52.68,
+"lon": 9.90944,
+"karten": [
+{
+"facette": "ALLTAG",
+"charakteristikum": "Firmenverbund mit Hauptsitz im Ort",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Winsen (Aller)",
+"steckbrief": "Rund 12.700 Einwohner, 36 km nördlich von Hannover.",
+"frage": "Wer gilt als größter Arbeitgeber der Gemeinde Winsen?",
+"optionen": [
+"Es ist ein Zweigwerk eines Autokonzerns.",
+"Es ist ein familiengeführter Unternehmensverbund aus Winsen.",
+"Es ist die Gemeindeverwaltung im Rathaus.",
+"Es ist ein Standort der Bundeswehr."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Autowerk liegt nahe, denn rund um Hannover prägt die Autoindustrie viele Orte. In Winsen gilt aber die Lindhorst Gruppe als größter Arbeitgeber der Gemeinde, ein familiengeführter Unternehmensverbund mit Hauptsitz im Ort. Für eine Heidegemeinde mit rund 12.700 Einwohnern ist ein eigener Firmensitz dieser Bedeutung bemerkenswert. Richtig war 2.",
+"quelle": "Lindhorst Gruppe, lindhorst-gruppe.de; Wikipedia, de.wikipedia.org/wiki/Winsen_(Aller)",
+"faktencheck": "korrigiert",
+"id": "525-winsen-aller/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Prinzensteine mit Brüder-Sage",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Winsen (Aller)",
+"steckbrief": "Rund 12.700 Einwohner, 36 km nördlich von Hannover.",
+"frage": "Am Weg zwischen Winsen und Oldau stehen die Prinzensteine. Was erzählt die Sage über die beiden Prinzen?",
+"optionen": [
+"Sie schlossen hier Frieden und teilten das Land.",
+"Sie wurden hier nach einer Entführung befreit.",
+"Als Brüder erkannten sie sich erst tödlich verwundet.",
+"Sie ertranken hier gemeinsam auf der Flucht."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Friedensschluss liegt nahe, denn Gedenksteine erinnern oft an Verträge. Die Prinzensteine erinnern aber an eine Entscheidungsschlacht des Lüneburger Erbfolgekriegs. Der Sage nach verletzten sich zwei Prinzen tödlich, bevor sie sich als Brüder erkannten. Wer zwischen Winsen und Oldau unterwegs ist, fährt an diesem Stück Landesgeschichte vorbei. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Winsen_(Aller); OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "525-winsen-aller/v0.9/2",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Fallschirmsportplatz in der Heide",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Winsen (Aller)",
+"steckbrief": "Rund 12.700 Einwohner, 36 km nördlich von Hannover.",
+"frage": "An der Kreisstraße zwischen Winsen und Meißendorf betreibt ein Verein aus Hannover eine Sportanlage. Wofür?",
+"optionen": [
+"Dort spielt man Golf auf Heideboden.",
+"Dort fahren Motocross-Fahrer ihre Rennen.",
+"Dort üben Bogenschützen auf weiten Wiesen.",
+"Dort landen Fallschirmspringer nach dem Sprung."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Golf liegt nahe, weil Vereine aus der Großstadt gern ins Umland ausweichen. Hier betreibt aber der Fallschirmsportverein Hannover bei Meißendorf seinen Sprungplatz; unter dem Namen Meido Skydive bietet er Tandemsprünge und Ausbildung an. Auf dem weiten, flachen Land ist Platz für Absprünge. Wer vorbeifährt, sieht mit Glück Schirme am Himmel. Richtig war 4.",
+"quelle": "Fallschirmsportverein Hannover, meido.de",
+"faktencheck": "korrigiert",
+"id": "525-winsen-aller/v0.9/3",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "größte Wasserlandschaft der Lüneburger Heide",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Winsen (Aller)",
+"steckbrief": "Rund 12.700 Einwohner, 36 km nördlich von Hannover.",
+"frage": "Im Gemeindegebiet liegen die Meißendorfer Teiche. Als was gelten sie?",
+"optionen": [
+"Als tiefster See der Lüneburger Heide.",
+"Als größte Wasserlandschaft der Lüneburger Heide.",
+"Als ältestes Fischteichgebiet Deutschlands.",
+"Als größtes Moor Niedersachsens."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Moor liegt nahe, denn die Teiche bilden mit dem Ostenholzer Moor ein gemeinsames Vogelschutzgebiet. Die Meißendorfer Teiche gelten aber als größte Wasserlandschaft der Lüneburger Heide. Wer bei Heide nur an trockenen Sand denkt, findet in Winsen das Gegenbild. Richtig war 2.",
+"quelle": "NLWKN, nlwkn.niedersachsen.de; Wikipedia, de.wikipedia.org/wiki/Winsen_(Aller)",
+"faktencheck": "korrigiert",
+"id": "525-winsen-aller/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Postkutschenstation, Tor im Wappen",
+"rang": 5,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Winsen (Aller)",
+"steckbrief": "Rund 12.700 Einwohner, 36 km nördlich von Hannover.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Tennisprofi Dustin Brown ist in Winsen aufgewachsen.",
+"Das Gemeindewappen zeigt ein Tor aus dem Ort.",
+"Das Hotel zur Post wich einem Bahnhofsneubau."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Tennisprofi aus der Heide wirkt unwahrscheinlich, doch Dustin Brown wuchs in Winsen auf. Gelogen war der Bahnhof: Das Hotel zur Post, einst Relais-Station für Postkutschen, wurde abgerissen, um Platz für einen Sparkassen-Neubau zu schaffen. Das Wappen zeigt das Stechinelli-Tor. Das Tor steht als Baudenkmal noch im Ort; die alte Poststation dagegen ist verschwunden. Die Lüge war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Winsen_(Aller); OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "525-winsen-aller/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "viel Fläche, dünn besiedelt",
+"rang": 8,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Winsen (Aller)",
+"steckbrief": "Rund 12.700 Einwohner, 36 km nördlich von Hannover.",
+"frage": "Wie viele Einwohner leben in der Gemeinde Winsen (Aller) je Quadratkilometer?",
+"optionen": [
+"unter 30",
+"30 bis unter 50",
+"50 bis unter 75",
+"75 und mehr"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Viele schätzen niedriger, weil Heide nach leerem Land klingt. Doch rund 12.700 Menschen teilen sich knapp 156 Quadratkilometer, das sind 82 je Quadratkilometer. Die große Fläche lässt Raum für Moore, Teiche und die Allerniederung. Richtig war 4.",
+"quelle": "GRUNDDATEN, berechnet aus Einwohnern (Wikidata P1082, Stand 2025-12-31) und Fläche (Wikidata P2046); OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "525-winsen-aller/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Name aus Weideland",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Winsen (Aller)",
+"steckbrief": "Rund 12.700 Einwohner, 36 km nördlich von Hannover.",
+"frage": "Woher stammt der Name Winsen nach der Ortsgeschichte?",
+"optionen": [
+"Er erinnert an früheren Weinbau an der Aller.",
+"Er kommt vom Wind über der offenen Heide.",
+"Er geht auf ein Wort für Weideland zurück.",
+"Er stammt von einem wendischen Siedlernamen."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Wein liegt nahe, weil „Win“ so klingt; Weinbau passt aber kaum zu Heide und Aller. Die Ortsgeschichte führt den Namen auf Wynhausen zurück, und Wyn steht für Weideland. Der Name erzählt also von Weideland am Fluss, nicht von Reben. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Winsen_(Aller)",
+"faktencheck": "unsicher",
+"id": "525-winsen-aller/v0.9/8",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Schützenfest älter als der Verein",
+"rang": 9,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Winsen (Aller)",
+"steckbrief": "Rund 12.700 Einwohner, 36 km nördlich von Hannover.",
+"frage": "In Winsen wird jedes Jahr Schützenfest gefeiert. Was weiß die Ortsgeschichte darüber?",
+"optionen": [
+"Gefeiert wurde schon Mitte des 15. Jahrhunderts.",
+"Es wurde erst um 1900 eingeführt.",
+"Es wurde erst nach dem Zweiten Weltkrieg üblich.",
+"Es kam erst mit den Kurgästen auf."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein junger Brauch liegt nahe, weil viele Schützenvereine erst im 19. oder 20. Jahrhundert entstanden. In Winsen ist das Fest viel älter: 2014 feierte der Ort sein 575. Schützenfest, gezählt wird also seit etwa 1440. Die Schützengilde Winsen trägt dagegen erst die Jahreszahl 1961 im Namen. Richtig war 1.",
+"quelle": "Gemeinde Winsen (Aller), winsen-aller.de",
+"faktencheck": "korrigiert",
+"id": "525-winsen-aller/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "524-hambuehren",
+"anschluss": [
+"Winsen hat mehr als zweieinhalbmal so viel Fläche wie Hambühren.",
+"Winsens katholische Kirche gehört zur Pfarrgemeinde Hambühren."
+],
+"anschluesse": {
+"524-hambuehren": [
+"Winsen hat mehr als zweieinhalbmal so viel Fläche wie Hambühren.",
+"Winsens katholische Kirche gehört zur Pfarrgemeinde Hambühren."
+]
+},
+"ags": "03351024",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Rund 12.700 Einwohner auf knapp 156 Quadratkilometern an Aller und Örtze, 36 Kilometer nördlich von Hannover, im Naturpark Südheide."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Die Prinzensteine erinnern an den Lüneburger Erbfolgekrieg; das barocke Amtshaus ist Rathaus, das Junkerntor ziert das Wappen."
+},
+{
+"facette": "ALLTAG",
+"text": "Sitz der Lindhorst Gruppe, früher Luftkurort; Bockwindmühle und Museumshof zeigen die bäuerliche Südheide."
+},
+{
+"facette": "FREIZEIT",
+"text": "Hallen- und Freibad, Campingplatz, Hafen, Fallschirmsport, Energieroute und Kulturroute Hannover, dazu Goosemoor und Bannetzer Moor."
+},
+{
+"facette": "INFRA",
+"text": "Postleitzahl 29308, Vorwahl 05143; Busse fahren nach Celle, Wietze, Hambühren und Bergen; Wolthausen liegt an der B 3."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: CDU 29,9 Prozent vor AfD 24,9 Prozent; Wahlbeteiligung 84,6 Prozent, leicht über dem Landesschnitt."
+}
+],
+"km_vom_vorigen": 7.2
+},
+{
+"slug": "526-wietze",
+"name": "Wietze",
+"lat": 52.65,
+"lon": 9.83333,
+"karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Erdölmuseum mit Wahrzeichen-Turm",
+"rang": 4,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Wietze",
+"steckbrief": "Gemeinde im Landkreis Celle mit rund 7.400 Einwohnern, 32 km nördlich von Hannover.",
+"frage": "Welches dieser vier Dinge gibt es in Wietze?",
+"optionen": [
+"ein Museum mit Original-Bohranlagen",
+"eine Burgruine",
+"eine Brauerei mit Biergarten",
+"eine Wassermühle"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Burgruine, Brauerei und Wassermühle passen gut zu einem Dorf an der Aller, doch in Wietze dreht sich vieles ums Erdöl. Das Deutsche Erdölmuseum zeigt auf seinem Gelände originale Bohr- und Fördereinrichtungen. Sein „Turm 70“ ist zum Wahrzeichen der Gemeinde geworden – nach ihm kann man beim Vorbeifahren Ausschau halten. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.wietze.de/freizeit-tourismus/deutsches-erdoelmuseum/; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "526-wietze/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Kohle gesucht, Erdöl gefunden",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wietze",
+"steckbrief": "Gemeinde im Landkreis Celle mit rund 7.400 Einwohnern, 32 km nördlich von Hannover.",
+"frage": "1858 ließ der König von Hannover in Wietze bohren. Wonach suchte man dabei ursprünglich?",
+"optionen": [
+"Man suchte nach Salz.",
+"Man suchte nach Braunkohle.",
+"Man suchte nach Erdöl.",
+"Man suchte nach Trinkwasser."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Erdöl liegt nahe, denn die Bohrstelle hieß „Wallmannsche Teerkuhle“. Doch Georg Konrad Hunäus sollte im Auftrag König Georgs V. nach Braunkohle suchen. Ob er dabei auf Erdöl stieß, ist umstritten. Die Bohrung gilt aber als eine der ältesten Erdölbohrungen der Welt. An der Industriestraße erinnert eine rekonstruierte Bohrstelle mit Infotafel daran. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.wietze.de/freizeit-tourismus/hunaeus-bohrung/; Deutsches Erdölmuseum",
+"faktencheck": "korrigiert",
+"id": "526-wietze/v0.9/2",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Continental-Reifentestgelände im Dorf",
+"rang": 1,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Wietze",
+"steckbrief": "Gemeinde im Landkreis Celle mit rund 7.400 Einwohnern, 32 km nördlich von Hannover.",
+"frage": "Welches dieser vier Dinge gibt es im Gemeindegebiet von Wietze?",
+"optionen": [
+"eine Ölmühle",
+"eine Großbrauerei",
+"ein Testgelände für Fahrzeugreifen",
+"eine Papiermühle"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Eine Ölmühle klingt nach einem Ort mit Ölgeschichte, und Mühlen haben viele Dörfer. In Wietze aber betreibt die Continental AG im Ortsteil Jeversen das Contidrom, ein Testgelände für Fahrzeugreifen. Für eine Gemeinde mit rund 7.400 Einwohnern ist ein Testgelände eines Großkonzerns ungewöhnlich. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Wietze; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "526-wietze/v0.9/3",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Aussichtsberg aus Ölschacht-Abraum",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wietze",
+"steckbrief": "Gemeinde im Landkreis Celle mit rund 7.400 Einwohnern, 32 km nördlich von Hannover.",
+"frage": "Vom Wietzer Ölberg hat man einen weiten Blick. Wie ist der Hügel entstanden?",
+"optionen": [
+"Er ist eine vom Wind aufgewehte Düne.",
+"Er ist ein Rest einer eiszeitlichen Moräne.",
+"Er ist ein alter Burgwall aus dem Mittelalter.",
+"Er ist Abraum aus dem Wietzer Ölschacht."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Eine Düne liegt nahe: Ringsum wachsen angepflanzte Kiefernwälder auf Dünen. Der Ölberg aber ist eine Abraumhalde des Wietzer Ölschachts. Nach der Stilllegung des Bergwerks überließ man sie weitgehend sich selbst, und so wuchs auf ihr ein „wilder Wald“, der sich deutlich von den Kiefernforsten abhebt. In der flachen Landschaft des Aller-Leine-Tals ist der Hügel ein Aussichtspunkt mit weitem Blick – ein Berg, den die Ölförderung gebaut hat. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.wietze.de/freizeit-tourismus/besondere-orte/; www.wietze.de/freizeit-tourismus/; www.wietze.de/unser-wietze/ortsportrait/",
+"faktencheck": "korrigiert",
+"id": "526-wietze/v0.9/4",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Hallen- und Freibad für 7.400 Einwohner",
+"rang": 7,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Wietze",
+"steckbrief": "Gemeinde im Landkreis Celle mit rund 7.400 Einwohnern, 32 km nördlich von Hannover.",
+"frage": "Welches dieser vier Dinge hat die Gemeinde Wietze?",
+"optionen": [
+"ein Hallen- und Freibad",
+"ein Krankenhaus",
+"eine Windmühle",
+"eine Wasserburg"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Krankenhaus klingt nach Grundversorgung, liegt bei Orten dieser Größe aber meist in der Kreisstadt. Wietze hat dafür ein Hallen- und Freibad, das Dr. Erich Bunke Bad, mit großzügigem Hallenbecken, einem Freibad mit Schwimmer- und Nichtschwimmerbecken und einer Sprunganlage. Für eine Gemeinde mit rund 7.400 Einwohnern ist ein Bad für Sommer und Winter viel. Richtig war 1. Vermerk: Die Optionen 3 und 4 sind nicht nachweislich falsch.",
+"quelle": "Gemeinde-Webseite, www.wietze.de/freizeit-tourismus/; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "526-wietze/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Kali statt Kohle in Steinförde",
+"rang": 8,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Wietze",
+"steckbrief": "Gemeinde im Landkreis Celle mit rund 7.400 Einwohnern, 32 km nördlich von Hannover.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Im Ortsteil Steinförde wurde früher Steinkohle gefördert.",
+"Einst gewann man in Wietze Teer aus Gruben.",
+"Die Gemeinde ist nach einem Fluss benannt."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Steinkohle passt zum Namen Steinförde und zu den Teergruben, doch in Steinförde förderte das Kaliwerk Salz. Aus den Teergruben grub man ölhaltigen Sand, und ihren Namen hat die Gemeinde vom kleinen Fluss Wietze. Wer durch Steinförde fährt, liest die Bergbauzeit an Straßennamen ab: Kaliweg, Am Salzberg, Haldenstraße. Die Lüge war 1.",
+"quelle": "Gemeinde-Webseite, www.wietze.de/unser-wietze/ortsportrait/",
+"faktencheck": "korrigiert",
+"id": "526-wietze/v0.9/6",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "mittelgroße Gemeinde aus mehreren Ortsteilen",
+"rang": 9,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Wietze",
+"steckbrief": "Gemeinde im Landkreis Celle an der Aller, 32 km nördlich von Hannover.",
+"frage": "Wie viele Einwohner hat die Gemeinde Wietze?",
+"optionen": [
+"unter 3.000",
+"3.000 bis unter 6.000",
+"6.000 bis unter 9.000",
+"9.000 und mehr"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Bei einem Ort zwischen Heide und Aller tippt man leicht kleiner, doch zur Gemeinde Wietze gehören mehrere Ortsteile. Ende 2025 lebten dort 7.363 Menschen. Auf gut 63 Quadratkilometern sind das rund 116 je Quadratkilometer – viel Platz für Wald, Moor und Flusswiesen. Richtig war 3.",
+"quelle": "Wikidata P1082 (Einwohner, Stand 2025-12-31); Wikidata P2046 (Fläche); Dichte berechnet",
+"faktencheck": "bestätigt",
+"id": "526-wietze/v0.9/7",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Hutweide mit Przewalski-Pferden",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wietze",
+"steckbrief": "Gemeinde im Landkreis Celle mit rund 7.400 Einwohnern, 32 km nördlich von Hannover.",
+"frage": "Bei Hornbostel liegt ein Naturschutzgebiet mit lichten Eichen, Wacholder und Heide. Wie ist diese Landschaft entstanden?",
+"optionen": [
+"Bauern trieben ihr Vieh in den Wald.",
+"Ein großer Waldbrand vernichtete den alten Wald.",
+"Soldaten nutzten das Gelände als Übungsplatz.",
+"Ein Sturm warf den Wald großflächig um."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Übungsplatz liegt nahe, denn offene Heide verbindet man in Niedersachsen oft mit Militär. Hier aber trieben Bauern einst ihr Vieh in die Wälder, daher der Name Hutweide. Heute grasen dort Heckrinder und Przewalski-Pferde. Andere Hutweiden wurden zu Grünland und Nadelforsten; dieses Stück nahe der Aller blieb erhalten und steht unter Naturschutz. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.wietze.de/unser-wietze/ortsportrait/; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "526-wietze/v0.9/8",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Barockkapelle im Bauernhausgewand",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wietze",
+"steckbrief": "Gemeinde im Landkreis Celle mit rund 7.400 Einwohnern, 32 km nördlich von Hannover.",
+"frage": "Ein reicher Hofbankier des Celler Herzogs ließ im Ortsteil Wieckenberg eine Kapelle bauen. Was ist an ihr besonders?",
+"optionen": [
+"Sie gehört bis heute der Familie des Bauherrn.",
+"Sie ist außen prunkvoll, innen ganz schlicht.",
+"Sie wurde nie als Kirche geweiht.",
+"Außen wirkt sie wie ein Bauernhaus, innen barock."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Von einem reichen Bauherrn erwartet man Prunk schon an der Fassade. Doch Francesco Maria Capellini, genannt Stechinelli, ließ eine Kapelle bauen, die außen wie ein Bauernhaus wirkt; innen ist sie barock und bis heute gut erhalten. Wer vorbeifährt, hält sie leicht für einen Bauernhof; sie gehört heute der evangelischen Kirchengemeinde Wietze. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.wietze.de/freizeit-tourismus/stechinelli-kapelle/",
+"faktencheck": "unsicher",
+"id": "526-wietze/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "525-winsen-aller",
+"anschluss": [],
+"anschluesse": {},
+"ags": "03351023",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Wietze liegt 32 Kilometer nördlich von Hannover im flachen Aller-Leine-Tal und heißt nach dem Flüsschen Wietze."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Erst Teer aus Gruben, dann Bohrungen und ein Ölschacht; in Steinförde förderte einst ein Kaliwerk Salz."
+},
+{
+"facette": "ALLTAG",
+"text": "Rund 7.400 Einwohner auf 63 Quadratkilometern; große Betriebe sind ein Geflügelschlachthof und das Contidrom von Continental."
+},
+{
+"facette": "FREIZEIT",
+"text": "Erdölmuseum, Hallen- und Freibad, Ölberg mit Weitblick, Historische Waldschmiede, Allerradweg, Energieroute, Kaliroute und Jacobusweg."
+},
+{
+"facette": "INFRA",
+"text": "Die Bundesstraße 214 führt durch den Ort, die A7 ist nah; Bahnhöfe Jeversen und Wietze-Steinförde."
+},
+{
+"facette": "POLITIK",
+"text": "Bei der Bundestagswahl 2025 lag die CDU vor AfD und SPD; Wahlbeteiligung knapp vier Punkte unter Landesschnitt."
+}
+],
+"km_vom_vorigen": 6.1
+},
+{
+"slug": "527-nienhagen",
+"name": "Nienhagen",
+"lat": 52.55618,
+"lon": 10.1044,
+"karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Kloster floh vor den Mücken",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Nienhagen",
+"steckbrief": "Gemeinde mit rund 6.400 Einwohnern, 33 km nordöstlich von Hannover.",
+"frage": "Eine Herzogin stiftete hier einst ein Nonnenkloster, das bald wieder fortzog. Welchen Grund nennt die Ortsgeschichte dafür?",
+"optionen": [
+"Ein Brand zerstörte die ersten Klostergebäude.",
+"Die Stifterin war früh gestorben.",
+"Der Boden war zu trocken und sandig.",
+"Die feuchte Lage vertrieb das Kloster."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Brand liegt nahe, denn Feuer traf viele mittelalterliche Klöster. Herzogin Agnes wollte hier Zisterzienserinnen ansiedeln, gab den Klosterstandort aber wegen der feuchten Lage nach wenigen Jahren zugunsten von Wienhausen wieder auf. Die Siedler auf ihrem freigegebenen Waldland durften bleiben, so entstand das Hagendorf Nienhagen. Der Ort begann also mit einem Kloster, das ihn bald verließ. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.gemeinde-nienhagen.de/gemeinde-rathaus/ueber-nienhagen/historie.html",
+"faktencheck": "korrigiert",
+"id": "527-nienhagen/v0.9/1",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Aussichtskanzel an der Michelwiese",
+"rang": 7,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Nienhagen",
+"steckbrief": "Gemeinde mit rund 6.400 Einwohnern, 33 km nordöstlich von Hannover.",
+"frage": "Welche dieser vier Dinge gibt es in Nienhagen?",
+"optionen": [
+"eine überdachte Aussichtskanzel",
+"einen Leuchtturm",
+"eine Seilbahn",
+"eine Talsperre"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Leuchtturm, eine Seilbahn oder eine Talsperre brauchen Küste oder Berge, und beides fehlt im flachen Land an der Aue. Nienhagen hat an der Michelwiese, etwa 200 Meter hinter der Auebrücke, eine rund drei Meter hohe, überdachte Kanzel zur Naturbeobachtung. Gebaut haben sie Firmen aus dem Ort und Ehrenamtliche. Infotafeln darin erklären das Biotop und die Erdölgeschichte. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.gemeinde-nienhagen.de/kultur-freizeit/natur/michelwiese.html",
+"faktencheck": "korrigiert",
+"id": "527-nienhagen/v0.9/2",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Bootshaus an der Fuhse",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Nienhagen",
+"steckbrief": "Gemeinde mit rund 6.400 Einwohnern, 33 km nordöstlich von Hannover.",
+"frage": "Der Sportverein Nienhagen hat ein Bootshaus mit Steg und Zeltwiese. An welchem Fluss steht es?",
+"optionen": [
+"Es steht am Ufer der Aller.",
+"Es steht am Ufer der Fuhse.",
+"Es steht am Ufer der Leine.",
+"Es steht am Ufer der Oker."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Die Aller liegt nahe, denn sie ist der große Fluss bei Celle. Das Bootshaus des SV Nienhagen steht aber an der Fuhse, mit Gemeinschaftsküche, Zeltwiese und Steg für Boote. Nienhagen liegt zwischen Fuhse und Aue, und beide Flüsse gehören zum Bild der Gemeinde. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.gemeinde-nienhagen.de/kultur-freizeit/freizeit/sportanlagen.html",
+"faktencheck": "bestätigt",
+"id": "527-nienhagen/v0.9/3",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Erdöl als Grundlage des Wohlstands",
+"rang": 1,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Nienhagen",
+"steckbrief": "Gemeinde mit rund 6.400 Einwohnern, 33 km nordöstlich von Hannover.",
+"frage": "Wofür steht Nienhagen?",
+"optionen": [
+"für Bier",
+"für Kurkliniken",
+"für Erdöl",
+"für Mühlen"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Bier oder Mühlen würde man in einem alten Dorf eher erwarten. Nienhagen aber steht für Erdöl: Das Ölfeld Nienhagen gehört zu den alten Förderfeldern Niedersachsens und wird in der Förderstatistik des Landes seit den 1900er-Jahren geführt. Zwischen den Häusern standen einst viele Öltürme. Noch heute erklären Infotafeln an der Michelwiese die Erdölgeschichte des Ortes. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.gemeinde-nienhagen.de; LBEG, Erdölförderung 1874–2019",
+"faktencheck": "korrigiert",
+"id": "527-nienhagen/v0.9/4",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Hachefest aus dem Hagengericht",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Nienhagen",
+"steckbrief": "Gemeinde mit rund 6.400 Einwohnern, 33 km nordöstlich von Hannover.",
+"frage": "Das Hachefest ist das traditionelle Jahresfest Nienhagens. Woraus ist es nach der Ortsgeschichte hervorgegangen?",
+"optionen": [
+"Aus einem Schlachtfest mit Schweinshaxen.",
+"Aus der Weihe der Dorfkirche.",
+"Aus einem Schützenfest der Bauern.",
+"Aus einem Gericht für die Hagenbewohner."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Bei „Hache“ denkt man leicht an Haxen und einen Festschmaus. Hache ist aber ein anderes Wort für Hagen: Einmal im Jahr kamen die „ins Hach gehörigen“ Leute zum Hagengericht zusammen, den Vorsitz führte der Hagenmeister im Beisein des Amtmanns. Danach wurde gefeiert. Als das Gericht aufgehoben war, hielten die Hägerleute an Schmaus und Tanz fest. Heute richtet die Gemeinde das Fest mit Vereinen, Kirchen und Schule aus, und die Hachetänze werden immer noch aufgeführt. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.gemeinde-nienhagen.de/kultur-freizeit/kultur/hachefest.html",
+"faktencheck": "korrigiert",
+"id": "527-nienhagen/v0.9/5",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "kleine Fläche, dichte Besiedlung",
+"rang": 8,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Nienhagen",
+"steckbrief": "Gemeinde mit rund 6.400 Einwohnern, 33 km nordöstlich von Hannover.",
+"frage": "Wie groß ist die Fläche der Gemeinde Nienhagen?",
+"optionen": [
+"unter 15 km²",
+"15 bis unter 25 km²",
+"25 bis unter 40 km²",
+"40 km² und mehr"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Wer bei rund 6.400 Einwohnern an eine weitläufige Landgemeinde denkt, schätzt leicht zu hoch: Nienhagen misst 17,6 Quadratkilometer. Das ergibt rund 360 Einwohner je Quadratkilometer, für eine Landgemeinde recht dicht. Auf kleiner Fläche wohnen in Nienhagen also vergleichsweise viele Menschen. Richtig war 2.",
+"quelle": "Wikidata P2046; Einwohner Wikidata P1082, Stand 2025-12-31",
+"faktencheck": "bestätigt",
+"id": "527-nienhagen/v0.9/7",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Obstbäume für Familienereignisse",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Nienhagen",
+"steckbrief": "Gemeinde mit rund 6.400 Einwohnern, 33 km nordöstlich von Hannover.",
+"frage": "Auf einer Wiese in Nienhagen werden immer wieder Obstbäume gepflanzt. Wofür stehen sie?",
+"optionen": [
+"Die Bäume ehren die Toten der Weltkriege.",
+"Die Bäume ehren die Gründerin Herzogin Agnes.",
+"Die Bäume erinnern an besondere Lebensereignisse.",
+"Die Bäume stehen für die Partnergemeinden."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Gedenkbäume für Kriegstote kennt man aus vielen Dörfern, daher liegt das nahe. Auf Nienhagens Ereigniswiese erinnern die Obstbäume dagegen an Lebensereignisse: Geburten, Hochzeiten, runde Geburtstage, Familienfeste, Jubiläen. Gepflanzt werden Apfel, Zwetsche, Kirsche, Birne und Quitte. So wächst mit dem Dorf eine Obstwiese seiner Lebensgeschichten. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.gemeinde-nienhagen.de/kultur-freizeit/natur/ereigniswiese.html",
+"faktencheck": "korrigiert",
+"id": "527-nienhagen/v0.9/8",
+"tisch": false
+}
+],
+"anschluss_von": "526-wietze",
+"anschluss": [
+"In Nienhagen wählten 2025 85,9 Prozent, in Wietze 79,6.",
+"Wietze hat mehr als dreimal so viel Fläche wie Nienhagen."
+],
+"anschluesse": {
+"526-wietze": [
+"In Nienhagen wählten 2025 85,9 Prozent, in Wietze 79,6.",
+"Wietze hat mehr als dreimal so viel Fläche wie Nienhagen."
+]
+},
+"ags": "03351018",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Rund 6.400 Einwohner auf 17,6 Quadratkilometern, 41 Meter hoch zwischen Fuhse und Aue, 33 km nordöstlich von Hannover."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Ein Hagendorf aus dem Mittelalter, gegründet auf Waldland, das Herzogin Agnes von Landsberg freigab."
+},
+{
+"facette": "ALLTAG",
+"text": "Das Erdöl brachte den Wohlstand; heute gibt es einen Förderturm als Denkmal und einen Betrieb von ExxonMobil."
+},
+{
+"facette": "FREIZEIT",
+"text": "Sportpark mit Stadion, Freibad Papenhorst, Disc-Golf-Park, Erdöl-Route und Hachefest im Herbst."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof Nienhagen an der Strecke Celle–Braunschweig, stillgelegt; Bücherei in der Bahnhofstraße."
+},
+{
+"facette": "POLITIK",
+"text": "Bei der Bundestagswahl 2025 lag die Wahlbeteiligung mit 85,9 Prozent über dem Landeswert, die CDU vorn."
+}
+],
+"km_vom_vorigen": 21.1
+},
+{
+"slug": "528-wathlingen",
+"name": "Wathlingen",
+"lat": 52.53333,
+"lon": 10.15,
+"karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Platz nach Papst Benedikt XVI.",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wathlingen",
+"steckbrief": "Wathlingen hat gut 6.300 Einwohner und liegt 34 km nordöstlich von Hannover.",
+"frage": "2006 erhielt ein Platz in Wathlingen den Namen einer damals weltbekannten Person. Nach wem ist er benannt?",
+"optionen": [
+"Er heißt nach Bundestrainer Jürgen Klinsmann.",
+"Er heißt nach Kanzlerin Angela Merkel.",
+"Er heißt nach Papst Johannes Paul II.",
+"Er heißt nach Papst Benedikt XVI."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Im Jahr der Fußball-WM im eigenen Land hätte Klinsmann nahegelegen. Wathlingen benannte den Platz vor der katholischen Kirche aber nach Papst Benedikt XVI., dem 2005 gewählten Papst aus Deutschland. Wathlingen gilt als erste Gemeinde in Deutschland, die einen Platz nach ihm benannte. Nach dem Missbrauchsgutachten beriet der Rat später über eine Umbenennung. Richtig war 4.",
+"quelle": "katholisch.de; Cellesche Zeitung; Einwohner: Wikidata P1082, Stand 2025-12-31",
+"faktencheck": "korrigiert",
+"id": "528-wathlingen/v0.9/2",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Glockenspiel am alten Schlauchturm",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wathlingen",
+"steckbrief": "Wathlingen hat gut 6.300 Einwohner und liegt 34 km nordöstlich von Hannover.",
+"frage": "Am alten Schlauchturm neben dem Rathaus hängt seit 1997 ein Glockenspiel. Was war der Anlass?",
+"optionen": [
+"Die Gemeinde feierte ein Ortsjubiläum.",
+"Die Feuerwehr feierte ihr Gründungsjubiläum.",
+"Ein Ehrenbürger hinterließ es dem Dorf.",
+"Das Kaliwerk schenkte es zum Abschied."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. In einem Schlauchturm hängt die Feuerwehr ihre Schläuche zum Trocknen auf, deshalb liegt ein Feuerwehrjubiläum nahe. Anlass war aber die Feier zum 975-jährigen Bestehen der Gemeinde; möglich wurde das Glockenspiel mit großer Unterstützung der Wathlinger Bürgerinnen und Bürger. So erinnert der alte Turm neben dem Rathaus bis heute hörbar an das Ortsjubiläum. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, gemeinde-wathlingen.de/?p=7679; wathlingen.de",
+"faktencheck": "korrigiert",
+"id": "528-wathlingen/v0.9/3",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "A37 endet an der Samtgemeindegrenze",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wathlingen",
+"steckbrief": "Wathlingen hat gut 6.300 Einwohner und liegt 34 km nordöstlich von Hannover.",
+"frage": "Welche Autobahn ist bis an die Gemarkungsgrenze der Samtgemeinde Wathlingen ausgebaut?",
+"optionen": [
+"Die A7 reicht bis an die Grenze.",
+"Die A37 reicht bis an die Grenze.",
+"Die A2 reicht bis an die Grenze.",
+"Die A39 reicht bis an die Grenze."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. A7 und A2 sind die großen Fernautobahnen der Gegend, darum liegen sie nahe; laut Gemeinde sind die Wege zu ihren Anschlussstellen Hannover-Kirchhorst und Braunschweig/West kurz. Bis an die Gemarkungsgrenze, also den Gebietsrand der Samtgemeinde, ist aber die A37 ausgebaut. Für den Ort nahe Hannover und Celle hat das die Fahrzeiten erheblich verkürzt. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, gemeinde-wathlingen.de/?page_id=28",
+"faktencheck": "korrigiert",
+"id": "528-wathlingen/v0.9/4",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "flaches Becken der Aller-Auen",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wathlingen",
+"steckbrief": "Wathlingen hat gut 6.300 Einwohner und liegt 34 km nordöstlich von Hannover.",
+"frage": "Wie beschreibt die Gemeinde selbst die Landschaft, in der Wathlingen liegt?",
+"optionen": [
+"Es liegt auf einem Geestrücken über der Leine.",
+"Es liegt im Hügelland am Rand des Elm.",
+"Es liegt in einem flachen Becken der Aller-Auen.",
+"Es liegt in einem engen Tal der Oker."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Im Norden denkt man schnell an Geest, also trockene Sandrücken, oder an das Hügelland um den Elm. Die Gemeinde beschreibt ihre Landschaft aber als flaches Becken der Aller-Auen südlich von Celle, also als Niederung am Fluss. Beim Vorbeifahren sieht man entsprechend ebenes Land. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, gemeinde-wathlingen.de/?page_id=28",
+"faktencheck": "korrigiert",
+"id": "528-wathlingen/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Bauerndorf wurde durch Kali Industriedorf",
+"rang": 4,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Wathlingen",
+"steckbrief": "Wathlingen hat gut 6.300 Einwohner und liegt 34 km nordöstlich von Hannover.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Auf Plattdeutsch heißt der Ort schlicht Wateln.",
+"Das Rittergut gehörte einst der Familie von Lüneburg.",
+"Mit dem Kaliwerk schrumpfte das alte Bauerndorf."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. „Wateln“ klingt erfunden und „von Lüneburg“ nach der Stadt, darum wirken beide verdächtig – sie stimmen aber. Gelogen ist das Schrumpfen: Das einstige Bauerndorf war von 1898 bis 1996 ein wichtiger Standort der Kaliproduktion. Der Ort wuchs, für die Bergleute entstand die Siedlung „Kolonie“. Wer heute durch den Ort mit gut 6.300 Einwohnern fährt, fährt durch ein ehemaliges Bergbaudorf. Die Lüge war 3.",
+"quelle": "Gemeinde-Webseite, wathlingen.de; LBEG; Wikipedia (Wateln, Rittergut); Einwohner: Wikidata P1082, Stand 2025-12-31",
+"faktencheck": "korrigiert",
+"id": "528-wathlingen/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "dicht besiedelt auf knapp 18 km²",
+"rang": 8,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Wathlingen",
+"steckbrief": "Wathlingen hat gut 6.300 Einwohner und liegt 34 km nordöstlich von Hannover.",
+"frage": "Wie groß ist die Fläche der Gemeinde Wathlingen?",
+"optionen": [
+"unter 20 km²",
+"20 bis unter 35 km²",
+"35 bis unter 60 km²",
+"60 km² und mehr"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Viele Landgemeinden in Niedersachsen sind weitläufig, mit Wald, Wiesen und mehreren Dörfern, darum liegt eine größere Spanne nahe. Wathlingen kommt aber nur auf 17,81 Quadratkilometer. Mit gut 6.300 Einwohnern leben hier rund 357 Menschen je Quadratkilometer – für ein Dorf ziemlich eng beieinander. Richtig war 1.",
+"quelle": "Wikidata P2046; Einwohner: Wikidata P1082, Stand 2025-12-31; Dichte berechnet aus Einwohnern und Fläche",
+"faktencheck": "bestätigt",
+"id": "528-wathlingen/v0.9/7",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Kirche mit Fachwerkturm",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wathlingen",
+"steckbrief": "Wathlingen hat gut 6.300 Einwohner und liegt 34 km nordöstlich von Hannover.",
+"frage": "Woraus besteht der Turm der evangelischen St.-Marien-Kirche in Wathlingen?",
+"optionen": [
+"Er ist aus Feldsteinen gemauert.",
+"Er ist aus Sandsteinquadern gebaut.",
+"Er ist als Fachwerkturm errichtet.",
+"Er ist aus Raseneisenstein gemauert."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Alte Dorfkirchen im Norden sind oft aus Feldstein oder anderem Naturstein gemauert, deshalb liegt Stein nahe. Die evangelische St.-Marien-Kirche hat aber einen Fachwerkturm, also ein Holzgerüst mit ausgefüllten Feldern. Sie ist ein Kulturdenkmal mit bemerkenswerten Kunstwerken, darunter ein Flügelaltar. Wer durch die Kirchstraße kommt, erkennt die Kirche an diesem Turm. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Wathlingen",
+"faktencheck": "bestätigt",
+"id": "528-wathlingen/v0.9/8",
+"tisch": false
+}
+],
+"anschluss_von": "527-nienhagen",
+"anschluss": [
+"Wathlingen und Nienhagen haben fast genau gleich viele Einwohner.",
+"Die Wahlbeteiligung 2025 war in Nienhagen höher als in Wathlingen."
+],
+"anschluesse": {
+"527-nienhagen": [
+"Wathlingen und Nienhagen haben fast genau gleich viele Einwohner.",
+"Die Wahlbeteiligung 2025 war in Nienhagen höher als in Wathlingen."
+]
+},
+"ags": "03351021",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Gut 6.300 Einwohner auf 17,81 km², gut 40 m hoch, flach in den Aller-Auen; Gewässer Fuhse und Thöse."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Erstmals belegt 1022 als Gut „Waditlogon“ für ein Hildesheimer Kloster; plattdeutsch heißt der Ort Wateln."
+},
+{
+"facette": "ALLTAG",
+"text": "Bis 1996 wurde am Schacht Niedersachsen Kalisalz abgebaut; geblieben sind Kaliberg und Bergmannsverein. Dazu eine Biogas-Anlage."
+},
+{
+"facette": "FREIZEIT",
+"text": "Glockenspiel am Schlauchturm, Kirche St. Marien mit Fachwerkturm, Aussicht „Ufo-Landeplatz“, Regionsroute 11 (44 km), Schutzgebiet Brand."
+},
+{
+"facette": "INFRA",
+"text": "Ehemaliger Bahnhof, Empfangsgebäude heute Wohnhaus; S-Bahn ab Ehlershausen; Oberschule mit Gymnasialzweig; Partnerort Villeparisis in Frankreich."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: CDU 26,6, AfD 24,1, SPD 20,4 Prozent; Wahlbeteiligung 82,9 Prozent, knapp unter dem Landesschnitt."
+}
+],
+"km_vom_vorigen": 4.0
+},
+{
+"slug": "529-wienhausen",
+"name": "Wienhausen",
+"lat": 52.58306,
+"lon": 10.18306,
+"karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "älteste bekannte Brillengestelle im Kloster",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wienhausen",
+"steckbrief": "Klostergemeinde mit knapp 4.000 Einwohnern, 39 km nordöstlich von Hannover.",
+"frage": "Im Kloster Wienhausen fand man Gegenstände, die als die ältesten ihrer Art in Deutschland gelten. Welche waren es?",
+"optionen": [
+"Es waren Spielkarten.",
+"Es waren Brillen.",
+"Es waren Gabeln.",
+"Es waren Stricknadeln."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Spielkarten oder Gabeln liegen nahe, denn Klöster bewahrten vieles, was anderswo verloren ging. Im Kloster Wienhausen fand man aber 1953 unter dem Boden des Nonnenchors Brillen, die als die ältesten Deutschlands gelten. Daneben besitzt das Kloster gotische Bildteppiche. Für eine Gemeinde mit knapp 4.000 Einwohnern ist eine so bedeutende Sammlung außergewöhnlich. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Wienhausen",
+"faktencheck": "korrigiert",
+"id": "529-wienhausen/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Klostergründerin aus Heinrich des Löwen' Familie",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wienhausen",
+"steckbrief": "Rund 4.000 Einwohner, an der Aller, 39 km nordöstlich von Hannover.",
+"frage": "Um 1230 holte eine Frau aus dem Umfeld Heinrichs des Löwen ein Nonnenkloster nach Wienhausen. In welcher Beziehung stand sie zu ihm?",
+"optionen": [
+"Sie war seine leibliche Tochter.",
+"Sie war seine jüngere Schwester.",
+"Sie war seine Schwiegertochter.",
+"Sie war seine zweite Ehefrau."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Eine Tochter oder Ehefrau liegt nahe, weil Klöster oft von Frauen aus dem engsten Kreis eines Herrschers gestiftet wurden. Agnes heiratete aber in die Familie des Löwen ein: Sie war seine Schwiegertochter. Ein 1229 in Nienhagen gegründetes Zisterzienserinnenkloster holte sie 1231 nach Wienhausen. Bis heute nennt sich der Ort Klostergemeinde. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Wienhausen",
+"faktencheck": "korrigiert",
+"id": "529-wienhausen/v0.9/2",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Wassermühle als Rathaus, heute Kulturhaus",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wienhausen",
+"steckbrief": "Rund 4.000 Einwohner, 39 km nordöstlich von Hannover an der Aller.",
+"frage": "Wozu baute man die alte Wassermühle von Wienhausen im Jahr 1968 um?",
+"optionen": [
+"Zu einer Jugendherberge.",
+"Zur Dorfschule.",
+"Zum Feuerwehrhaus.",
+"Zum Rathaus."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Eine Jugendherberge liegt nahe, denn alte Mühlen am Wasser werden gern zu Herbergen umgebaut. In Wienhausen wurde die Mühle von 1591 aber 1968 zum Rathaus; heute ist sie das Kulturhaus Wienhausen. Vorher hatte eine Turbine darin den Ort fast ein halbes Jahrhundert lang mit Strom versorgt. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Wienhausen",
+"faktencheck": "korrigiert",
+"id": "529-wienhausen/v0.9/3",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "drei Bahnstationen ohne Personenzüge",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wienhausen",
+"steckbrief": "Rund 4.000 Einwohner, 39 km nordöstlich von Hannover.",
+"frage": "Auf dem Gemeindegebiet lagen einst ein Bahnhof und zwei Haltepunkte. Was stimmt über die Bahn in Wienhausen?",
+"optionen": [
+"Hier fuhren nie Züge mit Fahrgästen.",
+"Der Personenverkehr endete schon vor Jahrzehnten.",
+"Die Strecke wurde erst nach dem Jahr 2000 gebaut.",
+"Die Bahn diente einst nur dem Klosterbetrieb."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Bahnhöfe auf dem Land lassen an Güterverkehr oder eine kurze Stichbahn denken. Wienhausen lag aber an der Strecke von Gifhorn Stadt nach Celle, mit Haltepunkten in Offensen und Bockelskamp; der Personenverkehr endete 1981. Drei Stationen in einer Gemeinde mit knapp 4.000 Einwohnern zeigen, wie dicht die Bahn das Land einst erschloss. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Wienhausen",
+"faktencheck": "korrigiert",
+"id": "529-wienhausen/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Frauenkloster als Kern des Dorfs",
+"rang": 6,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Wienhausen",
+"steckbrief": "Rund 4.000 Einwohner, an der Aller, 39 km nordöstlich von Hannover.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Das Kloster wurde einst für Benediktinermönche gegründet.",
+"Eine Heimatschriftstellerin lebte zuletzt im Damenstift des Klosters.",
+"Wienhausen nennt sich heute Klostergemeinde."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Mönche liegen nahe, denn bei alten Klöstern denkt man zuerst an Benediktiner. Wienhausen ist aber ein Kloster der Zisterzienserinnen, also von Nonnen; das Damenstift war der Hinweis. Dorthin zog sich 1951 die Heimatschriftstellerin Hanna Fueß zurück, sie starb 1972 in Wienhausen. Bis heute nennt sich der Ort Klostergemeinde. Die Lüge war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Wienhausen",
+"faktencheck": "korrigiert",
+"id": "529-wienhausen/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Tiefland an der Aller",
+"rang": 9,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Wienhausen",
+"steckbrief": "Rund 4.000 Einwohner an der Aller, 39 km nordöstlich von Hannover.",
+"frage": "Auf welcher Höhe über dem Meer liegt Wienhausen?",
+"optionen": [
+"200 m und mehr",
+"120 bis unter 200 m",
+"60 bis unter 120 m",
+"unter 60 m"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Wer an die Heide rund um Celle denkt, vermutet leicht sanfte Hügel und damit mehr Höhe. Wienhausen liegt aber nur 42 bis 44 Meter über dem Meer, je nach Quelle, also im Tiefland an der Aller. Mit knapp 100 Einwohnern je Quadratkilometer verteilt sich die Gemeinde locker auf das Land am Fluss. Richtig war 4.",
+"quelle": "Wikidata P2044; dewiki Infobox",
+"faktencheck": "bestätigt",
+"id": "529-wienhausen/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Eichenstamm als Wahrzeichen vor dem Kulturhaus",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wienhausen",
+"steckbrief": "Rund 4.000 Einwohner, 39 km nordöstlich von Hannover.",
+"frage": "Vor dem Kulturhaus steht ein Stammstück der Blasek-Eiche. Woran erinnert es?",
+"optionen": [
+"Es erinnert an die Gründung des Klosters.",
+"Es erinnert an ein Geschenk des Kaisers.",
+"Es erinnert an einen großen Dorfbrand.",
+"Es erinnert an die Gefallenen des Dorfes."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Die Klostergründung liegt nahe, denn das Kloster prägt den Ort. Das Stammstück erinnert aber an ein Geschenk Kaiser Heinrichs III. an den Bischof von Hildesheim im Jahr 1052; in dieser Urkunde erscheint der Ort als Huginhusen, das heutige Wienhausen. Ein Stück Holz vor dem Kulturhaus erzählt so von der ersten Erwähnung des Dorfes, lange vor dem Kloster. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Wienhausen",
+"faktencheck": "korrigiert",
+"id": "529-wienhausen/v0.9/8",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "alter Dorfkrug als Braugasthof",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Wienhausen",
+"steckbrief": "Rund 4.000 Einwohner, 39 km nordöstlich von Hannover.",
+"frage": "Was ist aus dem alten Dorfkrug Mühlengrund an der Mühlenstraße heute geworden?",
+"optionen": [
+"Er ist heute ein Heimatmuseum.",
+"Er dient heute als Pfarrhaus.",
+"Er ist heute ein Gasthof mit Brauerei.",
+"Er ist heute eine Landbäckerei."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Heimatmuseum liegt nahe, denn viele alte Dorfkrüge haben ihren Ausschank aufgegeben. Der Dorfkrug Mühlengrund ist heute aber ein Braugasthof, dort wird also auch gebraut. Man findet ihn an der Mühlenstraße im alten Ortskern. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Wienhausen",
+"faktencheck": "korrigiert",
+"id": "529-wienhausen/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "528-wathlingen",
+"anschluss": [
+"Wienhausen hat mehr als doppelt so viel Fläche wie Wathlingen.",
+"Wienhausen wählte 2025 reger als Wathlingen: 87,5 statt 82,9 Prozent."
+],
+"anschluesse": {
+"528-wathlingen": [
+"Wienhausen hat mehr als doppelt so viel Fläche wie Wathlingen.",
+"Wienhausen wählte 2025 reger als Wathlingen: 87,5 statt 82,9 Prozent."
+]
+},
+"ags": "03351022",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "An der Aller südöstlich von Celle, gut 40 Quadratkilometer groß, 42 bis 44 Meter hoch, auch die Fuhse fließt hier."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Klostergemeinde rund um ein ehemaliges Zisterzienserinnenkloster; dazu gehören Bockelskamp, Nordburg, Offensen, Oppershausen und Schwachhausen."
+},
+{
+"facette": "ALLTAG",
+"text": "Knapp 4.000 Einwohner, Sitz der Samtgemeinde Flotwedel, zwei Wassermühlen und ein Braugasthof."
+},
+{
+"facette": "FREIZEIT",
+"text": "Strandbad Flotwedel, Kulturhaus, Segelfluggelände bei Oppershausen, Modellflugplatz und Schutzgebiet Allerdreckwiesen."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof Wienhausen, Haltepunkte Bockelskamp und Offensen; Landesstraße 311 durch den Ort; Partnergemeinde Portbail in Frankreich."
+},
+{
+"facette": "POLITIK",
+"text": "Bei der Bundestagswahl 2025 wählten 87,5 Prozent, deutlich mehr als im Land; die CDU lag mit 35 Prozent vorn."
+}
+],
+"km_vom_vorigen": 6.0
+},
+{
+"slug": "530-lachendorf",
+"name": "Lachendorf",
+"lat": 52.61667,
+"lon": 10.25,
+"karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Papiermühle aus herzoglicher Gründung",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Lachendorf",
+"steckbrief": "Rund 6.000 Einwohner, 42 km nordwestlich von Wolfsburg im Landkreis Celle.",
+"frage": "Lachendorf ist ein alter Papierort. Wer gründete die Papiermühle des Dorfs?",
+"optionen": [
+"Herzog Ernst der Bekenner",
+"Der Rat der Hansestadt Lüneburg",
+"Ein Kaufmann aus Braunschweig",
+"Der Rat der Stadt Hamburg"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Kaufmann oder eine Handelsstadt liegt nahe, denn Papier war teure Handelsware. Gegründet hat die Papiermühle aber 1538 Herzog Ernst der Bekenner. Betrieben hat sie ein Pächter, der Papiermacher Martin Kummer. Die Mühle prägte die wirtschaftliche Entwicklung des Orts. Ein Dorf mit heute rund 6.000 Einwohnern verdankt seine Prägung also einer herzoglichen Gründung. Richtig war 1.",
+"quelle": "Kirchengemeindelexikon der Ev.-luth. Landeskirche Hannovers, kirchengemeindelexikon.de/einzelgemeinde/lachendorf/",
+"faktencheck": "korrigiert",
+"id": "530-lachendorf/v0.9/1",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Schützenhaus in Eigenleistung gebaut",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Lachendorf",
+"steckbrief": "Rund 6.000 Einwohner, 42 km nordwestlich von Wolfsburg am Südrand der Lüneburger Heide.",
+"frage": "Der Schützenverein Lachendorf hat ein eigenes Schützenhaus. Wer hat es gebaut?",
+"optionen": [
+"Eine Baufirma baute es für die Gemeinde.",
+"Die Mitglieder bauten es in Eigenleistung.",
+"Die Papierfabrik schenkte es dem Verein.",
+"Das Land baute es als Leistungszentrum."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Eine Baufirma liegt nahe, denn ein Vereinshaus baut man selten nebenher. In Lachendorf aber haben die Schützen ihr Haus in Eigenleistung errichtet. Der Verein ist alt und erfolgreich: Er stellte mehrere Landes- und Kreismeister. Für einen Ort mit rund 6.000 Einwohnern zeigt ein selbst gebautes Schützenhaus, wie fest der Verein im Dorfleben steht. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Lachendorf",
+"faktencheck": "unsicher",
+"id": "530-lachendorf/v0.9/2",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "hochwassersicher am Rand des Allertals",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Lachendorf",
+"steckbrief": "Rund 6.000 Einwohner, 42 km nordwestlich von Wolfsburg im Landkreis Celle.",
+"frage": "Lachendorf liegt am Rand des Urstromtals der Aller. Was bedeutet das bei Allerhochwasser?",
+"optionen": [
+"Der Ort wird regelmäßig überschwemmt.",
+"Der Ort wurde nach einer Flut verlegt.",
+"Der Ort liegt erhöht und bleibt verschont.",
+"Die Aller wurde vom Ort weg verlegt."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Überschwemmungen liegen nahe, denn ein Urstromtal ist eine breite, flache Niederung, die einst Schmelzwasser der Eiszeit formte. Lachendorf aber liegt erhöht und bleibt von den Allerhochwassern verschont. Der Ort sitzt dort, wo die Lachte aus der Südheide ins Urstromtal der Aller tritt: Wer hindurchfährt, wechselt von der Heide in die Niederung. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Lachendorf",
+"faktencheck": "unsicher",
+"id": "530-lachendorf/v0.9/3",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Spezialpapierwerk aus alter Mühle",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Lachendorf",
+"steckbrief": "Rund 6.000 Einwohner, 42 km nordwestlich von Wolfsburg an der Lachte.",
+"frage": "In Lachendorf stellt die Firma Drewsen Spezialpapiere her. Woher stammt der Betrieb?",
+"optionen": [
+"Er zog aus dem Ruhrgebiet hierher.",
+"Er entstand aus einer Druckerei für Zeitungen.",
+"Er wurde als Neubau auf freiem Feld errichtet.",
+"Er wurzelt in der historischen Papiermühle."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein zugezogener Betrieb liegt nahe, denn Industrie kam oft erst spät aufs Land. Drewsen Spezialpapiere aber ist ein traditioneller Betrieb, der in der historischen Papiermühle des Orts wurzelt. Wer durch Lachendorf fährt, sieht also kein zugezogenes Werk, sondern eines, das zur Geschichte des Orts gehört. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Lachendorf; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "530-lachendorf/v0.9/4",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "befahrene alte Kleinbahnstrecke",
+"rang": 7,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Lachendorf",
+"steckbrief": "Rund 6.000 Einwohner, 42 km nordwestlich von Wolfsburg im Landkreis Celle.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Die Wittinger Straße gehört zur Achse Celle–Wittingen.",
+"Die Kleinbahn nach Wittingen ist längst abgebaut.",
+"Die Oberschule entstand aus Haupt- und Realschule."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Abbau liegt nahe, denn viele Kleinbahnen auf dem Land verschwanden. Die Strecke Celle–Wittingen aber liegt noch: Gelegentlich fahren dort Güterzüge. Die Wittinger Straße ist Teil der West-Ost-Achse Celle–Wittingen, die Oberschule entstand aus Haupt- und Realschule. Für einen Ort mit rund 6.000 Einwohnern ist eine befahrene Kleinbahnstrecke ein Stück Alltag aus alter Zeit. Die Lüge war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Lachendorf",
+"faktencheck": "unsicher",
+"id": "530-lachendorf/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "dicht besiedelt für die Heide",
+"rang": 9,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Lachendorf",
+"steckbrief": "Rund 6.000 Einwohner, 42 km nordwestlich von Wolfsburg am Südrand der Lüneburger Heide.",
+"frage": "Wie viele Einwohner kommen in der Gemeinde Lachendorf auf einen Quadratkilometer?",
+"optionen": [
+"unter 60",
+"60 bis unter 120",
+"120 bis unter 200",
+"200 und mehr"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Weniger liegt nahe, denn Heide klingt nach Weite und Schafen. Doch Lachendorf zählt 155 Einwohner je Quadratkilometer: knapp 6.000 Menschen auf gut 38 Quadratkilometern, Stand Ende 2025. Für eine Gemeinde am Heiderand ist das eher dicht besiedelt. Richtig war 3.",
+"quelle": "GRUNDDATEN, berechnet aus Einwohner (Wikidata P1082, Stand 2025-12-31) und Fläche (Wikidata P2046)",
+"faktencheck": "bestätigt",
+"id": "530-lachendorf/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "uralter Wassername als Ortsname",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Lachendorf",
+"steckbrief": "Rund 6.000 Einwohner, 42 km nordwestlich von Wolfsburg im Landkreis Celle.",
+"frage": "Lachendorf heißt nach dem Fluss Lachte. Was steckt vermutlich im Flussnamen?",
+"optionen": [
+"Er kommt vom Lachen des plätschernden Wassers.",
+"Er meint vermutlich Teich oder Sumpfwasser.",
+"Er erinnert an die vielen Lachse darin.",
+"Er bedeutet in alter Sprache schneller Bach."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Das Lachen liegt nahe, weil man es im heutigen Namen hört. Die Lachte ist aber wahrscheinlich eine vorgermanische Bildung, also aus einer Sprache vor den Germanen, zu einem Wort für Teich, See, Wasserstelle oder Sumpfwasser. Mit rund 6.000 Einwohnern ist Lachendorf längst mehr als ein Dorf, doch es heißt bis heute nach dem Fluss. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Lachendorf",
+"faktencheck": "unsicher",
+"id": "530-lachendorf/v0.9/8",
+"tisch": false
+}
+],
+"anschluss_von": "529-wienhausen",
+"anschluss": [
+"Lachendorf hat rund 2.000 Einwohner mehr als Wienhausen.",
+"Wienhausen hatte 2025 eine höhere Wahlbeteiligung als Lachendorf."
+],
+"anschluesse": {
+"529-wienhausen": [
+"Lachendorf hat rund 2.000 Einwohner mehr als Wienhausen.",
+"Wienhausen hatte 2025 eine höhere Wahlbeteiligung als Lachendorf."
+]
+},
+"ags": "03351016",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Rund 6.000 Einwohner auf gut 38 Quadratkilometern, 42 km nordwestlich von Wolfsburg, an Lachte und Schwarzwasser, Naturpark Südheide."
+},
+{
+"facette": "GESCHICHTE",
+"text": "1353 erstmals urkundlich erwähnt; Bunkenburg, Gockenholz und Jarnsen kamen 1973 dazu; im Wappen ein Mühlenrad."
+},
+{
+"facette": "ALLTAG",
+"text": "Papierort mit Drewsen Spezialpapiere, dazu ein Betonwerk, ein Landhandel und eine Biogasanlage."
+},
+{
+"facette": "FREIZEIT",
+"text": "Lachte-Stadion, Tennisanlage mit Hallenplätzen, Schützenverein und TuS; Aussicht vom Wehenberg, 66 Meter hoch."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof Lachendorf und Haltepunkt Gockenholz, Kleinbahnstrecke Celle–Wittingen, Oberschule und Gymnasium, Partnerstadt Bricquebec in der Normandie."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: CDU vorn, AfD knapp vor SPD, Wahlbeteiligung 85,5 Prozent."
+}
+],
+"km_vom_vorigen": 5.9
+},
+{
+"slug": "531-eschede",
+"name": "Eschede",
+"lat": 52.73333,
+"lon": 10.25,
+"karten": [
+{
+"facette": "ALLTAG",
+"charakteristikum": "Molkerei eines Holsteiners in der Heide",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Eschede",
+"steckbrief": "Eschede hat rund 5.400 Einwohner und liegt 50 km nordwestlich von Wolfsburg.",
+"frage": "1907 baute ein Zugezogener in Eschede nahe dem Bahnhof eine Molkerei. Aus welcher Gegend stammte er?",
+"optionen": [
+"Er stammte aus dem Allgäu.",
+"Er stammte aus Ostfriesland.",
+"Er stammte aus Westfalen.",
+"Er stammte aus Holstein."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Das Allgäu liegt als Milchland nahe, doch Diedrich Bornholdt, der 1907 in Bahnhofsnähe eine Molkerei baute, war Holsteiner. Die Milch blieb wichtig für den Ort: Die Molkerei Eschede, 1923 von August Strauß gegründet, schloss Ende 2018 nach 95 Jahren, und ihre letzten 46 Milcherzeuger übernahm die Uelzena. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.eschede.de/seite/419028/jahrhundertchronik.html; www.eschede.de/seite/421577/",
+"faktencheck": "korrigiert",
+"id": "531-eschede/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "ICE-Unglück, Ort des Gedenkens",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Eschede",
+"steckbrief": "Eschede hat rund 5.400 Einwohner und liegt 50 km nordwestlich von Wolfsburg.",
+"frage": "Beim ICE-Unglück von Eschede stürzte eine Straßenbrücke ein. Welcher Teil des Zuges blieb ohne Totalschaden?",
+"optionen": [
+"Der vordere Triebkopf überstand den Unfall.",
+"Der hintere Triebkopf überstand den Unfall.",
+"Die hinteren Wagen überstanden den Unfall.",
+"Die Wagen der Zugmitte überstanden den Unfall."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Das Zugende liegt nahe, weil man es am weitesten vom Geschehen vermutet. Doch nach dem Bruch eines Radreifens entgleiste der ICE 884, brachte die Brücke nach Rebberlah zum Einsturz und erlitt bis auf den vorderen Triebkopf Totalschaden. 101 Menschen starben beim schwersten Eisenbahnunglück der Bundesrepublik; an der Brücke erinnert eine Gedenkstätte daran. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.eschede.de/seite/419028/jahrhundertchronik.html; Berliner Zeitung; evangelisch.de; SRF; Triebkopf-Detail: Wikipedia",
+"faktencheck": "korrigiert",
+"id": "531-eschede/v0.9/2",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Freibad im Wald, mit Biogas beheizt",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Eschede",
+"steckbrief": "Eschede hat rund 5.400 Einwohner und liegt 50 km nordwestlich von Wolfsburg.",
+"frage": "Das Heideschwimmbad im Escheder Ortsteil Höfer liegt zwischen Wald und Wiesen. Womit werden seine Becken beheizt?",
+"optionen": [
+"Die Becken nutzen Abwärme der Kläranlage.",
+"Die Becken heizt Fernwärme aus Biogas.",
+"Die Becken bleiben ganz unbeheizt.",
+"Die Becken heizt Erdwärme einer Tiefenbohrung."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Erdwärme liegt nahe, weil viele Neubauten heute so heizen. Im Heideschwimmbad Höfer aber wärmt Fernwärme aus Biogas die Becken, Energie vom Land für ein Bad zwischen Wald und Wiesen. Mit dem Freibad im Hauptort leistet sich die Gemeinde von rund 5.400 Einwohnern ein zweites Freibad, beide gehören ihr. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.eschede.de/seite/413263/freibad-höfer.html",
+"faktencheck": "unsicher",
+"id": "531-eschede/v0.9/3",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Bahnhof an der Strecke Hannover–Hamburg",
+"rang": 6,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Eschede",
+"steckbrief": "Eschede hat rund 5.400 Einwohner und liegt 50 km nordwestlich von Wolfsburg.",
+"frage": "Welches dieser vier Dinge gibt es in Eschede?",
+"optionen": [
+"ein Krankenhaus",
+"eine Brauerei",
+"ein Bahnhof",
+"eine Burg"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Krankenhaus wäre für eine Gemeinde dieser Größe denkbar, doch Eschede hat einen Bahnhof an der Strecke Hannover–Hamburg, an dem Regionalzüge halten. 1977 riss die Bahn das alte Empfangsgebäude ab, 1999 weihte der Ort seinen SüdheideBahnhof ein. Für rund 5.400 Einwohner auf fast 200 Quadratkilometern ist die Schiene das Band zu den Städten. Richtig war 3.",
+"quelle": "bahnhof.de/eschede; Gemeinde-Webseite, www.eschede.de/seite/419028/jahrhundertchronik.html",
+"faktencheck": "korrigiert",
+"id": "531-eschede/v0.9/4",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Wolfsrudel in den Heidewäldern",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Eschede",
+"steckbrief": "Eschede hat rund 5.400 Einwohner und liegt 50 km nordwestlich von Wolfsburg.",
+"frage": "Bei Eschede hat sich ein Wolfsrudel gebildet. Was hilft den Wölfen in der Heide nach Angaben der Landesbehörde?",
+"optionen": [
+"Naturschützer siedelten dort gezielt Wölfe an.",
+"Wölfe entkamen aus einem nahen Tiergehege.",
+"Jäger setzten Wölfe gegen das Wild aus.",
+"Große ruhige Flächen wie Truppenübungsplätze bieten ihnen Raum."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Eine Auswilderung liegt nahe, weil Wölfe in Deutschland lange verschwunden waren. Doch sie wanderten aus Ostdeutschland und Westpolen von selbst ein, und die Fähe bei Eschede stammte aus Ueckermünde. Große, ruhige Flächen wie Truppenübungsplätze bieten Raum für die Jungenaufzucht. 2014 zeigte eine Fotofalle bei Eschede Nachwuchs, aus dem Paar wurde ein Rudel. Richtig war 4.",
+"quelle": "Wolfsmonitoring der Landesjägerschaft Niedersachsen; NLWKN",
+"faktencheck": "korrigiert",
+"id": "531-eschede/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Munitionszug-Explosion erschütterte den Ort",
+"rang": 4,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Eschede",
+"steckbrief": "Eschede hat rund 5.400 Einwohner und liegt 50 km nordwestlich von Wolfsburg.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Berlins späterer Bürgermeister Albertz wohnte zeitweise im Pfarrhaus.",
+"Erster Hauptmann der Feuerwehr wurde ein Stellmacher.",
+"Ein Munitionszug explodierte im Ort, ohne Todesopfer."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Berliner Bürgermeister im Heidedorf klingt am ehesten erfunden, doch Heinrich Albertz kam tatsächlich im Pfarrhaus unter, und erster Hauptmann der Feuerwehr wurde ein Stellmacher. Gelogen war das glimpfliche Ende: Der vollbeladene Munitionszug forderte mehrere Tote und Verletzte, kaum ein Haus blieb von der Druckwelle verschont. Die Bahnlinie hat Eschede Anschluss gebracht, aber auch Schrecken. Die Lüge war 3.",
+"quelle": "Gemeinde-Webseite, www.eschede.de/seite/419028/jahrhundertchronik.html",
+"faktencheck": "korrigiert",
+"id": "531-eschede/v0.9/6",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "große Fläche, wenige Einwohner",
+"rang": 8,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Eschede",
+"steckbrief": "Eschede ist eine Heidegemeinde von knapp 197 km² und liegt 50 km nordwestlich von Wolfsburg.",
+"frage": "Wie viele Menschen leben in der Gemeinde Eschede?",
+"optionen": [
+"unter 3.000",
+"3.000 bis unter 7.000",
+"7.000 bis unter 12.000",
+"12.000 und mehr"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Knapp 200 Quadratkilometer lassen an eine Kleinstadt denken, doch in Eschede leben 5.365 Menschen. Das sind nur 27 Einwohner je Quadratkilometer. Wer durch die Gemeinde fährt, merkt das an den langen Wegen zwischen den Ortsteilen. Richtig war 2.",
+"quelle": "Wikidata P1082, Stand 2025-12-31; Fläche Wikidata P2046",
+"faktencheck": "bestätigt",
+"id": "531-eschede/v0.9/7",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Spielzeugmuseum im Heidedorf",
+"rang": 7,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Eschede",
+"steckbrief": "Eschede hat rund 5.400 Einwohner und liegt 50 km nordwestlich von Wolfsburg.",
+"frage": "Welches dieser vier Dinge gibt es in Eschede?",
+"optionen": [
+"ein Spielzeugmuseum",
+"ein Hallenbad",
+"ein Wasserschloss",
+"eine Kurklinik"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Hallenbad wäre bei rund 5.400 Einwohnern denkbar, doch Eschede hat Markmanns Spielzeugstuben, ein Spielzeugmuseum aus einer privaten Sammlung, für das es einen eigenen Förderverein gibt. Wer Spielzeug von früher sehen will, meldet sich vorher an, denn derzeit wird nur nach Terminvereinbarung besichtigt. Richtig war 1.",
+"quelle": "www.spielzeugstuben.de; Gemeinde-Webseite, www.eschede.de/verzeichnis/index.php?mandatstyp=2",
+"faktencheck": "korrigiert",
+"id": "531-eschede/v0.9/8",
+"tisch": false
+}
+],
+"anschluss_von": "530-lachendorf",
+"anschluss": [
+"Eschede hat fünfmal so viel Fläche wie Lachendorf.",
+"Die Wahlbeteiligung 2025 war in Lachendorf höher als in Eschede."
+],
+"anschluesse": {
+"530-lachendorf": [
+"Eschede hat fünfmal so viel Fläche wie Lachendorf.",
+"Die Wahlbeteiligung 2025 war in Lachendorf höher als in Eschede."
+]
+},
+"ags": "03351025",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Weitläufige Heidegemeinde von knapp 197 km² am Rand des Naturparks Südheide, an der Aschau, 19 km nordöstlich von Celle."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Urkundlich erwähnt seit 1227. Es gibt eine barocke Johanniskirche, ein Kriegerdenkmal am Kirchplatz und eine Gedenkstätte für das ICE-Unglück."
+},
+{
+"facette": "ALLTAG",
+"text": "Zur Gemeinde gehören Höfer, Habighorst, Scharnhorst, Dalle, Endeholz und Marwede. Dazu kommen das Gewerbegebiet Höhenberg nahe der B 191 und die Flohrmühle."
+},
+{
+"facette": "FREIZEIT",
+"text": "Freibäder in Eschede und Höfer, ein Spielzeugmuseum, Reitanlagen und im Herbst die Hirschbrunft bei Starkshorn."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhöfe in Eschede und Höfer, Bundesstraße 191, Kennzeichen CE, Vorwahl 05142."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: CDU 33 %, AfD 21,8 %, SPD 18,9 %; Wahlbeteiligung 80,7 %, unter dem Landeswert."
+}
+],
+"km_vom_vorigen": 13.0
+},
+{
+"slug": "532-bergen",
+"name": "Bergen",
+"lat": 52.81028,
+"lon": 9.96111,
+"karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Bauernhausmuseum im alten Rauchhaus",
+"rang": 8,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Bergen",
+"steckbrief": "Kleinstadt mit knapp 13.000 Einwohnern, 51 km nördlich von Hannover.",
+"frage": "Am Friedensplatz steht Bergens Heimatmuseum, das Römstedthaus. Was ist sein Haupthaus?",
+"optionen": [
+"ein früheres Bahnhofsgebäude",
+"eine umgebaute Wassermühle",
+"ein altes Rauchhaus aus dem 17. Jahrhundert",
+"das ehemalige Amtshaus"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Museum zieht oft in ein Gebäude, das seinen alten Zweck verloren hat. Das Römstedthaus aber ist ein echtes Rauchhaus aus dem 17. Jahrhundert, also ein Bauernhaus ohne Schornstein, und es steht noch an seinem ursprünglichen Platz. In der Zehntscheune zeigt das Museum Fundstücke aus der Bronzezeit. So erzählt es vom Alltag, vom Handwerk und von der Landwirtschaft der Heide. Richtig war 3. /",
+"quelle": "Stadt Bergen, stadt-bergen.de",
+"faktencheck": "korrigiert",
+"id": "532-bergen/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "KZ-Gedenkort im Ortsteil Belsen",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Bergen",
+"steckbrief": "Stadt im Landkreis Celle mit knapp 13.000 Einwohnern, 51 km nördlich von Hannover.",
+"frage": "Der Name Bergen-Belsen ist weltbekannt. Wo genau lag das Konzentrationslager, von der Stadt Bergen aus gesehen?",
+"optionen": [
+"Es lag mitten in Bergen bei der Lamberti-Kirche.",
+"Es lag nördlich von Bergen Richtung Soltau.",
+"Es lag östlich von Bergen an der Örtze.",
+"Es lag in Belsen, südwestlich von Bergen."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Der Doppelname klingt nach einem einzigen Ort, und viele suchen das Lager in Bergen selbst. Es lag aber beim Dorf Belsen, südwestlich der Stadt. Belsen ist heute ein Ortsteil Bergens; das Gelände der Gedenkstätte gehört dagegen zum gemeindefreien Bezirk Lohheide. Britische Truppen befreiten das Lager am 15. April 1945, und auch Anne Frank starb dort. Heute erinnert die Gedenkstätte an die Opfer. Richtig war 4. /",
+"quelle": "Gedenkstätte Bergen-Belsen; Stadt Bergen; USHMM; Anne Frank Haus",
+"faktencheck": "korrigiert",
+"id": "532-bergen/v0.9/2",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Truppenübungsplatz als größter Arbeitgeber",
+"rang": 2,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Bergen",
+"steckbrief": "Kleinstadt in der Lüneburger Heide mit knapp 13.000 Einwohnern, 51 km nördlich von Hannover.",
+"frage": "Wofür steht Bergen?",
+"optionen": [
+"für einen großen Truppenübungsplatz",
+"für eine traditionsreiche Brauerei",
+"für eine große Kurklinik",
+"für ein Kreiskrankenhaus"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Das Gradierwerk in Sülze lässt an Kurbetrieb denken, doch Bergen prägt etwas anderes: der Truppenübungsplatz Bergen, heute von NATO-Truppen genutzt. Für ihn mussten in den 1930er Jahren Höfe umgesiedelt oder aufgegeben werden; 1938 ging er in Betrieb. Mit Bau und Betrieb des Platzes wuchs die Einwohnerzahl stark, und aus dem Bauerndorf wurde eine Kleinstadt mit knapp 13.000 Einwohnern. Richtig war 1. /",
+"quelle": "Stadt Bergen; Bundeswehr-Dienstleistungszentrum Bergen. (Auch im STECKBRIEF ALLTAG „größter Arbeitgeber“ streichen.)",
+"faktencheck": "korrigiert",
+"id": "532-bergen/v0.9/3",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Großsteingräber mitten im Truppenübungsplatz",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Bergen",
+"steckbrief": "Heidestadt mit knapp 13.000 Einwohnern, 51 km nördlich von Hannover.",
+"frage": "Auf dem Gebiet der Stadt Bergen liegen die „Sieben Steinhäuser“. Was steckt hinter dem Namen?",
+"optionen": [
+"Es sind Bunker der Wehrmacht aus Beton.",
+"Es ist eine Gruppe uralter Großsteingräber.",
+"Es sind alte Schafställe aus Feldsteinen.",
+"Es sind Reste einer mittelalterlichen Burg."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Der Name lässt an sieben Häuser denken, und auf einem Truppenübungsplatz liegen Bunker nahe. Tatsächlich sind es fünf Großsteingräber aus der späten Trichterbecherkultur, einer frühen Bauernkultur. Sie liegen mitten im Übungsgelände, auf einem Teil, der schon zum Heidekreis gehört und nicht mehr zur Stadt Bergen. So steht ein Kulturdenkmal der Vorgeschichte zwischen Schießbahnen. Richtig war 2. / Vermerk: Zahl und Datierung nur ohne zweiten vertrauenswürdigen Beleg.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Bergen_(Landkreis_Celle)",
+"faktencheck": "korrigiert",
+"id": "532-bergen/v0.9/4",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Bahnhöfe ohne Personenzüge",
+"rang": 6,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Bergen",
+"steckbrief": "Stadt im Landkreis Celle mit knapp 13.000 Einwohnern, 51 km nördlich von Hannover.",
+"frage": "Durch Bergen führen eine Bundesstraße und eine Bahnstrecke. Welches dieser vier Dinge gibt es dort?",
+"optionen": [
+"einen eigenen Anschluss an die A 7",
+"einen Halt für Intercity-Züge",
+"einen Bahnhof nur für Güterzüge",
+"stündliche Regionalzüge nach Celle"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Eine Stadt mit eigener Bahnstrecke lässt an Pendlerzüge denken. Doch auf der Strecke Celle–Soltau fahren keine Personenzüge mehr, nur noch Güterzüge. Ob sie zurückkommen, prüft das Land Niedersachsen derzeit erst. Einen eigenen Anschluss an die A 7 hat Bergen nicht. Dabei förderte die Bahn einst Bergens Entwicklung: 1902 fuhr die erste Kleinbahn von Garßen nach Bergen. Richtig war 3. / Vermerk Zeitbezug: Stand der Reaktivierung vor Druck erneut prüfen.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Bergen_(Landkreis_Celle); Wikidata (Bahnhöfe mit P131 = Ort); OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "532-bergen/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Mühle, Napoleon-Quartier und Bundestagspräsident",
+"rang": 10,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Bergen",
+"steckbrief": "Kleinstadt mit knapp 13.000 Einwohnern, 51 km nördlich von Hannover.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Die alte Wassermühle am Mühlenteich mahlt noch heute.",
+"Am Kasernenberg stehen noch Offizierswohnungen französischer Truppen.",
+"Die Eltern von Bundestagspräsident Hermann Ehlers stammten aus dem heutigen Ortsteil Sülze."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Mühlendamm und Mühlenteich lassen an eine Mühle denken, die noch klappert. Doch die Wassermühle, 1903 nach einem Blitzschlag wieder aufgebaut, lief nur bis Anfang der 1970er Jahre und ist seit 1980 ein Wohnhaus. Am Kasernenberg erinnern frühere Offizierswohnungen der französischen Feldgendarmerie an die Franzosenzeit. Ehlers verbrachte als Kind jedes Jahr die Ferien auf dem Hof der Familie seiner Mutter in Sülze. Die Lüge war 1. /",
+"quelle": "Stadt Bergen; Konrad-Adenauer-Stiftung",
+"faktencheck": "korrigiert",
+"id": "532-bergen/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "weites Stadtgebiet, dünn besiedelt",
+"rang": 9,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Bergen",
+"steckbrief": "Kleinstadt mit knapp 13.000 Einwohnern, 51 km nördlich von Hannover.",
+"frage": "Wie groß ist die Fläche der Stadt Bergen mit all ihren Ortsteilen?",
+"optionen": [
+"150 km² und mehr",
+"100 bis unter 150 km²",
+"50 bis unter 100 km²",
+"unter 50 km²"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Eine Stadt mit knapp 13.000 Einwohnern denkt man sich eher klein. Doch bei der Neugliederung Anfang der 1970er Jahre kamen Dörfer wie Belsen, Becklingen und Sülze dazu, und die Fläche wuchs von 11 km² auf heute rund 164 km². Auf einen Quadratkilometer kommen deshalb nur etwa 79 Einwohner, und zwischen den Dörfern bleibt viel Platz. Richtig war 1. /",
+"quelle": "Stadt Bergen; GRUNDDATEN",
+"faktencheck": "korrigiert",
+"id": "532-bergen/v0.9/7",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "große jesidische Gemeinde",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Bergen",
+"steckbrief": "Kleinstadt mit knapp 13.000 Einwohnern, 51 km nördlich von Hannover.",
+"frage": "Seit den 1980er Jahren lebt in Bergen eine große Gemeinde jesidischer Kurden. Woher kamen sie vor allem?",
+"optionen": [
+"Sie kamen vor allem aus dem Irak.",
+"Sie kamen vor allem aus Syrien.",
+"Sie kamen vor allem aus der Türkei.",
+"Sie kamen vor allem aus Armenien."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Bei Jesiden denken viele an den Irak, der oft in den Nachrichten war. Die Bergener Gemeinde wuchs aber seit den 1980er Jahren vor allem mit Kurden aus der Türkei, die dort wegen Herkunft und Religion verfolgt wurden. An der Celler Straße hat sie ein eigenes Kulturzentrum. Für eine Heidestadt mit knapp 13.000 Einwohnern ist das eine besondere Prägung. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Bergen_(Landkreis_Celle)",
+"faktencheck": "unsicher",
+"id": "532-bergen/v0.9/8",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "niederländischer Karneval in der Heide",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Bergen",
+"steckbrief": "Heidestadt mit knapp 13.000 Einwohnern, 51 km nördlich von Hannover.",
+"frage": "Karneval ist in Norddeutschland eher untypisch, in Bergen wird er trotzdem gefeiert. Wie kam das?",
+"optionen": [
+"Ein Pfarrer aus dem Rheinland führte ihn ein.",
+"Zugezogene Niederländer brachten ihre Tradition mit.",
+"Der Heimatverein belebte einen alten Heidebrauch.",
+"Soldaten aus Bayern brachten den Fasching mit."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Wer an Karneval denkt, denkt ans Rheinland. In Bergen feiern ihn aber Niederländer: Mit dem Truppenübungsplatz und den NATO-Truppen kamen Niederländer und Briten in die Stadt, und die Niederländer brachten ihre jahrhundertealte Tradition mit. So feiert die Heidestadt ein Fest, das vom Zuzug durch das Militär erzählt. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Bergen_(Landkreis_Celle)",
+"faktencheck": "bestätigt",
+"id": "532-bergen/v0.9/9",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Heidschnuckenschädel und Eiche im Wappen",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Bergen",
+"steckbrief": "Stadt im Landkreis Celle mit knapp 13.000 Einwohnern, 51 km nördlich von Hannover.",
+"frage": "Bergens Wappen zeigt unter einer Eiche einen silbernen Tierschädel. Wofür steht der Schädel?",
+"optionen": [
+"Er erinnert an eine große Viehseuche.",
+"Er erinnert an alte heidnische Opferbräuche.",
+"Er steht für ein altes Jagdrecht.",
+"Er zeigt, dass Bergen zur Heide gehört."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Schädel im Wappen klingt nach Unglück oder Opfer. Gemeint ist aber ein Heidschnuckenschädel, Sinnbild für die Zugehörigkeit zur Lüneburger Heide; die Heidschnucke ist das typische Schaf der Heide. Darüber steht eine stilisierte Eiche. Mitten in der Stadt steht neben der Lamberti-Kirche eine uralte, geschützte Eiche. So erzählt das Wappen in zwei Bildern, wo Bergen liegt. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Bergen_(Landkreis_Celle)",
+"faktencheck": "unsicher",
+"id": "532-bergen/v0.9/10",
+"tisch": false
+}
+],
+"anschluss_von": "531-eschede",
+"anschluss": [
+"Eschede hat mehr Fläche als Bergen, aber weniger Einwohner.",
+"Bergen und Eschede hatten zur Bundestagswahl 2025 fast gleiche Wahlbeteiligung."
+],
+"anschluesse": {
+"531-eschede": [
+"Eschede hat mehr Fläche als Bergen, aber weniger Einwohner.",
+"Bergen und Eschede hatten zur Bundestagswahl 2025 fast gleiche Wahlbeteiligung."
+]
+},
+"ags": "03351004",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Heidestadt 51 km nördlich von Hannover, rund 164 km² groß; Örtze, Großes Moor bei Becklingen und Naturpark Südheide."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Seit 1957 Stadt; im Ortsteil Belsen lag das Konzentrationslager Bergen-Belsen, heute ein Gedenkort."
+},
+{
+"facette": "ALLTAG",
+"text": "Knapp 13.000 Einwohner; größter Arbeitgeber ist der NATO-Truppenübungsplatz, dazu kommt eine große jesidische Gemeinde."
+},
+{
+"facette": "FREIZEIT",
+"text": "Stadtbad, Heimatmuseum Römstedthaus, Gradierwerk Sülze, Wassertretstelle, Vogelbeobachtungsturm und die Großsteingräber Sieben Steinhäuser und Siddernhausen."
+},
+{
+"facette": "INFRA",
+"text": "Bundesstraße 3 durch die Stadt, Bahnhof Bergen (b Celle) nur für Güterverkehr, Autobahn A 7 erst bei Soltau Süd."
+},
+{
+"facette": "POLITIK",
+"text": "Bei der Bundestagswahl 2025 lag die CDU mit 34 Prozent vorn, die AfD folgte mit 22,1 Prozent."
+}
+],
+"km_vom_vorigen": 21.2
+},
+{
+"slug": "533-suedheide",
+"name": "Südheide",
+"lat": 52.8333,
+"lon": 10.15,
+"karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Weltkugel der Mission im Wappen",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Südheide",
+"steckbrief": "Gemeinde mit gut 11.000 Einwohnern, 59 km nordöstlich von Hannover.",
+"frage": "Im Wappen der Gemeinde Südheide ist eine Weltkugel mit Kreuz zu sehen. Wofür steht sie?",
+"optionen": [
+"Sie erinnert an eine historische Landvermessung.",
+"Sie steht für ein Zentrum weltweiter Mission.",
+"Sie steht für Industrieexporte in alle Welt.",
+"Sie erinnert an einen Weltumsegler aus dem Ort."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Bei einer Gemeinde mit Industrie liegt der Weltexport nahe; für die industrielle Entwicklung steht im Wappen aber das Kammrad. Die Weltkugel mit Kreuz stammt aus dem Wappen der früheren Gemeinde Hermannsburg und zeigt dessen Bedeutung als Zentrum einer weltweiten Mission. Für einen Heideort ist das ein weiter Horizont, und es sagt, wofür Hermannsburg steht. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Südheide_(Gemeinde)",
+"faktencheck": "unsicher",
+"id": "533-suedheide/v0.9/1",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Paddeln auf der Örtze",
+"rang": 5,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Südheide",
+"steckbrief": "Gemeinde mit gut 11.000 Einwohnern, 59 km nordöstlich von Hannover.",
+"frage": "Welches dieser vier Dinge gibt es in Südheide?",
+"optionen": [
+"eine Sommerrodelbahn am Lüßberg",
+"eine Sternwarte auf dem Breitehorn",
+"eine Kanu-Einstiegsstelle an der Örtze",
+"einen Kletterwald am Wietzer Berg"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Lüßberg und Breitehorn sind Gipfel der Gemeinde, darum klingen Rodelbahn oder Sternwarte plausibel; die Ortsdaten kennen beides nicht. Belegt ist eine Ein- und Ausstiegsstelle für Kanus an der Örtze. Der Fluss fließt durch sein Urstromtal, ein eiszeitliches Schmelzwassertal. In dessen tieferem Teil liegt Hermannsburg: Wasser und Kanus gehören in Südheide ins Tal, nicht auf die Höhen. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Südheide_(Gemeinde); OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "533-suedheide/v0.9/2",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Unterlüß auf der Hochfläche Lüß",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Südheide",
+"steckbrief": "Gemeinde mit gut 11.000 Einwohnern, 59 km nordöstlich von Hannover.",
+"frage": "Der Name Unterlüß klingt nach Niederung, doch von Hermannsburg aus steigt das Land dorthin an. Woran liegt das?",
+"optionen": [
+"Unterlüß liegt am Ausläufer eines Mittelgebirges.",
+"Unterlüß liegt auf einem erloschenen Vulkan.",
+"Unterlüß liegt auf einem alten Flussdeich.",
+"Unterlüß liegt auf einer ansteigenden Hochfläche."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Mittelgebirge liegt nahe, weil man Anstiege mit Bergen verbindet; doch das Gemeindegebiet liegt auf dem Lüß, einer Hochfläche. In Richtung Lutterloh und Unterlüß steigt das Lüßplateau an. Für Fahrende heißt das: Von Hermannsburg nach Unterlüß geht es bergauf, aus der Niederung auf die Hochfläche. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Südheide_(Gemeinde)",
+"faktencheck": "unsicher",
+"id": "533-suedheide/v0.9/3",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Fusion zweier ferner Orte",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Südheide",
+"steckbrief": "Gemeinde mit gut 11.000 Einwohnern, 59 km nordöstlich von Hannover.",
+"frage": "Hermannsburg und Unterlüß haben sich zur Gemeinde Südheide zusammengeschlossen. Welchen Grund dafür nennt die Ortsgeschichte?",
+"optionen": [
+"Ein Gericht ordnete den Zusammenschluss an.",
+"Ihnen drohten wegen Einwohnerschwund höhere Schulden.",
+"Beide Orte waren längst zusammengewachsen.",
+"Die Bundeswehr forderte ein gemeinsames Verwaltungsgebiet."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Zusammengewachsene Orte liegen bei einer Fusion nahe, doch Hermannsburg und Unterlüß sind getrennte Orte mit eigener Geschichte; Unterlüß wurde 1910 selbstständige Gemeinde. Grund waren Bevölkerungsschwund und unterdurchschnittliche Steuereinnahmen, die höhere Schulden drohen ließen; Anlass war vermutlich ein Entschuldungshilfevertrag mit dem Land Niedersachsen. Der neue Name kommt von der Landschaft: Südheide heißt der zur Aller entwässernde Südwestteil der Lüneburger Heide. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Südheide_(Gemeinde); Landtag Niedersachsen Drs. 17/1397; gemeinde-suedheide.de",
+"faktencheck": "korrigiert",
+"id": "533-suedheide/v0.9/5",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "an der Bahn entstandenes Unterlüß",
+"rang": 2,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Südheide",
+"steckbrief": "Gemeinde mit gut 11.000 Einwohnern, 59 km nordöstlich von Hannover.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Unterlüß entstand mit dem Bau einer Bahnstrecke.",
+"Die Partnerstadt Auterive liegt in Polen.",
+"Hermannsburg liegt im Westen, Unterlüß im Osten."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Die Bahn-Aussage wirkt erfunden, weil Dörfer meist älter sind als Eisenbahnen; doch Unterlüß entstand 1847 mit einer Haltestelle an der neuen Bahnstrecke Hannover–Harburg, der heutigen Strecke Hannover–Hamburg. Gelogen war Polen: Auterive liegt in Frankreich, die Partnerschaft brachte die frühere Gemeinde Hermannsburg mit. Südheide hat zwei Pole: Hermannsburg im Westen, den an der Bahn entstandenen Ort Unterlüß im Osten. Die Lüge war 2.",
+"quelle": "gemeinde-suedheide.de; Wikipedia, de.wikipedia.org/wiki/Südheide_(Gemeinde)",
+"faktencheck": "korrigiert",
+"id": "533-suedheide/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "viel Fläche, dünn besiedelt",
+"rang": 6,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Südheide",
+"steckbrief": "Gemeinde mit gut 11.000 Einwohnern, 59 km nordöstlich von Hannover.",
+"frage": "Wie groß ist das Gemeindegebiet von Südheide?",
+"optionen": [
+"unter 50 km²",
+"50 bis unter 100 km²",
+"100 bis unter 150 km²",
+"150 km² oder mehr"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Bei gut 11.000 Einwohnern tippt man leicht auf eine mittlere Fläche, wie sie viele Kleinstädte haben. Südheide umfasst aber 196,5 Quadratkilometer. Mit 57 Einwohnern je Quadratkilometer ist die Gemeinde dünn besiedelt; zwischen den Ortschaften liegt viel Land. Richtig war 4.",
+"quelle": "Wikidata P2046 (Fläche); Wikidata P1082, Stand 2025-12-31 (Einwohner); Dichte berechnet aus Einwohnern und Fläche",
+"faktencheck": "bestätigt",
+"id": "533-suedheide/v0.9/7",
+"tisch": false
+}
+],
+"anschluss_von": "532-bergen",
+"anschluss": [
+"Südheide hat mehr Fläche als Bergen, aber weniger Einwohner.",
+"Bergen und Südheide sind Nachbargemeinden."
+],
+"anschluesse": {
+"532-bergen": [
+"Südheide hat mehr Fläche als Bergen, aber weniger Einwohner.",
+"Bergen und Südheide sind Nachbargemeinden."
+]
+},
+"ags": "03351026",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Gut 11.000 Einwohner auf 196,5 km², 59 km nordöstlich von Hannover; der Lüßberg ist 130 Meter hoch, der Fluss heißt Örtze."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Seit 2015 aus Hermannsburg und Unterlüß gebildet, mit acht Ortschaften, darunter Baven, Beckedorf, Oldendorf und Weesen."
+},
+{
+"facette": "ALLTAG",
+"text": "Rheinmetall hat in Unterlüß Niederlassungen und ein Versuchsgelände; außerdem gibt es die Luttermühle."
+},
+{
+"facette": "FREIZEIT",
+"text": "Waldbad und Allwetterbad, Albert-König-Museum, Heimatmuseum, Heidschnuckenstall, Misselhorner Heide und der Heidepanoramaweg."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhöfe in Unterlüß, Hermannsburg und Beckedorf, Haltepunkt Baven; in Hermannsburg die Fachhochschule für Interkulturelle Theologie; Kennzeichen CE."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: CDU 31,8 Prozent vor SPD 19,3 und AfD 19; Wahlbeteiligung 82,8 Prozent."
+}
+],
+"km_vom_vorigen": 12.9
+},
+{
+"slug": "534-fassberg",
+"name": "Faßberg",
+"lat": 52.88333,
+"lon": 10.16667,
+"karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Ort entstand für einen Fliegerhorst",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Faßberg",
+"steckbrief": "Gemeinde im Landkreis Celle mit rund 5.900 Einwohnern, 64 km nordöstlich von Hannover.",
+"frage": "Der Kernort Faßberg entstand erst im 20. Jahrhundert. Was gab den Anstoß zu seiner Gründung?",
+"optionen": [
+"Ein Torfwerk im Moor brauchte Arbeiter.",
+"Ein Fliegerhorst für die Luftwaffe wurde angelegt.",
+"Vertriebene erhielten nach dem Krieg Siedlungsland.",
+"Eine neue Bahnstrecke brauchte einen Betriebshof."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Ort mitten in Heide und Moor lässt an Torf oder Siedler denken. Doch Faßberg entstand für einen Flugplatz: Ende 1933 rückte eine Baukolonne an, um auf bis dahin wohl nie besiedeltem Heideland einen Fliegerhorst zu bauen. Der Fliegerhorst ist der Grund, warum es den Ort gibt, und er prägt ihn bis heute. Richtig war 2.",
+"quelle": "Gemeinde Faßberg, fassberg.de",
+"faktencheck": "korrigiert",
+"id": "534-fassberg/v0.9/2",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Luftbrückenmuseum in Nissenhütten",
+"rang": 1,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Faßberg",
+"steckbrief": "Gemeinde im Landkreis Celle mit rund 5.900 Einwohnern, 64 km nordöstlich von Hannover.",
+"frage": "Welches dieser vier Dinge gibt es in Faßberg?",
+"optionen": [
+"Eine Burg mit Wassergraben",
+"Eine Brauerei mit Biergarten",
+"Ein Museum in Nissenhütten",
+"Eine Eissporthalle"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Burg oder Brauerei passen in fast jede Gegend, ein Museum in Nissenhütten, also halbrunden Wellblechbaracken, klingt seltsam. Doch die Erinnerungsstätte Luftbrücke Berlin zeigt in Nissenhütten und Eisenbahnwaggons, wie von Faßberg aus Kohle nach West-Berlin geflogen wurde; ausgestellt ist auch ein Flugzeug, der „Faßberg Flyer“. Für eine Heidegemeinde mit knapp 5.900 Einwohnern ist das ein Stück Weltgeschichte. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Faßberg; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "534-fassberg/v0.9/3",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Bundeswehr als wichtigster Arbeitgeber",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Faßberg",
+"steckbrief": "Gemeinde im Landkreis Celle mit rund 5.900 Einwohnern, 64 km nordöstlich von Hannover.",
+"frage": "Faßberg liegt mitten in der Heide. Wer ist der wichtigste Arbeitgeber in Faßberg?",
+"optionen": [
+"Ein großes Sägewerk verarbeitet das Heideholz.",
+"Der Tourismus an den Heideseen trägt den Ort.",
+"Ein Landmaschinenhersteller hat dort sein Stammwerk.",
+"Die Bundeswehr betreibt den Fliegerhorst Faßberg."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Heideseen, Wildpark und Wanderwege lassen an Tourismus denken. Wichtigster Arbeitgeber ist aber die Bundeswehr auf dem Fliegerhorst, unter anderem mit dem Technischen Ausbildungszentrum der Luftwaffe, dem Transporthubschrauberregiment 10 und einer deutsch-französischen Ausbildungseinrichtung für den Hubschrauber Tiger. Dass in einer Heidegemeinde mit knapp 5.900 Einwohnern ein Fliegerhorst den Takt vorgibt, macht Faßberg unverwechselbar. Richtig war 4.",
+"quelle": "Gemeinde Faßberg, fassberg.de (Fliegerhorst Faßberg)",
+"faktencheck": "korrigiert",
+"id": "534-fassberg/v0.9/4",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "weitläufige, dünn besiedelte Heidegemeinde",
+"rang": 9,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Faßberg",
+"steckbrief": "Gemeinde im Landkreis Celle mit rund 5.900 Einwohnern, 64 km nordöstlich von Hannover.",
+"frage": "Faßberg liegt in der Lüneburger Heide. Wie viele Einwohner kommen dort auf einen Quadratkilometer?",
+"optionen": [
+"unter 25",
+"25 bis unter 50",
+"50 bis unter 100",
+"100 und mehr"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Heide und Moor wirken menschenleer, darum liegt eine kleinere Zahl nahe. Tatsächlich verteilen sich knapp 5.900 Einwohner auf gut 102 Quadratkilometer, das sind rund 58 je Quadratkilometer. Die Gemeinde ist also nicht leer, aber weitläufig: Zwischen ihren Siedlungen liegt viel freies Land. Richtig war 3.",
+"quelle": "berechnet aus Wikidata P1082 (Einwohner, Stand 2025-12-31) und Wikidata P2046 (Fläche)",
+"faktencheck": "bestätigt",
+"id": "534-fassberg/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Hakenkreuz-Glocke bis 2019",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Faßberg",
+"steckbrief": "Gemeinde im Landkreis Celle mit rund 5.900 Einwohnern, 64 km nordöstlich von Hannover.",
+"frage": "Die Michaelkirche in Faßberg entstand 1938 als Militärkirche. Was war in ihre Glocke eingegossen, die 2019 ersetzt wurde?",
+"optionen": [
+"Das Abzeichen der Bundeswehr war eingegossen.",
+"Hakenkreuze waren in die Glocke eingegossen.",
+"Ein Rosinenbomber war als Bild eingegossen.",
+"Das Zeichen der NATO war eingegossen."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. In einem Fliegerort liegt ein Flugzeug als Bild nahe. Doch die Glocke der Michaelkirche, 1938 als Militärkirche für die Luftwaffe gebaut, trug zwei Hakenkreuze und einen Adler der Luftwaffe. Bundeswehr, Rosinenbomber und NATO gab es erst nach dem Krieg. 2019 ersetzte die Gemeinde die Glocke durch eine neue mit einem schlichten Kreuz. Richtig war 2.",
+"quelle": "evangelisch.de (epd), 29.09.2019 und 14.11.2024",
+"faktencheck": "korrigiert",
+"id": "534-fassberg/v0.9/8",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Örtze, ein Nebenfluss der Aller",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Faßberg",
+"steckbrief": "Gemeinde im Landkreis Celle mit rund 5.900 Einwohnern, 64 km nordöstlich von Hannover.",
+"frage": "Durch die Gemeinde fließt die Örtze. In welchen Fluss mündet sie?",
+"optionen": [
+"Die Örtze mündet in die Elbe.",
+"Die Örtze mündet in die Ilmenau.",
+"Die Örtze mündet in die Leine.",
+"Die Örtze mündet in die Aller."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Wer an die Lüneburger Heide denkt, hat leicht die Elbe oder die Ilmenau bei Lüneburg im Kopf. Die Örtze fließt aber nach Südwesten und mündet bei Winsen (Aller) in die Aller. In der Gemeinde fließt sie durch Müden, das nach ihr Müden (Örtze) heißt; wer die Örtze sehen will, sucht sie dort. Richtig war 4.",
+"quelle": "NLWKN, nlwkn.niedersachsen.de",
+"faktencheck": "korrigiert",
+"id": "534-fassberg/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "533-suedheide",
+"anschluss": [
+"Faßberg und Südheide sind fast gleich dicht besiedelt.",
+"Faßberg hatte zur Bundestagswahl 2025 höhere Wahlbeteiligung als Südheide."
+],
+"anschluesse": {
+"533-suedheide": [
+"Faßberg und Südheide sind fast gleich dicht besiedelt.",
+"Faßberg hatte zur Bundestagswahl 2025 höhere Wahlbeteiligung als Südheide."
+]
+},
+"ags": "03351010",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Heidegemeinde im Landkreis Celle, 64 km nordöstlich von Hannover, gut 102 km², mit Örtze, Kiehnmoor und Naturpark Südheide."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Der Kernort entstand für einen Fliegerhorst und war später ein Stützpunkt der Berliner Luftbrücke."
+},
+{
+"facette": "ALLTAG",
+"text": "Wichtigster Arbeitgeber ist die Bundeswehr; außerdem sind ArianeGroup und ein Versuchsgelände des DLR dort."
+},
+{
+"facette": "FREIZEIT",
+"text": "Luftbrückenmuseum, Wildpark mit Elchen, Waldschwimmbad Herrenbrücke, zwei Heideseen, Fluss-Wald-Erlebnispfad und der frühere Fernwanderweg E1."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhöfe in Müden (Örtze) und Poitzen; Partnerorte sind Yerville in Frankreich und Duszniki in Polen."
+},
+{
+"facette": "POLITIK",
+"text": "Bei der Bundestagswahl 2025 lag die CDU mit 35,2 Prozent vorn; die Wahlbeteiligung betrug 84,9 Prozent."
+}
+],
+"km_vom_vorigen": 5.7
 }
 ]
 }

@@ -1,0 +1,594 @@
+ID: 530-lachendorf/001
+ENTITÄT: ort
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  lage: Landkreis Celle, Niedersachsen
+  region: Südrand Lüneburger Heide, südöstlich von Celle
+  flussaustrittspunkt: Lachte-Austritt aus Südheide ins Urstromtal Aller
+  topographie: erhöhte Lage, von Allerhochwassern verschont
+  flächengroesse_samtgemeinde: 164,51 km²
+  flächenrank_samtgemeinde: 3. Stelle im Landkreis
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 530-lachendorf/002
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  namensherkunft: Das Dorf an der Lachte
+  namensursprung_flussname_deutung: Lachte wahrscheinlich vorgermanische Bildung zu Wort für Teich, See, Wasserstelle, Sumpfwasser
+  urkundliche_erstwaenung: 1353
+  urkundliche_erstwaenung_quelle: Aufstellung Herzog Wilhelm II. (Braunschweig-Lüneburg)
+  hofstellen_1438: 18
+  mühlen_1438: 1
+  ortsteile: Bunkenburg, Gockenholz, Jarnsen, Lachendorf
+  eingemeindungen: 1973 (Bunkenburg, Gockenholz, Jarnsen)
+  verwaltungsreform_reformdatum: 1. Januar 1972
+GUELTIG_AB: 1353
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 530-lachendorf/003
+ENTITÄT: ort
+FACETTE: ALLTAG | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  einwohner_1900: 1152
+  einwohner_1925: 1338
+  einwohner_1961: 1969
+  einwohner_1970: 2586
+  einwohner_1973: 3467
+  einwohner_1986: 4069
+  einwohner_1994: 4852
+  einwohner_2005: 5785
+  einwohner_2010: 6201
+  einwohner_2018: 6490
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 530-lachendorf/004
+ENTITÄT: samtgemeinde
+BEZEICHNUNG: Samtgemeinde Lachendorf
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  sitz: Lachendorf
+  mitgliedsgemeinden: Ahnsbeck, Beedenbostel, Eldingen, Hohne, Lachendorf
+  flaeche: 164,51 km²
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 530-lachendorf/005
+ENTITÄT: fluss
+BEZEICHNUNG: Lachte
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  austrittspunkt: Südheide
+  maendet_in: Urstromtal der Aller
+  bedeutung_fuer_ort: Namenspate der Gemeinde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 530-lachendorf/006
+ENTITÄT: papiermanufaktur
+BEZEICHNUNG: Papiermühle Lachendorf
+FACETTE: GESCHICHTE | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  grundung: 1538
+  gruender: Herzog Ernst der Bekenner
+  bedeutung_fuer_ort: Grundlage für Ansiedlung neuer Bewohner, entscheidende Prägung des Ortes durch vorindustrielle Manufaktur
+  umwandlung_zu_fabrik: 1845
+  ausbau_grund: Expansion durch steigende Arbeitskraftanforderung
+  begruender_dynastie: Papiermacherdynastie Pfuhl
+  tochtergründungen: Walsroder Papiermühle, Bommelser Papiermühle Bomlitz
+  bahnanbindung: 1904 Anschlussgleis von Kleinbahnstrecke Celle–Wittingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 530-lachendorf/007
+ENTITÄT: bahnstrecke
+BEZEICHNUNG: Bahnstrecke Celle–Wittingen
+FACETTE: INFRA | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 1904
+  art: Kleinbahnstrecke
+  bezeichnung_lokal: Wittinger Straße
+  betreiber: SinON
+  guter_noch_vorhanden: ja, gelegentliche Güterzüge
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 530-lachendorf/008
+ENTITÄT: kirche
+BEZEICHNUNG: Arche Noah
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  lage: Brömmerkamp
+  konfession: Evangelisch-lutherisch
+  gemeinde: Evangelisch-lutherische Kirchengemeinde Lachendorf
+  kirchenkreis: Celle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 530-lachendorf/009
+ENTITÄT: kirche
+BEZEICHNUNG: Christusgemeinde
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  lage: Kirchstraße
+  konfession: Selbständige Evangelisch-Lutherische Kirche (SELK)
+  pfarrbezirk: Celle-Lachendorf
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 530-lachendorf/010
+ENTITÄT: kirchhaus
+BEZEICHNUNG: St. Raphael
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  lage: Heidkamp
+  erbauung: 1968
+  konfession: Römisch-katholisch
+  bistumsgehoerigkeit: Bistum Hildesheim
+  pfarrgemeinde_ab_2006: St. Ludwig in Celle
+  kapelle_vorgaenger_ab_1954: Kapellenwagen der Ostpriesterhilfe
+  profanierung_beschluss: 21. Mai 2026
+  profanierung_datum: 30. Mai 2026
+GUELTIG_BIS: 2026
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 530-lachendorf/011
+ENTITÄT: schule
+BEZEICHNUNG: Ikarus Grundschule
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 530-lachendorf/012
+ENTITÄT: schule
+BEZEICHNUNG: Oberschule Lachendorf
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  entstehung: Zusammenlegung Geschwister-Scholl Schule (Hauptschule) und Realschule Lachendorf
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 530-lachendorf/013
+ENTITÄT: schule
+BEZEICHNUNG: Realschule Lachendorf
+FACETTE: ALLTAG | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  ursprung: Kreismittelschule Westercelle
+  neubau_genehmigung: 1964
+  neubau_urspruengliche_lage_planung: Altenhagen
+  neubau_grund: Westercelle zu klein durch gestiegene Schülerzahl
+  grundsteinlegung: 1977
+  unterrichtsbeginn: 1979
+  neubau_entscheidungsgruende: Schulpolitische Zielsetzungen Land Niedersachsen, Folge Gebietsreform
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 530-lachendorf/014
+ENTITÄT: gymnasium
+BEZEICHNUNG: Immanuel-Kant-Gymnasium
+FACETTE: ALLTAG | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  fertigstellung: 2006
+  frueherer_name: Gymnasium Lachendorf
+  umbenennungsdatum: nach 2006
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 530-lachendorf/015
+ENTITÄT: unternehmen
+BEZEICHNUNG: Drewsen Spezialpapiere
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  branche: Papierhersteller
+  spezialisierung: Spezialpapiere
+  bedeutung_fuer_ort: Traditioneller Betrieb mit Wurzeln in historischer Papiermühle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 530-lachendorf/016
+ENTITÄT: unternehmen
+BEZEICHNUNG: BWV Betonwerk Lachendorf GmbH & Co.KG
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  bestandsdauer_ab: >25 Jahre
+  branche: Produzierendes Gewerbe
+  produkte: Pflastersteine, Kanalbaukomponenten aus Beton
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 530-lachendorf/017
+ENTITÄT: unternehmen
+BEZEICHNUNG: trickWILK GmbH
+FACETTE: ALLTAG | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  grundung: 2002
+  spezialisierung: Digital-Cinema-Packages (DCP), 35-mm-Filmrecording, 16-mm-Filmrecording (Fazen), Filmrestauration
+  niederlassungen: Lachendorf, Berlin
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 530-lachendorf/018
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Jochen Gaues
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  beruf: Bäcker
+  ruf: Promi-Bäcker
+  spezialisierung: Zulieferer gehobene Gastronomie
+  betriebsstandort_bis: Lachendorf
+  betriebsschluss: 2022
+IST_VERMUTUNG_AKTUELL: false
+GUELTIG_BIS: 2022
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 530-lachendorf/019
+ENTITÄT: sportstadion
+BEZEICHNUNG: Lachtestadion
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  fertigstellung: 1981
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 530-lachendorf/020
+ENTITÄT: tennisanlage
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  aussenplaetze: 6
+  innenplaetze: 3
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 530-lachendorf/021
+ENTITÄT: segelflugplatz
+BEZEICHNUNG: Berliner Heide
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Metzingen
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  lage: Nordöstlicher Samtgemeinderand
+  betreiber: Verein für Luftsport Südheide
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 530-lachendorf/022
+ENTITÄT: sportverein
+BEZEICHNUNG: FC Lachendorf
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  grundung: 1985
+  sportart: Fußball
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 530-lachendorf/023
+ENTITÄT: sportverein
+BEZEICHNUNG: Schützenverein Lachendorf
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  grundung: 1881
+  schuetzenhaus_fertigstellung: 1996
+  schuetzenhaus_bauweise: Eigenleistung
+  erfolge: mehrere Landes- und Kreismeister
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 530-lachendorf/024
+ENTITÄT: sportverein
+BEZEICHNUNG: Tennis-Verein Lachendorf
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  grundung: 1981
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 530-lachendorf/025
+ENTITÄT: sportverein
+BEZEICHNUNG: TuS Lachendorf
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  grundung: 1926
+  struktur: mehrere Sparten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 530-lachendorf/026
+ENTITÄT: gemeindepartnerschaft
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  partner_historisch: Bricquebec (Normandie, Frankreich)
+  partner_aktuell: Bricquebec-en-Cotentin (heute Ortsteil)
+  region: Normandie
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 530-lachendorf/027
+ENTITÄT: buergermeister
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  name: Hartmut Ostermann
+  partei: CDU
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 530-lachendorf/028
+ENTITÄT: gemeinderat
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  groesse: 19 Mitglieder
+  mitgliederzahl_regel: §46 NKomVG, Gemeinde mit Einwohnerzahl 6001-7000 (18+1)
+  amtsperiode: 5 Jahre
+  stimmberechtigter_zusatz: Bürgermeister
+  kommunalwahl_2021_spd: 4
+  kommunalwahl_2021_gruene: 2
+  kommunalwahl_2021_ub: 4
+  kommunalwahl_2021_fdp: 3
+  kommunalwahl_2021_cdu: 5
+  kommunalwahl_2021_afd: 1
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 530-lachendorf/029
+ENTITÄT: ortsteil
+BEZEICHNUNG: Hohne
+FACETTE: LAGE | ALLTAG
+QUELLE: https://www.lachendorf.de/Förderungen/Geförderte-Projekte/DEA-Gewerbepark-in-Hohne/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 1700
+  flaeche: 36,48 km²
+  ortschaften: Hohne, Helmerkamp, Spechtshorn
+  gemeindeverband: Mitgliedsgemeinde Samtgemeinde Lachendorf
+  lage: Nördlicher Rand Lüneburger Heide, ländlicher Raum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 530-lachendorf/030
+ENTITÄT: gewerbegebiet
+BEZEICHNUNG: DEA-Gewerbepark
+FACETTE: ALLTAG | INFRA
+ORTSTEIL_BEZUG: Hohne
+QUELLE: https://www.lachendorf.de/Förderungen/Geförderte-Projekte/DEA-Gewerbepark-in-Hohne/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Norden von Hohne, östlich L284 und L283
+  nachbarn: Wohngebiet nördlich, Siedlungsbereich sudwestlich
+  umgebung: landwirtschaftliche Flächen, Wald, Wohnbebauung
+  vorherige_nutzung: ehemaliges Betriebsgelände erdölproduzierender Wirtschaft
+  vorherige_zustand: vollständig zurückgebaut, überwiegend Grünfläche mit Gehölzen
+  flaeche_brutto: 5,4796 ha
+  flaeche_netto: 3,639 ha
+  bebaubarkeit: 80% (GRZ 0,8)
+  gruenflaechenanteil: 1,2508 ha
+  strassenverkehrsflaeche: 0,5899 ha
+  nutzungen: Seniorenwohnanlage (0,4962 ha), Eingeschränktes Gewerbegebiet (1,8797 ha), Gewerbegebiet (1,2631 ha)
+  bauleitplan: Bebauungsplan Nr. 7 DEA-Gewerbepark
+  projekttraeger: Gemeinde Hohne
+  finanzierung: EFRE (Europäischer Fonds für regionale Entwicklung), 60% Zuschuss nicht rückzahlbar
+  foerderperiode: 2014-2020
+  reaktion_auf: Covid-19-Pandemie
+  vermarktung_durch: Samtgemeinde Lachendorf
+  zielgruppe: bevorzugt KMU (Kleine und Mittelständische Unternehmen)
+  verkehrsanbindung_lokal: L283 Hohnhorster Straße, L284 Celler Straße
+  verkehrsanbindung_b4: 8,4 km
+  verkehrsanbindung_b214: 23,2 km
+  verkehrsanbindung_autobahn: 38,7 km
+  verkehrsanbindung_hannover_flughafen: 68,4 km
+GUELTIG_AB: 2014
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 530-lachendorf/031
+ENTITÄT: radweg
+FACETTE: INFRA
+QUELLE: https://www.lachendorf.de/Startseite/Bekanntmachungen/Neubau-eines-Radweges-K-38-zwischen-Eldingen-und-Metzingen-voll-gesperrt.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  strecke: K38 zwischen Eldingen und Metzingen
+  streckenbezeichnung: Metzinger Straße
+  baubeginn: 08.09.2025
+  bauende_geplant: 21.11.2025
+  sperrung_art: Vollsperrung
+  umleitung: über Ortschaft Ziegelei
+  anwohner_zugang: erhalten
+  asphalteinbau: geplant mit Sonderinformation der Anwohner
+  zustaendigkeit: Landkreis Celle
+GUELTIG_AB: 2025
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 530-lachendorf/032
+ENTITÄT: kriegerdenkmal
+DESIGNATON: Kriegerdenkmal WK1+WK2
+FACETTE: GESCHICHTE | FREIZEIT
+QUELLE: Zeugen OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: Denkmal für Gefallene Erster und Zweiter Weltkrieg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+---
+ID: 530-lachendorf/033
+ENTITÄT: kriegerdenkmal
+DESIGNATON: Kriegerdenkmal WKII
+FACETTE: GESCHICHTE | FREIZEIT
+QUELLE: Zeugen OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: Denkmal für Gefallene Zweiter Weltkrieg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+---
+ID: 530-lachendorf/034
+ENTITÄT: gedenkstein
+DESIGNATON: Gedenkstein Riesenburg
+FACETTE: GESCHICHTE | FREIZEIT
+QUELLE: Zeugen OpenStreetMap
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+---
+ID: 530-lachendorf/035
+ENTITÄT: aussichtspunkt
+BEZEICHNUNG: Wehenberg
+FACETTE: LAGE | FREIZEIT
+QUELLE: Zeugen OpenStreetMap
+EIGENSCHAFTEN:
+  hoehe: 66 m
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 530-lachendorf/036
+ENTITÄT: bahnhof
+ORTSTEIL_BEZUG: Gockenholz
+FACETTE: INFRA
+QUELLE: Zeugen OpenStreetMap
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+---
+ID: 530-lachendorf/037
+ENTITÄT: fluss
+BEZEICHNUNG: Schwarzwasser
+FACETTE: LAGE
+QUELLE: Zeugen OpenStreetMap
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+---
+ID: 530-lachendorf/038
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Naturpark Südheide
+FACETTE: LAGE | FREIZEIT
+QUELLE: Zeugen OpenStreetMap
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 530-lachendorf/039
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Allerdreckwiesen
+FACETTE: LAGE
+QUELLE: Zeugen OpenStreetMap
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+---
+ID: 530-lachendorf/040
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Schweinebruch
+FACETTE: LAGE
+QUELLE: Zeugen OpenStreetMap
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+---
+ID: 530-lachendorf/041
+ENTITÄT: wappen
+FACETTE: GESCHICHTE | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  genehmigung: 1968
+  gemeinde_zugehoerigkeit: Gemeinde und Samtgemeinde Lachendorf
+  beschreibung: auf blauem Grund Mühlenrad, silberner Wellenbalken, darunter goldene Ähre über silbernem Pflug
+  symbolik: Mühlenrad für Papiermühle, Wellenbalken für Fluss Lachte, Ähre und Pflug für landwirtschaftliches Umland
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 530-lachendorf/042
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Wilhelm Trumann
+FACETTE: GESCHICHTE | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  beziehung_lachendorf: aus oder mit Verbindung zu Lachendorf
+  bedeutung: Ururgroßvater des 33. Präsidenten der USA, Harry S. Truman
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 530-lachendorf/043
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Heinrich Severloh
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1923-2006
+  status: Wehrmachtssoldat, Maschinengewehrschütze
+  historical_event: Omaha-Beach (D-Day, Normandie)
+  verbindung_lachendorf: aus oder mit Verbindung zu Lachendorf
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 530-lachendorf/044
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Konstantin Rausch
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1990
+  beruf: Fußballspieler
+  verbindung_lachendorf: aus oder mit Verbindung zu Lachendorf
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 530-lachendorf/045
+ENTITÄT: landesstrasse
+BEZEICHNUNG: Landesstraße 282
+FACETTE: INFRA | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  teil_von: West-Ost-Achse Celle-Wittingen
+  lokal_name: Wittinger Straße
+  verkehr: Güterzüge auf Bahnstrecke Celle-Wittingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 530-lachendorf/046
+ENTITÄT: denkmalschutz_gebaeude
+DESIGNATON: Wohn- und Wirtschaftsgebäude Mühlenstraße 14
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1685
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 530-lachendorf/047
+ENTITÄT: denkmalschutz_gebaeude
+DESIGNATON: Hofanlage Im Lachtetal 26
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 17.-20. Jahrhundert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 530-lachendorf/048
+ENTITÄT: denkmalschutz_gebaeude
+DESIGNATON: Hofanlage Ackerstraße 16
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Lachendorf | Wikipedia
+EIGENSCHAFTEN:
+  bauteile: 1839, um 1900
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7

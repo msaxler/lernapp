@@ -1,0 +1,813 @@
+ENTITÄT: ort
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  lage: Lüneburger Heide, Südheide
+  bundesland: Niedersachsen
+  landkreis: Celle
+  entfernung_kreisstadt_celle: 38 km
+  nachbarorte: Wietzendorf (Westen), Munster (Norden), Hermannsburg (Süden), Unterlüß (Süden)
+  ortsteile: Faßberg (Kernort), Müden (Örtze), Poitzen, Schmarbeck
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  namensherkunft: vom Fass-Berg, einem 92 m hohen Hügel im Kiehnmoor, 4 km nordöstlich des Ortszentrums
+  gründungsgrund: Errichtung eines Fliegerhorstes zur Luftwaffe unter Umgehung des Versailler Vertrages
+  gründungsjahr: 1933
+  gründung_betriebsaufnahme: 1. Mai 1934
+  einwohner_1938: ca. 2300
+  einwohner_1945: 2395
+  bombenanschläge_wk2: gegen Ende des 2. Weltkriegs, Luftwaffe war Ziel
+  eroberung: 16. April 1945 durch kanadische Panzer
+  besatzung_nach_1945: England
+  civi_bürgermeister_ab: 1948, Hugo Weisner (erster ziviler Bürgermeister)
+  gemeinderat_wahl_erste: 1948
+  bundeswehr_übernahme: 8. Dezember 1956
+  gemeindegliederung: 1. Januar 1973 (Samtgemeinde), 1. Januar 1977 (Einheitsgemeinde)
+  rathaus_einweihung: 16. Juli 1971
+  gemeindewappen_enthüllung: 11. März 1988
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1933
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Fliegerhorst Faßberg
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: Militärflugplatz
+  gründung: 1933
+  betriebsaufnahme: 1. Mai 1934
+  tarnname: Deutsche Verkehrsfliegerschule
+  offizielle_bezeichnung_ab_1939: Große Kampffliegerschule
+  grund_gründung: Vorbereitung auf Luftwaffe unter Umgehung des Versailler Vertrages
+  bedeutung_für_ort: Grund der Existenz Faßbergs; prägender Betrieb
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1934
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Erinnerungsstätte Luftbrücke Berlin
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: Museum
+  eröffnung: 2. März 1990
+  eröffner: Gerhard Stoltenberg (Bundesverteidigungsminister)
+  beschreibung: Militärgeschichtliche Sammlung des Technischen Ausbildungszentrums der Luftwaffe
+  ausstellungsformat: vier Nissenhütten und zwei geschlossene Eisenbahnwaggons
+  thema: Luftbrücke Berlin 1948/1949 von Faßberg aus
+  kohle_transportiert: 539.112 Tonnen nach Westberlin
+  beteiligte: etwa 5000 deutsche Mitarbeiter der GCLO
+  ausgestelltes_flugzeug: Douglas C-47 "Faßberg Flyer" (seit 1999)
+  bedeutung_für_ort: dokumentiert wichtige Rolle Faßbergs in Nachkriegsgeschichte
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1990
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Luftbrücke Berlin (Operation)
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: Militärische Luftoperation
+  zeitraum: 21. August 1948 bis 27. August 1949
+  basiert_auf: Fliegerhorst Faßberg
+  beteiligte_allierte: USA und Großbritannien
+  beschreibung: Versorgung des abgeriegelten West-Berlins mit Kohle und anderen Gütern
+  tonnen_kohle: 539.112
+  bedeutung_für_ort: Faßberg als wichtiger Stützpunkt; "Rosinenbomber"
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1948
+GUELTIG_BIS: 1949
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: höhenzug
+BEZEICHNUNG: Haußelberg
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  höhe: 117 m
+  superlativ: höchste Erhebung der Gemeinde
+  lage: südlich des Ortes, bei Gerdehaus
+  charakteristik: große Heideflächen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: höhenzug
+BEZEICHNUNG: Faßberg (Hügel)
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  höhe: 94 m
+  lage: Osten, Schmarbecker Heide, Gipfelkreuz
+  charakteristik: Heideflächen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Naturschutzgebiet Heiden und Magerrasen in der Südheide
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: Naturschutzgebiet
+  schutzstatus_seit: 30. Juli 2019
+  beschreibung: Heideflächen bei Ritterheide nahe Gerdehaus
+  bedeutung: Schutz großer Heideflächen
+IST_VERMUTUNG_AKTUELL: true
+GUELTIG_AB: 2019
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Naturschutzgebiet Kiehnmoor
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Schmarbeck
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: Naturschutzgebiet
+  lage: Nordosten von Faßberg
+  beschreibung: enthält den Fass-Berg (92 m), Namensgeber des Ortes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Naturpark Südheide
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: Naturpark
+  lage: Faßberg liegt im Bereich der Südheide
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Wildpark Müden
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Müden
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: Freizeitpark
+  beschreibung: Gehege mit Damwild, Sikawild und Elchen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Waldschwimmbad Herrenbrücke
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: Freibad
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Löns-Stein
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  lage: Wietzer Berg, in Richtung Hermannsburg an der L 240
+  charakteristik: Heidefläche
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Historischer Ortskern Müden
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Müden
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: Bauwerk / historisches Ensemble
+  beschreibung: Kern des Ortsteils mit historischen Gebäuden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Historische Wassermühle
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Müden
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: Mühle
+  nutzung_heute: Verkehrsbüro, Bücherei, Trauzimmer
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: St. Michael
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1938
+  typ: Simultankirche (evangelisch-lutherisch)
+  konfession: evangelisch-lutherisch
+  gemeinde: St.-Laurentius-Kirchengemeinde Faßberg-Müden
+  besonderheit: Glocke mit eingegossenem Hakenkreuz (1938-2019)
+  glocke_ersetzt: 2019
+  glocke_ausstellung: geplant in Lern- und Gedenkort
+  kindertagesstätte: 1977 erbaut und später erweitert
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1938
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: Heilig Geist
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1967
+  typ: katholische Kirche
+  konfession: katholisch
+  gemeinde: Pfarrgemeinde St. Michael in Munster
+  besonderheit: Standortkirche, später auch Pfarrkirche
+  vorherige_nutzung: Katholische Gottesdienste in evangelischer Simultankirche vor 1967
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1967
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: St. Laurentius
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Müden
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: evangelische Kirche
+  gemeinde: St.-Laurentius-Kirchengemeinde Faßberg-Müden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Ritterheide
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  lage: südlich bei Gerdehaus
+  beschreibung: große Heidefläche
+  archäologisches_fund: Reitergrab von Hankenbostel
+  fund_datierung: Brandgrab aus dem 2. Jahrhundert
+  fund_schutzstatus: seit 30. Juli 2019 unter Naturschutzgebiet "Heiden und Magerrasen in der Südheide"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Rote Siedlung
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  bauzeitraum: ab 1933
+  fertigstellung: Wesentlich 1938
+  bauzeit_vollendung: 1938
+  zweck: Wohnsiedlung für Offiziere und Beamten des Fliegerhorstes
+  denkmalschutz_seit: 1978
+  bedeutung_für_ort: Zeugnis der Gründungsgeschichte
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1933
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Schwagenscheidt-Siedlung
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1960
+  wohnungen: 287
+  zweck: Wohnsiedlung für Familien stationierter Soldaten der Bundeswehr
+  denkmalschutz_seit: 1978
+  folge: Anstieg der Einwohnerzahl auf knapp 5000
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1960
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Graue Siedlung
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  bauzeitraum: ab 1933
+  fertigstellung: Wesentlich 1938
+  zweck: Wohnsiedlung für Unterbeamten und Unteroffiziere des Fliegerhorstes
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1933
+GUELTIG_BIS: 1945
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Weiße Siedlung
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  bauzeitraum: ab 1933
+  fertigstellung: Wesentlich 1938
+  zweck: Wohnsiedlung für Arbeiter des Fliegerhorstes
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1933
+GUELTIG_BIS: 1945
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Rennveranstaltungen auf dem Fliegerhorst
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: Motorsport
+  rennarten: Tourenwagenrennen und Motorradrennen
+  zeitraum: 1978-1998
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1978
+GUELTIG_BIS: 1998
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Früher Europäischer Fernwanderweg E1
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Müden
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: Fernwanderweg
+  verlauf: führt durch Faßberg, Ziel Müden (Örtze)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Fluss-Wald-Erlebnispfad (Südheide W3)
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: Themenweg
+  routen: W3k (3,6 km), W3m (8,8 km), W3l (19,1 km)
+  region: Südheide
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Felicitas Rose
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Müden
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  profession: Heidedichterin
+  grab_ort: alter Friedhof in Müden
+  wohnhaus: ehemaliges Wohnhaus in Müden
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Fritz Flebbe
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Müden
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  profession: Maler
+  grab_ort: alter Friedhof in Müden
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Rüdiger Krause
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  geburtsdatum: 30. Juli 1961
+  geburtsort: Faßberg
+  profession: Jurist und Hochschullehrer
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Hugo Weisner
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  amt: erster ziviler Bürgermeister
+  amtsantritt: 1948
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1948
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: August Bruns
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  amt: erster Bürgermeister der Einheitsgemeinde Faßberg
+  amtsantritt: 1. Januar 1977
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1977
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Kerstin Speder
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  amt: Hauptamtliche Bürgermeisterin
+  amtsantritt: 1. Oktober 2021
+  partei: parteilos (Einzelbewerber)
+  wahlergebnis: 58,1 % der Stimmen
+  wahl_gegner: Frank Bröhl (CDU) mit 41,9 %
+  stellvertreter_1: Frank Bielfeldt (SPD)
+  stellvertreter_2: Michael Gebers (CDU)
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2021
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Partnerstädtische Verbindung zu Yerville
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  partnerstadt: Yerville, Frankreich
+  vertragsabschluss: 16. Juni 1990
+  beschreibung: Städtepartnerschaft
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1990
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Verbindung zu Duszniki
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  partnerort: Duszniki, Polen
+  freundschaft_seit: 1997
+  partnerschaft_seit: 2013
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1997
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Allgemeiner Sportverein Faßberg (ASV)
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: Sportverein
+  gründung: vor 2026 (zeitgenössisch erwähnt)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Männer-Turn-Verein Müden (MTV)
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Müden
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: Sportverein
+  gründung: 1913
+  alter: über 100 Jahre
+  bedeutung: überörtlich bekannter Verein
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1913
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Männerchor Müden-Faßberg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Müden
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: Gesangsverein
+  vorgänger: Männergesangverein Müden
+  vorgänger_gründung: 1899
+  alter_chor: über 100 Jahre
+  bedeutung: überörtlich bekannter Verein
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1899
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Bundeswehr-Standort Faßberg
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: Militärische Einrichtung
+  übernahme: 8. Dezember 1956
+  hauptorgane: Technisches Ausbildungszentrum der Luftwaffe, Transporthubschrauberregiment 10, Fachschule der Luftwaffe, Deutsch-Französische Ausbildungseinrichtung Eurocopter Tiger, Sanitätsversorgungszentrum, Bundeswehr-Dienstleistungszentrum, Soldatenheim
+  bedeutung_für_ort: wichtigster Arbeitgeber
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1956
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: ArianeGroup
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: Raumfahrtunternehmen
+  tätig_in: Faßberg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Deutsches Zentrum für Luft- und Raumfahrt (DLR) Faßberg
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: Forschungseinrichtung
+  einrichtung: Versuchsgelände
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: gewässer
+BEZEICHNUNG: Örtze
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: Allernebenfluss
+  bedeutung: bedeutendstes Gewässer
+  ortsdurchflussung: durchfließt Müden und Poitzen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: gewässer
+BEZEICHNUNG: Heidesee Müden
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Müden
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  größe: 6 ha
+  typ: See
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: gewässer
+BEZEICHNUNG: Heidesee Oberohe
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Schmarbeck
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  größe: 4 ha
+  typ: See
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Treppenspeicher (historische Bauweise)
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Müden
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: historisches Bauwerk
+  datierung: 18. und 19. Jahrhundert
+  orte: Müden, Schmarbeck, Oberohe
+  bedeutung: Zeugnis historischer Bewirtschaftung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Hofanlage Gerdehaus
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Poitzen
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Haupthaus in Fachwerk mit Niedersachsengiebel
+  baujahr_haupthaus: 1864
+  baujahr_speicher_1: 1733
+  baujahr_speicher_2: 1828
+  denkmalschutz: ja
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Rathaus Faßberg
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1971
+  einweihung: 16. Juli 1971
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1971
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Gemeindewappen Faßberg
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  enthüllung: 11. März 1988
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1988
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Zentralkläranlage Faßberg
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1983
+  standort: an der L 280
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1983
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Verbindungsstraße zur L 240
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1969
+  beschreibung: Verbindung zum Umland in Richtung Trauen
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1969
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Anschluss zur L 280
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1970
+  beschreibung: Verbindung in Richtung Müden
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1970
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bücherei Faßberg
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Faßberg
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  standort: Immenweg 1 in Faßberg, Unterlüßer Str. 5 in Müden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Müden (Örtze)
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Müden
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  wohnplätze: Haußelhof, Willighausen, Winterhoff
+  wasserfläche: Heidesee (6 ha)
+  kirche: St. Laurentius
+  bedeutung_architektur: historischer Ortskern mit historischen Bauten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Poitzen
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Poitzen
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  wohnplätze: Gerdehaus, Hankenbostel
+  gewässer: durchflussung durch Örtze
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Schmarbeck
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Schmarbeck
+QUELLE: https://de.wikipedia.org/wiki/Faßberg | Wikipedia
+EIGENSCHAFTEN:
+  wohnplätze: Nieder- und Oberohe
+  naturschutzgebiet: Kiehnmoor
+  wasserfläche: Heidesee (4 ha)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9

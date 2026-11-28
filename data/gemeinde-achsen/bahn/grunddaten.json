@@ -1,5 +1,5 @@
 {
- "erzeugt": "2026-11-27",
+ "erzeugt": "2026-11-28",
  "katalog": [
   {
    "schluessel": "bundesland",
@@ -898,7 +898,20 @@
   "Dallgow-Döberitz: hoehe_m 37 (Wikidata P2044) gegen 33 (dewiki Infobox)",
   "Dallgow-Döberitz: hoehe_m 37 (Wikidata P2044) gegen 35 (Altbestand geo.sqlite (GeoNames 6547590))",
   "Falkensee: einwohner 46213 (Wikidata P1082) gegen 37468 (Altbestand geo.sqlite (GeoNames 2927930))",
-  "Falkensee: kfz HVL (Wikidata P395) gegen OPR (Altbestand staedte.json)"
+  "Falkensee: kfz HVL (Wikidata P395) gegen OPR (Altbestand staedte.json)",
+  "Langenhagen: hoehe_m 51 (Wikidata P2044) gegen 54 (Altbestand staedte.json)",
+  "Langenhagen: hoehe_m 51 (Wikidata P2044) gegen 54 (Altbestand geo.sqlite (GeoNames 2881062))",
+  "Burgwedel: staedte.json führt den Namen mit Koordinaten 128 km entfernt",
+  "Celle: hoehe_m 40 (Wikidata P2044) gegen 45 (Altbestand staedte.json)",
+  "Celle: hoehe_m 40 (Wikidata P2044) gegen 45 (Altbestand geo.sqlite (GeoNames 2940213))",
+  "Winsen (Aller): kfz CE (Wikidata P395) gegen SE (Altbestand geo.sqlite (Kreis 01060))",
+  "Winsen (Aller): kfz CE (Wikidata P395) gegen WNK (Altbestand kfz_kennzeichen.csv)",
+  "Wietze: hoehe_m 32 (Wikidata P2044) gegen 34 (Altbestand geo.sqlite (GeoNames 2809092))",
+  "Eschede: einwohner 5365 (Wikidata P1082) gegen 3894 (Altbestand geo.sqlite (GeoNames 2929122))",
+  "Eschede: hoehe_m 87 (Wikidata P2044) gegen 76 (Altbestand geo.sqlite (GeoNames 2929122))",
+  "Bergen: hoehe_m 77 (Wikidata P2044) gegen 70 (Altbestand staedte.json)",
+  "Faßberg: einwohner 5889 (Wikidata P1082) gegen 7299 (Altbestand geo.sqlite (GeoNames 2927750))",
+  "Faßberg: hoehe_m 71 (Wikidata P2044) gegen 67 (Altbestand geo.sqlite (GeoNames 2927750))"
  ],
  "orte": [
   {
@@ -90161,6 +90174,2763 @@
       "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
       "stand": "2025-02-23",
       "hinweis": "gilt für die Gemeinde Essen, nicht für den Stadtteil allein"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "519-langenhagen",
+   "rolle": "ziel",
+   "name": "Langenhagen",
+   "einheit": "Stadt",
+   "wikidata": "Q4158",
+   "lat": 52.43944,
+   "lon": 9.74,
+   "gemeindeschluessel": "03241010",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Region Hannover",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 54059,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 54142,
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": 50439,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2881062)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 71.97,
+      "quelle": "Wikidata P2046"
+     },
+     {
+      "wert": 71.97,
+      "quelle": "Altbestand staedte.json"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 751,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "H",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "H",
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": "H",
+      "quelle": "Altbestand geo.sqlite (Kreis 03241)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 51,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 51,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 54,
+      "quelle": "Altbestand staedte.json",
+      "abweichend": true
+     },
+     {
+      "wert": 54,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2881062)",
+      "abweichend": true
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 8
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "8 km nördlich von Hannover (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 8
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Hannover Flughafen",
+       "Bahnhof Langenhagen Pferdemarkt",
+       "Bahnhof Langenhagen-Kaltenweide",
+       "Haltepunkt Langenhagen Mitte"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "30669",
+       "30851",
+       "30853",
+       "30855"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "30669",
+       "30851",
+       "30853",
+       "30855"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "0511"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 26.5,
+        "SPD": 23.0,
+        "AfD": 19.6,
+        "GRÜNE": 9.9,
+        "Die Linke": 8.4
+       },
+       "wahlbeteiligung_prozent": 81.5,
+       "gueltige_zweitstimmen": 31017
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Mirko Heuer",
+       "partei": "CDU"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-28",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "partnerstaedte": [
+     {
+      "wert": [
+       "London Borough of Southwark",
+       "Novo mesto",
+       "Głogów Małopolski",
+       "Bijeljina",
+       "Głogów"
+      ],
+      "quelle": "Wikidata P190"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "520-isernhagen",
+   "rolle": "ziel",
+   "name": "Isernhagen",
+   "einheit": "Gemeinde",
+   "wikidata": "Q514571",
+   "lat": 52.43417,
+   "lon": 9.85722,
+   "gemeindeschluessel": "03241008",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Region Hannover",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 23979,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 59.85,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 401,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "H",
+      "quelle": "Wikidata P395"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 58,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 58,
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 11
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "11 km nordöstlich von Hannover (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 11
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Isernhagen"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "30916"
+      ],
+      "quelle": "Wikidata P281"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "0511",
+       "05136",
+       "05139"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 35.4,
+        "SPD": 20.8,
+        "AfD": 13.7,
+        "GRÜNE": 12.3,
+        "FDP": 6.4,
+        "Die Linke": 5.4
+       },
+       "wahlbeteiligung_prozent": 87.7,
+       "gueltige_zweitstimmen": 15897
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Tim Mithöfer",
+       "partei": "CDU"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-28",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "partnerstaedte": [
+     {
+      "wert": [
+       "Tamási",
+       "Peacehaven",
+       "Épinay-sous-Sénart",
+       "Suchy Las"
+      ],
+      "quelle": "Wikidata P190"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "521-burgwedel",
+   "rolle": "ziel",
+   "name": "Burgwedel",
+   "einheit": "Stadt",
+   "wikidata": "Q499873",
+   "lat": 52.49997,
+   "lon": 9.86669,
+   "gemeindeschluessel": "03241004",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Region Hannover",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 20328,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 152.85,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 133,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "H",
+      "quelle": "Wikidata P395"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 61,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 61,
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 17
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "17 km nordöstlich von Hannover (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 17
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Großburgwedel"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "30938"
+      ],
+      "quelle": "Wikidata P281"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05135",
+       "05139"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 35.9,
+        "SPD": 20.3,
+        "AfD": 14.2,
+        "GRÜNE": 13.6,
+        "FDP": 5.3,
+        "Die Linke": 5.2
+       },
+       "wahlbeteiligung_prozent": 88.2,
+       "gueltige_zweitstimmen": 14100
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Ortrud Wendt",
+       "partei": "CDU"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-28",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "522-adelheidsdorf",
+   "rolle": "ziel",
+   "name": "Adelheidsdorf",
+   "einheit": "Gemeinde",
+   "wikidata": "Q354978",
+   "lat": 52.56556,
+   "lon": 10.06056,
+   "gemeindeschluessel": "03351001",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Celle",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Celle",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 2681,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 2489,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2959538)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 33.27,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 81,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "CE",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "CE",
+      "quelle": "Altbestand geo.sqlite (Kreis 03351)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 41,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 41,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 41,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2959538)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 31
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "31 km nordöstlich von Hannover (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 31
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "29352"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "29352"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05085",
+       "05141"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 30.6,
+        "AfD": 20.7,
+        "SPD": 19.2,
+        "GRÜNE": 11.2,
+        "Die Linke": 5.3
+       },
+       "wahlbeteiligung_prozent": 88.2,
+       "gueltige_zweitstimmen": 1883
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Heike Behrens",
+       "partei": "CDU"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-28",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "523-celle",
+   "rolle": "ziel",
+   "name": "Celle",
+   "einheit": "Stadt",
+   "wikidata": "Q3933",
+   "lat": 52.62556,
+   "lon": 10.0825,
+   "gemeindeschluessel": "03351006",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Celle",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Celle",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 66930,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 66834,
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": 71010,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2940213)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 176.02,
+      "quelle": "Wikidata P2046"
+     },
+     {
+      "wert": 176.02,
+      "quelle": "Altbestand staedte.json"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 380,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "CE",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "CE",
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": "CE",
+      "quelle": "Altbestand geo.sqlite (Kreis 03351)"
+     },
+     {
+      "wert": "CE",
+      "quelle": "Altbestand kfz_kennzeichen.csv"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 40,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 40,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 45,
+      "quelle": "Altbestand staedte.json",
+      "abweichend": true
+     },
+     {
+      "wert": 45,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2940213)",
+      "abweichend": true
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 37
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "37 km nordöstlich von Hannover (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 37
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Altencelle",
+       "Bahnhof Altenhagen",
+       "Bahnhof Celle",
+       "Bahnhof Celle Nord",
+       "Bahnhof Celle Vorstadt",
+       "Bahnhof Hambühren",
+       "Bahnhof Hustedt",
+       "Haltepunkt Bostel",
+       "Haltepunkt Scheuen",
+       "Haltepunkt Vorwerk",
+       "Haltepunkt Westercelle",
+       "Haltepunkt Wietzenbruch"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "29221–29229"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "29221",
+       "29223",
+       "29225",
+       "29227",
+       "29229"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "5086",
+       "5141",
+       "5145"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 28.0,
+        "SPD": 21.3,
+        "AfD": 18.8,
+        "GRÜNE": 11.3,
+        "Die Linke": 8.5
+       },
+       "wahlbeteiligung_prozent": 79.2,
+       "gueltige_zweitstimmen": 40962
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Jörg Nigge",
+       "partei": "CDU"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-28",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "partnerstaedte": [
+     {
+      "wert": [
+       "Quedlinburg",
+       "Kwidzyn",
+       "Celle Ligure",
+       "Hämeenlinna",
+       "Holbæk",
+       "Sumy",
+       "Meudon",
+       "Tavistock",
+       "Tjumen",
+       "Tulsa",
+       "Mazkeret Batya"
+      ],
+      "quelle": "Wikidata P190"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "524-hambuehren",
+   "rolle": "ziel",
+   "name": "Hambühren",
+   "einheit": "Gemeinde",
+   "wikidata": "Q371560",
+   "lat": 52.63333,
+   "lon": 9.98333,
+   "gemeindeschluessel": "03351012",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Celle",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Celle",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 10110,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 10259,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2911300)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 56.81,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 178,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "CE",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "CE",
+      "quelle": "Altbestand geo.sqlite (Kreis 03351)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 36,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 35,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 36,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 35,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2911300)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 34
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "34 km nordöstlich von Hannover (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 34
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Oldau"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "29313"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "29313"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05084",
+       "05143"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 28.4,
+        "AfD": 25.2,
+        "SPD": 19.6,
+        "GRÜNE": 7.9,
+        "Die Linke": 6.1
+       },
+       "wahlbeteiligung_prozent": 82.4,
+       "gueltige_zweitstimmen": 6739
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Carsten Kranz",
+       "partei": "parteilos"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-28",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "partnerstaedte": [
+     {
+      "wert": [
+       "Buk"
+      ],
+      "quelle": "Wikidata P190"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "525-winsen-aller",
+   "rolle": "ziel",
+   "name": "Winsen (Aller)",
+   "einheit": "Gemeinde",
+   "wikidata": "Q622498",
+   "lat": 52.68,
+   "lon": 9.90944,
+   "gemeindeschluessel": "03351024",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Celle",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Celle",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 12720,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 12838,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2807846)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 155.85,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 82,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "CE",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "CE",
+      "quelle": "Altbestand geo.sqlite (Kreis 03351)"
+     },
+     {
+      "wert": "SE",
+      "quelle": "Altbestand geo.sqlite (Kreis 01060)",
+      "abweichend": true
+     },
+     {
+      "wert": "WNK",
+      "quelle": "Altbestand kfz_kennzeichen.csv",
+      "abweichend": true
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 33,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 33,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 33,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2807846)"
+     },
+     {
+      "wert": 32,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2863818)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 36
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "36 km nördlich von Hannover (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 36
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Winsen (Aller)"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "29308"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "24568",
+       "29229",
+       "29308"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05143"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 29.9,
+        "AfD": 24.9,
+        "SPD": 19.4,
+        "GRÜNE": 8.6,
+        "Die Linke": 5.6
+       },
+       "wahlbeteiligung_prozent": 84.6,
+       "gueltige_zweitstimmen": 9105
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Dirk Oelmann",
+       "partei": "SPD"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-28",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "526-wietze",
+   "rolle": "ziel",
+   "name": "Wietze",
+   "einheit": "Gemeinde",
+   "wikidata": "Q574367",
+   "lat": 52.65,
+   "lon": 9.83333,
+   "gemeindeschluessel": "03351023",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Celle",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Celle",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 7363,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 8216,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2809092)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 63.26,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 116,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "CE",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "CE",
+      "quelle": "Altbestand geo.sqlite (Kreis 03351)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 32,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 32,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 34,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2809092)",
+      "abweichend": true
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 32
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "32 km nördlich von Hannover (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 32
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Jeversen",
+       "Bahnhof Wietze-Steinförde"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "29323"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "29323"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05146"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 27.9,
+        "AfD": 24.4,
+        "SPD": 21.3,
+        "GRÜNE": 7.8,
+        "Die Linke": 6.4
+       },
+       "wahlbeteiligung_prozent": 79.6,
+       "gueltige_zweitstimmen": 4847
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Wolfgang Klußmann"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-28",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "527-nienhagen",
+   "rolle": "ziel",
+   "name": "Nienhagen",
+   "einheit": "Gemeinde",
+   "wikidata": "Q374704",
+   "lat": 52.55618,
+   "lon": 10.1044,
+   "gemeindeschluessel": "03351018",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Celle",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Celle",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 6393,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 17.6,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 363,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "CE",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "CE",
+      "quelle": "Altbestand geo.sqlite (Kreis 03351)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 41,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 41,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 41,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2862576)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 33
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "33 km nordöstlich von Hannover (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 33
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Nienhagen (Kr. Celle)"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "29336"
+      ],
+      "quelle": "Wikidata P281"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05144"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 31.3,
+        "SPD": 22.2,
+        "AfD": 18.4,
+        "GRÜNE": 10.9,
+        "Die Linke": 5.6
+       },
+       "wahlbeteiligung_prozent": 85.9,
+       "gueltige_zweitstimmen": 4492
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Jörg Makel",
+       "partei": "SPD"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-28",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "partnerstaedte": [
+     {
+      "wert": [
+       "Zistersdorf",
+       "Nienhagen",
+       "Nienhagen"
+      ],
+      "quelle": "Wikidata P190"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "528-wathlingen",
+   "rolle": "ziel",
+   "name": "Wathlingen",
+   "einheit": "Gemeinde",
+   "wikidata": "Q566296",
+   "lat": 52.53333,
+   "lon": 10.15,
+   "gemeindeschluessel": "03351021",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Celle",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Celle",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 6350,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 6431,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2813660)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 17.81,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 357,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "CE",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "CE",
+      "quelle": "Altbestand geo.sqlite (Kreis 03351)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 43,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 43,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 44,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2813660)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 34
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "34 km nordöstlich von Hannover (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 34
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Wathlingen"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "29339"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "29339"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05144"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 26.6,
+        "AfD": 24.1,
+        "SPD": 20.4,
+        "GRÜNE": 8.8,
+        "Die Linke": 7.5
+       },
+       "wahlbeteiligung_prozent": 82.9,
+       "gueltige_zweitstimmen": 3965
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Anna Olschewski",
+       "partei": "UWG"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-28",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "partnerstaedte": [
+     {
+      "wert": [
+       "Groß Quenstedt",
+       "Villeparisis",
+       "Truskawez",
+       "Limanowa"
+      ],
+      "quelle": "Wikidata P190"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "529-wienhausen",
+   "rolle": "ziel",
+   "name": "Wienhausen",
+   "einheit": "Gemeinde",
+   "wikidata": "Q566292",
+   "lat": 52.58306,
+   "lon": 10.18306,
+   "gemeindeschluessel": "03351022",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Celle",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Celle",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 3956,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 4278,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2809444)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 40.55,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 98,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "CE",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "CE",
+      "quelle": "Altbestand geo.sqlite (Kreis 03351)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 42,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 42,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 44,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2809444)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 39
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "39 km nordöstlich von Hannover (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 39
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Wienhausen",
+       "Haltepunkt Bockelskamp",
+       "Haltepunkt Offensen"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "29342"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "29342"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05149"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 35.0,
+        "SPD": 19.5,
+        "AfD": 17.7,
+        "GRÜNE": 11.3,
+        "Die Linke": 5.3,
+        "FDP": 5.2
+       },
+       "wahlbeteiligung_prozent": 87.5,
+       "gueltige_zweitstimmen": 2891
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Ulf Pohlmann",
+       "partei": "CDU"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-28",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "partnerstaedte": [
+     {
+      "wert": [
+       "Portbail"
+      ],
+      "quelle": "Wikidata P190"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "530-lachendorf",
+   "rolle": "ziel",
+   "name": "Lachendorf",
+   "einheit": "Gemeinde",
+   "wikidata": "Q566319",
+   "lat": 52.61667,
+   "lon": 10.25,
+   "gemeindeschluessel": "03351016",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Celle",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Celle",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 5958,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 5805,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2882028)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 38.43,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 155,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "CE",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "CE",
+      "quelle": "Altbestand geo.sqlite (Kreis 03351)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 49,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 47,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 49,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 47,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2882028)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Wolfsburg",
+       "km": 42
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "42 km nordwestlich von Wolfsburg (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 44
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Lachendorf",
+       "Haltepunkt Gockenholz"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "29331"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "29331"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05145"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 28.1,
+        "AfD": 21.7,
+        "SPD": 21.6,
+        "GRÜNE": 10.6,
+        "Die Linke": 6.4
+       },
+       "wahlbeteiligung_prozent": 85.5,
+       "gueltige_zweitstimmen": 4244
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Hartmut Ostermann",
+       "partei": "CDU"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-28",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "partnerstaedte": [
+     {
+      "wert": [
+       "Bricquebec"
+      ],
+      "quelle": "Wikidata P190"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "531-eschede",
+   "rolle": "ziel",
+   "name": "Eschede",
+   "einheit": "Gemeinde",
+   "wikidata": "Q555622",
+   "lat": 52.73333,
+   "lon": 10.25,
+   "gemeindeschluessel": "03351025",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Celle",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Celle",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 5365,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 3894,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2929122)",
+      "abweichend": true
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 196.77,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 27,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "CE",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "CE",
+      "quelle": "Altbestand geo.sqlite (Kreis 03351)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 87,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 87,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 76,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2929122)",
+      "abweichend": true
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Wolfsburg",
+       "km": 50
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "50 km nordwestlich von Wolfsburg (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 53
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Eschede",
+       "Bahnhof Höfer"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "29348",
+       "29359",
+       "29361"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "29348",
+       "29359",
+       "29361"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05142"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 33.0,
+        "AfD": 21.8,
+        "SPD": 18.9,
+        "GRÜNE": 8.6,
+        "Die Linke": 5.6
+       },
+       "wahlbeteiligung_prozent": 80.7,
+       "gueltige_zweitstimmen": 3695
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Heinrich Lange",
+       "partei": "parteilos"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-28",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "532-bergen",
+   "rolle": "ziel",
+   "name": "Bergen",
+   "einheit": "Stadt",
+   "wikidata": "Q505665",
+   "lat": 52.81028,
+   "lon": 9.96111,
+   "gemeindeschluessel": "03351004",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Celle",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Celle",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 12933,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 12991,
+      "quelle": "Altbestand staedte.json"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 164.4,
+      "quelle": "Wikidata P2046"
+     },
+     {
+      "wert": 164.39,
+      "quelle": "Altbestand staedte.json"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 79,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "CE",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "CE",
+      "quelle": "Altbestand staedte.json"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 77,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 77,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 70,
+      "quelle": "Altbestand staedte.json",
+      "abweichend": true
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 51
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "51 km nördlich von Hannover (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 51
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Altensalzkoth",
+       "Bahnhof Becklingen",
+       "Bahnhof Bergen (b Celle)",
+       "Bahnhof Bleckmar",
+       "Bahnhof Diesten",
+       "Bahnhof Sülze (Han)",
+       "Bahnhof Wardböhmen",
+       "Haltepunkt Dohnsen",
+       "Haltepunkt Eversen",
+       "Haltepunkt Wohlde",
+       "Übergabebahnhof Bergen Ost"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "29303"
+      ],
+      "quelle": "Wikidata P281"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05051"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 34.0,
+        "AfD": 22.1,
+        "SPD": 18.4,
+        "GRÜNE": 7.1,
+        "Die Linke": 6.4
+       },
+       "wahlbeteiligung_prozent": 80.6,
+       "gueltige_zweitstimmen": 8121
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Claudia Dettmar-Müller",
+       "partei": "parteilos"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-28",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "533-suedheide",
+   "rolle": "ziel",
+   "name": "Südheide",
+   "einheit": "Gemeinde",
+   "wikidata": "Q17456671",
+   "lat": 52.8333,
+   "lon": 10.15,
+   "gemeindeschluessel": "03351026",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Celle",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Celle",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 11162,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 196.5,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 57,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "CE",
+      "quelle": "Wikidata P395"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 50,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 50,
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 59
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "59 km nordöstlich von Hannover (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 59
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Beckedorf",
+       "Bahnhof Hermannsburg",
+       "Bahnhof Unterlüß",
+       "Haltepunkt Baven"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "29320",
+       "29345"
+      ],
+      "quelle": "Wikidata P281"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05052",
+       "05827"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 31.8,
+        "SPD": 19.3,
+        "AfD": 19.0,
+        "GRÜNE": 12.9,
+        "Die Linke": 5.6
+       },
+       "wahlbeteiligung_prozent": 82.8,
+       "gueltige_zweitstimmen": 7567
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Katharina Ebeling",
+       "partei": "CDU"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-28",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "534-fassberg",
+   "rolle": "ziel",
+   "name": "Faßberg",
+   "einheit": "Gemeinde",
+   "wikidata": "Q60569",
+   "lat": 52.88333,
+   "lon": 10.16667,
+   "gemeindeschluessel": "03351010",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Celle",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Celle",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 5889,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 7299,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2927750)",
+      "abweichend": true
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 102.31,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 58,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "CE",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "CE",
+      "quelle": "Altbestand geo.sqlite (Kreis 03351)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 71,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 71,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 67,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2927750)",
+      "abweichend": true
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 64
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "64 km nordöstlich von Hannover (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 64
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Müden (Örtze)",
+       "Bahnhof Poitzen"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "29328"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "29328"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05055"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 35.2,
+        "SPD": 19.9,
+        "AfD": 19.8,
+        "GRÜNE": 8.7
+       },
+       "wahlbeteiligung_prozent": 84.9,
+       "gueltige_zweitstimmen": 4083
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Kerstin Speder"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-28",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
      }
     ],
     "kueste": [
