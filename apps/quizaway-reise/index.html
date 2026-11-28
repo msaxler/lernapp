@@ -132,7 +132,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   <section class="scr rail" id="s-start">
     <div class="top"><!-- Build-Nummer (Mike 2026-11-14): bei jeder Veröffentlichung hochzählen, damit ein veralteter Stand sofort auffällt;
          gleiche Zählung für quizaway.pages.dev und das Artifact (Build 75 = Artifact vom Handy, 76 = erster Stand aus dem Repo) -->
-    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 80</span><button id="theme">System</button></div>
+    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 81</span><button id="theme">System</button></div>
     <div class="plate" style="font-size:1.6rem">QuizAway</div>
     <p class="meta">Ein Ort kommt näher. Erst die eigene Theorie, dann die Geschichte. Ein Urteil je Frage – allein oder nach der Diskussion im Auto.</p>
     <!-- Spielart (Mike 28.10.): Quiz oder Reiseführer (die Geschichten werden beim Erreichen erzählt statt gefragt) -->
@@ -1366,7 +1366,13 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     var imBlock = !fahrt.fuss && fahrt.modus !== 'fuehrer' && n % JE_ORT !== 0;
     aktuell.imBlock = imBlock;
     $('a-mehr').hidden = !rest;
-    $('a-mehr').textContent = 'Noch eine zu ' + o.name + (imBlock ? ' (' + (n % JE_ORT + 1) + ' von ' + JE_ORT + ')' : ' (' + rest + ' weitere)');
+    // Reiseführer (Mike 28.11.): ein Druck erzählt zwei Geschichten (zu Fuß eine) – „2 weitere“ las sich wie zwei Drücke,
+    // es kam aber nur einer; deshalb hier die Geschichten benennen, die der nächste Druck bringt und die danach bleiben
+    var jeDruck = fahrt.fuss ? 1 : 2;
+    $('a-mehr').textContent = fahrt.modus === 'fuehrer'
+      ? 'Mehr zu ' + o.name + ' (' + (rest === 1 ? 'eine Geschichte' : rest <= jeDruck ? 'die letzten ' + rest + ' Geschichten'
+          : 'noch ' + rest + ' Geschichten, ' + jeDruck + ' je Tipp') + ')'
+      : 'Noch eine zu ' + o.name + (imBlock ? ' (' + (n % JE_ORT + 1) + ' von ' + JE_ORT + ')' : ' (' + rest + ' weitere)');
     $('a-mehr').classList.toggle('primary', !!rest && imBlock && w < 0);
     if(w >= 0){ aktuell.weiter = 'ort:' + w; $('a-zu').textContent = 'Weiter: ' + ortVon(fahrt.orte[w].slug).name + (fahrt.fuss ? '' : ' ist in Sicht'); }
     else { aktuell.weiter = 'karte'; $('a-zu').textContent = weiterOrt; }
