@@ -1,0 +1,618 @@
+ZIELORT: Jävenitz (Ortsteil von Gardelegen)
+LAGE: Stadtteil von Gardelegen; 45 km nördlich von Magdeburg (Luftlinie)
+ARTIKEL: Jävenitz
+
+GRUNDDATEN:
+  landkreis: Landkreis Altmarkkreis Salzwedel — GILT FÜR DIE GEMEINDE GARDELEGEN  [Wikidata P131]
+  bundesland: Sachsen-Anhalt  [dewiki Infobox]
+  einwohner: 906  [dewiki Infobox, Stand 2022-12-31]
+  flaeche_km2: 53,72  [Wikidata P2046]
+  dichte_ew_km2: 17  [berechnet aus Einwohner und Fläche]
+  hoehe_m: 74 | 65 — MEHRERE WERTE  [Wikidata P2044; dewiki Infobox; Altbestand geo.sqlite (GeoNames 2895117)]
+  naechste_grossstadt: Magdeburg, 45 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  km_landeshauptstadt: Magdeburg, 45 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json)]
+  eingemeindung: 2011-01-01  [dewiki Infobox]
+  bahnhof: Bahnhof Jävenitz  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  plz: 39638  [Wikidata P281]
+  vorwahl: 039086  [Wikidata P473]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: AfD 36,4 %, CDU 19,1 %, SPD 12 %, BSW 11,7 %, Die Linke 11,3 %; Wahlbeteiligung 78 % — GILT FÜR DIE GEMEINDE GARDELEGEN  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 77,7 % im Bundesland (Ort 78 %, Abstand 0,3 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+
+ZEUGEN (OpenStreetMap, Gemeindegrenze; belegt nur, dass es die Sache gibt):
+  Aussicht: Warschauer Unterstand
+  Bahnhof: Jävenitz
+  Gipfel: Pferdestallberg (82 m)
+  Gipfel: Stahrenberg (113 m)
+  Burg/Denkmal: Kriegerdenkmal Jävenitz
+  Gewässer: Lausebach
+  Betrieb: Zentrum zur Entsorgung von Fundmunition (MLZB Hottendorf)
+
+PLAN:
+  Karte 1: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 2
+  Karte 2: FACETTE FREIZEIT (Ersatz: ALLTAG), Geschichte, D, wahre Option an Stelle 3
+  Karte 3: FACETTE LAGE (Ersatz: GESCHICHTE), Geschichte, A, wahre Option an Stelle 4
+  Karte 4: FACETTE ALLTAG (Ersatz: FREIZEIT), Geschichte, D, wahre Option an Stelle 1
+  Karte 5: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 2
+  Karte 6: FACETTE INFRA (Ersatz: LAGE), Geschichte, B, Lüge an Stelle 2
+  Karte 7: FACETTE INFRA, Klassiker, EIGENSCHAFT einwohner: Einwohnerzahl (Ersatz: Fläche der Gemarkung), C, wahre Spanne an Stelle 4
+  Zusatzkarten 8 bis 10 (nur wenn FAKTEN es hergeben): je ein weiteres Charakteristikum, Facette frei, Familie A, B oder D, auf einem bisher ungenutzten Fakt; Stelle der Lösung frei, aber anders als bei der Karte davor
+
+LETZTER_PIN: Gardelegen (Stadt)
+  landkreis: Altmarkkreis Salzwedel  [dewiki Infobox]
+  einwohner: 21.661  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 632,5 | 636,27  [Wikidata P2046; Altbestand staedte.json]
+  hoehe_m: 43 | 49 — MEHRERE WERTE  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json; Altbestand geo.sqlite (GeoNames 2922580)]
+  naechste_grossstadt: Wolfsburg, 43 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  bahnhof: Bahnhof Gardelegen, Bahnhof Gardelegen Salzwedeler Tor, Bahnhof Gardelegen Südost, Bahnhof Miesterhorst, Haltepunkt Ackendorf, Haltepunkt Gardelegen Stendaler Tor  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: AfD 36,4 %, CDU 19,1 %, SPD 12 %, BSW 11,7 %, Die Linke 11,3 %; Wahlbeteiligung 78 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 77,7 % im Bundesland (Ort 78 %, Abstand 0,3 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+  kfz: ABI (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Altbestand staedte.json]
+
+FAHRT: Wiehre, Waldsee, Altstadt, Stühlinger, Neuburg, Herdern, Zähringen, Brühl, Oberau, Haslach, Sankt Georgen, Vauban, Weingarten, Betzenhausen, Mooswald, Landwasser, Lehen, Rieselfeld, Dietenbach, Opfingen, Tiengen, Munzingen, Waltershofen, Ebnet, Littenweiler, Kappel, Merzhausen, Au, Horben, Günterstal, Ebringen, Schallstadt, Bad Krozingen, Staufen, Heitersheim, Müllheim, Waldkirch, Hochdorf, Gundelfingen, Denzlingen, Glottertal, March, Umkirch, Gottenheim, Merdingen, Bötzingen, Eichstetten, Vörstetten, Reute, Teningen, Bahlingen, Riegel, Endingen, Ihringen, Vogtsburg, Oberrotweil, Achkarren, Burkheim, Bischoffingen, Bickensohl, Oberbergen, Schelingen, Sasbach, Leiselheim, Wyhl, Forchheim, Breisach, Gündlingen, Niederrimsingen, Oberrimsingen, Kirchzarten, Stegen, St. Peter, St. Märgen, Oberried, Buchenbach, Höllental, Hinterzarten, Breitnau, Titisee, Titisee-Neustadt, Feldberg, Schluchsee, Lenzkirch, Eisenbach, Friedenweiler, Löffingen, Bräunlingen, Hüfingen, Donaueschingen, Bad Dürrheim, Villingen-Schwenningen, Tuningen, Rottweil, Oberndorf am Neckar, Sulz am Neckar, Empfingen, Horb am Neckar, Eutingen im Gäu, Bondorf, Gäufelden, Herrenberg, Kayh, Altingen, Breitenholz, Entringen, Pfäffingen, Poltringen, Reusten, Ammerbuch, Tübingen, Unterjesingen, Hagelloch, Weststadt, Waldhäuser Ost, Bebenhausen, Lustnau, Pfrondorf, Südstadt, Derendingen, Weilheim, Kilchberg, Bühl, Hirschau, Dettenhausen, Kirchentellinsfurt, Kusterdingen, Gomaringen, Dußlingen, Wurmlingen, Rottenburg am Neckar, Starzach, Emmendingen, Kenzingen, Herbolzheim, Lahr, Friesenheim, Offenburg, Appenweier, Renchen, Achern, Bühl, Baden-Baden, Rastatt, Durmersheim, Karlsruhe, Stutensee, Graben-Neudorf, Waghäusel, Hockenheim, Schwetzingen, Mannheim, Ladenburg, Weinheim, Laudenbach, Heppenheim, Bensheim, Zwingenberg, Seeheim-Jugenheim, Darmstadt, Langen, Neu-Isenburg, Frankfurt am Main, Rüsselsheim, Weiterstadt, Groß-Gerau, Bischofsheim, Mainz, Wiesbaden, Walluf, Eltville am Rhein, Oestrich-Winkel, Geisenheim, Rüdesheim am Rhein, Lorch, Kaub, St. Goarshausen, Kestert, Kamp-Bornhofen, Osterspai, Braubach, Lahnstein, Vallendar, Andernach, Weißenthurm, Koblenz, Rhens, Spay, Boppard, St. Goar, Oberwesel, Bacharach, Niederheimbach, Trechtingshausen, Bingen, Ingelheim, Alzey, Bodenheim, Nackenheim, Nierstein, Oppenheim, Guntersblum, Osthofen, Worms, Frankenthal, Ludwigshafen, Speyer, Landau, Bruchsal, Vaihingen an der Enz, Ludwigsburg, Karlsbad, Remchingen, Pforzheim, Niefern-Öschelbronn, Wurmberg, Heimsheim, Rutesheim, Leonberg, Sindelfingen, Leinfelden-Echterdingen, Stuttgart, Esslingen am Neckar, Ostfildern, Denkendorf, Wendlingen am Neckar, Plochingen, Kirchheim unter Teck, Aichelberg, Ebersbach an der Fils, Uhingen, Göppingen, Eislingen/Fils, Süßen, Gingen an der Fils, Kuchen, Gruibingen, Mühlhausen im Täle, Geislingen an der Steige, Merklingen, Amstetten, Dornstadt, Ulm, Neu-Ulm, Elchingen, Leipheim, Günzburg, Offingen, Burgau, Jettingen-Scheppach, Zusmarshausen, Dinkelscherben, Adelsried, Gessertshausen, Neusäß, Gersthofen, Augsburg, Friedberg, Kissing, Mering, Dasing, Adelzhausen, Odelzhausen, Althegnenberg, Mammendorf, Maisach, Sulzemoos, Olching, Gröbenzell, Dachau, Karlsfeld, München, Geisingen, Immendingen, Engen, Singen, Radolfzell am Bodensee, Stockach, Bodman-Ludwigshafen, Überlingen, Uhldingen-Mühlhofen, Meersburg, Friedrichshafen, Eriskirch, Langenargen, Kressbronn am Bodensee, Nonnenhorn, Wasserburg (Bodensee), Lindau, Sigmarszell, Hergatz, Wangen im Allgäu, Leutkirch im Allgäu, Aitrach, Memmingen, Mindelheim, Türkheim, Bad Wörishofen, Buchloe, Igling, Landsberg am Lech, Greifenberg, Inning am Ammersee, Wörthsee, Gilching, Germering, Eching, Neufahrn bei Freising, Hallbergmoos, Freising, Moosburg an der Isar, Allershausen, Kranzberg, Würzburg, Veitshöchheim, Thüngersheim, Zellingen, Himmelstadt, Karlstadt, Gemünden am Main, Lohr am Main, Partenstein, Heigenbrücken, Laufach, Hösbach, Goldbach, Aschaffenburg, Kahl am Main, Großkrotzenburg, Hanau, Maintal, Offenbach am Main, Kist, Helmstadt, Marktheidenfeld, Wertheim, Weibersbrunn, Stockstadt am Main, Seligenstadt, Obertshausen, Kelsterbach, Raunheim, Niedernhausen, Idstein, Hünfelden, Limburg an der Lahn, Elz, Diez, Montabaur, Heiligenroth, Ransbach-Baumbach, Höhr-Grenzhausen, Bad Breisig, Sinzig, Remagen, Bonn, Bornheim, Brühl, Hürth, Köln, Leverkusen, Langenfeld, Düsseldorf, Ratingen, Duisburg, Mülheim an der Ruhr, Essen, Gelsenkirchen, Bochum, Dortmund, Kamen, Hamm, Ahlen, Oelde, Rheda-Wiedenbrück, Gütersloh, Bielefeld, Herford, Löhne, Bad Oeynhausen, Porta Westfalica, Minden, Bückeburg, Stadthagen, Haste, Wunstorf, Seelze, Hannover, Lehrte, Uetze, Meinersen, Leiferde, Gifhorn, Calberlah, Wolfsburg, Oebisfelde-Weferlingen, Miesterhorst, Mieste, Solpke, Gardelegen, Jävenitz, Uchtspringe, Vinzelberg, Stendal, Staffelde, Tangermünde, Hämerten, Schönhausen, Großwudicke, Rathenow, Nennhausen, Wustermark, Dallgow-Döberitz, Falkensee, Berlin, Spandau, Moabit, Mitte, Friedrichshain, Runkel, Weilburg, Löhnberg, Leun, Solms, Wetzlar, Lahnau, Gießen, Reiskirchen, Grünberg, Homberg (Ohm), Alsfeld, Kirchheim, Niederaula, Bad Hersfeld, Friedewald, Wildeck, Gerstungen, Herleshausen, Eisenach, Waltershausen, Gotha, Nesse-Apfelstädt, Weimar, Jena, Stadtroda, Hermsdorf, Eisenberg, Weißenfels, Bad Dürrenberg, Schkeuditz, Landsberg, Dessau-Roßlau, Coswig (Anhalt), Niemegk, Beelitz, Michendorf, Potsdam, Werder (Havel), Groß Kreutz, Brandenburg an der Havel, Kirchmöser, Wusterwitz, Genthin, Güsen, Burg, Möser, Biederitz, Magdeburg, Rheinbrohl, Leubsdorf, Unkel, Erpel, Bad Honnef, Königswinter, Troisdorf, Neustadt (Wied), Windhagen, Vettelschoß, Asbach, Hennef, Sankt Augustin, Siegburg, Lohmar, Rösrath, Leichlingen, Solingen, Hilden, Haan, Erkrath, Mettmann, Wülfrath, Wuppertal, Velbert, Heiligenhaus, Hattingen, Heisingen, Neuwied, Altwied, Rengsdorf, Niederbieber, Segendorf, Datzeroth, Niederbreitbach, Oberbieber, Melsbach, Hardert, Ehlscheid, Kurtscheid, Roßbach, Hausen (Wied), Bonefeld, Straßenhaus, Oberhonnefeld-Gierend, Willroth, Horhausen, Hümmerich, Krunkel, Breitscheid, Kloster Marienhaus, Wolfenacker, Kupferdreh, Überruhr, Bergerhausen, Rellinghausen, Stadtwald, Fischlaken, Werden, Burgaltendorf, Steele, Byfang, Rüttenscheid, Bredeney, Huttrop, Kettwig, Schuir, Heidhausen, Haarzopf, Margarethenhöhe, Südostviertel, Freisenbruch, Langenhagen, Isernhagen, Burgwedel, Adelheidsdorf, Celle, Hambühren, Winsen (Aller), Wietze, Nienhagen, Wathlingen, Wienhausen, Lachendorf, Eschede, Bergen, Südheide, Faßberg
+
+FAKTEN (Zielort Jävenitz):
+ID: 538-jaevenitz/001
+ENTITÄT: ort
+BEZEICHNUNG: Jävenitz
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  lage: am nördlichen Rand der Colbitz-Letzlinger Heide, etwa in der Mitte der Altmark
+  naturraum: Talsandinsel in der Niederung des Laugebachs
+  ortsbild: Rundplatzdorf mit Kirche auf dem Platz
+  nachbarorte: Kloster Neuendorf (Westen), Trüstedt (Norden), Hottendorf (Osten)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 538-jaevenitz/002
+ENTITÄT: ort
+BEZEICHNUNG: Jävenitz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  ist_ortsteil_von: Hansestadt Gardelegen
+  eingemeindung_2011: zusammen mit Wohnplatz Jäskau und Ortsteil Trüstedt, per Landesgesetz mit 17 weiteren Gemeinden (zuvor selbstständige Gemeinde)
+GUELTIG_AB: 2011
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 538-jaevenitz/003
+ENTITÄT: ort
+BEZEICHNUNG: Jävenitz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  landkreis: Altmarkkreis Salzwedel
+  bundesland: Sachsen-Anhalt
+GUELTIG_AB: 1994
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 538-jaevenitz/004
+ENTITÄT: ort
+BEZEICHNUNG: Jävenitz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  farben: Grün-Gelb
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 538-jaevenitz/005
+ENTITÄT: ort
+BEZEICHNUNG: Jävenitz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit_historisch: ursprünglich Tangermündescher Kreis der Mark Brandenburg in der Altmark
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 538-jaevenitz/006
+ENTITÄT: ort
+BEZEICHNUNG: Jävenitz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit_historisch: Landkanton Gardelegen im napoleonischen Königreich Westphalen
+GUELTIG_AB: 1807
+GUELTIG_BIS: 1810
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 538-jaevenitz/007
+ENTITÄT: ort
+BEZEICHNUNG: Jävenitz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  kreiszugehoerigkeit: Kreis Gardelegen (später Landkreis Gardelegen)
+  umgliederung_1952: in den kleineren Kreis Gardelegen
+GUELTIG_AB: 1816
+GUELTIG_BIS: 1994
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 538-jaevenitz/008
+ENTITÄT: ort
+BEZEICHNUNG: Jävenitz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  erste_erwaehnung: 1291 als Slavicalem Jevenitze in einer Schenkungsurkunde der Markgrafen Otto und Konrad von Brandenburg an das Kloster Neuendorf
+  ortsform_frueher: fächerförmige Hausanlage, Höfe in Trapezform
+GUELTIG_AB: 1291
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 538-jaevenitz/009
+ENTITÄT: ort
+BEZEICHNUNG: Jävenitz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  namensherkunft: Franz Mertens übersetzt den Namen (1331 jevenitze) als „Weidental“, abgeleitet von slawisch jeve/jiva „Weidenbaum“ und neiz/nize „Niederung“
+  namensdeutung_abweichend: Aleksander Brückner erkennt im Namen (1291 Slavicalem Jevenitze, 1506 jeuenize) das altslawische Wort „jama“ für „Grube“
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 538-jaevenitz/010
+ENTITÄT: ort
+BEZEICHNUNG: Jävenitz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  bevoelkerungsrueckgang: Pest im 16. und 17. Jahrhundert ließ nur noch vier Haushalte übrig
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 538-jaevenitz/011
+ENTITÄT: ortsbuergermeister
+BEZEICHNUNG: Christian Matthies
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  amt_seit: 2024
+GUELTIG_AB: 2024
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 538-jaevenitz/012
+ENTITÄT: wappen
+BEZEICHNUNG: ehemaliges Gemeindewappen
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  genehmigt: am 8. Dezember 1998 durch das Regierungspräsidium Magdeburg
+  blasonierung: In Grün ein aus dem unteren Schildrand wachsender goldener Hirschrumpf mit zwölfendigem Geweih
+  gestaltet_von: Heraldiker Lutz Döring aus Erdeborn
+GUELTIG_AB: 1998
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 538-jaevenitz/013
+ENTITÄT: flagge
+BEZEICHNUNG: ehemalige Gemeindeflagge
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  streifung: Grün-Gelb-Grün (1:4:1), Hissflagge mit senkrechten Streifen von oben nach unten
+  wappen: aufgelegtes Gemeindewappen auf dem breiteren gelben Mittelstreifen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 538-jaevenitz/014
+ENTITÄT: gewaesser
+BEZEICHNUNG: Laugebach
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  mündet_in: Milde
+  bedeutung_fuer_ort: Niederung, in der Jävenitz auf einer Talsandinsel liegt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 538-jaevenitz/015
+ENTITÄT: moor
+BEZEICHNUNG: Jävenitzer Hochmoor
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerig: Moordämme
+  entstehung: durch die Eiszeit
+  bedeutung_fuer_ort: zeigt heute das charakteristische Landschaftsbild des Ortes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 538-jaevenitz/016
+ENTITÄT: heide
+BEZEICHNUNG: Colbitz-Letzlinger Heide
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  lage_zum_ort: südlicher Nachbarraum, Jävenitz liegt am nördlichen Rand der Heide
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 538-jaevenitz/017
+ENTITÄT: hofjagd
+BEZEICHNUNG: Hofjagden der Hohenzollern
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  ort_der_jagd: Letzlinger Heide
+  bedeutung_fuer_ort: sorgten für Verdienstmöglichkeiten der Einwohner
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 538-jaevenitz/018
+ENTITÄT: wohnplatz
+BEZEICHNUNG: Jäskau
+ORTSTEIL_BEZUG: Jäskau
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  lage: 3½ Kilometer nordöstlich des Dorfes
+  zugehoerigkeit: Wohnplatz der Gemeinde Jävenitz, seit 2011 der Hansestadt Gardelegen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 538-jaevenitz/019
+ENTITÄT: ortsteil
+BEZEICHNUNG: Trüstedt
+ORTSTEIL_BEZUG: Trüstedt
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung: 1973 (15. April) nach Jävenitz
+  lage: nördlicher Nachbarort von Jävenitz
+GUELTIG_AB: 1973
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 538-jaevenitz/020
+ENTITÄT: kloster
+BEZEICHNUNG: Zisterzienserinnenkloster Neuendorf (Kloster Neuendorf)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  besitz_jaevenitz: 1457 durch Markgraf Friedrich den Jüngeren als Klostereigentum bestätigt
+  abgaben: Bewohner leisteten Abgaben, Hand- und Spanndienste an das Kloster und den Vogt der Hansestadt Gardelegen
+  ablösung_der_lasten: nach der Reformation im 16. Jahrhundert, auf Bemühung des Landvogts in Gardelegen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 538-jaevenitz/021
+ENTITÄT: seuche
+BEZEICHNUNG: Pest
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  zeitraum: 1500-1700 (genauigkeit: ca.)
+  folge: so viele Einwohner gestorben, dass nur noch vier Haushalte übrig blieben
+GUELTIG_AB: 1500
+GUELTIG_BIS: 1700
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 538-jaevenitz/022
+ENTITÄT: krieg
+BEZEICHNUNG: Dreißigjähriger Krieg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  zeitraum: 1618-1648
+  folge: Jävenitz von lüneburgischen, brandenburgischen, französischen und schwedischen Truppen ausgeplündert
+GUELTIG_AB: 1618
+GUELTIG_BIS: 1648
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 538-jaevenitz/023
+ENTITÄT: krieg
+BEZEICHNUNG: Siebenjähriger Krieg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  zeitraum: 1756-1763
+  folge: Jävenitz von lüneburgischen, brandenburgischen, französischen und schwedischen Truppen ausgeplündert
+GUELTIG_AB: 1756
+GUELTIG_BIS: 1763
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 538-jaevenitz/024
+ENTITÄT: besatzungszeit
+BEZEICHNUNG: Zeit der Franzosen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  zeitraum: Beginn 19. Jahrhundert
+  folge: Truppendurchmärsche, Rekrutierungen und Plünderungen ließen die Einwohnerzahl merklich schrumpfen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 538-jaevenitz/025
+ENTITÄT: einwohnerentwicklung
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  einwohner_1840: 308 [Einwohner]
+  haushalte_1840: 59 [Haushalte]
+  einwohner_1885: 585 [Einwohner]
+  einwohner_1885_grund: Bau der Berlin-Lehrter Eisenbahn 1870
+  einwohner_1910: 893 [Einwohner]
+  anstieg_nach_1945: durch Umsiedler, auf 1327 [Einwohner] (Textangabe; Tabelle nennt für 1946 1308)
+  einwohner_2006: 1216 [Einwohner]
+  einwohner_2022: 906 [Einwohner]
+GUELTIG_AB: 1840
+GUELTIG_BIS: 2022
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 538-jaevenitz/026
+ENTITÄT: gutsbezirk
+BEZEICHNUNG: Gutsbezirk Forst Jävenitz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  bildung: gegen Ende des 19. Jahrhunderts aus der königlichen Oberförsterei Jävenitz, der königlichen Försterei, dem Gasthaus Schnöggersburg sowie der Försterei und dem Chausseehaus Zienau
+  aufteilung: 30. September 1929
+  anteil_an_jaevenitz: Förstereigehöft Barriere-Zienau und Chausseewärterstellen kamen 1929 zur Landgemeinde Jävenitz
+GUELTIG_BIS: 1929
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 538-jaevenitz/027
+ENTITÄT: oberfoersterei
+BEZEICHNUNG: Königliche Oberförsterei Jävenitz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  aufgeloest: 1932, großteils der Oberförsterei Letzlingen zugeschlagen
+  einwohner_gutsbezirk_1885: 30 [Einwohner]
+  einwohner_gutsbezirk_1905: 45 [Einwohner]
+GUELTIG_BIS: 1932
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 538-jaevenitz/028
+ENTITÄT: jagdhaus
+BEZEICHNUNG: Schnöggersburg (auch Schnöchertsburg)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  erbaut: 1694 als Jagdhaus durch Oberforstmeister von Borstell
+  namensherkunft: nach dem ersten Bewohner, dem Förster Schnöchert (laut Wilhelm Zahn)
+  umbenannt_1934: in Eisergrund (Post Dolle über Wolmirstedt)
+GUELTIG_AB: 1694
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 538-jaevenitz/029
+ENTITÄT: kirche
+BEZEICHNUNG: Evangelische Dorfkirche Jävenitz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  bauform: gotisierender Backsteinsaal mit eingezogenem Rechteckchor und quadratischem Turm über dem Westteil
+  bauzeit: 1914-1918
+  bau_hinweis: trotz wirtschaftlicher Einschnitte durch den Ersten Weltkrieg errichtet
+GUELTIG_AB: 1914
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 538-jaevenitz/030
+ENTITÄT: kirchengemeinde
+BEZEICHNUNG: Evangelische Kirchengemeinde Jävenitz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1929 (1. April), zuvor nach Kloster Neuendorf eingekircht
+  gemeindegebiet: Landgemeinde Jävenitz und Wohnplatz Barriere Zienau
+  aelteste_kirchenbuecher: 1766
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 538-jaevenitz/031
+ENTITÄT: kirchspiel
+BEZEICHNUNG: Kirchspiel Kloster Neuendorf
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  mitglieder: Kirchengemeinden Jävenitz, Kloster Neuendorf, Hottendorf und Trüstedt
+  betreuung: Pfarrbereich Neuendorf im Kirchenkreis Salzwedel, Propstsprengel Stendal-Magdeburg der Evangelischen Kirche in Mitteldeutschland
+GUELTIG_AB: 2000
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 538-jaevenitz/032
+ENTITÄT: gedenkstaette
+BEZEICHNUNG: Reihengrabanlage auf dem Ortsfriedhof
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  anzahl_begrabener: 28 [KZ-Häftlinge]
+  herkunft: Räumungstransport aus dem KZ Mittelbau-Dora bis Letzlingen, danach Todesmarsch
+  ermordung: durch SS-Mannschaften in der Umgebung von Jävenitz (April 1945)
+  zusammenhang: Massaker von Gardelegen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 538-jaevenitz/033
+ENTITÄT: massaker
+BEZEICHNUNG: Massaker von Gardelegen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  zusammenhang_jaevenitz: Todesmarsch nach Räumungstransport endete im April 1945 bei Letzlingen; die Ermordungen bei Jävenitz stehen im Zusammenhang damit
+  beschreibung: nationalsozialistisches Endphaseverbrechen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 538-jaevenitz/034
+ENTITÄT: ereignis
+BEZEICHNUNG: Wende und Wiedervereinigung
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  datum: Wende 1989, Wiedervereinigung am 3. Oktober 1990
+  folge: neue Wohngebiete im Ort entwickelt
+  bedeutung_fuer_ort: neuer Umbruch
+GUELTIG_AB: 1989
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 538-jaevenitz/035
+ENTITÄT: bundesstrasse
+BEZEICHNUNG: Bundesstraße 188
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: Burgdorf – Wolfsburg – Stendal – Rathenow
+  verlauf_durch_ort: verläuft durch den Ort
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 538-jaevenitz/036
+ENTITÄT: bahnstrecke
+BEZEICHNUNG: Bahnstrecke Berlin–Lehrte (Berlin-Lehrter Eisenbahn)
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  bau: 1870
+  bedeutung_fuer_ort: Einwohnerzahl wuchs auf 585 (1885); die meisten Einwohner arbeiteten bei der Eisenbahn
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 538-jaevenitz/037
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Jävenitz
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  halte: Regionalbahnen Richtung Stendal und Wolfsburg
+  takt: meist im Stundentakt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 538-jaevenitz/038
+ENTITÄT: infrastruktur
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  erster_briefkasten: 1853
+  elektrisches_licht: 1910
+  wasserleitung: 1922-1924
+  strassenbeleuchtung: 1927
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 538-jaevenitz/039
+ENTITÄT: schule
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  neubau_eingeweiht: 1971
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 538-jaevenitz/040
+ENTITÄT: medizinisches_betreuungszentrum
+BEZEICHNUNG: medizinisches Betreuungszentrum
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  eingerichtet: 1981
+  ausstattung: Arzt- und Zahnarztpraxis, Gemeindeschwesternstation
+  bedeutung_fuer_ort: Betreuungszentrum für die umliegenden Dörfer
+GUELTIG_AB: 1981
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 538-jaevenitz/041
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Jävenitz
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Bahnanschluss an der Strecke Berlin–Lehrte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 538-jaevenitz/042
+ENTITÄT: saegewerk
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  anzahl: 2
+  zeitraum: Anfang 20. Jahrhundert
+  ursache: Abholzung Tausender Morgen Wald der Heide
+GUELTIG_AB: 1900
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 538-jaevenitz/043
+ENTITÄT: lpg
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1953 (erste LPG)
+  betriebszusammenschluesse: 1958, 1964
+  beschreibung: Viehbestände erhöht, Erträge der Pflanzenproduktion gesteigert
+GUELTIG_AB: 1953
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 538-jaevenitz/044
+ENTITÄT: gewerbe
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  1804: Rademacher, Teerofen, Krug (im Dorf und Forsthaus)
+  1840: zwei Krüge, ein Schmied, ein Stellmacher
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 538-jaevenitz/045
+ENTITÄT: kulturelles_leben
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  laienspielgruppe: vorhanden
+  schalmeienkapelle: vorhanden
+  dorfclub: vorhanden
+  sportlerheim: vorhanden
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 538-jaevenitz/046
+ENTITÄT: verein
+BEZEICHNUNG: Sportverein
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  bestand: besteht im Ort
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 538-jaevenitz/047
+ENTITÄT: verein
+BEZEICHNUNG: Schützenverein
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  bestand: besteht im Ort
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 538-jaevenitz/048
+ENTITÄT: feuerwehr
+BEZEICHNUNG: Freiwillige Feuerwehr
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Jävenitz | Wikipedia
+EIGENSCHAFTEN:
+  bestand: besteht im Ort
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+

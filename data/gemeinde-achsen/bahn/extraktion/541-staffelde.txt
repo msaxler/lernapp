@@ -1,39 +1,69 @@
+```
 ENTITÄT: ort
 BEZEICHNUNG: Staffelde
 FACETTE: LAGE
 QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
 EIGENSCHAFTEN:
-  ortsform: gebogenes Straßendorf mit Kirche
-  lage: an der östlichen Stadtgrenze von Stendal, in der Altmark
-  abstand_zur_elbe: 3 [km] (westlich der Elbe)
-  nachbarorte: Stendal (Haferbreite, im Westen), Arnim und Wischer (Norden), Storkau (Elbe) (Nordosten), Hämerten (Südosten), Langensalzwedel, Charlottenhof und Bindfelde (Südwesten)
-GUELTIG_AB:
-GUELTIG_BIS:
+  typ: Ortsteil der Ortschaft Staffelde der Hansestadt Stendal
+  landkreis: Stendal
+  bundesland: Sachsen-Anhalt
+  region: Altmark
+  siedlungsform: gebogenes Straßendorf mit Kirche
+  lage: an der östlichen Stadtgrenze von Stendal
+  abstand_elbe: 3 [km] westlich der Elbe
+  nachbarorte: Stendal (mit der Haferbreite) im Westen; Arnim und Wischer im Norden; Storkau (Elbe) im Nordosten; Hämerten im Südosten; Langensalzwedel, Charlottenhof und Bindfelde im Südwesten
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 ---
-ENTITÄT: ortschaft
-BEZEICHNUNG: Ortschaft Staffelde
+ENTITÄT: ort
+BEZEICHNUNG: Staffelde
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: erstmals erwähnt 1215 (als "Stafvelde")
+  schreibweisen_historisch: 1215 Stafvelde; 1330 villam In Staffelde; 1539 staffelt; 1540 staffeldhe / staffelth; 1687 und 1804 Staffelde
+  namensherkunft: nach Heinrich Sültmann vom althochdeutschen "staph" für Staffel abgeleitet; bezeichnet das hügelige Gelände, auf dem der Ort liegt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ort
+BEZEICHNUNG: Stendal
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
 EIGENSCHAFTEN:
-  gemeinde: Hansestadt Stendal
-  ortsteile: Arnim und Staffelde
+  ist_hansestadt: true
+  landkreis: Stendal
   bundesland: Sachsen-Anhalt
-  landkreis: Landkreis Stendal
-GUELTIG_AB:
-GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortschaft
+BEZEICHNUNG: Staffelde
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
+EIGENSCHAFTEN:
+  ortsteile: Arnim und Staffelde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Arnim
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Ortschaft Staffelde
+  vorher: bis 1950 eigenständige Gemeinde
+  eingemeindung: 20. Juli 1950 nach Staffelde eingemeindet
+GUELTIG_AB: 1950
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ENTITÄT: verwaltungszugehoerigkeit
-BEZEICHNUNG: Arneburgischer Kreis der Mark Brandenburg in der Altmark
+BEZEICHNUNG: Arneburgischer Kreis (Mark Brandenburg, Altmark)
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
 EIGENSCHAFTEN:
-  beschreibung: Ursprünglich gehörte das Dorf Staffelde zum Arneburgischen Kreis der Mark Brandenburg in der Altmark
-GUELTIG_AB:
-GUELTIG_BIS:
+  beschreibung: Das Dorf Staffelde gehörte ursprünglich zum Arneburgischen Kreis der Mark Brandenburg in der Altmark
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
@@ -42,7 +72,7 @@ BEZEICHNUNG: Kanton Tangermünde
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
 EIGENSCHAFTEN:
-  beschreibung: Zwischen 1807 und 1813 lag das Dorf im Kanton Tangermünde auf dem Territorium des napoleonischen Königreichs Westphalen
+  beschreibung: Staffelde lag auf dem Territorium des napoleonischen Königreichs Westphalen
 GUELTIG_AB: 1807
 GUELTIG_BIS: 1813
 IST_VERMUTLICH_AKTUELL: false
@@ -53,11 +83,11 @@ BEZEICHNUNG: Kreis Stendal
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
 EIGENSCHAFTEN:
-  beschreibung: Ab 1816 gehörte die Gemeinde Staffelde zum Kreis Stendal, dem späteren Landkreis Stendal
+  beschreibung: Die Gemeinde Staffelde gehörte ab 1816 zum Kreis Stendal, dem späteren Landkreis Stendal
 GUELTIG_AB: 1816
-GUELTIG_BIS:
+GUELTIG_BIS: 1994
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.8
 ---
 ENTITÄT: verwaltungszugehoerigkeit
 BEZEICHNUNG: Kreis Stendal
@@ -68,113 +98,157 @@ EIGENSCHAFTEN:
 GUELTIG_AB: 1952
 GUELTIG_BIS: 1994
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.7
 ---
 ENTITÄT: verwaltungszugehoerigkeit
 BEZEICHNUNG: Landkreis Stendal
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
 EIGENSCHAFTEN:
-  beschreibung: Seit 1. Juli 1994 gehört Staffelde zum heutigen Landkreis Stendal
+  beschreibung: Am 1. Juli 1994 kam Staffelde zum heutigen Landkreis Stendal
 GUELTIG_AB: 1994
-GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ENTITÄT: eingemeindung
-BEZEICHNUNG: Arnim nach Staffelde
-ORTSTEIL_BEZUG: Arnim
+ENTITÄT: verwaltungszugehoerigkeit
+BEZEICHNUNG: Hansestadt Stendal
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
 EIGENSCHAFTEN:
-  datum: 20. Juli 1950
-  ziel: Staffelde
-  vorher: bis dahin eigenständige Gemeinde Arnim
-GUELTIG_AB: 1950
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
----
-ENTITÄT: eingemeindung
-BEZEICHNUNG: Staffelde nach Stendal
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  datum: 1. Januar 1998
-  ziel: Hansestadt Stendal
-  ergebnis: Staffelde wurde dadurch zu einer Ortschaft und einem Ortsteil von Stendal
+  beschreibung: Am 1. Januar 1998 wurde die Gemeinde Staffelde in die Hansestadt Stendal eingemeindet und wurde dadurch Ortschaft und Ortsteil von Stendal
 GUELTIG_AB: 1998
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
----
-ENTITÄT: ort
-BEZEICHNUNG: Staffelde
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  namensherkunft: Heinrich Sültmann leitete den Ortsnamen vom althochdeutschen „staph“ (Staffel) ab; er bezeichnet das hügelige Gelände, auf dem der Ort liegt
-  erste_erwaehnung: 1215 als „Stafvelde“
-  weitere_nennungen: 1330 „villam In Staffelde“; 1539 „staffelt“; 1540 „staffeldhe“, „staffelth“; 1687 und 1804 „Staffelde“
-  fruehe_namensnennung: 1208 wurde ein Hermannus de Staphfeld als Zeuge in Sandau in einer Urkunde genannt
-GUELTIG_AB:
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ENTITÄT: grabhuegelgruppe
-BEZEICHNUNG: Grabhügelgruppen am Windmühlenberg
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  anzahl_gruppen: 3
-  anzahl_huegel: 34
-  lage: nördlich des Dorfes am Rande des Windmühlenberges
-  datierung: undatiert
-GUELTIG_AB:
-GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ENTITÄT: siedlung
-BEZEICHNUNG: Spätrömische Siedlungsreste
-FACETTE: GESCHICHTE
+ENTITÄT: buergermeister
+BEZEICHNUNG: Ute Matthies
+FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
 EIGENSCHAFTEN:
-  zeitstellung: spätrömische Zeit
-  fundplaetze: 3
-  funde: Perle aus Bernstein; Brennofen mit einer Abdeckung aus Rotlehm
-  aufbewahrung: Altmärkisches Museum in Stendal
-GUELTIG_AB:
-GUELTIG_BIS:
+  amt: Ortsbürgermeisterin der Ortschaft Staffelde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: wahl
+BEZEICHNUNG: Ortschaftsratswahl 2019
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
+EIGENSCHAFTEN:
+  datum: 26. Mai 2019
+  sieger: Freie Wählergemeinschaft Staffelde/Arnim (100 Prozent)
+  sitze_gewonnen: 5 (alle Sitze)
+  geschlechterverteilung: 2 Männer, 3 Frauen
+  wahlberechtigte: 263
+  abgegebene_stimmen: 200
+  wahlbeteiligung: 76.05 [Prozent]
+GUELTIG_AB: 2019
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ENTITÄT: siedlung
-BEZEICHNUNG: Alt- und jungslawische Siedlung in der Nähe
+ENTITÄT: kirchengemeinde
+BEZEICHNUNG: Evangelische Kirchengemeinde Staffelde
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
 EIGENSCHAFTEN:
-  epoche: alt- und jungslawisch
-  nachweis: Scherbenfunde
-  deutung: Scherbenfunde deuten auf eine Siedlung in der Nähe hin (genauigkeit: vermutlich)
-GUELTIG_AB:
-GUELTIG_BIS:
+  betreut_von: Pfarrbereich St. Jacobi in Stendal
+  kirchenkreis: Stendal
+  bischofssprengel: Magdeburg
+  landeskirche: Evangelische Kirche in Mitteldeutschland
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: pfarrei
+BEZEICHNUNG: Pfarrei Staffelde bei Hämerten
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: früher Pfarrei, zu der die evangelische Kirchengemeinde Staffelde gehörte
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.8
 ---
-ENTITÄT: windmuehle
-BEZEICHNUNG: Bockwindmühle
+ENTITÄT: pfarrei
+BEZEICHNUNG: St. Anna (Stendal)
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
 EIGENSCHAFTEN:
-  bautyp: Bockwindmühle
+  zustaendig_fuer: katholische Christen aus Staffelde
+  dekanat: Stendal
+  bistum: Magdeburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: kirche
+BEZEICHNUNG: Evangelische Dorfkirche Staffelde
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
+EIGENSCHAFTEN:
+  konfession: evangelisch
+  urspruengliches_patrozinium: heiliger Bartholomäus
+  bauform: Chorturmkirche, romanischer Feldsteinbau
+  standort: inmitten des Ortsfriedhofes, der mit einer Feldsteinmauer umgeben ist
+  dachwerk_faelldatum: 1179 [Jahr] (genauigkeit: ca.; Fälldatum des Eichen-Dachwerks des Kirchenschiffs)
+  superlativ: eine der sieben verkehrten Kirchen der Altmark (genauigkeit: gilt als)
+  grund_verkehrt: der Turm steht im Osten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: baudenkmal
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
+EIGENSCHAFTEN:
+  art: mehrere Bauernhäuser
+  schutz: Denkmalschutz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: pfarrhaus
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
+EIGENSCHAFTEN:
+  schutz: Denkmalschutz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: verein
+BEZEICHNUNG: Feuerwehrverein Staffelde e. V.
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
+EIGENSCHAFTEN:
+  rechtsform: e. V.
+  zweck: unterstützt die Freiwillige Feuerwehr im Ort
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: feuerwehr
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
+EIGENSCHAFTEN:
+  art: Freiwillige Feuerwehr im Ort
+  unterstuetzt_durch: Feuerwehrverein Staffelde e. V.
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: denkmal
+BEZEICHNUNG: Gefallene 1939 - 45
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
+EIGENSCHAFTEN:
+  zweck: Gedenken an die Gefallenen des Ersten und Zweiten Weltkrieges
+  form: Tempel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: muehle
+BEZEICHNUNG: Bockwindmühle auf dem Windmühlenberg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
+EIGENSCHAFTEN:
+  bauart: Bockwindmühle
   standort: auf dem heutigen Windmühlenberg im Nordwesten des Dorfes
-  errichtet_am: 26. April 1653
+  errichtet: 26. April 1653
   ende: Mitte des 20. Jahrhunderts eingestürzt
-  besonderheit: Ihre Flügel ließen interessante Inschriften erkennen
+  besonderheit: Flügel ließen interessante Inschriften erkennen
 GUELTIG_AB: 1653
-GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
@@ -184,35 +258,61 @@ FACETTE: LAGE
 QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
 EIGENSCHAFTEN:
   lage: im Nordwesten des Dorfes
-  besonderheit: Standort der früheren Bockwindmühle und der Grabhügelgruppen
-GUELTIG_AB:
-GUELTIG_BIS:
+  traegt: drei Grabhügelgruppen am Rande
 IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ENTITÄT: grabhuegelgruppe
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
+EIGENSCHAFTEN:
+  anzahl_gruppen: 3
+  anzahl_huegel: 34
+  datierung: undatiert
+  lage: nördlich des Dorfes am Rande des Windmühlenberges
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: siedlung
+BEZEICHNUNG: spätrömische Siedlungsreste
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
+EIGENSCHAFTEN:
+  epoche: spätrömische Zeit
+  fundplaetze: 3
+  funde: Perle aus Bernstein; Brennofen mit Abdeckung aus Rotlehm
+  verbleib_funde: Altmärkisches Museum Stendal
+IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: siedlung
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
+EIGENSCHAFTEN:
+  epoche: alt- und jungslawisch
+  nachweis: Scherbenfunde (genauigkeit: vermutlich; deuten auf eine Siedlung in der Nähe hin)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
 ---
 ENTITÄT: kreuz
 BEZEICHNUNG: Mordkreuz bei Staffelde
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
 EIGENSCHAFTEN:
-  standort: vor dem südlichen Ortseingang, auf einer bewaldeten Höhe etwa 50 [Meter] westlich des Weges nach Tangermünde
-  zustand: nicht mehr vorhanden; früher bildete ein Stein den Sockel des Kreuzes
-  beseitigung: der letzte Rest wurde etwa ein Jahrzehnt vor 1899 beseitigt (laut Wilhelm Zahn, 1899)
-GUELTIG_AB:
-GUELTIG_BIS:
+  standort_frueher: vor dem südlichen Ortseingang, auf einer bewaldeten Höhe etwa 50 [m] westlich des Weges nach Tangermünde
+  zustand: nur noch Sockelstein (früher Sockel des Kreuzes); letzter Rest vor etwa einem Jahrzehnt beseitigt (laut Wilhelm Zahn, 1899)
+  beseitigung: 1889 [Jahr] (genauigkeit: ca.)
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.8
 ---
 ENTITÄT: sage
 BEZEICHNUNG: Duell am Mordkreuz
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
 EIGENSCHAFTEN:
-  ueberlieferung: Beckmann berichtete 1753, dass sich an der Stelle zwei Adelige duellierten und dabei ihr Leben verloren
-  grabstaette: Die zwei Adeligen sollen unter dem Kreuz begraben liegen (genauigkeit: vermutlich)
-  juengere_erzaehlung: Das Duell soll 1806 zwischen französischen Offizieren stattgefunden haben (genauigkeit: vermutlich)
-GUELTIG_AB:
-GUELTIG_BIS:
+  inhalt: zwei Adelige duellierten sich an der Stelle und verloren dabei ihr Leben; sie sollen unter dem Kreuz begraben liegen (genauigkeit: vermutlich)
+  aufzeichnung: Beckmann, 1753
+  juengere_erzaehlung: das Duell soll 1806 zwischen französischen Offizieren stattgefunden haben (genauigkeit: vermutlich)
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.8
 ---
@@ -221,412 +321,60 @@ BEZEICHNUNG: Carola Hornig
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
 EIGENSCHAFTEN:
-  taetigkeit: Ruder-Olympiasiegerin
-  geburtsjahr: 1962
   geburtsort: Staffelde
-GUELTIG_AB:
-GUELTIG_BIS:
+  geburtsjahr: 1962
+  beruf: Ruder-Olympiasiegerin
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Hermannus de Staphfeld
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
+EIGENSCHAFTEN:
+  erwaehnung_1208: als Zeuge in einer Urkunde in Sandau genannt
+  erwaehnung_1215: als Zeuge im campo pro Stafvelde (als Hermannus de Stafueld)
+GUELTIG_AB: 1208
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.7
 ---
-ENTITÄT: ortsbuergermeister
-BEZEICHNUNG: Ute Matthies
+ENTITÄT: einwohnerentwicklung
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
 EIGENSCHAFTEN:
-  amt: Ortsbürgermeisterin der Ortschaft Staffelde
-GUELTIG_AB:
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
-ENTITÄT: ortschaftsrat
-BEZEICHNUNG: Ortschaftsrat Staffelde
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  wahl: Ortschaftsratswahl am 26. Mai 2019
-  sitze_gesamt: 5
-  sieger: Freie Wählergemeinschaft Staffelde/Arnim, mit 100 [Prozent] der Stimmen und allen 5 Sitzen
-  geschlechterverteilung: 2 Männer, 3 Frauen
-  wahlberechtigte: 263
-  abgegebene_stimmen: 200
-  wahlbeteiligung: 76,05 [Prozent]
-GUELTIG_AB: 2019
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: kirchengemeinde
-BEZEICHNUNG: Evangelische Kirchengemeinde Staffelde
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  konfession: evangelisch
-  frueher: Teil der Pfarrei Staffelde bei Hämerten
-  betreut_von: Pfarrbereich St. Jacobi in Stendal
-  kirchenkreis: Stendal
-  bischofssprengel: Magdeburg
-  landeskirche: Evangelische Kirche in Mitteldeutschland
-GUELTIG_AB:
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: pfarrei
-BEZEICHNUNG: St. Anna Stendal
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  konfession: katholisch
-  zuordnung: Dekanat Stendal im Bistum Magdeburg
-  betreut: die katholischen Christen aus Staffelde
-GUELTIG_AB:
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Dorfkirche Staffelde
-FACETTE: FREIZEIT
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  bauform: Chorturmkirche
-  baustil: romanischer Feldsteinbau
-  patrozinium_urspruenglich: heiliger Bartholomäus
-  lage: inmitten des Ortsfriedhofes, von einer Feldsteinmauer umgeben
-  turmlage: Turm im Osten
-  fälldatum_eichendachwerk: 1179 (genauigkeit: etwa; dendrochronologische Untersuchung des Dachwerks des Kirchenschiffs)
-  superlativ: eine der sieben verkehrten Kirchen der Altmark (genauigkeit: vermutlich)
-  grund_einstufung: Der Turm steht im Osten (genauigkeit: vermutlich)
-GUELTIG_AB:
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: baudenkmal
-BEZEICHNUNG: Pfarrhaus Staffelde
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  schutzstatus: Denkmalschutz
-GUELTIG_AB:
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: baudenkmal
-BEZEICHNUNG: Bauernhäuser
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  anzahl: mehrere
-  schutzstatus: Denkmalschutz
-GUELTIG_AB:
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: verein
-BEZEICHNUNG: Feuerwehrverein Staffelde e. V.
-FACETTE: ALLTAG
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  zweck: unterstützt die Freiwillige Feuerwehr im Ort
-  rechtsform: eingetragener Verein
-GUELTIG_AB:
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: denkmal
-BEZEICHNUNG: Denkmal für die Gefallenen des Ersten und Zweiten Weltkrieges
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  form: Tempel
-  gedenkt: Gefallene des Ersten und Zweiten Weltkrieges
-GUELTIG_AB:
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 123 [Einwohner]
+  einwohner: 1734: 123; 1772: 105; 1798: 111; 1790: 102; 1801: 108; 1818: 130; 1840: 139; 1864: 154; 1871: 158; 1885: 187; 1892: 188; 1895: 197; 1900: 198; 1905: 181
 GUELTIG_AB: 1734
-GUELTIG_BIS: 1734
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 105 [Einwohner]
-GUELTIG_AB: 1772
-GUELTIG_BIS: 1772
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 111 [Einwohner]
-GUELTIG_AB: 1798
-GUELTIG_BIS: 1798
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.6
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 102 [Einwohner]
-GUELTIG_AB: 1790
-GUELTIG_BIS: 1790
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.6
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 108 [Einwohner]
-GUELTIG_AB: 1801
-GUELTIG_BIS: 1801
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 130 [Einwohner]
-GUELTIG_AB: 1818
-GUELTIG_BIS: 1818
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 139 [Einwohner]
-GUELTIG_AB: 1840
-GUELTIG_BIS: 1840
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 154 [Einwohner]
-GUELTIG_AB: 1864
-GUELTIG_BIS: 1864
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 158 [Einwohner]
-GUELTIG_AB: 1871
-GUELTIG_BIS: 1871
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 187 [Einwohner]
-GUELTIG_AB: 1885
-GUELTIG_BIS: 1885
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 188 [Einwohner]
-GUELTIG_AB: 1892
-GUELTIG_BIS: 1892
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 197 [Einwohner]
-GUELTIG_AB: 1895
-GUELTIG_BIS: 1895
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 198 [Einwohner]
-GUELTIG_AB: 1900
-GUELTIG_BIS: 1900
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 181 [Einwohner]
-GUELTIG_AB: 1905
 GUELTIG_BIS: 1905
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.8
 ---
-ENTITÄT: einwohnerzahl
+ENTITÄT: einwohnerentwicklung
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
 EIGENSCHAFTEN:
-  einwohner: 237 [Einwohner]
+  einwohner: 1925: 237; 1939: 217; 1946: 331; 1964: 294; 1971: 296
 GUELTIG_AB: 1925
-GUELTIG_BIS: 1925
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 217 [Einwohner]
-GUELTIG_AB: 1939
-GUELTIG_BIS: 1939
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 331 [Einwohner]
-GUELTIG_AB: 1946
-GUELTIG_BIS: 1946
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 294 [Einwohner]
-GUELTIG_AB: 1964
-GUELTIG_BIS: 1964
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 296 [Einwohner]
-GUELTIG_AB: 1971
 GUELTIG_BIS: 1971
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.8
 ---
-ENTITÄT: einwohnerzahl
+ENTITÄT: einwohnerentwicklung
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
 EIGENSCHAFTEN:
-  einwohner: 253 [Einwohner]
+  einwohner: 1981: 253; 1993: 229; 2013: 165; 2014: 166; 2018: 159; 2019: 159; 2021: 165; 2022: 161; 2023: 158
 GUELTIG_AB: 1981
-GUELTIG_BIS: 1981
+GUELTIG_BIS: 2023
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.8
 ---
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 229 [Einwohner]
-GUELTIG_AB: 1993
-GUELTIG_BIS: 1993
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 165 [Einwohner]
-GUELTIG_AB: 2013
-GUELTIG_BIS: 2013
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 166 [Einwohner]
-GUELTIG_AB: 2014
-GUELTIG_BIS: 2014
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 159 [Einwohner]
-GUELTIG_AB: 2018
-GUELTIG_BIS: 2018
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 159 [Einwohner]
-GUELTIG_AB: 2019
-GUELTIG_BIS: 2019
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 165 [Einwohner]
-GUELTIG_AB: 2021
-GUELTIG_BIS: 2021
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
-EIGENSCHAFTEN:
-  einwohner: 161 [Einwohner]
-GUELTIG_AB: 2022
-GUELTIG_BIS: 2022
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: einwohnerzahl
+ENTITÄT: ort
+BEZEICHNUNG: Staffelde
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Staffelde_(Stendal) | Wikipedia
 EIGENSCHAFTEN:
   einwohner: 158 [Einwohner]
 GUELTIG_AB: 2023
-GUELTIG_BIS: 2023
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+```

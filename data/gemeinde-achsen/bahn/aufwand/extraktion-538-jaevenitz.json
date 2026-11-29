@@ -6,16 +6,16 @@
  "modelle": [
   "claude-haiku-5-5"
  ],
- "eingabe_zeichen": 16629,
- "token_ein": 25599,
- "token_aus": 45762,
+ "eingabe_zeichen": 16954,
+ "token_ein": 25801,
+ "token_aus": 40518,
  "usage": {
   "input_tokens": 2,
-  "cache_creation_input_tokens": 18180,
+  "cache_creation_input_tokens": 18382,
   "cache_read_input_tokens": 7417,
-  "output_tokens": 45762,
+  "output_tokens": 40518,
   "output_tokens_details": {
-   "thinking_tokens": 34396
+   "thinking_tokens": 29534
   },
   "server_tool_use": {
    "web_search_requests": 0,
@@ -23,19 +23,19 @@
   },
   "service_tier": "standard",
   "cache_creation": {
-   "ephemeral_1h_input_tokens": 18180,
+   "ephemeral_1h_input_tokens": 18382,
    "ephemeral_5m_input_tokens": 0
   },
   "inference_geo": "global",
   "iterations": [
    {
     "input_tokens": 2,
-    "output_tokens": 45762,
+    "output_tokens": 40518,
     "cache_read_input_tokens": 7417,
-    "cache_creation_input_tokens": 18180,
+    "cache_creation_input_tokens": 18382,
     "cache_creation": {
      "ephemeral_5m_input_tokens": 0,
-     "ephemeral_1h_input_tokens": 18180
+     "ephemeral_1h_input_tokens": 18382
     },
     "type": "message"
    }
@@ -43,8 +43,8 @@
   "speed": "standard",
   "fallback_credit": null
  },
- "kosten_usd": 0.026591369999999996,
- "sekunden": 173,
+ "kosten_usd": 0.024009769999999996,
+ "sekunden": 154,
  "fehler": false,
- "zeit": "2026-11-28T15:10:59"
+ "zeit": "2026-11-29T15:17:53"
 }

@@ -1,0 +1,50 @@
+{
+ "stufe": "karten-portraet",
+ "ort": "542-tangermuende",
+ "prompt": "prompt-karten-v0.9.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5"
+ ],
+ "eingabe_zeichen": 97508,
+ "token_ein": 74289,
+ "token_aus": 51768,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 66870,
+  "cache_read_input_tokens": 7417,
+  "output_tokens": 51768,
+  "output_tokens_details": {
+   "thinking_tokens": 38981
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 66870,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 51768,
+    "cache_read_input_tokens": 7417,
+    "cache_creation_input_tokens": 66870,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 66870
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 1.5718114,
+ "sekunden": 443,
+ "fehler": false,
+ "zeit": "2026-11-29T15:44:33"
+}

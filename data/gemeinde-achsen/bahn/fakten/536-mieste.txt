@@ -5,313 +5,123 @@ BEZEICHNUNG: Mieste
 FACETTE: LAGE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  ortsart: Straßenangerdorf mit Kirche
-  lage_region: in der Altmark zwischen dem Drömling und der Colbitz-Letzlinger Heide
-  entfernung_zu_gardelegen: 14 [km]
-  richtung_zu_gardelegen: südwestlich der Stadt Gardelegen
-  entfernung_zu_oebisfelde: 17 [km]
-  richtung_zu_oebisfelde: nordöstlich von Oebisfelde
-  ist_ortsteil_von: Ortschaft Mieste der Hansestadt Gardelegen (Altmarkkreis Salzwedel)
+  ortsform: Straßenangerdorf mit Kirche
+  region: Altmark
+  liegt_zwischen: Drömling und Colbitz-Letzlinger Heide
+  entfernung_gardelegen: 14 [km], südwestlich der Stadt Gardelegen
+  entfernung_oebisfelde: 17 [km], nordöstlich von Oebisfelde
+  landkreis: Altmarkkreis Salzwedel
   bundesland: Sachsen-Anhalt
-  ortschaft_mitglieder: Mieste und Ortsteil Wernitz
-  nachbarorte: Miesterhorst (Südwesten), Peckfitz (Nordwesten), Siems (Norden), Sichau (Nordosten), Wernitz und Sachau (Osten)
-GUELTIG_AB: 2011
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 536-mieste/002
-ENTITÄT: ortsname
-BEZEICHNUNG: Mieste
-FACETTE: GESCHICHTE
+ENTITÄT: landschaft
+BEZEICHNUNG: Drömling
+FACETTE: LAGE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  namensherkunft: Nach Franz Mertens von dravänisch „müöst“ oder „müst“ für „Dammstraße, Knüppeldamm, Brücke“ abgeleitet; er deutet den Namen als „Weg durch den Drömling“
-  namensschreibweisen: 1420 myest, myste; 1471 Myst; 1541 Myst; 1687 Miest
+  beschreibung: bis zur Trockenlegung im 18. und 19. Jahrhundert unzugängliche Sumpfniederung
+  lage_zu_mieste: Mieste liegt zwischen Drömling und Colbitz-Letzlinger Heide
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 536-mieste/003
-ENTITÄT: ersterwaehnung
-BEZEICHNUNG: Nennung „Mösde“ in der Urkunde von 959
-FACETTE: GESCHICHTE
+ENTITÄT: landschaft
+BEZEICHNUNG: Colbitz-Letzlinger Heide
+FACETTE: LAGE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  jahr: 959 [Jahr], genauigkeit: vermutlich
-  urkunde: Schenkung von Besitzungen in Buxtehude durch König Otto I. am 2. Juli 959 an die Stiftskirche Magdeburg, mit Besitz in „Helinge et Moside“
-  deutung: Manche deuten „Mösde“ als erste Erwähnung des Dorfes Mieste; Max Ebeling schrieb „Mösde (=Mieste?)“, Samuel Walther sah darin 1737 ein Dorf Mösde
-  superlativ: erste Erwähnung des Dorfes Mieste (nur von manchen so gedeutet)
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.6
+  lage_zu_mieste: Mieste liegt zwischen Drömling und Colbitz-Letzlinger Heide
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
 ---
 ID: 536-mieste/004
-ENTITÄT: ereignis
-BEZEICHNUNG: Viehdiebstahl in der Fehdezeit
-FACETTE: GESCHICHTE
+ENTITÄT: gewaesser
+BEZEICHNUNG: Sichauer Bäke
+FACETTE: LAGE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  kontext: Fehdezeit
-  art: Diebstahl von Schafen und Rindvieh aus dem Dorf Mieste
-  belegt_in: Schadensrechnungen des Markgrafen Friedrich I.
-GUELTIG_AB: 1414
-GUELTIG_BIS: 1415
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  lage: im Osten des Dorfes, fließt nach Süden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 536-mieste/005
-ENTITÄT: dorfanlage
-BEZEICHNUNG: Dorfanlage Mieste
-FACETTE: GESCHICHTE
+ENTITÄT: landwirtschaftliche_flaechen
+FACETTE: LAGE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  form_anfangs: rund
-  form_nach_1808: geradlinig aufgebaut und erweitert
-  grund_der_umgestaltung: großer Brand im Jahr 1808
-IST_VERMUTLICH_AKTUELL: false
+  durchschnittliche_bodenpunkte: 37 [Bodenpunkte]
+  ertragsniveau: mäßig ertragreich
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 536-mieste/006
-ENTITÄT: brand
-BEZEICHNUNG: großer Brand
+ENTITÄT: ortsteil
+BEZEICHNUNG: Wernitz
+ORTSTEIL_BEZUG: Wernitz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Ortsteil der Ortschaft Mieste
+  lage: östlich von Mieste (Nachbarort)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 536-mieste/007
+ENTITÄT: nachbarort
+BEZEICHNUNG: Miesterhorst
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  jahr: 1808 [Jahr]
-  folge: Dorfanlage wurde danach geradlinig aufgebaut und erweitert
-GUELTIG_AB: 1808
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 536-mieste/007
-ENTITÄT: verwaltungseinheit
-BEZEICHNUNG: Kanton Mieste
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  zugehoerigkeit: Territorium des napoleonischen Königreichs Westphalen
-  bedeutung_fuer_ort: Namensgeber des Kantons Mieste
-GUELTIG_AB: 1807
-GUELTIG_BIS: 1813
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  lage: Südwesten (Nachbarort von Mieste)
+  entstehung: als Kolonie von Mieste auf einem der Horste im Drömling [genauigkeit: vermutlich]
+  entstehungszeit: 18. Jahrhundert [genauigkeit: vermutlich]
+GUELTIG_AB: 1700
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
 ---
 ID: 536-mieste/008
-ENTITÄT: landkreis
-BEZEICHNUNG: Salzwedelischer Kreis
-FACETTE: POLITIK
+ENTITÄT: nachbarort
+BEZEICHNUNG: Peckfitz
+FACETTE: LAGE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  zugehoerigkeit: ursprünglich zugehörig
-GUELTIG_BIS: 1818
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
+  lage: Nordwesten (Nachbarort von Mieste)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 536-mieste/009
-ENTITÄT: landkreis
-BEZEICHNUNG: Kreis Gardelegen (später Landkreis Gardelegen)
-FACETTE: POLITIK
+ENTITÄT: nachbarort
+BEZEICHNUNG: Siems
+FACETTE: LAGE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  zugehoerigkeit: Kreis Gardelegen nach der Reform in Preußen nach dem Wiener Kongress
-  umgegliedert: am 25. Juli 1952 in den neuen kleineren Kreis Gardelegen
-GUELTIG_AB: 1818
-GUELTIG_BIS: 1994
-IST_VERMUTLICH_AKTUELL: false
+  lage: Norden (Nachbarort von Mieste)
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 536-mieste/010
-ENTITÄT: landkreis
-BEZEICHNUNG: Altmarkkreis Salzwedel
-FACETTE: POLITIK
+ENTITÄT: nachbarort
+BEZEICHNUNG: Sichau
+FACETTE: LAGE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  zugehoerigkeit: seit 1. Juli 1994, nach Auflösung des Kreises Gardelegen
-GUELTIG_AB: 1994
+  lage: Nordosten (Nachbarort von Mieste)
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 536-mieste/011
-ENTITÄT: verwaltungsgemeinschaft
-BEZEICHNUNG: Verwaltungsgemeinschaft Mieste
-FACETTE: POLITIK
+ENTITÄT: nachbarort
+BEZEICHNUNG: Sachau
+FACETTE: LAGE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  sitz: Mieste
-  mitgliedsgemeinden: 10 [Gemeinden]
-  bedeutung_fuer_ort: Sitz der Verwaltungsgemeinschaft für einige Jahre
-  nachfolger: Verwaltungsgemeinschaft Südliche Altmark (2005)
-GUELTIG_BIS: 2005
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  lage: Osten (Nachbarort von Mieste)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 536-mieste/012
-ENTITÄT: eingemeindung
-BEZEICHNUNG: Eingemeindung nach Gardelegen
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  datum: 1. Januar 2011
-  rechtsgrundlage: Landesgesetz
-  betroffen: Gemeinde Mieste und 17 weitere Mitgliedsgemeinden der Verwaltungsgemeinschaft Südliche Altmark
-  zielgemeinde: Gardelegen
-GUELTIG_AB: 2011
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 536-mieste/013
-ENTITÄT: buergermeister
-BEZEICHNUNG: Horst Hacke
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  amt: Bürgermeister der Gemeinde Mieste
-GUELTIG_AB: 1990
-GUELTIG_BIS: 1994
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 536-mieste/014
-ENTITÄT: buergermeister
-BEZEICHNUNG: Dirk Schütze
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  amt: Bürgermeister der Gemeinde Mieste
-GUELTIG_AB: 1994
-GUELTIG_BIS: 2008
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 536-mieste/015
-ENTITÄT: buergermeister
-BEZEICHNUNG: Kai-Michael Neubüser
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  amt: Bürgermeister der ehemals selbstständigen Gemeinde Mieste
-  superlativ: letzter Bürgermeister der ehemals selbstständigen Gemeinde Mieste
-  partei: CDU
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 536-mieste/016
-ENTITÄT: ortsbuergermeister
-BEZEICHNUNG: Sandra Sobainski
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  amt: Ortsbürgermeisterin
-  status: derzeit im Amt (Stand: Oktober 2026)
-  partei: CDU
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 536-mieste/017
-ENTITÄT: ortsbuergermeister
-BEZEICHNUNG: Andy Neubauer
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  amt: Ortsbürgermeister, bei der letzten Ortsratswahl gewählt
-  partei: CDU
-  ende: Amt Ende August 2022 niedergelegt
-GUELTIG_BIS: 2022
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 536-mieste/018
-ENTITÄT: ortsbuergermeister
-BEZEICHNUNG: Steffen Rötz
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  amt: Ortsbürgermeister, übernahm das Amt zunächst nach Andy Neubauer
-  partei: CDU
-GUELTIG_AB: 2022
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 536-mieste/019
-ENTITÄT: ortschaftsrat
-BEZEICHNUNG: Ortschaftsrat Mieste
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  wahldatum: 26. Mai 2019
-  sitzverteilung: Wählergemeinschaft Feuerwehr 4 [Sitze]; CDU 2 [Sitze]; Freie Liste 1 [Sitz]
-  anzahl_raete: 7 [Personen]
-  zusammensetzung: sieben Männer
-GUELTIG_AB: 2019
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 536-mieste/020
-ENTITÄT: wappen
-BEZEICHNUNG: Wappen von Mieste
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  gestaltet_von: Heraldiker Uwe Reipert
-  beschreibung: In Grün ein stehender golden bewehrter silberner Reiher zwischen zwei im Wellenschnitt gespaltenen Flanken, die vordere von Schwarz und Gold, die hintere von Gold und Schwarz
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 536-mieste/021
-ENTITÄT: ortsteil
-BEZEICHNUNG: Wernitz
-FACETTE: LAGE
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  zugehoerigkeit: Ortsteil der Ortschaft Mieste
-  lage: im Osten, Nachbarort von Mieste
-  eingemeindung_1974: Gemeinde Wernitz am 15. März 1974 aus dem Kreis Gardelegen in die Gemeinde Lindstedt eingemeindet
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 536-mieste/022
-ENTITÄT: kolonie
-BEZEICHNUNG: Breiteiche
-FACETTE: LAGE
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  zugehoerigkeit: Kolonie von Mieste
-  lage: im Süden des Dorfes
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 536-mieste/023
-ENTITÄT: kolonie
-BEZEICHNUNG: Himmelreich
-FACETTE: LAGE
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  zugehoerigkeit: Kolonie von Mieste
-  lage: nördlich des Dorfes
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 536-mieste/024
-ENTITÄT: kolonie
-BEZEICHNUNG: Hopfenhorst
-FACETTE: LAGE
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  zugehoerigkeit: Kolonie von Mieste
-  lage: im Süden des Dorfes
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 536-mieste/025
-ENTITÄT: kolonie
-BEZEICHNUNG: Krügerhorst
-FACETTE: LAGE
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  zugehoerigkeit: Kolonie von Mieste
-  lage: im Südwesten des Dorfes
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 536-mieste/026
 ENTITÄT: kolonie
 BEZEICHNUNG: Lenz
 FACETTE: LAGE
@@ -322,426 +132,676 @@ EIGENSCHAFTEN:
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 536-mieste/027
+ID: 536-mieste/013
+ENTITÄT: kolonie
+BEZEICHNUNG: Breiteiche
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Kolonie von Mieste
+  lage: Süden des Dorfes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/014
+ENTITÄT: kolonie
+BEZEICHNUNG: Hopfenhorst
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Kolonie von Mieste
+  lage: Süden des Dorfes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/015
+ENTITÄT: kolonie
+BEZEICHNUNG: Krügerhorst
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Kolonie von Mieste
+  lage: Südwesten des Dorfes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/016
 ENTITÄT: kolonie
 BEZEICHNUNG: Werder
 FACETTE: LAGE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
   zugehoerigkeit: Kolonie von Mieste
-  lage: im Südwesten des Dorfes
+  lage: Südwesten des Dorfes
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 536-mieste/028
-ENTITÄT: nachbarort
-BEZEICHNUNG: Miesterhorst
+ID: 536-mieste/017
+ENTITÄT: kolonie
+BEZEICHNUNG: Himmelreich
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Kolonie von Mieste
+  lage: nördlich des Dorfes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/018
+ENTITÄT: ortsname
+BEZEICHNUNG: Mieste
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  lage: im Südwesten, Nachbarort von Mieste
-  entstehung: als Kolonie von Mieste auf einem der Horste im Drömling
-  entstehungszeit: 1700-1799, genauigkeit: vermutlich
-IST_VERMUTLICH_AKTUELL: true
+  schreibweisen: 1420 myest, myste; 1471 Myst; 1541 Myst; 1687 Miest
+  namensherkunft: nach Franz Mertens vom dravänischen „müöst“ oder „müst“ für „Dammstraße, Knüppeldamm, Brücke“
+  deutung: „Weg durch den Drömling“ (nach Franz Mertens)
+IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.8
 ---
-ID: 536-mieste/029
-ENTITÄT: gewaesser
-BEZEICHNUNG: Sichauer Bäke
-FACETTE: LAGE
+ID: 536-mieste/019
+ENTITÄT: ereignis
+BEZEICHNUNG: Fehdezeit-Viehdiebstahl
+FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  lage: im Osten des Dorfes
-  verlauf: fließt nach Süden
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 536-mieste/030
-ENTITÄT: landschaft
-BEZEICHNUNG: Drömling
-FACETTE: LAGE
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  beschreibung: bis zu seiner Trockenlegung im 18. und 19. Jahrhundert eine unzugängliche Sumpfniederung
-  lage_bezug: Mieste liegt zwischen dem Drömling und der Colbitz-Letzlinger Heide
+  beschreibung: aus dem Dorf Mieste (dorfe myest) wurden Schafe und Rindvieh gestohlen
+  überlieferung: Schadensrechnungen des Markgrafen Friedrich I.
+GUELTIG_AB: 1414
+GUELTIG_BIS: 1415
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 536-mieste/031
-ENTITÄT: landschaft
-BEZEICHNUNG: Colbitz-Letzlinger Heide
-FACETTE: LAGE
+ID: 536-mieste/020
+ENTITÄT: ersterwaehnung
+BEZEICHNUNG: Mösde (Gleichsetzung mit Mieste umstritten)
+FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  lage_bezug: Mieste liegt zwischen ihr und dem Drömling
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  jahr: 959 [genauigkeit: vermutlich]
+  beschreibung: Schenkung König Ottos I. vom 2. Juli 959 an die Stiftskirche Magdeburg, mit Besitz in „Helinge et Moside“
+  superlativ: von manchen als erste Erwähnung des Dorfes gedeutet
+  hinweis: Gleichsetzung von Mösde mit Mieste ist umstritten
+GUELTIG_AB: 959
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.6
 ---
-ID: 536-mieste/032
-ENTITÄT: flaeche
-BEZEICHNUNG: landwirtschaftliche Flächen um Mieste
-FACETTE: ALLTAG
+ID: 536-mieste/021
+ENTITÄT: dorfanlage
+BEZEICHNUNG: Straßenangerdorf Mieste
+FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  bodenpunkte: 37 [Bodenpunkte], genauigkeit: durchschnittlich
-  ertragsfaehigkeit: nur mäßig ertragreich
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 536-mieste/033
-ENTITÄT: kanal
-BEZEICHNUNG: Mittellandkanal
-FACETTE: INFRA
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  entfernung: 6 [km], genauigkeit: etwa
-  richtung: südlich des Ortes
-  naechste_umschlagsstelle_fuer_schiffsfracht: Calvörde
+  form_anfangs: rund
+  form_nach_1808: geradlinig aufgebaut und erweitert
+  grund_des_wandels: großer Brand im Jahr 1808
+GUELTIG_AB: 1808
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 536-mieste/034
-ENTITÄT: bahnhof
-BEZEICHNUNG: Bahnhof Mieste
+ID: 536-mieste/022
+ENTITÄT: brand
+BEZEICHNUNG: Großer Brand
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 1808
+  folge: Dorfanlage wurde danach geradlinig neu aufgebaut und erweitert
+GUELTIG_AB: 1808
+GUELTIG_BIS: 1808
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/023
+ENTITÄT: eisenbahnanschluss
 FACETTE: INFRA
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  strecke: Bahnstrecke Berlin–Lehrte
-  bedienung: meist im Stundentakt durch die Regionalbahn-Linie Stendal–Wolfsburg
-  anschluss_eisenbahnnetz: 1871 [Jahr]
+  beschreibung: Anschluss des Ortes an das Eisenbahnnetz
 GUELTIG_AB: 1871
-IST_VERMUTLICH_AKTUELL: true
+IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 536-mieste/035
-ENTITÄT: strasse
-BEZEICHNUNG: Bundesstraße 188
-FACETTE: INFRA
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  verlauf: Burgdorf – Friesack
-  lage_mieste: Mieste liegt an der Bundesstraße 188
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 536-mieste/036
-ENTITÄT: verkehrsbetreiber
-BEZEICHNUNG: PVGS (Personenverkehrsgesellschaft Altmarkkreis Salzwedel mbH)
-FACETTE: INFRA
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  sitz: Salzwedel
-  betreibt: öffentlicher Linienverkehr in der Kernstadt Gardelegen und im Ortsteil Mieste
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 536-mieste/037
+ID: 536-mieste/024
 ENTITÄT: wirtschaftswandel
-BEZEICHNUNG: Wandel von der Landwirtschaft zu Handwerk und Gewerbe
 FACETTE: ALLTAG
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  vorher: landwirtschaftlich ausgerichtete Infrastruktur
-  nachher: Ort mit vielen Handwerks- und Gewerbefirmen
-  zeitraum: 1901-2000, genauigkeit: ungefähr
-GUELTIG_AB: 1901
-GUELTIG_BIS: 2000
+  beschreibung: von einer landwirtschaftlich ausgerichteten Infrastruktur zu einem Ort mit vielen Handwerks- und Gewerbefirmen
+  zeitraum: 20. Jahrhundert
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.8
 ---
-ID: 536-mieste/038
+ID: 536-mieste/025
 ENTITÄT: betrieb
 BEZEICHNUNG: Kartoffelflockenfabrik
 FACETTE: ALLTAG
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  traeger: Bauern aus der Umgebung
-  produkt: Kartoffelflocken
-  gruendung: 1923 [Jahr] (errichtet)
+  errichtet_von: Bauern aus der Umgebung
+  zweck: verarbeitete die über den Verbrauch hinaus erzeugte Kartoffelmenge zu Flocken
   jahresverarbeitung: 5000 [Tonnen]
-  verarbeitung: Kartoffelmenge aus der Umgebung zu Flocken
-  ende: 1944 [Jahr]
-  grund_der_schliessung: kriegsbedingt
+  grund_schliessung: kriegsbedingt
+  bedeutung_fuer_ort: prägender Betrieb der Zwischenkriegszeit (Ortsgeschichte)
 GUELTIG_AB: 1923
 GUELTIG_BIS: 1944
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 536-mieste/039
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Dorfkirche Mieste
-FACETTE: GESCHICHTE
+ID: 536-mieste/026
+ENTITÄT: verwaltungszugehoerigkeit
+BEZEICHNUNG: Salzwedelischer Kreis
+FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  konfession: evangelisch
-  bauform: rechteckiger Fachwerkbau
-  bauzeit: 1801-1900, genauigkeit: ungefähr
-  turm_baujahr: 1884 [Jahr]
-  turm_material: Sandstein
-  turm_stil: rheinische Romanik
-  turm_proportion: überproportioniert
+  beschreibung: Mieste gehörte ursprünglich zum Salzwedelischen Kreis
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 536-mieste/027
+ENTITÄT: verwaltungszugehoerigkeit
+BEZEICHNUNG: Kanton Mieste
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Kanton im napoleonischen Königreich Westphalen
+GUELTIG_AB: 1807
+GUELTIG_BIS: 1813
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/028
+ENTITÄT: verwaltungszugehoerigkeit
+BEZEICHNUNG: Kreis Gardelegen
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Mieste kam nach der Preußischen Kreisreform in den Kreis Gardelegen, später Landkreis Gardelegen
+  umgliederung: 25. Juli 1952 in den neuen kleineren Kreis Gardelegen
+  ende: Auflösung des Kreises Gardelegen
+GUELTIG_AB: 1818
+GUELTIG_BIS: 1994
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/029
+ENTITÄT: verwaltungszugehoerigkeit
+BEZEICHNUNG: Altmarkkreis Salzwedel
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Mieste gehört zum Altmarkkreis Salzwedel
+GUELTIG_AB: 1994
 IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/030
+ENTITÄT: verwaltungszugehoerigkeit
+BEZEICHNUNG: Verwaltungsgemeinschaft Mieste
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: für einige Jahre Sitz der Verwaltungsgemeinschaft mit zehn Gemeinden
+  ende: 2005 Aufgehen in der Verwaltungsgemeinschaft Südliche Altmark
+  mitgliedsgemeinden: 10 [Gemeinden]
+GUELTIG_BIS: 2005
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/031
+ENTITÄT: verwaltungszugehoerigkeit
+BEZEICHNUNG: Verwaltungsgemeinschaft Südliche Altmark
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Mieste war Mitgliedsgemeinde
+  mitgliedsgemeinden: 18 [Gemeinden] (Mieste und 17 weitere)
+  ende: Auflösung zum 1. Januar 2011
+GUELTIG_AB: 2005
+GUELTIG_BIS: 2010
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/032
+ENTITÄT: ort
+BEZEICHNUNG: Mieste
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindet_nach: Hansestadt Gardelegen (per Landesgesetz)
+  ortsstatus: Ortsteil der gleichnamigen Ortschaft der Hansestadt Gardelegen
+  ehemaliger_status: selbstständige Gemeinde bis zur Eingemeindung
+GUELTIG_AB: 2011
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/033
+ENTITÄT: eingemeindung
+BEZEICHNUNG: Gemeinde Wernitz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: aus dem Kreis Gardelegen in die Gemeinde Lindstedt eingemeindet
+GUELTIG_AB: 1974
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 536-mieste/034
+ENTITÄT: ortschaft
+BEZEICHNUNG: Ortschaft Mieste
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  gehoert_zu: Hansestadt Gardelegen
+  ortsteile: Mieste, Wernitz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/035
+ENTITÄT: buergermeister
+BEZEICHNUNG: Sandra Sobainski
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  amt: Ortsbürgermeisterin
+  partei: CDU
+  status: derzeit im Amt (Stand Oktober 2026)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/036
+ENTITÄT: buergermeister
+BEZEICHNUNG: Andy Neubauer
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  amt: Ortsbürgermeister
+  partei: CDU
+  ende: legte das Amt Ende August 2022 nieder
+GUELTIG_BIS: 2022
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/037
+ENTITÄT: buergermeister
+BEZEICHNUNG: Steffen Rötz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  amt: Ortsbürgermeister (zunächst übernommen nach Andy Neubauer)
+  partei: CDU
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 536-mieste/038
+ENTITÄT: buergermeister
+BEZEICHNUNG: Horst Hacke
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  amt: Bürgermeister von Mieste
+GUELTIG_AB: 1990
+GUELTIG_BIS: 1994
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/039
+ENTITÄT: buergermeister
+BEZEICHNUNG: Dirk Schütze
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  amt: Bürgermeister von Mieste
+GUELTIG_AB: 1994
+GUELTIG_BIS: 2008
+IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 536-mieste/040
-ENTITÄT: kirche
-BEZEICHNUNG: St.-Elisabeth-Kirche
-FACETTE: GESCHICHTE
+ENTITÄT: buergermeister
+BEZEICHNUNG: Kai-Michael Neubüser
+FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  konfession: katholisch
-  baujahr: 1959 [Jahr]
-  bauform: Fachwerkhaus mit einem Turm
-  lage: an einem Seitenweg der Riesebergstraße
-  zugehoerige_kuratie: Katholische Kuratie Mieste (1947 errichtet)
-  betreuung: Pfarrei St. Hildegard in Gardelegen (Dekanat Stendal, Bistum Magdeburg)
-IST_VERMUTLICH_AKTUELL: true
+  amt: letzter Bürgermeister der ehemals selbstständigen Gemeinde Mieste
+  partei: CDU
+IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 536-mieste/041
-ENTITÄT: kirchspiel
-BEZEICHNUNG: Kirchspiel Mieste
-FACETTE: GESCHICHTE
+ENTITÄT: ortschaftsrat
+FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  zusammensetzung: evangelische Kirchengemeinden Mieste und Dannefeld
-  vorher: Kirchengemeinde Mieste gehörte früher mit Miesterhorst und Sichau zur Pfarrei Mieste
-  betreuung: Pfarrbereich Mieste im Kirchenkreis Salzwedel, Propstsprengel Stendal-Magdeburg der Evangelischen Kirche in Mitteldeutschland
-  superlativ: älteste überlieferte Kirchenbücher für Mieste
-  aeltestes_kirchenbuch: 1634 [Jahr]
-GUELTIG_AB: 2003
-IST_VERMUTLICH_AKTUELL: true
+  wahl: Ortschaftsratswahl am 26. Mai 2019
+  sitze_wählergemeinschaft_feuerwehr: 4 [Sitze]
+  sitze_cdu: 2 [Sitze]
+  sitze_freie_liste: 1 [Sitz]
+  gewaehlte_raete: sieben Männer
+GUELTIG_AB: 2019
+IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 536-mieste/042
-ENTITÄT: friedhof
-BEZEICHNUNG: Ortsfriedhof
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen von Mieste
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  lage: am südwestlichen Ortsausgang
-  enthaelt: Grabanlage mit Gedenkstein für KZ-Häftlinge; Denkmal für die Gefallenen des Zweiten Weltkrieges
+  gestalter: Heraldiker Uwe Reipert
+  beschreibung: „In Grün ein stehender golden bewehrter silberner Reiher zwischen zwei im Wellenschnitt gespaltenen Flanken, die vordere von Schwarz und Gold, die hintere von Gold und Schwarz.“
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 536-mieste/043
-ENTITÄT: gedenkstaette
-BEZEICHNUNG: Grabanlage mit Gedenkstein für KZ-Häftlinge
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  ort: Ortsfriedhof Mieste
-  opfer_anzahl: 80 [Personen], genauigkeit: mehr als
-  zeitpunkt: April 1945
-  hintergrund: Räumungstransporte und Todesmärsche aus dem KZ-Außenlager Hannover-Stöcken und aus mehreren Außenlagern des KZ Mittelbau-Dora, im Zusammenhang mit dem Massaker von Gardelegen
-  taeter: SS-Männer
-GUELTIG_AB: 1945
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 536-mieste/044
-ENTITÄT: denkmal
-BEZEICHNUNG: Denkmal für die Gefallenen des Zweiten Weltkrieges
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  lage: auf dem Ortsfriedhof
-  gestaltung: Wände aus Natursteinen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 536-mieste/045
-ENTITÄT: denkmal
-BEZEICHNUNG: Denkmal für die Gefallenen des Ersten Weltkrieges
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  lage: vor der Kirche Mieste
-  gestaltung: Sarkophag mit aufgesetzter Nischenarkade, mit trauernder Frau und einem Soldaten
-  gestaltet_von: Hermann Hosaeus
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 536-mieste/046
-ENTITÄT: denkmal
-BEZEICHNUNG: Denkmal für Bartholomaeus Rieseberg
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  lage: nahe der Kirche
-  bezug: Bartholomaeus Rieseberg
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 536-mieste/047
-ENTITÄT: schulgebaeude
-BEZEICHNUNG: Schulgebäude Mieste
-FACETTE: INFRA
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  bauform: zweigeschossig, neoklassizistisch
-  baujahr: 1956 [Jahr]
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 536-mieste/048
 ENTITÄT: museum
 BEZEICHNUNG: Heimatstube
 FACETTE: FREIZEIT
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
   art: Traditionszimmer
-  lage: im Obergeschoss der Touristinformation in Mieste
+  standort: Obergeschoss der Miester Touristinformation
   traeger: Fremdenverkehrsverein Mieste e. V.
-  eroeffnung: 2011 [Jahr]
 GUELTIG_AB: 2011
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 536-mieste/049
-ENTITÄT: sammlung
-BEZEICHNUNG: Sagen, Märchen, Zauber und Festtagsbräuche aus Mieste
+ID: 536-mieste/044
+ENTITÄT: verein
+BEZEICHNUNG: Fremdenverkehrsverein Mieste e. V.
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  betreibt: Touristinformation in Mieste (mit Heimatstube)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 536-mieste/045
+ENTITÄT: kirche
+BEZEICHNUNG: Evangelische Dorfkirche Mieste
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  bauform: rechteckiger Fachwerkbau
+  baujahr: 19. Jahrhundert
+  turm: überproportionierter Sandsteinturm
+  turm_baujahr: 1884
+  turmstil: rheinische Romanik
+  bedeutung_fuer_ort: prägt das Straßenangerdorf mit Kirche
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 536-mieste/046
+ENTITÄT: kirchengemeinde
+BEZEICHNUNG: Evangelische Kirchengemeinde Mieste
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  sammler: Philipp Wegener (Sprachwissenschaftler)
-  veroeffentlicht: 1880 [Jahr]
-  inhalt: Hexen, Kobolde und Sprüche
-IST_VERMUTLICH_AKTUELL: false
+  frueher: gehörte mit Miesterhorst und Sichau zur Pfarrei Mieste
+  zusammenlegung: 2003 mit Dannefeld zum Kirchspiel Mieste
+  heute: Pfarrbereich Mieste im Kirchenkreis Salzwedel, Propstsprengel Stendal-Magdeburg der Evangelischen Kirche in Mitteldeutschland
+  aelteste_kirchenbuecher: 1634
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.8
 ---
+ID: 536-mieste/047
+ENTITÄT: kirche
+BEZEICHNUNG: St.-Elisabeth-Kirche
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  konfession: katholisch
+  baujahr: 1959
+  bauform: Fachwerkhaus mit einem Turm
+  lage: an einem Seitenweg der Riesebergstraße
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/048
+ENTITÄT: kuratie
+BEZEICHNUNG: Katholische Kuratie Mieste
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  errichtet: 1947
+  versorgt_durch: Pfarrei St. Hildegard in Gardelegen (Dekanat Stendal, Bistum Magdeburg)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 536-mieste/049
+ENTITÄT: friedhof
+BEZEICHNUNG: Ortsfriedhof Mieste
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  lage: am südwestlichen Ortsausgang
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
 ID: 536-mieste/050
+ENTITÄT: gedenkstaette
+BEZEICHNUNG: Grabanlage mit Gedenkstein für KZ-Häftlinge
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  ort: Ortsfriedhof Mieste
+  opferzahl: mehr als 80 [Personen]
+  ereignis: im April 1945 von SS-Männern ermordet, nach Räumungstransporten und Todesmärschen
+  herkunft_der_opfer: KZ-Außenlager Hannover-Stöcken und Außenlager des KZ Mittelbau-Dora
+  zusammenhang: Massaker von Gardelegen
+GUELTIG_AB: 1945
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/051
+ENTITÄT: denkmal
+BEZEICHNUNG: Denkmal für die Gefallenen des Zweiten Weltkrieges
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  ort: Ortsfriedhof Mieste
+  form: Wände aus Natursteinen
+  zweck: Gedenken an die Gefallenen des Zweiten Weltkrieges
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/052
+ENTITÄT: denkmal
+BEZEICHNUNG: Kriegerdenkmal Mieste
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  ort: vor der Kirche Mieste
+  gestalter: Hermann Hosaeus
+  form: Sarkophag mit aufgesetzter Nischenarkade
+  motiv: trauernde Frau und ein Soldat
+  zweck: Gedenken an die Gefallenen des Ersten Weltkrieges
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/053
+ENTITÄT: denkmal
+BEZEICHNUNG: Denkmal für Bartholomaeus Rieseberg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  ort: nahe der Kirche
+  zweck: Erinnerung an Bartholomaeus Rieseberg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 536-mieste/054
+ENTITÄT: schulgebaeude
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  bauform: zweigeschossig, neoklassizistisch
+  baujahr: 1956
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/055
+ENTITÄT: strasse
+BEZEICHNUNG: Bundesstraße 188
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: Burgdorf – Friesack
+  lage_zu_mieste: Mieste liegt an der B 188
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/056
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Mieste
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  bahnstrecke: Berlin–Lehrte
+  bedienung: meist im Stundentakt durch die Regionalbahn Stendal–Wolfsburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/057
+ENTITÄT: verkehrsunternehmen
+BEZEICHNUNG: Personenverkehrsgesellschaft Altmarkkreis Salzwedel mbH (PVGS)
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  sitz: Salzwedel
+  betreibt: öffentlichen Linienverkehr in der Kernstadt Gardelegen und dem Ortsteil Mieste
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 536-mieste/058
+ENTITÄT: gewaesser
+BEZEICHNUNG: Mittellandkanal
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  lage_zu_mieste: etwa 6 [km] südlich des Ortes
+  nächste_umschlagsstelle_für_schiffsfracht: Calvörde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 536-mieste/059
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Philipp Wegener
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
+EIGENSCHAFTEN:
+  beruf: Sprachwissenschaftler
+  beitrag: sammelte Sagen, Märchen, Zauber und Festtagsbräuche auch im Dorf Mieste, veröffentlicht 1880
+  überliefert: Die Mahr
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 536-mieste/060
 ENTITÄT: sage
 BEZEICHNUNG: Die Mahr
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  sagenwesen: Mahr, Marte oder Nachtalb; lastet nachts auf Menschen
-  handlung: Ein Mann in Mieste findet das Bohrloch, das der Zimmermann nicht zugenagelt hatte, und verschließt es, sodass die Mahr gefangen ist; sie ist seine Liebste aus Amerika; er heiratet sie; als beim Mistauswerfen das Loch wieder geöffnet wird, verschwindet die Frau für immer; jeden Sonntagmorgen liegt ein weißes Hemd vor dem Bett der Kinder
-  ueberliefert_durch: Philipp Wegener, 1880
+  sagenwesen: Mahr, Marte oder Nachtalb, lastet nachts auf Menschen
+  ueberliefert_durch: Philipp Wegener
+  inhalt: Ein Mann in Mieste hatte Martendrücken. Er fand das Bohrloch, das der Zimmermann nicht mit einem Nagel verschlossen hatte, und verschloss es, als die Marte im Haus war. Sie war seine Liebste aus Amerika; er heiratete sie. Als das Loch beim Mistauswerfen wieder geöffnet wurde, verschwand die Frau für immer. Jeden Sonntagmorgen lag ein weißes Hemd vor dem Bett der Kinder.
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.8
 ---
-ID: 536-mieste/051
+ID: 536-mieste/061
 ENTITÄT: sage
 BEZEICHNUNG: Der Schatz im Schnipp
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  ort: Haus im Dorf mit dem Namen „Schnipp“
-  inhalt: Gold und Silber im Keller verborgen
-  bedingung: Gehoben werden kann der Schatz nur von jemandem, der drei volle Tage und Nächte wachend im Keller verbringt
-  scheitern: Wagemutige schliefen beim Lesen eines Buches ein, das unterirdische Geister brachten, und wurden danach hinweggeführt
   ueberliefert_durch: Lehrer Lehrmann, 1908 im „Altmärkischen Sagenschatz“
+  ort: ein Haus im Dorf mit dem Namen „Schnipp“
+  inhalt: Im Keller liegt ein Schatz aus Gold und Silber. Ihn kann nur heben, wer drei volle Tage und Nächte wachend im Keller verbringt. Unterirdische Geister bringen ein Buch; wer darin liest, schläft ein und wird danach hinweggeführt.
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.8
 ---
-ID: 536-mieste/052
+ID: 536-mieste/062
 ENTITÄT: persoenlichkeit
 BEZEICHNUNG: Bartholomaeus Rieseberg
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  lebensdaten: 1492-1566
-  beruf: evangelischer Theologe
-  wirkung: Schüler Martin Luthers und Reformator in der Altmark
   geburtsort: Mieste
+  rolle: evangelischer Theologe, Schüler Martin Luthers, Reformator in der Altmark
+  lebensdaten: 1492-1566
+GUELTIG_AB: 1492
+GUELTIG_BIS: 1566
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 536-mieste/053
+ID: 536-mieste/063
 ENTITÄT: persoenlichkeit
 BEZEICHNUNG: Karl Ludolf Friedrich Lachmann
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  lebensdaten: 1756-1823
-  beruf: Pädagoge und Theologe
-  wirkung: wichtiger Vertreter der Industrieschulbewegung
   geburtsort: Mieste
+  rolle: Pädagoge und Theologe, wichtiger Vertreter der Industrieschulbewegung
+  lebensdaten: 1756-1823
+GUELTIG_AB: 1756
+GUELTIG_BIS: 1823
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 536-mieste/054
+ID: 536-mieste/064
 ENTITÄT: persoenlichkeit
 BEZEICHNUNG: Joachim Kummert
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  lebensdaten: 1834-1914
-  beruf: deutscher Politiker
   geburtsort: Mieste
+  rolle: deutscher Politiker
+  lebensdaten: 1834-1914
+GUELTIG_AB: 1834
+GUELTIG_BIS: 1914
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 536-mieste/055
+ID: 536-mieste/065
 ENTITÄT: persoenlichkeit
 BEZEICHNUNG: Adolf Matthias Hildebrandt
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  lebensdaten: 1844-1918
-  beruf: deutscher Genealoge, Heraldiker und Publizist
   geburtsort: Mieste
+  rolle: deutscher Genealoge, Heraldiker und Publizist
+  lebensdaten: 1844-1918
+GUELTIG_AB: 1844
+GUELTIG_BIS: 1918
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 536-mieste/056
+ID: 536-mieste/066
 ENTITÄT: persoenlichkeit
 BEZEICHNUNG: Wilhelm Neumann
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  lebensdaten: 1929-2022
-  beruf: Agrarwissenschaftler
   geburtsort: Mieste
+  rolle: Agrarwissenschaftler
+  lebensdaten: 1929-2022
+GUELTIG_AB: 1929
+GUELTIG_BIS: 2022
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 536-mieste/057
+ID: 536-mieste/067
 ENTITÄT: persoenlichkeit
 BEZEICHNUNG: Horst Hacke
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
 EIGENSCHAFTEN:
-  geburtsjahr: 1949 [Jahr]
-  beruf: Politiker der CDU
   geburtsort: Mieste
+  rolle: Politiker der CDU
+  partei: CDU
+  lebensdaten: geboren 1949
+GUELTIG_AB: 1949
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 536-mieste/058
-ENTITÄT: einwohnerentwicklung
-BEZEICHNUNG: Einwohnerzahl Mieste
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Mieste | Wikipedia
-EIGENSCHAFTEN:
-  einwohner_1734: 306 [Einwohner]
-  einwohner_1774: 372 [Einwohner]
-  einwohner_1789: 443 [Einwohner]
-  einwohner_1798: 407 [Einwohner]
-  einwohner_1801: 419 [Einwohner]
-  einwohner_1818: 546 [Einwohner]
-  einwohner_1840: 755 [Einwohner]
-  einwohner_1864: 955 [Einwohner]
-  einwohner_1871: 862 [Einwohner]
-  einwohner_1885: 1148 [Einwohner]
-  einwohner_1895: 1051 [Einwohner]
-  einwohner_1905: 1185 [Einwohner]
-  einwohner_1910: 1559 [Einwohner]
-  einwohner_1925: 1617 [Einwohner]
-  einwohner_1939: 1821 [Einwohner]
-  einwohner_1946: 2671 [Einwohner]
-  einwohner_1964: 2446 [Einwohner]
-  einwohner_1981: 2609 [Einwohner]
-  einwohner_1993: 2531 [Einwohner]
-  einwohner_2006: 2276 [Einwohner]
-  einwohner_2012: 1931 [Einwohner]
-  einwohner_2017: 1944 [Einwohner]
-  einwohner_2021: 1905 [Einwohner]
-  einwohner_2022: 1891 [Einwohner]
-GUELTIG_AB: 1734
-GUELTIG_BIS: 2022
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.9
 ```

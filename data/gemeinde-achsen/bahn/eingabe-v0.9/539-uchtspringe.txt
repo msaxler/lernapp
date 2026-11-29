@@ -1,0 +1,631 @@
+ZIELORT: Uchtspringe (Ortsteil von Stendal)
+LAGE: Stadtteil von Stendal; 45 km nördlich von Magdeburg (Luftlinie)
+ARTIKEL: Uchtspringe
+
+GRUNDDATEN:
+  landkreis: Landkreis Stendal — GILT FÜR DIE GEMEINDE STENDAL  [Wikidata P131]
+  bundesland: Sachsen-Anhalt  [dewiki Infobox]
+  einwohner: 1385  [Wikidata P1082, Stand 2006]
+  flaeche_km2: 10,74  [Wikidata P2046]
+  dichte_ew_km2: 129  [berechnet aus Einwohner und Fläche]
+  kfz: SDL (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus) — GILT FÜR DIE GEMEINDE STENDAL  [Wikidata P395]
+  hoehe_m: 80 | 63 | 73 — MEHRERE WERTE  [Wikidata P2044; dewiki Infobox; Altbestand geo.sqlite (GeoNames 2820529)]
+  naechste_grossstadt: Magdeburg, 45 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  km_landeshauptstadt: Magdeburg, 45 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json)]
+  eingemeindung: 2010-01-01  [dewiki Infobox]
+  plz: 39599  [Wikidata P281]
+  vorwahl: 039325  [Wikidata P473]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: AfD 36 %, CDU 18,5 %, SPD 12,8 %, Die Linke 11,4 %, BSW 11,1 %; Wahlbeteiligung 74,1 % — GILT FÜR DIE GEMEINDE STENDAL  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 77,7 % im Bundesland (Ort 74,1 %, Abstand 3,6 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+
+ZEUGEN (OpenStreetMap, Gemeindegrenze; belegt nur, dass es die Sache gibt):
+  Bahnhof: Uchtspringe
+  Gipfel: Bornberg (112 m)
+  Gipfel: Springberg
+  Burg/Denkmal: Opfer des Faschismus
+  Burg/Denkmal: Kriegerdenkmal
+  Gewässer: Uchte
+  Gewässer: Graben aus Wendisch Börgitz
+  Klinik: Maßregelvollzug Uchtspringe
+  Klinik: Salus Fachklinikum Uchtspringe
+  Sportstätte: Heinz-Förster Sportanlage
+  Museum: Vom Gut Modderkuhl zum Fachklinikum
+  Radweg: Elbe-Uchte-Radweg
+  Schutzgebiet: Uchte-Tangerquellen und Waldgebiete nördlich Uchtspringe
+
+PLAN:
+  Karte 1: FACETTE ALLTAG (Ersatz: FREIZEIT), Geschichte, D, wahre Option an Stelle 1
+  Karte 2: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 2
+  Karte 3: FACETTE FREIZEIT (Ersatz: ALLTAG), Geschichte, D, wahre Option an Stelle 3
+  Karte 4: FACETTE INFRA (Ersatz: LAGE), Geschichte, A, wahre Option an Stelle 4
+  Karte 5: FACETTE LAGE (Ersatz: GESCHICHTE), Geschichte, A, wahre Option an Stelle 1
+  Karte 6: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, B, Lüge an Stelle 3
+  Karte 7: FACETTE LAGE, Klassiker, EIGENSCHAFT flaeche_km2: Fläche der Gemarkung (Ersatz: Einwohner je Quadratkilometer), C, wahre Spanne an Stelle 3
+  Zusatzkarten 8 bis 10 (nur wenn FAKTEN es hergeben): je ein weiteres Charakteristikum, Facette frei, Familie A, B oder D, auf einem bisher ungenutzten Fakt; Stelle der Lösung frei, aber anders als bei der Karte davor
+
+LETZTER_PIN: Jävenitz (Ortsteil von Gardelegen)
+  landkreis: Landkreis Altmarkkreis Salzwedel — GILT FÜR DIE GEMEINDE GARDELEGEN  [Wikidata P131]
+  einwohner: 906  [dewiki Infobox, Stand 2022-12-31]
+  flaeche_km2: 53,72  [Wikidata P2046]
+  hoehe_m: 74 | 65 — MEHRERE WERTE  [Wikidata P2044; dewiki Infobox; Altbestand geo.sqlite (GeoNames 2895117)]
+  naechste_grossstadt: Magdeburg, 45 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  bahnhof: Bahnhof Jävenitz  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: AfD 36,4 %, CDU 19,1 %, SPD 12 %, BSW 11,7 %, Die Linke 11,3 %; Wahlbeteiligung 78 % — GILT FÜR DIE GEMEINDE GARDELEGEN  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 77,7 % im Bundesland (Ort 78 %, Abstand 0,3 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+
+FAHRT: Wiehre, Waldsee, Altstadt, Stühlinger, Neuburg, Herdern, Zähringen, Brühl, Oberau, Haslach, Sankt Georgen, Vauban, Weingarten, Betzenhausen, Mooswald, Landwasser, Lehen, Rieselfeld, Dietenbach, Opfingen, Tiengen, Munzingen, Waltershofen, Ebnet, Littenweiler, Kappel, Merzhausen, Au, Horben, Günterstal, Ebringen, Schallstadt, Bad Krozingen, Staufen, Heitersheim, Müllheim, Waldkirch, Hochdorf, Gundelfingen, Denzlingen, Glottertal, March, Umkirch, Gottenheim, Merdingen, Bötzingen, Eichstetten, Vörstetten, Reute, Teningen, Bahlingen, Riegel, Endingen, Ihringen, Vogtsburg, Oberrotweil, Achkarren, Burkheim, Bischoffingen, Bickensohl, Oberbergen, Schelingen, Sasbach, Leiselheim, Wyhl, Forchheim, Breisach, Gündlingen, Niederrimsingen, Oberrimsingen, Kirchzarten, Stegen, St. Peter, St. Märgen, Oberried, Buchenbach, Höllental, Hinterzarten, Breitnau, Titisee, Titisee-Neustadt, Feldberg, Schluchsee, Lenzkirch, Eisenbach, Friedenweiler, Löffingen, Bräunlingen, Hüfingen, Donaueschingen, Bad Dürrheim, Villingen-Schwenningen, Tuningen, Rottweil, Oberndorf am Neckar, Sulz am Neckar, Empfingen, Horb am Neckar, Eutingen im Gäu, Bondorf, Gäufelden, Herrenberg, Kayh, Altingen, Breitenholz, Entringen, Pfäffingen, Poltringen, Reusten, Ammerbuch, Tübingen, Unterjesingen, Hagelloch, Weststadt, Waldhäuser Ost, Bebenhausen, Lustnau, Pfrondorf, Südstadt, Derendingen, Weilheim, Kilchberg, Bühl, Hirschau, Dettenhausen, Kirchentellinsfurt, Kusterdingen, Gomaringen, Dußlingen, Wurmlingen, Rottenburg am Neckar, Starzach, Emmendingen, Kenzingen, Herbolzheim, Lahr, Friesenheim, Offenburg, Appenweier, Renchen, Achern, Bühl, Baden-Baden, Rastatt, Durmersheim, Karlsruhe, Stutensee, Graben-Neudorf, Waghäusel, Hockenheim, Schwetzingen, Mannheim, Ladenburg, Weinheim, Laudenbach, Heppenheim, Bensheim, Zwingenberg, Seeheim-Jugenheim, Darmstadt, Langen, Neu-Isenburg, Frankfurt am Main, Rüsselsheim, Weiterstadt, Groß-Gerau, Bischofsheim, Mainz, Wiesbaden, Walluf, Eltville am Rhein, Oestrich-Winkel, Geisenheim, Rüdesheim am Rhein, Lorch, Kaub, St. Goarshausen, Kestert, Kamp-Bornhofen, Osterspai, Braubach, Lahnstein, Vallendar, Andernach, Weißenthurm, Koblenz, Rhens, Spay, Boppard, St. Goar, Oberwesel, Bacharach, Niederheimbach, Trechtingshausen, Bingen, Ingelheim, Alzey, Bodenheim, Nackenheim, Nierstein, Oppenheim, Guntersblum, Osthofen, Worms, Frankenthal, Ludwigshafen, Speyer, Landau, Bruchsal, Vaihingen an der Enz, Ludwigsburg, Karlsbad, Remchingen, Pforzheim, Niefern-Öschelbronn, Wurmberg, Heimsheim, Rutesheim, Leonberg, Sindelfingen, Leinfelden-Echterdingen, Stuttgart, Esslingen am Neckar, Ostfildern, Denkendorf, Wendlingen am Neckar, Plochingen, Kirchheim unter Teck, Aichelberg, Ebersbach an der Fils, Uhingen, Göppingen, Eislingen/Fils, Süßen, Gingen an der Fils, Kuchen, Gruibingen, Mühlhausen im Täle, Geislingen an der Steige, Merklingen, Amstetten, Dornstadt, Ulm, Neu-Ulm, Elchingen, Leipheim, Günzburg, Offingen, Burgau, Jettingen-Scheppach, Zusmarshausen, Dinkelscherben, Adelsried, Gessertshausen, Neusäß, Gersthofen, Augsburg, Friedberg, Kissing, Mering, Dasing, Adelzhausen, Odelzhausen, Althegnenberg, Mammendorf, Maisach, Sulzemoos, Olching, Gröbenzell, Dachau, Karlsfeld, München, Geisingen, Immendingen, Engen, Singen, Radolfzell am Bodensee, Stockach, Bodman-Ludwigshafen, Überlingen, Uhldingen-Mühlhofen, Meersburg, Friedrichshafen, Eriskirch, Langenargen, Kressbronn am Bodensee, Nonnenhorn, Wasserburg (Bodensee), Lindau, Sigmarszell, Hergatz, Wangen im Allgäu, Leutkirch im Allgäu, Aitrach, Memmingen, Mindelheim, Türkheim, Bad Wörishofen, Buchloe, Igling, Landsberg am Lech, Greifenberg, Inning am Ammersee, Wörthsee, Gilching, Germering, Eching, Neufahrn bei Freising, Hallbergmoos, Freising, Moosburg an der Isar, Allershausen, Kranzberg, Würzburg, Veitshöchheim, Thüngersheim, Zellingen, Himmelstadt, Karlstadt, Gemünden am Main, Lohr am Main, Partenstein, Heigenbrücken, Laufach, Hösbach, Goldbach, Aschaffenburg, Kahl am Main, Großkrotzenburg, Hanau, Maintal, Offenbach am Main, Kist, Helmstadt, Marktheidenfeld, Wertheim, Weibersbrunn, Stockstadt am Main, Seligenstadt, Obertshausen, Kelsterbach, Raunheim, Niedernhausen, Idstein, Hünfelden, Limburg an der Lahn, Elz, Diez, Montabaur, Heiligenroth, Ransbach-Baumbach, Höhr-Grenzhausen, Bad Breisig, Sinzig, Remagen, Bonn, Bornheim, Brühl, Hürth, Köln, Leverkusen, Langenfeld, Düsseldorf, Ratingen, Duisburg, Mülheim an der Ruhr, Essen, Gelsenkirchen, Bochum, Dortmund, Kamen, Hamm, Ahlen, Oelde, Rheda-Wiedenbrück, Gütersloh, Bielefeld, Herford, Löhne, Bad Oeynhausen, Porta Westfalica, Minden, Bückeburg, Stadthagen, Haste, Wunstorf, Seelze, Hannover, Lehrte, Uetze, Meinersen, Leiferde, Gifhorn, Calberlah, Wolfsburg, Oebisfelde-Weferlingen, Miesterhorst, Mieste, Solpke, Gardelegen, Jävenitz, Uchtspringe, Vinzelberg, Stendal, Staffelde, Tangermünde, Hämerten, Schönhausen, Großwudicke, Rathenow, Nennhausen, Wustermark, Dallgow-Döberitz, Falkensee, Berlin, Spandau, Moabit, Mitte, Friedrichshain, Runkel, Weilburg, Löhnberg, Leun, Solms, Wetzlar, Lahnau, Gießen, Reiskirchen, Grünberg, Homberg (Ohm), Alsfeld, Kirchheim, Niederaula, Bad Hersfeld, Friedewald, Wildeck, Gerstungen, Herleshausen, Eisenach, Waltershausen, Gotha, Nesse-Apfelstädt, Weimar, Jena, Stadtroda, Hermsdorf, Eisenberg, Weißenfels, Bad Dürrenberg, Schkeuditz, Landsberg, Dessau-Roßlau, Coswig (Anhalt), Niemegk, Beelitz, Michendorf, Potsdam, Werder (Havel), Groß Kreutz, Brandenburg an der Havel, Kirchmöser, Wusterwitz, Genthin, Güsen, Burg, Möser, Biederitz, Magdeburg, Rheinbrohl, Leubsdorf, Unkel, Erpel, Bad Honnef, Königswinter, Troisdorf, Neustadt (Wied), Windhagen, Vettelschoß, Asbach, Hennef, Sankt Augustin, Siegburg, Lohmar, Rösrath, Leichlingen, Solingen, Hilden, Haan, Erkrath, Mettmann, Wülfrath, Wuppertal, Velbert, Heiligenhaus, Hattingen, Heisingen, Neuwied, Altwied, Rengsdorf, Niederbieber, Segendorf, Datzeroth, Niederbreitbach, Oberbieber, Melsbach, Hardert, Ehlscheid, Kurtscheid, Roßbach, Hausen (Wied), Bonefeld, Straßenhaus, Oberhonnefeld-Gierend, Willroth, Horhausen, Hümmerich, Krunkel, Breitscheid, Kloster Marienhaus, Wolfenacker, Kupferdreh, Überruhr, Bergerhausen, Rellinghausen, Stadtwald, Fischlaken, Werden, Burgaltendorf, Steele, Byfang, Rüttenscheid, Bredeney, Huttrop, Kettwig, Schuir, Heidhausen, Haarzopf, Margarethenhöhe, Südostviertel, Freisenbruch, Langenhagen, Isernhagen, Burgwedel, Adelheidsdorf, Celle, Hambühren, Winsen (Aller), Wietze, Nienhagen, Wathlingen, Wienhausen, Lachendorf, Eschede, Bergen, Südheide, Faßberg
+
+FAKTEN (Zielort Uchtspringe):
+ID: 539-uchtspringe/001
+ENTITÄT: ort
+BEZEICHNUNG: Uchtspringe
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Ortsteil der Ortschaft Uchtspringe der Hansestadt Stendal
+  landkreis: Landkreis Stendal
+  bundesland: Sachsen-Anhalt
+  eingemeindung_stendal: Eingliederung in die Stadt Stendal am 1. Januar 2010 (zuvor selbständige Gemeinde)
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 539-uchtspringe/002
+ENTITÄT: ort
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  lage: am Übergang von der Altmark (Norden) zur Colbitz-Letzlinger Heide (Süden)
+  quellgebiet_uchte: liegt an der Quelle des Flüsschens Uchte
+  landschaftsschutz: Landschaftsschutzgebiet „Uchte-Tangerquellen und Waldgebiete“
+  nachbarorte: Gardelegen im Westen; ursprüngliche Stadt Stendal im Osten
+  entfernung_stendal: 25 [km], genauigkeit: rund
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 539-uchtspringe/003
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  namensherkunft: Der Name Uchtspringe bedeutet „Ort, in dem die Uchte entspringt“; auch der alte Name Modderkuhl weist auf das Quellgebiet der Uchte hin
+  alter_name: Modderkuhl (niederdeutsch für „Schlammmulde“)
+  umbenennung: 1892 wurde der künftige Name auf Uchtspringe geändert
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 539-uchtspringe/004
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  ortsgruendung_anlass: Gründung der Landes-Heil- und Pflege-Anstalt (Bau ab 1893, eröffnet Oktober 1894); anlässlich dieser Gründung entstand aus Modderkuhl das heutige Uchtspringe
+  vorheriger_name: Modderkuhl (damals kaum bekannte Gemeinde)
+  bedeutung_fuer_ort: Die Gründung des Ortes ist unmittelbar mit dem Fachkrankenhaus verbunden
+GUELTIG_AB: 1894
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 539-uchtspringe/005
+ENTITÄT: ort
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  einwohner_1905: 1377 [Einwohner]
+  einwohner_1925: 1395 [Einwohner]
+  einwohner_1939: 2193 [Einwohner]
+  einwohner_1946: 1834 [Einwohner]
+  einwohner_1964: 2513 [Einwohner]
+  einwohner_1971: 2123 [Einwohner]
+  einwohner_1981: 1990 [Einwohner]
+  einwohner_1993: 1740 [Einwohner]
+  einwohner_2006: 1385 [Einwohner]
+GUELTIG_AB: 1905
+GUELTIG_BIS: 2006
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ID: 539-uchtspringe/006
+ENTITÄT: ort
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  einwohner_2013: 747 [Einwohner]
+  einwohner_2014: 713 [Einwohner]
+  einwohner_2018: 660 [Einwohner]
+  einwohner_2019: 649 [Einwohner]
+  einwohner_2021: 690 [Einwohner]
+  einwohner_2022: 677 [Einwohner]
+  einwohner_2023: 671 [Einwohner]
+GUELTIG_AB: 2013
+GUELTIG_BIS: 2023
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.5
+---
+ID: 539-uchtspringe/007
+ENTITÄT: ortschaft
+BEZEICHNUNG: Ortschaft Uchtspringe
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerig_zu: Hansestadt Stendal
+  ortsteile: Uchtspringe, Börgitz (mit Wendisch Börgitz und Wilhelmseiche), Wilhelmshof
+  verfassung: Ortschaftsverfassung nach §§ 86 ff. der Gemeindeordnung Sachsen-Anhalts (eingeführt 2010)
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 539-uchtspringe/008
+ENTITÄT: ortschaftsrat
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  mitglieder: 9 (einschließlich Ortsbürgermeister)
+  wahl_2024_wahlberechtigte: 1016
+  wahl_2024_stimmabgaben: 416
+  wahl_2024_wahlbeteiligung: 40,49 [Prozent]
+  superlativ: Bei der Wahl am 9. Juni 2024 trat nur die Wählergemeinschaft „Uchtspringe, Börgitz, Wilhelmshof“ an
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 539-uchtspringe/009
+ENTITÄT: ortsbuergermeister
+BEZEICHNUNG: Jürgen Schlafke
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  amt: Ortsbürgermeister der Ortschaft Uchtspringe
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 539-uchtspringe/010
+ENTITÄT: buergermeister
+BEZEICHNUNG: Siegmund Löser
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  amt: Letzter Bürgermeister der Gemeinde Uchtspringe
+GUELTIG_BIS: 2009
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 539-uchtspringe/011
+ENTITÄT: gemeinde
+BEZEICHNUNG: Gemeinde Uchtspringe
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  status: Landgemeinde (umgewandelt aus dem Gutsbezirk am 17. Oktober 1928)
+  ortsteile_bis_2009: Börgitz, Wilhelmshof
+GUELTIG_AB: 1928
+GUELTIG_BIS: 2009
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 539-uchtspringe/012
+ENTITÄT: gutsbezirk
+BEZEICHNUNG: Gutsbezirk Uchtspringe
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  flaeche_bei_gruendung: 214,4 [Hektar]
+  herkunft: abgetrennt von den Gemeindebezirken Börgitz und Staats
+  umwandlung: 17. Oktober 1928 in die Landgemeinde Uchtspringe
+GUELTIG_AB: 1900
+GUELTIG_BIS: 1928
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 539-uchtspringe/013
+ENTITÄT: landkreis
+BEZEICHNUNG: Kreis Gardelegen
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Uchtspringe gehörte ab 1816 zum Kreis Gardelegen (später Landkreis Gardelegen)
+GUELTIG_AB: 1816
+GUELTIG_BIS: 1952
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 539-uchtspringe/014
+ENTITÄT: landkreis
+BEZEICHNUNG: Landkreis Stendal
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Uchtspringe gehört zum Landkreis Stendal (seit Dezember 1952 Kreis Stendal)
+GUELTIG_AB: 1952
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 539-uchtspringe/015
+ENTITÄT: verwaltungseinheit
+BEZEICHNUNG: Kanton Lüderitz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Uchtspringe lag im Kanton Lüderitz auf dem Territorium des napoleonischen Königreichs Westphalen
+GUELTIG_AB: 1807
+GUELTIG_BIS: 1813
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 539-uchtspringe/016
+ENTITÄT: verwaltungseinheit
+BEZEICHNUNG: Tangermündescher Kreis der Mark Brandenburg (Altmark)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Uchtspringe gehörte ursprünglich zu diesem Kreis
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 539-uchtspringe/017
+ENTITÄT: ortsteil
+BEZEICHNUNG: Börgitz
+ORTSTEIL_BEZUG: Börgitz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  erste_urkundliche_erwaehnung: 1270
+  gruendung: slawische Ortsgründung
+  ortschaftsbestandteile: Wendisch Börgitz; Wilhelmseiche (Exklave, 1928 mit der Landgemeinde Börgitz vereinigt)
+  eingemeindung: 1957 in die Gemeinde Uchtspringe
+  zugehoerigkeit_1840: Uchtspringe gehörte 1840 zur Gemeinde Börgitz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 539-uchtspringe/018
+ENTITÄT: ortsteil
+BEZEICHNUNG: Wilhelmshof
+ORTSTEIL_BEZUG: Wilhelmshof
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  ursprung: Vorwerk; 1908 aus dem Gemeindebezirk Deetz in den Gutsbezirk Uchtspringe umgegliedert
+  gruendung: 1909 (laut Wappen-Abschnitt)
+  status: 1986 als Ortsteil der Gemeinde Uchtspringe geführt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 539-uchtspringe/019
+ENTITÄT: klinik
+BEZEICHNUNG: Landes-Heil- und Pflege-Anstalt Uchtspringe
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1893-1894
+  eroeffnung: Oktober 1894
+  veranlassung: auf Veranlassung der preußischen Staatsregierung gegründet
+  bedeutung_fuer_ort: Anlass für die Entstehung des heutigen Ortes Uchtspringe; der Ort vereinigte sich erst im 20. Jahrhundert mit Börgitz und Wilhelmshof
+GUELTIG_AB: 1894
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 539-uchtspringe/020
+ENTITÄT: landwirtschaftsbetrieb
+BEZEICHNUNG: Provinzialgut Uchtspringe
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  flaeche: 263 [Hektar]
+  betreiber: Landarmenverband der Provinz Sachsen
+GUELTIG_AB: 1928
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 539-uchtspringe/021
+ENTITÄT: klinik
+BEZEICHNUNG: Salus Fachklinikum Uchtspringe
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  art: Fachklinikum (Fachkrankenhaus)
+  bedeutung_fuer_ort: Der Ort ist geprägt vom Salus-Fachklinikum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 539-uchtspringe/022
+ENTITÄT: klinik
+BEZEICHNUNG: Maßregelvollzug Uchtspringe
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  art: Landeskrankenhaus für Forensische Psychiatrie
+  bedeutung_fuer_ort: Der Ort ist geprägt vom Landeskrankenhaus für Forensische Psychiatrie
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 539-uchtspringe/023
+ENTITÄT: kirche
+BEZEICHNUNG: Evangelische Kirche Uchtspringe (Anstaltskirche)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  baustil: neogotischer Backsteinbau
+  errichtet: 1899 als Kirche der Landes-Heil- und Pflegeanstalt
+GUELTIG_AB: 1899
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 539-uchtspringe/024
+ENTITÄT: kirchengemeinde
+BEZEICHNUNG: Pfarrei Uchtspringe (Altmark), Landes-Heil- und Pflegeanstalt
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  heute_betreut_durch: Pfarrbereich Kloster Neuendorf im Kirchenkreis Salzwedel, Bischofssprengel Magdeburg der Evangelischen Kirche in Mitteldeutschland
+  aelteste_kirchenbuecher: 1894
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 539-uchtspringe/025
+ENTITÄT: kirchengemeinde
+BEZEICHNUNG: Katholische Kirchengemeinde Uchtspringe
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 16. September 1946 durch einen Vikar aus Gardelegen, Sitz in der Heilanstalt
+  grund_gruendung: Zuzug von Katholiken im Zuge von Flucht und Vertreibung 1945–1950
+  mitglieder_bei_gruendung: 1600 (rund), in 18 Ortschaften
+  grund_abnahme: Wenige Arbeitsplätze in den Orten um Uchtspringe ließen die Katholikenzahl schnell sinken
+  ende: Kuratus im Januar 1951 versetzt; Orte auf die Kirchengemeinden Bismark, Gardelegen und Stendal aufgeteilt
+  anlass_fruehe_gottesdienste: Katholiken unter Bewohnern und Beschäftigten der Anstalt; seit der Anfangszeit gelegentliche katholische Gottesdienste durch Geistliche aus Gardelegen in der evangelischen Anstaltskirche
+GUELTIG_AB: 1946
+GUELTIG_BIS: 1951
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 539-uchtspringe/026
+ENTITÄT: kirchengemeinde
+BEZEICHNUNG: Pfarrei St. Hildegard Gardelegen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Die katholischen Christen gehören heute zur Pfarrei St. Hildegard in Gardelegen, Dekanat Stendal, Bistum Magdeburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 539-uchtspringe/027
+ENTITÄT: ereignis
+BEZEICHNUNG: Evakuierung der saarländischen Bevölkerung (1939)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  zusammenhang: vorübergehende Evakuierung nach dem Beginn der Offensive gegen das Saargebiet am 5. September 1939
+  folge_fuer_ort: Eine Anzahl Katholiken kam in den Raum Uchtspringe; das Bistum Trier sandte einen Kaplan zur Betreuung
+GUELTIG_AB: 1939
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 539-uchtspringe/028
+ENTITÄT: ortsfriedhof
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  lage: im Nordosten des Dorfes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 539-uchtspringe/029
+ENTITÄT: gedenkstaette
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  ort: Grabstätten auf dem Ortsfriedhof
+  opferzahl: 66 [KZ-Häftlinge]
+  herkunft: Häftlinge wurden im April 1945 aus einem Transportzug (aus einem Außenlager des KZ Neuengamme) herausgeworfen
+  massengrab: Die Häftlinge wurden zunächst in einem Massengrab verscharrt
+  grund_begraebnis: Auf alliierten Befehl wurden sie auf dem Friedhof begraben
+GUELTIG_AB: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 539-uchtspringe/030
+ENTITÄT: naturdenkmal
+BEZEICHNUNG: Quelltrichter der Uchte
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  lage: südlich des Ortes
+  schutzstatus: Flächennaturdenkmal
+GUELTIG_AB: 1989
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 539-uchtspringe/031
+ENTITÄT: naturdenkmal
+BEZEICHNUNG: Schäferwald
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  lage: im Nordosten des Ortes
+  schutzstatus: Flächennaturdenkmal
+GUELTIG_AB: 1989
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 539-uchtspringe/032
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Uchte-Tangerquellen und Waldgebiete nördlich Uchtspringe
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  art: Landschaftsschutzgebiet
+  lage: umfasst die Quelle der Uchte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 539-uchtspringe/033
+ENTITÄT: gewaesser
+BEZEICHNUNG: Uchte
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  art: Flüsschen
+  quelle: entspringt im Quellgebiet bei Uchtspringe
+  bedeutung_fuer_ort: Namensgeber; der Ortsname Uchtspringe und der alte Name Modderkuhl verweisen auf das Quellgebiet der Uchte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 539-uchtspringe/034
+ENTITÄT: sage
+BEZEICHNUNG: Die 70 Quellen der Uchte („Siebzig Quellen“)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  inhalt: Vor tausend Jahren verirrten sich Missionsmönche in der damals unbewaldeten Letzlinger Heide und fanden kein Wasser; sie beteten um ein Zeichen, worauf unter jedem der 70 Mönche Wasser quoll, das sich zu einem Bächlein vereinigte
+  ursprung_der_quellen: Das Gebet der 70 Mönche als Ursache der Quellen, der Sage nach
+  genauigkeit: vermutlich
+  erzaehlt_von: Otto Legel (1908); Hanns H. F. Schmidt fasste sie 1994 zu „Siebzig Quellen“ zusammen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 539-uchtspringe/035
+ENTITÄT: landschaft
+BEZEICHNUNG: Colbitz-Letzlinger Heide
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  lage: südlich an Uchtspringe anschließend
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 539-uchtspringe/036
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Uchtspringe
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  lage: nördlich des Ortes an der Bahnstrecke Berlin–Lehrte
+  bedienung: meist im Stundentakt durch Regionalbahnen in Richtung Stendal und Wolfsburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 539-uchtspringe/037
+ENTITÄT: bahnhof
+BEZEICHNUNG: Alter Bahnhof Uchtspringe
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  lage: im Nordwesten des Ortes
+  geschlossen: etwa 1997 wegen des Neubaus der Schnellfahrstrecke Hannover–Berlin
+GUELTIG_BIS: 1997
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 539-uchtspringe/038
+ENTITÄT: bahnstrecke
+BEZEICHNUNG: Bahnstrecke Berlin–Lehrte
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: verläuft in Ost-West-Richtung rund einen Kilometer nördlich des Ortes
+  genauigkeit: rund
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 539-uchtspringe/039
+ENTITÄT: bahnstrecke
+BEZEICHNUNG: Schnellfahrstrecke Hannover–Berlin
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  bau: in den 1990er Jahren
+  verlauf: nördlich um Uchtspringe herumgeführt
+  grund_trassenfuehrung: Vermeidung einer wechselseitigen Störung mit dem Fachklinikum Uchtspringe
+GUELTIG_AB: 1990
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 539-uchtspringe/040
+ENTITÄT: strasse
+BEZEICHNUNG: Bundesstraße 188
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: Burgdorf – Wolfsburg – Stendal – Rathenow
+  abstand_zum_ort: 1 [km] nördlich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 539-uchtspringe/041
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Karl-Heinz Pahling
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1927-1999
+  bezug_zu_ort: Uchtspringer
+  rolle: Streikführer beim Volksaufstand vom 17. Juni 1953 in der DDR
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 539-uchtspringe/042
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Elvira Manthey
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1931
+  rolle: „Euthanasie“-Überlebende
+  werk: Autorin des Buches „Die Hempelsche“
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 539-uchtspringe/043
+ENTITÄT: muehle
+BEZEICHNUNG: Modderkuhl (Wassermühle, Mahl- und Walkmühle)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  erstmals_erwaehnt: 1686 in einer Urkunde als „Wasser Mühle die Modder=Kuhle“
+  zuordnung_1686: Wendisch Börgitz (Besitz der Erben von Herrn Scharden, Lehen der Obrigkeit)
+  funktion: Mahl- und Walkmühle
+  walken_1745: Müller Knakemuß walkte in zwei Gängen auf der Flur der Frau Hauptmann von Stephany zu Käthen
+  zuordnung_1801: Domänenamt Neuendorf
+  zuordnung_1818: Gut Käthen
+  niedergang: Mit zunehmender Industrialisierung geriet das Mühlenwesen in eine Krise; das Gut Modderkuhl wurde verkauft
+  standort: an der heutigen Uchtebrüche, Straße „Zum Alten Gut“ am südöstlichen Ortsrand
+GUELTIG_AB: 1686
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 539-uchtspringe/044
+ENTITÄT: chronik
+BEZEICHNUNG: „Modderkuhl, die Mühle im Grund“
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  autor: Hauptlehrer Adolf Schenck
+  erschienen_in: Uchtspringer Anstaltszeitung
+GUELTIG_AB: 1920
+GUELTIG_BIS: 1929
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 539-uchtspringe/045
+ENTITÄT: wappen
+BEZEICHNUNG: Ortswappen Uchtspringe
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  genehmigung: 14. April 2008 durch den Landkreis
+  blasonierung: „Gespalten von Silber und Blau, vorn ein halber golden bewehrter schwarzer Adler am Spalt, hinten ein silberner Äskulapstab mit goldener Schlange.“
+  farben: Blau-Silber (Weiß)
+  bedeutung_fuer_ort: Die Symbolik nimmt Bezug auf die Gründung des Ortes; der schwarze Adler (Preußenadler) steht für die Gründung auf Veranlassung der preußischen Staatsregierung, der Äskulapstab für den ärztlichen und pharmazeutischen Stand
+GUELTIG_AB: 2008
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 539-uchtspringe/046
+ENTITÄT: flagge
+BEZEICHNUNG: Ortsflagge Uchtspringe
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uchtspringe | Wikipedia
+EIGENSCHAFTEN:
+  gestaltung: Blau-Weiß (1:1) gestreift, mittig mit dem Ortswappen belegt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+

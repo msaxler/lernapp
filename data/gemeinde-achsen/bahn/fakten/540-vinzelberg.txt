@@ -1,14 +1,16 @@
 ID: 540-vinzelberg/001
-```
 ENTITÄT: ort
 BEZEICHNUNG: Vinzelberg
 FACETTE: LAGE
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
-  ortsform: nach Norden erweitertes Straßendorf mit Kirche
-  lage: zwischen Stendal und Gardelegen, an der oberen Uchte, im Süden der Altmark
-  gelaende: leicht hügelig, steigt in Richtung Süden zur Colbitz-Letzlinger Heide allmählich an
+  art: nach Norden erweitertes Straßendorf mit Kirche
+  region: Süden der Altmark, zwischen den Städten Stendal und Gardelegen
+  bundesland: Sachsen-Anhalt
+  gelaende: leicht hügelig, steigt nach Süden zur Colbitz-Letzlinger Heide allmählich an
   nachbarorte: Volgfelde (West), Käthen (Nord), Nahrstedt (Nordost), Wittenmoor (Südost), Staats (Südwest)
+GUELTIG_AB:
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
@@ -18,172 +20,292 @@ BEZEICHNUNG: Vinzelberg
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
-  status: Ortsteil der Hansestadt Stendal
-  landkreis: Landkreis Stendal
-  bundesland: Sachsen-Anhalt
-  verwaltungsform: Ortschaft mit Ortschaftsverfassung
+  ist_ortsteil_von: Hansestadt Stendal
+  ist_ortschaft: true
+  landkreis: Stendal (seit 1994)
 GUELTIG_AB: 2010
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 540-vinzelberg/003
+ENTITÄT: ort
+BEZEICHNUNG: Hansestadt Stendal
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  ist_hansestadt: true
+  ist_kreisstadt: true (des Landkreises Stendal)
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 540-vinzelberg/004
+ENTITÄT: gewaesser
+BEZEICHNUNG: Uchte
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  lage: Vinzelberg liegt an der oberen Uchte
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 540-vinzelberg/005
+ENTITÄT: gewaesser
+BEZEICHNUNG: Tanger
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  quelle_lage: entspringt etwa 2 [km] südwestlich von Vinzelberg
+  rang: linker Elbe-Nebenfluss
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 540-vinzelberg/006
+ENTITÄT: landschaft
+BEZEICHNUNG: Colbitz-Letzlinger Heide
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  lage: südlich von Vinzelberg, Gelände steigt dorthin allmählich an
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 540-vinzelberg/007
 ENTITÄT: ortsname
 BEZEICHNUNG: Vinzelberg
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
-  namensformen: 1375 Vinselberge und Vincelberge (Landbuch der Mark Brandenburg); 1418 czu fi nczelenberge; 1540 Fintzelberg; 1687 Vintzelberg; 1804 Dorf und Gut Vinzelberg
-  fruehester_namensbeleg: 1306 "dominus Johannes de vincelberg", Kanoniker Johann von Vinzelberg in Stendal (Altarstiftung in der Nikolaikirche); weitere Namensträger 1320 und 1341
+  historische_namensformen: Vinselberge und Vincelberge (1375, Landbuch der Mark Brandenburg); czu fi nczelenberge (1418); Fintzelberg (1540); Vintzelberg (1687); Vinzelberg (1804, Dorf und Gut)
+GUELTIG_AB:
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 540-vinzelberg/004
+ID: 540-vinzelberg/008
 ENTITÄT: ersterwaehnung
-BEZEICHNUNG: Erstmalige urkundliche Erwähnung
+BEZEICHNUNG: Ersterwähnung des Ortes (urkundlich)
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
-  jahr: 1006 [Jahr]
+  erstmals_urkundlich_erwaehnt: 1006
   genauigkeit: vermutlich
-  vorbehalt: Die Erwähnung soll im Jahre 1006 erfolgt sein; weitere Angaben zur Urkunde fehlen
-  deutung: Die Jahreszahl könnte sich auf Welereslevo in der Chronik Thietmars von Merseburg beziehen, die Georg Heinrich Pertz 1839 auf 1006 datierte; Pertz ordnet diese Stelle aber auch dem Dorf Walsleben zu
+  vorbehalt: soll 1006 erstmals urkundlich erwähnt worden sein; weitere Angaben zur Urkunde fehlen
+  identifikation_vermutet: Welereslevo in der Chronik Thietmars von Merseburg, genauigkeit: vermutlich; Georg Heinrich Pertz ordnete die Nennung jedoch dem Dorf Walsleben zu
+GUELTIG_AB: 1006
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.75
+VERTRAUEN_EXTRAKTION: 0.8
 ---
-ID: 540-vinzelberg/005
-ENTITÄT: jubilaeum
+ID: 540-vinzelberg/009
+ENTITÄT: ersterwaehnung_zweifel
+BEZEICHNUNG: angebliche Ersterwähnung für Winselburg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 1254
+  beschreibung: laut dem Historiker Peter P. Rohrlach nicht zu belegen
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 540-vinzelberg/010
+ENTITÄT: fest
 BEZEICHNUNG: 1000-Jahr-Feier
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
   jahr: 2007
-  anlass: Bezug auf die Ersterwähnung von 1006, die als vermutlich gilt
-  grund: daher begangen, da die Jahreszahl 1006 als Ersterwähnung galt
+  grund: Ersterwähnung von 1006, die der Text als Anlass nennt (soll-Vorbehalt der Ersterwähnung)
+GUELTIG_AB: 2007
+GUELTIG_BIS: 2007
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.8
 ---
-ID: 540-vinzelberg/006
+ID: 540-vinzelberg/011
 ENTITÄT: fund
-BEZEICHNUNG: Keramische Gefäße aus spätrömischer Zeit
+BEZEICHNUNG: keramische Gefäße aus spätrömischer Zeit
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
-  zeitstellung: spätrömische Zeit, 3.–5. Jahrhundert
-  berichtet_zwischen: 1976-1983
-  aufbewahrung: Altmärkisches Museum
+  fundzeitraum: 1976-1983
+  datierung: 3.–5. Jahrhundert (spätrömische Zeit)
+  aufbewahrt_in: Altmärkisches Museum
+GUELTIG_AB: 1976
+GUELTIG_BIS: 1983
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 540-vinzelberg/007
+ID: 540-vinzelberg/012
 ENTITÄT: verwaltungszugehoerigkeit
-BEZEICHNUNG: Tangermündescher Kreis der Mark Brandenburg in der Altmark
+BEZEICHNUNG: Tangermündescher Kreis (Mark Brandenburg in der Altmark)
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
-  zeitpunkt: ursprünglich
-  ebene: Kreis
+  kreis: Tangermündescher Kreis
+  staat: Mark Brandenburg
+GUELTIG_AB:
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 540-vinzelberg/008
+ID: 540-vinzelberg/013
 ENTITÄT: verwaltungszugehoerigkeit
-BEZEICHNUNG: Kanton Lüderitz im napoleonischen Königreich Westphalen
+BEZEICHNUNG: Kanton Lüderitz
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
-  ebene: Kanton
+  kanton: Lüderitz
+  staat: Königreich Westphalen (napoleonisch)
 GUELTIG_AB: 1807
 GUELTIG_BIS: 1813
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 540-vinzelberg/009
+ID: 540-vinzelberg/014
 ENTITÄT: verwaltungszugehoerigkeit
-BEZEICHNUNG: Kreis Gardelegen (später Landkreis Gardelegen)
+BEZEICHNUNG: Kreis Gardelegen
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
-  ebene: Kreis
+  kreis: Gardelegen (später Landkreis Gardelegen)
 GUELTIG_AB: 1816
 GUELTIG_BIS: 1952
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 540-vinzelberg/010
+ID: 540-vinzelberg/015
 ENTITÄT: verwaltungszugehoerigkeit
 BEZEICHNUNG: Kreis Stendal
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
-  zugehoerigkeit_ab: 25. Juli 1952
+  kreis: Stendal (neu gebildet)
 GUELTIG_AB: 1952
 GUELTIG_BIS: 1994
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 540-vinzelberg/011
+ID: 540-vinzelberg/016
 ENTITÄT: verwaltungszugehoerigkeit
 BEZEICHNUNG: Landkreis Stendal
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
-  zugehoerigkeit_ab: 1. Juli 1994
+  landkreis: Stendal (Sachsen-Anhalt)
 GUELTIG_AB: 1994
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.95
 ---
-ID: 540-vinzelberg/012
+ID: 540-vinzelberg/017
 ENTITÄT: verwaltungsgemeinschaft
 BEZEICHNUNG: Verwaltungsgemeinschaft Stendal-Uchtetal
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
-  aufloesung: 1. Januar 2010
-  uebergang: Gemeinde wurde vorerst von der Kreisstadt Stendal mitverwaltet
+  aufgeloest: 1. Januar 2010
+  nach_aufloesung: Vinzelberg vorerst von der Kreisstadt Stendal mitverwaltet
+GUELTIG_AB:
 GUELTIG_BIS: 2010
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 540-vinzelberg/013
+ID: 540-vinzelberg/018
 ENTITÄT: eingemeindung
 BEZEICHNUNG: Eingemeindung der Gemeinde Vinzelberg in die Hansestadt Stendal
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
-  zielgemeinde: Hansestadt Stendal
-  beschluss: Gemeinderat Vinzelberg, Gebietsänderungsvertrag am 27. Januar 2010
-  genehmigung: durch den Landkreis als untere Kommunalaufsichtsbehörde
+  gemeinderatsbeschluss: 27. Januar 2010 (Gebietsänderungsvertrag)
   inkrafttreten: 29. April 2010
+  genehmigt_durch: Landkreis als untere Kommunalaufsichtsbehörde
+  aufnehmende_gemeinde: hansestadt Stendal
+  folge: Vinzelberg wurde Ortsteil der Hansestadt Stendal und Ortschaft
 GUELTIG_AB: 2010
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.95
 ---
-ID: 540-vinzelberg/014
-ENTITÄT: ortschaft
-BEZEICHNUNG: Ortschaft Vinzelberg
+ID: 540-vinzelberg/019
+ENTITÄT: ortschaftsrat
+BEZEICHNUNG: Ortschaftsrat Vinzelberg
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
-  status: Ortschaft der Hansestadt Stendal
+  mitglieder: 5 [Personen] (einschließlich Ortsbürgermeister)
   verfassung: Ortschaftsverfassung nach §§ 86 ff. der Gemeindeordnung Sachsen-Anhalt
-  ortschaftsrat_mitglieder: 5 [Mitglieder], einschließlich des Ortsbürgermeisters
 GUELTIG_AB: 2010
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 540-vinzelberg/020
+ENTITÄT: wahl
+BEZEICHNUNG: Ortschaftsratswahl 2024
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  datum: 9. Juni 2024
+  wahlberechtigte: 192
+  abgegebene_stimmen: 105
+  wahlbeteiligung: 54,69 [Prozent]
+  gewaehlt: 3 Männer und 2 Frauen
+GUELTIG_AB: 2024
+GUELTIG_BIS: 2024
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 540-vinzelberg/021
+ENTITÄT: waehlergruppe
+BEZEICHNUNG: Feuerwehr Vinzelberg
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  sitze: 4 [Sitze]
+  stimmen: 246
+  wahl: Ortschaftsratswahl 2024
+GUELTIG_AB: 2024
+GUELTIG_BIS: 2024
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 540-vinzelberg/022
+ENTITÄT: wahlbewerber
+BEZEICHNUNG: Drewitsch (Einzelbewerber)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  sitze: 1 [Sitz]
+  stimmen: 66
+  wahl: Ortschaftsratswahl 2024
+GUELTIG_AB: 2024
+GUELTIG_BIS: 2024
+IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 540-vinzelberg/015
-ENTITÄT: ortsbuergermeister
+ID: 540-vinzelberg/023
+ENTITÄT: buergermeister
 BEZEICHNUNG: Hans-Jürgen Köhn
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
   amt: Ortsbürgermeister der Ortschaft Vinzelberg
-  amtsbeginn: Kommunalwahl 2019
 GUELTIG_AB: 2019
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.95
 ---
-ID: 540-vinzelberg/016
+ID: 540-vinzelberg/024
 ENTITÄT: buergermeister
 BEZEICHNUNG: Werner Stahlberg
 FACETTE: POLITIK
@@ -192,424 +314,206 @@ EIGENSCHAFTEN:
   amt: letzter Bürgermeister der Gemeinde Vinzelberg
   gewaehlt: 2009
 GUELTIG_AB: 2009
+GUELTIG_BIS: 2010
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 540-vinzelberg/017
-ENTITÄT: ortschaftsratswahl
-BEZEICHNUNG: Ortschaftsratswahl 2024
+ID: 540-vinzelberg/025
+ENTITÄT: einwohnerentwicklung
+BEZEICHNUNG: Einwohnerzahlen Vinzelberg
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
-  wahltag: 9. Juni 2024
-  wahlberechtigte: 192
-  abgegebene_stimmen: 105
-  wahlbeteiligung: 54,69 [Prozent]
-  sitzverteilung: Wählergruppe "Feuerwehr Vinzelberg" 4 Sitze für 246 Stimmen; Einzelbewerber Drewitsch 1 Sitz für 66 Stimmen
-  zusammensetzung: 3 Männer, 2 Frauen
-GUELTIG_AB: 2024
+  einwohner_1734: 50 [Einwohner]
+  einwohner_1772: 34 [Einwohner]
+  einwohner_1790: 129 [Einwohner]
+  einwohner_1798: 133 [Einwohner]
+  einwohner_1801: 123 [Einwohner]
+  einwohner_1818: 149 [Einwohner]
+  einwohner_1840: 260 [Einwohner]
+  einwohner_1864: 311 [Einwohner]
+  einwohner_1871: 314 [Einwohner]
+  einwohner_1885: 375 [Einwohner]
+  einwohner_1892: 366 [Einwohner]
+  einwohner_1895: 343 [Einwohner]
+  einwohner_1900: 323 [Einwohner]
+  einwohner_1905: 335 [Einwohner]
+  einwohner_1910: 354 [Einwohner]
+  einwohner_1925: 371 [Einwohner]
+  einwohner_1939: 326 [Einwohner]
+  einwohner_1946: 510 [Einwohner]
+  einwohner_1964: 434 [Einwohner]
+  einwohner_1971: 442 [Einwohner]
+  einwohner_1981: 288 [Einwohner]
+  einwohner_1993: 281 [Einwohner]
+  einwohner_2006: 288 [Einwohner]
+  einwohner_2013: 238 [Einwohner]
+  einwohner_2014: 243 [Einwohner]
+  einwohner_2018: 225 [Einwohner]
+  einwohner_2019: 226 [Einwohner]
+  einwohner_2021: 228 [Einwohner]
+  einwohner_2022: 224 [Einwohner]
+  einwohner_2023: 219 [Einwohner]
+GUELTIG_AB: 1734
+GUELTIG_BIS: 2023
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.7
 ---
-ID: 540-vinzelberg/018
+ID: 540-vinzelberg/026
+ENTITÄT: gemarkung
+BEZEICHNUNG: Kröpelwarthe
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: gehörte zur Gemarkung Vinzelberg
+  zeitpunkt: noch am Ende des 19. Jahrhunderts
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 540-vinzelberg/027
 ENTITÄT: wappen
 BEZEICHNUNG: Gemeindewappen Vinzelberg
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
-  genehmigung: 19. Mai 2009 durch den Landkreis
+  genehmigt: 19. Mai 2009 durch den Landkreis
   gestaltet_von: Kommunalheraldiker Jörg Mantzsch
-  blasonierung: In Silber aus grünem Dreiberg wächst ein roter Adler; der Dreiberg ist mit einem querliegenden silbernen Schwert belegt, darüber ein blauer, silbern bordierter Schild mit einem schreitenden silbernen Dromedar
-  anlass: In Anlehnung an die Winselberg-Legende; Dreiberg und Adler deuten die politische Entwicklung aus den vormittelalterlichen Kämpfen zwischen Franken und Sachsen, Slawen und Deutschen an
-  dromedar: Element des Wappens der Familie von Kröcher
+  motiv: in Silber aus grünem Dreiberg wachsender roter Adler; der Dreiberg ist mit einem silbernen Schwert belegt; darüber ein blauer Schild mit einem schreitenden silbernen Dromedar
+  farben: Rot-Weiß
+  bedeutung_fuer_ort: Adler als märkischer Adler, Dromedar als Element des Wappens der Familie von Kröcher
+  deutung: der Dreiberg mit Schwert und Adler spiegelt die politische Genese aus den vormittelalterlichen Kämpfen zwischen Franken und Sachsen, Slawen und Deutschen
 GUELTIG_AB: 2009
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 540-vinzelberg/019
+ID: 540-vinzelberg/028
 ENTITÄT: flagge
 BEZEICHNUNG: Gemeindeflagge Vinzelberg
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
-  muster: Rot-Weiß (1:1) gestreift
-  wappen: mittig mit dem Gemeindewappen belegt
+  farben: Rot-Weiß (1:1 gestreift)
+  gestaltung: mittig mit dem Gemeindewappen belegt
+GUELTIG_AB:
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 540-vinzelberg/020
-ENTITÄT: sage
-BEZEICHNUNG: Winselberg-Legende
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  inhalt: Im Mittelalter tobte hier eine fürchterliche Schlacht, infolge derer man das Winseln der Verwundeten und Sterbenden weithin hörte
-  bezug: Der heutige Windmühlenberg nahe am Ort soll damit gemeint sein
-  genauigkeit: vermutlich
-  bedeutung_fuer_ort: Grundlage des Wappenmotivs
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 540-vinzelberg/021
-ENTITÄT: sage
-BEZEICHNUNG: Wappensage vom Dromedar
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  inhalt: Zwei Söhne der Kröcher befreiten während der Kreuzzüge eine von „Heiden“ gefangene Christin, die auf einem reich beladenen Dromedar gefangen war
-  nacherzaehlt: George Hesekiel, 1865
-  genauigkeit: vermutlich
-  vorbehalt: Sage, nicht belegt
-  bedeutung_fuer_ort: Begründung für das Dromedar im Gemeindewappen
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 540-vinzelberg/022
-ENTITÄT: berg
-BEZEICHNUNG: Windmühlenberg
-FACETTE: LAGE
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  lage: nahe am Ort
-  bezug: vermutlich gemeint in der Winselberg-Legende
-  genauigkeit: vermutlich
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
----
-ID: 540-vinzelberg/023
-ENTITÄT: adelsgeschlecht
-BEZEICHNUNG: von Kröcher
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  zugehoerigkeit: Magdeburger Uradel
-  frueh_angesiedelt: Mark Brandenburg
-  wappenbild: Kamel bzw. Dromedar, gemeinsam mit dem Geschlecht von Olvenstedt; wohl Stammesgemeinschaft
-  bedeutung_fuer_ort: einst hier begütert; Wappenelement des Gemeindewappens
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 540-vinzelberg/024
-ENTITÄT: gewaesser
-BEZEICHNUNG: Uchte
-FACETTE: LAGE
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  lage_des_ortes: Vinzelberg liegt an der oberen Uchte
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 540-vinzelberg/025
-ENTITÄT: gewaesser
-BEZEICHNUNG: Tanger
-FACETTE: LAGE
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  quelle: entspringt 2 [km] südwestlich von Vinzelberg
-  art: linker Elbe-Nebenfluss
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 540-vinzelberg/026
-ENTITÄT: landschaft
-BEZEICHNUNG: Colbitz-Letzlinger Heide
-FACETTE: LAGE
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  lage_zum_ort: südlich
-  gelaende: Das Gelände steigt von Vinzelberg aus in Richtung Süden allmählich zu ihr an
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 540-vinzelberg/027
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Dorfkirche Vinzelberg
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  konfession: evangelisch
-  bauform: neoromanische Backsteinkirche im Rundbogenstil
-  bauzeit: 1866-1867
-  veranlasst_durch: Bertha von Kröcher (Ehefrau von Friedrich Wilhelm von Kröcher)
-  vorgaengerbau: romanisch; neue Kirche auf den Fundamenten des romanischen Vorgängerbaus
-  hinweis: Die Lebensdaten der Persönlichkeit Bertha von Kröcher (1857–1922) passen zeitlich nicht zur Veranlassung 1866/67; eine gleichnamige Ehefrau ist wahrscheinlicher
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.6
----
-ID: 540-vinzelberg/028
-ENTITÄT: grabplatte
-BEZEICHNUNG: Grabplatten an der Kirche
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  standort: an der Kirche
-  zeitstellung: 16. und 17. Jahrhundert
-  beschreibung: 1868 von Adolf Matthias Hildebrandt beschrieben
-IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 540-vinzelberg/029
-ENTITÄT: friedhof
-BEZEICHNUNG: Ortsfriedhof
-FACETTE: ALLTAG
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  lage: auf dem Kirchhof
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 540-vinzelberg/030
-ENTITÄT: kirchengemeinde
-BEZEICHNUNG: Evangelische Kirchengemeinde Vinzelberg
-FACETTE: ALLTAG
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  betreuung: Pfarrbereich Kloster Neuendorf
-  kirchenkreis: Salzwedel
-  bischofssprengel: Magdeburg
-  landeskirche: Evangelische Kirche in Mitteldeutschland
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 540-vinzelberg/031
-ENTITÄT: kirchengemeinde
-BEZEICHNUNG: Evangelische Kirchengemeinde Vinzelberg
+ENTITÄT: sage
+BEZEICHNUNG: Winselberg-Sage
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
-  zugehoerigkeit_frueher: Pfarrei Käthen
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 540-vinzelberg/032
-ENTITÄT: kirchenbuecher
-BEZEICHNUNG: Älteste überlieferte Kirchenbücher
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  aeltestes_jahr: 1683
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 540-vinzelberg/033
-ENTITÄT: pfarrei
-BEZEICHNUNG: Pfarrei St. Hildegard
-FACETTE: ALLTAG
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  zustaendig_fuer: katholische Christen aus Vinzelberg
-  sitz: Gardelegen
-  dekanat: Stendal
-  bistum: Magdeburg
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 540-vinzelberg/034
-ENTITÄT: denkmal
-BEZEICHNUNG: Denkmal für die Opfer von Krieg, Vertreibung und Gewalt
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  lage: am Dorfeingang beim Dorfgemeinschaftshaus
-  zweck: Gedenken an die Opfer von Krieg, Vertreibung und Gewalt
-GUELTIG_AB: 2007
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 540-vinzelberg/035
-ENTITÄT: denkmal
-BEZEICHNUNG: Jahrtausendstein
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  lage: Dorfplatz
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 540-vinzelberg/036
-ENTITÄT: gemarkungsteil
-BEZEICHNUNG: Kröpelwarthe
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  gehoerte_zur_gemarkung: Vinzelberg
-  zeitpunkt: Ende des 19. Jahrhunderts
+  inhalt: im Mittelalter tobte hier eine fürchterliche Schlacht, infolge derer man das Winseln der Verwundeten und Sterbenden weithin hörte
+  bezug_ort: der heutige Windmühlenberg nahe am Ort soll damit gemeint sein (genauigkeit: vermutlich)
+  grund: Grundlage des Dreiberg-mit-Schwert-Motivs im Gemeindewappen (der Überlieferung nach)
+  genauigkeit: vermutlich
+GUELTIG_AB:
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.8
 ---
-ID: 540-vinzelberg/037
-ENTITÄT: schloss
-BEZEICHNUNG: Schloss Vinzelberg
-FACETTE: FREIZEIT
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  art: ehemaliges Herrenhaus eines Rittergutes (Gutshaus)
-  baustil: klassizistisch
-  bauform: rechteckiger Putzbau
-  lage: am Südende des Dorfes
-  besonderheit: Baudenkmal, 1990 und 1991 aufwändig renoviert
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 540-vinzelberg/038
-ENTITÄT: schloss
-BEZEICHNUNG: Schloss Vinzelberg
+ID: 540-vinzelberg/030
+ENTITÄT: sage
+BEZEICHNUNG: Dromedar-Wappensage
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
-  errichtet: Ende des 18. Jahrhunderts durch Minister von Ingersleben
-  umgebaut: Ende des 19. Jahrhunderts durch Ferdinand Schorbach
-  eigentuemer_bis_1945: Familie von Kröcher (ab 1816), bis zur Enteignung 1945
+  inhalt: zwei Söhne der Kröcher befreiten während der Kreuzzüge eine von „Heiden" gefangene Christin, die auf einem reich beladenen Dromedar gefangen war
+  erzaehlt_von: George Hesekiel, 1865
+  genauigkeit: vermutlich (der Sage nach)
+GUELTIG_AB: 1865
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.8
 ---
-ID: 540-vinzelberg/039
-ENTITÄT: schloss
-BEZEICHNUNG: Schloss Vinzelberg
+ID: 540-vinzelberg/031
+ENTITÄT: rittergut
+BEZEICHNUNG: Rittergut Vinzelberg (Gut Vinzelberg)
 FACETTE: ALLTAG
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
-  eigentuemer: Stiftung Uhlebüll in Niebüll
-  nutzung: Wohnheim für Menschen mit Behinderungen
-GUELTIG_AB: 1996
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 540-vinzelberg/040
-ENTITÄT: park
-BEZEICHNUNG: Schlosspark
-FACETTE: FREIZEIT
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  art: Landschaftspark
-  ausstattung: alte Bäume, ein alter Weinberg, versteckte Wege und Tümpel
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 540-vinzelberg/041
-ENTITÄT: gebaeude
-BEZEICHNUNG: Akazienhaus
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  eigentuemerin: Bertha von Kröcher
-  nutzung: Kinderheim, ab Ende des 19. Jahrhunderts von Bertha von Kröcher eingerichtet
-  weitere_nutzung: Waisenhaus, von Bertha von Kröcher betrieben
+  besitzerfamilie: von Kröcher
+  gesamtbesitz_flaeche: 2041 [ha] (Rabod von Kröcher, mit Anteilen in Staats, Volgfelde, Börgitz, Deetz, Käthen und Klinke)
+  ende_des_besitzes: Bodenreform
+GUELTIG_AB:
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.8
 ---
-ID: 540-vinzelberg/042
-ENTITÄT: waisenhaus
-BEZEICHNUNG: Waisenhaus im Akazienhaus
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  stifter: Friedrich Wilhelm von Kröcher, Landesdirektor der Altmark (Großvater von Bertha von Kröcher)
-  betrieben_von: Bertha von Kröcher
-  ort: im Akazienhaus
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 540-vinzelberg/043
-ENTITÄT: strasse
-BEZEICHNUNG: Bundesstraße 188
-FACETTE: INFRA
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  verlauf: Burgdorf – Wolfsburg – Stendal – Rathenow
-  lage_zum_ort: verläuft rund 1 [km] nördlich der Gemeinde, seit der Umgehung
-  umgehung: mehrerer Orte, darunter Vinzelberg, 2007 fertiggestellt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 540-vinzelberg/044
-ENTITÄT: strasse
-BEZEICHNUNG: Landstraße Kläden–Lüderitz
-FACETTE: INFRA
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  kreuzung: kreuzt in Vinzelberg die Bundesstraße 188
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 540-vinzelberg/045
-ENTITÄT: busverkehr
-BEZEICHNUNG: stendalbus
-FACETTE: INFRA
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  betreiber: stendalbus
-  angebot: Linienbusse und Rufbusse
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 540-vinzelberg/046
-ENTITÄT: bahnhof
-BEZEICHNUNG: Bahnhof Vinzelberg
-FACETTE: INFRA
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  entfernung: 1 [km], genauigkeit: ca.
-  lage: auf der Gemarkung des Nachbarortes Käthen
-  strecke: Bahnstrecke Berlin–Lehrte
-  linie: RB 35 nach Stendal und Wolfsburg, im Stundentakt
-  fahrzeugtyp: Alstom Coradia LINT
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 540-vinzelberg/047
+ID: 540-vinzelberg/032
 ENTITÄT: persoenlichkeit
 BEZEICHNUNG: Jordan von Kröcher
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
-  rolle: namhafter Gutsherr auf Vinzelberg
-  beruf: Politiker
-  titel_und_aemter: Wirklicher Geheimer Rat, Hauptritterschaftsdirektor, Präsident des Preußischen Abgeordnetenhauses, königlich preußischer Rittmeister, Rechtsritter im Johanniterorden
+  rolle: Namhafter Gutsherr auf Vinzelberg
+  funktionen: Politiker, Wirklicher Geheimer Rat, Hauptritterschaftsdirektor, Präsident des Preußischen Abgeordnetenhauses, königlich preußischer Rittmeister, Rechtsritter im Johanniterorden
+GUELTIG_AB:
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 540-vinzelberg/048
+ID: 540-vinzelberg/033
 ENTITÄT: persoenlichkeit
 BEZEICHNUNG: Rabod von Kröcher
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
-  rolle: Eigentümer von Vinzelberg, Nachfolger seines Vaters Jordan von Kröcher
-  gutsherr_bis: Bodenreform
-  teilnahme: Olympische Sommerspiele 1912 in Stockholm, Springreiten
-  ergebnis: Silbermedaille im Springreiten-Einzel
-  besitz: Vinzelberg mit Anteilen in Staats, Volgfelde, Börgitz, Deetz, Käthen und Klinke, gesamt 2041 [ha]
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 540-vinzelberg/049
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Bertha von Kröcher
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
-EIGENSCHAFTEN:
-  lebensdaten: 1857-1922
-  beruf: deutsche Sozialreformerin
-  herkunft: Tochter des Gardelegener Landrats Friedrich Wilhelm von Kröcher
-  bezug_zu_ort: betrieb das Akazienhaus in Vinzelberg
+  rolle: Sohn von Jordan von Kröcher, folgte ihm als Gutsherr und Eigentümer von Vinzelberg
+  olympische_teilnahme: Springreiten bei den Olympischen Sommerspielen 1912 in Stockholm
+  auszeichnung: Silbermedaille im Springreiten-Einzel
+GUELTIG_AB:
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 540-vinzelberg/050
+ID: 540-vinzelberg/034
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Johann von Vinzelberg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  rolle: Kanoniker in Stendal, Namensträger des Ortsnamens
+  erwaehnung: 1306 bezeugte er in Stendal eine Altarstiftung in der Nikolaikirche
+GUELTIG_AB: 1306
+GUELTIG_BIS: 1306
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 540-vinzelberg/035
 ENTITÄT: persoenlichkeit
 BEZEICHNUNG: August Henning von Kröcher
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
   lebensdaten: 1817-1887
-  beruf: Politiker
-  amt: Mitglied des Preußischen Herrenhauses
+  beruf: Politiker, Mitglied des Preußischen Herrenhauses
   geburtsort: Vinzelberg
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 540-vinzelberg/036
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Bertha von Kröcher (1857–1922)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1857-1922
+  beruf: deutsche Sozialreformerin
+  bezug_ort: betrieb das Akazienhaus in Vinzelberg
+GUELTIG_AB:
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 540-vinzelberg/051
+ID: 540-vinzelberg/037
 ENTITÄT: persoenlichkeit
 BEZEICHNUNG: Karl-Heinz Pahling
 FACETTE: GESCHICHTE
@@ -618,47 +522,211 @@ EIGENSCHAFTEN:
   lebensdaten: 1927-1999
   rolle: Streikführer beim Aufstand vom 17. Juni 1953 in der DDR
   geburtsort: Vinzelberg
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 540-vinzelberg/038
+ENTITÄT: gebaeude
+BEZEICHNUNG: Akazienhaus
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  eigentuemerin: Bertha von Kröcher (Tochter des Gardelegener Landrats)
+  nutzung: Kinderheim und Waisenhaus am Ende des 19. Jahrhunderts
+  lage: in Vinzelberg
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 540-vinzelberg/039
+ENTITÄT: kinderheim
+BEZEICHNUNG: Kinderheim im Akazienhaus
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  einrichtung: Bertha von Kröcher, im Akazienhaus
+  zeitpunkt: Ende des 19. Jahrhunderts
+GUELTIG_AB:
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 540-vinzelberg/052
-ENTITÄT: ort
-BEZEICHNUNG: Vinzelberg
-FACETTE: POLITIK
+ID: 540-vinzelberg/040
+ENTITÄT: waisenhaus
+BEZEICHNUNG: Waisenhaus Vinzelberg
+FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
 EIGENSCHAFTEN:
-  einwohner_1734: 50
-  einwohner_1772: 34
-  einwohner_1790: 129
-  einwohner_1798: 133
-  einwohner_1801: 123
-  einwohner_1818: 149
-  einwohner_1840: 260
-  einwohner_1864: 311
-  einwohner_1871: 314
-  einwohner_1885: 375
-  einwohner_1892: 366
-  einwohner_1895: 343
-  einwohner_1900: 323
-  einwohner_1905: 335
-  einwohner_1910: 354
-  einwohner_1925: 371
-  einwohner_1939: 326
-  einwohner_1946: 510
-  einwohner_1964: 434
-  einwohner_1971: 442
-  einwohner_1981: 288
-  einwohner_1993: 281
-  einwohner_2006: 288
-  einwohner_2013: 238
-  einwohner_2014: 243
-  einwohner_2018: 225
-  einwohner_2019: 226
-  einwohner_2021: 228
-  einwohner_2022: 224
-  einwohner_2023: 219
-GUELTIG_AB: 1734
-GUELTIG_BIS: 2023
+  stifter: Friedrich Wilhelm von Kröcher, Landesdirektor der Altmark (Großvater von Bertha von Kröcher)
+  betrieb: Bertha von Kröcher, im Akazienhaus
+GUELTIG_AB:
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.7
-```
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 540-vinzelberg/041
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Vinzelberg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  art: ehemaliges Herrenhaus eines Rittergutes (Gutshaus)
+  bauform: klassizistischer rechteckiger Putzbau
+  erbaut: Ende des 18. Jahrhunderts durch Minister von Ingersleben
+  umgebaut: Ende des 19. Jahrhunderts durch Ferdinand Schorbach
+  besitz_familie: von Kröcher, 1816 bis zur Enteignung 1945
+  lage: am Südende des Dorfes
+  status: Baudenkmal
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 540-vinzelberg/042
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Vinzelberg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  eigentuemer: Stiftung Uhlebüll in Niebüll
+  nutzung: Wohnheim für Menschen mit Behinderungen
+  renovierung: 1990-1991 aufwändig renoviert
+GUELTIG_AB: 1996
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 540-vinzelberg/043
+ENTITÄT: park
+BEZEICHNUNG: Schlosspark Vinzelberg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  art: Landschaftspark
+  ausstattung: alte Bäume, ein alter Weinberg, versteckte Wege und Tümpel
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 540-vinzelberg/044
+ENTITÄT: kirche
+BEZEICHNUNG: Evangelische Dorfkirche Vinzelberg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  baustil: neoromanische Backsteinkirche im Rundbogenstil
+  bauzeit: 1866-1867
+  veranlasst_von: Bertha von Kröcher, Ehefrau von Friedrich Wilhelm von Kröcher
+  gruendung: auf den Fundamenten des romanischen Vorgängerbaus
+  grabplatten: 16. und 17. Jahrhundert, 1868 von Adolf Matthias Hildebrandt beschrieben
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 540-vinzelberg/045
+ENTITÄT: friedhof
+BEZEICHNUNG: Ortsfriedhof Vinzelberg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  lage: auf dem Kirchhof
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 540-vinzelberg/046
+ENTITÄT: kirchengemeinde
+BEZEICHNUNG: Evangelische Kirchengemeinde Vinzelberg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  frueher_zugehoerig: Pfarrei Käthen
+  heute_betreut_von: Pfarrbereich Kloster Neuendorf im Kirchenkreis Salzwedel, Bischofssprengel Magdeburg, Evangelische Kirche in Mitteldeutschland
+  superlativ: älteste überlieferte Kirchenbücher für Vinzelberg stammen aus dem Jahr 1683
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 540-vinzelberg/047
+ENTITÄT: pfarrei
+BEZEICHNUNG: St. Hildegard (Gardelegen)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: katholische Christen in Vinzelberg; Dekanat Stendal, Bistum Magdeburg
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 540-vinzelberg/048
+ENTITÄT: denkmal
+BEZEICHNUNG: Denkmal für die Opfer von Krieg, Vertreibung und Gewalt
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  standort: Dorfeingang beim Dorfgemeinschaftshaus
+  aufgestellt: 2007
+GUELTIG_AB: 2007
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 540-vinzelberg/049
+ENTITÄT: denkmal
+BEZEICHNUNG: Jahrtausendstein
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  standort: Dorfplatz
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 540-vinzelberg/050
+ENTITÄT: landstrasse
+BEZEICHNUNG: Landstraße Kläden–Lüderitz
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  kreuzung: kreuzt in Vinzelberg die Bundesstraße 188
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 540-vinzelberg/051
+ENTITÄT: bundesstrasse
+BEZEICHNUNG: B 188
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: Burgdorf – Wolfsburg – Stendal – Rathenow
+  umgehung: mehrerer Orte, darunter Vinzelberg, 2007 fertiggestellt
+  lage: rund 1 [km] nördlich der Gemeinde
+GUELTIG_AB: 2007
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 540-vinzelberg/052
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Vinzelberg
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Vinzelberg | Wikipedia
+EIGENSCHAFTEN:
+  lage: etwa 1 [km] vom Ort entfernt, auf der Gemarkung des Nachbarortes Käthen
+  strecke: Bahnstrecke Berlin–Lehrte
+  bedienung: Regionalbahnlinie RB 35 im Stundentakt nach Stendal und Wolfsburg (Alstom Coradia LINT)
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9

@@ -1,453 +1,358 @@
 ID: 543-haemerten/001
-```text
+=== AUSGABE ===
+
 ENTITÄT: ort
 BEZEICHNUNG: Hämerten
 FACETTE: LAGE
 QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
 EIGENSCHAFTEN:
-    ortsart: Ortschaft und Ortsteil
-    landkreis: Stendal
-    bundesland: Sachsen-Anhalt
-    landschaft: Altmark
-    siedlungsform: nach Süden erweitertes Straßendorf mit Kirche
-    lage_gewaesser: am linken Ufer der Elbe
-    entfernung_tangermuende: 5 [km], nördlich von Tangermünde
-    entfernung_stendal: 9 [km], östlich von Stendal
-    nachbarorte: Staffelde (Nordwesten), Storkau (Elbe) (Norden), Tangermünde (Süden)
-    ortschaftsgliederung: umfasst das Dorf Hämerten und den Wohnplatz Bahnhof Hämerten
+  ortsart: Ortschaft und Ortsteil
+  ist_ortsteil_von: Stadt Tangermünde
+  landkreis: Stendal
+  bundesland: Sachsen-Anhalt
+  bauform: nach Süden erweitertes Straßendorf mit Kirche
+  lage: am linken Ufer der Elbe, am Elberadweg in der Altmark
+  entfernung_tangermuende: 5 [km] (nördlich von Tangermünde)
+  entfernung_stendal: 9 [km] (östlich von Stendal)
+  nachbarorte: Staffelde (Nordwesten), Storkau (Elbe) (Norden), Tangermünde (Süden)
+  erste_erwaehnung: 1150 [genauigkeit: um] (als Hamertunen in einer Besitzurkunde des St. Ludgerikloster Helmstedt)
+  namensherkunft: Herleitung vom altsächsischen „hamur“ bzw. althochdeutschen „hamar“ für „Hammer, Stein, Klippe“ [genauigkeit: nach Heinrich Sültmann]
+  gruendung_vermutung: von Niederländern begründet, „Ort am Abhang“ [genauigkeit: soll]
+  gruendung_vermutung_2: möglicherweise eine der holländischen Gründungen unter Albrecht dem Bären [genauigkeit: möglicherweise]
+GUELTIG_AB: —
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 543-haemerten/002
-ENTITÄT: ort
-BEZEICHNUNG: Hämerten
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-EIGENSCHAFTEN:
-    ersterwaehnung: 1150 (genauigkeit: um), als Hamertunen in einer Besitzurkunde des St. Ludgerikloster Helmstedt
-    weitere_namensformen: um 1160 hamerten; 1238 hamerde; 1375 Heinerde und Hemerde (Landbuch der Mark Brandenburg); 1540 hemert
-    gruendung_hypothese: möglicherweise eine der holländischen Gründungen unter Albrecht dem Bären (genauigkeit: möglicherweise); zwischen Waal und Maas existierte damals ein Ort gleichen Namens
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 543-haemerten/003
-ENTITÄT: ort
-BEZEICHNUNG: Hämerten
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-EIGENSCHAFTEN:
-    namensherkunft: vermutlich nach Heinrich Sültmann vom altsächsischen „hamur“ bzw. althochdeutschen „hamar“ für „Hammer, Stein, Klippe“; die Endung „-ten“ von der altsächsischen Endung „ithi“ (genauigkeit: vermutlich)
-    bedeutung_name: „Ort am Abhang“ (nach Sültmann)
-    gruendung_durch: Niederländer, die den Namen aus ihrer Heimat „Op-“ und „Neer-Hemert“ mitgebracht haben sollen (genauigkeit: vermutlich)
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 543-haemerten/004
-ENTITÄT: ort
-BEZEICHNUNG: Hämerten
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-GUELTIG_AB: 1448
-EIGENSCHAFTEN:
-    besitz_halbes_dorf: von Itzenplitz auf Jerchel (seit 1448 die Hälfte des Dorfes)
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 543-haemerten/005
-ENTITÄT: ort
-BEZEICHNUNG: Hämerten
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-GUELTIG_AB: 2010
-EIGENSCHAFTEN:
-    zugehoerigkeit: Ortsteil und Ortschaft der Stadt Tangermünde
-    ortschaftsverfassung: eingeführt nach §§ 86 ff. der Gemeindeordnung Sachsen-Anhalt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 543-haemerten/006
-ENTITÄT: ort
-BEZEICHNUNG: Hämerten
+ENTITÄT: bevoelkerung
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
 EIGENSCHAFTEN:
-    verwaltungsgeschichte: bis 1807 Tangermündescher Kreis, bis 1813 Kanton Tangermünde, danach Kreis Stendal; seit 1. Juli 1994 Landkreis Stendal
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 543-haemerten/007
-ENTITÄT: eingemeindung
-BEZEICHNUNG: Eingemeindung der Gemeinde Hämerten nach Tangermünde
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-GUELTIG_AB: 2010
-EIGENSCHAFTEN:
-    gemeinderatsbeschluss: 9. Juni 2009 (Gebietsänderungsvertrag)
-    genehmigung: Landkreis als untere Kommunalaufsichtsbehörde
-    wirksam_ab: 1. Januar 2010
-    aufnehmende_stadt: Tangermünde
-    vorher: selbständige Gemeinde bis 31. Dezember 2009, danach Ortschaft; zuvor Verwaltungsgemeinschaft Tangermünde (inzwischen aufgelöst)
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 543-haemerten/008
-ENTITÄT: ortschaftsrat
-BEZEICHNUNG: Ortschaftsrat Hämerten
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-GUELTIG_AB: 2010
-EIGENSCHAFTEN:
-    mitglieder: 9 (vorerst, einschließlich Ortsbürgermeister), bei Bildung nach der Eingemeindung
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 543-haemerten/009
-ENTITÄT: ortschaftsratswahl
-BEZEICHNUNG: Ortschaftsratswahl 2024
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-EIGENSCHAFTEN:
-    datum: 9. Juni 2024
-    sieger: Wählergemeinschaft Hämerten (alle 7 möglichen Sitze)
-    gewaehlte_ortschaftsraetinnen: 3
-    gewaehlte_ortschaftsraete: 4
-    wahlberechtigte: 183
-    abgegebene_stimmen: 149
-    wahlbeteiligung: 81,42 [Prozent]
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 543-haemerten/010
-ENTITÄT: ortsbuergermeister
-BEZEICHNUNG: Astrid Baklarz
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-GUELTIG_AB: 2019
-EIGENSCHAFTEN:
-    amt: Ortsbürgermeisterin der Ortschaft Hämerten
-    gewaehlt: Wahl im Jahre 2019
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 543-haemerten/011
-ENTITÄT: ortsbuergermeister
-BEZEICHNUNG: Christine Bahr
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-GUELTIG_AB: 2014
-GUELTIG_BIS: 2017
-EIGENSCHAFTEN:
-    amt: Ortsbürgermeisterin der Ortschaft Hämerten
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 543-haemerten/012
-ENTITÄT: buergermeister
-BEZEICHNUNG: Annedore Voß
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-GUELTIG_BIS: 2009
-EIGENSCHAFTEN:
-    superlativ: letzte Bürgermeisterin der Gemeinde Hämerten
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 543-haemerten/013
-ENTITÄT: einwohnerentwicklung
-BEZEICHNUNG: Einwohnerentwicklung Hämerten
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-EIGENSCHAFTEN:
-    einwohner_1734: 162
-    einwohner_1801: 205
-    einwohner_1925: 368
-    einwohner_1946: 513
-    einwohner_1993: 186
-    einwohner_2006: 211
-    einwohner_2010: 208
-    einwohner_2023: 235
+  einwohner_2023: 235 [Einwohner]
+  einwohner_1946: 513 [Einwohner]
+GUELTIG_AB: 2023
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.7
 ---
-ID: 543-haemerten/014
-ENTITÄT: kirchengemeinde
-BEZEICHNUNG: Evangelische Kirchengemeinde Hämerten
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-EIGENSCHAFTEN:
-    frueher: eigene Pfarrei Hämerten
-    betreut_durch: Pfarrbereich Tangermünde im Kirchenkreis Stendal, Bischofssprengel Magdeburg, Evangelische Kirche in Mitteldeutschland
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 543-haemerten/015
-ENTITÄT: kirchenbuch
-BEZEICHNUNG: Kirchenbücher der Kirchengemeinde Hämerten
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-EIGENSCHAFTEN:
-    aelteste_ueberlieferte_kirchenbuecher: 1695
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 543-haemerten/016
-ENTITÄT: pfarrei
-BEZEICHNUNG: St. Elisabeth (Tangermünde)
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-EIGENSCHAFTEN:
-    zustaendig_fuer: katholische Christen in Hämerten
-    dekanat: Stendal
-    bistum: Magdeburg
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 543-haemerten/017
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Dorfkirche Hämerten
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-EIGENSCHAFTEN:
-    bauform: achteckige Chorturmkirche
-    bauweise: Feldstein mit Backsteineinzelheiten
-    lage: mitten im Ortsfriedhof
-    faelldatum_eichendachwerk: 1191 (genauigkeit: um etwa), aus dendrochronologischer Untersuchung zweier Proben mit Waldkante des Eichen-Dachwerks des Kirchenschiffs
-    superlativ: Dachstuhl ist die älteste erhaltene hölzerne Stabkonstruktion in Deutschland
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 543-haemerten/018
-ENTITÄT: friedhof
-BEZEICHNUNG: Ortsfriedhof Hämerten
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-EIGENSCHAFTEN:
-    einfassung: Findlingsmauer mit Backsteintorbogen
-    lage: um die Dorfkirche herum
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 543-haemerten/019
-ENTITÄT: denkmal
-BEZEICHNUNG: Kriegerdenkmal Hämerten
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-EIGENSCHAFTEN:
-    gedenken_an: Gefallene des Ersten und Zweiten Weltkriegs
-    standort: an der Kirche
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 543-haemerten/020
-ENTITÄT: denkmal
-BEZEICHNUNG: Preußischer Rundsockelstein
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-EIGENSCHAFTEN:
-    schutz: Denkmalschutz
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 543-haemerten/021
-ENTITÄT: denkmal
-BEZEICHNUNG: Preußischer Ganzmeilenobelisk
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-EIGENSCHAFTEN:
-    schutz: Denkmalschutz
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 543-haemerten/022
-ENTITÄT: sage
-BEZEICHNUNG: Sage von den Riesen an der Elbe
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-EIGENSCHAFTEN:
-    erzaehlt_von: Hanns H. F. Schmidt (1994); Lehrer Lühe (1908)
-    inhalt: Zwei Riesen wollen sich an der Elbe ansiedeln; Merten baut an den Elbwiesen, der andere auf dem hohen Ufer. Bei Hochwasser ruft der andere: „He, Merten!“
-    namensherkunft: Der Name Hämerten geht auf den Ruf „He, Merten!“ zurück, mit dem der Riese seinen Kameraden rief (genauigkeit: der Sage nach)
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 543-haemerten/023
-ENTITÄT: deich
-BEZEICHNUNG: Elbedeich bei Hämerten
-FACETTE: INFRA
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-EIGENSCHAFTEN:
-    bedeutung_fuer_ort: von großer Bedeutung; schützt bei Hochwasser die Stadt Stendal und die gesamte Uchteniederung
-    grund_lastenverteilung: Die Lasten der Deicherhaltung und Deichsanierung wurden auf alle gefährdeten Ortschaften verteilt, weil alle gefährdet waren
-    deichordnung: bereits 1695 in der Altmark
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 543-haemerten/024
-ENTITÄT: hochwasser
-BEZEICHNUNG: Elbhochwasser 1425
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-EIGENSCHAFTEN:
-    jahr: 1425
-    folge: Der Elbdeich hielt den Wassermassen nicht stand; auch Stendal wurde überflutet
-    zeugnis: ein Fisch in der Stendaler Marienkirche
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 543-haemerten/025
-ENTITÄT: ereignis
-BEZEICHNUNG: Plünderung im Dreißigjährigen Krieg
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-EIGENSCHAFTEN:
-    zeit: Dreißigjähriger Krieg
-    taeter: Dänen, die bei Tangermünde lagerten (genauigkeit: vermutlich)
-    betroffen: Hämerten (soll geplündert worden sein)
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 543-haemerten/026
-ENTITÄT: ritterhof
-BEZEICHNUNG: Ritterhof in Hämerten
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-GUELTIG_AB: 1375
-GUELTIG_BIS: 1587
-EIGENSCHAFTEN:
-    besitzer: Familie von Buchholz
-    besitzwechsel: 1587 an den Rat der Stadt Stendal
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 543-haemerten/027
-ENTITÄT: ritterhof
-BEZEICHNUNG: zwei später gegründete Ritterhöfe derer von Buchholz
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-GUELTIG_AB: 1657
-EIGENSCHAFTEN:
-    anzahl: 2
-    besitzwechsel: 1657 an den Rat der Stadt Stendal
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 543-haemerten/028
-ENTITÄT: patronatsrecht
-BEZEICHNUNG: Patronatsrecht über die Kirche Hämerten
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-EIGENSCHAFTEN:
-    inhaber: von Itzenplitz auf Jerchel und Rat der Stadt Stendal
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 543-haemerten/029
-ENTITÄT: faehre
-BEZEICHNUNG: Fiskalische Fähranstalt bei Hämerten
-FACETTE: INFRA
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-GUELTIG_BIS: 1873
-EIGENSCHAFTEN:
-    betrieb_eingestellt: 1. Oktober 1873
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 543-haemerten/030
-ENTITÄT: eisenbahnbruecke
-BEZEICHNUNG: Elbebrücke Hämerten
-FACETTE: INFRA
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-GUELTIG_AB: 1871
-EIGENSCHAFTEN:
-    ueberquert: Elbe, mit Schnellfahrstrecke Hannover–Berlin und Lehrter Bahn
-    superlativ: einzige Eisenbahnbrücke über die Elbe auf dem über 100 Kilometer langen Abschnitt zwischen Magdeburg und Wittenberge
-    inbetriebnahme: 1871
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 543-haemerten/031
-ENTITÄT: bahnhof
+ID: 543-haemerten/003
+ENTITÄT: wohnplatz
 BEZEICHNUNG: Bahnhof Hämerten
-ORTSTEIL_BEZUG: Bahnhof Hämerten
 FACETTE: INFRA
 QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
 EIGENSCHAFTEN:
-    regionalbahnlinie: RB 34
-    takt: zweistündlich
-    betreiber: HANS
-    verlauf: Rathenow – Großwudicke – Schönhausen (Elbe) – Stendal
+  zugehoerigkeit: Ortschaft Hämerten
+  art: Wohnplatz
+  bahnverbindung: Regionalbahnlinie RB 34 von Rathenow über Großwudicke und Schönhausen (Elbe) nach Stendal, betrieben von der HANS
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.8
 ---
-ID: 543-haemerten/032
+ID: 543-haemerten/004
+ENTITÄT: fluss
+BEZEICHNUNG: Elbe
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
+EIGENSCHAFTEN:
+  lage_zum_ort: Hämerten liegt am linken Ufer der Elbe
+  bedeutung_fuer_ort: Grundlage des Elbedeichs bei Hämerten und Ufer der Eisenbahnbrücke Hämerten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 543-haemerten/005
 ENTITÄT: schutzgebiet
 BEZEICHNUNG: FFH-Gebiet Elbaue zwischen Derben und Schönhausen
 FACETTE: LAGE
 QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
 EIGENSCHAFTEN:
-    typ: Fauna-Flora-Habitat-Gebiet
-    lage: beginnt östlich des Dorfes
-    teil_von: Biosphärenreservat Mittelelbe
+  lage: östlich des Dorfes beginnend
+  teil_von: Biosphärenreservat Mittelelbe
+  art: Fauna-Flora-Habitat-Gebiet
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.8
 ---
-ID: 543-haemerten/033
-ENTITÄT: radweg
-BEZEICHNUNG: Elberadweg
-FACETTE: FREIZEIT
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
-EIGENSCHAFTEN:
-    lage_ort: Hämerten liegt am Elberadweg
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 543-haemerten/034
-ENTITÄT: grabhuegel
-BEZEICHNUNG: Zwei Grabhügel bei Hämerten
+ID: 543-haemerten/006
+ENTITÄT: deich
+BEZEICHNUNG: Elbedeich bei Hämerten
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
 EIGENSCHAFTEN:
-    anzahl: 2
-    erwaehnung: 1753 durch Johann Christoph Becmann und Bernhard Ludwig Beckmann
-    deutung: Prediger Martin Christian Hübener aus Krusemark behauptete, es seien Trophäen des Claudius Drusius (genauigkeit: behauptet)
+  bedeutung_fuer_ort: von großer Bedeutung; schützt bei Hochwasser die Stadt Stendal und die gesamte Uchteniederung
+  deichbruch: 1425 (die Elbe-Wassermassen hielten dem Deich nicht stand; auch Stendal wurde überflutet)
+  zeugnis: ein Fisch in der Stendaler Marienkirche erinnert an das Hochwasser von 1425
+  lastenverteilung: Kosten der Deicherhaltung auf alle gefährdeten Ortschaften verteilt
+  deichordnung_altmark: bereits 1695 vorhanden
+GUELTIG_AB: 1425
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 543-haemerten/035
+ID: 543-haemerten/007
+ENTITÄT: kirche
+BEZEICHNUNG: evangelische Dorfkirche Hämerten
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
+EIGENSCHAFTEN:
+  bauform: achteckige Chorturmkirche
+  baumaterial: Feldsteinbau mit Backsteineinzelheiten
+  standort: mitten im Ortsfriedhof
+  dachwerk_faelldatum: 1191 [genauigkeit: um etwa] (dendrochronologische Untersuchung der Eichen des Kirchenschiffs)
+  superlativ: „die älteste erhaltene hölzerne Stabkonstruktion in Deutschland“ (Dachstuhl des Kirchenschiffs)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 543-haemerten/008
+ENTITÄT: kirchengemeinde
+BEZEICHNUNG: evangelische Kirchengemeinde Hämerten
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
+EIGENSCHAFTEN:
+  status: früher Pfarrei Hämerten; heute betreut vom Pfarrbereich Tangermünde im Kirchenkreis Stendal (Bischofssprengel Magdeburg, Evangelische Kirche in Mitteldeutschland)
+  aelteste_kirchenbuecher: 1695
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 543-haemerten/009
+ENTITÄT: pfarrei
+BEZEICHNUNG: Pfarrei St. Elisabeth
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
+EIGENSCHAFTEN:
+  sitz: Tangermünde (Dekanat Stendal, Bistum Magdeburg)
+  zustaendig_fuer: katholische Christen aus Hämerten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 543-haemerten/010
+ENTITÄT: friedhof
+BEZEICHNUNG: Ortsfriedhof Hämerten
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
+EIGENSCHAFTEN:
+  umgebung: Findlingsmauer mit Backsteintorbogen
+  kirche: die Dorfkirche steht mitten auf dem Friedhof
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 543-haemerten/011
+ENTITÄT: denkmal
+BEZEICHNUNG: Kriegerdenkmal
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
+EIGENSCHAFTEN:
+  zweck: Gedenken an die Gefallenen des Ersten und Zweiten Weltkriegs
+  standort: an der Kirche
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 543-haemerten/012
+ENTITÄT: denkmal
+BEZEICHNUNG: preußischer Rundsockelstein
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
+EIGENSCHAFTEN:
+  schutzstatus: Denkmalschutz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 543-haemerten/013
+ENTITÄT: denkmal
+BEZEICHNUNG: preußischer Ganzmeilenobelisk
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
+EIGENSCHAFTEN:
+  schutzstatus: Denkmalschutz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 543-haemerten/014
+ENTITÄT: sage
+BEZEICHNUNG: Sage von den Riesen an der Elbe
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
+EIGENSCHAFTEN:
+  inhalt: Zwei Riesen wollten sich auf der altmärkischen Seite der Elbe ansiedeln; Merten baute am Elbwiesen, der andere auf dem hohen Ufer. Bei einem Hochwasser rief er „He, Merten!“, worauf sie sich über den Platz einigten.
+  namensherkunft: Das Dorf wurde nach dem Ruf „He, Merten!“ benannt, später als Hämerten bzw. Hemerten geschrieben [genauigkeit: der Sage nach]
+  erzaehlt_von: Hanns H. F. Schmidt (1994), Lehrer Lühe (1908)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 543-haemerten/015
+ENTITÄT: bruecke
+BEZEICHNUNG: Elbebrücke Hämerten
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
+EIGENSCHAFTEN:
+  art: Eisenbahnüberführung über die Elbe
+  superlativ: einzige Eisenbahnbrücke über die Elbe auf dem über 100 Kilometer langen Abschnitt zwischen Magdeburg und Wittenberge
+  verkehrswege: Schnellfahrstrecke Hannover–Berlin und Lehrter Bahn
+GUELTIG_AB: 1871
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 543-haemerten/016
+ENTITÄT: faehre
+BEZEICHNUNG: fiskalische Fähranstalt bei Hämerten
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
+EIGENSCHAFTEN:
+  betrieb_eingestellt: 1873 (1. Oktober)
+GUELTIG_BIS: 1873
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 543-haemerten/017
+ENTITÄT: ritterhof
+BEZEICHNUNG: Ritterhof Hämerten
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
+EIGENSCHAFTEN:
+  besitzer: Familie von Buchholz
+  schicksal: fiel danach an den Rat der Stadt Stendal; ebenso zwei später gegründete Ritterhöfe derer von Buchholz (1657)
+GUELTIG_AB: 1375
+GUELTIG_BIS: 1587
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 543-haemerten/018
+ENTITÄT: grundherrschaft
+BEZEICHNUNG: Familie von Itzenplitz auf Jerchel
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
+EIGENSCHAFTEN:
+  besitz: die Hälfte des Dorfes
+  patronatsrecht: gemeinsam mit dem Rat der Stadt Stendal
+GUELTIG_AB: 1448
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 543-haemerten/019
+ENTITÄT: plünderung
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
+EIGENSCHAFTEN:
+  zeitraum: Dreißigjähriger Krieg
+  ausloeser: dänische Truppen lagerten bei Tangermünde
+  beschreibung: Hämerten soll von den Dänen geplündert worden sein [genauigkeit: soll]
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 543-haemerten/020
 ENTITÄT: graeberfeld
 BEZEICHNUNG: La-Tène-Zeit-Gräberfeld auf dem Hermsberge
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
 EIGENSCHAFTEN:
-    zeit: La-Tène-Zeit
-    lage: nördlich von Hämerten, unweit des Ortsausgangs zwischen Storkauer Weg und dem Abhang zur Elbe
-    fruehere_grabung: 1828 erfolglose Grabungen durch Pastor Heinzelmann
-    ausgrabung: 1903 (erfolgreich)
-    befunde: Funde aus 18 Gräbern, 1905 durch Paul Kupka beschrieben und gezeichnet (Funde von Carl Hartwich)
+  epoche: La-Tène-Zeit
+  lage: nördlich von Hämerten, unweit des Ortsausgangs zwischen Storkauer Weg und Abhang zur Elbe
+  ausgrabung_1903: erfolgreich
+  dokumentation: Paul Kupka beschrieb und zeichnete 1905 die Funde aus 18 Gräbern (Carl Hartwich)
+  vorgeschichte: Pastor Heinzelmann hatte schon 1828 erfolglos gegraben
+GUELTIG_AB: 1903
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 543-haemerten/021
+ENTITÄT: grabhuegel
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
+EIGENSCHAFTEN:
+  anzahl: 2
+  erstmals_berichtet: 1753 (Johann Christoph Becmann und Bernhard Ludwig Beckmann)
+  deutung: Prediger Martin Christian Hübener behauptete, es seien Trophäen des Claudius Drusius [genauigkeit: behauptet]
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 543-haemerten/022
+ENTITÄT: fundstelle
+BEZEICHNUNG: spätrömische Funde Hämerten
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
+EIGENSCHAFTEN:
+  zeitraum: Fünfziger und Sechziger Jahre des 20. Jahrhunderts (spätrömische Zeit)
+  funde: keramische Gefäße und eine Fibel
+  aufbewahrung: Altmärkisches Museum in Stendal
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 543-haemerten/023
+ENTITÄT: fundstelle
+BEZEICHNUNG: slawische Grubenhäuser Hämerten
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
+EIGENSCHAFTEN:
+  zeitraum: 7. bis 10. Jahrhundert
+  fund: bei Schachtarbeiten auf einem Privatgrundstück
+GUELTIG_AB: 1978
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 543-haemerten/024
+ENTITÄT: eingemeindung
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
+EIGENSCHAFTEN:
+  aufnehmende_stadt: Stadt Tangermünde
+  beschluss_gemeinderat: 9. Juni 2009 (Gebietsänderungsvertrag)
+  genehmigt_durch: Landkreis Stendal als untere Kommunalaufsichtsbehörde
+  ortschaftsverfassung: eingeführt nach §§ 86 ff. der Gemeindeordnung Sachsen-Anhalt
+  verwaltungsgemeinschaft: Tangermünde (bis 31.12.2009, inzwischen aufgelöst)
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 543-haemerten/025
+ENTITÄT: ortschaftsrat
+BEZEICHNUNG: Ortschaftsrat Hämerten
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
+EIGENSCHAFTEN:
+  gruendung_mitglieder: 9 (vorerst, einschließlich Ortsbürgermeister)
+  wahl_2024_sieger: Wählergemeinschaft Hämerten
+  wahl_2024_sitze: 7 (alle möglichen Sitze; 3 Ortschaftsrätinnen, 4 Ortschaftsräte)
+  wahl_2024_wahlberechtigte: 183
+  wahl_2024_wahlbeteiligung: 81,42 [%]
+GUELTIG_AB: 2024
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 543-haemerten/026
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Astrid Baklarz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
+EIGENSCHAFTEN:
+  amt: Ortsbürgermeisterin der Ortschaft Hämerten
+GUELTIG_AB: 2019
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 543-haemerten/027
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Christine Bahr
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
+EIGENSCHAFTEN:
+  amt: Ortsbürgermeisterin der Ortschaft Hämerten
+GUELTIG_AB: 2014
+GUELTIG_BIS: 2017
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 543-haemerten/036
-ENTITÄT: fund
-BEZEICHNUNG: Spätrömische Funde Hämerten
-FACETTE: GESCHICHTE
+ID: 543-haemerten/028
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Annedore Voß
+FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
 EIGENSCHAFTEN:
-    zeit: spätrömische Zeit
-    geborgen: 1950-1969 (genauigkeit: ca.)
-    gegenstaende: keramische Gefäße und eine Fibel
-    verbleib: Altmärkisches Museum Stendal
+  amt: letzte Bürgermeisterin der Gemeinde Hämerten (vor der Eingemeindung 2010)
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 543-haemerten/037
-ENTITÄT: fund
-BEZEICHNUNG: Slawische Grubenhäuser
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Hämerten | Wikipedia
+ID: 543-haemerten/029
+ENTITÄT: verein
+BEZEICHNUNG: Altmärker Motorsportfreunde Tangermünde e.V.
+ORTSTEIL_BEZUG: Hämerten
+FACETTE: FREIZEIT
+QUELLE: https://www.tangermuende.de/de/vereinsverzeichnis.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-    datierung: 7.-10. Jahrhundert
-    entdeckt: Ende der 1970er Jahre bei Schachtarbeiten auf einem Privatgrundstück
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-```
+  sitz: OT Hämerten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5

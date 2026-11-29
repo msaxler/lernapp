@@ -99162,6 +99162,697 @@ window.QA_DATEN = {
 "km_vom_vorigen": 13.3
 },
 {
+"slug": "535-miesterhorst",
+"name": "Miesterhorst",
+"lat": 52.46056,
+"lon": 11.14167,
+"karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Ableger von Mieste auf trockenem Horst",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Miesterhorst",
+"steckbrief": "Dorf mit rund 700 Einwohnern im Westen der Altmark, 25 km östlich von Wolfsburg.",
+"frage": "Wie entstand Miesterhorst nach der Ortsgeschichte vermutlich?",
+"optionen": [
+"Händler gründeten es als Rastplatz an der Ohre.",
+"Müller siedelten sich am Wilhelmskanal an.",
+"Mieste gründete es als Kolonie auf einem Horst.",
+"Jäger siedelten bei einem Adlerhorst im Drömling."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Der Adlerhorst liegt nahe, weil Horst heute meist ein Greifvogelnest meint. Miesterhorst entstand aber vermutlich als Kolonie von Mieste auf einem der Horste im Drömling, also auf einer etwas höheren, trockenen Stelle in der Niederung. Ein alter Beleg nennt den Ort schlicht „Dorff Horst“. Im Namen steckt also beides: das Mutterdorf Mieste und der trockene Platz im nassen Land. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Miesterhorst",
+"faktencheck": "unsicher",
+"id": "535-miesterhorst/v0.9/2",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "alter Knüppeldamm durch die Niederung",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Miesterhorst",
+"steckbrief": "Ortsteil von Gardelegen mit rund 700 Einwohnern, 25 km östlich von Wolfsburg.",
+"frage": "Schon 1367 wird Miesterhorst zusammen mit einem Bauwerk erwähnt. Was war das?",
+"optionen": [
+"Es war eine Wassermühle am Dorfbach.",
+"Es war eine kleine Wasserburg.",
+"Es war eine Holzbrücke über den Fluss.",
+"Es war ein Damm aus Holzknüppeln."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Mühle oder Burg liegen nahe, weil frühe Erwähnungen von Dörfern oft daran hängen. Hier war es ein Knüppeldamm, ein Weg aus quer gelegten Holzstämmen. Er führte in westlicher Richtung über den Taterberg nach Bergfriede. Solche Dämme machten nassen Niederungsboden wie im Drömling überhaupt erst passierbar; Taterberg gehörte bis zur Eingemeindung zur Gemeinde Miesterhorst. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Miesterhorst",
+"faktencheck": "unsicher",
+"id": "535-miesterhorst/v0.9/3",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Dorf im Naturschutzgebiet Ohre-Drömling",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Miesterhorst",
+"steckbrief": "Ortsteil von Gardelegen mit rund 700 Einwohnern, 25 km östlich von Wolfsburg.",
+"frage": "Miesterhorst liegt mitten in einem großen Schutzgebiet. Zu welcher Landschaft gehört der Ort?",
+"optionen": [
+"Er liegt in der Niederung des Drömlings.",
+"Er liegt am Rand der Magdeburger Börde.",
+"Er liegt in einem Ausläufer der Letzlinger Heide.",
+"Er liegt am Südrand der Lüneburger Heide."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Die Börde liegt nahe, weil das elf Kilometer entfernte Oebisfelde zum Landkreis Börde gehört. Miesterhorst liegt aber in der Niederung des Drömlings, die Sachsen-Anhalt 2019 vom Naturpark zum Biosphärenreservat Drömling erhoben hat. Beim Vorbeifahren sieht man auf knapp 60 Metern Höhe flaches Land mit Gräben; im Südosten fließt der Wilhelmskanal. Richtig war 1.",
+"quelle": "Landesarchiv Sachsen-Anhalt; Wikipedia, de.wikipedia.org/wiki/Miesterhorst",
+"faktencheck": "korrigiert",
+"id": "535-miesterhorst/v0.9/4",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "eigener Bahnhof an der Lehrter Bahn",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Miesterhorst",
+"steckbrief": "Ortsteil von Gardelegen mit rund 700 Einwohnern, 25 km östlich von Wolfsburg.",
+"frage": "Miesterhorst hat einen eigenen Bahnhof. An welcher Strecke liegt er?",
+"optionen": [
+"Er liegt an der Strecke Magdeburg–Wittenberge.",
+"Er liegt an der Strecke Berlin–Lehrte.",
+"Er liegt an der Strecke Braunschweig–Magdeburg.",
+"Er liegt an der Strecke Hamburg–Berlin."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Magdeburg–Wittenberge liegt nahe, weil diese Strecke ebenfalls durch die Altmark führt. Der Bahnhof Miesterhorst liegt aber an der Bahnstrecke Berlin–Lehrte, deren Westende bei Hannover liegt. Für einen Ortsteil mit rund 700 Einwohnern ist ein eigener Bahnhof viel; der Wohnplatz Am Bahnhof trägt ihn sogar im Namen. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Miesterhorst",
+"faktencheck": "bestätigt",
+"id": "535-miesterhorst/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Kriegerdenkmal mit Gefallenem napoleonischer Kriege",
+"rang": 7,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Miesterhorst",
+"steckbrief": "Dorf mit rund 700 Einwohnern, heute Ortsteil von Gardelegen, 25 km östlich von Wolfsburg.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Das Kriegerdenkmal ehrt nur Tote des Zweiten Weltkriegs.",
+"Unter Napoleon gehörte der Ort zum Kanton Mieste.",
+"Die Dorfkirche ist ein Fachwerkbau mit Backsteinturm."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Napoleon klingt nach Lüge, doch der Ort gehörte damals zum Kanton Mieste im Königreich Westphalen. Gelogen war das Denkmal: Es erinnert an Gefallene des Ersten Weltkriegs, des Krieges 1870/71 und an einen Gefallenen der napoleonischen Kriege. Die Toten des Zweiten Weltkriegs nennt eine Namenstafel an der Kirche. Denkmal und Kirchentafel teilen sich so die Erinnerung. Die Lüge war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Miesterhorst",
+"faktencheck": "unsicher",
+"id": "535-miesterhorst/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "viel Fläche für wenige Menschen",
+"rang": 6,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Miesterhorst",
+"steckbrief": "Ortsteil von Gardelegen mit rund 700 Einwohnern, 25 km östlich von Wolfsburg.",
+"frage": "Wie groß ist die Fläche von Miesterhorst?",
+"optionen": [
+"unter 5 km²",
+"5 bis unter 10 km²",
+"10 bis unter 20 km²",
+"20 km² und mehr"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Bei rund 700 Einwohnern (Stand 2006) denkt man an ein kompaktes Dorf mit wenig Land. Miesterhorst umfasst aber 22,64 Quadratkilometer. Das sind nur rund 32 Einwohner je Quadratkilometer: viel Fläche für wenige Häuser. Richtig war 4.",
+"quelle": "Wikidata P2046 (Fläche); Wikidata P1082, Stand 2006 (Einwohner)",
+"faktencheck": "bestätigt",
+"id": "535-miesterhorst/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Wappen zeigt die Wasserlandschaft",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Miesterhorst",
+"steckbrief": "Ortsteil von Gardelegen mit rund 700 Einwohnern, 25 km östlich von Wolfsburg.",
+"frage": "Unten im Wappen von Miesterhorst liegt ein blauer Wellenstreifen. Wofür steht er?",
+"optionen": [
+"Er erinnert an ein verheerendes Hochwasser.",
+"Er steht für Flüsse und Kanäle der Umgebung.",
+"Er steht für die Fischerei der Dorfbewohner.",
+"Er erinnert an eine heilkräftige Quelle."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Hochwasser liegt nahe, weil man in einer flachen Niederung zuerst an Überschwemmungen denkt. Die Wellen stehen aber für die vielen Flüsse und Kanäle des Drömlings. Die Eiche darüber ist die Friedenseiche des Ortes, die grünen Ähren stehen für Weiden, Wiesen und Wälder. So zeigt das Wappen die Landschaft, durch die man bei Miesterhorst fährt: grün und von Wasser durchzogen. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Miesterhorst",
+"faktencheck": "unsicher",
+"id": "535-miesterhorst/v0.9/8",
+"tisch": false
+}
+],
+"anschluss_von": "224-oebisfelde",
+"anschluss": [
+"Miesterhorst liegt elf Kilometer nordöstlich von Oebisfelde.",
+"Die AfD holte 2025 in Gardelegen und Oebisfelde-Weferlingen gleich viel."
+],
+"anschluesse": {
+"224-oebisfelde": [
+"Miesterhorst liegt elf Kilometer nordöstlich von Oebisfelde.",
+"Die AfD holte 2025 in Gardelegen und Oebisfelde-Weferlingen gleich viel."
+]
+},
+"ags": "15081135",
+"ortsteil": true,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Miesterhorst liegt knapp 60 Meter hoch in der Drömlingsniederung, im Naturschutzgebiet Ohre-Drömling, 25 km östlich von Wolfsburg."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Vermutlich als Kolonie von Mieste auf einem Horst entstanden; seit 2011 Ortsteil der Hansestadt Gardelegen."
+},
+{
+"facette": "ALLTAG",
+"text": "Rund 700 Einwohner (Stand 2006) auf knapp 23 Quadratkilometern, also nur gut 30 Menschen je Quadratkilometer."
+},
+{
+"facette": "FREIZEIT",
+"text": "Vereine wie FSV 77, Jagdgesellschaft und Reit- und Fahrverein; ein Kriegerdenkmal steht in der Ortsmitte."
+},
+{
+"facette": "INFRA",
+"text": "Eigener Bahnhof an der Strecke Berlin–Lehrte, Lage an der Bundesstraße 188, Linienverkehr der PVGS nach Gardelegen."
+},
+{
+"facette": "POLITIK",
+"text": "Bei der Ortschaftsratswahl 2019 gewann die Wählergruppe Miesterhorst alle sieben Sitze."
+}
+],
+"km_vom_vorigen": 11.2
+},
+{
+"slug": "536-mieste",
+"name": "Mieste",
+"lat": 52.47889,
+"lon": 11.20278,
+"karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Name als Weg durch den Drömling",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Mieste",
+"steckbrief": "Stadtteil von Gardelegen mit rund 2.300 Einwohnern, 29 km östlich von Wolfsburg.",
+"frage": "Woher kommt der Ortsname Mieste nach der Deutung von Franz Mertens?",
+"optionen": [
+"Er soll Dammstraße oder Knüppeldamm bedeuten.",
+"Er soll vom Mist der Viehweiden kommen.",
+"Er soll eine Kartoffelmiete bezeichnen.",
+"Er soll einen heiligen Hain bezeichnen."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Der Klang legt Mist oder eine Kartoffelmiete nahe, doch Deutungen nach dem Klang liegen bei Ortsnamen oft daneben. Nach Franz Mertens kommt Mieste vom dravänischen „müöst“ oder „müst“ für Dammstraße, Knüppeldamm, Brücke; Dravänisch war eine slawische Sprache. So verstanden trägt Mieste den „Weg durch den Drömling“ im Namen. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Mieste",
+"faktencheck": "unsicher",
+"id": "536-mieste/v0.9/1",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Sandsteinturm auf Fachwerkkirche",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Mieste",
+"steckbrief": "Stadtteil von Gardelegen mit rund 2.300 Einwohnern, 29 km östlich von Wolfsburg.",
+"frage": "Das Schiff der evangelischen Dorfkirche von Mieste ist in Fachwerk gebaut. Wie sieht ihr Turm aus?",
+"optionen": [
+"Er ist ein schlanker Fachwerkturm wie das Schiff.",
+"Er ist ein übergroßer Sandsteinturm, der an rheinische Romanik erinnert.",
+"Er ist ein gedrungener Backsteinturm in Backsteingotik.",
+"Es gibt nur einen barocken Dachreiter aus Holz."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Zu einer Fachwerkkirche erwartet man einen Turm aus Holz, schlank oder als Dachreiter. In Mieste steht aber ein massiver Turm aus Bruchsandstein, der an die rheinische Romanik erinnert – einen Stil, den man eher am Rhein sucht als in der Altmark. Er ist überproportioniert: Das Fachwerkschiff erreicht nur etwa ein Drittel seiner Höhe. Wer sich Mieste nähert, sieht den Turm schon von weitem. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Mieste",
+"faktencheck": "korrigiert",
+"id": "536-mieste/v0.9/2",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Dorf neben der einstigen Sumpfniederung",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Mieste",
+"steckbrief": "Stadtteil von Gardelegen mit rund 2.300 Einwohnern, 29 km östlich von Wolfsburg.",
+"frage": "Mieste liegt zwischen Drömling und Colbitz-Letzlinger Heide. Was war der Drömling bis ins 18. Jahrhundert?",
+"optionen": [
+"Er war eine trockene Sandheide mit Kiefern.",
+"Er war ein geschlossener Buchenwald.",
+"Er war eine unzugängliche Sumpfniederung.",
+"Er war fruchtbares, offenes Ackerland."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Die Heide liegt nahe, denn Mieste liegt zwischen Drömling und Colbitz-Letzlinger Heide – doch die Heide ist die andere Nachbarlandschaft. Der Drömling war bis zu seiner Trockenlegung im 18. und 19. Jahrhundert eine unzugängliche Sumpfniederung. Erst Gräben und Dämme machten aus ihm Wiesen und Äcker. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Mieste; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "536-mieste/v0.9/3",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Kartoffelflockenfabrik der Bauern",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Mieste",
+"steckbrief": "Stadtteil von Gardelegen mit rund 2.300 Einwohnern, 29 km östlich von Wolfsburg.",
+"frage": "Bauern aus der Umgebung errichteten einen Betrieb, der Mieste in der Zwischenkriegszeit prägte. Welchen?",
+"optionen": [
+"Eine Zuckerfabrik machte aus Rüben Zucker.",
+"Eine Ziegelei brannte Steine aus Lehm.",
+"Eine Molkerei verarbeitete die Milch der Höfe.",
+"Eine Fabrik machte Kartoffeln zu Flocken."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Eine Zuckerfabrik oder Molkerei liegt nahe – solche Betriebe gründeten Bauern vielerorts gemeinsam. In Mieste errichteten Bauern aus der Umgebung aber eine Kartoffelflockenfabrik: Sie verarbeitete die Kartoffeln, die über den Verbrauch hinaus erzeugt wurden, zu Flocken, bis sie kriegsbedingt schloss. Für ein Bauerndorf mit mäßig ertragreichen Böden war sie der prägende Betrieb der Zwischenkriegszeit. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Mieste",
+"faktencheck": "unsicher",
+"id": "536-mieste/v0.9/4",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Grab ermordeter KZ-Häftlinge",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Mieste",
+"steckbrief": "Stadtteil von Gardelegen mit rund 2.300 Einwohnern, 29 km östlich von Wolfsburg.",
+"frage": "Auf dem Ortsfriedhof von Mieste liegt eine Grabanlage mit Gedenkstein. Wem gilt sie?",
+"optionen": [
+"Sie gilt von SS-Männern ermordeten KZ-Häftlingen.",
+"Sie gilt den Opfern einer Dorfseuche.",
+"Sie gilt verunglückten Arbeitern des Kanalbaus.",
+"Sie gilt Gefallenen der Kriege gegen Napoleon."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Gedenksteine auf Dorffriedhöfen erinnern oft an Kriegsgefallene, darum liegt dieser Gedanke nahe. Diese Grabanlage aber gilt KZ-Häftlingen. Im April 1945 endeten bei Mieste und Letzlingen Räumungstransporte aus Außenlagern des KZ Mittelbau-Dora und aus dem Außenlager Hannover-Stöcken. Häftlinge wurden hier ermordet oder starben, die übrigen trieb man auf den Todesmarsch nach Gardelegen, zum Massaker in der Feldscheune Isenschnibbe. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Mieste",
+"faktencheck": "korrigiert",
+"id": "536-mieste/v0.9/5",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Bahn und Bundesstraße, kein Hafen",
+"rang": 7,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Mieste",
+"steckbrief": "Stadtteil von Gardelegen mit rund 2.300 Einwohnern, 29 km östlich von Wolfsburg.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Der Bahnhof Mieste liegt an der Strecke Berlin–Lehrte.",
+"Mieste besitzt einen eigenen Frachthafen am Mittellandkanal.",
+"Mieste liegt an der Bundesstraße Burgdorf–Friesack."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Der Mittellandkanal verläuft südlich des Ortes, darum klingt ein Hafen glaubhaft. Einen eigenen Frachthafen hat Mieste aber nicht; eine Umschlagstelle für Schiffsfracht gibt es in Calvörde. Wahr sind Bahnhof und Bundesstraße: Der Bahnhof liegt an der Strecke Berlin–Lehrte, die Bundesstraße führt von Burgdorf nach Friesack. So hat Mieste Anschluss an Schiene und Straße. Die Lüge war 2.",
+"quelle": "bahnhof.de/mieste; Gesetzblatt der DDR Teil II 1966, S. 801; Wikipedia, de.wikipedia.org/wiki/Mieste",
+"faktencheck": "korrigiert",
+"id": "536-mieste/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "viel Fläche für den Ort",
+"rang": 9,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Mieste",
+"steckbrief": "Stadtteil von Gardelegen mit rund 2.300 Einwohnern, 29 km östlich von Wolfsburg.",
+"frage": "Wie groß ist die Fläche der Gemarkung Mieste?",
+"optionen": [
+"unter 15 km²",
+"15 bis unter 30 km²",
+"30 bis unter 40 km²",
+"40 km² und mehr"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Stadtteil mit rund 2.300 Einwohnern (Stand 2014) klingt nach kleiner Fläche. Doch Mieste war bis zur Eingemeindung nach Gardelegen eine selbstständige Gemeinde. Die Gemarkung misst 37,38 Quadratkilometer. Rechnerisch kommen so nur rund 62 Einwohner auf einen Quadratkilometer – für einen Ort dieser Größe viel Fläche. Richtig war 3.",
+"quelle": "Wikidata P2046 (Fläche); Wikidata P1082, Stand 2014-01-04 (Einwohner); dewiki Infobox (Eingemeindung)",
+"faktencheck": "bestätigt",
+"id": "536-mieste/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "gerades Dorf nach großem Brand",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Mieste",
+"steckbrief": "Stadtteil von Gardelegen mit rund 2.300 Einwohnern, 29 km östlich von Wolfsburg.",
+"frage": "Mieste war anfangs ein rund angelegtes Dorf. Warum ist es heute geradlinig aufgebaut?",
+"optionen": [
+"Für die Bahnlinie brauchte man eine gerade Dorfstraße.",
+"Nach einem großen Brand wurde es neu aufgebaut.",
+"Ein Hochwasser aus dem Drömling zerstörte das Runddorf.",
+"Ein Sturm hatte die alten Höfe zerstört."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Gerade Straßen wirken nach Planung durch Bahn oder Behörde, darum liegt die Bahn nahe. Der Bahnanschluss kam erst 1871. Den Wandel löste der große Brand von 1808 aus: Danach wurde das einst runde Dorf geradlinig aufgebaut und erweitert. Wer heute durch das Straßenangerdorf fährt, folgt dieser Linie, die nach dem Feuer entstand. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Mieste",
+"faktencheck": "unsicher",
+"id": "536-mieste/v0.9/8",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Luther-Schüler aus dem Dorf",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Mieste",
+"steckbrief": "Stadtteil von Gardelegen mit rund 2.300 Einwohnern, 29 km östlich von Wolfsburg.",
+"frage": "Nahe der Kirche erinnert ein Denkmal an Bartholomaeus Rieseberg, geboren in Mieste. Wer war er?",
+"optionen": [
+"Er baute als Architekt die Dorfschule von Mieste.",
+"Er schuf als Heraldiker das Wappen von Mieste.",
+"Er leitete als Beamter den napoleonischen Kanton Mieste.",
+"Er war Schüler Luthers und Reformator der Altmark."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Denkmal lässt an jemanden denken, der vor Ort etwas schuf: eine Schule, ein Wappen, eine Verwaltung. Bartholomaeus Rieseberg, geboren in Mieste, hörte aber in Wittenberg Martin Luther, wirkte als evangelischer Prediger und Lehrer und brachte die Reformation in die Altmark. Er lebte von 1492 bis 1566, lange vor Schulbau und Kanton. Ein Gedenkstein am Kirchhofseingang erinnert an diesen Sohn des Dorfes. Richtig war 4.",
+"quelle": "Deutsche Biographie (ADB), deutsche-biographie.de/sfz76563.html; Wikipedia, de.wikipedia.org/wiki/Mieste",
+"faktencheck": "korrigiert",
+"id": "536-mieste/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "535-miesterhorst",
+"anschluss": [
+"Miesterhorst entstand vermutlich als Kolonie von Mieste im Drömling."
+],
+"anschluesse": {
+"535-miesterhorst": [
+"Miesterhorst entstand vermutlich als Kolonie von Mieste im Drömling."
+]
+},
+"ags": "15081135",
+"ortsteil": true,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Mieste liegt in der Altmark zwischen Drömling und Colbitz-Letzlinger Heide, knapp 60 Meter hoch, 29 Kilometer östlich von Wolfsburg."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Bis Ende 2010 selbstständige Gemeinde, seit 2011 Stadtteil von Gardelegen; im Wappen steht ein silberner Reiher."
+},
+{
+"facette": "ALLTAG",
+"text": "Rund 2.300 Einwohner auf 37 Quadratkilometern; im 20. Jahrhundert vom Bauerndorf zum Ort mit vielen Handwerks- und Gewerbefirmen."
+},
+{
+"facette": "FREIZEIT",
+"text": "Heimatstube über der Touristinformation, Dorfkirche mit Sandsteinturm, Kriegerdenkmal von Hermann Hosaeus vor der Kirche."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof Mieste an der Strecke Berlin–Lehrte, Bundesstraße 188, Mittellandkanal etwa sechs Kilometer südlich."
+},
+{
+"facette": "POLITIK",
+"text": "Bei der Bundestagswahl 2025 lag in ganz Gardelegen die AfD mit 36,4 Prozent vorn."
+}
+],
+"km_vom_vorigen": 4.6
+},
+{
+"slug": "537-solpke",
+"name": "Solpke",
+"lat": 52.50583,
+"lon": 11.28694,
+"karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Gräber von Opfern eines Todesmarschs",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Solpke",
+"steckbrief": "Solpke ist ein Dorf mit gut 500 Einwohnern, 35 km östlich von Wolfsburg, und gehört heute zu Gardelegen.",
+"frage": "Auf dem Friedhof von Solpke liegen KZ-Häftlinge, die im April 1945 auf einem Todesmarsch im Umfeld des Massakers von Gardelegen starben. Aus welchem dieser Lagerkomplexe kamen die Räumungstransporte, die damals bei Gardelegen endeten?",
+"optionen": [
+"Aus Außenlagern des KZ Mittelbau-Dora.",
+"Aus Außenlagern des KZ Dachau.",
+"Aus Außenlagern des KZ Flossenbürg.",
+"Aus Außenlagern des KZ Sachsenhausen."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Sachsenhausen liegt nahe, weil es ein bekanntes Lager nahe Berlin war. Doch die Züge, die im April 1945 bei Mieste und Gardelegen liegen blieben, kamen vor allem aus Außenlagern des KZ Mittelbau-Dora im Harz, etwa aus Rottleberode. Die SS trieb die Häftlinge zu Fuß weiter, wer nicht mehr konnte, wurde ermordet. Auf dem Solpker Friedhof erinnern ein Gräberfeld und eine Gedenkmauer daran. Richtig war 1. /",
+"quelle": "Volksstimme; KZ-Gedenkstätte Neuengamme; USHMM",
+"faktencheck": "korrigiert",
+"id": "537-solpke/v0.9/2",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Angeln an den Solpker Lehmteichen",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Solpke",
+"steckbrief": "Solpke ist ein Ortsteil von Gardelegen mit gut 500 Einwohnern, 35 km östlich von Wolfsburg.",
+"frage": "In Solpke gibt es einen Anglerverein, der nach den Teichen des Dorfes heißt. Wie heißen diese Teiche im Vereinsnamen?",
+"optionen": [
+"Der Verein heißt nach den Solpker Mühlteichen.",
+"Der Verein heißt nach den Solpker Lehmteichen.",
+"Der Verein heißt nach den Solpker Torfteichen.",
+"Der Verein heißt nach den Solpker Karpfenteichen."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Torfteiche liegen nahe, denn Solpke liegt nahe am Drömling, und Mühlteiche kennt fast jedes Dorf. Der Verein heißt aber Anglerverein Solpker Lehmteiche: Lehm, nicht Torf, steckt im Namen. In einem Dorf mit gut 500 Einwohnern gehört er neben dem SV „Komet“ zu den Vereinen, die das Dorfleben tragen. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Solpke",
+"faktencheck": "unsicher",
+"id": "537-solpke/v0.9/3",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Bahnhof an der Hauptstrecke trotz 500 Einwohnern",
+"rang": 2,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Solpke",
+"steckbrief": "Solpke ist ein Dorf in der Altmark mit gut 500 Einwohnern, 35 km östlich von Wolfsburg.",
+"frage": "Was bekam Solpke im Jahr 1871?",
+"optionen": [
+"eine Grundschule",
+"eine Kirche",
+"einen Bahnhof",
+"eine Feuerwache"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Eine Schule oder eine Feuerwache hätte man eher erwartet. Doch die Grundschule öffnete erst 1951, die neue Feuerwache kam 2023, und die Kirche stammt aus dem 13. Jahrhundert. Seit 1871 hat Solpke eine eigene Bahnstation an der Hauptstrecke Berlin–Hannover–Lehrte. Für ein Dorf mit gut 500 Einwohnern ist ein Halt an dieser großen Strecke bemerkenswert. Richtig war 3. /",
+"quelle": "Hansestadt Gardelegen, gardelegen.de",
+"faktencheck": "korrigiert",
+"id": "537-solpke/v0.9/4",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Solpke Süd heißt im Volksmund Sylpke",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Solpke",
+"steckbrief": "Solpke hat gut 500 Einwohner und liegt 35 km östlich von Wolfsburg.",
+"frage": "In einer alten Akte geht es um eine Brücke auf dem Weg von Solpke zu einem Nachbarort, dessen Name sich nur in einem Buchstaben unterscheidet. Wie hieß dieser Ort?",
+"optionen": [
+"Salpke",
+"Solbke",
+"Sölpke",
+"Sylpke"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Solbke liegt nahe, denn so ähnlich wurde Solpke früher geschrieben. Doch eine Akte im Landesarchiv Sachsen-Anhalt handelt von einer Brücke „auf dem Wege von Solpke nach Sylpke“. Sylpke war also ein eigener kleiner Ort bei Solpke. Heute gehört die Gegend zu Solpke, und die beiden Namen erinnern daran, dass hier einmal zwei Orte nebeneinander lagen. Richtig war 4. /",
+"quelle": "Landesarchiv Sachsen-Anhalt, C 30 Gardelegen A, Nr. 1366",
+"faktencheck": "korrigiert",
+"id": "537-solpke/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Feldsteinkirche mit Gastwirt-Grabstein, Kriegerdenkmal",
+"rang": 7,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Solpke",
+"steckbrief": "Solpke ist ein Ortsteil von Gardelegen mit gut 500 Einwohnern, 35 km östlich von Wolfsburg.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Ein Grabstein an der Kirche gedenkt eines Gastwirts.",
+"Die Dorfkirche von Solpke ist aus Feldsteinen gebaut.",
+"Ein Obelisk mit Adler erinnert an den Bahnbau."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Verdächtig wirkt der Gastwirt, denn an Kirchen erinnern Grabsteine sonst oft an Pfarrer oder Adlige. Doch der Krüger und Gastwirt Christian Dieckmann hat seinen Grabstein an der südlichen Chorwand der Kirche. Gelogen ist der Bahnbau: Obelisk und Adler erinnern an die Toten des Ersten Weltkrieges. Für ein Dorf mit gut 500 Einwohnern erzählt schon die Feldsteinkirche viel Dorfgeschichte. Die Lüge war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Solpke",
+"faktencheck": "unsicher",
+"id": "537-solpke/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "dünn besiedelt, viel Land ums Dorf",
+"rang": 9,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Solpke",
+"steckbrief": "Solpke hat gut 500 Einwohner und liegt 35 km östlich von Wolfsburg.",
+"frage": "Wie viele Einwohner leben in Solpke im Schnitt auf einem Quadratkilometer?",
+"optionen": [
+"unter 20",
+"20 bis unter 50",
+"50 bis unter 100",
+"100 und mehr"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Viele schätzen höher, weil ein Dorf beim Durchfahren dicht bebaut wirkt. Doch zu Solpke gehört viel Land: Gut 500 Einwohner verteilen sich auf knapp 16 Quadratkilometer, das sind etwa 32 je Quadratkilometer. Um die Häuser herum bleibt also viel freie Fläche, und genau so ländlich wirkt Solpke auch vom Auto aus. Richtig war 2.",
+"quelle": "GRUNDDATEN, berechnet aus Einwohner (dewiki Infobox, Stand 2022-12-31) und Fläche (Wikidata P2046)",
+"faktencheck": "bestätigt",
+"id": "537-solpke/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Name nach der Wildsuhle",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Solpke",
+"steckbrief": "Solpke ist ein Ortsteil von Gardelegen mit gut 500 Einwohnern, 35 km östlich von Wolfsburg.",
+"frage": "Woher kommt nach einer Deutung von Franz Mertens der Name Solpke?",
+"optionen": [
+"Der Name meint ein Dorf an der Wildsuhle.",
+"Der Name meint ein Dorf an der Salzquelle.",
+"Der Name geht auf einen slawischen Gründer zurück.",
+"Der Name meint ein Dorf am Sonnenhang."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Die Salzquelle liegt nahe, denn „Sol“ klingt nach Sole, also Salzwasser. Doch nach der Deutung, die die Hansestadt Gardelegen nennt, bedeutet der Ortsname so viel wie „Dorf an der Wildsuhle“. Gemeint ist eine feuchte Stelle, an der sich Wild suhlt. Nach dieser Deutung trägt Solpke also suhlendes Wild im Namen. Richtig war 1. /",
+"quelle": "Hansestadt Gardelegen, gardelegen.de",
+"faktencheck": "korrigiert",
+"id": "537-solpke/v0.9/8",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "südlichste Kirche des Bistums Verden",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Solpke",
+"steckbrief": "Solpke ist ein Dorf mit gut 500 Einwohnern, 35 km östlich von Wolfsburg.",
+"frage": "Die Dorfkirche von Solpke war die südlichste Kirche eines Bistums, das es heute nicht mehr gibt. Welches Bistum war das?",
+"optionen": [
+"Sie gehörte zum Bistum Merseburg.",
+"Sie gehörte zum Bistum Minden.",
+"Sie gehörte zum Bistum Verden.",
+"Sie gehörte zum Bistum Lübeck."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Merseburg liegt nahe, weil es ein altes Bistum im heutigen Sachsen-Anhalt war. Doch Solpkes Kirche gilt als die südlichste im ehemaligen Bistum Verden, dessen Sitz in Verden an der Aller lag. Das Bistum reichte also weit in die Altmark hinein. Wer an Solpke vorbeifährt, passiert damit eine alte Kirchengrenze, die man heute nicht mehr sieht. Richtig war 3. /",
+"quelle": "Wikipedia. VERMERK: Superlativ nur durch Wikipedia belegt.",
+"faktencheck": "korrigiert",
+"id": "537-solpke/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "536-mieste",
+"anschluss": [
+"Solpke und Mieste haben einen gemeinsamen Handballverein.",
+"Mieste hat mehr als doppelt so viel Fläche wie Solpke."
+],
+"anschluesse": {
+"536-mieste": [
+"Solpke und Mieste haben einen gemeinsamen Handballverein.",
+"Mieste hat mehr als doppelt so viel Fläche wie Solpke."
+]
+},
+"ags": "15081135",
+"ortsteil": true,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Straßendorf am Südrand der Altmark zwischen Colbitz-Letzlinger Heide und Drömling, 8 km südwestlich von Gardelegen, knapp 16 km²."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Erstmals 1473 als „Solbeke“ erwähnt, Feldsteinkirche etwa aus dem 13. Jahrhundert, seit 2011 Ortsteil der Hansestadt Gardelegen."
+},
+{
+"facette": "ALLTAG",
+"text": "Gut 500 Einwohner; früher LPG „Freier Bauer“ und Agrargenossenschaft, 2018 nur noch ein Unternehmen im Handelsregister."
+},
+{
+"facette": "FREIZEIT",
+"text": "Anglerverein Solpker Lehmteiche, Sportverein „Komet“, das Schutzgebiet Ohre-Drömling und der Wallgraben im Gemeindegebiet."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof Solpke an der Strecke Berlin–Lehrte, das Dorf liegt nördlich davon; Postleitzahl 39638, Vorwahl 039087."
+},
+{
+"facette": "POLITIK",
+"text": "Bei der Bundestagswahl 2025 lag in ganz Gardelegen die AfD mit 36,4 Prozent vorn, Beteiligung 78 Prozent."
+}
+],
+"km_vom_vorigen": 6.4
+},
+{
 "slug": "510-gardelegen",
 "name": "Gardelegen",
 "lat": 52.52639,
@@ -99351,17 +100042,9 @@ window.QA_DATEN = {
 "tisch": false
 }
 ],
-"anschluss_von": "224-oebisfelde",
-"anschluss": [
-"Gardelegen liegt dreimal so weit von Wolfsburg entfernt wie Oebisfelde-Weferlingen.",
-"Gardelegen ist flächenmäßig gut zweieinhalbmal so groß wie Oebisfelde-Weferlingen."
-],
-"anschluesse": {
-"224-oebisfelde": [
-"Gardelegen liegt dreimal so weit von Wolfsburg entfernt wie Oebisfelde-Weferlingen.",
-"Gardelegen ist flächenmäßig gut zweieinhalbmal so groß wie Oebisfelde-Weferlingen."
-]
-},
+"anschluss_von": "537-solpke",
+"anschluss": [],
+"anschluesse": {},
 "ags": "15081135",
 "ortsteil": false,
 "steckbrief": [
@@ -99390,7 +100073,740 @@ window.QA_DATEN = {
 "text": "Bei der Bundestagswahl 2025 kam die AfD auf 36,4 Prozent, die CDU auf 19,1; die Wahlbeteiligung lag bei 78 Prozent."
 }
 ],
-"km_vom_vorigen": 29.6
+"km_vom_vorigen": 7.5
+},
+{
+"slug": "538-jaevenitz",
+"name": "Jävenitz",
+"lat": 52.52333,
+"lon": 11.49889,
+"karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "slawischer Name „Weidental“",
+"rang": 9,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Jävenitz",
+"steckbrief": "Ortsteil von Gardelegen mit gut 900 Einwohnern, 45 km nördlich von Magdeburg.",
+"frage": "Der Name Jävenitz ist slawischen Ursprungs. Was bedeutet er laut dem Namenforscher Franz Mertens?",
+"optionen": [
+"Der Name bedeutet „Ort der Jäger“.",
+"Der Name bedeutet „Weidental“.",
+"Der Name bedeutet „Dorf am Sandhügel“.",
+"Der Name bedeutet „Siedlung der Fischer“."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. „Ort der Jäger“ liegt nahe, weil der Name wie „Jäger“ klingt. Mertens leitet ihn aber von slawisch jeve für Weidenbaum und nize für Niederung ab. Aleksander Brückner liest darin dagegen das Wort für Grube. Nach Mertens beschreibt der Name also die Landschaft: ein feuchtes Tal mit Weiden. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Jävenitz",
+"faktencheck": "unsicher",
+"id": "538-jaevenitz/v0.9/1",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Eisenbahnerdorf an der Lehrter Bahn",
+"rang": 4,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Jävenitz",
+"steckbrief": "Ortsteil von Gardelegen mit gut 900 Einwohnern, 45 km nördlich von Magdeburg.",
+"frage": "Ende des 19. Jahrhunderts wuchs Jävenitz kräftig. Wofür stand das Dorf danach?",
+"optionen": [
+"ein Brauereidorf",
+"ein Mühlendorf",
+"ein Eisenbahnerdorf",
+"ein Ziegeleidorf"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Mühlendorf liegt nahe, weil viele Dörfer früher vom Mahlen lebten. Den Schub brachte aber die Berlin-Lehrter Eisenbahn: Nach ihrem Bau wuchs Jävenitz auf 585 Einwohner, und die meisten arbeiteten bei der Bahn. Bis heute hat das Dorf mit gut 900 Einwohnern einen eigenen Bahnhof an der Strecke. Wer vorbeifährt, sieht also den Ursprung seines Wachstums. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Jävenitz; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "538-jaevenitz/v0.9/2",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Dorf auf einer Talsandinsel",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Jävenitz",
+"steckbrief": "Gut 900 Einwohner, Ortsteil von Gardelegen, 45 km nördlich von Magdeburg.",
+"frage": "Der Untergrund prägt die Lage von Jävenitz. Worauf steht das Dorf?",
+"optionen": [
+"Auf einem künstlich aufgeschütteten Erdwall.",
+"Auf Eichenpfählen im feuchten Grund.",
+"Auf einem Felsrücken aus Kalkstein.",
+"Auf einer Insel aus Sand im Tal."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Pfähle liegen nahe, weil man feuchten Boden mit Pfahlbauten verbindet. Jävenitz steht aber auf einer Talsandinsel, einer Sandaufragung in der Niederung des Laugebachs, der in die Milde mündet. Auf diesem Fleck liegt heute ein Rundplatzdorf mit der Kirche auf dem Platz. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Jävenitz",
+"faktencheck": "unsicher",
+"id": "538-jaevenitz/v0.9/3",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Verdienst durch die Hofjagden der Hohenzollern",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Jävenitz",
+"steckbrief": "Ortsteil von Gardelegen mit gut 900 Einwohnern, 45 km nördlich von Magdeburg.",
+"frage": "In der Heide nahe Jävenitz fanden früher Ereignisse statt, die dem Dorf Verdienst brachten. Welche?",
+"optionen": [
+"Ein Herrscherhaus hielt dort große Hofjagden ab.",
+"Pilger zogen zu einer Wallfahrtskapelle im Wald.",
+"Händler trafen sich zu großen Pferdemärkten.",
+"Gaukler zogen zu großen Heidejahrmärkten."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Pferdemärkte liegen nahe, denn weite Heide klingt nach Weideland. Doch in der Letzlinger Heide hielten die Hohenzollern Hofjagden ab, und die brachten den Jävenitzern Verdienst. Für ein Dorf mit heute gut 900 Einwohnern am Rand der Heide war die Jagd des Hofes damit ein Stück Alltag. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Jävenitz",
+"faktencheck": "unsicher",
+"id": "538-jaevenitz/v0.9/4",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Gräber ermordeter KZ-Häftlinge",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Jävenitz",
+"steckbrief": "Ortsteil von Gardelegen mit gut 900 Einwohnern, 45 km nördlich von Magdeburg.",
+"frage": "Auf dem Friedhof von Jävenitz gibt es eine Reihengrabanlage. Wer ist dort begraben?",
+"optionen": [
+"Dort liegen Opfer einer Pestwelle.",
+"Dort liegen KZ-Häftlinge eines Todesmarschs.",
+"Dort liegen beim Bahnbau verunglückte Arbeiter.",
+"Dort liegen Tote eines großen Dorfbrands."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. An eine Pestwelle denkt man, weil Seuchen früher ganze Dörfer leerten. Begraben sind dort aber 28 KZ-Häftlinge. Sie kamen im April 1945 mit einem Räumungstransport aus dem KZ Mittelbau-Dora bis Letzlingen und wurden auf dem Todesmarsch in der Umgebung von Jävenitz ermordet, im Zusammenhang mit dem Massaker von Gardelegen. So erinnert der Dorffriedhof an ein Verbrechen der letzten Kriegstage. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Jävenitz",
+"faktencheck": "korrigiert",
+"id": "538-jaevenitz/v0.9/5",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "kleiner Versorgungsort an der B 188",
+"rang": 8,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Jävenitz",
+"steckbrief": "Ortsteil von Gardelegen mit gut 900 Einwohnern, 45 km nördlich von Magdeburg.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Die Bundesstraße durch Jävenitz verbindet Wolfsburg mit Stendal.",
+"Eine Wasserleitung bekam Jävenitz erst nach der Wende.",
+"Ein Betreuungszentrum mit Arztpraxis versorgte die Nachbardörfer."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Die Wasserleitung nach der Wende klingt glaubhaft, weil viele Dörfer lange aus Brunnen schöpften. Tatsächlich wurde sie schon 1922 bis 1924 gebaut. Wahr sind die Bundesstraße 188 von Wolfsburg nach Stendal und das Betreuungszentrum mit Arzt- und Zahnarztpraxis. Für die Dörfer ringsum war Jävenitz damit ein kleiner Versorgungsort, und die Bundesstraße führt mitten hindurch. Die Lüge war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Jävenitz",
+"faktencheck": "unsicher",
+"id": "538-jaevenitz/v0.9/6",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "großes Dorf in dünnem Land",
+"rang": 10,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Jävenitz",
+"steckbrief": "Ortsteil von Gardelegen in der Altmark, 45 km nördlich von Magdeburg, mit gut 50 Quadratkilometern Fläche.",
+"frage": "Wie viele Menschen leben in Jävenitz?",
+"optionen": [
+"unter 300",
+"300 bis unter 500",
+"500 bis unter 800",
+"800 und mehr"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Weniger liegt nahe, weil die Gegend dünn besiedelt ist: Auf einen Quadratkilometer kommen nur 17 Menschen. Tatsächlich hat Jävenitz 906 Einwohner, Stand Ende 2022. Für einen Ortsteil ist das stattlich, doch auf knapp 54 Quadratkilometern bleibt viel freie Landschaft. Richtig war 4.",
+"quelle": "dewiki Infobox, Stand 2022-12-31 (Einwohner); Wikidata P2046 (Fläche); Dichte berechnet aus Einwohnern und Fläche",
+"faktencheck": "bestätigt",
+"id": "538-jaevenitz/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Kirche aus dem Ersten Weltkrieg",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Jävenitz",
+"steckbrief": "Ortsteil von Gardelegen mit gut 900 Einwohnern, 45 km nördlich von Magdeburg.",
+"frage": "Die Dorfkirche ist ein Backsteinbau im gotischen Stil. Wann wurde sie gebaut?",
+"optionen": [
+"Sie entstand im späten Mittelalter.",
+"Sie entstand nach dem Dreißigjährigen Krieg.",
+"Sie entstand während des Ersten Weltkriegs.",
+"Sie entstand in der DDR-Zeit."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Das Mittelalter liegt nahe, denn Backstein und gotische Formen kennt man von alten Dorfkirchen der Altmark. Diese Kirche ahmt die Gotik aber nur nach: Ihr Bau begann im April 1914, geweiht wurde sie 1917, mitten im Ersten Weltkrieg. Eine eigene Kirchengemeinde bekam Jävenitz erst danach; vorher gehörte das Dorf kirchlich zu Kloster Neuendorf. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Jävenitz",
+"faktencheck": "korrigiert",
+"id": "538-jaevenitz/v0.9/8",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Hochmoor im Ort, Heide am Rand",
+"rang": 6,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Jävenitz",
+"steckbrief": "Ortsteil von Gardelegen mit gut 900 Einwohnern, 45 km nördlich von Magdeburg.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Bei Jävenitz liegt ein Hochmoor aus der Eiszeit.",
+"Südlich des Dorfs beginnt die Lüneburger Heide.",
+"Nordöstlich des Dorfs liegt der Wohnplatz Jäskau."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Die Lüneburger Heide klingt vertraut, und Heide gibt es hier wirklich. Südlich von Jävenitz liegt aber die Colbitz-Letzlinger Heide; die Lüneburger liegt in Niedersachsen. Wahr sind das Jävenitzer Moor, heute ein europäisches Schutzgebiet, und der Wohnplatz Jäskau. Das Moor gehört bis heute zum Landschaftsbild des Ortes. Die Lüge war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Jävenitz",
+"faktencheck": "korrigiert",
+"id": "538-jaevenitz/v0.9/9",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "goldener Hirsch im Wappen",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Jävenitz",
+"steckbrief": "Ortsteil von Gardelegen mit gut 900 Einwohnern, 45 km nördlich von Magdeburg.",
+"frage": "Als selbstständige Gemeinde führte Jävenitz ein eigenes Wappen. Welches Tier zeigte es?",
+"optionen": [
+"Es zeigte einen goldenen Hirsch.",
+"Es zeigte einen schwarzen Auerhahn.",
+"Es zeigte einen silbernen Wolf.",
+"Es zeigte einen roten Fuchs."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Der Auerhahn liegt nahe, weil waldreiche Orte ihn gern im Wappen führen. Das Jävenitzer Wappen zeigte aber in Grün einen goldenen Hirsch mit zwölfendigem Geweih, entworfen vom Heraldiker Lutz Döring. Grün und Gelb waren auch die Farben der Gemeinde, und der Hirsch passt zu den Wäldern rings um das Dorf. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Jävenitz",
+"faktencheck": "korrigiert",
+"id": "538-jaevenitz/v0.9/10",
+"tisch": false
+}
+],
+"anschluss_von": "510-gardelegen",
+"anschluss": [
+"Gardelegen hat über zwanzigmal so viele Einwohner wie Jävenitz.",
+"Jävenitzer schuldeten früher dem Vogt von Gardelegen Hand- und Spanndienste."
+],
+"anschluesse": {
+"510-gardelegen": [
+"Gardelegen hat über zwanzigmal so viele Einwohner wie Jävenitz.",
+"Jävenitzer schuldeten früher dem Vogt von Gardelegen Hand- und Spanndienste."
+]
+},
+"ags": "15081135",
+"ortsteil": true,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Am Nordrand der Colbitz-Letzlinger Heide, auf einer Talsandinsel am Laugebach; eiszeitliches Hochmoor, Stahrenberg 113 Meter."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Slawischer Name, seit 2011 Ortsteil von Gardelegen; auf dem Friedhof Gräber von 28 KZ-Häftlingen."
+},
+{
+"facette": "ALLTAG",
+"text": "Einst Eisenbahnerdorf, um 1900 zwei Sägewerke; heute ein Zentrum zur Entsorgung von Fundmunition."
+},
+{
+"facette": "FREIZEIT",
+"text": "Sportverein, Schützenverein, Kriegerdenkmal und der Aussichtspunkt „Warschauer Unterstand“."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof an der Strecke Berlin–Lehrte, Bundesstraße 188, Feuerwehr; 906 Einwohner auf knapp 54 Quadratkilometern."
+},
+{
+"facette": "POLITIK",
+"text": "Ganz Gardelegen wählte 2025 die AfD mit 36,4 Prozent vor der CDU, Beteiligung 78 Prozent."
+}
+],
+"km_vom_vorigen": 7.2
+},
+{
+"slug": "539-uchtspringe",
+"name": "Uchtspringe",
+"lat": 52.53667,
+"lon": 11.60667,
+"karten": [
+{
+"facette": "ALLTAG",
+"charakteristikum": "zwei Fachkliniken im kleinen Ort",
+"rang": 3,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Uchtspringe",
+"steckbrief": "Ortsteil von Stendal mit knapp 1.400 Einwohnern (2006), 45 km nördlich von Magdeburg.",
+"frage": "Wofür steht Uchtspringe?",
+"optionen": [
+"Fachkliniken, darunter eine forensische Psychiatrie",
+"eine Zuckerfabrik",
+"ein Möbelwerk",
+"ein Thermalbad"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Eine Zuckerfabrik läge in der ländlichen Altmark nahe, doch Uchtspringe ist ein Klinikort: Hier liegen das Salus Fachklinikum Uchtspringe und der Maßregelvollzug Uchtspringe, eine forensische Psychiatrie. Forensische Psychiatrie behandelt psychisch kranke Straftäter. Für einen so kleinen Ort sind gleich zwei Fachkliniken ungewöhnlich viel. Richtig war 1.",
+"quelle": "Salus gGmbH, salus-lsa.de",
+"faktencheck": "korrigiert",
+"id": "539-uchtspringe/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Ort entstand wegen einer Heilanstalt",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Uchtspringe",
+"steckbrief": "Ortsteil von Stendal mit knapp 1.400 Einwohnern (2006), 45 km nördlich von Magdeburg.",
+"frage": "Wo heute Uchtspringe liegt, lag früher das Gut Modderkuhl. Wodurch entstand daraus der heutige Ort?",
+"optionen": [
+"Durch Siedler, die den Heidewald rodeten.",
+"Durch die Gründung einer Heil- und Pflegeanstalt.",
+"Durch eine Glashütte am Rand der Heide.",
+"Durch einen Kurbetrieb an den Uchtequellen."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Kurbetrieb liegt nahe, denn der Name verweist auf die Quelle der Uchte, und Quellorte wurden oft Badeorte. Doch aus dem Gut Modderkuhl wurde Uchtspringe erst mit der Gründung der Landes-Heil- und Pflege-Anstalt. Ortsgründung und Klinik gehören hier unmittelbar zusammen; bis heute prägt das Fachklinikum den Ort. Richtig war 2.",
+"quelle": "Landesarchiv Sachsen-Anhalt, Bestand C 92; Salus gGmbH, Ausstellung „Vom Gut Modderkuhl zum Fachklinikum“",
+"faktencheck": "korrigiert",
+"id": "539-uchtspringe/v0.9/2",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Ort an der Quelle seines Flüsschens",
+"rang": 5,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Uchtspringe",
+"steckbrief": "Ortsteil von Stendal mit knapp 1.400 Einwohnern (2006), 45 km nördlich von Magdeburg.",
+"frage": "Welches dieser vier Dinge gibt es in Uchtspringe?",
+"optionen": [
+"ein Freibad im Wald",
+"eine Schaubrauerei",
+"die Quelle eines Flüsschens",
+"ein Hallenbad"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Freibad wäre in einem Ort dieser Größe keine Überraschung. Doch bei Uchtspringe entspringt die Uchte, ein Flüsschen der Altmark. Der Name bedeutet „Ort, in dem die Uchte entspringt“. Uchtspringe ist also ein Dorf, das nach seiner Quelle heißt und tatsächlich an ihr liegt. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Uchtspringe",
+"faktencheck": "korrigiert",
+"id": "539-uchtspringe/v0.9/3",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Ort zwischen Altmark und Heide",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Uchtspringe",
+"steckbrief": "Ortsteil von Stendal mit knapp 1.400 Einwohnern (2006), 45 km nördlich von Magdeburg.",
+"frage": "Uchtspringe liegt am Übergang zwischen zwei Landschaften. Welche beginnt südlich des Ortes?",
+"optionen": [
+"Im Süden beginnt die Colbitz-Letzlinger Heide.",
+"Im Süden beginnt die Altmark.",
+"Im Süden beginnt der Drömling.",
+"Im Süden beginnt der Fläming."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Die Altmark läge nahe, denn sie ist die Landschaft rund um Stendal. Doch Uchtspringe liegt selbst in der Altmark, an ihrem südlichen Rand; im Süden schließt die Colbitz-Letzlinger Heide an. Der Ort liegt also genau an der Nahtstelle zwischen dem offenen Land der Altmark und der großen Heide. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Uchtspringe",
+"faktencheck": "korrigiert",
+"id": "539-uchtspringe/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Quellsage von siebzig betenden Mönchen",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Uchtspringe",
+"steckbrief": "Ortsteil von Stendal mit knapp 1.400 Einwohnern (2006), 45 km nördlich von Magdeburg.",
+"frage": "Eine Sage erzählt, wie die Quellen der Uchte bei Uchtspringe entstanden. Was geschah der Sage nach?",
+"optionen": [
+"Ein Riese stieß seinen Stab in den Sand.",
+"Unter jedem betenden Mönch quoll Wasser hervor.",
+"Ein Pferd scharrte mit dem Huf Wasser frei.",
+"Eine Nixe weinte um ihren ertrunkenen Liebsten."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Das scharrende Pferd kennt man aus vielen Quellsagen. Hier aber verirrten sich der Sage nach Missionsmönche in der damals unbewaldeten Letzlinger Heide und fanden kein Wasser. Sie beteten um ein Zeichen, und unter jedem der 70 Mönche quoll Wasser, das sich zu einem Bächlein vereinigte. Für einen Ort, der nach der Quelle der Uchte heißt, ist das die passende Legende. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Uchtspringe",
+"faktencheck": "unsicher",
+"id": "539-uchtspringe/v0.9/8",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Wappen mit Preußenadler und Äskulapstab",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Uchtspringe",
+"steckbrief": "Ortsteil von Stendal mit knapp 1.400 Einwohnern (2006), 45 km nördlich von Magdeburg.",
+"frage": "Das Ortswappen zeigt neben einem Äskulapstab einen halben schwarzen Adler. Wofür steht der Adler?",
+"optionen": [
+"Er steht für Preußen, das die Gründung veranlasste.",
+"Er steht für Seeadler im Quellgebiet der Uchte.",
+"Er erinnert an ein früheres Gasthaus „Zum Adler“.",
+"Er ist dem Bundesadler Deutschlands nachempfunden."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Der Bundesadler liegt nahe, denn auch er ist schwarz. Hier aber steht der Adler nach der gängigen Deutung für Preußen: Die Gründung geht auf Veranlassung der preußischen Staatsregierung zurück. Der Äskulapstab, ein Stab mit Schlange, steht für den ärztlichen und pharmazeutischen Stand. So erzählt das Wappen in zwei Bildern, warum es Uchtspringe gibt: Hier entstand eine Heil- und Pflegeanstalt. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Uchtspringe; Landesarchiv Sachsen-Anhalt, Bestand C 92",
+"faktencheck": "korrigiert",
+"id": "539-uchtspringe/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "538-jaevenitz",
+"anschluss": [
+"Jävenitz hat etwa fünfmal so viel Fläche wie Uchtspringe.",
+"Jävenitz und Uchtspringe liegen beide 45 Kilometer Luftlinie von Magdeburg."
+],
+"anschluesse": {
+"538-jaevenitz": [
+"Jävenitz hat etwa fünfmal so viel Fläche wie Uchtspringe.",
+"Jävenitz und Uchtspringe liegen beide 45 Kilometer Luftlinie von Magdeburg."
+]
+},
+"ags": "15090535",
+"ortsteil": true,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Am Übergang von der Altmark zur Colbitz-Letzlinger Heide, an der Quelle der Uchte, 45 Kilometer nördlich von Magdeburg."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Entstand aus Modderkuhl mit der Gründung einer Heilanstalt; seit 2010 gehört der Ort zu Stendal."
+},
+{
+"facette": "ALLTAG",
+"text": "Geprägt vom Salus Fachklinikum und vom Landeskrankenhaus für Forensische Psychiatrie; knapp 1.400 Einwohner im Jahr 2006."
+},
+{
+"facette": "FREIZEIT",
+"text": "Museum „Vom Gut Modderkuhl zum Fachklinikum“, Elbe-Uchte-Radweg, Heinz-Förster Sportanlage und der Bornberg mit 112 Metern."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof an der Strecke Berlin–Lehrte nördlich des Ortes; die Bundesstraße 188 verläuft rund einen Kilometer nördlich."
+}
+],
+"km_vom_vorigen": 7.4
+},
+{
+"slug": "540-vinzelberg",
+"name": "Vinzelberg",
+"lat": 52.56,
+"lon": 11.66,
+"karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Landschaftspark mit altem Weinberg",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Vinzelberg",
+"steckbrief": "Ortsteil von Stendal mit rund 220 Einwohnern, 48 km nördlich von Magdeburg.",
+"frage": "Vinzelberg hat einen Schlosspark. Was für ein Park ist es?",
+"optionen": [
+"Es ist ein barocker Garten mit geometrischen Beeten.",
+"Es ist ein botanischer Garten mit Gewächshäusern.",
+"Es ist ein japanischer Garten mit Teehaus.",
+"Es ist ein Landschaftspark mit altem Weinberg."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Der Schlosspark von Vinzelberg ist ein Landschaftspark mit alten Bäumen, versteckten Wegen, Tümpeln und einem alten Weinberg. Ein Barockgarten liegt nahe, weil viele Gutshäuser streng geordnete Gärten hatten. Dieser Park ahmt aber die freie Landschaft nach. Für ein Dorf mit rund 220 Einwohnern ist der Park ein großzügiges Erbe der Gutszeit, und ein Weinberg mitten in der Altmark überrascht. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Vinzelberg",
+"faktencheck": "unsicher",
+"id": "540-vinzelberg/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Gutsherr mit olympischem Silber",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Vinzelberg",
+"steckbrief": "Ortsteil von Stendal in der Altmark, rund 220 Einwohner, 48 km nördlich von Magdeburg.",
+"frage": "Rabod von Kröcher, der spätere Gutsherr auf Vinzelberg, gewann bei den Olympischen Spielen 1912 in Stockholm Silber. Worin?",
+"optionen": [
+"Er gewann sie im Springreiten.",
+"Er gewann sie im Fechten.",
+"Er gewann sie im Sportschießen.",
+"Er gewann sie im Rudern."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Rabod von Kröcher holte in Stockholm auf seinem Pferd Dohna Silber im Springreiten-Einzel. Erst im Stechen unterlag er dem Franzosen Jean Cariou. Schießen liegt nahe, weil Gutsherren oft jagten. Fechten liegt nahe, weil viele Adlige Offiziere waren. Nach dem Ersten Weltkrieg lebte er auf dem Rittergut Vinzelberg, bis es 1945 enteignet wurde. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Vinzelberg",
+"faktencheck": "korrigiert",
+"id": "540-vinzelberg/v0.9/2",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Rittergut mit großem Landbesitz",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Vinzelberg",
+"steckbrief": "Ortsteil von Stendal mit rund 220 Einwohnern, 48 km nördlich von Magdeburg.",
+"frage": "Die Familie von Kröcher besaß das Rittergut Vinzelberg und Anteile in sechs weiteren Dörfern. Wie groß war Rabod von Kröchers Gesamtbesitz?",
+"optionen": [
+"Er umfasste rund 200 Hektar.",
+"Er umfasste rund 2.000 Hektar.",
+"Er umfasste rund 6.000 Hektar.",
+"Er umfasste rund 20.000 Hektar."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Rabod von Kröchers Gesamtbesitz umfasste 2.041 Hektar, mit Anteilen in Staats, Volgfelde, Börgitz, Deetz, Käthen und Klinke. Rund 200 Hektar liegen nahe, weil Vinzelberg klein ist. Ein Rittergut wirtschaftete aber weit über die eigene Flur hinaus. Der Besitz endete mit der Bodenreform. Für ein Dorf mit heute rund 220 Einwohnern war das Gut ein Großbetrieb, der eine ganze Gegend prägte. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Vinzelberg",
+"faktencheck": "unsicher",
+"id": "540-vinzelberg/v0.9/3",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Tangerquelle direkt vor dem Dorf",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Vinzelberg",
+"steckbrief": "Straßendorf im Süden der Altmark, rund 220 Einwohner, 48 km nördlich von Magdeburg.",
+"frage": "Vinzelberg liegt an der oberen Uchte. Etwa zwei Kilometer südwestlich entspringt ein weiterer Fluss. Welcher?",
+"optionen": [
+"Dort entspringt die Ohre.",
+"Dort entspringt die Jeetze.",
+"Dort entspringt der Tanger.",
+"Dort entspringt die Biese."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Etwa zwei Kilometer südwestlich von Vinzelberg entspringt der Tanger, ein linker Nebenfluss der Elbe. Die Ohre liegt nahe, weil sie größer und bekannter ist. Vinzelberg liegt also zwischen zwei jungen Flüssen: Die Uchte ist hier noch klein, der Tanger beginnt gleich nebenan. Das Schutzgebiet trägt beide im Namen: Uchte-Tangerquellen. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Vinzelberg; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "540-vinzelberg/v0.9/4",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Bahnhof auf fremder Gemarkung",
+"rang": 9,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Vinzelberg",
+"steckbrief": "Ortsteil von Stendal mit rund 220 Einwohnern, 48 km nördlich von Magdeburg.",
+"frage": "Der Bahnhof Vinzelberg an der Strecke Berlin–Lehrte liegt etwa einen Kilometer vom Ort entfernt. Auf wessen Gemarkung?",
+"optionen": [
+"Er steht auf Vinzelbergs eigener Gemarkung.",
+"Er steht auf der Gemarkung von Staats.",
+"Er steht auf der Gemarkung von Nahrstedt.",
+"Er steht auf der Gemarkung von Käthen."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Der Bahnhof Vinzelberg steht auf der Gemarkung des nördlichen Nachbarorts Käthen. Die eigene Gemarkung liegt nahe, weil er den Ortsnamen trägt. Bahnhöfe heißen aber oft nach dem Ort, den sie bedienen. Gemarkung meint die Flur, die zu einem Ort gehört. Ein Bahnhof an der Strecke Berlin–Lehrte ist für ein Dorf mit rund 220 Einwohnern viel, auch wenn er auf fremdem Boden steht. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Vinzelberg",
+"faktencheck": "bestätigt",
+"id": "540-vinzelberg/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Kirche, Waisenhaus, Streikführer",
+"rang": 7,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Vinzelberg",
+"steckbrief": "Ortsteil von Stendal mit rund 220 Einwohnern, 48 km nördlich von Magdeburg.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Die Dorfkirche von Vinzelberg ist ein mittelalterlicher Fachwerkbau.",
+"Das Akazienhaus war einst ein Kinder- und Waisenhaus.",
+"Ein Streikführer des DDR-Volksaufstands wurde in Vinzelberg geboren."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Gelogen war die Fachwerkkirche. Die Dorfkirche ist ein neoromanischer Backsteinbau auf den Fundamenten eines romanischen Vorgängers. Fachwerk klingt nach Dorf, doch Altmarkkirchen sind meist aus Stein. Das Akazienhaus betrieb Bertha von Kröcher als Kinder- und Waisenhaus. Karl-Heinz Pahling, Streikführer am 17. Juni 1953, wurde in Vinzelberg geboren. Kirche und Waisenhaus gehen auf die Familie von Kröcher zurück, die das Dorf prägte. Die Lüge war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Vinzelberg",
+"faktencheck": "unsicher",
+"id": "540-vinzelberg/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "viel Flur, wenige Menschen",
+"rang": 10,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Vinzelberg",
+"steckbrief": "Straßendorf in der Altmark mit rund 220 Einwohnern, 48 km nördlich von Magdeburg.",
+"frage": "Wie groß ist die Fläche des Stendaler Ortsteils Vinzelberg?",
+"optionen": [
+"unter 4 km²",
+"4 bis unter 8 km²",
+"8 bis unter 15 km²",
+"15 km² und mehr"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Vinzelberg umfasst 5,61 Quadratkilometer. Weniger liegt nahe, weil das Dorf nur rund 220 Einwohner hat. Zu einem Dorf gehört aber neben den Häusern die ganze Flur mit Äckern und Wiesen. Das ergibt knapp 40 Einwohner je Quadratkilometer: viel Land, wenig Menschen. Richtig war 2.",
+"quelle": "Wikidata P2046 (Fläche); dewiki Infobox (Einwohner, Stand 2023-12-31)",
+"faktencheck": "bestätigt",
+"id": "540-vinzelberg/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Dromedar im Ortswappen",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Vinzelberg",
+"steckbrief": "Ortsteil von Stendal mit rund 220 Einwohnern, 48 km nördlich von Magdeburg.",
+"frage": "Im Wappen von Vinzelberg steht ein roter Adler auf einem grünen Dreiberg. Ein kleiner blauer Schild im Wappen zeigt ein schreitendes silbernes Tier. Welches, und warum?",
+"optionen": [
+"Es ist ein Hirsch für die nahe Heide.",
+"Es ist ein Schwan für die Uchte.",
+"Es ist ein Dromedar aus dem Kröcher-Wappen.",
+"Es ist ein Lamm für die Dorfkirche."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Der blaue Schild zeigt ein silbernes Dromedar aus dem Wappen der Familie von Kröcher, der Gutsherren. Ein Hirsch liegt nahe, weil Hirsche in Dorfwappen häufig sind. Der Sage nach befreiten zwei Kröcher-Söhne in den Kreuzzügen eine Christin, die auf einem Dromedar gefangen war. Ein Dromedar mitten in der Altmark – wer es im Wappen sieht, weiß, wer hier einst Gutsherr war. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Vinzelberg",
+"faktencheck": "korrigiert",
+"id": "540-vinzelberg/v0.9/8",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Schloss als Wohnheim",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Vinzelberg",
+"steckbrief": "Ortsteil von Stendal mit rund 220 Einwohnern, 48 km nördlich von Magdeburg.",
+"frage": "Das Schloss Vinzelberg, ein klassizistisches Gutshaus am Südende des Dorfes, gehört heute einer Stiftung aus Niebüll. Wofür nutzt sie es?",
+"optionen": [
+"Es ist ein Wohnheim für Menschen mit Behinderungen.",
+"Es ist ein Tagungshotel mit Restaurant.",
+"Es ist ein Museum zur Gutsgeschichte.",
+"Es ist eine Kunstakademie mit Ateliers."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Das Schloss ist heute ein Wohnheim für Menschen mit Behinderungen. Ein Hotel liegt nahe, weil viele Gutshäuser so genutzt werden. Erbaut hat es Minister von Ingersleben, und bis zur Enteignung gehörte es der Familie von Kröcher. Das Baudenkmal ist damit keine Kulisse, sondern ein Zuhause – für ein Dorf mit rund 220 Einwohnern ein großes Haus voller Leben. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Vinzelberg",
+"faktencheck": "unsicher",
+"id": "540-vinzelberg/v0.9/9",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Sage vom Winselberg",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Vinzelberg",
+"steckbrief": "Ortsteil von Stendal mit rund 220 Einwohnern, 48 km nördlich von Magdeburg.",
+"frage": "Die Sage vom Winselberg erzählt, was man bei Vinzelberg einst weithin gehört haben soll. Was?",
+"optionen": [
+"Man hörte die Hunde einer wilden Jagd winseln.",
+"Man hörte Verwundete nach einer Schlacht winseln.",
+"Man hörte im Hungerwinter Wölfe heulen.",
+"Man hörte eine eingemauerte Nonne klagen."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Der Sage nach tobte hier im Mittelalter eine fürchterliche Schlacht, und das Winseln der Verwundeten und Sterbenden hörte man weithin. Gemeint sein soll der heutige Windmühlenberg nahe dem Ort. Die wilde Jagd liegt nahe, weil Sagen gern von Geisterhunden erzählen. Der Überlieferung nach erinnert der Dreiberg mit Schwert im Wappen an diese Schlacht. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Vinzelberg",
+"faktencheck": "unsicher",
+"id": "540-vinzelberg/v0.9/10",
+"tisch": false
+}
+],
+"anschluss_von": "539-uchtspringe",
+"anschluss": [
+"Wie Uchtspringe ist auch Vinzelberg ein Ortsteil von Stendal."
+],
+"anschluesse": {
+"539-uchtspringe": [
+"Wie Uchtspringe ist auch Vinzelberg ein Ortsteil von Stendal."
+]
+},
+"ags": "15090535",
+"ortsteil": true,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Straßendorf in der südlichen Altmark an der oberen Uchte, 51 Meter hoch, 48 Kilometer nördlich von Magdeburg."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Seit 2010 Ortsteil der Hansestadt Stendal. Auf dem Dorfplatz steht ein Jahrtausendstein, am Dorfeingang ein Denkmal für Kriegsopfer."
+},
+{
+"facette": "ALLTAG",
+"text": "Lange prägte das Rittergut der Familie von Kröcher das Dorf. Ihr Besitz endete mit der Bodenreform."
+},
+{
+"facette": "FREIZEIT",
+"text": "Schlosspark mit alten Bäumen und Tümpeln. Im Gemeindegebiet liegt das Schutzgebiet Uchte-Tangerquellen, im Süden beginnt die Colbitz-Letzlinger Heide."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof an der Strecke Berlin–Lehrte. Die B 188 umgeht das Dorf seit 2007 im Norden. Kennzeichen SDL."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025 in der Stadt Stendal: AfD 36 Prozent, Wahlbeteiligung 74,1 Prozent, unter dem Landeswert von 77,7."
+}
+],
+"km_vom_vorigen": 4.4
 },
 {
 "slug": "225-stendal",
@@ -99578,12 +100994,1114 @@ window.QA_DATEN = {
 "tisch": false
 }
 ],
-"anschluss_von": "510-gardelegen",
+"anschluss_von": "540-vinzelberg",
 "anschluss": [],
 "anschluesse": {},
 "ags": "15090535",
 "ortsteil": false,
-"km_vom_vorigen": 32.0
+"km_vom_vorigen": 13.6
+},
+{
+"slug": "541-staffelde",
+"name": "Staffelde",
+"lat": 52.60361,
+"lon": 11.95694,
+"karten": [
+{
+"facette": "ALLTAG",
+"charakteristikum": "eingestürzte Bockwindmühle am Windmühlenberg",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Staffelde",
+"steckbrief": "Ortsteil von Stendal mit rund 160 Einwohnern, 57 km nordöstlich von Magdeburg (Luftlinie).",
+"frage": "Auf dem Windmühlenberg im Nordwesten von Staffelde stand einst eine Bockwindmühle. Was wurde aus ihr?",
+"optionen": [
+"Sie wurde in ein Museumsdorf versetzt.",
+"Sie ist mit der Zeit eingestürzt.",
+"Sie wurde zu einer Holländermühle umgebaut.",
+"Sie wurde zum Wohnhaus umgebaut."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Versetzen liegt nahe: Eine Bockwindmühle ruht als Ganzes auf einem Holzbock, lässt sich drehen und sogar abbauen. Die Mühle von Staffelde aber ist eingestürzt. Ihre Flügel ließen interessante Inschriften erkennen. Geblieben ist der Name Windmühlenberg im Nordwesten des Dorfes. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Staffelde_(Stendal), nach Hansestadt Stendal (Ortschaften-Seite, nicht mehr abrufbar)",
+"faktencheck": "korrigiert",
+"id": "541-staffelde/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "„verkehrte“ Kirche, Turm im Osten",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Staffelde",
+"steckbrief": "Ortsteil von Stendal mit rund 160 Einwohnern, 57 km nordöstlich von Magdeburg (Luftlinie).",
+"frage": "Die Dorfkirche von Staffelde gilt als eine der sieben „verkehrten Kirchen“ der Altmark. Was ist an ihr verkehrt?",
+"optionen": [
+"Ihr Altar steht im Westen statt im Osten.",
+"Sie steht mit dem Rücken zum Dorf.",
+"Ihr Turm steht im Osten statt im Westen.",
+"Ihr Kirchenschiff ist breiter als lang."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Der Altar im Westen liegt nahe, denn „verkehrt“ klingt nach falscher Ausrichtung. Gemeint ist aber der Turm: Meist steht er im Westen, in Staffelde dagegen im Osten. Die romanische Feldsteinkirche ist eine Chorturmkirche, der Turm erhebt sich also über dem Chor. Sie steht mitten im Friedhof, den eine Feldsteinmauer umgibt. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Staffelde_(Stendal)",
+"faktencheck": "korrigiert",
+"id": "541-staffelde/v0.9/2",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "gebogenes Straßendorf",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Staffelde",
+"steckbrief": "Ortsteil von Stendal mit rund 160 Einwohnern, 57 km nordöstlich von Magdeburg (Luftlinie).",
+"frage": "Wer durch Staffelde fährt, sieht die Grundform des Dorfs. Welche ist es?",
+"optionen": [
+"Ein gebogenes Straßendorf.",
+"Ein Rundling um einen runden Platz.",
+"Ein Angerdorf mit breitem Dorfanger.",
+"Eine Streusiedlung aus einzelnen Gehöften."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Der Rundling liegt nahe: In der Altmark denkt man schnell an Dörfer, die im Kreis um einen runden Platz liegen. Staffelde ist aber ein gebogenes Straßendorf mit Kirche: Es zieht sich an einer Straße entlang, die einen Bogen schlägt. Das Dorf liegt an der östlichen Stadtgrenze von Stendal. Beim Durchfahren folgt man dem Bogen der Dorfstraße. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Staffelde_(Stendal)",
+"faktencheck": "korrigiert",
+"id": "541-staffelde/v0.9/4",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Name aus dem hügeligen Gelände",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Staffelde",
+"steckbrief": "Ortsteil von Stendal mit rund 160 Einwohnern, 57 km nordöstlich von Magdeburg (Luftlinie).",
+"frage": "Woher kommt der Name Staffelde nach der Deutung von Heinrich Sültmann?",
+"optionen": [
+"Vom Feld eines frühen Besitzers namens Staffel.",
+"Vom hügeligen Gelände, auf dem das Dorf liegt.",
+"Von einer Station für den Pferdewechsel.",
+"Von einem slawischen Wort für Wiese."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Besitzer namens Staffel liegt nahe, denn Ortsnamen erinnern oft an frühe Grundherren. Nach der Deutung von Heinrich Sültmann steckt in Staffelde aber das althochdeutsche „staph“ für Staffel. Der Name beschreibt demnach das hügelige Gelände, auf dem das Dorf liegt. Staffelde trägt seine Landschaft also im Namen; beim Vorbeifahren lohnt der Blick auf das Auf und Ab rundherum. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Staffelde_(Stendal)",
+"faktencheck": "unsicher",
+"id": "541-staffelde/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Grabhügel und spätrömische Funde",
+"rang": 7,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Staffelde",
+"steckbrief": "Ortsteil von Stendal mit rund 160 Einwohnern, 57 km nordöstlich von Magdeburg (Luftlinie).",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"In spätrömischen Siedlungsresten fand man eine Bernsteinperle.",
+"Am Windmühlenberg liegen mehrere Gruppen von Grabhügeln.",
+"Die Grabhügel bei Staffelde sind sicher bronzezeitlich datiert."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Die Bernsteinperle klingt am ehesten erfunden, Bernstein verbindet man mit der Ostsee. Sie stammt aber aus spätrömischen Siedlungsresten bei Staffelde. Gelogen war die Datierung: Die Grabhügelgruppen am Rand des Windmühlenbergs sind undatiert. Die Lüge war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Staffelde_(Stendal)",
+"faktencheck": "korrigiert",
+"id": "541-staffelde/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "viel Land, wenige Menschen",
+"rang": 6,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Staffelde",
+"steckbrief": "Ortsteil von Stendal mit rund 160 Einwohnern, 57 km nordöstlich von Magdeburg (Luftlinie).",
+"frage": "Wie viele Einwohner leben in Staffelde rechnerisch auf einem Quadratkilometer?",
+"optionen": [
+"100 und mehr",
+"50 bis unter 100",
+"20 bis unter 50",
+"unter 20"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Als Ortsteil einer Stadt klingt Staffelde nach dichter Bebauung, da schätzt man leicht mehr. Doch rund 160 Einwohner verteilen sich auf gut 12 Quadratkilometer, das ergibt etwa 13 Einwohner je Quadratkilometer. Beim Vorbeifahren merkt man das: ein kleines Dorf, ringsum viel offenes Land. Richtig war 4.",
+"quelle": "Wikipedia (dewiki Infobox), Einwohner Stand 2023-12-31, Fläche aus der Infobox; Dichte berechnet aus Einwohnern und Fläche",
+"faktencheck": "bestätigt",
+"id": "541-staffelde/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Mordkreuz mit Duell-Sage",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Staffelde",
+"steckbrief": "Ortsteil von Stendal mit rund 160 Einwohnern, 57 km nordöstlich von Magdeburg (Luftlinie).",
+"frage": "Vor dem südlichen Ortseingang von Staffelde stand einst ein Mordkreuz. Was erzählt die Sage über diese Stelle?",
+"optionen": [
+"Zwei Adelige sollen sich dort tödlich duelliert haben.",
+"Ein Händler soll dort erschlagen worden sein.",
+"Eine Braut soll dort ermordet worden sein.",
+"Ein Wilderer soll dort erschossen worden sein."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Der Raubmord liegt nahe: Viele alte Steinkreuze am Wegesrand erinnern an Gewalttaten. Hier aber erzählt die Sage, die Beckmann aufschrieb, von zwei Adeligen, die sich duellierten und dabei starben; sie sollen unter dem Kreuz begraben liegen. Eine jüngere Erzählung macht daraus französische Offiziere. Das Kreuz stand auf einer bewaldeten Höhe vor dem südlichen Ortseingang, westlich des Weges nach Tangermünde. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Staffelde_(Stendal)",
+"faktencheck": "unsicher",
+"id": "541-staffelde/v0.9/8",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Kriegerdenkmal in Tempelform",
+"rang": 9,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Staffelde",
+"steckbrief": "Ortsteil von Stendal mit rund 160 Einwohnern, 57 km nordöstlich von Magdeburg (Luftlinie).",
+"frage": "Das Kriegerdenkmal von Staffelde erinnert an die Gefallenen beider Weltkriege. Welche Form hat es?",
+"optionen": [
+"Es ist ein schlanker, hoher Obelisk.",
+"Es hat die Form eines Tempels.",
+"Es ist ein großer Findling mit Inschrift.",
+"Es zeigt einen trauernden Soldaten aus Bronze."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Obelisk oder ein Findling liegt nahe, denn so sehen viele Kriegerdenkmäler auf dem Land aus. Das Denkmal in Staffelde hat dagegen die Form eines Tempels. Es erinnert an die Gefallenen des Ersten und des Zweiten Weltkrieges. Für ein Dorf mit rund 160 Einwohnern ist ein Tempel als Gedenkort ein auffälliger Anblick. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Staffelde_(Stendal); OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "541-staffelde/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "225-stendal",
+"anschluss": [
+"Stendal zählt rund 240-mal so viele Einwohner wie Staffelde.",
+"Staffelde gehört seit 1998 als Ortsteil zur Hansestadt Stendal."
+],
+"anschluesse": {
+"225-stendal": [
+"Stendal zählt rund 240-mal so viele Einwohner wie Staffelde.",
+"Staffelde gehört seit 1998 als Ortsteil zur Hansestadt Stendal."
+]
+},
+"ags": "15090535",
+"ortsteil": true,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Altmark-Dorf an der östlichen Stadtgrenze von Stendal, drei Kilometer westlich der Elbe, rund 40 Meter hoch."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Erstmals 1215 erwähnt, seit 1998 Ortsteil von Stendal; dazu Kriegerdenkmal, Pfarrhaus und Bauernhäuser unter Denkmalschutz."
+},
+{
+"facette": "ALLTAG",
+"text": "Rund 160 Einwohner auf gut 12 Quadratkilometern, Freiwillige Feuerwehr mit Förderverein; im Stadtgebiet Kieswerk Wischer."
+},
+{
+"facette": "FREIZEIT",
+"text": "Zum Sport geht es auf das Bernd Huth Sportfeld."
+},
+{
+"facette": "INFRA",
+"text": "Kennzeichen SDL, Postleitzahl 39576, Vorwahl 03931; im Stendaler Stadtgebiet liegt der Bahnhof Hämerten."
+},
+{
+"facette": "POLITIK",
+"text": "Bei der Bundestagswahl 2025 wurde in ganz Stendal die AfD mit 36 Prozent stärkste Kraft."
+}
+],
+"km_vom_vorigen": 7.2
+},
+{
+"slug": "542-tangermuende",
+"name": "Tangermünde",
+"lat": 52.54083,
+"lon": 11.96889,
+"karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Stadtmuseum im gotischen Rathaus",
+"rang": 9,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Tangermünde",
+"steckbrief": "Kaiser- und Hansestadt mit gut 10.000 Einwohnern, 51 km nordöstlich von Magdeburg.",
+"frage": "Welche dieser vier Dinge gibt es in Tangermünde?",
+"optionen": [
+"Ein Stadtmuseum im alten Rathaus",
+"Ein Hallenbad",
+"Eine Sommerrodelbahn",
+"Ein Weinberg mit Lehrpfad"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Hallenbad liegt nahe, denn viele Kleinstädte leisten sich eines; Tangermünde hat aber ein Freibad. Das Stadtgeschichtliche Museum sitzt im alten Rathaus und erzählt die wechselvolle Geschichte der Stadt. Das Rathaus gehört selbst zu den prächtigen Backsteinbauten aus Tangermündes Blütezeit – das Museum steckt also in einem Stück Stadtgeschichte. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.tangermuende.de/de/geschichte.html; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "542-tangermuende/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Kaiserresidenz wegen der Hanse",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Tangermünde",
+"steckbrief": "Elbstadt mit gut 10.000 Einwohnern, 51 km nordöstlich von Magdeburg.",
+"frage": "Kaiser Karl IV. machte die Burg Tangermünde 1373 zu seiner Nebenresidenz. Was erhoffte er sich laut Stadtgeschichte davon?",
+"optionen": [
+"Er floh vor der Pest aus Prag.",
+"Er erhoffte sich Geschäfte mit der Hanse.",
+"Er wollte dort eine Universität gründen.",
+"Er wollte dort Silber abbauen lassen."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Die Pest liegt nahe, denn Seuchen trieben damals viele Mächtige aufs Land. Die Stadtgeschichte nennt aber das Geschäft: Karl IV. gilt als Kaufmann unter den Kaisern und erhoffte sich über die Hansestadt Tangermünde gewinnbringende Beziehungen zur Hanse. Bis heute nennt sich Tangermünde Kaiser- und Hansestadt; mit seinem Tod schwand die Hoffnung auf eine große Rolle. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.tangermuende.de/de/geschichte.html",
+"faktencheck": "bestätigt",
+"id": "542-tangermuende/v0.9/2",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Gesundkostwerk neben Backsteinaltstadt",
+"rang": 6,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Tangermünde",
+"steckbrief": "Stadt an der Elbe mit gut 10.000 Einwohnern, 51 km nordöstlich von Magdeburg.",
+"frage": "Welche dieser vier Dinge gibt es in Tangermünde?",
+"optionen": [
+"Eine Sektkellerei",
+"Ein Kalibergwerk",
+"Ein Werk für Gesundkost",
+"Eine Kurklinik"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Kalibergwerk liegt nahe, denn Sachsen-Anhalt ist für seinen Kalibergbau bekannt. In Tangermünde steht aber ein Werk für Müsli und Frühstücksflocken, das seit 2013 zum Gesundkosthersteller DE-VAU-GE gehört. Die Stadt, die die Gemeinde selbst einen traditionellen Industriestandort nennt, lebt also nicht nur von ihrer Altstadt. Richtig war 3.",
+"quelle": "Volksstimme, www.volksstimme.de/lokal/stendal/dailycer-die-makowskis-sind-wieder-zuruck-1813393; Gemeinde-Webseite",
+"faktencheck": "korrigiert",
+"id": "542-tangermuende/v0.9/3",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Altstadt auf eiszeitlicher Endmoräne",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Tangermünde",
+"steckbrief": "Stadt mit gut 10.000 Einwohnern, 51 km nordöstlich von Magdeburg.",
+"frage": "Stadtkern, Stephanskirche und Burg von Tangermünde liegen vor Elbhochwasser sicher. Worauf stehen sie?",
+"optionen": [
+"Sie stehen auf einem Felssporn aus Sandstein.",
+"Sie stehen auf einer aufgeschütteten Warft.",
+"Sie liegen auf einer Insel im Tanger.",
+"Sie stehen auf einer eiszeitlichen Endmoräne."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Eine Warft, also ein aufgeschütteter Wohnhügel, liegt nahe, denn so schützt man sich an Küsten vor dem Wasser. Tangermündes Höhe aber ist natürlich: Stadtkern, Kirche und Burg stehen auf einer eiszeitlichen Endmoräne, einem Wall, den das Eis zurückließ, hoch über der Mündung des Tangers in die Elbe. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.tangermuende.de/de/geschichte.html; Landtag Sachsen-Anhalt, Regionalfenster Tangermünde",
+"faktencheck": "korrigiert",
+"id": "542-tangermuende/v0.9/4",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "eigene Bahn zum Knoten Stendal",
+"rang": 8,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Tangermünde",
+"steckbrief": "Elbstadt mit gut 10.000 Einwohnern, 51 km nordöstlich von Magdeburg.",
+"frage": "Welche dieser vier Dinge gibt es in Tangermünde?",
+"optionen": [
+"Eine eigene Bahnlinie nach Stendal",
+"Einen eigenen Autobahnanschluss",
+"Ein eigenes Krankenhaus",
+"Einen Halt für ICE-Züge"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Autobahnanschluss liegt nahe, doch zur Autobahn führen erst die Bundesstraßen. Dafür hat Tangermünde eine eigene Nebenbahn: Die Stendal-Tangermünder Eisenbahn-Gesellschaft baute in den 1880er Jahren die Strecke zum Knoten Stendal, wo die Fernzüge halten. Mit Tangermünde, Tangermünde West und Miltern hat die Gemeinde sogar drei Haltepunkte. Richtig war 1.",
+"quelle": "Landesarchiv Sachsen-Anhalt; Deutsche Bahn, bahnhof.de; Gemeinde-Webseite",
+"faktencheck": "korrigiert",
+"id": "542-tangermuende/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Grete Minde und der Stadtbrand",
+"rang": 1,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Tangermünde",
+"steckbrief": "Elbstadt mit gut 10.000 Einwohnern, 51 km nordöstlich von Magdeburg.",
+"frage": "Es geht um Grete Minde, der der Rat die Schuld am Stadtbrand gab. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Der Rat sprach Grete Minde am Ende frei.",
+"Ihr Geständnis wurde unter Folter erpresst.",
+"Ihr Schicksal inspirierte über Jahrhunderte Künstler."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Die Folter klingt nach Übertreibung, war aber in Prozessen jener Zeit üblich. Gelogen war der Freispruch: Der Rat erpresste von Grete Minde unter Folter ein Schuldbekenntnis, und sie wurde zum Tod auf dem Scheiterhaufen verurteilt. Die Bürger litten damals unter mehreren Stadtbränden, dem Dreißigjährigen Krieg und einer Pest. Die Lüge war 1.",
+"quelle": "Gemeinde-Webseite, www.tangermuende.de/de/geschichte.html",
+"faktencheck": "korrigiert",
+"id": "542-tangermuende/v0.9/6",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Kleinstadt mit sieben Dörfern",
+"rang": 10,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Tangermünde",
+"steckbrief": "Kaiser- und Hansestadt an der Elbe im Landkreis Stendal, 51 km nordöstlich von Magdeburg, mit sieben eingemeindeten Ortschaften.",
+"frage": "Wie viele Einwohner hat die Stadt Tangermünde samt ihren Ortschaften?",
+"optionen": [
+"unter 3.000",
+"3.000 bis unter 7.000",
+"7.000 bis unter 15.000",
+"15.000 oder mehr"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Die enge Altstadt hinter der Mauer lässt an ein kleineres Städtchen denken. Doch zur Stadt gehören sieben eingemeindete Ortschaften, zusammen sind es 10.165 Einwohner. Auf rund 90 Quadratkilometern kommen nur etwa 113 Menschen auf einen Quadratkilometer – viel Platz zwischen den Orten. Richtig war 3.",
+"quelle": "Wikidata P1082, Stand 2025-12-31",
+"faktencheck": "bestätigt",
+"id": "542-tangermuende/v0.9/7",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Zuckerraffinerie von europäischem Rang",
+"rang": 2,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Tangermünde",
+"steckbrief": "Elbstadt mit gut 10.000 Einwohnern, 51 km nordöstlich von Magdeburg.",
+"frage": "Es geht um die einstige Zuckerraffinerie von Tangermünde. Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Sie gründete 1904 eine eigene Schokoladenfabrik.",
+"Deren bekannteste Marke war die Schokolade Feodora.",
+"Nach dem Krieg blieb Feodora eine rein Tangermünder Marke."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Dass eine Marke in ihrer Heimatstadt bleibt, liegt nahe. Gelogen war aber 3: Nach 1945 wurde die Raffinerie enteignet und demontiert, und Feodora entstand fortan bei Hachez in Bremen. Gegründet hatte die Raffinerie ihre Schokoladenfabrik 1904, und Feodora war deren bekanntestes Produkt. Die Lüge war 3.",
+"quelle": "Städtische Museen Tangermünde (museum-digital); Volksstimme, www.volksstimme.de/lokal/stendal/als-tangermunde-noch-bonbons-herstellte-2011466",
+"faktencheck": "korrigiert",
+"id": "542-tangermuende/v0.9/9",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "bewahrte Altstadt, Industrie im Norden",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Tangermünde",
+"steckbrief": "Elbstadt mit gut 10.000 Einwohnern, 51 km nordöstlich von Magdeburg.",
+"frage": "Optionen jetzt „1. Die Industrie entstand weitgehend im Norden der Stadt.“ und „2. Die Stadt blieb ganz ohne Industrie.",
+"optionen": [
+"Die Industrie entstand im Norden der Stadt.",
+"Ein Gesetz verbot Fabriken in der Altstadt.",
+"Die Bürger lehnten jeden Bahnanschluss ab.",
+"Alle Fabriken entstanden im nahen Stendal."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Eine Stadt ohne Fabriken liegt nahe, denn viele Kleinstädte blieben ländlich. Tangermünde wurde aber industrialisiert, nur vollzog sich das weitgehend im Norden der Stadt; daher blieben Altstadt und Stadtmauer erhalten. Wer heute vorbeifährt, sieht deshalb hoch über der Mündung des Tangers ein bewahrtes Stadtbild. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.tangermuende.de/de/geschichte.html",
+"faktencheck": "korrigiert",
+"id": "542-tangermuende/v0.9/10",
+"tisch": false
+}
+],
+"anschluss_von": "541-staffelde",
+"anschluss": [
+"Tangermünde hat über sechzigmal so viele Einwohner wie Staffelde."
+],
+"anschluesse": {
+"541-staffelde": [
+"Tangermünde hat über sechzigmal so viele Einwohner wie Staffelde."
+]
+},
+"ags": "15090550",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Kleinstadt auf einer Hochfläche über der Mündung des Tangers in die Elbe, 43 m hoch, 51 km nordöstlich von Magdeburg."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Kaiser- und Hansestadt mit Burg, Stadtmauer und Backsteingotik; einst Nebenresidenz Karls IV., Denkmal für Grete Minde."
+},
+{
+"facette": "ALLTAG",
+"text": "Gut 10.000 Einwohner, Gewerbepark an der B 188, DE-VAU-GE-Werk, Schulzens Brauerei und die Holländermühle in Buch."
+},
+{
+"facette": "FREIZEIT",
+"text": "Fünf Museen, Freibad, Roland, Blick zum Kloster Jerichow, Jakobus-Pilgerweg und Schutzgebiete an Elbe und Tanger."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhaltepunkte Tangermünde, Tangermünde West und Miltern; Partnerstädte Lich, Minden und Wissembourg."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: AfD vorn mit 39,5 Prozent, Wahlbeteiligung 78,1 Prozent, knapp über dem Landeswert."
+}
+],
+"km_vom_vorigen": 7.0
+},
+{
+"slug": "543-haemerten",
+"name": "Hämerten",
+"lat": 52.59306,
+"lon": 11.98306,
+"karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Dachstuhl von deutschlandweitem Rang",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Hämerten",
+"steckbrief": "Ortsteil von Tangermünde mit rund 240 Einwohnern, 57 km nordöstlich von Magdeburg.",
+"frage": "Die Balken des Dachtragwerks der Dorfkirche Hämerten wurden dendrochronologisch untersucht. Wann wurden sie gefällt?",
+"optionen": [
+"um 900",
+"um 1190",
+"um 1490",
+"um 1790"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein spätes Datum liegt nahe, weil Dachstühle oft erneuert wurden. Die Jahrringe zeigen aber, dass die Balken für das Dachtragwerk um 1191 gefällt wurden. Die Kirche hat ihren Turm im Osten, über dem Chor; in der Altmark gibt es nur sieben solcher Kirchen. Ein Dorf mit rund 240 Einwohnern trägt so ein Dach aus der Zeit der Stauferkaiser. Richtig war 2.",
+"quelle": "Stiftung KiBa, stiftung-kiba.de/kirchen/dorfkirche-haemerten; Stadt Tangermünde, tangermuende.de/de/haemerten.html",
+"faktencheck": "korrigiert",
+"id": "543-haemerten/v0.9/1",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Deich schützt Stendal und Uchteniederung",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Hämerten",
+"steckbrief": "Dorf am linken Elbufer mit rund 240 Einwohnern, 57 km nordöstlich von Magdeburg.",
+"frage": "Der Elbedeich bei Hämerten schützt bei Hochwasser weit mehr als das Dorf. Welche Stadt schützt er außerdem?",
+"optionen": [
+"Er schützt auch die Stadt Havelberg.",
+"Er schützt auch die Stadt Stendal.",
+"Er schützt auch die Stadt Wittenberge.",
+"Er schützt auch die Stadt Jerichow."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Die anderen drei Städte liegen nahe, weil sie zum Elbtal gehören – aber rechts der Elbe. Hämerten liegt links, und sein Deich schützt bei Hochwasser Stendal und die gesamte Uchteniederung. 1425 hielt er den Wassermassen nicht stand, und Stendal wurde überflutet; davon zeugt noch ein Fisch in der Stendaler Marienkirche. So hängt an einem Dorf mit rund 240 Einwohnern der Hochwasserschutz einer Kreisstadt. Richtig war 2.",
+"quelle": "Stadt Tangermünde, tangermuende.de/de/haemerten.html",
+"faktencheck": "korrigiert",
+"id": "543-haemerten/v0.9/3",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Riesensage erklärt den Ortsnamen",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Hämerten",
+"steckbrief": "Ortsteil von Tangermünde an der Elbe, rund 240 Einwohner, 57 km nordöstlich von Magdeburg.",
+"frage": "Eine Sage erzählt von zwei Riesen an der Elbe. Wie erklärt sie den Namen Hämerten?",
+"optionen": [
+"Ein Riese ritzte den Namen in einen Findling.",
+"Die Riesen benannten ihr Dorf nach Sankt Martin.",
+"Ein Riese namens Merten ertrank im Hochwasser.",
+"Ein Riese rief dem anderen „He, Merten!“ zu."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Sankt Martin liegt nahe, denn Merten klingt nach Martin. Der Sage nach wollten zwei Riesen an der Elbe siedeln. Der eine rief dem anderen „He, Merten!“ zu, und danach soll das Dorf Hämerten heißen. Die Stadt Tangermünde deutet den Namen nüchterner: Er bedeute „Abhang“. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Hämerten (Sage); Stadt Tangermünde, tangermuende.de/de/haemerten.html (Namensdeutung)",
+"faktencheck": "korrigiert",
+"id": "543-haemerten/v0.9/5",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "ICE-Strecke quert hier die Elbe",
+"rang": 2,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Hämerten",
+"steckbrief": "Ortsteil von Tangermünde mit rund 240 Einwohnern, 57 km nordöstlich von Magdeburg.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Bei Hämerten gab es früher eine Fähre über die Elbe.",
+"Über die Elbebrücke bei Hämerten fahren nur Güterzüge.",
+"Hämerten hat einen eigenen Bahnhof."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Güterzüge liegen nahe, weil eine Brücke bei einem so kleinen Dorf nach Nebenstrecke klingt. Über die Elbebrücke Hämerten fahren aber die ICE der Schnellfahrstrecke Hannover–Berlin. Als ein Elbhochwasser die Brücke sperrte, war die ICE-Verbindung gekappt. Es ist die einzige Eisenbahnbrücke über die Elbe zwischen Magdeburg und Wittenberge. Früher setzte bei Hämerten eine Kahnfähre über den Fluss. Die Lüge war 2.",
+"quelle": "Stadt Tangermünde, tangermuende.de/de/haemerten.html; Volksstimme; Landesarchiv Sachsen-Anhalt, C 30 Stendal Nr. 163",
+"faktencheck": "korrigiert",
+"id": "543-haemerten/v0.9/6",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "früh belegtes Elbdorf",
+"rang": 8,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Hämerten",
+"steckbrief": "Elbdorf in der Altmark mit rund 240 Einwohnern, 57 km nordöstlich von Magdeburg.",
+"frage": "Aus welcher Zeit stammt der erste urkundliche Beleg für Hämerten?",
+"optionen": [
+"vor 1100",
+"1100 bis 1199",
+"1200 bis 1299",
+"1300 oder später"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein späteres Datum liegt nahe, weil kleine Dörfer oft erst spät in Urkunden auftauchen. Hämerten erscheint aber schon um die Mitte des 12. Jahrhunderts in einer Besitzurkunde des St.-Ludgeri-Klosters in Helmstedt. Möglicherweise ist es eine der holländischen Gründungen unter Albrecht dem Bären. Für ein Dorf mit heute rund 240 Einwohnern ist das ein früher Beleg. Richtig war 2.",
+"quelle": "Stadt Tangermünde, tangermuende.de/de/haemerten.html",
+"faktencheck": "korrigiert",
+"id": "543-haemerten/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Stendaler Stadtrat als Dorfherr",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Hämerten",
+"steckbrief": "Ortsteil von Tangermünde mit rund 240 Einwohnern, 57 km nordöstlich von Magdeburg.",
+"frage": "Die Familie von Buchholz besaß in Hämerten einen Ritterhof. An wen fiel er nach ihnen?",
+"optionen": [
+"Er fiel an das Domkapitel Havelberg.",
+"Er fiel an das Kloster Arendsee.",
+"Er fiel an den Rat der Stadt Stendal.",
+"Er fiel an die Stadt Salzwedel."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Kloster liegt nahe, weil geistliche Herren viele Dörfer besaßen. Der Ritterhof, der von 1375 bis 1587 der Familie von Buchholz gehörte, fiel aber an den Rat der Stadt Stendal. Die andere Dorfhälfte besaßen seit 1448 die von Itzenplitz. Ihnen und dem Stendaler Rat blieb zuletzt nur das Patronatsrecht, also das Recht, den Pfarrer vorzuschlagen. Richtig war 3.",
+"quelle": "Stadt Tangermünde, tangermuende.de/de/haemerten.html",
+"faktencheck": "korrigiert",
+"id": "543-haemerten/v0.9/8",
+"tisch": false
+}
+],
+"anschluss_von": "542-tangermuende",
+"anschluss": [
+"Tangermünde hat gut vierzigmal so viele Einwohner wie Hämerten.",
+"Seit 2010 ist Hämerten ein Ortsteil der Stadt Tangermünde."
+],
+"anschluesse": {
+"542-tangermuende": [
+"Tangermünde hat gut vierzigmal so viele Einwohner wie Hämerten.",
+"Seit 2010 ist Hämerten ein Ortsteil der Stadt Tangermünde."
+]
+},
+"ags": "15090550",
+"ortsteil": true,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Hämerten liegt am linken Elbufer in der Altmark, fünf Kilometer nördlich von Tangermünde, auf knapp sieben Quadratkilometern."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Um 1150 erstmals belegt, ein nach Süden erweitertes Straßendorf mit Feldsteinkirche; seit 2010 Ortsteil von Tangermünde."
+},
+{
+"facette": "ALLTAG",
+"text": "Ein kleines Dorf mit 235 Einwohnern, etwa 35 je Quadratkilometer; Postleitzahl 39590, Vorwahl 039322."
+},
+{
+"facette": "FREIZEIT",
+"text": "Elberadweg, Elbaue im Biosphärenreservat Mittelelbe, Kriegerdenkmal an der Kirche, Sitz der Altmärker Motorsportfreunde Tangermünde."
+},
+{
+"facette": "INFRA",
+"text": "Eisenbahnbrücke über die Elbe für Schnellfahrstrecke Hannover–Berlin und Lehrter Bahn; Wohnplatz Bahnhof Hämerten an der Strecke Stendal–Rathenow."
+},
+{
+"facette": "POLITIK",
+"text": "Bei der Ortschaftsratswahl 2024 gewann die Wählergemeinschaft Hämerten alle sieben Sitze, Beteiligung gut 81 Prozent."
+}
+],
+"km_vom_vorigen": 5.9
+},
+{
+"slug": "544-schoenhausen",
+"name": "Schönhausen",
+"lat": 52.57861,
+"lon": 12.03972,
+"karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Kanzlermuseum im kleinen Elbort",
+"rang": 7,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Schönhausen",
+"steckbrief": "Gemeinde mit rund 2.100 Einwohnern, 57 km nordöstlich von Magdeburg.",
+"frage": "Welche dieser vier Dinge gibt es in Schönhausen?",
+"optionen": [
+"eine Schaubrauerei",
+"ein Hallenbad",
+"ein Museum über einen Kanzler",
+"einen Wildpark"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Hallenbad klingt nach Grundausstattung, doch in Schönhausen steht ein Bismarckmuseum. Es zeigt Bilder und Erinnerungsstücke zum ersten Reichskanzler. Ein Bismarckmuseum gab es im Ort schon seit 1891, noch zu Lebzeiten des Kanzlers, damals im Schloss II. Für eine Gemeinde mit rund 2.100 Einwohnern ist ein eigenes Kanzlermuseum ungewöhnlich; es verrät, wie lange der Ort mit den Bismarcks verbunden ist. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Schönhausen_(Elbe); OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "544-schoenhausen/v0.9/1",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Herkules mit Bismarcks Schrot im Hinterteil",
+"rang": 2,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Schönhausen",
+"steckbrief": "Gemeinde mit rund 2.100 Einwohnern östlich der Elbe, 57 km nordöstlich von Magdeburg.",
+"frage": "Welche dieser vier Dinge gibt es in Schönhausen?",
+"optionen": [
+"eine Herkulesstatue",
+"eine Sommerrodelbahn",
+"ein Planetarium",
+"einen Kletterwald"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Eine Sommerrodelbahn klingt nach Ausflugsziel, doch Schönhausen hat eine Herkulesstatue im barocken Park von Schloss I; eine Allee führt auf sie zu. Ihr Hinterteil gilt als verschandelt: Der Überlieferung nach soll Bismarck nach einer erfolglosen Jagd in Wut mit Schrot auf sie geschossen haben. Ein antiker Held mit Schrotspuren – so menschlich erinnert der Ort an seinen Gutsherrn. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Schönhausen_(Elbe); OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "544-schoenhausen/v0.9/3",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Schnellstrecke rauscht ohne Halt vorbei",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Schönhausen",
+"steckbrief": "Gemeinde mit rund 2.100 Einwohnern, 57 km nordöstlich von Magdeburg.",
+"frage": "Nördlich von Schönhausen verläuft die Schnellfahrstrecke Hannover–Berlin. Was bedeutet sie für den Ort?",
+"optionen": [
+"Sie unterquert den Ort in einem Tunnel.",
+"Ihre Züge fahren ohne Halt vorbei.",
+"Einige ihrer Fernzüge halten in Schönhausen.",
+"Sie endet als Stichstrecke in Schönhausen."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein Halt liegt nahe, denn der Bahnhof Schönhausen (Elbe) liegt direkt nebenan an der Berlin-Lehrter Eisenbahn. Die Schnellfahrstrecke Hannover–Berlin führt aber unmittelbar nördlich davon ohne Halt am Ort vorbei. Gehalten wird nur an der alten Strecke daneben, von Regionalzügen; während Bauarbeiten ersetzen sie zeitweise Busse. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Schönhausen_(Elbe)",
+"faktencheck": "korrigiert",
+"id": "544-schoenhausen/v0.9/4",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "romanische Backsteinkirche mit Bismarck-Grablege",
+"rang": 9,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Schönhausen",
+"steckbrief": "Gemeinde mit rund 2.100 Einwohnern, 57 km nordöstlich von Magdeburg.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Ein Magdeburger Kaufmann ersteigerte einst eines der Schlösser.",
+"Das Gemeindewappen beruht auf dem Stammwappen der Bismarcks.",
+"Die Dorfkirche des Orts ist ein barocker Fachwerkbau."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Adelswappen als Gemeindewappen wirkt erfunden, stimmt aber: Es beruht auf dem Stammwappen der Bismarcks mit Kleeblatt und Eichenblättern. Auch der Unternehmer ist echt: Ernst August Gaertner aus Magdeburg erwarb 1830 das überschuldete Gut Schönhausen II. Gelogen ist die Kirche: St. Marien und Willebrord ist eine romanische Backsteinkirche, barock ist nur ihre Ausstattung. Wer durch den Ort fährt, erkennt sie am Backstein statt am Fachwerk. Die Lüge war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Schönhausen_(Elbe)",
+"faktencheck": "korrigiert",
+"id": "544-schoenhausen/v0.9/6",
+"tisch": false
+},
+{
+"facette": "POLITIK",
+"charakteristikum": "auffallend hohe Wahlbeteiligung",
+"rang": 8,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Schönhausen",
+"steckbrief": "Gemeinde mit rund 2.100 Einwohnern im Landkreis Stendal, 57 km nordöstlich von Magdeburg.",
+"frage": "Bundestagswahl 2025: In Sachsen-Anhalt lag die Wahlbeteiligung bei 77,7 %. Wie hoch war sie in Schönhausen?",
+"optionen": [
+"82 % oder mehr",
+"77,7 bis unter 82 %",
+"73 bis unter 77,7 %",
+"unter 73 %"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Knapp über dem Landeswert klingt nach der sicheren Wette. Tatsächlich gaben in Schönhausen 82,7 Prozent der Wahlberechtigten ihre Stimme ab, 5 Punkte mehr als in Sachsen-Anhalt mit 77,7 Prozent. Für eine Gemeinde mit rund 2.100 Einwohnern fern der Großstadt ist das eine auffallend rege Beteiligung. Richtig war 1.",
+"quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23; Einwohner: Wikidata P1082, Stand 2025-12-31",
+"faktencheck": "bestätigt",
+"id": "544-schoenhausen/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Bismarck als Deichhauptmann an der Elbe",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Schönhausen",
+"steckbrief": "Gemeinde mit rund 2.100 Einwohnern östlich der Elbe, 57 km nordöstlich von Magdeburg.",
+"frage": "Nach dem Tod seines Vaters übernahm Otto von Bismarck das Gut Schönhausen I. Welches Amt hatte er als Gutsherr?",
+"optionen": [
+"Er war Oberförster der umliegenden Wälder.",
+"Er war Fährmeister an der Elbe.",
+"Er war Postmeister des Orts.",
+"Er war Deichhauptmann an der Mittelelbe."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Gutsherr als Oberförster liegt nahe, denn zu großen Gütern gehörte oft Wald. Doch Bismarck wurde im Dezember 1846 als Deichhauptmann vereidigt, zuständig für die Elbdeiche am Ostufer von Jerichow bis Sandau. Für einen Ort am Ostufer der Elbe passt das Amt: Ein Jahr zuvor hatte das Hochwasser bis an die Stufen seines Herrenhauses gereicht. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Schönhausen_(Elbe)",
+"faktencheck": "korrigiert",
+"id": "544-schoenhausen/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "543-haemerten",
+"anschluss": [
+"Schönhausen hat knapp neunmal so viele Einwohner wie Hämerten.",
+"Das Gemeindegebiet von Schönhausen ist elfmal so groß wie Hämerten."
+],
+"anschluesse": {
+"543-haemerten": [
+"Schönhausen hat knapp neunmal so viele Einwohner wie Hämerten.",
+"Das Gemeindegebiet von Schönhausen ist elfmal so groß wie Hämerten."
+]
+},
+"ags": "15090500",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Gemeinde am Ostufer der Elbe im Landkreis Stendal, 57 km nordöstlich von Magdeburg, 74 Quadratkilometer, sehr dünn besiedelt."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Gehörte seit dem 16. Jahrhundert den Bismarcks. Otto von Bismarck wurde hier geboren, sein Geburtsschloss ist gesprengt."
+},
+{
+"facette": "ALLTAG",
+"text": "Sitz der Verbandsgemeinde Elbe-Havel-Land; das erhaltene Schloss II dient als Bürgerzentrum."
+},
+{
+"facette": "FREIZEIT",
+"text": "Bismarckmuseum, Herkulesstatue im Barockpark, der Räuberberg und die Radwege Katteroute und Klosterroute Altmark."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof Schönhausen (Elbe), Haltepunkt Hohengöhren, Bundesstraße 107, Partnergemeinde Kirchlinteln in Niedersachsen."
+},
+{
+"facette": "POLITIK",
+"text": "Bei der Bundestagswahl 2025 lag die AfD mit 42,1 Prozent weit vor der CDU mit 20,2 Prozent."
+}
+],
+"km_vom_vorigen": 4.2
+},
+{
+"slug": "545-grosswudicke",
+"name": "Großwudicke",
+"lat": 52.59459,
+"lon": 12.23246,
+"karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "achtseitige Schlosskapelle",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Großwudicke",
+"steckbrief": "Großwudicke, Ortsteil von Milower Land mit rund 440 Einwohnern, liegt 60 km westlich von Potsdam.",
+"frage": "Die evangelische Schlosskapelle von Großwudicke ist ein Baudenkmal. Welche Form hat ihr Bau?",
+"optionen": [
+"Sie ist ein schlichter rechteckiger Saal mit Westturm.",
+"Sie ist ein achtseitiger Bau mit Dachturm.",
+"Sie ist ein kreisrunder Bau mit Kuppel.",
+"Sie ist ein kreuzförmiger Bau mit Mittelturm."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Die Schlosskapelle ist ein achtseitiger Bau mit Dachturm; innen steht ein Kanzelaltar, ein Altar mit eingebauter Kanzel. An einen Rundbau denkt man leicht, weil ein Achteck von weitem fast rund wirkt. Für ein Dorf mit rund 440 Einwohnern ist der Achteckbau ein auffälliges Stück. Er steht am Gutspark, der ebenfalls Baudenkmal ist. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Großwudicke",
+"faktencheck": "unsicher",
+"id": "545-grosswudicke/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Feuerwehr forderte 1989 den Mauerfall",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Großwudicke",
+"steckbrief": "Großwudicke, Ortsteil von Milower Land mit rund 440 Einwohnern, liegt 60 km westlich von Potsdam.",
+"frage": "Am Vorabend des 1. Mai 1989 erklangen in Großwudicke bei einem Fackelzug Lieder, die den Fall der Mauer und die deutsche Einheit vorhersagten. Von wem gingen die Lieder aus?",
+"optionen": [
+"Von Ehrengästen auf der Tribüne der Maifeier.",
+"Vom Dorfpfarrer in einer Sonntagspredigt.",
+"Von Mitgliedern der Freiwilligen Feuerwehr.",
+"Von Landarbeitern bei einem Traktorkorso."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Es waren Mitglieder der Freiwilligen Feuerwehr, meist Jugendliche, die den Fackelzug am Abend des 30. April absicherten. Den Pfarrer vermutet man leicht, weil Kirchen in der DDR oft Schutzraum der Opposition waren. Die Staatssicherheit stufte die Lieder als „negativ-feindlich“ ein. Der Historiker Jens Schöne gab seinem Bericht den Titel „Feuerwehr und Weltgeschichte“. Richtig war 3.",
+"quelle": "Jens Schöne, demokratiegeschichten.de",
+"faktencheck": "korrigiert",
+"id": "545-grosswudicke/v0.9/2",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Rittergut, zu drei Vierteln Wald",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Großwudicke",
+"steckbrief": "Großwudicke, Ortsteil von Milower Land mit rund 440 Einwohnern, liegt 60 km westlich von Potsdam.",
+"frage": "Das Rittergut Großwudicke umfasste 1922 mit Kleinwudicke rund 1.450 Hektar. Was machte damals den größten Teil davon aus?",
+"optionen": [
+"Den größten Teil machten Äcker für Getreide aus.",
+"Den größten Teil machten Schafweiden aus.",
+"Den größten Teil machten Wiesen und Moor aus.",
+"Den größten Teil machte der Wald aus."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Von den rund 1.450 Hektar waren 1.086 Wald, also etwa drei Viertel. Äcker liegen nahe, weil man bei einem Rittergut an Getreide denkt; auch eine Schäferei gab es einst im Dorf. Besitzer war damals die Familie von Gontard. Für einen Ort mit heute rund 440 Einwohnern war das ein riesiges Gut, und es bestand vor allem aus Wald. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Großwudicke",
+"faktencheck": "unsicher",
+"id": "545-grosswudicke/v0.9/3",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Dorf direkt an der Landesgrenze",
+"rang": 9,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Großwudicke",
+"steckbrief": "Großwudicke, Ortsteil von Milower Land mit rund 440 Einwohnern, liegt 60 km westlich von Potsdam.",
+"frage": "Direkt westlich von Großwudicke verläuft eine Landesgrenze. Welches Bundesland beginnt auf der anderen Seite?",
+"optionen": [
+"Dort beginnt Sachsen-Anhalt.",
+"Dort beginnt Mecklenburg-Vorpommern.",
+"Dort beginnt Niedersachsen.",
+"Dort beginnt Sachsen."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Westlich des Dorfs beginnt Sachsen-Anhalt; Großwudicke liegt direkt an der Grenze und an der B 188. Niedersachsen liegt nahe, weil es tatsächlich an Brandenburg grenzt, aber weiter nördlich. Die Grenze ist hier mehr als eine Linie: Bis in die 1940er-Jahre gehörte der Ort zum Landkreis Jerichow II der preußischen Provinz Sachsen, dessen Gebiet heute größtenteils in Sachsen-Anhalt liegt. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Großwudicke",
+"faktencheck": "korrigiert",
+"id": "545-grosswudicke/v0.9/4",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "eigener Bahnhof an der Lehrter Bahn",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Großwudicke",
+"steckbrief": "Großwudicke, Ortsteil von Milower Land mit rund 440 Einwohnern, liegt 60 km westlich von Potsdam.",
+"frage": "Großwudicke hat einen eigenen Bahnhof. An welcher Eisenbahnstrecke liegt er?",
+"optionen": [
+"Er liegt an der Berlin-Hamburger Bahn.",
+"Er liegt an der Lehrter Bahn.",
+"Er liegt an der Anhalter Bahn.",
+"Er liegt an der Strecke Berlin–Magdeburg."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Der Bahnhof liegt an der Lehrter Bahn, die hier Rathenow und Stendal verbindet. Die Hamburger Bahn liegt nahe, weil sie die bekanntere Strecke von Berlin nach Westen ist; sie verläuft aber weiter nördlich. Für einen Ort mit rund 440 Einwohnern ist ein eigener Bahnhof keine Selbstverständlichkeit. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Großwudicke",
+"faktencheck": "bestätigt",
+"id": "545-grosswudicke/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Schweizer Diplomaten im Gutsdorf",
+"rang": 3,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Großwudicke",
+"steckbrief": "Großwudicke, Ortsteil von Milower Land mit rund 440 Einwohnern, liegt 60 km westlich von Potsdam.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Das Herrenhaus des Gutes steht bis heute.",
+"Im Krieg nutzte die Schweizer Gesandtschaft das Herrenhaus.",
+"Das Rittergut gehörte einst der Familie von Rohr."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Gelogen war das Herrenhaus: Es wurde abgerissen, auf seinen Fundamenten steht ein eingeschossiger Wohnbau. Die Schweizer klingen erfunden, weil man Diplomaten kaum auf dem Dorf vermutet, doch ihre Berliner Gesandtschaft wich im Krieg nach Großwudicke aus. Vom Gut zeugen im Ort mit rund 440 Einwohnern noch Gutspark und Wirtschaftsgebäude. Die Lüge war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Großwudicke",
+"faktencheck": "unsicher",
+"id": "545-grosswudicke/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "nur zwölf Einwohner je km²",
+"rang": 4,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Großwudicke",
+"steckbrief": "Großwudicke, Ortsteil von Milower Land mit rund 440 Einwohnern, liegt 60 km westlich von Potsdam.",
+"frage": "Wie viele Einwohner kommen in Großwudicke rechnerisch auf einen Quadratkilometer?",
+"optionen": [
+"100 und mehr",
+"50 bis unter 100",
+"20 bis unter 50",
+"unter 20"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Es sind nur rund 12: Rund 440 Menschen teilen sich gut 37 Quadratkilometer. Eine höhere Spanne liegt nahe, weil man beim Vorbeifahren das Dorf sieht, nicht die weite Gemarkung dahinter. Zum Ortsteil gehört weit mehr Land als Haus. Richtig war 4.",
+"quelle": "berechnet aus Einwohnern (dewiki Infobox, Stand 2024-12-31) und Fläche (Wikidata P2046)",
+"faktencheck": "korrigiert",
+"id": "545-grosswudicke/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "umgezogene Waldkapelle",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Großwudicke",
+"steckbrief": "Großwudicke, Ortsteil von Milower Land mit rund 440 Einwohnern, liegt 60 km westlich von Potsdam.",
+"frage": "Rittmeister August von Möllendorff aus Großwudicke ließ 1778 im Nachbardorf Kleinwudicke eine Waldkapelle bauen. Nachdem sie jahrzehntelang ungenutzt war, was geschah mit ihr?",
+"optionen": [
+"Sie wurde zu einem Wohnhaus umgebaut.",
+"Sie wurde zu einer Jagdhütte umgebaut.",
+"Sie wurde in ein anderes Dorf versetzt.",
+"Sie dient seither dem Forst als Lager."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Die Fachwerkkapelle wurde in Kleinwudicke abgebaut und in Jerchel wieder aufgebaut, einem anderen Ortsteil von Milower Land. Ein Umbau zum Wohnhaus liegt nahe, weil man das von leeren Kirchen kennt. Kleinwudicke war zu klein, um die Kapelle zu erhalten. Für den Ort heißt das: Ein Stück seiner Geschichte steht heute anderswo. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Großwudicke",
+"faktencheck": "korrigiert",
+"id": "545-grosswudicke/v0.9/8",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Porzellanmosaik an der Schulfassade",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Großwudicke",
+"steckbrief": "Großwudicke, Ortsteil von Milower Land mit rund 440 Einwohnern, liegt 60 km westlich von Potsdam.",
+"frage": "Das Schulgebäude in der Parkstraße ist ein Baudenkmal. Womit ist seine Fassade zur Straße hin geschmückt?",
+"optionen": [
+"Die Fassade trägt ein Mosaik aus Porzellan.",
+"Die Fassade trägt ein gemaltes Wandbild.",
+"Die Fassade trägt geschnitzte Holztafeln.",
+"Die Fassade trägt bunte Bleiglasfenster."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Die straßenseitige Fassade trägt ein Porzellanmosaik, geschaffen vom Rathenower Bildhauer Karl Mertens. Ein gemaltes Wandbild liegt nahe, weil man solche an Schulen oft findet; Porzellan als Mosaikstein ist dagegen ungewöhnlich. Für einen Ort mit rund 440 Einwohnern ist das ein Kunstwerk, das man im Vorbeifahren von der Straße sehen kann. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Großwudicke",
+"faktencheck": "unsicher",
+"id": "545-grosswudicke/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "544-schoenhausen",
+"anschluss": [
+"Schönhausen hat fast fünfmal so viele Einwohner wie Großwudicke.",
+"Schönhausen hat fast genau die doppelte Fläche von Großwudicke."
+],
+"anschluesse": {
+"544-schoenhausen": [
+"Schönhausen hat fast fünfmal so viele Einwohner wie Großwudicke.",
+"Schönhausen hat fast genau die doppelte Fläche von Großwudicke."
+]
+},
+"ags": "12063189",
+"ortsteil": true,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Rund 440 Einwohner auf 37 Quadratkilometern, direkt an B 188 und Grenze zu Sachsen-Anhalt, 60 km westlich von Potsdam."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Einst adliges Kirchdorf mit Rittergut; Feuerwehrleute forderten 1989 öffentlich Mauerfall und Einheit."
+},
+{
+"facette": "ALLTAG",
+"text": "Das Rittergut war 1922 vor allem Wald; Wohnplätze heißen Forsthaus, Schäferei und Ziegelei."
+},
+{
+"facette": "FREIZEIT",
+"text": "Vier Baudenkmale: achtseitige Schlosskapelle, Gutspark, Gutsanlage und die Schule mit Porzellanmosaik."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof Großwudicke an der Lehrter Bahn zwischen Rathenow und Stendal."
+}
+],
+"km_vom_vorigen": 13.1
 },
 {
 "slug": "226-rathenow",
@@ -99791,20 +102309,12 @@ window.QA_DATEN = {
 "tisch": false
 }
 ],
-"anschluss_von": "225-stendal",
-"anschluss": [
-"Einwohner: Stendal zählt rund 13.000 Menschen mehr als Rathenow.",
-"Kennzeichen: In Stendal steht SDL am Auto, in Rathenow HVL."
-],
-"anschluesse": {
-"225-stendal": [
-"Einwohner: Stendal zählt rund 13.000 Menschen mehr als Rathenow.",
-"Kennzeichen: In Stendal steht SDL am Auto, in Rathenow HVL."
-]
-},
+"anschluss_von": "545-grosswudicke",
+"anschluss": [],
+"anschluesse": {},
 "ags": "12063252",
 "ortsteil": false,
-"km_vom_vorigen": 32.6
+"km_vom_vorigen": 6.8
 },
 {
 "slug": "511-nennhausen",

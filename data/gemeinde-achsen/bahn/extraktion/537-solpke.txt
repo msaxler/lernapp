@@ -1,37 +1,33 @@
+```
 ENTITÄT: ort
 BEZEICHNUNG: Solpke
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
 EIGENSCHAFTEN:
   ist_ortsteil: true
-  ortschaft_zugehoerigkeit: Ortschaft Solpke der Hansestadt Gardelegen
+  ortschaft: Solpke
+  gemeinde: Hansestadt Gardelegen
   landkreis: Altmarkkreis Salzwedel
   bundesland: Sachsen-Anhalt
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
-ENTITÄT: ortschaft
-BEZEICHNUNG: Ortschaft Solpke
-FACETTE: POLITIK
-QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
-EIGENSCHAFTEN:
-  entstanden_durch: Eingemeindung der Gemeinde Solpke in die Hansestadt Gardelegen
-  rechtsgrundlage: Landesgesetz
-  eingemeindet_am: 1. Januar 2011
-  zugehoerig_zu: Hansestadt Gardelegen
-GUELTIG_AB: 2011
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
 ENTITÄT: ort
+BEZEICHNUNG: Solpke
 FACETTE: LAGE
 QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
 EIGENSCHAFTEN:
-  dorfform: Straßendorf mit Kirche
-  entfernung_gardelegen: 8 [km] (südwestlich von Gardelegen)
-  entfernung_calvoerde: 16 [km] (genauigkeit: etwa; nördlich von Calvörde)
-  lage_region: Südrand der Altmark, zwischen Colbitz-Letzlinger Heide und Naturpark Drömling
-  nachbarorte: Sichau, Tarnefitz und Jeggau (Nordwesten); Weteritz (Osten); Sylpke und Jerchel (Südosten); Sachau und Wernitz (Südwesten)
+  bauform: Straßendorf
+  entfernung_gardelegen: 8 [km]
+  lage_zu_gardelegen: südwestlich
+  entfernung_calvoerde: 16 [km], genauigkeit: etwa
+  lage_zu_calvoerde: nördlich
+  naturraum: Südrand der Altmark, zwischen Colbitz-Letzlinger Heide und Naturpark Drömling
+  lage_zur_bahnstrecke: nördlich der Bahnstrecke Berlin–Lehrte
+  nachbarorte_nordwest: Sichau, Tarnefitz, Jeggau
+  nachbarorte_osten: Weteritz
+  nachbarorte_suedosten: Sylpke, Jerchel
+  nachbarorte_suedwesten: Sachau, Wernitz
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
@@ -40,267 +36,51 @@ BEZEICHNUNG: Solpker Wiesengraben
 FACETTE: LAGE
 QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
 EIGENSCHAFTEN:
-  lage: fließt im Süden des Ortes
+  lage: im Süden des Ortes
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: naturraum
-BEZEICHNUNG: Colbitz-Letzlinger Heide
-FACETTE: LAGE
-QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
-EIGENSCHAFTEN:
-  lage_zu_ort: Solpke liegt zwischen ihr und dem Naturpark Drömling
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
 ---
 ENTITÄT: naturpark
 BEZEICHNUNG: Naturpark Drömling
 FACETTE: LAGE
 QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
 EIGENSCHAFTEN:
-  lage_zu_ort: Solpke liegt zwischen ihm und der Colbitz-Letzlinger Heide
+  lage_zu_solpke: Solpke liegt zwischen der Colbitz-Letzlinger Heide und dem Naturpark Drömling
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.7
 ---
 ENTITÄT: ortsteil
 BEZEICHNUNG: Solpke Süd
-ORTSTEIL_BEZUG: Solpke Süd
 FACETTE: LAGE
+ORTSTEIL_BEZUG: Solpke Süd
 QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
 EIGENSCHAFTEN:
-  zugehoerigkeit: gehört zu Solpke
-  groesse: kleinere Ansiedlung
-  umgangssprachlich_genannt: Sylpke
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ENTITÄT: ort
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
-EIGENSCHAFTEN:
-  ersterwaehnung: 1473
-  erwaehnt_als: Solbeke
-  anlass_erstnennung: Kurfürst Albrecht von Brandenburg belehnte Busse, Ludolph und Gebhard von Alvensleben mit Kalbe, Bismark und anderen Besitzungen
-GUELTIG_AB: 1473
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: ort
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
-EIGENSCHAFTEN:
-  namensherkunft: nach Franz Mertens deutsch, zusammengesetzt aus „-becke“ und „sol“ für „Suhle“; „Dorf an der Wildsuhle“
-  erstbeleg_namensform: Solbke (1541, von Mertens gedeutet)
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ENTITÄT: ort
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
-EIGENSCHAFTEN:
-  pfarrdorf: true (genauigkeit: etwa)
-GUELTIG_BIS: 1649
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ENTITÄT: ort
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
-EIGENSCHAFTEN:
-  pfarrdorf: true (wieder)
-GUELTIG_AB: 1910
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
----
-ENTITÄT: kolonie
-BEZEICHNUNG: Kolonie Kämeritz
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
-EIGENSCHAFTEN:
-  angelegt: 1836
-  zugehoerigkeit_1841: zum Dorf Solpke
-  spaeter: kam zu Sylpke, 1936 zu Sachau
-GUELTIG_AB: 1836
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: kolonie
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
-EIGENSCHAFTEN:
-  zugehoerigkeit_1841: zum Dorf Solpke
-  lage: etwa 3 km südlich von Solpke (genauigkeit: etwa)
-  status: heute nicht mehr existent
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.6
----
-ENTITÄT: bahnhof
-BEZEICHNUNG: Bahnstation Solpke
-FACETTE: INFRA
-QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
-EIGENSCHAFTEN:
-  inbetriebnahme: 1871
-  strecke: Hauptstrecke Berlin-Hannover
-GUELTIG_AB: 1871
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: bahnhof
-BEZEICHNUNG: Bahnhof Solpke
-FACETTE: INFRA
-QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
-EIGENSCHAFTEN:
-  bedienung: stündlich Regionalbahnen in Richtung Stendal und Wolfsburg
-  lage_zu_strecke: nördlich der Bahnstrecke Berlin–Lehrte
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ENTITÄT: genossenschaft
-BEZEICHNUNG: LPG „Freier Bauer“
-FACETTE: ALLTAG
-QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
-EIGENSCHAFTEN:
-  typ: LPG Typ III
-  gruendung: 1959
-  superlativ: erste Landwirtschaftliche Produktionsgenossenschaft vom Typ III (im Ort)
-  umgewandelt: 1992 in „Agrargenossenschaft Solpke eG“
-GUELTIG_AB: 1959
-GUELTIG_BIS: 1992
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: genossenschaft
-BEZEICHNUNG: Agrargenossenschaft Solpke eG
-FACETTE: ALLTAG
-QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
-EIGENSCHAFTEN:
-  rechtsform: eG
-  entstanden_aus: LPG „Freier Bauer“
-  aufgeloest: 2013
-GUELTIG_AB: 1992
-GUELTIG_BIS: 2013
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: genossenschaft
-BEZEICHNUNG: ZGE Meliorationsgenossenschaft Drömling Ost
-FACETTE: ALLTAG
-QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
-EIGENSCHAFTEN:
-  typ: Zwischengenossenschaftliche Einrichtung (ZGE)
-  sitz: Solpke
-  gruendung: 1964
-  liquidation: 1991
-GUELTIG_AB: 1964
-GUELTIG_BIS: 1991
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: verein
-BEZEICHNUNG: Rassegeflügelzuchtverein 1969 Solpke
-FACETTE: FREIZEIT
-QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
-EIGENSCHAFTEN:
-  aufgeloest: 1991
-GUELTIG_BIS: 1991
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: deponie
-FACETTE: INFRA
-QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
-EIGENSCHAFTEN:
-  lage: im Norden des Dorfes
-  status: stillgelegt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ENTITÄT: ort
-FACETTE: ALLTAG
-QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
-EIGENSCHAFTEN:
-  handelsregister: 2018 wird nur noch ein Unternehmen genannt (Bezug zum Ort im Text nicht näher bestimmt)
-GUELTIG_AB: 2018
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.6
----
-ENTITÄT: kirchengemeinde
-BEZEICHNUNG: Evangelische Kirchengemeinde Solpke
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
-EIGENSCHAFTEN:
-  frueher_zugehoerig: Pfarrei Berge
-  eigene_pfarrei: am 15. April 1910 geschaffen (Pfarrstelle errichtet)
-GUELTIG_AB: 1910
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: kirchengemeinde
-BEZEICHNUNG: Evangelische Kirchengemeinde Solpke
-FACETTE: ALLTAG
-QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
-EIGENSCHAFTEN:
-  betreut_von: Pfarrbereich Letzlingen
-  kirchenkreis: Salzwedel
-  propstsprengel: Stendal-Magdeburg
-  landeskirche: Evangelische Kirche in Mitteldeutschland
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: kirchenbuecher
-BEZEICHNUNG: Kirchenbücher Solpke
-FACETTE: GESCHICHTE
-QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
-EIGENSCHAFTEN:
-  superlativ: älteste überlieferte Kirchenbücher für Solpke
-  aeltester_bestand: 1820
-GUELTIG_AB: 1820
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ENTITÄT: kirchengemeinde
-BEZEICHNUNG: Pfarrei St. Hildegard (Gardelegen)
-FACETTE: ALLTAG
-QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
-EIGENSCHAFTEN:
-  zustaendig_fuer: katholische Christen in Solpke
-  dekanat: Stendal
-  bistum: Magdeburg
+  art: kleinere Ansiedlung
+  landläufiger_name: Sylpke
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ENTITÄT: kirche
-BEZEICHNUNG: Dorfkirche Solpke (evangelisch)
-FACETTE: FREIZEIT
+BEZEICHNUNG: Evangelische Dorfkirche Solpke
+FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
 EIGENSCHAFTEN:
-  bauform: spätromanischer Feldsteinbau
-  bauzeit: Mitte des 13. Jahrhunderts
-  superlativ: südlichste Kirche im ehemaligen Bistum Verden
+  bauweise: spätromanischer Feldsteinbau
+  bauzeit: Mitte des 13. Jahrhunderts, genauigkeit: ungefähr
+  superlativ: die südlichste Kirche im ehemaligen Bistum Verden
   letzte_renovierung: Mitte der 1980er-Jahre
-  patronat_1541: die von Alvensleben
+  grosse_glocke_durchmesser: 83 [cm]
+  grosse_glocke_guss: 1865, Johann Wettig (Osterburger Glockengießer)
+  kleine_glocke: Bronzeglocke aus dem 16. Jahrhundert, Durchmesser 68 [cm]
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ENTITÄT: glocke
-BEZEICHNUNG: Große Glocke der Dorfkirche
-FACETTE: FREIZEIT
+ENTITÄT: patronat
+BEZEICHNUNG: Patronat über die Kirche
+FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
 EIGENSCHAFTEN:
-  durchmesser: 83 [cm]
-  gegossen: 1865 von Johann Wettig (Osterburger Glockengießer)
-GUELTIG_AB: 1865
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ENTITÄT: glocke
-BEZEICHNUNG: Kleine Bronzeglocke der Dorfkirche
-FACETTE: FREIZEIT
-QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
-EIGENSCHAFTEN:
-  material: Bronze
-  datierung: 16. Jahrhundert
-  durchmesser: 68 [cm]
+  inhaber: von Alvensleben
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 ---
@@ -309,9 +89,9 @@ BEZEICHNUNG: Christian Dieckmann
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
 EIGENSCHAFTEN:
-  lebenszeit: 1653-1706
+  lebensdaten: 1653-1706
   beruf: Krüger und Gastwirt in Solpke
-  grabstein: südliche Chorwand der Dorfkirche
+  grabstein: an der südlichen Chorwand der Kirche
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
@@ -320,9 +100,9 @@ BEZEICHNUNG: Anna Steffens, geb. Zacharias
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
 EIGENSCHAFTEN:
-  lebenszeit: 1657-1733
-  rolle: Ehefrau eines anderen Gastwirts im Ort
-  grabstein: südliche Chorwand der Dorfkirche
+  lebensdaten: 1657-1733
+  rolle: Ehefrau eines Gastwirts in Solpke
+  grabstein: an der südlichen Chorwand der Kirche
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
@@ -331,8 +111,9 @@ BEZEICHNUNG: Marcus Seeger
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
 EIGENSCHAFTEN:
-  rolle: erster Pfarrer (in Solpke)
-  erstmals_genannt: 1541
+  rolle: erster Pfarrer
+  superlativ: erster Pfarrer des Ortes, genannt 1541
+GUELTIG_AB: 1541
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 ---
@@ -341,13 +122,67 @@ BEZEICHNUNG: Johannes Röpke
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
 EIGENSCHAFTEN:
-  rolle: eine Zeitlang Pfarrer in Solbke
+  rolle: eine Zeitlang Pfarrer in Solpke (Schreibweise im Text: Solbke)
   todesjahr: 1563
-  todesort: Gardelegen
-  todesart: hingerichtet
-  erwaehnt_bei: Gardelegener Chronist Christophorus Schultze
+  todesart: hingerichtet in Gardelegen
+  erwaehnt_durch: Christophorus Schultze, Gardelegener Chronist
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: kirchengemeinde
+BEZEICHNUNG: Evangelische Kirchengemeinde Solpke
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
+EIGENSCHAFTEN:
+  früher_zugehoerig_zu: Pfarrei Berge
+  eigene_pfarrei: am 15. April 1910 geschaffen
+  betreuung_heute: Pfarrbereich Letzlingen im Kirchenkreis Salzwedel, Propstsprengel Stendal-Magdeburg, Evangelische Kirche in Mitteldeutschland
+  aelteste_kirchenbuecher: 1820
+GUELTIG_AB: 1910
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: pfarrei
+BEZEICHNUNG: Pfarrei St. Hildegard (Gardelegen)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
+EIGENSCHAFTEN:
+  zustaendig_fuer: katholische Christen aus Solpke
+  dekanat: Stendal
+  bistum: Magdeburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ort
+BEZEICHNUNG: Solpke
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
+EIGENSCHAFTEN:
+  erste_erwaehnung: 1473 als "Solbeke"
+  anlass_der_erwaehnung: Kurfürst Albrecht von Brandenburg belehnte Busse, Ludolph und Gebhard von Alvensleben mit Kalbe, Bismark und anderen Besitzungen
+GUELTIG_AB: 1473
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ort
+BEZEICHNUNG: Solpke
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
+EIGENSCHAFTEN:
+  namensherkunft: deutsch, zusammengesetzt aus "-becke" und "sol" für "Suhle", also "Dorf an der Wildsuhle"
+  genauigkeit: Deutung von Franz Mertens (1541 als "Solbke")
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ort
+BEZEICHNUNG: Solpke
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
+EIGENSCHAFTEN:
+  pfarrdorf_bis: 1649, genauigkeit: etwa
+  wieder_pfarrdorf_ab: 1910
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ENTITÄT: gedenkstaette
 BEZEICHNUNG: Grabstätten für KZ-Häftlinge auf dem Ortsfriedhof
@@ -355,24 +190,24 @@ FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
 EIGENSCHAFTEN:
   anzahl: 23
-  zusammensetzung: darunter elf Franzosen und Belgier
-  ort: Ortsfriedhof
-  ereignis: von SS-Männern ermordet bei einem Todesmarsch
-  anlass: Räumungstransport aus den KZ-Außenlagern Ellrich-Bürgergarten, Ilfeld, Rottleberode und Stempeda des KZ Mittelbau-Dora
+  davon: elf Franzosen und Belgier
+  herkunft: Todesmarsch nach einem Räumungstransport aus den KZ-Außenlagern Ellrich-Bürgergarten, Ilfeld, Rottleberode und Stempeda des KZ Mittelbau-Dora
+  zeitpunkt: April 1945
+  taeter: SS-Männer
   zusammenhang: Massaker von Gardelegen
 GUELTIG_AB: 1945
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ENTITÄT: gedenkstein
-BEZEICHNUNG: Gedenksteine für die Morde am Todesmarsch
+BEZEICHNUNG: Gedenksteine an die Morde von 1945
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
 EIGENSCHAFTEN:
-  lage: im Ort sowie im Wald zwischen Wernitz und Solpke
-  zweck: erinnern an die Morde
+  standort: im Ort sowie im Wald zwischen Wernitz und Solpke
+  erinnert_an: die Morde an KZ-Häftlingen
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.8
 ---
 ENTITÄT: denkmal
 BEZEICHNUNG: Obelisk mit Adler
@@ -384,14 +219,14 @@ IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ENTITÄT: denkmal
-BEZEICHNUNG: Sandsteintafel mit Namen der Toten des Zweiten Weltkrieges
+BEZEICHNUNG: Sandsteintafel mit den Namen der Toten des Zweiten Weltkrieges
 FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
 EIGENSCHAFTEN:
   standort: Außenwand der Kirche
   material: Sandstein
+  zweck: Namen der Toten des Zweiten Weltkrieges
   zustand: neu
-  zweck: nennt die Namen der Toten des Zweiten Weltkrieges
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
@@ -402,7 +237,7 @@ QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
 EIGENSCHAFTEN:
   rechtsform: e. V.
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.7
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ENTITÄT: verein
 BEZEICHNUNG: Handballverein Solpke/Mieste 2012 e. V.
@@ -410,9 +245,8 @@ FACETTE: FREIZEIT
 QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
 EIGENSCHAFTEN:
   rechtsform: e. V.
-  name_nennt_partnerort: Mieste
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.7
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ENTITÄT: verein
 BEZEICHNUNG: SV „Komet“ Solpke 1990 e. V.
@@ -421,79 +255,223 @@ QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
 EIGENSCHAFTEN:
   rechtsform: e. V.
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.7
+VERTRAUEN_EXTRAKTION: 0.85
 ---
-ENTITÄT: ort
-FACETTE: POLITIK
+ENTITÄT: verein
+BEZEICHNUNG: Rassegeflügelzuchtverein 1969 Solpke
+FACETTE: FREIZEIT
 QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
 EIGENSCHAFTEN:
-  einwohner_1734: 216
-  einwohner_1774: 241
-  einwohner_1789: 263
-  einwohner_1798: 266
-  einwohner_1801: 261
-  einwohner_1818: 240
-  einwohner_1840: 434
-  einwohner_1864: 582
-  einwohner_1871: 576
-  einwohner_1885: 553
-  einwohner_1892: 543
-  einwohner_1895: 577
-  einwohner_1900: 570
-  einwohner_1905: 591
-  einwohner_1910: 619
-  einwohner_1925: 622
-  einwohner_1939: 857
-  einwohner_1946: 1234
-  einwohner_1964: 809
-  einwohner_1971: 763
-  einwohner_1981: 676
-  einwohner_1993: 635
-  einwohner_2006: 589
-  einwohner_2012: 571
-  einwohner_2016: 532
-  einwohner_2017: 504
-  einwohner_2021: 503
-  einwohner_2022: 506
-GUELTIG_AB: 1734
-GUELTIG_BIS: 2022
+  status: 1991 aufgelöst
+GUELTIG_BIS: 1991
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.85
 ---
-ENTITÄT: ort
-FACETTE: POLITIK
+ENTITÄT: landwirtschaftliche_produktionsgenossenschaft
+BEZEICHNUNG: LPG „Freier Bauer“
+FACETTE: ALLTAG
 QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
 EIGENSCHAFTEN:
-  kreiszugehoerigkeit_bis_1807: Salzwedelischer Kreis
-  kreiszugehoerigkeit_1807_1813: Stadtkanton Gardelegen
-  kreiszugehoerigkeit_ab_1816: Kreis Gardelegen, später Landkreis Gardelegen
+  art: Landwirtschaftliche Produktionsgenossenschaft vom Typ III
+  superlativ: die erste LPG vom Typ III im Ort
+  nachfolger: Agrargenossenschaft Solpke eG (1992)
+GUELTIG_AB: 1959
+GUELTIG_BIS: 1992
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: agrargenossenschaft
+BEZEICHNUNG: Agrargenossenschaft Solpke eG
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
+EIGENSCHAFTEN:
+  entstanden: 1992 durch Umwandlung der LPG „Freier Bauer“
+  status: 2013 aufgelöst
+GUELTIG_AB: 1992
+GUELTIG_BIS: 2013
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: genossenschaft
+BEZEICHNUNG: ZGE Meliorationsgenossenschaft Drömling Ost
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
+EIGENSCHAFTEN:
+  art: Zwischengenossenschaftliche Einrichtung (ZGE), Meliorationsgenossenschaft
+  sitz: Solpke
+  status: 1991 in Liquidation
+GUELTIG_AB: 1964
+GUELTIG_BIS: 1991
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: deponie
+BEZEICHNUNG: Deponie im Norden des Dorfes
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
+EIGENSCHAFTEN:
+  lage: im Norden des Dorfes
+  status: stillgelegt
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ENTITÄT: ort
+BEZEICHNUNG: Solpke
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
+EIGENSCHAFTEN:
+  unternehmen_im_handelsregister: 1, genauigkeit: nur noch
+GUELTIG_AB: 2018
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Solpke
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
+EIGENSCHAFTEN:
+  status: Bahnstation, 1871 in Betrieb genommen
+  strecke: Hauptstrecke Berlin–Hannover (Bahnstrecke Berlin–Lehrte)
+  bedienung: stündlich Regionalbahnen in Richtung Stendal und Wolfsburg
+GUELTIG_AB: 1871
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kreiszugehoerigkeit
+BEZEICHNUNG: Salzwedelischer Kreis
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
 EIGENSCHAFTEN:
-  kreiszugehoerigkeit: Kreis Gardelegen
-GUELTIG_AB: 1952
-GUELTIG_BIS: 1994
+  zugehoerigkeit: Salzwedelischer Kreis
+GUELTIG_BIS: 1807
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ENTITÄT: ort
+ENTITÄT: kreiszugehoerigkeit
+BEZEICHNUNG: Stadtkanton Gardelegen
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
 EIGENSCHAFTEN:
-  kreiszugehoerigkeit: Altmarkkreis Salzwedel
+  zugehoerigkeit: Stadtkanton Gardelegen
+GUELTIG_AB: 1807
+GUELTIG_BIS: 1813
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kreiszugehoerigkeit
+BEZEICHNUNG: Kreis Gardelegen
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Kreis Gardelegen, später Landkreis Gardelegen
+  anmerkung: am 25. Juli 1952 erneut zum Kreis Gardelegen gekommen
+GUELTIG_AB: 1816
+GUELTIG_BIS: 1994
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ENTITÄT: kreiszugehoerigkeit
+BEZEICHNUNG: Altmarkkreis Salzwedel
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Altmarkkreis Salzwedel
 GUELTIG_AB: 1994
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ENTITÄT: ort
+ENTITÄT: eingemeindung
+BEZEICHNUNG: Eingliederung der Gemeinde Sylpke (ohne Kolonie Kämeritz)
 FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
 EIGENSCHAFTEN:
-  eingemeindung: Gemeinde Sylpke (ohne die Kolonie Kämeritz) in die Gemeinde Solpke
+  eingegliedert_in: Gemeinde Solpke
+  datum: 1. Juli 1936
 GUELTIG_AB: 1936
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: eingemeindung
+BEZEICHNUNG: Eingemeindung der Gemeinde Solpke in die Hansestadt Gardelegen
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
+EIGENSCHAFTEN:
+  rechtsgrundlage: Landesgesetz
+  datum: 1. Januar 2011
+  folge: Entstehung der Ortschaft Solpke
+GUELTIG_AB: 2011
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortschaft
+BEZEICHNUNG: Ortschaft Solpke
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
+EIGENSCHAFTEN:
+  gemeinde: Hansestadt Gardelegen
+  entstanden: 2011
+GUELTIG_AB: 2011
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kolonie
+BEZEICHNUNG: Kolonie Kämeritz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
+EIGENSCHAFTEN:
+  angelegt: 1836
+  weiterer_verbleib: später zu Sylpke, 1936 zu Sachau
+GUELTIG_AB: 1836
+GUELTIG_BIS: 1936
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: kolonie
+BEZEICHNUNG: ungenannte Kolonie südlich des Dorfes
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
+EIGENSCHAFTEN:
+  lage: etwa 3 Kilometer südlich von Solpke
+  status: heute nicht mehr existent
+GUELTIG_AB: 1841
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.5
+---
+ENTITÄT: ort
+BEZEICHNUNG: Solpke
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Solpke | Wikipedia
+EIGENSCHAFTEN:
+  einwohner_1734: 216 [Einwohner]
+  einwohner_1774: 241 [Einwohner]
+  einwohner_1789: 263 [Einwohner]
+  einwohner_1798: 266 [Einwohner]
+  einwohner_1801: 261 [Einwohner]
+  einwohner_1818: 240 [Einwohner]
+  einwohner_1840: 434 [Einwohner]
+  einwohner_1864: 582 [Einwohner]
+  einwohner_1871: 576 [Einwohner]
+  einwohner_1885: 553 [Einwohner]
+  einwohner_1892: 543 [Einwohner]
+  einwohner_1895: 577 [Einwohner]
+  einwohner_1900: 570 [Einwohner]
+  einwohner_1905: 591 [Einwohner]
+  einwohner_1910: 619 [Einwohner]
+  einwohner_1925: 622 [Einwohner]
+  einwohner_1939: 857 [Einwohner]
+  einwohner_1946: 1234 [Einwohner]
+  einwohner_1964: 809 [Einwohner]
+  einwohner_1971: 763 [Einwohner]
+  einwohner_1981: 676 [Einwohner]
+  einwohner_1993: 635 [Einwohner]
+  einwohner_2006: 589 [Einwohner]
+  einwohner_2012: 571 [Einwohner]
+  einwohner_2016: 532 [Einwohner]
+  einwohner_2017: 504 [Einwohner]
+  einwohner_2021: 503 [Einwohner]
+  einwohner_2022: 506 [Einwohner]
+GUELTIG_AB: 1734
+GUELTIG_BIS: 2022
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+```

@@ -1,0 +1,2006 @@
+ZIELORT: Tangermünde (Stadt)
+LAGE: 51 km nordöstlich von Magdeburg (Luftlinie, Ortsmitte zu Stadtmitte)
+ARTIKEL: Tangermünde
+
+GRUNDDATEN:
+  landkreis: Stendal  [dewiki Infobox]
+  bundesland: Sachsen-Anhalt  [dewiki Infobox]
+  einwohner: 10.165  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 89,88 | 90,45  [Wikidata P2046; Altbestand staedte.json]
+  dichte_ew_km2: 113  [berechnet aus Einwohner und Fläche]
+  kfz: SDL (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 43  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json; Altbestand geo.sqlite (GeoNames 2824254)]
+  naechste_grossstadt: Magdeburg, 51 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  km_landeshauptstadt: Magdeburg, 51 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json)]
+  ersterwaehnung: 1275  [dewiki, Extraktion Schicht 1 (Ortsblock)]
+  bahnhof: Haltepunkt Miltern, Haltepunkt Tangermünde, Haltepunkt Tangermünde West  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  plz: 39585–39590  [Wikidata P281]
+  vorwahl: 039321, 039322, 039362  [Wikidata P473]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: AfD 39,5 %, CDU 19,4 %, SPD 11,4 %, BSW 10,5 %, Die Linke 9,9 %; Wahlbeteiligung 78,1 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 77,7 % im Bundesland (Ort 78,1 %, Abstand 0,4 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+  buergermeister: Steffen Schilm (parteilos) — AKTUALITÄT NICHT GEPRÜFT  [dewiki Infobox, Stand 2026-11-28]
+  partnerstaedte: Lich, Minden, Wissembourg  [Wikidata P190]
+
+ZEUGEN (OpenStreetMap, Gemeindegrenze; belegt nur, dass es die Sache gibt):
+  Bahnhof: Miltern
+  Bahnhof: Tangermünde West
+  Bahnhof: Tangermünde
+  Burg/Denkmal: Kaiser Karl IV
+  Burg/Denkmal: Kurfürst Friedrich I
+  Burg/Denkmal: Ruine Dominikanerkloster
+  Burg/Denkmal: Grete Minde (seit 2009)
+  Burg/Denkmal: Kriegerdenkmal
+  Burg/Denkmal: Schloss Storkau
+  Burg/Denkmal: Neustädter Tor
+  Burg/Denkmal: Putinnen
+  Museum: Stadtgeschichtliches Museum Tangermünde
+  Museum: Schulzens Zeitreise
+  Museum: Kupferschmiedemuseum Tangermünde
+  Museum: Elbe-Land-Museum
+  Museum: Burgmuseum Schloßfreiheit
+  Freizeit: Roland
+  Freizeit: Zentrum für Ökologie, Natur- und Umweltschutz
+  Freizeit: Tangermünder Wassersportverein
+  Aussicht: Blick zum Kloster Jerichow
+  Aussicht: Naturbeobachtungsturm Bölsdorfer Haken
+  Brauerei/Winzer: Schulzens Brauerei
+  Gewässer: Elbe
+  Gewässer: Tanger
+  Sportstätte: Modellflugplatz Bölsdorf (model aerodrome)
+  Sportstätte: Sporthalle Buch
+  Sportstätte: Sportzentrum Tangermünde (multi)
+  Sportstätte: Stadion am Wäldchen
+  Betrieb: Klärwerk Tangermünde
+  Betrieb: BS Autoservice
+  Betrieb: Kreisstraßenmeisterei Tangermünde
+  Betrieb: Tischlerei Berndt
+  Betrieb: Holländermühle Buch
+  Betrieb: DE-VAU-GE Produktionsstätte Tangermünde
+  Betrieb: Altmärkische Entsorgung und Transport Recyclingpark
+  Betrieb: Landesbetrieb für Hochwasserschutz und Wasserwirtschaft Sachsen-Anhalt, Flussbereich Osterburg, Betriebsstätte Bölsdorf
+  Bad: Freibad Tangermünde (swimming)
+  Schutzgebiet: Arneburger Hang
+  Schutzgebiet: Schelldorfer See (seit 1967)
+  Schutzgebiet: Bucher Brack-Bölsdorfer Haken
+  Schutzgebiet: Elsholzwiesen
+  Schutzgebiet: Tanger-Elbeniederung
+  Wanderweg: Sankt Jakobus Pilgerweg (Sachsen-Anhalt 1) (370 km)
+
+PLAN:
+  Karte 1: FACETTE FREIZEIT (Ersatz: ALLTAG), Geschichte, D, wahre Option an Stelle 1
+  Karte 2: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 2
+  Karte 3: FACETTE ALLTAG (Ersatz: FREIZEIT), Geschichte, D, wahre Option an Stelle 3
+  Karte 4: FACETTE LAGE (Ersatz: GESCHICHTE), Geschichte, A, wahre Option an Stelle 4
+  Karte 5: FACETTE INFRA (Ersatz: LAGE), Geschichte, D, wahre Option an Stelle 1
+  Karte 6: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, B, Lüge an Stelle 1
+  Karte 7: FACETTE INFRA, Klassiker, EIGENSCHAFT einwohner: Einwohnerzahl (Ersatz: Jahr der ersten Erwähnung), C, wahre Spanne an Stelle 3
+  Zusatzkarten 8 bis 10 (nur wenn FAKTEN es hergeben): je ein weiteres Charakteristikum, Facette frei, Familie A, B oder D, auf einem bisher ungenutzten Fakt; Stelle der Lösung frei, aber anders als bei der Karte davor
+
+LETZTER_PIN: Staffelde (Ortsteil von Stendal)
+  landkreis: Landkreis Stendal — GILT FÜR DIE GEMEINDE STENDAL  [Wikidata P131]
+  einwohner: 158  [dewiki Infobox, Stand 2023-12-31]
+  flaeche_km2: 12,09  [dewiki Infobox]
+  kfz: SDL (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus) — GILT FÜR DIE GEMEINDE STENDAL  [Wikidata P395]
+  hoehe_m: 40 | 42  [Wikidata P2044; dewiki Infobox; Altbestand geo.sqlite (GeoNames 2829708)]
+  naechste_grossstadt: Magdeburg, 57 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  ersterwaehnung: 1215  [dewiki, Extraktion Schicht 1 (Ortsblock)]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: AfD 36 %, CDU 18,5 %, SPD 12,8 %, Die Linke 11,4 %, BSW 11,1 %; Wahlbeteiligung 74,1 % — GILT FÜR DIE GEMEINDE STENDAL  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 77,7 % im Bundesland (Ort 74,1 %, Abstand 3,6 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+
+FAHRT: Wiehre, Waldsee, Altstadt, Stühlinger, Neuburg, Herdern, Zähringen, Brühl, Oberau, Haslach, Sankt Georgen, Vauban, Weingarten, Betzenhausen, Mooswald, Landwasser, Lehen, Rieselfeld, Dietenbach, Opfingen, Tiengen, Munzingen, Waltershofen, Ebnet, Littenweiler, Kappel, Merzhausen, Au, Horben, Günterstal, Ebringen, Schallstadt, Bad Krozingen, Staufen, Heitersheim, Müllheim, Waldkirch, Hochdorf, Gundelfingen, Denzlingen, Glottertal, March, Umkirch, Gottenheim, Merdingen, Bötzingen, Eichstetten, Vörstetten, Reute, Teningen, Bahlingen, Riegel, Endingen, Ihringen, Vogtsburg, Oberrotweil, Achkarren, Burkheim, Bischoffingen, Bickensohl, Oberbergen, Schelingen, Sasbach, Leiselheim, Wyhl, Forchheim, Breisach, Gündlingen, Niederrimsingen, Oberrimsingen, Kirchzarten, Stegen, St. Peter, St. Märgen, Oberried, Buchenbach, Höllental, Hinterzarten, Breitnau, Titisee, Titisee-Neustadt, Feldberg, Schluchsee, Lenzkirch, Eisenbach, Friedenweiler, Löffingen, Bräunlingen, Hüfingen, Donaueschingen, Bad Dürrheim, Villingen-Schwenningen, Tuningen, Rottweil, Oberndorf am Neckar, Sulz am Neckar, Empfingen, Horb am Neckar, Eutingen im Gäu, Bondorf, Gäufelden, Herrenberg, Kayh, Altingen, Breitenholz, Entringen, Pfäffingen, Poltringen, Reusten, Ammerbuch, Tübingen, Unterjesingen, Hagelloch, Weststadt, Waldhäuser Ost, Bebenhausen, Lustnau, Pfrondorf, Südstadt, Derendingen, Weilheim, Kilchberg, Bühl, Hirschau, Dettenhausen, Kirchentellinsfurt, Kusterdingen, Gomaringen, Dußlingen, Wurmlingen, Rottenburg am Neckar, Starzach, Emmendingen, Kenzingen, Herbolzheim, Lahr, Friesenheim, Offenburg, Appenweier, Renchen, Achern, Bühl, Baden-Baden, Rastatt, Durmersheim, Karlsruhe, Stutensee, Graben-Neudorf, Waghäusel, Hockenheim, Schwetzingen, Mannheim, Ladenburg, Weinheim, Laudenbach, Heppenheim, Bensheim, Zwingenberg, Seeheim-Jugenheim, Darmstadt, Langen, Neu-Isenburg, Frankfurt am Main, Rüsselsheim, Weiterstadt, Groß-Gerau, Bischofsheim, Mainz, Wiesbaden, Walluf, Eltville am Rhein, Oestrich-Winkel, Geisenheim, Rüdesheim am Rhein, Lorch, Kaub, St. Goarshausen, Kestert, Kamp-Bornhofen, Osterspai, Braubach, Lahnstein, Vallendar, Andernach, Weißenthurm, Koblenz, Rhens, Spay, Boppard, St. Goar, Oberwesel, Bacharach, Niederheimbach, Trechtingshausen, Bingen, Ingelheim, Alzey, Bodenheim, Nackenheim, Nierstein, Oppenheim, Guntersblum, Osthofen, Worms, Frankenthal, Ludwigshafen, Speyer, Landau, Bruchsal, Vaihingen an der Enz, Ludwigsburg, Karlsbad, Remchingen, Pforzheim, Niefern-Öschelbronn, Wurmberg, Heimsheim, Rutesheim, Leonberg, Sindelfingen, Leinfelden-Echterdingen, Stuttgart, Esslingen am Neckar, Ostfildern, Denkendorf, Wendlingen am Neckar, Plochingen, Kirchheim unter Teck, Aichelberg, Ebersbach an der Fils, Uhingen, Göppingen, Eislingen/Fils, Süßen, Gingen an der Fils, Kuchen, Gruibingen, Mühlhausen im Täle, Geislingen an der Steige, Merklingen, Amstetten, Dornstadt, Ulm, Neu-Ulm, Elchingen, Leipheim, Günzburg, Offingen, Burgau, Jettingen-Scheppach, Zusmarshausen, Dinkelscherben, Adelsried, Gessertshausen, Neusäß, Gersthofen, Augsburg, Friedberg, Kissing, Mering, Dasing, Adelzhausen, Odelzhausen, Althegnenberg, Mammendorf, Maisach, Sulzemoos, Olching, Gröbenzell, Dachau, Karlsfeld, München, Geisingen, Immendingen, Engen, Singen, Radolfzell am Bodensee, Stockach, Bodman-Ludwigshafen, Überlingen, Uhldingen-Mühlhofen, Meersburg, Friedrichshafen, Eriskirch, Langenargen, Kressbronn am Bodensee, Nonnenhorn, Wasserburg (Bodensee), Lindau, Sigmarszell, Hergatz, Wangen im Allgäu, Leutkirch im Allgäu, Aitrach, Memmingen, Mindelheim, Türkheim, Bad Wörishofen, Buchloe, Igling, Landsberg am Lech, Greifenberg, Inning am Ammersee, Wörthsee, Gilching, Germering, Eching, Neufahrn bei Freising, Hallbergmoos, Freising, Moosburg an der Isar, Allershausen, Kranzberg, Würzburg, Veitshöchheim, Thüngersheim, Zellingen, Himmelstadt, Karlstadt, Gemünden am Main, Lohr am Main, Partenstein, Heigenbrücken, Laufach, Hösbach, Goldbach, Aschaffenburg, Kahl am Main, Großkrotzenburg, Hanau, Maintal, Offenbach am Main, Kist, Helmstadt, Marktheidenfeld, Wertheim, Weibersbrunn, Stockstadt am Main, Seligenstadt, Obertshausen, Kelsterbach, Raunheim, Niedernhausen, Idstein, Hünfelden, Limburg an der Lahn, Elz, Diez, Montabaur, Heiligenroth, Ransbach-Baumbach, Höhr-Grenzhausen, Bad Breisig, Sinzig, Remagen, Bonn, Bornheim, Brühl, Hürth, Köln, Leverkusen, Langenfeld, Düsseldorf, Ratingen, Duisburg, Mülheim an der Ruhr, Essen, Gelsenkirchen, Bochum, Dortmund, Kamen, Hamm, Ahlen, Oelde, Rheda-Wiedenbrück, Gütersloh, Bielefeld, Herford, Löhne, Bad Oeynhausen, Porta Westfalica, Minden, Bückeburg, Stadthagen, Haste, Wunstorf, Seelze, Hannover, Lehrte, Uetze, Meinersen, Leiferde, Gifhorn, Calberlah, Wolfsburg, Oebisfelde-Weferlingen, Miesterhorst, Mieste, Solpke, Gardelegen, Jävenitz, Uchtspringe, Vinzelberg, Stendal, Staffelde, Tangermünde, Hämerten, Schönhausen, Großwudicke, Rathenow, Nennhausen, Wustermark, Dallgow-Döberitz, Falkensee, Berlin, Spandau, Moabit, Mitte, Friedrichshain, Runkel, Weilburg, Löhnberg, Leun, Solms, Wetzlar, Lahnau, Gießen, Reiskirchen, Grünberg, Homberg (Ohm), Alsfeld, Kirchheim, Niederaula, Bad Hersfeld, Friedewald, Wildeck, Gerstungen, Herleshausen, Eisenach, Waltershausen, Gotha, Nesse-Apfelstädt, Weimar, Jena, Stadtroda, Hermsdorf, Eisenberg, Weißenfels, Bad Dürrenberg, Schkeuditz, Landsberg, Dessau-Roßlau, Coswig (Anhalt), Niemegk, Beelitz, Michendorf, Potsdam, Werder (Havel), Groß Kreutz, Brandenburg an der Havel, Kirchmöser, Wusterwitz, Genthin, Güsen, Burg, Möser, Biederitz, Magdeburg, Rheinbrohl, Leubsdorf, Unkel, Erpel, Bad Honnef, Königswinter, Troisdorf, Neustadt (Wied), Windhagen, Vettelschoß, Asbach, Hennef, Sankt Augustin, Siegburg, Lohmar, Rösrath, Leichlingen, Solingen, Hilden, Haan, Erkrath, Mettmann, Wülfrath, Wuppertal, Velbert, Heiligenhaus, Hattingen, Heisingen, Neuwied, Altwied, Rengsdorf, Niederbieber, Segendorf, Datzeroth, Niederbreitbach, Oberbieber, Melsbach, Hardert, Ehlscheid, Kurtscheid, Roßbach, Hausen (Wied), Bonefeld, Straßenhaus, Oberhonnefeld-Gierend, Willroth, Horhausen, Hümmerich, Krunkel, Breitscheid, Kloster Marienhaus, Wolfenacker, Kupferdreh, Überruhr, Bergerhausen, Rellinghausen, Stadtwald, Fischlaken, Werden, Burgaltendorf, Steele, Byfang, Rüttenscheid, Bredeney, Huttrop, Kettwig, Schuir, Heidhausen, Haarzopf, Margarethenhöhe, Südostviertel, Freisenbruch, Langenhagen, Isernhagen, Burgwedel, Adelheidsdorf, Celle, Hambühren, Winsen (Aller), Wietze, Nienhagen, Wathlingen, Wienhausen, Lachendorf, Eschede, Bergen, Südheide, Faßberg
+
+FAKTEN (Zielort Tangermünde):
+ID: 542-tangermuende/001
+ENTITÄT: ort
+BEZEICHNUNG: Tangermünde
+FACETTE: LAGE
+QUELLE: https://www.tangermuende.de/de/geschichte.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Hochfläche über der Mündung des Tangers in die Elbe
+  stadt_entstehung: vor etwa 800 Jahren im Schutz der Burg
+  stadt_werdung: erste Hälfte des 13. Jahrhunderts, aus dem einstigen Marktflecken
+  bluetezeit: 15. Jahrhundert (ehemalige Hansestadt, Backsteingotik)
+  niedergang: Anfang des 17. Jahrhunderts (Stadtbrände, Dreißigjähriger Krieg, Pest); Ende des 17. Jahrhunderts unbedeutende Landstadt
+  erhalt_stadtbild: Stadtbild bis heute bewahrt; Industrialisierung vollzog sich im Norden, daher blieben Altstadt und Stadtmauer erhalten
+  grund_erhalt_stadtbild: Industrialisierung im 19. Jh. vollzog sich weitgehend im Norden der Stadt
+  zweiter_weltkrieg: hinterließ nur wenige Spuren
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/002
+ENTITÄT: ort
+BEZEICHNUNG: Tangermünde
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lage_region: südöstlich von Stendal in der Altmark, nördliches Sachsen-Anhalt, linkes Elbufer
+  gemeindeform: Einheitsgemeinde aus Kernstadt, 7 Ortschaften, 9 Ortsteilen und Wohnplätzen
+  landkreis: Stendal (seit 1952)
+  land: Sachsen-Anhalt
+  einwohner: 10165 [Einwohner] (Stand 2025)
+  konfession_evangelisch: 12 [%] (rund; Zensus 2022)
+  konfession_katholisch: 2 [%] (rund; Zensus 2022)
+  namensherkunft: Mündung des Tangers (Tongera) in die Elbe, woher auch der Name Tangermünde stammt
+  erste_urkundliche_erwaehnung_stadt: 1275
+  erste_erwaehnung_burg: 1009 durch Bischof Thietmar von Merseburg
+  bedeutung_fuer_ort: Lage auf Endmoräne machte die Stadt zum Erhebungsplatz der Elbzölle und später zur markgräflichen Residenz
+  wirtschaftliche_standbeine: Tourismus, Lebensmittelindustrie, Maschinen- und Schiffbau
+  verwaltungsgeschichte: 1807–1813 Teil des Königreichs Westphalen, danach preußische Provinz Sachsen; 1952 Landkreis Stendal (DDR-Bezirk Magdeburg bis 1990), seit 1990 Land Sachsen-Anhalt
+  ortschaftsverfassung: Eingemeindete Orte bilden Ortschaften mit Ortschaftsrat
+  klima_jahrestemperatur: 10,4 [°C] (Mittel 1999–2019)
+  klima_niederschlag: 668 [mm/Jahr] (Mittel 1999–2019)
+  hochwasserlage: historischer Stadtkern, Stephanskirche und Burg sind durch Hochlage vor Hochwasser sicher
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/003
+ENTITÄT: ort
+BEZEICHNUNG: Tangermünde
+FACETTE: POLITIK
+QUELLE: https://www.tangermuende.de/de/tourismus.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ist_kaiser_und_hansestadt: true
+  auszeichnung_kurz: Tangermünde ist "Deutschlands schönste Kleinstadt" nach Travelbook-Abstimmung 2019
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/004
+ENTITÄT: landschaftsform
+BEZEICHNUNG: Hochfläche (eiszeitliche Endmoräne)
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  entstehung: eiszeitliche Endmoräne
+  bedeutung_fuer_ort: Stadtkern, Stephanskirche und Burg liegen hoch und sind dadurch vor Hochwasser sicher
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/005
+ENTITÄT: gewaesser
+BEZEICHNUNG: Elbe
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lage_stadt: linkes Ufer der Elbe, Stadtmauer an der Elbseite spiegelt sich im Wasser
+  bedeutung_fuer_ort: Elbhafen und Elbzoll-Erhebungsplatz; Stadt an der Elbe gelegen
+  stadtmauer_elbseite: steil zur Elbe abfallend, Stadtmauer dient als Böschungsmauer
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/006
+ENTITÄT: gewaesser
+BEZEICHNUNG: Tanger
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  mündet_in: Elbe
+  bedeutung_fuer_ort: Namensgeber der Stadt (Tangermünde, Mündung des Tangers)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/007
+ENTITÄT: tierwelt
+BEZEICHNUNG: Störche
+FACETTE: LAGE
+QUELLE: https://www.tangermuende.de/de/tourismus.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: werden als "treue Gäste" der Stadt genannt, Teil der besonderen Lage an Elbe und Tanger
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 542-tangermuende/008
+ENTITÄT: altstadt
+BEZEICHNUNG: Historische Altstadt
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  stadtbild: gut erhaltene Altstadt mit vielen Fachwerk- und Backsteinbauten
+  besonderheit: Stadtbefestigung in Backsteinbauweise, recht vollständig erhaltene Burg
+  zeit_ddr: Altstadt blieb in der DDR-Zeit unverändert; Bausubstanz verschlechterte sich
+  nach_wende: Stadt saniert, viele Gebäude restauriert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/009
+ENTITÄT: burg
+BEZEICHNUNG: Burg Tangermünde
+FACETTE: GESCHICHTE
+QUELLE: https://www.tangermuende.de/de/geschichte.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erste_erwaehnung: 1009 durch Chronisten
+  bedeutung_fuer_ort: Nebenresidenz Kaiser Karl IV. ab 1373; danach residierten die Hohenzollern einige Jahrzehnte in Tangermünde
+  stadt_entstehung: Stadt entstand im Schutz der Burg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/010
+ENTITÄT: burg
+BEZEICHNUNG: Burg Tangermünde (Burganlage)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  erste_erwaehnung: 1009 durch Bischof Thietmar von Merseburg, als "civitate Tongeremuthi"
+  bedeutung_fuer_ort: Zweitsitz Karl IV. 1373–1378; danach markgräfliche Residenz (Hohenzollern)
+  bestandteile: ehemaliges Tanzhaus (aus dem 14. Jh.), Kapitel- und Gefängnisturm
+  erhaltung: recht vollständig erhalten
+  besonderheit: als Ausflugsziel, mit Denkmälern Karl IV. und Friedrich I. und Burgmuseum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/011
+ENTITÄT: kaiserpfalz
+BEZEICHNUNG: Kaiserpfalz in der alten Burg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  einrichtung: Karl IV. richtete in der alten Burg eine Kaiserpfalz ein
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 542-tangermuende/012
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Karl IV.
+FACETTE: GESCHICHTE
+QUELLE: https://www.tangermuende.de/de/geschichte.html | Gemeinde-Webseite
+GUELTIG_AB: 1373
+GUELTIG_BIS: 1378
+EIGENSCHAFTEN:
+  amt: römisch-deutscher Kaiser und König von Böhmen
+  zug_nach_tangermuende: zog am 7. September 1373 mit großem Gefolge in die Burg ein
+  bedeutung_fuer_ort: machte die Burg zu seiner Nebenresidenz
+  erwerb: erwarb 1373 die Mark Brandenburg
+  charakter: wird als Kaufmann unter den Kaisern bezeichnet, mehrte seinen Reichtum durch Geschäftstüchtigkeit
+  grund_hansebezug: erhoffte sich über die Hansestadt Tangermünde gewinnbringende Beziehungen zum Städtebund der Hanse
+  folgen_tod_1378: Mit seinem Tod ging die Vorstellung verloren, Tangermünde könne eine große Rolle spielen; Sohn Sigismund interessierte sich wenig für die Altmark, wachsende Unordnung
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/013
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Karl IV.
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1316–1378
+  amt: römisch-deutscher Kaiser
+  zweitsitz: 1373–1378 Zweitsitz in Tangermünde
+  ernennung: ernannte 1373 seinen 12-jährigen Sohn Wenzel zum brandenburgischen Kurfürsten
+  plan: wollte Tangermünde zur Hauptstadt der mittleren Provinzen ausbauen und ließ die Burg als Residenz ausbauen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/014
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Friedrich I. von Brandenburg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: um 1371–1440
+  amt: erster brandenburgischer Kurfürst aus dem Haus Hohenzollern
+  residenz: residierte nach 1415 auf der Burg Tangermünde
+  belehnung: 1415 von König Sigismund mit der Mark belehnt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/015
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Johann Cicero
+FACETTE: POLITIK
+QUELLE: https://www.tangermuende.de/de/geschichte.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  amt: Kurfürst von Brandenburg
+  residenzverlegung: verlegte seine Residenz im Jahr 1488 nach Berlin-Cölln
+  grund_residenzverlust: Gunst verloren nach der Rebellion von 1488 (Bürger lehnten sich gegen die Biersteuer auf)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/016
+ENTITÄT: ereignis
+BEZEICHNUNG: Rebellion von 1488 gegen die Biersteuer
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 1488
+EIGENSCHAFTEN:
+  grund: Bürger lehnten sich gegen die Biersteuer auf
+  folge: Verlust der Gunst des Kurfürsten Johann Cicero; Residenz wurde endgültig nach Cölln verlegt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/017
+ENTITÄT: stadtbrand
+BEZEICHNUNG: Stadtbrand von 1617
+FACETTE: GESCHICHTE
+QUELLE: https://www.tangermuende.de/de/geschichte.html | Gemeinde-Webseite
+GUELTIG_AB: 1617
+EIGENSCHAFTEN:
+  ausmass: zerstörte zwei Drittel aller Gebäude der Stadt
+  folgen: Bürger litten unter den Folgen mehrerer Stadtbrände, dem Dreißigjährigen Krieg und einer Pestepidemie
+  schuldbekenntnis: Rat erpresste unter Folter ein Schuldbekenntnis von Margarete Minde
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/018
+ENTITÄT: stadtbrand
+BEZEICHNUNG: Stadtbrand von 1617
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 1617
+EIGENSCHAFTEN:
+  datum: 13. September 1617
+  ausmass: Stadt brannte fast vollständig ab
+  schuldvorwurf: Schuld wurde der Waise Grete Minde gegeben, die aus Rache für das ihr vorenthaltene Erbe gehandelt haben sollte; Schuldvorwurf wird als zu Unrecht beschrieben
+  folgen: nach dem Brand entstanden viele prächtige Fachwerkhäuser
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/019
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Grete Minde
+FACETTE: GESCHICHTE
+QUELLE: https://www.tangermuende.de/de/geschichte.html | Gemeinde-Webseite
+GUELTIG_BIS: 1619
+EIGENSCHAFTEN:
+  schicksal: 1619 vom Rat zum Tod auf dem Scheiterhaufen verurteilt
+  beschuldigung: Schuld am Stadtbrand 1617, Schuldbekenntnis unter Folter erpresst
+  wirkung: Ereignisse um Brand und Schicksal inspirierten Künstler in den folgenden Jahrhunderten
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/020
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Grete Minde
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: um 1593–1619 (hingerichtet)
+  status: Waise
+  schuldvorwurf: Stadtbrand 1617 angezündet haben soll (vermutlich, Schuld zu Unrecht gegeben)
+  motiv: Rache für das ihr vorenthaltene Erbe (vermutlich)
+  vorbild: Theodor Fontanes Novelle "Grete Minde" (1880)
+  denkmal: Heimatmuseum im Rathaus veranschaulicht ihre Geschichte
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/021
+ENTITÄT: denkmal
+BEZEICHNUNG: Denkmal für Kaiser Karl IV.
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  standort: Burganlage
+  form: überlebensgroße Bronzeplastik von Ludwig Cauer
+  einweihung: 1900
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/022
+ENTITÄT: denkmal
+BEZEICHNUNG: Denkmal des Kurfürsten Friedrich I.
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  standort: Burganlage
+  form: überlebensgroße Bronzeplastik von Ludwig Manzel
+  einweihung: 1912
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/023
+ENTITÄT: denkmal
+BEZEICHNUNG: Denkmal der Grete Minde
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  standort: am historischen Rathaus
+  form: lebensgroße Bronzeplastik von Lutz Gaede
+  einweihung: 2009
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/024
+ENTITÄT: denkmal
+BEZEICHNUNG: Denkmal für Soldaten und zivile Flüchtlinge (Elbbrücke 1945)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  erinnert_an: Soldaten und zivile Flüchtlinge, die über die Trümmer der am 12. April 1945 zerstörten alten Elbbrücke entkamen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/025
+ENTITÄT: gedenkstein
+BEZEICHNUNG: Gedenkstein für Ernst Drong und Fritz Schulenburg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+ORTSTEIL_BEZUG:
+EIGENSCHAFTEN:
+  standort: Stadtfriedhof
+  erinnert_an: Mordopfer des NS-Terrors, die bereits 1933 ums Leben kamen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/026
+ENTITÄT: gedenkstein
+BEZEICHNUNG: Gedenkstein Billberge
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Billberge
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  erinnert_an: zwei namentlich bekannte Polen, die im Zweiten Weltkrieg nach Deutschland verschleppt wurden und Zwangsarbeit leisten mussten
+  todesumstaende: 1942 wegen verbotener Kontakte zu deutschen Frauen erhängt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/027
+ENTITÄT: ereignis
+BEZEICHNUNG: Sturm auf Tangermünde durch US-Truppen (Einmarsch)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 1945
+GUELTIG_BIS: 1945
+EIGENSCHAFTEN:
+  datum: 14. April 1945
+  beschreibung: US-Soldaten zogen kämpfend in Tangermünde ein; US-Artilleriebeschuss zerstörte einige wertvolle Fachwerkhäuser
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/028
+ENTITÄT: ereignis
+BEZEICHNUNG: Ereignisse im August 1933 im Rathaus
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 1933
+GUELTIG_BIS: 1933
+EIGENSCHAFTEN:
+  ort: Rathaus
+  beschreibung: etwa 100 Mitglieder von Arbeiterorganisationen wurden von SA-Männern zusammengetrieben und misshandelt
+  folge: ein kommunistischer Bürger erlag den Misshandlungen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/029
+ENTITÄT: juedische_gemeinde
+BEZEICHNUNG: Jüdische Gemeinde Tangermünde
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: kleine jüdische Gemeinde; Diskriminierung und Misshandlung, sodass die meisten bis 1942 die Stadt verließen
+  schicksal: einige Tangermünder Juden fielen dem Holocaust zum Opfer, anderen gelang die Flucht; keiner kehrte zurück
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/030
+ENTITÄT: friedhof
+BEZEICHNUNG: Jüdischer Friedhof
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  standort: Magdeburger Straße
+  bedeutung: erinnerte lange allein an die einstige jüdische Gemeinde der Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/031
+ENTITÄT: stolpersteine
+BEZEICHNUNG: Stolpersteine für drei jüdische Familien
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  anzahl: drei Familien
+  verlegung: nach langjähriger Forschungsarbeit, in Anwesenheit von Nachkommen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/032
+ENTITÄT: stadtmauer
+BEZEICHNUNG: Stadtmauer Tangermünde
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  bauweise: Backstein (Findlinge im ältesten Teil)
+  erhaltung: fast vollständig erhalten, umschließt noch heute die Altstadt
+  hoehe: 10–12 [m] (östlicher Teil, zur Elbe)
+  baubeginn: möglicherweise um 1300 (vermutlich)
+  grund_nicht_abgetragen: war im 19. Jh. nicht abzutragen, da sie Böschungsmauer an der steil zur Elbe abfallenden Seite ist und bei Hochwasser schützt
+  renovierung: 18. Jahrhundert, weil nachts verschlossene Tore Schmugglern den Zutritt erschwerten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/033
+ENTITÄT: stadttor
+BEZEICHNUNG: Neustädter Tor
+FACETTE: GESCHICHTE
+QUELLE: https://www.tangermuende.de/de/geschichte.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit: 15. Jahrhundert (Stadttore als Backsteinbauten dieser Zeit)
+  bedeutung: Teil der Stadtmauer; nicht im 19. Jh. abgetragen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 542-tangermuende/034
+ENTITÄT: stadttor
+BEZEICHNUNG: Elbtor
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: im 15. Jahrhundert errichtet
+  verbindung: Zugang zur Stadt über den Hohlweg Rossfurt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/035
+ENTITÄT: stadttor
+BEZEICHNUNG: Hünerdorfer Tor
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Teil der Stadtmauer, die die Altstadt umschließt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 542-tangermuende/036
+ENTITÄT: rathaus
+BEZEICHNUNG: Historisches Rathaus (Altes Rathaus)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: ab 1430
+  stil: norddeutsche Backsteingotik, spätgotische Schauwand auf dem Marktplatz
+  bedeutung_fuer_ort: gilt als Paradestück deutscher Baukunst der Backsteingotik
+  beherbergt: Heimatmuseum (Stadtgeschichtliches Museum)
+  standort: Marktplatz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/037
+ENTITÄT: rathaus
+BEZEICHNUNG: Altes Rathaus Tangermünde
+FACETTE: GESCHICHTE
+QUELLE: https://www.tangermuende.de/de/geschichte.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit: im 15. Jahrhundert errichtet, Teil der prächtigen Backsteinbauten der Blütezeit
+  beherbergt: Heimatmuseum, das über die Geschichte der Stadt bis 1900 berichtet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/038
+ENTITÄT: auszeichnung
+BEZEICHNUNG: Schönstes Rathaus (Das Rathaus im d-a-ch, Kategorie drei Dächer)
+FACETTE: POLITIK
+QUELLE: https://www.tangermuende.de/de/tourismus.html | Gemeinde-Webseite
+GUELTIG_AB: 2022
+EIGENSCHAFTEN:
+  platz: 1
+  jahr_wahl: 2022
+  kategorie: Rathaus mit drei Dächern in Städten bis 50.000 Einwohner
+  grund: Abstimmung über Besucher der Internetplattform Webtouristik und Social Media
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/039
+ENTITÄT: auszeichnung
+BEZEICHNUNG: Deutschlands schönste Kleinstadt (Travelbook-Abstimmung)
+FACETTE: FREIZEIT
+QUELLE: https://www.tangermuende.de/de/tourismus.html | Gemeinde-Webseite
+GUELTIG_AB: 2019
+EIGENSCHAFTEN:
+  platz: 1 von 20 teilnehmenden Städten
+  jahr: 2019 (Abstimmung im April)
+  anbieter: Portal "Travelbook"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/040
+ENTITÄT: auszeichnung
+BEZEICHNUNG: Zweite lebenswerteste Stadt (HOTEL.DE)
+FACETTE: POLITIK
+QUELLE: https://www.tangermuende.de/de/tourismus.html | Gemeinde-Webseite
+GUELTIG_AB: 2015
+EIGENSCHAFTEN:
+  platz: 2
+  anbieter: Buchungsportal HOTEL.DE
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/041
+ENTITÄT: auszeichnung
+BEZEICHNUNG: Zehn schönste Kleinstädte (GEO Magazin)
+FACETTE: FREIZEIT
+QUELLE: https://www.tangermuende.de/de/tourismus.html | Gemeinde-Webseite
+GUELTIG_AB: 2017
+EIGENSCHAFTEN:
+  anbieter: GEO Magazin
+  ergebnis: zählte Tangermünde zu den zehn schönsten Kleinstädten
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/042
+ENTITÄT: kirche
+BEZEICHNUNG: St. Stephanskirche
+FACETTE: GESCHICHTE
+QUELLE: https://www.tangermuende.de/de/geschichte.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  nordturm_hoehe: 87 [m]
+  bauform: gotische Hallenkirche (Umbau im 15. Jahrhundert fortgesetzt)
+  bedeutung_fuer_ort: überragt die Hochfläche der Stadt, um sie scharen sich Türme und Bürgerhäuser
+  akustik: hervorragend, ideal für Kirchenmusik
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/043
+ENTITÄT: kirche
+BEZEICHNUNG: St.-Stephans-Kirche
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  besonderheit_turm: höchster der zwölf Türme der Stadt und der Altmark insgesamt
+  ausstattung: gotisches Dachgewölbe, astronomische Uhr, Orgel des Hamburger Orgelbaumeisters Hans Scherer d. J.
+  konfession: evangelische Kirchengemeinde im Pfarrbereich Tangermünde, Kirchenkreis Stendal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/044
+ENTITÄT: orgel
+BEZEICHNUNG: Schererorgel
+FACETTE: FREIZEIT
+QUELLE: https://www.tangermuende.de/de/geschichte.html | Gemeinde-Webseite
+ORTSTEIL_BEZUG:
+EIGENSCHAFTEN:
+  standort: St. Stephanskirche
+  superlativ: gehört zu den zehn wertvollsten historischen Orgeln
+  bedeutung_fuer_ort: ideale Voraussetzung für Kirchenmusik
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/045
+ENTITÄT: orgel
+BEZEICHNUNG: Schererorgel
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  erbauer: Hans Scherer d. J., Hamburger Orgelbaumeister
+  standort: St.-Stephans-Kirche
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/046
+ENTITÄT: uhr
+BEZEICHNUNG: Astronomische Uhr der St.-Stephans-Kirche
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  standort: St.-Stephans-Kirche
+  gestaltung: Volker Schulz und Thomas Leu
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/047
+ENTITÄT: kirche
+BEZEICHNUNG: Salzkirche (Sankt-Elisabeth-Kapelle)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: soll bereits unter Markgraf Johann I. gegründet worden sein (vermutlich)
+  erste_urkundliche_erwaehnung: 1456
+  nutzung_18_jh: seit Anfang des 18. Jahrhunderts königliches Salzmagazin und Kornspeicher
+  heutige_nutzung: Veranstaltungsraum für Ausstellungen und musikalische Veranstaltungen
+  nutzung_kirche: 1891–1926 kirchlich genutzt; heute profaniert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/048
+ENTITÄT: kirche
+BEZEICHNUNG: Nikolaikirche (am Neustädter Tor)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lage: neben dem Neustädter Tor
+  status: profaniert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/049
+ENTITÄT: kirche
+BEZEICHNUNG: Kirche Zur Heiligsten Dreifaltigkeit
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 1924
+GUELTIG_BIS: 1926
+EIGENSCHAFTEN:
+  bauzeit: 1924-1926
+  baustil: Neoromanik
+  standort: Arneburger Straße
+  zugehoerigkeit: katholische Gemeinde gehört seit 1. Januar 2025 zur Pfarrei St. Anna Stendal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/050
+ENTITÄT: museum
+BEZEICHNUNG: Burgmuseum Schloßfreiheit
+FACETTE: GESCHICHTE
+QUELLE: https://www.tangermuende.de/de/geschichte.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gebaeude: ältestes erhaltenes Wohnhaus der Stadt
+  baujahr: 1543
+  thema: Geschichte der Burg, ihre Funktionen und ihre Bedeutung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/051
+ENTITÄT: museum
+BEZEICHNUNG: Burgmuseum Schloßfreiheit
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  gebaeude: ehemaliges Wohnhaus des Schlosshauptmannes, ältestes erhaltenes Wohnhaus der Stadt
+  baujahr: 1453 (abweichend zur Gemeinde-Webseite, die 1543 nennt)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 542-tangermuende/052
+ENTITÄT: museum
+BEZEICHNUNG: Heimatmuseum im alten Rathaus (Stadtgeschichtliches Museum Tangermünde)
+FACETTE: GESCHICHTE
+QUELLE: https://www.tangermuende.de/de/geschichte.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: altes Rathaus
+  thema: wechselvolle Geschichte der Stadt bis 1900
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/053
+ENTITÄT: museum
+BEZEICHNUNG: Museum Zeitzeug
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  standort: am Eulenturm
+  thema: Alltag der Menschen in der Altmark in den letzten 200 Jahren
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/054
+ENTITÄT: turm
+BEZEICHNUNG: Eulenturm
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Turm der Stadtbefestigung, Standort des Museums Zeitzeug
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ID: 542-tangermuende/055
+ENTITÄT: turm
+BEZEICHNUNG: Schrotturm
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  typ: ehemaliger Wehrturm der Stadtbefestigung
+  nutzung: bis Mitte des 19. Jahrhunderts wurden hier Schrotkugeln aus Blei hergestellt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/056
+ENTITÄT: turm
+BEZEICHNUNG: Putinnen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: zwei Türme mit Walmdächern auf der Elbseite der Stadtmauer, 30 Meter voneinander entfernt
+  baujahr: um 1470
+  namensherkunft: Herkunft des Namens ungeklärt; möglicherweise geht er auf niederdeutsch "buten" (draußen) und "Tinnen" (Zinnen) zurück
+  genauigkeit_namensherkunft: vermutlich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/057
+ENTITÄT: bauwerk
+BEZEICHNUNG: Rossfurt
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: von hohen Futtermauern eingefasster Hohlweg vom im 15. Jahrhundert errichteten Elbtor zur Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/058
+ENTITÄT: bauwerk
+BEZEICHNUNG: Steigberg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Treppe über die Stadtmauer, durch einen Wehrturm überbaut
+  bedeutung_fuer_ort: wichtiger Zugang der mittelalterlichen Stadt zur Elbe
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/059
+ENTITÄT: bauwerk
+BEZEICHNUNG: Kirchstraße 23 (ehemaliges Bürgerhaus)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1619 (datiert)
+  besonderheit: reiche bauzeitliche Flachschnitzereien an Haustür und Toreinfahrt
+  inschrift: Brandinschrift auf der Schwelle nennt den 13. September 1617
+  bedeutung: öffentlich sichtbares Zeugnis des mit Grete Minde verbundenen Brandes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/060
+ENTITÄT: bauwerk
+BEZEICHNUNG: Fachwerkbauten des 17. Jahrhunderts
+FACETTE: GESCHICHTE
+QUELLE: https://www.tangermuende.de/de/geschichte.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  entstehung: im 17. Jahrhundert, trotz Not und Armut
+  besonderheit: zum Teil sehr schöne Portale mit sehenswerten Schmuckformen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/061
+ENTITÄT: bauwerk
+BEZEICHNUNG: Diesterweg-Gymnasium
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1895/1896
+  status: Sehenswürdigkeit der Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/062
+ENTITÄT: skulptur
+BEZEICHNUNG: Skulpturen des VI. Internationalen Steinbildhauersymposiums Sachsen-Anhalt
+FACETTE: FREIZEIT
+QUELLE: https://www.tangermuende.de/de/geschichte.html | Gemeinde-Webseite
+GUELTIG_AB: 1998
+EIGENSCHAFTEN:
+  anlass: Stadt war 1998 Ausrichter des VI. Internationalen Steinbildhauersymposiums Sachsen-Anhalt
+  teilnehmer: acht Steinbildhauer aus vier europäischen Ländern
+  standort: entlang der Elbe aufgestellt
+  bedeutung_fuer_ort: verleihen diesem Bereich der Stadt ein besonderes Gepräge
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/063
+ENTITÄT: brunnen
+BEZEICHNUNG: Stadtbrunnen an der St.-Stephans-Kirche
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 2006
+EIGENSCHAFTEN:
+  bauzeit: 2006 errichtet
+  gestaltung: Bildhauerin Karolin Donst, auf sieben von acht Tafeln
+  inhalt: würdigt Personen und Ereignisse aus der Geschichte Tangermünde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/064
+ENTITÄT: bauwerk
+BEZEICHNUNG: Schrotturm-nahe Stadtmauerecke an der Schulstraße
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: südwestlicher Eckturm der Stadtbefestigung an der Schulstraße
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ID: 542-tangermuende/065
+ENTITÄT: wappen
+BEZEICHNUNG: Stadtwappen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  blasonierung: In Silber ein golden bewehrter, rot gezungter roter Adler, die Sachsen besteckt mit je einer silbernen Rose mit goldenem Butzen
+  fuehrung: seit der Gründung der Stadt
+  aeltestes_siegel: um 1300, zeigt den brandenburgischen Adler
+  rosen: heraldische Rosen sind Zufügungen späterer Zeit
+  genehmigung: 8. September 1995 durch das Regierungspräsidium Magdeburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/066
+ENTITÄT: flagge
+BEZEICHNUNG: Stadtflagge
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  farben: rot-weiß (1:1) gestreift
+  zusatz: mit aufgelegtem Stadtwappen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/067
+ENTITÄT: stadtrat
+BEZEICHNUNG: Stadtrat Tangermünde
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 2024
+EIGENSCHAFTEN:
+  mitglieder: 28 (plus Bürgermeister)
+  kommunalwahl: 9. Juni 2024, Wahlbeteiligung 65,7 [%]
+  ergebnis_2024: AfD 34,7 % (10 Sitze); CDU 22,6 % (6); Freie Stadträte Tangermünde 21,9 % (6); SPD 12,9 % (4); Die Linke 4,2 % (1); Wählergemeinschaft Ortschaftsräte 2,5 % (1); FDP 1,1 % (kein Sitz)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/068
+ENTITÄT: buergermeister
+BEZEICHNUNG: Steffen Schilm
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 2022
+EIGENSCHAFTEN:
+  partei: parteilos
+  wahl: 27. März 2022 mit 53,1 [%] der gültigen Stimmen
+  amtszeit: 7 Jahre
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/069
+ENTITÄT: buergermeister
+BEZEICHNUNG: Jürgen Pyrdok
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 2015
+GUELTIG_BIS: 2022
+EIGENSCHAFTEN:
+  partei: parteilos
+  wahl: 19. April 2015 mit 68,2 [%] der gültigen Stimmen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/070
+ENTITÄT: buergermeister
+BEZEICHNUNG: Rudolf Opitz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 1990
+GUELTIG_BIS: 2015
+EIGENSCHAFTEN:
+  partei: CDU
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/071
+ENTITÄT: buergermeister
+BEZEICHNUNG: Fritz Hofmeister
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 1934
+GUELTIG_BIS: 1939
+EIGENSCHAFTEN:
+  lebensdaten: 1893–1945
+  amt: Bürgermeister von 1934 bis 1939
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/072
+ENTITÄT: buergermeister
+BEZEICHNUNG: Steffen Schilm (Bürgermeister der Kaiser- und Hansestadt)
+FACETTE: POLITIK
+QUELLE: https://www.tangermuende.de/de/nachrichten-detail/22-altmaerkisches-heimatfest-findet-2027-zeitgleich-zum-burgfest-statt.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  amt: Bürgermeister der Kaiser- und Hansestadt Tangermünde
+  rolle: übergab 2026 den Staffelstab für das 22. Altmärkische Heimatfest
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/073
+ENTITÄT: ortsteil
+BEZEICHNUNG: Bölsdorf
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Bölsdorf
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 2010
+EIGENSCHAFTEN:
+  eingemeindung: 1. Januar 2010 nach Tangermünde (Gebietsänderungsvertrag)
+  status: Ortschaft mit Ortschaftsrat
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/074
+ENTITÄT: ortsteil
+BEZEICHNUNG: Buch
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Buch
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 2010
+EIGENSCHAFTEN:
+  eingemeindung: 1. Januar 2010 nach Tangermünde (Gebietsänderungsvertrag)
+  status: Ortschaft mit Ortschaftsrat
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/075
+ENTITÄT: ortsteil
+BEZEICHNUNG: Grobleben
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Grobleben
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 2010
+EIGENSCHAFTEN:
+  eingemeindung: 1. Januar 2010 nach Tangermünde (Gebietsänderungsvertrag)
+  status: Ortschaft mit Ortschaftsrat
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/076
+ENTITÄT: ortsteil
+BEZEICHNUNG: Hämerten
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Hämerten
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 2010
+EIGENSCHAFTEN:
+  eingemeindung: 1. Januar 2010 nach Tangermünde (Gebietsänderungsvertrag)
+  status: Ortschaft mit Ortschaftsrat
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/077
+ENTITÄT: ortsteil
+BEZEICHNUNG: Langensalzwedel
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Langensalzwedel
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 2010
+EIGENSCHAFTEN:
+  eingemeindung: 1. Januar 2010 nach Tangermünde (Gebietsänderungsvertrag)
+  status: Ortschaft mit Ortschaftsrat
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/078
+ENTITÄT: ortsteil
+BEZEICHNUNG: Miltern
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Miltern
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 2010
+EIGENSCHAFTEN:
+  eingemeindung: 1. Januar 2010 nach Tangermünde (Gebietsänderungsvertrag)
+  status: Ortschaft mit Ortschaftsrat
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/079
+ENTITÄT: ortsteil
+BEZEICHNUNG: Storkau
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Storkau
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 2010
+EIGENSCHAFTEN:
+  eingemeindung: 1. Januar 2010 nach Tangermünde (Gebietsänderungsvertrag)
+  status: Ortschaft mit Ortschaftsrat
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/080
+ENTITÄT: ortsteil
+BEZEICHNUNG: Carlbau
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Carlbau
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 1906
+EIGENSCHAFTEN:
+  eingemeindung: 1. Oktober 1906 durch Allerhöchsten Erlass in die Stadtgemeinde Tangermünde einverleibt (vorher Landgemeinde)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/081
+ENTITÄT: ortsteil
+BEZEICHNUNG: Billberge
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Billberge
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Ortsteil, in dem ein Gedenkstein an zwei verschleppte und 1942 erhängte Polen erinnert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 542-tangermuende/082
+ENTITÄT: sirenenanlage
+BEZEICHNUNG: Sirenenanlage Miltern
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Miltern
+QUELLE: https://www.tangermuende.de/de/nachrichten-detail/stadt-tangermuende-errichtet-neue-sirenenanlage-im-ortsteil-miltern.html | Gemeinde-Webseite
+GUELTIG_AB: 2025
+EIGENSCHAFTEN:
+  bauform: 16 [m] hohe Mastanlage
+  standort: zentral in der Ortslage, nahe der Bushaltestelle
+  funktion: Warnung der Bevölkerung bei Großschadenslagen, Alarmierung der Feuerwehr, Sprachnachrichten möglich
+  reichweite: Signal im gesamten Ortsteil deutlich wahrnehmbar
+  foerderung: Festbetragsförderung 17.350 [€] aus dem Sonderförderprogramm Sirenen des Landes Sachsen-Anhalt 2025
+  grundlage: Sirenenkonzept der Stadt, vom Stadtrat am 15.12.2021 einstimmig beschlossen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/083
+ENTITÄT: gewerbegebiet
+BEZEICHNUNG: Gewerbepark Tangermünde
+FACETTE: ALLTAG
+QUELLE: https://www.tangermuende.de/de/gewerbepark.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: am westlichen Rand der Kernstadt, an der Ortsausfahrt Richtung Stendal (B 188)
+  flaeche_brutto: 136000 [m²]
+  flaeche_netto: 100000 [m²]
+  verfuegbare_flaeche: 19000 [m²]
+  grundflaechenzahl: 0,8
+  gewerbesteuerhebesatz: 350 [%]
+  erschliessung: Wasser, Abwasser, Strom, Gas, Telekom
+  branchen: Transportunternehmen, Softwareunternehmen, Dienstleistung, Groß- und Einzelhandel
+  einschraenkung: eingeschränktes Gewerbegebiet am südlichen Rand wegen Wohnbebauung (Schallemission); Trinkwasserschutzgebiet in der Nähe
+  entfernung_elbe: 2,8 [km]
+  entfernung_a2: 60 [km]
+  entfernung_b188: 5 [km]
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/084
+ENTITÄT: wirtschaftsstandort
+BEZEICHNUNG: Wirtschaftsstandort Tangermünde
+FACETTE: ALLTAG
+QUELLE: https://www.tangermuende.de/de/wirtschaft.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  charakter: traditioneller Industriestandort an der Elbe
+  funktion: Grundzentrum für das Stadtgebiet und das nähere Umfeld
+  bedeutung_fuer_ort: attraktiver Wohnstandort und touristisch interessant
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/085
+ENTITÄT: industriegebiet
+BEZEICHNUNG: Industrie- und Wohngebiete im Norden der Stadt
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 1871
+GUELTIG_BIS: 1900
+EIGENSCHAFTEN:
+  lage: Norden der Stadt
+  entstehung: während der Gründerjahre des 19. Jahrhunderts; Industrialisierung weitgehend im Norden
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 542-tangermuende/086
+ENTITÄT: betrieb
+BEZEICHNUNG: Zuckerraffinerie Tangermünde
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 1826
+EIGENSCHAFTEN:
+  gruender: Friedrich Theodor Meyer (1796–1884)
+  bedeutung_fuer_ort: größter Arbeitgeber der Geschichte? nicht genannt; bis zum Zweiten Weltkrieg eine der größten Zuckerraffinerien Europas
+  grund_bahnstrecke: Trasse der Bahnstrecke Stendal–Tangermünde wurde von der Zuckerraffinerie errichtet, um Waren an- und abzutransportieren
+  schokolade: ab 1910 Herstellung der Schokolade "Feodora"
+  abriss: ehemalige Schokoladenfabrik 2007 abgerissen
+  heute: Zuckergeschäft wird von der Firma Zertus in Hamburg betrieben
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/087
+ENTITÄT: produkt
+BEZEICHNUNG: Schokolade "Feodora"
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 1910
+EIGENSCHAFTEN:
+  hersteller: Zuckerraffinerie Tangermünde
+  heute: wird von Hachez in Bremen weiterproduziert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/088
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Friedrich Theodor Meyer (1796–1884)
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1796–1884
+  beruf: Gründer der Zuckerraffinerie Tangermünde (1826)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/089
+ENTITÄT: betrieb
+BEZEICHNUNG: DE-VAU-GE Produktionsstätte Tangermünde
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  branche: Lebensmittelindustrie (DE-VAU-GE Gesundkostwerk)
+  bedeutung_fuer_ort: wirtschaftliches Standbein der Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/090
+ENTITÄT: betrieb
+BEZEICHNUNG: Klärwerk Tangermünde
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: nicht im Text genannt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.1
+---
+ID: 542-tangermuende/091
+ENTITÄT: fest
+BEZEICHNUNG: Tangermünder Töpfermarkt
+FACETTE: FREIZEIT
+QUELLE: https://www.tangermuende.de/de/nachrichten-detail/23-tangermuender-toepfermarkt-2026.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  charakter: Festival der Wertarbeit; Keramik- und Handwerksmarkt, Direktverkauf vom Hersteller
+  reichweite: überregionaler Treffpunkt für Keramik und traditionelles Handwerk
+  teilnehmer: mehr als 60 Keramiker aus Deutschland und dem europäischen Ausland
+  gruender: Angelika Otto, rief den Markt vor mehr als zwei Jahrzehnten ins Leben
+  organisation: heute Cordula Otto und Franziska Otto
+  kulisse: historische Altstadt, Elbe und Hafenpromenade
+  bedeutung_fuer_ort: fester Termin für Liebhaber von Handwerk und Altstadtkulisse
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/092
+ENTITÄT: fest
+BEZEICHNUNG: Tangermünder Burgfest
+FACETTE: FREIZEIT
+QUELLE: https://www.tangermuende.de/de/burgfestheimatfest-2027.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  auflage: 38. Burgfest (2027)
+  beschreibung: findet in der Kaiser- und Hansestadt Tangermünde statt, 2027 zeitgleich mit dem Altmärkischen Heimatfest
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/093
+ENTITÄT: fest
+BEZEICHNUNG: 22. Altmärkisches Heimatfest
+FACETTE: GESCHICHTE
+QUELLE: https://www.tangermuende.de/de/nachrichten-detail/22-altmaerkisches-heimatfest-findet-2027-zeitgleich-zum-burgfest-statt.html | Gemeinde-Webseite
+GUELTIG_AB: 2027
+EIGENSCHAFTEN:
+  rhythmus: alle zwei Jahre an wechselnden Orten der Altmark
+  erstmals_gastgeber: Tangermünde (2027), Vorgänger Hansestadt Salzwedel (2025)
+  motto: "Gesichter der Altmark"
+  bedeutung_fuer_ort: Tangermünde bringt seine eigene Stadtgeschichte in den größeren Zusammenhang der Altmark ein
+  partner: Altmärkischer Heimatbund, Landkreis Stendal, Altmarkkreis Salzwedel, ART
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/094
+ENTITÄT: drehort
+BEZEICHNUNG: Filmkulisse Tangermünde
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: mehrfach als Filmkulisse verwendet
+  filme: 1970er TV-Krimis von Werner Toelcke; DEFA-Film "Rotfuchs" (1973); Kinderserie "LEO – Ein fast perfekter Typ" (2007); "Das Traumpaar" (2008); "Die Kinder meines Bruders" (2016); ZDF-Herzkino "Mit Herz und Holly" (2023 und 2024)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/095
+ENTITÄT: bahnstrecke
+BEZEICHNUNG: Bahnstrecke Stendal–Tangermünde
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 1886
+EIGENSCHAFTEN:
+  verbindung: Knotenpunkt Stendal
+  betreiber_frueher: Stendal-Tangermünder Eisenbahn-Gesellschaft (Stadt bis 1945 maßgeblich beteiligt)
+  betreiber_heute: Hanseatische Eisenbahn (seit Dezember 2018 Regionalbahnlinie RB33, Alstom Coradia LINT)
+  takt: Regionalbahnen im Stundentakt über die Haltepunkte Tangermünde und Tangermünde West
+  geschichte_1871: Tangermünde war als Haltepunkt der Berlin-Lehrter Eisenbahn im Gespräch, die Trasse wurde jedoch über Stendal geführt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/096
+ENTITÄT: bahnhof
+BEZEICHNUNG: Haltepunkt Tangermünde
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  bedienung: Regionalbahnen im Stundentakt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 542-tangermuende/097
+ENTITÄT: bahnhof
+BEZEICHNUNG: Haltepunkt Tangermünde West
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  bedienung: Regionalbahnen im Stundentakt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 542-tangermuende/098
+ENTITÄT: schienenbus
+BEZEICHNUNG: Alma
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_BIS: 2003
+EIGENSCHAFTEN:
+  typ: Doppelstock-Schienenbus der DB Regio Südost
+  taufname: Alma
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/099
+ENTITÄT: bahnstrecke
+BEZEICHNUNG: Kleinbahn Tangermünde–Lüderitz
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 1903
+GUELTIG_BIS: 1917
+EIGENSCHAFTEN:
+  verbindung: westliches Hinterland der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/100
+ENTITÄT: hafen
+BEZEICHNUNG: Tangermünder Elbhafen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  geschichte: Güterbahnhof im Hafen bis kurz nach der politischen Wende
+  bedeutung_fuer_ort: Elbhafen gehörte zur Stadtgeschichte als möglicher Haltepunkt der Berlin-Lehrter Bahn im Gespräch
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 542-tangermuende/101
+ENTITÄT: hafen
+BEZEICHNUNG: Hafenpromenade
+FACETTE: FREIZEIT
+QUELLE: https://www.tangermuende.de/de/nachrichten-detail/23-tangermuender-toepfermarkt-2026.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Kulisse des Tangermünder Töpfermarkts; war 2025 zeitweise brechend voll
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/102
+ENTITÄT: bruecke
+BEZEICHNUNG: Alte Elbbrücke
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  fertigstellung: 1933
+  zerstoerung: im Norden der Stadt gesprengt; am 12. April 1945 zerstört
+  nachkriegs_nutzung: Fußgänger konnten über Holzplanken weiter passieren
+  bedeutung: kurz vor Kriegsende überquerten zehntausende deutsche Soldaten und Zivilisten über die Planken das Westufer
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/103
+ENTITÄT: bruecke
+BEZEICHNUNG: Neue Elbebrücke
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 1997
+GUELTIG_BIS: 2001
+EIGENSCHAFTEN:
+  bauzeit: 1997-2001 (zusammen mit nördlicher Ortsumfahrung)
+  bedeutung_fuer_ort: löste Verkehrsprobleme, da es bis dahin nur eine einzige Straßenbrücke über die Elbe zwischen Magdeburg und Wittenberge gab
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/104
+ENTITÄT: strasse
+BEZEICHNUNG: Bundesstraße 188
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: nördlich der Stadt, verbindet mit Stendal und Rathenow
+  anbindung: über B 189 mit Wittenberge, Magdeburg und der A 2
+  geschichte: bis 2001 führte sie mitten durch die Stadt und verursachte erhebliche Verkehrsprobleme
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/105
+ENTITÄT: strasse
+BEZEICHNUNG: Bundesstraße 107
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: östlich der Stadt zwischen Genthin und Havelberg bzw. Pritzwalk
+  anbindung: Zugang zur A 2 Richtung Berlin und A 24 Richtung Hamburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/106
+ENTITÄT: verein
+BEZEICHNUNG: TSV Tangermünde 1990 e. V.
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: einer der größten Vereine der Stadt
+  besonderheit: Judosektion bekannt für das Nährstangenturnier und bundesoffene Fortbildungen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/107
+ENTITÄT: verein
+BEZEICHNUNG: FSV Saxonia Tangermünde
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1907
+  mitglieder: rund 200
+  beschreibung: traditionsreicher Fußballverein
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/108
+ENTITÄT: lauf_veranstaltung
+BEZEICHNUNG: Tangermünder Elbdeichmarathon
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 2008
+EIGENSCHAFTEN:
+  rhythmus: jährlich im April
+  angebot: Marathon, Halbmarathon und 10-km-Lauf
+  bedeutung_fuer_ort: mit über 2000 Läufern eine der großen Laufveranstaltungen in Sachsen-Anhalt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/109
+ENTITÄT: bad
+BEZEICHNUNG: Freibad Tangermünde
+FACETTE: FREIZEIT
+QUELLE: https://www.tangermuende.de/de/vereinsverzeichnis.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  traeger_unterstuetzung: Förderverein Freibad Tangermünde e. V.
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ID: 542-tangermuende/110
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Lich
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  land: Hessen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/111
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Minden
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  land: Nordrhein-Westfalen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/112
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Tavarnelle Val di Pesa
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  land: Italien
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/113
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Wissembourg (Weißenburg)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  land: Frankreich (Elsass)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/114
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Johann von Buch
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: um 1290–1356
+  beruf: Richter
+  werk: bedeutendster Glossator des Sachsenspiegels (Buchsche Glosse)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/115
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Friedrich II. (Kurfürst von Brandenburg)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1413–1471
+  amt: Kurfürst von Brandenburg
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/116
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Albrecht Achilles
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1414–1486
+  amt: Kurfürst von Brandenburg
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/117
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Magdalena
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1460–1496
+  amt: Prinzessin von Brandenburg, durch Heirat Gräfin von Hohenzollern
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/118
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Johann Dietrich Sprecher
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1674–1727
+  beruf: Orientalist
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/119
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Carl Lebrecht Noething
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1717–1797
+  beruf: Kammerbeamter
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/120
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Samuel Gottfried Borsche
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1767–1821
+  beruf: Beamter und Staatsrat
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/121
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Ludwig von Borstell
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1773–1844
+  beruf: General
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/122
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Johann Friedrich Kolle
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1774–1830
+  beruf: Schiffsreeder und Kapitän
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/123
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Friedrich Ludwig III. Truchsess zu Waldburg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1776–1844
+  bedeutung: Gönner von Ludwig van Beethoven
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/124
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Ludwig von Corvin-Wiersbitzky
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1789–1872
+  beruf: preußischer Generalleutnant
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/125
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Wilhelm Floto
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1812–1869
+  beruf: Apotheker und Komödienautor
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/126
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Max Rötger
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1830–1886
+  beruf: Beamter
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/127
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Wilhelm von Becker
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1835–1924
+  beruf: Politiker, Bürgermeister von Düsseldorf und Köln
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/128
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Conrad Steinbrecht
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1849–1923
+  beruf: Architekt, Baubeamter und Denkmalpfleger
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/129
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Carl Hartwich
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1851–1917
+  beruf: Pharmazeut und Prähistoriker
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/130
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Carl Heins
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1859–1923
+  beruf: Pianist und Komponist
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/131
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Friedrich Theodor Meyer (1870–1928)
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1870–1928
+  beruf: Manager, Kommerzienrat
+  ehrung: Ehrenbürger der Stadt Tangermünde
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/132
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Wilhelm Bartz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1881–1929
+  beruf: Politiker, Reichstagsabgeordneter
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/133
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Fritz Schröder
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1891–1937
+  beruf: Politiker (SPD)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/134
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Konrad Meyer
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1902–1972
+  beruf: Politiker (CDU)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/135
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Walter Meyer
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1904–1949
+  beruf: Ruderer, Olympiasieger
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/136
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Dietrich Neumann
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1922–2002
+  beruf: Agrarwissenschaftler und Hochschullehrer
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/137
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Hansgünter Meyer
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1929–2015
+  beruf: Soziologe und Hochschullehrer
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/138
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Burghard Stück
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1929–2008
+  beruf: Kinderarzt und Immunologe
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/139
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Reinhold Haberlandt
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1936–2019
+  beruf: Physiker
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/140
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Almuth Berger
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1943
+  beruf: Theologin und Ausländerbeauftragte der DDR
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/141
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Falco Werkentin
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1944–2023
+  beruf: Soziologe und Historiker
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/142
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Andreas Mehl
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1945–2025
+  beruf: Althistoriker
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/143
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Wolf D. Hartmann
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1946
+  beruf: Wissenschaftler und Autor
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/144
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Ingo Schulze
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1948
+  beruf: Marathonläufer und Sportorganisator
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/145
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Reinhard Weis
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1949
+  beruf: Politiker (SPD)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/146
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Michael Liwowski
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1951–2011
+  beruf: Landtagsabgeordneter (CDU)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/147
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Frank Lizureck
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1960
+  beruf: Landtagsabgeordneter (AfD)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/148
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Tatjana Meissner
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1961
+  beruf: Kabarettistin, Fernsehmoderatorin und Autorin
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/149
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Laura Müller
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 2000
+  beruf: It-Girl und Reality-Show-Teilnehmerin
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 542-tangermuende/150
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Wilhelm Zahn
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1848–1911
+  beruf: Pfarrer und Altertumsforscher
+  bezug: lebte und arbeitete lange in der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/151
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Wilhelm Mehl
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1893–1940
+  beruf: Lehrer und Heimatforscher
+  bezug: lebte und arbeitete in der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/152
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Johann III. von Blankenfelde
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1507–1579
+  amt: Bürgermeister von Berlin
+  bezug: arbeitete mehrere Jahre als Steuerbeamter in Tangermünde
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/153
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Otto von Grote
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1620–1687
+  amt: kurbrandenburgischer Amtshauptmann in Tangermünde
+  mitgliedschaft: Fruchtbringende Gesellschaft
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 542-tangermuende/154
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Ulrich Siegmund
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1990
+  beruf: Politiker (AfD)
+  wohnort: lebt in Tangermünde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/155
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Ernst Drong und Fritz Schulenburg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 1933
+EIGENSCHAFTEN:
+  beschreibung: Mordopfer des Naziterrors, bereits 1933 getötet
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 542-tangermuende/156
+ENTITÄT: ereignis
+BEZEICHNUNG: Eingemeindung von sieben Orten nach Tangermünde
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+GUELTIG_AB: 2010
+EIGENSCHAFTEN:
+  beteiligte_orte: Bölsdorf, Buch, Grobleben, Hämerten, Langensalzwedel, Miltern, Storkau
+  datum: 1. Januar 2010
+  folge: aus den Gemeinden entstanden Ortschaften mit Ortschaftsverfassung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 542-tangermuende/157
+ENTITÄT: museum
+BEZEICHNUNG: Schulzens Zeitreise
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: im Text nicht beschrieben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.1
+---
+ID: 542-tangermuende/158
+ENTITÄT: museum
+BEZEICHNUNG: Kupferschmiedemuseum Tangermünde
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: im Text nicht beschrieben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.1
+---
+ID: 542-tangermuende/159
+ENTITÄT: tierwelt
+BEZEICHNUNG: Schlussfolgerung
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Tangermünde | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: ungültig
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.0
+

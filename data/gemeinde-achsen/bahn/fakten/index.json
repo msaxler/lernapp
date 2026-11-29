@@ -250572,13 +250572,18 @@
 "berichtigungen": 0
 },
 "535-miesterhorst/001": {
-"entitaet": "ortsteil",
+"entitaet": "ort",
 "bezeichnung": "Miesterhorst",
 "eigenschaften": [
-"bundesland",
-"ist_ortsteil_von_ortschaft",
-"ist_ortsteil_von_stadt",
-"kreis"
+"  anbindung_bundesstrasse",
+"  bundesland",
+"  entfernung_zu_oebisfelde",
+"  ist_ortsteil_von",
+"  landkreis",
+"  naturraum",
+"  ortsform",
+"  richtung_zu_oebisfelde",
+"  schutzgebiet"
 ],
 "berichtigungen": 0
 },
@@ -250586,12 +250591,13 @@
 "entitaet": "ort",
 "bezeichnung": "Miesterhorst",
 "eigenschaften": [
-"entfernung_zu_oebisfelde",
-"farben",
-"naturraum",
-"ortstyp",
-"richtung_zu_oebisfelde",
-"verkehrsanbindung"
+"  erste_urkundliche_erwaehnung_als_horst",
+"  erwaehnung_1367",
+"  gruendung",
+"  gruendungsjahr",
+"  name_1554",
+"  name_1687",
+"  superlativ"
 ],
 "berichtigungen": 0
 },
@@ -250599,9 +250605,7 @@
 "entitaet": "ort",
 "bezeichnung": "Miesterhorst",
 "eigenschaften": [
-"entstehung_als",
-"entstehung_jahr",
-"gruendungsort"
+"  kreiszugehoerigkeit"
 ],
 "berichtigungen": 0
 },
@@ -250609,370 +250613,349 @@
 "entitaet": "ort",
 "bezeichnung": "Miesterhorst",
 "eigenschaften": [
-"erste_erwaehnung",
-"erste_urkundliche_erwaehnung_als_horst",
-"namensform_1554",
-"namensform_1687"
+"  kanton"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/005": {
-"entitaet": "knueppeldamm",
-"bezeichnung": "Knüppeldamm",
+"entitaet": "ort",
+"bezeichnung": "Miesterhorst",
 "eigenschaften": [
-"erwaehnt",
-"verlauf"
+"  kreiszugehoerigkeit"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/006": {
-"entitaet": "kirche",
-"bezeichnung": "Evangelische Dorfkirche Miesterhorst",
+"entitaet": "ort",
+"bezeichnung": "Miesterhorst",
 "eigenschaften": [
-"bauform",
-"bauzeit",
-"hinweis",
-"konfession",
-"lage",
-"langhaus_baujahr",
-"turm_baujahr"
+"  kreiszugehoerigkeit"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/007": {
-"entitaet": "postgebaeude",
-"bezeichnung": "Postgebäude",
+"entitaet": "ort",
+"bezeichnung": "Miesterhorst",
 "eigenschaften": [
-"bauzeit",
-"nutzung"
+"  kreiszugehoerigkeit"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/008": {
-"entitaet": "kindertagesstaette",
-"bezeichnung": "kindertagesstaette",
+"entitaet": "ort",
+"bezeichnung": "Miesterhorst",
 "eigenschaften": [
-"ausbau_jahr"
+"  einwohner"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/009": {
-"entitaet": "verein",
-"bezeichnung": "Männergesangverein 1853 e. V. Miesterhorst",
+"entitaet": "ort",
+"bezeichnung": "Miesterhorst",
 "eigenschaften": [
-"art",
-"aufgeloest",
-"rechtsform"
+"  einwohner"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/010": {
-"entitaet": "kreiszugehoerigkeit",
-"bezeichnung": "Salzwedelischer Kreis",
+"entitaet": "ort",
+"bezeichnung": "Miesterhorst",
 "eigenschaften": [
-"zeitraum_hinweis",
-"zugehoerig_zu"
+"  einwohner"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/011": {
-"entitaet": "kanton",
-"bezeichnung": "Kanton Mieste",
+"entitaet": "gemeinde",
+"bezeichnung": "Gemeinde Miesterhorst",
 "eigenschaften": [
-"teil_von",
-"zugehoerig_zu"
+"  eingemeindet_in",
+"  eingemeindung",
+"  status",
+"  umfasste"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/012": {
-"entitaet": "kreiszugehoerigkeit",
-"bezeichnung": "Kreis Gardelegen",
+"entitaet": "ortsteil",
+"bezeichnung": "Taterberg",
 "eigenschaften": [
-"zugehoerig_zu"
+"  frueher_zugehoerig",
+"  ist_ortsteil_von",
+"  zugehoerigkeit_ortschaft"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/013": {
-"entitaet": "kreiszugehoerigkeit",
-"bezeichnung": "Kreis Klötze",
+"entitaet": "wohnplatz",
+"bezeichnung": "Birkhorst",
 "eigenschaften": [
-"umgegliedert_am"
+"  status",
+"  zugehoerigkeit"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/014": {
-"entitaet": "kreiszugehoerigkeit",
-"bezeichnung": "Altmarkkreis Salzwedel",
+"entitaet": "wohnplatz",
+"bezeichnung": "Kolonie Miesterhorst",
 "eigenschaften": [
-"datum_hinweis",
-"zugehoerig_zu"
+"  lage",
+"  zugehoerigkeit"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/015": {
-"entitaet": "eingemeindung",
-"bezeichnung": "Eingemeindung in die Hansestadt Gardelegen",
+"entitaet": "wohnplatz",
+"bezeichnung": "Am Bahnhof",
 "eigenschaften": [
-"datum",
-"eingemeindet_in",
-"mitgenommene_teile",
-"rechtsgrundlage",
-"vorher",
-"zusammen_mit"
+"  frueherer_name",
+"  zugehoerigkeit"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/016": {
-"entitaet": "ortschaft",
-"bezeichnung": "Ortschaft Miesterhorst",
+"entitaet": "kirche",
+"bezeichnung": "Evangelische Dorfkirche Miesterhorst",
 "eigenschaften": [
-"gehoert_zu",
-"ortsteile",
-"wohnplaetze"
+"  bauform",
+"  erbaut",
+"  konfession",
+"  lage",
+"  langhaus_bauzeit",
+"  turm_baujahr",
+"  turm_bauweise"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/017": {
-"entitaet": "ortsteil",
-"bezeichnung": "Taterberg",
+"entitaet": "kirchengemeinde",
+"bezeichnung": "Evangelische Kirchengemeinde Miesterhorst",
 "eigenschaften": [
-"gehoert_zu_ortschaft_miesterhorst",
-"grund",
-"ist_ortsteil_von"
+"  frueher_pfarrei",
+"  heutige_zugehoerigkeit",
+"  kirchspiel_2003"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/018": {
-"entitaet": "wohnplatz",
-"bezeichnung": "Am Bahnhof",
+"entitaet": "friedhof",
+"bezeichnung": "Friedhof des Dorfes",
 "eigenschaften": [
-"beschreibung",
-"status"
+"  lage"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/019": {
-"entitaet": "wohnplatz",
-"bezeichnung": "Birkhorst",
+"entitaet": "kriegerdenkmal",
+"bezeichnung": "Kriegerdenkmal",
 "eigenschaften": [
-"frueherer_status",
-"gehoert_zu_ortschaft",
-"status"
+"  gedenkt",
+"  lage"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/020": {
-"entitaet": "wohnplatz",
-"bezeichnung": "Kolonie Miesterhorst",
+"entitaet": "gedenktafel",
+"bezeichnung": "Namenstafel",
 "eigenschaften": [
-"entfernung_zu_dorf",
-"lage",
-"richtung_zu_dorf"
+"  gedenkt",
+"  lage"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/021": {
-"entitaet": "bahnhof",
-"bezeichnung": "Bahnhof Miesterhorst",
+"entitaet": "postgebaeude",
+"bezeichnung": "Postgebäude",
 "eigenschaften": [
-"linie",
-"strecke",
-"takt"
+"  baujahr",
+"  fruehere_nutzung"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/022": {
-"entitaet": "wasserstrasse",
-"bezeichnung": "Mittellandkanal",
+"entitaet": "kindertagesstaette",
+"bezeichnung": "Kindertagesstätte Miesterhorst",
 "eigenschaften": [
-"entfernung_zu_umschlagsstelle",
-"lage",
-"naechste_umschlagsstelle"
+"  ausbau"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/023": {
-"entitaet": "verkehrsbetrieb",
-"bezeichnung": "Personenverkehrsgesellschaft Altmarkkreis Salzwedel mbH (PVGS)",
+"entitaet": "verein",
+"bezeichnung": "Männergesangverein 1853 e. V. Miesterhorst",
 "eigenschaften": [
-"betreibt",
-"sitz"
+"  aufgeloest"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/024": {
-"entitaet": "naturpark",
-"bezeichnung": "Drömling",
+"entitaet": "verein",
+"bezeichnung": "FSV 77 Miesterhorst e. V.",
 "eigenschaften": [
-"art",
-"lage_von_ort"
+"  beschreibung"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/025": {
-"entitaet": "naturschutzgebiet",
-"bezeichnung": "Ohre-Drömling",
+"entitaet": "verein",
+"bezeichnung": "Förderverein der Freiwilligen Feuerwehr Miesterhorst e. V.",
 "eigenschaften": [
-"lage_von_ort"
+"  beschreibung"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/026": {
-"entitaet": "gewaesser",
-"bezeichnung": "Bullengraben",
+"entitaet": "verein",
+"bezeichnung": "Jagdgesellschaft Miesterhorst e. V.",
 "eigenschaften": [
-"lage"
+"  beschreibung"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/027": {
-"entitaet": "gewaesser",
-"bezeichnung": "Wilhelmskanal",
+"entitaet": "verein",
+"bezeichnung": "Ländlicher Reit- und Fahrverein Miesterhorst e. V.",
 "eigenschaften": [
-"lage",
-"verlauf"
+"  beschreibung"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/028": {
-"entitaet": "kirchengemeinde",
-"bezeichnung": "Evangelische Kirchengemeinde Miesterhorst",
+"entitaet": "ortsbuergermeisterin",
+"bezeichnung": "Grit Oelze",
 "eigenschaften": [
-"frueher_pfarrei"
+"  amt"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/029": {
-"entitaet": "kirchspiel",
-"bezeichnung": "Kirchspiel Mieste",
+"entitaet": "buergermeisterin",
+"bezeichnung": "Edith Dreher",
 "eigenschaften": [
-"entstanden_aus",
-"gehoert_heute_zu"
+"  amt",
+"  superlativ"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/030": {
-"entitaet": "ortsbuergermeisterin",
-"bezeichnung": "Grit Oelze",
+"entitaet": "ortschaftsratswahl",
+"bezeichnung": "Ortschaftsratswahl 2019",
 "eigenschaften": [
-"amt"
+"  datum",
+"  gewonnene_sitze",
+"  ortschaftsraete",
+"  ortschaftsraetinnen",
+"  sieger"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/031": {
-"entitaet": "buergermeister",
-"bezeichnung": "Edith Dreher",
+"entitaet": "wappen",
+"bezeichnung": "Wappen von Miesterhorst",
 "eigenschaften": [
-"amt",
-"superlativ"
+"  blasonierung",
+"  farben",
+"  genehmigt_am",
+"  genehmigt_durch",
+"  gestaltet_von",
+"  symbolik_eiche",
+"  symbolik_gruene_aehren_und_schildfuss",
+"  symbolik_wellenschildgrund"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/032": {
-"entitaet": "wahl",
-"bezeichnung": "Ortschaftsratswahl 2019",
+"entitaet": "eiche",
+"bezeichnung": "Friedenseiche",
 "eigenschaften": [
-"davon_ortschaftsraetinnen",
-"davon_raete",
-"sieger",
-"sitze_gewonnen",
-"wahltag"
+"  bedeutung_fuer_ort",
+"  beschreibung"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/033": {
-"entitaet": "wappen",
-"bezeichnung": "Wappen von Miesterhorst",
+"entitaet": "naturpark",
+"bezeichnung": "Naturpark Drömling",
 "eigenschaften": [
-"bedeutung_fuer_ort",
-"blasonierung",
-"genehmigt",
-"gestaltet_von"
+"  lage"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/034": {
-"entitaet": "denkmal",
-"bezeichnung": "Denkmal für die Gefallenen in der Ortsmitte",
+"entitaet": "naturschutzgebiet",
+"bezeichnung": "Ohre-Drömling",
 "eigenschaften": [
-"gedenkt",
-"standort"
+"  lage"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/035": {
-"entitaet": "gedenktafel",
-"bezeichnung": "Namenstafel an der Kirche",
+"entitaet": "gewaesser",
+"bezeichnung": "Bullengraben",
 "eigenschaften": [
-"gedenkt",
-"standort"
+"  lage"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/036": {
-"entitaet": "friedhof",
-"bezeichnung": "friedhof",
+"entitaet": "gewaesser",
+"bezeichnung": "Wilhelmskanal",
 "eigenschaften": [
-"lage"
+"  lage"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/037": {
-"entitaet": "verein",
-"bezeichnung": "FSV 77 Miesterhorst e. V.",
+"entitaet": "gewaesser",
+"bezeichnung": "Ohre",
 "eigenschaften": [
-"rechtsform"
+"  lage"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/038": {
-"entitaet": "verein",
-"bezeichnung": "Förderverein der Freiwilligen Feuerwehr Miesterhorst e. V.",
+"entitaet": "kanal",
+"bezeichnung": "Mittellandkanal",
 "eigenschaften": [
-"art",
-"rechtsform"
+"  entfernung",
+"  lage",
+"  naechste_umschlagsstelle"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/039": {
-"entitaet": "verein",
-"bezeichnung": "Jagdgesellschaft Miesterhorst e. V.",
+"entitaet": "strasse",
+"bezeichnung": "Bundesstraße 188",
 "eigenschaften": [
-"art",
-"rechtsform"
+"  lage",
+"  verlauf"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/040": {
-"entitaet": "verein",
-"bezeichnung": "Ländlicher Reit- und Fahrverein Miesterhorst e. V.",
+"entitaet": "bahnhof",
+"bezeichnung": "Bahnhof Miesterhorst",
 "eigenschaften": [
-"art",
-"rechtsform"
+"  bedienung",
+"  strecke"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/041": {
-"entitaet": "ort",
-"bezeichnung": "Miesterhorst",
+"entitaet": "linienverkehr",
+"bezeichnung": "öffentlicher Linienverkehr",
 "eigenschaften": [
-"einwohner"
+"  bedient",
+"  betreiber"
 ],
 "berichtigungen": 0
 },
 "535-miesterhorst/042": {
-"entitaet": "ort",
-"bezeichnung": "Miesterhorst",
+"entitaet": "knueppeldamm",
+"bezeichnung": "Knüppeldamm",
 "eigenschaften": [
-"einwohner"
-],
-"berichtigungen": 0
-},
-"535-miesterhorst/043": {
-"entitaet": "ort",
-"bezeichnung": "Miesterhorst",
-"eigenschaften": [
-"einwohner"
+"  erwaehnung",
+"  verlauf"
 ],
 "berichtigungen": 0
 },
@@ -250981,263 +250964,59 @@
 "bezeichnung": "Mieste",
 "eigenschaften": [
 "bundesland",
-"entfernung_zu_gardelegen",
-"entfernung_zu_oebisfelde",
-"ist_ortsteil_von",
-"lage_region",
-"nachbarorte",
-"ortsart",
-"ortschaft_mitglieder",
-"richtung_zu_gardelegen",
-"richtung_zu_oebisfelde"
+"entfernung_gardelegen",
+"entfernung_oebisfelde",
+"landkreis",
+"liegt_zwischen",
+"ortsform",
+"region"
 ],
 "berichtigungen": 0
 },
 "536-mieste/002": {
-"entitaet": "ortsname",
-"bezeichnung": "Mieste",
+"entitaet": "landschaft",
+"bezeichnung": "Drömling",
 "eigenschaften": [
-"namensherkunft",
-"namensschreibweisen"
+"beschreibung",
+"lage_zu_mieste"
 ],
 "berichtigungen": 0
 },
 "536-mieste/003": {
-"entitaet": "ersterwaehnung",
-"bezeichnung": "Nennung „Mösde“ in der Urkunde von 959",
+"entitaet": "landschaft",
+"bezeichnung": "Colbitz-Letzlinger Heide",
 "eigenschaften": [
-"deutung",
-"jahr",
-"superlativ",
-"urkunde"
+"lage_zu_mieste"
 ],
 "berichtigungen": 0
 },
 "536-mieste/004": {
-"entitaet": "ereignis",
-"bezeichnung": "Viehdiebstahl in der Fehdezeit",
+"entitaet": "gewaesser",
+"bezeichnung": "Sichauer Bäke",
 "eigenschaften": [
-"art",
-"belegt_in",
-"kontext"
+"lage"
 ],
 "berichtigungen": 0
 },
 "536-mieste/005": {
-"entitaet": "dorfanlage",
-"bezeichnung": "Dorfanlage Mieste",
+"entitaet": "landwirtschaftliche_flaechen",
+"bezeichnung": "landwirtschaftliche flaechen",
 "eigenschaften": [
-"form_anfangs",
-"form_nach_1808",
-"grund_der_umgestaltung"
+"durchschnittliche_bodenpunkte",
+"ertragsniveau"
 ],
 "berichtigungen": 0
 },
 "536-mieste/006": {
-"entitaet": "brand",
-"bezeichnung": "großer Brand",
+"entitaet": "ortsteil",
+"bezeichnung": "Wernitz",
 "eigenschaften": [
-"folge",
-"jahr"
+"lage",
+"zugehoerigkeit"
 ],
 "berichtigungen": 0
 },
 "536-mieste/007": {
-"entitaet": "verwaltungseinheit",
-"bezeichnung": "Kanton Mieste",
-"eigenschaften": [
-"bedeutung_fuer_ort",
-"zugehoerigkeit"
-],
-"berichtigungen": 0
-},
-"536-mieste/008": {
-"entitaet": "landkreis",
-"bezeichnung": "Salzwedelischer Kreis",
-"eigenschaften": [
-"zugehoerigkeit"
-],
-"berichtigungen": 0
-},
-"536-mieste/009": {
-"entitaet": "landkreis",
-"bezeichnung": "Kreis Gardelegen (später Landkreis Gardelegen)",
-"eigenschaften": [
-"umgegliedert",
-"zugehoerigkeit"
-],
-"berichtigungen": 0
-},
-"536-mieste/010": {
-"entitaet": "landkreis",
-"bezeichnung": "Altmarkkreis Salzwedel",
-"eigenschaften": [
-"zugehoerigkeit"
-],
-"berichtigungen": 0
-},
-"536-mieste/011": {
-"entitaet": "verwaltungsgemeinschaft",
-"bezeichnung": "Verwaltungsgemeinschaft Mieste",
-"eigenschaften": [
-"bedeutung_fuer_ort",
-"mitgliedsgemeinden",
-"nachfolger",
-"sitz"
-],
-"berichtigungen": 0
-},
-"536-mieste/012": {
-"entitaet": "eingemeindung",
-"bezeichnung": "Eingemeindung nach Gardelegen",
-"eigenschaften": [
-"betroffen",
-"datum",
-"rechtsgrundlage",
-"zielgemeinde"
-],
-"berichtigungen": 0
-},
-"536-mieste/013": {
-"entitaet": "buergermeister",
-"bezeichnung": "Horst Hacke",
-"eigenschaften": [
-"amt"
-],
-"berichtigungen": 0
-},
-"536-mieste/014": {
-"entitaet": "buergermeister",
-"bezeichnung": "Dirk Schütze",
-"eigenschaften": [
-"amt"
-],
-"berichtigungen": 0
-},
-"536-mieste/015": {
-"entitaet": "buergermeister",
-"bezeichnung": "Kai-Michael Neubüser",
-"eigenschaften": [
-"amt",
-"partei",
-"superlativ"
-],
-"berichtigungen": 0
-},
-"536-mieste/016": {
-"entitaet": "ortsbuergermeister",
-"bezeichnung": "Sandra Sobainski",
-"eigenschaften": [
-"amt",
-"partei",
-"status"
-],
-"berichtigungen": 0
-},
-"536-mieste/017": {
-"entitaet": "ortsbuergermeister",
-"bezeichnung": "Andy Neubauer",
-"eigenschaften": [
-"amt",
-"ende",
-"partei"
-],
-"berichtigungen": 0
-},
-"536-mieste/018": {
-"entitaet": "ortsbuergermeister",
-"bezeichnung": "Steffen Rötz",
-"eigenschaften": [
-"amt",
-"partei"
-],
-"berichtigungen": 0
-},
-"536-mieste/019": {
-"entitaet": "ortschaftsrat",
-"bezeichnung": "Ortschaftsrat Mieste",
-"eigenschaften": [
-"anzahl_raete",
-"sitzverteilung",
-"wahldatum",
-"zusammensetzung"
-],
-"berichtigungen": 0
-},
-"536-mieste/020": {
-"entitaet": "wappen",
-"bezeichnung": "Wappen von Mieste",
-"eigenschaften": [
-"beschreibung",
-"gestaltet_von"
-],
-"berichtigungen": 0
-},
-"536-mieste/021": {
-"entitaet": "ortsteil",
-"bezeichnung": "Wernitz",
-"eigenschaften": [
-"eingemeindung_1974",
-"lage",
-"zugehoerigkeit"
-],
-"berichtigungen": 0
-},
-"536-mieste/022": {
-"entitaet": "kolonie",
-"bezeichnung": "Breiteiche",
-"eigenschaften": [
-"lage",
-"zugehoerigkeit"
-],
-"berichtigungen": 0
-},
-"536-mieste/023": {
-"entitaet": "kolonie",
-"bezeichnung": "Himmelreich",
-"eigenschaften": [
-"lage",
-"zugehoerigkeit"
-],
-"berichtigungen": 0
-},
-"536-mieste/024": {
-"entitaet": "kolonie",
-"bezeichnung": "Hopfenhorst",
-"eigenschaften": [
-"lage",
-"zugehoerigkeit"
-],
-"berichtigungen": 0
-},
-"536-mieste/025": {
-"entitaet": "kolonie",
-"bezeichnung": "Krügerhorst",
-"eigenschaften": [
-"lage",
-"zugehoerigkeit"
-],
-"berichtigungen": 0
-},
-"536-mieste/026": {
-"entitaet": "kolonie",
-"bezeichnung": "Lenz",
-"eigenschaften": [
-"lage",
-"zugehoerigkeit"
-],
-"berichtigungen": 0
-},
-"536-mieste/027": {
-"entitaet": "kolonie",
-"bezeichnung": "Werder",
-"eigenschaften": [
-"lage",
-"zugehoerigkeit"
-],
-"berichtigungen": 0
-},
-"536-mieste/028": {
 "entitaet": "nachbarort",
 "bezeichnung": "Miesterhorst",
 "eigenschaften": [
@@ -251247,333 +251026,572 @@
 ],
 "berichtigungen": 0
 },
-"536-mieste/029": {
-"entitaet": "gewaesser",
-"bezeichnung": "Sichauer Bäke",
+"536-mieste/008": {
+"entitaet": "nachbarort",
+"bezeichnung": "Peckfitz",
+"eigenschaften": [
+"lage"
+],
+"berichtigungen": 0
+},
+"536-mieste/009": {
+"entitaet": "nachbarort",
+"bezeichnung": "Siems",
+"eigenschaften": [
+"lage"
+],
+"berichtigungen": 0
+},
+"536-mieste/010": {
+"entitaet": "nachbarort",
+"bezeichnung": "Sichau",
+"eigenschaften": [
+"lage"
+],
+"berichtigungen": 0
+},
+"536-mieste/011": {
+"entitaet": "nachbarort",
+"bezeichnung": "Sachau",
+"eigenschaften": [
+"lage"
+],
+"berichtigungen": 0
+},
+"536-mieste/012": {
+"entitaet": "kolonie",
+"bezeichnung": "Lenz",
 "eigenschaften": [
 "lage",
-"verlauf"
+"zugehoerigkeit"
 ],
 "berichtigungen": 0
 },
-"536-mieste/030": {
-"entitaet": "landschaft",
-"bezeichnung": "Drömling",
+"536-mieste/013": {
+"entitaet": "kolonie",
+"bezeichnung": "Breiteiche",
+"eigenschaften": [
+"lage",
+"zugehoerigkeit"
+],
+"berichtigungen": 0
+},
+"536-mieste/014": {
+"entitaet": "kolonie",
+"bezeichnung": "Hopfenhorst",
+"eigenschaften": [
+"lage",
+"zugehoerigkeit"
+],
+"berichtigungen": 0
+},
+"536-mieste/015": {
+"entitaet": "kolonie",
+"bezeichnung": "Krügerhorst",
+"eigenschaften": [
+"lage",
+"zugehoerigkeit"
+],
+"berichtigungen": 0
+},
+"536-mieste/016": {
+"entitaet": "kolonie",
+"bezeichnung": "Werder",
+"eigenschaften": [
+"lage",
+"zugehoerigkeit"
+],
+"berichtigungen": 0
+},
+"536-mieste/017": {
+"entitaet": "kolonie",
+"bezeichnung": "Himmelreich",
+"eigenschaften": [
+"lage",
+"zugehoerigkeit"
+],
+"berichtigungen": 0
+},
+"536-mieste/018": {
+"entitaet": "ortsname",
+"bezeichnung": "Mieste",
+"eigenschaften": [
+"deutung",
+"namensherkunft",
+"schreibweisen"
+],
+"berichtigungen": 0
+},
+"536-mieste/019": {
+"entitaet": "ereignis",
+"bezeichnung": "Fehdezeit-Viehdiebstahl",
 "eigenschaften": [
 "beschreibung",
-"lage_bezug"
+"überlieferung"
 ],
 "berichtigungen": 0
 },
-"536-mieste/031": {
-"entitaet": "landschaft",
-"bezeichnung": "Colbitz-Letzlinger Heide",
+"536-mieste/020": {
+"entitaet": "ersterwaehnung",
+"bezeichnung": "Mösde (Gleichsetzung mit Mieste umstritten)",
 "eigenschaften": [
-"lage_bezug"
+"beschreibung",
+"hinweis",
+"jahr",
+"superlativ"
 ],
 "berichtigungen": 0
 },
-"536-mieste/032": {
-"entitaet": "flaeche",
-"bezeichnung": "landwirtschaftliche Flächen um Mieste",
+"536-mieste/021": {
+"entitaet": "dorfanlage",
+"bezeichnung": "Straßenangerdorf Mieste",
 "eigenschaften": [
-"bodenpunkte",
-"ertragsfaehigkeit"
+"form_anfangs",
+"form_nach_1808",
+"grund_des_wandels"
 ],
 "berichtigungen": 0
 },
-"536-mieste/033": {
-"entitaet": "kanal",
-"bezeichnung": "Mittellandkanal",
+"536-mieste/022": {
+"entitaet": "brand",
+"bezeichnung": "Großer Brand",
 "eigenschaften": [
-"entfernung",
-"naechste_umschlagsstelle_fuer_schiffsfracht",
-"richtung"
+"folge",
+"jahr"
 ],
 "berichtigungen": 0
 },
-"536-mieste/034": {
-"entitaet": "bahnhof",
-"bezeichnung": "Bahnhof Mieste",
+"536-mieste/023": {
+"entitaet": "eisenbahnanschluss",
+"bezeichnung": "eisenbahnanschluss",
 "eigenschaften": [
-"anschluss_eisenbahnnetz",
-"bedienung",
-"strecke"
+"beschreibung"
 ],
 "berichtigungen": 0
 },
-"536-mieste/035": {
-"entitaet": "strasse",
-"bezeichnung": "Bundesstraße 188",
-"eigenschaften": [
-"lage_mieste",
-"verlauf"
-],
-"berichtigungen": 0
-},
-"536-mieste/036": {
-"entitaet": "verkehrsbetreiber",
-"bezeichnung": "PVGS (Personenverkehrsgesellschaft Altmarkkreis Salzwedel mbH)",
-"eigenschaften": [
-"betreibt",
-"sitz"
-],
-"berichtigungen": 0
-},
-"536-mieste/037": {
+"536-mieste/024": {
 "entitaet": "wirtschaftswandel",
-"bezeichnung": "Wandel von der Landwirtschaft zu Handwerk und Gewerbe",
+"bezeichnung": "wirtschaftswandel",
 "eigenschaften": [
-"nachher",
-"vorher",
+"beschreibung",
 "zeitraum"
 ],
 "berichtigungen": 0
 },
-"536-mieste/038": {
+"536-mieste/025": {
 "entitaet": "betrieb",
 "bezeichnung": "Kartoffelflockenfabrik",
 "eigenschaften": [
-"ende",
-"gruendung",
-"grund_der_schliessung",
+"bedeutung_fuer_ort",
+"errichtet_von",
+"grund_schliessung",
 "jahresverarbeitung",
-"produkt",
-"traeger",
-"verarbeitung"
+"zweck"
+],
+"berichtigungen": 0
+},
+"536-mieste/026": {
+"entitaet": "verwaltungszugehoerigkeit",
+"bezeichnung": "Salzwedelischer Kreis",
+"eigenschaften": [
+"beschreibung"
+],
+"berichtigungen": 0
+},
+"536-mieste/027": {
+"entitaet": "verwaltungszugehoerigkeit",
+"bezeichnung": "Kanton Mieste",
+"eigenschaften": [
+"beschreibung"
+],
+"berichtigungen": 0
+},
+"536-mieste/028": {
+"entitaet": "verwaltungszugehoerigkeit",
+"bezeichnung": "Kreis Gardelegen",
+"eigenschaften": [
+"beschreibung",
+"ende",
+"umgliederung"
+],
+"berichtigungen": 0
+},
+"536-mieste/029": {
+"entitaet": "verwaltungszugehoerigkeit",
+"bezeichnung": "Altmarkkreis Salzwedel",
+"eigenschaften": [
+"beschreibung"
+],
+"berichtigungen": 0
+},
+"536-mieste/030": {
+"entitaet": "verwaltungszugehoerigkeit",
+"bezeichnung": "Verwaltungsgemeinschaft Mieste",
+"eigenschaften": [
+"beschreibung",
+"ende",
+"mitgliedsgemeinden"
+],
+"berichtigungen": 0
+},
+"536-mieste/031": {
+"entitaet": "verwaltungszugehoerigkeit",
+"bezeichnung": "Verwaltungsgemeinschaft Südliche Altmark",
+"eigenschaften": [
+"beschreibung",
+"ende",
+"mitgliedsgemeinden"
+],
+"berichtigungen": 0
+},
+"536-mieste/032": {
+"entitaet": "ort",
+"bezeichnung": "Mieste",
+"eigenschaften": [
+"ehemaliger_status",
+"eingemeindet_nach",
+"ortsstatus"
+],
+"berichtigungen": 0
+},
+"536-mieste/033": {
+"entitaet": "eingemeindung",
+"bezeichnung": "Gemeinde Wernitz",
+"eigenschaften": [
+"beschreibung"
+],
+"berichtigungen": 0
+},
+"536-mieste/034": {
+"entitaet": "ortschaft",
+"bezeichnung": "Ortschaft Mieste",
+"eigenschaften": [
+"gehoert_zu",
+"ortsteile"
+],
+"berichtigungen": 0
+},
+"536-mieste/035": {
+"entitaet": "buergermeister",
+"bezeichnung": "Sandra Sobainski",
+"eigenschaften": [
+"amt",
+"partei",
+"status"
+],
+"berichtigungen": 0
+},
+"536-mieste/036": {
+"entitaet": "buergermeister",
+"bezeichnung": "Andy Neubauer",
+"eigenschaften": [
+"amt",
+"ende",
+"partei"
+],
+"berichtigungen": 0
+},
+"536-mieste/037": {
+"entitaet": "buergermeister",
+"bezeichnung": "Steffen Rötz",
+"eigenschaften": [
+"amt",
+"partei"
+],
+"berichtigungen": 0
+},
+"536-mieste/038": {
+"entitaet": "buergermeister",
+"bezeichnung": "Horst Hacke",
+"eigenschaften": [
+"amt"
 ],
 "berichtigungen": 0
 },
 "536-mieste/039": {
-"entitaet": "kirche",
-"bezeichnung": "Evangelische Dorfkirche Mieste",
+"entitaet": "buergermeister",
+"bezeichnung": "Dirk Schütze",
 "eigenschaften": [
-"bauform",
-"bauzeit",
-"konfession",
-"turm_baujahr",
-"turm_material",
-"turm_proportion",
-"turm_stil"
+"amt"
 ],
 "berichtigungen": 0
 },
 "536-mieste/040": {
+"entitaet": "buergermeister",
+"bezeichnung": "Kai-Michael Neubüser",
+"eigenschaften": [
+"amt",
+"partei"
+],
+"berichtigungen": 0
+},
+"536-mieste/041": {
+"entitaet": "ortschaftsrat",
+"bezeichnung": "ortschaftsrat",
+"eigenschaften": [
+"gewaehlte_raete",
+"sitze_cdu",
+"sitze_freie_liste",
+"sitze_wählergemeinschaft_feuerwehr",
+"wahl"
+],
+"berichtigungen": 0
+},
+"536-mieste/042": {
+"entitaet": "wappen",
+"bezeichnung": "Wappen von Mieste",
+"eigenschaften": [
+"beschreibung",
+"gestalter"
+],
+"berichtigungen": 0
+},
+"536-mieste/043": {
+"entitaet": "museum",
+"bezeichnung": "Heimatstube",
+"eigenschaften": [
+"art",
+"standort",
+"traeger"
+],
+"berichtigungen": 0
+},
+"536-mieste/044": {
+"entitaet": "verein",
+"bezeichnung": "Fremdenverkehrsverein Mieste e. V.",
+"eigenschaften": [
+"betreibt"
+],
+"berichtigungen": 0
+},
+"536-mieste/045": {
+"entitaet": "kirche",
+"bezeichnung": "Evangelische Dorfkirche Mieste",
+"eigenschaften": [
+"bauform",
+"baujahr",
+"bedeutung_fuer_ort",
+"turm",
+"turm_baujahr",
+"turmstil"
+],
+"berichtigungen": 0
+},
+"536-mieste/046": {
+"entitaet": "kirchengemeinde",
+"bezeichnung": "Evangelische Kirchengemeinde Mieste",
+"eigenschaften": [
+"aelteste_kirchenbuecher",
+"frueher",
+"heute",
+"zusammenlegung"
+],
+"berichtigungen": 0
+},
+"536-mieste/047": {
 "entitaet": "kirche",
 "bezeichnung": "St.-Elisabeth-Kirche",
 "eigenschaften": [
 "bauform",
 "baujahr",
-"betreuung",
 "konfession",
-"lage",
-"zugehoerige_kuratie"
-],
-"berichtigungen": 0
-},
-"536-mieste/041": {
-"entitaet": "kirchspiel",
-"bezeichnung": "Kirchspiel Mieste",
-"eigenschaften": [
-"aeltestes_kirchenbuch",
-"betreuung",
-"superlativ",
-"vorher",
-"zusammensetzung"
-],
-"berichtigungen": 0
-},
-"536-mieste/042": {
-"entitaet": "friedhof",
-"bezeichnung": "Ortsfriedhof",
-"eigenschaften": [
-"enthaelt",
 "lage"
 ],
 "berichtigungen": 0
 },
-"536-mieste/043": {
+"536-mieste/048": {
+"entitaet": "kuratie",
+"bezeichnung": "Katholische Kuratie Mieste",
+"eigenschaften": [
+"errichtet",
+"versorgt_durch"
+],
+"berichtigungen": 0
+},
+"536-mieste/049": {
+"entitaet": "friedhof",
+"bezeichnung": "Ortsfriedhof Mieste",
+"eigenschaften": [
+"lage"
+],
+"berichtigungen": 0
+},
+"536-mieste/050": {
 "entitaet": "gedenkstaette",
 "bezeichnung": "Grabanlage mit Gedenkstein für KZ-Häftlinge",
 "eigenschaften": [
-"hintergrund",
-"opfer_anzahl",
+"ereignis",
+"herkunft_der_opfer",
+"opferzahl",
 "ort",
-"taeter",
-"zeitpunkt"
+"zusammenhang"
 ],
 "berichtigungen": 0
 },
-"536-mieste/044": {
+"536-mieste/051": {
 "entitaet": "denkmal",
 "bezeichnung": "Denkmal für die Gefallenen des Zweiten Weltkrieges",
 "eigenschaften": [
-"gestaltung",
-"lage"
+"form",
+"ort",
+"zweck"
 ],
 "berichtigungen": 0
 },
-"536-mieste/045": {
+"536-mieste/052": {
 "entitaet": "denkmal",
-"bezeichnung": "Denkmal für die Gefallenen des Ersten Weltkrieges",
+"bezeichnung": "Kriegerdenkmal Mieste",
 "eigenschaften": [
-"gestaltet_von",
-"gestaltung",
-"lage"
+"form",
+"gestalter",
+"motiv",
+"ort",
+"zweck"
 ],
 "berichtigungen": 0
 },
-"536-mieste/046": {
+"536-mieste/053": {
 "entitaet": "denkmal",
 "bezeichnung": "Denkmal für Bartholomaeus Rieseberg",
 "eigenschaften": [
-"bezug",
-"lage"
+"ort",
+"zweck"
 ],
 "berichtigungen": 0
 },
-"536-mieste/047": {
+"536-mieste/054": {
 "entitaet": "schulgebaeude",
-"bezeichnung": "Schulgebäude Mieste",
+"bezeichnung": "schulgebaeude",
 "eigenschaften": [
 "bauform",
 "baujahr"
 ],
 "berichtigungen": 0
 },
-"536-mieste/048": {
-"entitaet": "museum",
-"bezeichnung": "Heimatstube",
+"536-mieste/055": {
+"entitaet": "strasse",
+"bezeichnung": "Bundesstraße 188",
 "eigenschaften": [
-"art",
-"eroeffnung",
-"lage",
-"traeger"
+"lage_zu_mieste",
+"verlauf"
 ],
 "berichtigungen": 0
 },
-"536-mieste/049": {
-"entitaet": "sammlung",
-"bezeichnung": "Sagen, Märchen, Zauber und Festtagsbräuche aus Mieste",
+"536-mieste/056": {
+"entitaet": "bahnhof",
+"bezeichnung": "Bahnhof Mieste",
 "eigenschaften": [
-"inhalt",
-"sammler",
-"veroeffentlicht"
+"bahnstrecke",
+"bedienung"
 ],
 "berichtigungen": 0
 },
-"536-mieste/050": {
+"536-mieste/057": {
+"entitaet": "verkehrsunternehmen",
+"bezeichnung": "Personenverkehrsgesellschaft Altmarkkreis Salzwedel mbH (PVGS)",
+"eigenschaften": [
+"betreibt",
+"sitz"
+],
+"berichtigungen": 0
+},
+"536-mieste/058": {
+"entitaet": "gewaesser",
+"bezeichnung": "Mittellandkanal",
+"eigenschaften": [
+"lage_zu_mieste",
+"nächste_umschlagsstelle_für_schiffsfracht"
+],
+"berichtigungen": 0
+},
+"536-mieste/059": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Philipp Wegener",
+"eigenschaften": [
+"beitrag",
+"beruf",
+"überliefert"
+],
+"berichtigungen": 0
+},
+"536-mieste/060": {
 "entitaet": "sage",
 "bezeichnung": "Die Mahr",
 "eigenschaften": [
-"handlung",
+"inhalt",
 "sagenwesen",
 "ueberliefert_durch"
 ],
 "berichtigungen": 0
 },
-"536-mieste/051": {
+"536-mieste/061": {
 "entitaet": "sage",
 "bezeichnung": "Der Schatz im Schnipp",
 "eigenschaften": [
-"bedingung",
 "inhalt",
 "ort",
-"scheitern",
 "ueberliefert_durch"
 ],
 "berichtigungen": 0
 },
-"536-mieste/052": {
+"536-mieste/062": {
 "entitaet": "persoenlichkeit",
 "bezeichnung": "Bartholomaeus Rieseberg",
 "eigenschaften": [
-"beruf",
 "geburtsort",
 "lebensdaten",
-"wirkung"
+"rolle"
 ],
 "berichtigungen": 0
 },
-"536-mieste/053": {
+"536-mieste/063": {
 "entitaet": "persoenlichkeit",
 "bezeichnung": "Karl Ludolf Friedrich Lachmann",
 "eigenschaften": [
-"beruf",
 "geburtsort",
 "lebensdaten",
-"wirkung"
+"rolle"
 ],
 "berichtigungen": 0
 },
-"536-mieste/054": {
+"536-mieste/064": {
 "entitaet": "persoenlichkeit",
 "bezeichnung": "Joachim Kummert",
 "eigenschaften": [
-"beruf",
 "geburtsort",
-"lebensdaten"
+"lebensdaten",
+"rolle"
 ],
 "berichtigungen": 0
 },
-"536-mieste/055": {
+"536-mieste/065": {
 "entitaet": "persoenlichkeit",
 "bezeichnung": "Adolf Matthias Hildebrandt",
 "eigenschaften": [
-"beruf",
 "geburtsort",
-"lebensdaten"
+"lebensdaten",
+"rolle"
 ],
 "berichtigungen": 0
 },
-"536-mieste/056": {
+"536-mieste/066": {
 "entitaet": "persoenlichkeit",
 "bezeichnung": "Wilhelm Neumann",
 "eigenschaften": [
-"beruf",
 "geburtsort",
-"lebensdaten"
+"lebensdaten",
+"rolle"
 ],
 "berichtigungen": 0
 },
-"536-mieste/057": {
+"536-mieste/067": {
 "entitaet": "persoenlichkeit",
 "bezeichnung": "Horst Hacke",
 "eigenschaften": [
-"beruf",
-"geburtsjahr",
-"geburtsort"
-],
-"berichtigungen": 0
-},
-"536-mieste/058": {
-"entitaet": "einwohnerentwicklung",
-"bezeichnung": "Einwohnerzahl Mieste",
-"eigenschaften": [
-"einwohner_1734",
-"einwohner_1774",
-"einwohner_1789",
-"einwohner_1798",
-"einwohner_1801",
-"einwohner_1818",
-"einwohner_1840",
-"einwohner_1864",
-"einwohner_1871",
-"einwohner_1885",
-"einwohner_1895",
-"einwohner_1905",
-"einwohner_1910",
-"einwohner_1925",
-"einwohner_1939",
-"einwohner_1946",
-"einwohner_1964",
-"einwohner_1981",
-"einwohner_1993",
-"einwohner_2006",
-"einwohner_2012",
-"einwohner_2017",
-"einwohner_2021",
-"einwohner_2022"
+"geburtsort",
+"lebensdaten",
+"partei",
+"rolle"
 ],
 "berichtigungen": 0
 },
@@ -251582,36 +251600,32 @@
 "bezeichnung": "Solpke",
 "eigenschaften": [
 "bundesland",
+"gemeinde",
 "ist_ortsteil",
 "landkreis",
-"ortschaft_zugehoerigkeit"
+"ortschaft"
 ],
 "berichtigungen": 0
 },
 "537-solpke/002": {
-"entitaet": "ortschaft",
-"bezeichnung": "Ortschaft Solpke",
+"entitaet": "ort",
+"bezeichnung": "Solpke",
 "eigenschaften": [
-"eingemeindet_am",
-"entstanden_durch",
-"rechtsgrundlage",
-"zugehoerig_zu"
+"bauform",
+"entfernung_calvoerde",
+"entfernung_gardelegen",
+"lage_zu_calvoerde",
+"lage_zu_gardelegen",
+"lage_zur_bahnstrecke",
+"nachbarorte_nordwest",
+"nachbarorte_osten",
+"nachbarorte_suedosten",
+"nachbarorte_suedwesten",
+"naturraum"
 ],
 "berichtigungen": 0
 },
 "537-solpke/003": {
-"entitaet": "ort",
-"bezeichnung": "ort",
-"eigenschaften": [
-"dorfform",
-"entfernung_calvoerde",
-"entfernung_gardelegen",
-"lage_region",
-"nachbarorte"
-],
-"berichtigungen": 0
-},
-"537-solpke/004": {
 "entitaet": "gewaesser",
 "bezeichnung": "Solpker Wiesengraben",
 "eigenschaften": [
@@ -251619,193 +251633,98 @@
 ],
 "berichtigungen": 0
 },
-"537-solpke/005": {
-"entitaet": "naturraum",
-"bezeichnung": "Colbitz-Letzlinger Heide",
+"537-solpke/004": {
+"entitaet": "naturpark",
+"bezeichnung": "Naturpark Drömling",
 "eigenschaften": [
-"lage_zu_ort"
+"lage_zu_solpke"
+],
+"berichtigungen": 0
+},
+"537-solpke/005": {
+"entitaet": "ortsteil",
+"bezeichnung": "Solpke Süd",
+"eigenschaften": [
+"art",
+"landläufiger_name"
 ],
 "berichtigungen": 0
 },
 "537-solpke/006": {
-"entitaet": "naturpark",
-"bezeichnung": "Naturpark Drömling",
+"entitaet": "kirche",
+"bezeichnung": "Evangelische Dorfkirche Solpke",
 "eigenschaften": [
-"lage_zu_ort"
-],
-"berichtigungen": 0
-},
-"537-solpke/007": {
-"entitaet": "ortsteil",
-"bezeichnung": "Solpke Süd",
-"eigenschaften": [
-"groesse",
-"umgangssprachlich_genannt",
-"zugehoerigkeit"
-],
-"berichtigungen": 0
-},
-"537-solpke/008": {
-"entitaet": "ort",
-"bezeichnung": "ort",
-"eigenschaften": [
-"anlass_erstnennung",
-"ersterwaehnung",
-"erwaehnt_als"
-],
-"berichtigungen": 0
-},
-"537-solpke/009": {
-"entitaet": "ort",
-"bezeichnung": "ort",
-"eigenschaften": [
-"erstbeleg_namensform",
-"namensherkunft"
-],
-"berichtigungen": 0
-},
-"537-solpke/010": {
-"entitaet": "ort",
-"bezeichnung": "ort",
-"eigenschaften": [
-"pfarrdorf"
-],
-"berichtigungen": 0
-},
-"537-solpke/011": {
-"entitaet": "ort",
-"bezeichnung": "ort",
-"eigenschaften": [
-"pfarrdorf"
-],
-"berichtigungen": 0
-},
-"537-solpke/012": {
-"entitaet": "kolonie",
-"bezeichnung": "Kolonie Kämeritz",
-"eigenschaften": [
-"angelegt",
-"spaeter",
-"zugehoerigkeit_1841"
-],
-"berichtigungen": 0
-},
-"537-solpke/013": {
-"entitaet": "kolonie",
-"bezeichnung": "kolonie",
-"eigenschaften": [
-"lage",
-"status",
-"zugehoerigkeit_1841"
-],
-"berichtigungen": 0
-},
-"537-solpke/014": {
-"entitaet": "bahnhof",
-"bezeichnung": "Bahnstation Solpke",
-"eigenschaften": [
-"inbetriebnahme",
-"strecke"
-],
-"berichtigungen": 0
-},
-"537-solpke/015": {
-"entitaet": "bahnhof",
-"bezeichnung": "Bahnhof Solpke",
-"eigenschaften": [
-"bedienung",
-"lage_zu_strecke"
-],
-"berichtigungen": 0
-},
-"537-solpke/016": {
-"entitaet": "genossenschaft",
-"bezeichnung": "LPG „Freier Bauer“",
-"eigenschaften": [
-"gruendung",
-"superlativ",
-"typ",
-"umgewandelt"
-],
-"berichtigungen": 0
-},
-"537-solpke/017": {
-"entitaet": "genossenschaft",
-"bezeichnung": "Agrargenossenschaft Solpke eG",
-"eigenschaften": [
-"aufgeloest",
-"entstanden_aus",
-"rechtsform"
-],
-"berichtigungen": 0
-},
-"537-solpke/018": {
-"entitaet": "genossenschaft",
-"bezeichnung": "ZGE Meliorationsgenossenschaft Drömling Ost",
-"eigenschaften": [
-"gruendung",
-"liquidation",
-"sitz",
-"typ"
-],
-"berichtigungen": 0
-},
-"537-solpke/019": {
-"entitaet": "verein",
-"bezeichnung": "Rassegeflügelzuchtverein 1969 Solpke",
-"eigenschaften": [
-"aufgeloest"
-],
-"berichtigungen": 0
-},
-"537-solpke/020": {
-"entitaet": "deponie",
-"bezeichnung": "deponie",
-"eigenschaften": [
-"lage",
-"status"
-],
-"berichtigungen": 0
-},
-"537-solpke/021": {
-"entitaet": "ort",
-"bezeichnung": "ort",
-"eigenschaften": [
-"handelsregister"
-],
-"berichtigungen": 0
-},
-"537-solpke/022": {
-"entitaet": "kirchengemeinde",
-"bezeichnung": "Evangelische Kirchengemeinde Solpke",
-"eigenschaften": [
-"eigene_pfarrei",
-"frueher_zugehoerig"
-],
-"berichtigungen": 0
-},
-"537-solpke/023": {
-"entitaet": "kirchengemeinde",
-"bezeichnung": "Evangelische Kirchengemeinde Solpke",
-"eigenschaften": [
-"betreut_von",
-"kirchenkreis",
-"landeskirche",
-"propstsprengel"
-],
-"berichtigungen": 0
-},
-"537-solpke/024": {
-"entitaet": "kirchenbuecher",
-"bezeichnung": "Kirchenbücher Solpke",
-"eigenschaften": [
-"aeltester_bestand",
+"bauweise",
+"bauzeit",
+"grosse_glocke_durchmesser",
+"grosse_glocke_guss",
+"kleine_glocke",
+"letzte_renovierung",
 "superlativ"
 ],
 "berichtigungen": 0
 },
-"537-solpke/025": {
+"537-solpke/007": {
+"entitaet": "patronat",
+"bezeichnung": "Patronat über die Kirche",
+"eigenschaften": [
+"inhaber"
+],
+"berichtigungen": 0
+},
+"537-solpke/008": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Christian Dieckmann",
+"eigenschaften": [
+"beruf",
+"grabstein",
+"lebensdaten"
+],
+"berichtigungen": 0
+},
+"537-solpke/009": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Anna Steffens, geb. Zacharias",
+"eigenschaften": [
+"grabstein",
+"lebensdaten",
+"rolle"
+],
+"berichtigungen": 0
+},
+"537-solpke/010": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Marcus Seeger",
+"eigenschaften": [
+"rolle",
+"superlativ"
+],
+"berichtigungen": 0
+},
+"537-solpke/011": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Johannes Röpke",
+"eigenschaften": [
+"erwaehnt_durch",
+"rolle",
+"todesart",
+"todesjahr"
+],
+"berichtigungen": 0
+},
+"537-solpke/012": {
 "entitaet": "kirchengemeinde",
+"bezeichnung": "Evangelische Kirchengemeinde Solpke",
+"eigenschaften": [
+"aelteste_kirchenbuecher",
+"betreuung_heute",
+"eigene_pfarrei",
+"früher_zugehoerig_zu"
+],
+"berichtigungen": 0
+},
+"537-solpke/013": {
+"entitaet": "pfarrei",
 "bezeichnung": "Pfarrei St. Hildegard (Gardelegen)",
 "eigenschaften": [
 "bistum",
@@ -251814,101 +251733,56 @@
 ],
 "berichtigungen": 0
 },
-"537-solpke/026": {
-"entitaet": "kirche",
-"bezeichnung": "Dorfkirche Solpke (evangelisch)",
+"537-solpke/014": {
+"entitaet": "ort",
+"bezeichnung": "Solpke",
 "eigenschaften": [
-"bauform",
-"bauzeit",
-"letzte_renovierung",
-"patronat_1541",
-"superlativ"
+"anlass_der_erwaehnung",
+"erste_erwaehnung"
 ],
 "berichtigungen": 0
 },
-"537-solpke/027": {
-"entitaet": "glocke",
-"bezeichnung": "Große Glocke der Dorfkirche",
+"537-solpke/015": {
+"entitaet": "ort",
+"bezeichnung": "Solpke",
 "eigenschaften": [
-"durchmesser",
-"gegossen"
+"genauigkeit",
+"namensherkunft"
 ],
 "berichtigungen": 0
 },
-"537-solpke/028": {
-"entitaet": "glocke",
-"bezeichnung": "Kleine Bronzeglocke der Dorfkirche",
+"537-solpke/016": {
+"entitaet": "ort",
+"bezeichnung": "Solpke",
 "eigenschaften": [
-"datierung",
-"durchmesser",
-"material"
+"pfarrdorf_bis",
+"wieder_pfarrdorf_ab"
 ],
 "berichtigungen": 0
 },
-"537-solpke/029": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Christian Dieckmann",
-"eigenschaften": [
-"beruf",
-"grabstein",
-"lebenszeit"
-],
-"berichtigungen": 0
-},
-"537-solpke/030": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Anna Steffens, geb. Zacharias",
-"eigenschaften": [
-"grabstein",
-"lebenszeit",
-"rolle"
-],
-"berichtigungen": 0
-},
-"537-solpke/031": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Marcus Seeger",
-"eigenschaften": [
-"erstmals_genannt",
-"rolle"
-],
-"berichtigungen": 0
-},
-"537-solpke/032": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Johannes Röpke",
-"eigenschaften": [
-"erwaehnt_bei",
-"rolle",
-"todesart",
-"todesjahr",
-"todesort"
-],
-"berichtigungen": 0
-},
-"537-solpke/033": {
+"537-solpke/017": {
 "entitaet": "gedenkstaette",
 "bezeichnung": "Grabstätten für KZ-Häftlinge auf dem Ortsfriedhof",
 "eigenschaften": [
-"anlass",
 "anzahl",
-"ereignis",
-"ort",
-"zusammenhang",
-"zusammensetzung"
+"davon",
+"herkunft",
+"taeter",
+"zeitpunkt",
+"zusammenhang"
 ],
 "berichtigungen": 0
 },
-"537-solpke/034": {
+"537-solpke/018": {
 "entitaet": "gedenkstein",
-"bezeichnung": "Gedenksteine für die Morde am Todesmarsch",
+"bezeichnung": "Gedenksteine an die Morde von 1945",
 "eigenschaften": [
-"lage",
-"zweck"
+"erinnert_an",
+"standort"
 ],
 "berichtigungen": 0
 },
-"537-solpke/035": {
+"537-solpke/019": {
 "entitaet": "denkmal",
 "bezeichnung": "Obelisk mit Adler",
 "eigenschaften": [
@@ -251916,9 +251790,9 @@
 ],
 "berichtigungen": 0
 },
-"537-solpke/036": {
+"537-solpke/020": {
 "entitaet": "denkmal",
-"bezeichnung": "Sandsteintafel mit Namen der Toten des Zweiten Weltkrieges",
+"bezeichnung": "Sandsteintafel mit den Namen der Toten des Zweiten Weltkrieges",
 "eigenschaften": [
 "material",
 "standort",
@@ -251927,7 +251801,7 @@
 ],
 "berichtigungen": 0
 },
-"537-solpke/037": {
+"537-solpke/021": {
 "entitaet": "verein",
 "bezeichnung": "Anglerverein Solpker Lehmteiche e. V.",
 "eigenschaften": [
@@ -251935,16 +251809,15 @@
 ],
 "berichtigungen": 0
 },
-"537-solpke/038": {
+"537-solpke/022": {
 "entitaet": "verein",
 "bezeichnung": "Handballverein Solpke/Mieste 2012 e. V.",
 "eigenschaften": [
-"name_nennt_partnerort",
 "rechtsform"
 ],
 "berichtigungen": 0
 },
-"537-solpke/039": {
+"537-solpke/023": {
 "entitaet": "verein",
 "bezeichnung": "SV „Komet“ Solpke 1990 e. V.",
 "eigenschaften": [
@@ -251952,9 +251825,152 @@
 ],
 "berichtigungen": 0
 },
+"537-solpke/024": {
+"entitaet": "verein",
+"bezeichnung": "Rassegeflügelzuchtverein 1969 Solpke",
+"eigenschaften": [
+"status"
+],
+"berichtigungen": 0
+},
+"537-solpke/025": {
+"entitaet": "landwirtschaftliche_produktionsgenossenschaft",
+"bezeichnung": "LPG „Freier Bauer“",
+"eigenschaften": [
+"art",
+"nachfolger",
+"superlativ"
+],
+"berichtigungen": 0
+},
+"537-solpke/026": {
+"entitaet": "agrargenossenschaft",
+"bezeichnung": "Agrargenossenschaft Solpke eG",
+"eigenschaften": [
+"entstanden",
+"status"
+],
+"berichtigungen": 0
+},
+"537-solpke/027": {
+"entitaet": "genossenschaft",
+"bezeichnung": "ZGE Meliorationsgenossenschaft Drömling Ost",
+"eigenschaften": [
+"art",
+"sitz",
+"status"
+],
+"berichtigungen": 0
+},
+"537-solpke/028": {
+"entitaet": "deponie",
+"bezeichnung": "Deponie im Norden des Dorfes",
+"eigenschaften": [
+"lage",
+"status"
+],
+"berichtigungen": 0
+},
+"537-solpke/029": {
+"entitaet": "ort",
+"bezeichnung": "Solpke",
+"eigenschaften": [
+"unternehmen_im_handelsregister"
+],
+"berichtigungen": 0
+},
+"537-solpke/030": {
+"entitaet": "bahnhof",
+"bezeichnung": "Bahnhof Solpke",
+"eigenschaften": [
+"bedienung",
+"status",
+"strecke"
+],
+"berichtigungen": 0
+},
+"537-solpke/031": {
+"entitaet": "kreiszugehoerigkeit",
+"bezeichnung": "Salzwedelischer Kreis",
+"eigenschaften": [
+"zugehoerigkeit"
+],
+"berichtigungen": 0
+},
+"537-solpke/032": {
+"entitaet": "kreiszugehoerigkeit",
+"bezeichnung": "Stadtkanton Gardelegen",
+"eigenschaften": [
+"zugehoerigkeit"
+],
+"berichtigungen": 0
+},
+"537-solpke/033": {
+"entitaet": "kreiszugehoerigkeit",
+"bezeichnung": "Kreis Gardelegen",
+"eigenschaften": [
+"anmerkung",
+"zugehoerigkeit"
+],
+"berichtigungen": 0
+},
+"537-solpke/034": {
+"entitaet": "kreiszugehoerigkeit",
+"bezeichnung": "Altmarkkreis Salzwedel",
+"eigenschaften": [
+"zugehoerigkeit"
+],
+"berichtigungen": 0
+},
+"537-solpke/035": {
+"entitaet": "eingemeindung",
+"bezeichnung": "Eingliederung der Gemeinde Sylpke (ohne Kolonie Kämeritz)",
+"eigenschaften": [
+"datum",
+"eingegliedert_in"
+],
+"berichtigungen": 0
+},
+"537-solpke/036": {
+"entitaet": "eingemeindung",
+"bezeichnung": "Eingemeindung der Gemeinde Solpke in die Hansestadt Gardelegen",
+"eigenschaften": [
+"datum",
+"folge",
+"rechtsgrundlage"
+],
+"berichtigungen": 0
+},
+"537-solpke/037": {
+"entitaet": "ortschaft",
+"bezeichnung": "Ortschaft Solpke",
+"eigenschaften": [
+"entstanden",
+"gemeinde"
+],
+"berichtigungen": 0
+},
+"537-solpke/038": {
+"entitaet": "kolonie",
+"bezeichnung": "Kolonie Kämeritz",
+"eigenschaften": [
+"angelegt",
+"weiterer_verbleib"
+],
+"berichtigungen": 0
+},
+"537-solpke/039": {
+"entitaet": "kolonie",
+"bezeichnung": "ungenannte Kolonie südlich des Dorfes",
+"eigenschaften": [
+"lage",
+"status"
+],
+"berichtigungen": 0
+},
 "537-solpke/040": {
 "entitaet": "ort",
-"bezeichnung": "ort",
+"bezeichnung": "Solpke",
 "eigenschaften": [
 "einwohner_1734",
 "einwohner_1774",
@@ -251987,173 +252003,187 @@
 ],
 "berichtigungen": 0
 },
-"537-solpke/041": {
-"entitaet": "ort",
-"bezeichnung": "ort",
-"eigenschaften": [
-"kreiszugehoerigkeit_1807_1813",
-"kreiszugehoerigkeit_ab_1816",
-"kreiszugehoerigkeit_bis_1807"
-],
-"berichtigungen": 0
-},
-"537-solpke/042": {
-"entitaet": "ort",
-"bezeichnung": "ort",
-"eigenschaften": [
-"kreiszugehoerigkeit"
-],
-"berichtigungen": 0
-},
-"537-solpke/043": {
-"entitaet": "ort",
-"bezeichnung": "ort",
-"eigenschaften": [
-"kreiszugehoerigkeit"
-],
-"berichtigungen": 0
-},
-"537-solpke/044": {
-"entitaet": "ort",
-"bezeichnung": "ort",
-"eigenschaften": [
-"eingemeindung"
-],
-"berichtigungen": 0
-},
 "538-jaevenitz/001": {
 "entitaet": "ort",
-"bezeichnung": "ort",
+"bezeichnung": "Jävenitz",
 "eigenschaften": [
-"bundesland",
-"ist_ortsteil_von",
-"landkreis",
-"typ"
+"lage",
+"nachbarorte",
+"naturraum",
+"ortsbild"
 ],
 "berichtigungen": 0
 },
 "538-jaevenitz/002": {
 "entitaet": "ort",
-"bezeichnung": "ort",
+"bezeichnung": "Jävenitz",
 "eigenschaften": [
-"gewaesser",
-"lage",
-"naturraum"
+"eingemeindung_2011",
+"ist_ortsteil_von"
 ],
 "berichtigungen": 0
 },
 "538-jaevenitz/003": {
 "entitaet": "ort",
-"bezeichnung": "ort",
+"bezeichnung": "Jävenitz",
 "eigenschaften": [
-"hinweis",
-"nachbarorte"
+"bundesland",
+"landkreis"
 ],
 "berichtigungen": 0
 },
 "538-jaevenitz/004": {
-"entitaet": "siedlungsform",
-"bezeichnung": "Rundplatzdorf",
+"entitaet": "ort",
+"bezeichnung": "Jävenitz",
 "eigenschaften": [
-"besonderheit",
-"typ"
+"farben"
 ],
 "berichtigungen": 0
 },
 "538-jaevenitz/005": {
-"entitaet": "siedlungsform",
-"bezeichnung": "siedlungsform",
+"entitaet": "ort",
+"bezeichnung": "Jävenitz",
 "eigenschaften": [
-"haeuseranordnung",
-"hofform"
+"zugehoerigkeit_historisch"
 ],
 "berichtigungen": 0
 },
 "538-jaevenitz/006": {
-"entitaet": "moor",
-"bezeichnung": "Jävenitzer Hochmoor",
+"entitaet": "ort",
+"bezeichnung": "Jävenitz",
 "eigenschaften": [
-"bedeutung_fuer_ort",
-"entstehung",
-"typ"
+"zugehoerigkeit_historisch"
 ],
 "berichtigungen": 0
 },
 "538-jaevenitz/007": {
-"entitaet": "moordamm",
-"bezeichnung": "Moordämme",
+"entitaet": "ort",
+"bezeichnung": "Jävenitz",
 "eigenschaften": [
-"bedeutung_fuer_ort"
+"kreiszugehoerigkeit",
+"umgliederung_1952"
 ],
 "berichtigungen": 0
 },
 "538-jaevenitz/008": {
-"entitaet": "wohnplatz",
-"bezeichnung": "Jäskau",
+"entitaet": "ort",
+"bezeichnung": "Jävenitz",
 "eigenschaften": [
-"entfernung_zum_dorf",
-"lage",
-"zugehoerigkeit"
+"erste_erwaehnung",
+"ortsform_frueher"
 ],
 "berichtigungen": 0
 },
 "538-jaevenitz/009": {
-"entitaet": "wohnplatz",
-"bezeichnung": "Jäskau",
+"entitaet": "ort",
+"bezeichnung": "Jävenitz",
 "eigenschaften": [
-"eingemeindung"
+"namensdeutung_abweichend",
+"namensherkunft"
 ],
 "berichtigungen": 0
 },
 "538-jaevenitz/010": {
 "entitaet": "ort",
-"bezeichnung": "ort",
+"bezeichnung": "Jävenitz",
 "eigenschaften": [
-"ersterwaehnung"
+"bevoelkerungsrueckgang"
 ],
 "berichtigungen": 0
 },
 "538-jaevenitz/011": {
-"entitaet": "ort",
-"bezeichnung": "ort",
+"entitaet": "ortsbuergermeister",
+"bezeichnung": "Christian Matthies",
 "eigenschaften": [
-"namensschreibweisen"
+"amt_seit"
 ],
 "berichtigungen": 0
 },
 "538-jaevenitz/012": {
-"entitaet": "ort",
-"bezeichnung": "ort",
+"entitaet": "wappen",
+"bezeichnung": "ehemaliges Gemeindewappen",
 "eigenschaften": [
-"deutung_durch",
-"herleitung",
-"namensherkunft"
+"blasonierung",
+"genehmigt",
+"gestaltet_von"
 ],
 "berichtigungen": 0
 },
 "538-jaevenitz/013": {
-"entitaet": "ort",
-"bezeichnung": "ort",
+"entitaet": "flagge",
+"bezeichnung": "ehemalige Gemeindeflagge",
 "eigenschaften": [
-"deutung_durch",
-"hinweis",
-"namensherkunft"
+"streifung",
+"wappen"
 ],
 "berichtigungen": 0
 },
 "538-jaevenitz/014": {
-"entitaet": "grundherrschaft",
-"bezeichnung": "Zisterzienserinnenkloster Neuendorf",
+"entitaet": "gewaesser",
+"bezeichnung": "Laugebach",
 "eigenschaften": [
-"ablösung",
-"belastungen",
-"bestaetigung",
-"grundherr"
+"bedeutung_fuer_ort",
+"mündet_in"
 ],
 "berichtigungen": 0
 },
 "538-jaevenitz/015": {
-"entitaet": "epidemie",
+"entitaet": "moor",
+"bezeichnung": "Jävenitzer Hochmoor",
+"eigenschaften": [
+"bedeutung_fuer_ort",
+"entstehung",
+"zugehoerig"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/016": {
+"entitaet": "heide",
+"bezeichnung": "Colbitz-Letzlinger Heide",
+"eigenschaften": [
+"lage_zum_ort"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/017": {
+"entitaet": "hofjagd",
+"bezeichnung": "Hofjagden der Hohenzollern",
+"eigenschaften": [
+"bedeutung_fuer_ort",
+"ort_der_jagd"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/018": {
+"entitaet": "wohnplatz",
+"bezeichnung": "Jäskau",
+"eigenschaften": [
+"lage",
+"zugehoerigkeit"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/019": {
+"entitaet": "ortsteil",
+"bezeichnung": "Trüstedt",
+"eigenschaften": [
+"eingemeindung",
+"lage"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/020": {
+"entitaet": "kloster",
+"bezeichnung": "Zisterzienserinnenkloster Neuendorf (Kloster Neuendorf)",
+"eigenschaften": [
+"abgaben",
+"ablösung_der_lasten",
+"besitz_jaevenitz"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/021": {
+"entitaet": "seuche",
 "bezeichnung": "Pest",
 "eigenschaften": [
 "folge",
@@ -252161,24 +252191,26 @@
 ],
 "berichtigungen": 0
 },
-"538-jaevenitz/016": {
-"entitaet": "kriegsereignis",
+"538-jaevenitz/022": {
+"entitaet": "krieg",
 "bezeichnung": "Dreißigjähriger Krieg",
 "eigenschaften": [
-"folge"
+"folge",
+"zeitraum"
 ],
 "berichtigungen": 0
 },
-"538-jaevenitz/017": {
-"entitaet": "kriegsereignis",
+"538-jaevenitz/023": {
+"entitaet": "krieg",
 "bezeichnung": "Siebenjähriger Krieg",
 "eigenschaften": [
-"folge"
+"folge",
+"zeitraum"
 ],
 "berichtigungen": 0
 },
-"538-jaevenitz/018": {
-"entitaet": "kriegsereignis",
+"538-jaevenitz/024": {
+"entitaet": "besatzungszeit",
 "bezeichnung": "Zeit der Franzosen",
 "eigenschaften": [
 "folge",
@@ -252186,326 +252218,235 @@
 ],
 "berichtigungen": 0
 },
-"538-jaevenitz/019": {
-"entitaet": "ort",
-"bezeichnung": "ort",
+"538-jaevenitz/025": {
+"entitaet": "einwohnerentwicklung",
+"bezeichnung": "einwohnerentwicklung",
 "eigenschaften": [
-"einwohner",
-"erster_briefkasten",
-"haushaltungen",
-"krüge",
-"schmiede",
-"stellmacher"
+"anstieg_nach_1945",
+"einwohner_1840",
+"einwohner_1885",
+"einwohner_1885_grund",
+"einwohner_1910",
+"einwohner_2006",
+"einwohner_2022",
+"haushalte_1840"
 ],
 "berichtigungen": 0
 },
-"538-jaevenitz/020": {
-"entitaet": "hofjagd",
-"bezeichnung": "Hofjagden der Hohenzollern",
+"538-jaevenitz/026": {
+"entitaet": "gutsbezirk",
+"bezeichnung": "Gutsbezirk Forst Jävenitz",
+"eigenschaften": [
+"anteil_an_jaevenitz",
+"aufteilung",
+"bildung"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/027": {
+"entitaet": "oberfoersterei",
+"bezeichnung": "Königliche Oberförsterei Jävenitz",
+"eigenschaften": [
+"aufgeloest",
+"einwohner_gutsbezirk_1885",
+"einwohner_gutsbezirk_1905"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/028": {
+"entitaet": "jagdhaus",
+"bezeichnung": "Schnöggersburg (auch Schnöchertsburg)",
+"eigenschaften": [
+"erbaut",
+"namensherkunft",
+"umbenannt_1934"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/029": {
+"entitaet": "kirche",
+"bezeichnung": "Evangelische Dorfkirche Jävenitz",
+"eigenschaften": [
+"bau_hinweis",
+"bauform",
+"bauzeit"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/030": {
+"entitaet": "kirchengemeinde",
+"bezeichnung": "Evangelische Kirchengemeinde Jävenitz",
+"eigenschaften": [
+"aelteste_kirchenbuecher",
+"gemeindegebiet",
+"gruendung"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/031": {
+"entitaet": "kirchspiel",
+"bezeichnung": "Kirchspiel Kloster Neuendorf",
+"eigenschaften": [
+"betreuung",
+"mitglieder"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/032": {
+"entitaet": "gedenkstaette",
+"bezeichnung": "Reihengrabanlage auf dem Ortsfriedhof",
+"eigenschaften": [
+"anzahl_begrabener",
+"ermordung",
+"herkunft",
+"zusammenhang"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/033": {
+"entitaet": "massaker",
+"bezeichnung": "Massaker von Gardelegen",
+"eigenschaften": [
+"beschreibung",
+"zusammenhang_jaevenitz"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/034": {
+"entitaet": "ereignis",
+"bezeichnung": "Wende und Wiedervereinigung",
 "eigenschaften": [
 "bedeutung_fuer_ort",
-"ort"
+"datum",
+"folge"
 ],
 "berichtigungen": 0
 },
-"538-jaevenitz/021": {
+"538-jaevenitz/035": {
+"entitaet": "bundesstrasse",
+"bezeichnung": "Bundesstraße 188",
+"eigenschaften": [
+"verlauf",
+"verlauf_durch_ort"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/036": {
 "entitaet": "bahnstrecke",
-"bezeichnung": "Berlin-Lehrter Eisenbahn (Bahnstrecke Berlin–Lehrte)",
+"bezeichnung": "Bahnstrecke Berlin–Lehrte (Berlin-Lehrter Eisenbahn)",
 "eigenschaften": [
 "bau",
 "bedeutung_fuer_ort"
 ],
 "berichtigungen": 0
 },
-"538-jaevenitz/022": {
-"entitaet": "saegewerk",
-"bezeichnung": "saegewerk",
-"eigenschaften": [
-"anzahl",
-"entstehung"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/023": {
-"entitaet": "oberfoersterei",
-"bezeichnung": "Königliche Oberförsterei Jävenitz",
-"eigenschaften": [
-"aufloesung",
-"aufteilung"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/024": {
-"entitaet": "gutsbezirk",
-"bezeichnung": "Gutsbezirk Forst Jävenitz",
-"eigenschaften": [
-"an_landgemeinde_jaevenitz",
-"aufteilung",
-"entstehung"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/025": {
-"entitaet": "jagdhaus",
-"bezeichnung": "Schnöggersburg (auch Schnöchertsburg)",
-"eigenschaften": [
-"bauherr",
-"berichtet_laut",
-"erbaut",
-"namensherkunft"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/026": {
-"entitaet": "ort",
-"bezeichnung": "ort",
-"eigenschaften": [
-"farben"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/027": {
-"entitaet": "wappen",
-"bezeichnung": "ehemaliges Gemeindewappen",
-"eigenschaften": [
-"blasonierung",
-"genehmigt",
-"gestaltet_von",
-"status"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/028": {
-"entitaet": "flagge",
-"bezeichnung": "flagge",
-"eigenschaften": [
-"status",
-"streifung",
-"wappen"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/029": {
-"entitaet": "verwaltungszugehoerigkeit",
-"bezeichnung": "Tangermündescher Kreis",
-"eigenschaften": [
-"gebiet",
-"zeitraum"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/030": {
-"entitaet": "verwaltungszugehoerigkeit",
-"bezeichnung": "Landkanton Gardelegen (Königreich Westphalen)",
-"eigenschaften": [],
-"berichtigungen": 0
-},
-"538-jaevenitz/031": {
-"entitaet": "verwaltungszugehoerigkeit",
-"bezeichnung": "Kreis Gardelegen (später Landkreis Gardelegen)",
-"eigenschaften": [
-"ende",
-"umgliederung"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/032": {
-"entitaet": "eingemeindung",
-"bezeichnung": "Trüstedt (nach Jävenitz)",
-"eigenschaften": [
-"datum",
-"eingemeindet_in"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/033": {
-"entitaet": "eingemeindung",
-"bezeichnung": "Eingemeindung in die Hansestadt Gardelegen",
-"eigenschaften": [
-"datum",
-"eingebracht",
-"rechtsgrundlage",
-"vorher"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/034": {
-"entitaet": "buergermeister",
-"bezeichnung": "Christian Matthies",
-"eigenschaften": [
-"amt",
-"amtsbeginn"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/035": {
-"entitaet": "kirchengemeinde",
-"bezeichnung": "Evangelische Kirchengemeinde Jävenitz",
-"eigenschaften": [
-"errichtet",
-"vorher"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/036": {
-"entitaet": "kirchspiel",
-"bezeichnung": "Kirchspiel Kloster Neuendorf",
-"eigenschaften": [
-"betreut_durch",
-"mitglieder"
-],
-"berichtigungen": 0
-},
 "538-jaevenitz/037": {
-"entitaet": "kirche",
-"bezeichnung": "Evangelische Dorfkirche Jävenitz",
+"entitaet": "bahnhof",
+"bezeichnung": "Bahnhof Jävenitz",
 "eigenschaften": [
-"bauform",
-"bauzeit"
+"halte",
+"takt"
 ],
 "berichtigungen": 0
 },
 "538-jaevenitz/038": {
-"entitaet": "gedenkstaette",
-"bezeichnung": "KZ-Reihengrabanlage auf dem Ortsfriedhof",
-"eigenschaften": [
-"anzahl_begrabene",
-"herkunft",
-"zusammenhang"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/039": {
-"entitaet": "ereignis",
-"bezeichnung": "Todesmarsch und Ermordung von KZ-Häftlingen",
-"eigenschaften": [
-"ort",
-"taeter",
-"verlauf",
-"zeit",
-"zusammenhang"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/040": {
-"entitaet": "schule",
-"bezeichnung": "schule",
-"eigenschaften": [
-"neubau"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/041": {
-"entitaet": "medizinisches_betreuungszentrum",
-"bezeichnung": "medizinisches betreuungszentrum",
-"eigenschaften": [
-"ausstattung",
-"funktion"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/042": {
-"entitaet": "lpg",
-"bezeichnung": "lpg",
-"eigenschaften": [
-"folge",
-"gruendung",
-"weitere_zusammenschluesse"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/043": {
-"entitaet": "kulturleben",
-"bezeichnung": "kulturleben",
-"eigenschaften": [
-"angebote"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/044": {
-"entitaet": "verein",
-"bezeichnung": "verein",
-"eigenschaften": [
-"art"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/045": {
-"entitaet": "verein",
-"bezeichnung": "verein",
-"eigenschaften": [
-"art"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/046": {
-"entitaet": "feuerwehr",
-"bezeichnung": "Freiwillige Feuerwehr",
-"eigenschaften": [
-"art"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/047": {
-"entitaet": "wende",
-"bezeichnung": "Wende und Wiedervereinigung",
-"eigenschaften": [
-"bedeutung_fuer_ort",
-"jahr"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/048": {
-"entitaet": "wohngebiet",
-"bezeichnung": "wohngebiet",
-"eigenschaften": [
-"entwicklung"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/049": {
-"entitaet": "strasse",
-"bezeichnung": "Bundesstraße 188",
-"eigenschaften": [
-"lage",
-"verlauf"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/050": {
-"entitaet": "bahnhof",
-"bezeichnung": "Bahnhof Jävenitz",
-"eigenschaften": [
-"halte"
-],
-"berichtigungen": 0
-},
-"538-jaevenitz/051": {
-"entitaet": "versorgung",
-"bezeichnung": "versorgung",
+"entitaet": "infrastruktur",
+"bezeichnung": "infrastruktur",
 "eigenschaften": [
 "elektrisches_licht",
+"erster_briefkasten",
 "strassenbeleuchtung",
 "wasserleitung"
 ],
 "berichtigungen": 0
 },
-"538-jaevenitz/052": {
-"entitaet": "ort",
-"bezeichnung": "ort",
+"538-jaevenitz/039": {
+"entitaet": "schule",
+"bezeichnung": "schule",
 "eigenschaften": [
-"einwohner",
-"stichjahr"
+"neubau_eingeweiht"
 ],
 "berichtigungen": 0
 },
-"538-jaevenitz/053": {
-"entitaet": "ort",
-"bezeichnung": "ort",
+"538-jaevenitz/040": {
+"entitaet": "medizinisches_betreuungszentrum",
+"bezeichnung": "medizinisches Betreuungszentrum",
 "eigenschaften": [
-"einwohner",
-"hinweis",
-"zeitpunkt"
+"ausstattung",
+"bedeutung_fuer_ort",
+"eingerichtet"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/041": {
+"entitaet": "bahnhof",
+"bezeichnung": "Bahnhof Jävenitz",
+"eigenschaften": [
+"bedeutung_fuer_ort"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/042": {
+"entitaet": "saegewerk",
+"bezeichnung": "saegewerk",
+"eigenschaften": [
+"anzahl",
+"ursache",
+"zeitraum"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/043": {
+"entitaet": "lpg",
+"bezeichnung": "lpg",
+"eigenschaften": [
+"beschreibung",
+"betriebszusammenschluesse",
+"gruendung"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/044": {
+"entitaet": "gewerbe",
+"bezeichnung": "gewerbe",
+"eigenschaften": [
+"1804",
+"1840"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/045": {
+"entitaet": "kulturelles_leben",
+"bezeichnung": "kulturelles leben",
+"eigenschaften": [
+"dorfclub",
+"laienspielgruppe",
+"schalmeienkapelle",
+"sportlerheim"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/046": {
+"entitaet": "verein",
+"bezeichnung": "Sportverein",
+"eigenschaften": [
+"bestand"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/047": {
+"entitaet": "verein",
+"bezeichnung": "Schützenverein",
+"eigenschaften": [
+"bestand"
+],
+"berichtigungen": 0
+},
+"538-jaevenitz/048": {
+"entitaet": "feuerwehr",
+"bezeichnung": "Freiwillige Feuerwehr",
+"eigenschaften": [
+"bestand"
 ],
 "berichtigungen": 0
 },
@@ -252513,424 +252454,48 @@
 "entitaet": "ort",
 "bezeichnung": "Uchtspringe",
 "eigenschaften": [
-"bedeutung_fuer_ort",
 "bundesland",
-"entfernung_stendal",
-"gepraegt_von",
-"ist_ortsteil_von",
-"lage_quelle",
-"lage_zwischen",
+"eingemeindung_stendal",
 "landkreis",
-"naturraum"
+"zugehoerigkeit"
 ],
 "berichtigungen": 0
 },
 "539-uchtspringe/002": {
-"entitaet": "ortsname",
-"bezeichnung": "Modderkuhl",
+"entitaet": "ort",
+"bezeichnung": "ort",
 "eigenschaften": [
-"bedeutung",
-"namensherkunft"
+"entfernung_stendal",
+"lage",
+"landschaftsschutz",
+"nachbarorte",
+"quellgebiet_uchte"
 ],
 "berichtigungen": 0
 },
 "539-uchtspringe/003": {
-"entitaet": "ortsname",
-"bezeichnung": "Uchtspringe",
+"entitaet": "ort",
+"bezeichnung": "ort",
 "eigenschaften": [
-"namensaenderung",
-"namensherkunft"
+"alter_name",
+"namensherkunft",
+"umbenennung"
 ],
 "berichtigungen": 0
 },
 "539-uchtspringe/004": {
-"entitaet": "verwaltungszugehoerigkeit",
-"bezeichnung": "Tangermündescher Kreis der Mark Brandenburg in der Altmark",
+"entitaet": "ort",
+"bezeichnung": "ort",
 "eigenschaften": [
-"zugehoerigkeit"
+"bedeutung_fuer_ort",
+"ortsgruendung_anlass",
+"vorheriger_name"
 ],
 "berichtigungen": 0
 },
 "539-uchtspringe/005": {
-"entitaet": "verwaltungszugehoerigkeit",
-"bezeichnung": "Kanton Lüderitz (Königreich Westphalen)",
-"eigenschaften": [
-"zugehoerigkeit"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/006": {
-"entitaet": "verwaltungszugehoerigkeit",
-"bezeichnung": "Kreis Gardelegen (später Landkreis Gardelegen)",
-"eigenschaften": [
-"zugehoerigkeit"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/007": {
-"entitaet": "verwaltungszugehoerigkeit",
-"bezeichnung": "Gemeindebezirk Börgitz",
-"eigenschaften": [
-"zugehoerigkeit"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/008": {
-"entitaet": "verwaltungseinheit",
-"bezeichnung": "Gutsbezirk Uchtspringe",
-"eigenschaften": [
-"gebildet_aus",
-"umgewandelt"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/009": {
-"entitaet": "verwaltungseinheit",
-"bezeichnung": "Landgemeinde (ab 1928 Gemeinde) Uchtspringe",
-"eigenschaften": [
-"entstanden",
-"ortsteile",
-"selbstaendig_bis"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/010": {
-"entitaet": "verwaltungseinheit",
-"bezeichnung": "Landkreis Stendal (1952 Kreis Stendal)",
-"eigenschaften": [
-"einordnung"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/011": {
-"entitaet": "verwaltungseinheit",
-"bezeichnung": "Hansestadt Stendal (Ortschaft Uchtspringe)",
-"eigenschaften": [
-"eingegliedert_in",
-"inkrafttreten_eingliederung",
-"ortschaft_bestehend_aus",
-"ortschaftsverfassung"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/012": {
-"entitaet": "ortsteil",
-"bezeichnung": "Börgitz",
-"eigenschaften": [
-"eingemeindung",
-"ersterwaehnung",
-"ist_ortsteil_der_ortschaft",
-"umfasst",
-"ursprung",
-"wilhelmseiche"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/013": {
-"entitaet": "ortsteil",
-"bezeichnung": "Wilhelmshof",
-"eigenschaften": [
-"gruendung",
-"ortsteil_seit",
-"umgegliedert",
-"urspruenglich"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/014": {
-"entitaet": "muehle",
-"bezeichnung": "Wassermühle Modderkuhl (Mahl- und Walkmühle)",
-"eigenschaften": [
-"1745",
-"1801",
-"1818",
-"besitzer_1686",
-"chronik",
-"erste_erwaehnung",
-"niedergang",
-"standort",
-"streit",
-"zuordnung_1686"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/015": {
-"entitaet": "fliessgewaesser",
-"bezeichnung": "Uchte",
-"eigenschaften": [
-"art",
-"bedeutung_fuer_ort",
-"quellgebiet"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/016": {
-"entitaet": "naturdenkmal",
-"bezeichnung": "Quelltrichter der Uchte",
-"eigenschaften": [
-"lage",
-"schutzstatus"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/017": {
-"entitaet": "naturdenkmal",
-"bezeichnung": "Schäferwald",
-"eigenschaften": [
-"lage",
-"schutzstatus"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/018": {
-"entitaet": "landschaftsschutzgebiet",
-"bezeichnung": "Uchte-Tangerquellen und Waldgebiete",
-"eigenschaften": [
-"lage"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/019": {
-"entitaet": "friedhof",
-"bezeichnung": "Ortsfriedhof",
-"eigenschaften": [
-"lage"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/020": {
-"entitaet": "grabstaette",
-"bezeichnung": "Grabstätten für KZ-Häftlinge auf dem Ortsfriedhof",
-"eigenschaften": [
-"anzahl",
-"herkunft",
-"umbettung",
-"zunaechst"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/021": {
-"entitaet": "kirche",
-"bezeichnung": "Evangelische Kirche Uchtspringe (Anstaltskirche)",
-"eigenschaften": [
-"bauweise",
-"errichtet",
-"stil"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/022": {
-"entitaet": "kirchengemeinde",
-"bezeichnung": "Evangelische Kirchengemeinde Uchtspringe",
-"eigenschaften": [
-"aelteste_kirchenbuecher",
-"frueher",
-"heute_betreut_durch"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/023": {
-"entitaet": "kirchengemeinde",
-"bezeichnung": "Katholische Kuratie Uchtspringe",
-"eigenschaften": [
-"aufteilung_1951",
-"gruendung",
-"grund_der_gruendung",
-"umfang_1946",
-"vorgeschichte"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/024": {
-"entitaet": "pfarrei",
-"bezeichnung": "Pfarrei St. Hildegard (Gardelegen)",
-"eigenschaften": [
-"bistum",
-"dekanat",
-"zustaendig_fuer"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/025": {
-"entitaet": "ereignis",
-"bezeichnung": "Evakuierung der saarländischen Bevölkerung",
-"eigenschaften": [
-"art",
-"ausloeser",
-"folge",
-"seelsorge"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/026": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Karl-Heinz Pahling",
-"eigenschaften": [
-"bezug_zum_ort",
-"lebensdaten",
-"rolle"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/027": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Elvira Manthey",
-"eigenschaften": [
-"geburtsjahr",
-"rolle",
-"werk"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/028": {
-"entitaet": "sage",
-"bezeichnung": "Die 70 Quellen der Uchte (Siebzig Quellen)",
-"eigenschaften": [
-"entstehung",
-"inhalt",
-"ueberlieferung",
-"zeitbezug"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/029": {
-"entitaet": "bahnstrecke",
-"bezeichnung": "Bahnstrecke Berlin–Lehrte",
-"eigenschaften": [
-"entfernung_zum_ort",
-"verlauf"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/030": {
-"entitaet": "bahnstrecke",
-"bezeichnung": "Schnellfahrstrecke Hannover–Berlin",
-"eigenschaften": [
-"bau",
-"entfernung_zum_ort",
-"grund",
-"verlauf"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/031": {
-"entitaet": "strasse",
-"bezeichnung": "Bundesstraße 188",
-"eigenschaften": [
-"entfernung_zum_ort",
-"verlauf"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/032": {
-"entitaet": "bahnhof",
-"bezeichnung": "Haltepunkt Uchtspringe (neuer Haltepunkt)",
-"eigenschaften": [
-"bedienung",
-"errichtung",
-"grund",
-"lage"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/033": {
-"entitaet": "bahnhof",
-"bezeichnung": "Alter Bahnhof Uchtspringe",
-"eigenschaften": [
-"geschlossen",
-"grund",
-"lage"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/034": {
-"entitaet": "klinik",
-"bezeichnung": "Salus-Fachklinikum Uchtspringe",
-"eigenschaften": [
-"art",
-"bauzeit",
-"bedeutung_fuer_ort",
-"eroeffnung",
-"frueherer_name",
-"gepraegt_den_ort",
-"grund"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/035": {
-"entitaet": "klinik",
-"bezeichnung": "Landeskrankenhaus für Forensische Psychiatrie Uchtspringe",
-"eigenschaften": [
-"fachgebiet",
-"gepraegt_den_ort"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/036": {
-"entitaet": "betrieb",
-"bezeichnung": "Provinzialgut Uchtspringe",
-"eigenschaften": [
-"art",
-"betreiber",
-"flaeche"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/037": {
-"entitaet": "gremium",
-"bezeichnung": "Ortschaftsrat Uchtspringe",
-"eigenschaften": [
-"letzte_wahl",
-"mitglieder",
-"stimmabgaben",
-"wahlberechtigte",
-"wahlvorschlag",
-"zusammensetzung"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/038": {
-"entitaet": "buergermeister",
-"bezeichnung": "Jürgen Schlafke",
-"eigenschaften": [
-"amt"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/039": {
-"entitaet": "buergermeister",
-"bezeichnung": "Siegmund Löser",
-"eigenschaften": [
-"amt"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/040": {
-"entitaet": "wappen",
-"bezeichnung": "Ortswappen Uchtspringe",
-"eigenschaften": [
-"bedeutung_fuer_ort",
-"blasonierung",
-"farben",
-"genehmigt",
-"symbolik_adler",
-"symbolik_aeskulapstab"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/041": {
-"entitaet": "flagge",
-"bezeichnung": "Ortsflagge Uchtspringe",
-"eigenschaften": [
-"muster",
-"streifenverlauf",
-"wappen"
-],
-"berichtigungen": 0
-},
-"539-uchtspringe/042": {
 "entitaet": "ort",
-"bezeichnung": "Uchtspringe",
+"bezeichnung": "ort",
 "eigenschaften": [
 "einwohner_1905",
 "einwohner_1925",
@@ -252940,7 +252505,14 @@
 "einwohner_1971",
 "einwohner_1981",
 "einwohner_1993",
-"einwohner_2006",
+"einwohner_2006"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/006": {
+"entitaet": "ort",
+"bezeichnung": "ort",
+"eigenschaften": [
 "einwohner_2013",
 "einwohner_2014",
 "einwohner_2018",
@@ -252948,6 +252520,388 @@
 "einwohner_2021",
 "einwohner_2022",
 "einwohner_2023"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/007": {
+"entitaet": "ortschaft",
+"bezeichnung": "Ortschaft Uchtspringe",
+"eigenschaften": [
+"ortsteile",
+"verfassung",
+"zugehoerig_zu"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/008": {
+"entitaet": "ortschaftsrat",
+"bezeichnung": "ortschaftsrat",
+"eigenschaften": [
+"mitglieder",
+"superlativ",
+"wahl_2024_stimmabgaben",
+"wahl_2024_wahlberechtigte",
+"wahl_2024_wahlbeteiligung"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/009": {
+"entitaet": "ortsbuergermeister",
+"bezeichnung": "Jürgen Schlafke",
+"eigenschaften": [
+"amt"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/010": {
+"entitaet": "buergermeister",
+"bezeichnung": "Siegmund Löser",
+"eigenschaften": [
+"amt"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/011": {
+"entitaet": "gemeinde",
+"bezeichnung": "Gemeinde Uchtspringe",
+"eigenschaften": [
+"ortsteile_bis_2009",
+"status"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/012": {
+"entitaet": "gutsbezirk",
+"bezeichnung": "Gutsbezirk Uchtspringe",
+"eigenschaften": [
+"flaeche_bei_gruendung",
+"herkunft",
+"umwandlung"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/013": {
+"entitaet": "landkreis",
+"bezeichnung": "Kreis Gardelegen",
+"eigenschaften": [
+"zugehoerigkeit"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/014": {
+"entitaet": "landkreis",
+"bezeichnung": "Landkreis Stendal",
+"eigenschaften": [
+"zugehoerigkeit"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/015": {
+"entitaet": "verwaltungseinheit",
+"bezeichnung": "Kanton Lüderitz",
+"eigenschaften": [
+"zugehoerigkeit"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/016": {
+"entitaet": "verwaltungseinheit",
+"bezeichnung": "Tangermündescher Kreis der Mark Brandenburg (Altmark)",
+"eigenschaften": [
+"zugehoerigkeit"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/017": {
+"entitaet": "ortsteil",
+"bezeichnung": "Börgitz",
+"eigenschaften": [
+"eingemeindung",
+"erste_urkundliche_erwaehnung",
+"gruendung",
+"ortschaftsbestandteile",
+"zugehoerigkeit_1840"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/018": {
+"entitaet": "ortsteil",
+"bezeichnung": "Wilhelmshof",
+"eigenschaften": [
+"gruendung",
+"status",
+"ursprung"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/019": {
+"entitaet": "klinik",
+"bezeichnung": "Landes-Heil- und Pflege-Anstalt Uchtspringe",
+"eigenschaften": [
+"bauzeit",
+"bedeutung_fuer_ort",
+"eroeffnung",
+"veranlassung"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/020": {
+"entitaet": "landwirtschaftsbetrieb",
+"bezeichnung": "Provinzialgut Uchtspringe",
+"eigenschaften": [
+"betreiber",
+"flaeche"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/021": {
+"entitaet": "klinik",
+"bezeichnung": "Salus Fachklinikum Uchtspringe",
+"eigenschaften": [
+"art",
+"bedeutung_fuer_ort"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/022": {
+"entitaet": "klinik",
+"bezeichnung": "Maßregelvollzug Uchtspringe",
+"eigenschaften": [
+"art",
+"bedeutung_fuer_ort"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/023": {
+"entitaet": "kirche",
+"bezeichnung": "Evangelische Kirche Uchtspringe (Anstaltskirche)",
+"eigenschaften": [
+"baustil",
+"errichtet"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/024": {
+"entitaet": "kirchengemeinde",
+"bezeichnung": "Pfarrei Uchtspringe (Altmark), Landes-Heil- und Pflegeanstalt",
+"eigenschaften": [
+"aelteste_kirchenbuecher",
+"heute_betreut_durch"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/025": {
+"entitaet": "kirchengemeinde",
+"bezeichnung": "Katholische Kirchengemeinde Uchtspringe",
+"eigenschaften": [
+"anlass_fruehe_gottesdienste",
+"ende",
+"gruendung",
+"grund_abnahme",
+"grund_gruendung",
+"mitglieder_bei_gruendung"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/026": {
+"entitaet": "kirchengemeinde",
+"bezeichnung": "Pfarrei St. Hildegard Gardelegen",
+"eigenschaften": [
+"zugehoerigkeit"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/027": {
+"entitaet": "ereignis",
+"bezeichnung": "Evakuierung der saarländischen Bevölkerung (1939)",
+"eigenschaften": [
+"folge_fuer_ort",
+"zusammenhang"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/028": {
+"entitaet": "ortsfriedhof",
+"bezeichnung": "ortsfriedhof",
+"eigenschaften": [
+"lage"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/029": {
+"entitaet": "gedenkstaette",
+"bezeichnung": "gedenkstaette",
+"eigenschaften": [
+"grund_begraebnis",
+"herkunft",
+"massengrab",
+"opferzahl",
+"ort"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/030": {
+"entitaet": "naturdenkmal",
+"bezeichnung": "Quelltrichter der Uchte",
+"eigenschaften": [
+"lage",
+"schutzstatus"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/031": {
+"entitaet": "naturdenkmal",
+"bezeichnung": "Schäferwald",
+"eigenschaften": [
+"lage",
+"schutzstatus"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/032": {
+"entitaet": "schutzgebiet",
+"bezeichnung": "Uchte-Tangerquellen und Waldgebiete nördlich Uchtspringe",
+"eigenschaften": [
+"art",
+"lage"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/033": {
+"entitaet": "gewaesser",
+"bezeichnung": "Uchte",
+"eigenschaften": [
+"art",
+"bedeutung_fuer_ort",
+"quelle"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/034": {
+"entitaet": "sage",
+"bezeichnung": "Die 70 Quellen der Uchte („Siebzig Quellen“)",
+"eigenschaften": [
+"erzaehlt_von",
+"genauigkeit",
+"inhalt",
+"ursprung_der_quellen"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/035": {
+"entitaet": "landschaft",
+"bezeichnung": "Colbitz-Letzlinger Heide",
+"eigenschaften": [
+"lage"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/036": {
+"entitaet": "bahnhof",
+"bezeichnung": "Bahnhof Uchtspringe",
+"eigenschaften": [
+"bedienung",
+"lage"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/037": {
+"entitaet": "bahnhof",
+"bezeichnung": "Alter Bahnhof Uchtspringe",
+"eigenschaften": [
+"geschlossen",
+"lage"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/038": {
+"entitaet": "bahnstrecke",
+"bezeichnung": "Bahnstrecke Berlin–Lehrte",
+"eigenschaften": [
+"genauigkeit",
+"verlauf"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/039": {
+"entitaet": "bahnstrecke",
+"bezeichnung": "Schnellfahrstrecke Hannover–Berlin",
+"eigenschaften": [
+"bau",
+"grund_trassenfuehrung",
+"verlauf"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/040": {
+"entitaet": "strasse",
+"bezeichnung": "Bundesstraße 188",
+"eigenschaften": [
+"abstand_zum_ort",
+"verlauf"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/041": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Karl-Heinz Pahling",
+"eigenschaften": [
+"bezug_zu_ort",
+"lebensdaten",
+"rolle"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/042": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Elvira Manthey",
+"eigenschaften": [
+"geburtsjahr",
+"rolle",
+"werk"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/043": {
+"entitaet": "muehle",
+"bezeichnung": "Modderkuhl (Wassermühle, Mahl- und Walkmühle)",
+"eigenschaften": [
+"erstmals_erwaehnt",
+"funktion",
+"niedergang",
+"standort",
+"walken_1745",
+"zuordnung_1686",
+"zuordnung_1801",
+"zuordnung_1818"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/044": {
+"entitaet": "chronik",
+"bezeichnung": "„Modderkuhl, die Mühle im Grund“",
+"eigenschaften": [
+"autor",
+"erschienen_in"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/045": {
+"entitaet": "wappen",
+"bezeichnung": "Ortswappen Uchtspringe",
+"eigenschaften": [
+"bedeutung_fuer_ort",
+"blasonierung",
+"farben",
+"genehmigung"
+],
+"berichtigungen": 0
+},
+"539-uchtspringe/046": {
+"entitaet": "flagge",
+"bezeichnung": "Ortsflagge Uchtspringe",
+"eigenschaften": [
+"gestaltung"
 ],
 "berichtigungen": 0
 },
@@ -253314,10 +253268,11 @@
 "entitaet": "ort",
 "bezeichnung": "Vinzelberg",
 "eigenschaften": [
+"art",
+"bundesland",
 "gelaende",
-"lage",
 "nachbarorte",
-"ortsform"
+"region"
 ],
 "berichtigungen": 0
 },
@@ -253325,134 +253280,206 @@
 "entitaet": "ort",
 "bezeichnung": "Vinzelberg",
 "eigenschaften": [
-"bundesland",
-"landkreis",
-"status",
-"verwaltungsform"
+"ist_ortschaft",
+"ist_ortsteil_von",
+"landkreis"
 ],
 "berichtigungen": 0
 },
 "540-vinzelberg/003": {
-"entitaet": "ortsname",
-"bezeichnung": "Vinzelberg",
+"entitaet": "ort",
+"bezeichnung": "Hansestadt Stendal",
 "eigenschaften": [
-"fruehester_namensbeleg",
-"namensformen"
+"ist_hansestadt",
+"ist_kreisstadt"
 ],
 "berichtigungen": 0
 },
 "540-vinzelberg/004": {
-"entitaet": "ersterwaehnung",
-"bezeichnung": "Erstmalige urkundliche Erwähnung",
+"entitaet": "gewaesser",
+"bezeichnung": "Uchte",
 "eigenschaften": [
-"deutung",
-"genauigkeit",
-"jahr",
-"vorbehalt"
+"lage"
 ],
 "berichtigungen": 0
 },
 "540-vinzelberg/005": {
-"entitaet": "jubilaeum",
+"entitaet": "gewaesser",
+"bezeichnung": "Tanger",
+"eigenschaften": [
+"quelle_lage",
+"rang"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/006": {
+"entitaet": "landschaft",
+"bezeichnung": "Colbitz-Letzlinger Heide",
+"eigenschaften": [
+"lage"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/007": {
+"entitaet": "ortsname",
+"bezeichnung": "Vinzelberg",
+"eigenschaften": [
+"historische_namensformen"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/008": {
+"entitaet": "ersterwaehnung",
+"bezeichnung": "Ersterwähnung des Ortes (urkundlich)",
+"eigenschaften": [
+"erstmals_urkundlich_erwaehnt",
+"genauigkeit",
+"identifikation_vermutet",
+"vorbehalt"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/009": {
+"entitaet": "ersterwaehnung_zweifel",
+"bezeichnung": "angebliche Ersterwähnung für Winselburg",
+"eigenschaften": [
+"beschreibung",
+"jahr"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/010": {
+"entitaet": "fest",
 "bezeichnung": "1000-Jahr-Feier",
 "eigenschaften": [
-"anlass",
 "grund",
 "jahr"
 ],
 "berichtigungen": 0
 },
-"540-vinzelberg/006": {
-"entitaet": "fund",
-"bezeichnung": "Keramische Gefäße aus spätrömischer Zeit",
-"eigenschaften": [
-"aufbewahrung",
-"berichtet_zwischen",
-"zeitstellung"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/007": {
-"entitaet": "verwaltungszugehoerigkeit",
-"bezeichnung": "Tangermündescher Kreis der Mark Brandenburg in der Altmark",
-"eigenschaften": [
-"ebene",
-"zeitpunkt"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/008": {
-"entitaet": "verwaltungszugehoerigkeit",
-"bezeichnung": "Kanton Lüderitz im napoleonischen Königreich Westphalen",
-"eigenschaften": [
-"ebene"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/009": {
-"entitaet": "verwaltungszugehoerigkeit",
-"bezeichnung": "Kreis Gardelegen (später Landkreis Gardelegen)",
-"eigenschaften": [
-"ebene"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/010": {
-"entitaet": "verwaltungszugehoerigkeit",
-"bezeichnung": "Kreis Stendal",
-"eigenschaften": [
-"zugehoerigkeit_ab"
-],
-"berichtigungen": 0
-},
 "540-vinzelberg/011": {
-"entitaet": "verwaltungszugehoerigkeit",
-"bezeichnung": "Landkreis Stendal",
+"entitaet": "fund",
+"bezeichnung": "keramische Gefäße aus spätrömischer Zeit",
 "eigenschaften": [
-"zugehoerigkeit_ab"
+"aufbewahrt_in",
+"datierung",
+"fundzeitraum"
 ],
 "berichtigungen": 0
 },
 "540-vinzelberg/012": {
-"entitaet": "verwaltungsgemeinschaft",
-"bezeichnung": "Verwaltungsgemeinschaft Stendal-Uchtetal",
+"entitaet": "verwaltungszugehoerigkeit",
+"bezeichnung": "Tangermündescher Kreis (Mark Brandenburg in der Altmark)",
 "eigenschaften": [
-"aufloesung",
-"uebergang"
+"kreis",
+"staat"
 ],
 "berichtigungen": 0
 },
 "540-vinzelberg/013": {
-"entitaet": "eingemeindung",
-"bezeichnung": "Eingemeindung der Gemeinde Vinzelberg in die Hansestadt Stendal",
+"entitaet": "verwaltungszugehoerigkeit",
+"bezeichnung": "Kanton Lüderitz",
 "eigenschaften": [
-"beschluss",
-"genehmigung",
-"inkrafttreten",
-"zielgemeinde"
+"kanton",
+"staat"
 ],
 "berichtigungen": 0
 },
 "540-vinzelberg/014": {
-"entitaet": "ortschaft",
-"bezeichnung": "Ortschaft Vinzelberg",
+"entitaet": "verwaltungszugehoerigkeit",
+"bezeichnung": "Kreis Gardelegen",
 "eigenschaften": [
-"ortschaftsrat_mitglieder",
-"status",
-"verfassung"
+"kreis"
 ],
 "berichtigungen": 0
 },
 "540-vinzelberg/015": {
-"entitaet": "ortsbuergermeister",
-"bezeichnung": "Hans-Jürgen Köhn",
+"entitaet": "verwaltungszugehoerigkeit",
+"bezeichnung": "Kreis Stendal",
 "eigenschaften": [
-"amt",
-"amtsbeginn"
+"kreis"
 ],
 "berichtigungen": 0
 },
 "540-vinzelberg/016": {
+"entitaet": "verwaltungszugehoerigkeit",
+"bezeichnung": "Landkreis Stendal",
+"eigenschaften": [
+"landkreis"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/017": {
+"entitaet": "verwaltungsgemeinschaft",
+"bezeichnung": "Verwaltungsgemeinschaft Stendal-Uchtetal",
+"eigenschaften": [
+"aufgeloest",
+"nach_aufloesung"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/018": {
+"entitaet": "eingemeindung",
+"bezeichnung": "Eingemeindung der Gemeinde Vinzelberg in die Hansestadt Stendal",
+"eigenschaften": [
+"aufnehmende_gemeinde",
+"folge",
+"gemeinderatsbeschluss",
+"genehmigt_durch",
+"inkrafttreten"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/019": {
+"entitaet": "ortschaftsrat",
+"bezeichnung": "Ortschaftsrat Vinzelberg",
+"eigenschaften": [
+"mitglieder",
+"verfassung"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/020": {
+"entitaet": "wahl",
+"bezeichnung": "Ortschaftsratswahl 2024",
+"eigenschaften": [
+"abgegebene_stimmen",
+"datum",
+"gewaehlt",
+"wahlberechtigte",
+"wahlbeteiligung"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/021": {
+"entitaet": "waehlergruppe",
+"bezeichnung": "Feuerwehr Vinzelberg",
+"eigenschaften": [
+"sitze",
+"stimmen",
+"wahl"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/022": {
+"entitaet": "wahlbewerber",
+"bezeichnung": "Drewitsch (Einzelbewerber)",
+"eigenschaften": [
+"sitze",
+"stimmen",
+"wahl"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/023": {
+"entitaet": "buergermeister",
+"bezeichnung": "Hans-Jürgen Köhn",
+"eigenschaften": [
+"amt"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/024": {
 "entitaet": "buergermeister",
 "bezeichnung": "Werner Stahlberg",
 "eigenschaften": [
@@ -253461,361 +253488,9 @@
 ],
 "berichtigungen": 0
 },
-"540-vinzelberg/017": {
-"entitaet": "ortschaftsratswahl",
-"bezeichnung": "Ortschaftsratswahl 2024",
-"eigenschaften": [
-"abgegebene_stimmen",
-"sitzverteilung",
-"wahlberechtigte",
-"wahlbeteiligung",
-"wahltag",
-"zusammensetzung"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/018": {
-"entitaet": "wappen",
-"bezeichnung": "Gemeindewappen Vinzelberg",
-"eigenschaften": [
-"anlass",
-"blasonierung",
-"dromedar",
-"genehmigung",
-"gestaltet_von"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/019": {
-"entitaet": "flagge",
-"bezeichnung": "Gemeindeflagge Vinzelberg",
-"eigenschaften": [
-"muster",
-"wappen"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/020": {
-"entitaet": "sage",
-"bezeichnung": "Winselberg-Legende",
-"eigenschaften": [
-"bedeutung_fuer_ort",
-"bezug",
-"genauigkeit",
-"inhalt"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/021": {
-"entitaet": "sage",
-"bezeichnung": "Wappensage vom Dromedar",
-"eigenschaften": [
-"bedeutung_fuer_ort",
-"genauigkeit",
-"inhalt",
-"nacherzaehlt",
-"vorbehalt"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/022": {
-"entitaet": "berg",
-"bezeichnung": "Windmühlenberg",
-"eigenschaften": [
-"bezug",
-"genauigkeit",
-"lage"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/023": {
-"entitaet": "adelsgeschlecht",
-"bezeichnung": "von Kröcher",
-"eigenschaften": [
-"bedeutung_fuer_ort",
-"frueh_angesiedelt",
-"wappenbild",
-"zugehoerigkeit"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/024": {
-"entitaet": "gewaesser",
-"bezeichnung": "Uchte",
-"eigenschaften": [
-"lage_des_ortes"
-],
-"berichtigungen": 0
-},
 "540-vinzelberg/025": {
-"entitaet": "gewaesser",
-"bezeichnung": "Tanger",
-"eigenschaften": [
-"art",
-"quelle"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/026": {
-"entitaet": "landschaft",
-"bezeichnung": "Colbitz-Letzlinger Heide",
-"eigenschaften": [
-"gelaende",
-"lage_zum_ort"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/027": {
-"entitaet": "kirche",
-"bezeichnung": "Evangelische Dorfkirche Vinzelberg",
-"eigenschaften": [
-"bauform",
-"bauzeit",
-"hinweis",
-"konfession",
-"veranlasst_durch",
-"vorgaengerbau"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/028": {
-"entitaet": "grabplatte",
-"bezeichnung": "Grabplatten an der Kirche",
-"eigenschaften": [
-"beschreibung",
-"standort",
-"zeitstellung"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/029": {
-"entitaet": "friedhof",
-"bezeichnung": "Ortsfriedhof",
-"eigenschaften": [
-"lage"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/030": {
-"entitaet": "kirchengemeinde",
-"bezeichnung": "Evangelische Kirchengemeinde Vinzelberg",
-"eigenschaften": [
-"betreuung",
-"bischofssprengel",
-"kirchenkreis",
-"landeskirche"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/031": {
-"entitaet": "kirchengemeinde",
-"bezeichnung": "Evangelische Kirchengemeinde Vinzelberg",
-"eigenschaften": [
-"zugehoerigkeit_frueher"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/032": {
-"entitaet": "kirchenbuecher",
-"bezeichnung": "Älteste überlieferte Kirchenbücher",
-"eigenschaften": [
-"aeltestes_jahr"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/033": {
-"entitaet": "pfarrei",
-"bezeichnung": "Pfarrei St. Hildegard",
-"eigenschaften": [
-"bistum",
-"dekanat",
-"sitz",
-"zustaendig_fuer"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/034": {
-"entitaet": "denkmal",
-"bezeichnung": "Denkmal für die Opfer von Krieg, Vertreibung und Gewalt",
-"eigenschaften": [
-"lage",
-"zweck"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/035": {
-"entitaet": "denkmal",
-"bezeichnung": "Jahrtausendstein",
-"eigenschaften": [
-"lage"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/036": {
-"entitaet": "gemarkungsteil",
-"bezeichnung": "Kröpelwarthe",
-"eigenschaften": [
-"gehoerte_zur_gemarkung",
-"zeitpunkt"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/037": {
-"entitaet": "schloss",
-"bezeichnung": "Schloss Vinzelberg",
-"eigenschaften": [
-"art",
-"bauform",
-"baustil",
-"besonderheit",
-"lage"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/038": {
-"entitaet": "schloss",
-"bezeichnung": "Schloss Vinzelberg",
-"eigenschaften": [
-"eigentuemer_bis_1945",
-"errichtet",
-"umgebaut"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/039": {
-"entitaet": "schloss",
-"bezeichnung": "Schloss Vinzelberg",
-"eigenschaften": [
-"eigentuemer",
-"nutzung"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/040": {
-"entitaet": "park",
-"bezeichnung": "Schlosspark",
-"eigenschaften": [
-"art",
-"ausstattung"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/041": {
-"entitaet": "gebaeude",
-"bezeichnung": "Akazienhaus",
-"eigenschaften": [
-"eigentuemerin",
-"nutzung",
-"weitere_nutzung"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/042": {
-"entitaet": "waisenhaus",
-"bezeichnung": "Waisenhaus im Akazienhaus",
-"eigenschaften": [
-"betrieben_von",
-"ort",
-"stifter"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/043": {
-"entitaet": "strasse",
-"bezeichnung": "Bundesstraße 188",
-"eigenschaften": [
-"lage_zum_ort",
-"umgehung",
-"verlauf"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/044": {
-"entitaet": "strasse",
-"bezeichnung": "Landstraße Kläden–Lüderitz",
-"eigenschaften": [
-"kreuzung"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/045": {
-"entitaet": "busverkehr",
-"bezeichnung": "stendalbus",
-"eigenschaften": [
-"angebot",
-"betreiber"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/046": {
-"entitaet": "bahnhof",
-"bezeichnung": "Bahnhof Vinzelberg",
-"eigenschaften": [
-"entfernung",
-"fahrzeugtyp",
-"lage",
-"linie",
-"strecke"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/047": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Jordan von Kröcher",
-"eigenschaften": [
-"beruf",
-"rolle",
-"titel_und_aemter"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/048": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Rabod von Kröcher",
-"eigenschaften": [
-"besitz",
-"ergebnis",
-"gutsherr_bis",
-"rolle",
-"teilnahme"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/049": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Bertha von Kröcher",
-"eigenschaften": [
-"beruf",
-"bezug_zu_ort",
-"herkunft",
-"lebensdaten"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/050": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "August Henning von Kröcher",
-"eigenschaften": [
-"amt",
-"beruf",
-"geburtsort",
-"lebensdaten"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/051": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Karl-Heinz Pahling",
-"eigenschaften": [
-"geburtsort",
-"lebensdaten",
-"rolle"
-],
-"berichtigungen": 0
-},
-"540-vinzelberg/052": {
-"entitaet": "ort",
-"bezeichnung": "Vinzelberg",
+"entitaet": "einwohnerentwicklung",
+"bezeichnung": "Einwohnerzahlen Vinzelberg",
 "eigenschaften": [
 "einwohner_1734",
 "einwohner_1772",
@@ -253850,55 +253525,326 @@
 ],
 "berichtigungen": 0
 },
+"540-vinzelberg/026": {
+"entitaet": "gemarkung",
+"bezeichnung": "Kröpelwarthe",
+"eigenschaften": [
+"zeitpunkt",
+"zugehoerigkeit"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/027": {
+"entitaet": "wappen",
+"bezeichnung": "Gemeindewappen Vinzelberg",
+"eigenschaften": [
+"bedeutung_fuer_ort",
+"deutung",
+"farben",
+"genehmigt",
+"gestaltet_von",
+"motiv"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/028": {
+"entitaet": "flagge",
+"bezeichnung": "Gemeindeflagge Vinzelberg",
+"eigenschaften": [
+"farben",
+"gestaltung"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/029": {
+"entitaet": "sage",
+"bezeichnung": "Winselberg-Sage",
+"eigenschaften": [
+"bezug_ort",
+"genauigkeit",
+"grund",
+"inhalt"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/030": {
+"entitaet": "sage",
+"bezeichnung": "Dromedar-Wappensage",
+"eigenschaften": [
+"erzaehlt_von",
+"genauigkeit",
+"inhalt"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/031": {
+"entitaet": "rittergut",
+"bezeichnung": "Rittergut Vinzelberg (Gut Vinzelberg)",
+"eigenschaften": [
+"besitzerfamilie",
+"ende_des_besitzes",
+"gesamtbesitz_flaeche"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/032": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Jordan von Kröcher",
+"eigenschaften": [
+"funktionen",
+"rolle"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/033": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Rabod von Kröcher",
+"eigenschaften": [
+"auszeichnung",
+"olympische_teilnahme",
+"rolle"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/034": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Johann von Vinzelberg",
+"eigenschaften": [
+"erwaehnung",
+"rolle"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/035": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "August Henning von Kröcher",
+"eigenschaften": [
+"beruf",
+"geburtsort",
+"lebensdaten"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/036": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Bertha von Kröcher (1857–1922)",
+"eigenschaften": [
+"beruf",
+"bezug_ort",
+"lebensdaten"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/037": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Karl-Heinz Pahling",
+"eigenschaften": [
+"geburtsort",
+"lebensdaten",
+"rolle"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/038": {
+"entitaet": "gebaeude",
+"bezeichnung": "Akazienhaus",
+"eigenschaften": [
+"eigentuemerin",
+"lage",
+"nutzung"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/039": {
+"entitaet": "kinderheim",
+"bezeichnung": "Kinderheim im Akazienhaus",
+"eigenschaften": [
+"einrichtung",
+"zeitpunkt"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/040": {
+"entitaet": "waisenhaus",
+"bezeichnung": "Waisenhaus Vinzelberg",
+"eigenschaften": [
+"betrieb",
+"stifter"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/041": {
+"entitaet": "schloss",
+"bezeichnung": "Schloss Vinzelberg",
+"eigenschaften": [
+"art",
+"bauform",
+"besitz_familie",
+"erbaut",
+"lage",
+"status",
+"umgebaut"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/042": {
+"entitaet": "schloss",
+"bezeichnung": "Schloss Vinzelberg",
+"eigenschaften": [
+"eigentuemer",
+"nutzung",
+"renovierung"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/043": {
+"entitaet": "park",
+"bezeichnung": "Schlosspark Vinzelberg",
+"eigenschaften": [
+"art",
+"ausstattung"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/044": {
+"entitaet": "kirche",
+"bezeichnung": "Evangelische Dorfkirche Vinzelberg",
+"eigenschaften": [
+"baustil",
+"bauzeit",
+"grabplatten",
+"gruendung",
+"veranlasst_von"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/045": {
+"entitaet": "friedhof",
+"bezeichnung": "Ortsfriedhof Vinzelberg",
+"eigenschaften": [
+"lage"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/046": {
+"entitaet": "kirchengemeinde",
+"bezeichnung": "Evangelische Kirchengemeinde Vinzelberg",
+"eigenschaften": [
+"frueher_zugehoerig",
+"heute_betreut_von",
+"superlativ"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/047": {
+"entitaet": "pfarrei",
+"bezeichnung": "St. Hildegard (Gardelegen)",
+"eigenschaften": [
+"zugehoerigkeit"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/048": {
+"entitaet": "denkmal",
+"bezeichnung": "Denkmal für die Opfer von Krieg, Vertreibung und Gewalt",
+"eigenschaften": [
+"aufgestellt",
+"standort"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/049": {
+"entitaet": "denkmal",
+"bezeichnung": "Jahrtausendstein",
+"eigenschaften": [
+"standort"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/050": {
+"entitaet": "landstrasse",
+"bezeichnung": "Landstraße Kläden–Lüderitz",
+"eigenschaften": [
+"kreuzung"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/051": {
+"entitaet": "bundesstrasse",
+"bezeichnung": "B 188",
+"eigenschaften": [
+"lage",
+"umgehung",
+"verlauf"
+],
+"berichtigungen": 0
+},
+"540-vinzelberg/052": {
+"entitaet": "bahnhof",
+"bezeichnung": "Bahnhof Vinzelberg",
+"eigenschaften": [
+"bedienung",
+"lage",
+"strecke"
+],
+"berichtigungen": 0
+},
 "541-staffelde/001": {
 "entitaet": "ort",
 "bezeichnung": "Staffelde",
 "eigenschaften": [
-"abstand_zur_elbe",
+"abstand_elbe",
+"bundesland",
 "lage",
+"landkreis",
 "nachbarorte",
-"ortsform"
+"region",
+"siedlungsform",
+"typ"
 ],
 "berichtigungen": 0
 },
 "541-staffelde/002": {
-"entitaet": "ortschaft",
-"bezeichnung": "Ortschaft Staffelde",
+"entitaet": "ort",
+"bezeichnung": "Staffelde",
 "eigenschaften": [
-"bundesland",
-"gemeinde",
-"landkreis",
-"ortsteile"
+"namensherkunft",
+"schreibweisen_historisch",
+"superlativ"
 ],
 "berichtigungen": 0
 },
 "541-staffelde/003": {
-"entitaet": "verwaltungszugehoerigkeit",
-"bezeichnung": "Arneburgischer Kreis der Mark Brandenburg in der Altmark",
+"entitaet": "ort",
+"bezeichnung": "Stendal",
 "eigenschaften": [
-"beschreibung"
+"bundesland",
+"ist_hansestadt",
+"landkreis"
 ],
 "berichtigungen": 0
 },
 "541-staffelde/004": {
-"entitaet": "verwaltungszugehoerigkeit",
-"bezeichnung": "Kanton Tangermünde",
+"entitaet": "ortschaft",
+"bezeichnung": "Staffelde",
 "eigenschaften": [
-"beschreibung"
+"ortsteile"
 ],
 "berichtigungen": 0
 },
 "541-staffelde/005": {
-"entitaet": "verwaltungszugehoerigkeit",
-"bezeichnung": "Kreis Stendal",
+"entitaet": "ortsteil",
+"bezeichnung": "Arnim",
 "eigenschaften": [
-"beschreibung"
+"eingemeindung",
+"vorher",
+"zugehoerigkeit"
 ],
 "berichtigungen": 0
 },
 "541-staffelde/006": {
 "entitaet": "verwaltungszugehoerigkeit",
-"bezeichnung": "Kreis Stendal",
+"bezeichnung": "Arneburgischer Kreis (Mark Brandenburg, Altmark)",
 "eigenschaften": [
 "beschreibung"
 ],
@@ -253906,204 +253852,127 @@
 },
 "541-staffelde/007": {
 "entitaet": "verwaltungszugehoerigkeit",
-"bezeichnung": "Landkreis Stendal",
+"bezeichnung": "Kanton Tangermünde",
 "eigenschaften": [
 "beschreibung"
 ],
 "berichtigungen": 0
 },
 "541-staffelde/008": {
-"entitaet": "eingemeindung",
-"bezeichnung": "Arnim nach Staffelde",
+"entitaet": "verwaltungszugehoerigkeit",
+"bezeichnung": "Kreis Stendal",
 "eigenschaften": [
-"datum",
-"vorher",
-"ziel"
+"beschreibung"
 ],
 "berichtigungen": 0
 },
 "541-staffelde/009": {
-"entitaet": "eingemeindung",
-"bezeichnung": "Staffelde nach Stendal",
+"entitaet": "verwaltungszugehoerigkeit",
+"bezeichnung": "Kreis Stendal",
 "eigenschaften": [
-"datum",
-"ergebnis",
-"ziel"
+"beschreibung"
 ],
 "berichtigungen": 0
 },
 "541-staffelde/010": {
-"entitaet": "ort",
-"bezeichnung": "Staffelde",
+"entitaet": "verwaltungszugehoerigkeit",
+"bezeichnung": "Landkreis Stendal",
 "eigenschaften": [
-"erste_erwaehnung",
-"fruehe_namensnennung",
-"namensherkunft",
-"weitere_nennungen"
+"beschreibung"
 ],
 "berichtigungen": 0
 },
 "541-staffelde/011": {
-"entitaet": "grabhuegelgruppe",
-"bezeichnung": "Grabhügelgruppen am Windmühlenberg",
+"entitaet": "verwaltungszugehoerigkeit",
+"bezeichnung": "Hansestadt Stendal",
 "eigenschaften": [
-"anzahl_gruppen",
-"anzahl_huegel",
-"datierung",
-"lage"
+"beschreibung"
 ],
 "berichtigungen": 0
 },
 "541-staffelde/012": {
-"entitaet": "siedlung",
-"bezeichnung": "Spätrömische Siedlungsreste",
-"eigenschaften": [
-"aufbewahrung",
-"funde",
-"fundplaetze",
-"zeitstellung"
-],
-"berichtigungen": 0
-},
-"541-staffelde/013": {
-"entitaet": "siedlung",
-"bezeichnung": "Alt- und jungslawische Siedlung in der Nähe",
-"eigenschaften": [
-"deutung",
-"epoche",
-"nachweis"
-],
-"berichtigungen": 0
-},
-"541-staffelde/014": {
-"entitaet": "windmuehle",
-"bezeichnung": "Bockwindmühle",
-"eigenschaften": [
-"bautyp",
-"besonderheit",
-"ende",
-"errichtet_am",
-"standort"
-],
-"berichtigungen": 0
-},
-"541-staffelde/015": {
-"entitaet": "berg",
-"bezeichnung": "Windmühlenberg",
-"eigenschaften": [
-"besonderheit",
-"lage"
-],
-"berichtigungen": 0
-},
-"541-staffelde/016": {
-"entitaet": "kreuz",
-"bezeichnung": "Mordkreuz bei Staffelde",
-"eigenschaften": [
-"beseitigung",
-"standort",
-"zustand"
-],
-"berichtigungen": 0
-},
-"541-staffelde/017": {
-"entitaet": "sage",
-"bezeichnung": "Duell am Mordkreuz",
-"eigenschaften": [
-"grabstaette",
-"juengere_erzaehlung",
-"ueberlieferung"
-],
-"berichtigungen": 0
-},
-"541-staffelde/018": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Carola Hornig",
-"eigenschaften": [
-"geburtsjahr",
-"geburtsort",
-"taetigkeit"
-],
-"berichtigungen": 0
-},
-"541-staffelde/019": {
-"entitaet": "ortsbuergermeister",
+"entitaet": "buergermeister",
 "bezeichnung": "Ute Matthies",
 "eigenschaften": [
 "amt"
 ],
 "berichtigungen": 0
 },
-"541-staffelde/020": {
-"entitaet": "ortschaftsrat",
-"bezeichnung": "Ortschaftsrat Staffelde",
+"541-staffelde/013": {
+"entitaet": "wahl",
+"bezeichnung": "Ortschaftsratswahl 2019",
 "eigenschaften": [
 "abgegebene_stimmen",
+"datum",
 "geschlechterverteilung",
 "sieger",
-"sitze_gesamt",
-"wahl",
+"sitze_gewonnen",
 "wahlberechtigte",
 "wahlbeteiligung"
 ],
 "berichtigungen": 0
 },
-"541-staffelde/021": {
+"541-staffelde/014": {
 "entitaet": "kirchengemeinde",
 "bezeichnung": "Evangelische Kirchengemeinde Staffelde",
 "eigenschaften": [
 "betreut_von",
 "bischofssprengel",
-"frueher",
 "kirchenkreis",
-"konfession",
 "landeskirche"
 ],
 "berichtigungen": 0
 },
-"541-staffelde/022": {
+"541-staffelde/015": {
 "entitaet": "pfarrei",
-"bezeichnung": "St. Anna Stendal",
+"bezeichnung": "Pfarrei Staffelde bei Hämerten",
 "eigenschaften": [
-"betreut",
-"konfession",
-"zuordnung"
+"beschreibung"
 ],
 "berichtigungen": 0
 },
-"541-staffelde/023": {
+"541-staffelde/016": {
+"entitaet": "pfarrei",
+"bezeichnung": "St. Anna (Stendal)",
+"eigenschaften": [
+"bistum",
+"dekanat",
+"zustaendig_fuer"
+],
+"berichtigungen": 0
+},
+"541-staffelde/017": {
 "entitaet": "kirche",
 "bezeichnung": "Evangelische Dorfkirche Staffelde",
 "eigenschaften": [
 "bauform",
-"baustil",
-"fälldatum_eichendachwerk",
-"grund_einstufung",
-"lage",
-"patrozinium_urspruenglich",
+"dachwerk_faelldatum",
+"grund_verkehrt",
+"konfession",
+"standort",
 "superlativ",
-"turmlage"
+"urspruengliches_patrozinium"
 ],
 "berichtigungen": 0
 },
-"541-staffelde/024": {
+"541-staffelde/018": {
 "entitaet": "baudenkmal",
-"bezeichnung": "Pfarrhaus Staffelde",
+"bezeichnung": "baudenkmal",
 "eigenschaften": [
-"schutzstatus"
+"art",
+"schutz"
 ],
 "berichtigungen": 0
 },
-"541-staffelde/025": {
-"entitaet": "baudenkmal",
-"bezeichnung": "Bauernhäuser",
+"541-staffelde/019": {
+"entitaet": "pfarrhaus",
+"bezeichnung": "pfarrhaus",
 "eigenschaften": [
-"anzahl",
-"schutzstatus"
+"schutz"
 ],
 "berichtigungen": 0
 },
-"541-staffelde/026": {
+"541-staffelde/020": {
 "entitaet": "verein",
 "bezeichnung": "Feuerwehrverein Staffelde e. V.",
 "eigenschaften": [
@@ -254112,234 +253981,142 @@
 ],
 "berichtigungen": 0
 },
-"541-staffelde/027": {
+"541-staffelde/021": {
+"entitaet": "feuerwehr",
+"bezeichnung": "feuerwehr",
+"eigenschaften": [
+"art",
+"unterstuetzt_durch"
+],
+"berichtigungen": 0
+},
+"541-staffelde/022": {
 "entitaet": "denkmal",
-"bezeichnung": "Denkmal für die Gefallenen des Ersten und Zweiten Weltkrieges",
+"bezeichnung": "Gefallene 1939 - 45",
 "eigenschaften": [
 "form",
-"gedenkt"
+"zweck"
+],
+"berichtigungen": 0
+},
+"541-staffelde/023": {
+"entitaet": "muehle",
+"bezeichnung": "Bockwindmühle auf dem Windmühlenberg",
+"eigenschaften": [
+"bauart",
+"besonderheit",
+"ende",
+"errichtet",
+"standort"
+],
+"berichtigungen": 0
+},
+"541-staffelde/024": {
+"entitaet": "berg",
+"bezeichnung": "Windmühlenberg",
+"eigenschaften": [
+"lage",
+"traegt"
+],
+"berichtigungen": 0
+},
+"541-staffelde/025": {
+"entitaet": "grabhuegelgruppe",
+"bezeichnung": "grabhuegelgruppe",
+"eigenschaften": [
+"anzahl_gruppen",
+"anzahl_huegel",
+"datierung",
+"lage"
+],
+"berichtigungen": 0
+},
+"541-staffelde/026": {
+"entitaet": "siedlung",
+"bezeichnung": "spätrömische Siedlungsreste",
+"eigenschaften": [
+"epoche",
+"funde",
+"fundplaetze",
+"verbleib_funde"
+],
+"berichtigungen": 0
+},
+"541-staffelde/027": {
+"entitaet": "siedlung",
+"bezeichnung": "siedlung",
+"eigenschaften": [
+"epoche",
+"nachweis"
 ],
 "berichtigungen": 0
 },
 "541-staffelde/028": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
+"entitaet": "kreuz",
+"bezeichnung": "Mordkreuz bei Staffelde",
 "eigenschaften": [
-"einwohner"
+"beseitigung",
+"standort_frueher",
+"zustand"
 ],
 "berichtigungen": 0
 },
 "541-staffelde/029": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
+"entitaet": "sage",
+"bezeichnung": "Duell am Mordkreuz",
 "eigenschaften": [
-"einwohner"
+"aufzeichnung",
+"inhalt",
+"juengere_erzaehlung"
 ],
 "berichtigungen": 0
 },
 "541-staffelde/030": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Carola Hornig",
 "eigenschaften": [
-"einwohner"
+"beruf",
+"geburtsjahr",
+"geburtsort"
 ],
 "berichtigungen": 0
 },
 "541-staffelde/031": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Hermannus de Staphfeld",
 "eigenschaften": [
-"einwohner"
+"erwaehnung_1208",
+"erwaehnung_1215"
 ],
 "berichtigungen": 0
 },
 "541-staffelde/032": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
+"entitaet": "einwohnerentwicklung",
+"bezeichnung": "einwohnerentwicklung",
 "eigenschaften": [
 "einwohner"
 ],
 "berichtigungen": 0
 },
 "541-staffelde/033": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
+"entitaet": "einwohnerentwicklung",
+"bezeichnung": "einwohnerentwicklung",
 "eigenschaften": [
 "einwohner"
 ],
 "berichtigungen": 0
 },
 "541-staffelde/034": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
+"entitaet": "einwohnerentwicklung",
+"bezeichnung": "einwohnerentwicklung",
 "eigenschaften": [
 "einwohner"
 ],
 "berichtigungen": 0
 },
 "541-staffelde/035": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
-"eigenschaften": [
-"einwohner"
-],
-"berichtigungen": 0
-},
-"541-staffelde/036": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
-"eigenschaften": [
-"einwohner"
-],
-"berichtigungen": 0
-},
-"541-staffelde/037": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
-"eigenschaften": [
-"einwohner"
-],
-"berichtigungen": 0
-},
-"541-staffelde/038": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
-"eigenschaften": [
-"einwohner"
-],
-"berichtigungen": 0
-},
-"541-staffelde/039": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
-"eigenschaften": [
-"einwohner"
-],
-"berichtigungen": 0
-},
-"541-staffelde/040": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
-"eigenschaften": [
-"einwohner"
-],
-"berichtigungen": 0
-},
-"541-staffelde/041": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
-"eigenschaften": [
-"einwohner"
-],
-"berichtigungen": 0
-},
-"541-staffelde/042": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
-"eigenschaften": [
-"einwohner"
-],
-"berichtigungen": 0
-},
-"541-staffelde/043": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
-"eigenschaften": [
-"einwohner"
-],
-"berichtigungen": 0
-},
-"541-staffelde/044": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
-"eigenschaften": [
-"einwohner"
-],
-"berichtigungen": 0
-},
-"541-staffelde/045": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
-"eigenschaften": [
-"einwohner"
-],
-"berichtigungen": 0
-},
-"541-staffelde/046": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
-"eigenschaften": [
-"einwohner"
-],
-"berichtigungen": 0
-},
-"541-staffelde/047": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
-"eigenschaften": [
-"einwohner"
-],
-"berichtigungen": 0
-},
-"541-staffelde/048": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
-"eigenschaften": [
-"einwohner"
-],
-"berichtigungen": 0
-},
-"541-staffelde/049": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
-"eigenschaften": [
-"einwohner"
-],
-"berichtigungen": 0
-},
-"541-staffelde/050": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
-"eigenschaften": [
-"einwohner"
-],
-"berichtigungen": 0
-},
-"541-staffelde/051": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
-"eigenschaften": [
-"einwohner"
-],
-"berichtigungen": 0
-},
-"541-staffelde/052": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
-"eigenschaften": [
-"einwohner"
-],
-"berichtigungen": 0
-},
-"541-staffelde/053": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
-"eigenschaften": [
-"einwohner"
-],
-"berichtigungen": 0
-},
-"541-staffelde/054": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
-"eigenschaften": [
-"einwohner"
-],
-"berichtigungen": 0
-},
-"541-staffelde/055": {
-"entitaet": "einwohnerzahl",
-"bezeichnung": "einwohnerzahl",
+"entitaet": "ort",
+"bezeichnung": "Staffelde",
 "eigenschaften": [
 "einwohner"
 ],
@@ -254349,12 +254126,14 @@
 "entitaet": "ort",
 "bezeichnung": "Tangermünde",
 "eigenschaften": [
-"hochwassersicherheit",
-"lage_altmark",
-"lage_gewaesser",
-"lage_landkreis",
-"landschaft",
-"namensherkunft"
+"bluetezeit",
+"erhalt_stadtbild",
+"grund_erhalt_stadtbild",
+"lage",
+"niedergang",
+"stadt_entstehung",
+"stadt_werdung",
+"zweiter_weltkrieg"
 ],
 "berichtigungen": 0
 },
@@ -254362,16 +254141,23 @@
 "entitaet": "ort",
 "bezeichnung": "Tangermünde",
 "eigenschaften": [
-"bedeutungsverlust",
-"bluetezeit",
-"erhebungsplatz_elbzoelle",
+"bedeutung_fuer_ort",
+"einwohner",
+"erste_erwaehnung_burg",
 "erste_urkundliche_erwaehnung_stadt",
-"erstmals_erwaehnt_burg",
-"industriegebiete",
-"ist_hansestadt",
-"residenzverlust",
-"stadtgroesse",
-"stadttyp"
+"gemeindeform",
+"hochwasserlage",
+"klima_jahrestemperatur",
+"klima_niederschlag",
+"konfession_evangelisch",
+"konfession_katholisch",
+"lage_region",
+"land",
+"landkreis",
+"namensherkunft",
+"ortschaftsverfassung",
+"verwaltungsgeschichte",
+"wirtschaftliche_standbeine"
 ],
 "berichtigungen": 0
 },
@@ -254379,264 +254165,611 @@
 "entitaet": "ort",
 "bezeichnung": "Tangermünde",
 "eigenschaften": [
-"gliederung",
-"land",
-"landkreis",
-"stadtrat_mitglieder",
-"verwaltungsform",
-"zugehoerigkeit_1807_1813",
-"zugehoerigkeit_1807_1813_westphalen",
-"zugehoerigkeit_nach_1813"
+"auszeichnung_kurz",
+"ist_kaiser_und_hansestadt"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/004": {
-"entitaet": "ort",
-"bezeichnung": "Tangermünde",
+"entitaet": "landschaftsform",
+"bezeichnung": "Hochfläche (eiszeitliche Endmoräne)",
 "eigenschaften": [
-"einwohner_volkszaehlung_2022",
-"religion_evangelisch_2022",
-"religion_katholisch_2022"
+"bedeutung_fuer_ort",
+"entstehung"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/005": {
-"entitaet": "bevoelkerungsentwicklung",
-"bezeichnung": "Einwohnerzahl Tangermünde",
+"entitaet": "gewaesser",
+"bezeichnung": "Elbe",
 "eigenschaften": [
-"einwohner_1550",
-"einwohner_1618",
-"einwohner_1701",
-"einwohner_1730",
-"einwohner_1750",
-"einwohner_1770",
-"einwohner_1790",
-"einwohner_1800",
-"einwohner_1818",
-"einwohner_1840",
-"einwohner_1871",
-"einwohner_1885",
-"einwohner_1895",
-"einwohner_1905",
-"einwohner_1925",
-"einwohner_1939",
-"einwohner_1946",
-"einwohner_1964",
-"einwohner_1971",
-"einwohner_1981",
-"einwohner_1990",
-"einwohner_2005",
-"einwohner_2010",
-"einwohner_2015",
-"einwohner_2020",
-"einwohner_2021",
-"einwohner_2022",
-"einwohner_2023",
-"einwohner_2024",
-"einwohner_2025"
+"bedeutung_fuer_ort",
+"lage_stadt",
+"stadtmauer_elbseite"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/006": {
-"entitaet": "klima",
-"bezeichnung": "Klima Tangermünde",
+"entitaet": "gewaesser",
+"bezeichnung": "Tanger",
 "eigenschaften": [
-"niederschlag_jahresmittel"
+"bedeutung_fuer_ort",
+"mündet_in"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/007": {
-"entitaet": "klima",
-"bezeichnung": "Klima Tangermünde",
+"entitaet": "tierwelt",
+"bezeichnung": "Störche",
 "eigenschaften": [
-"jahresdurchschnittstemperatur",
-"kaeltester_monat",
-"waermster_monat"
+"bedeutung_fuer_ort"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/008": {
-"entitaet": "ort",
-"bezeichnung": "Tangermünde",
+"entitaet": "altstadt",
+"bezeichnung": "Historische Altstadt",
 "eigenschaften": [
-"wirtschaftliche_standbeine"
+"besonderheit",
+"nach_wende",
+"stadtbild",
+"zeit_ddr"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/009": {
-"entitaet": "fluss",
-"bezeichnung": "Elbe",
+"entitaet": "burg",
+"bezeichnung": "Burg Tangermünde",
 "eigenschaften": [
 "bedeutung_fuer_ort",
-"lage_zur_stadt"
+"erste_erwaehnung",
+"stadt_entstehung"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/010": {
-"entitaet": "fluss",
-"bezeichnung": "Tanger (Tongera)",
+"entitaet": "burg",
+"bezeichnung": "Burg Tangermünde (Burganlage)",
 "eigenschaften": [
 "bedeutung_fuer_ort",
-"muendung"
+"besonderheit",
+"bestandteile",
+"erhaltung",
+"erste_erwaehnung"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/011": {
-"entitaet": "kommunalwahl",
-"bezeichnung": "Kommunalwahl 2024 (Stadtrat)",
+"entitaet": "kaiserpfalz",
+"bezeichnung": "Kaiserpfalz in der alten Burg",
 "eigenschaften": [
-"ergebnis_stimmenanteil_sitze",
-"wahlbeteiligung",
-"wahltermin"
+"einrichtung"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/012": {
-"entitaet": "kommunalwahl",
-"bezeichnung": "Kommunalwahl 2019 (Stadtrat)",
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Karl IV.",
 "eigenschaften": [
-"ergebnis_stimmenanteil_sitze"
+"amt",
+"bedeutung_fuer_ort",
+"charakter",
+"erwerb",
+"folgen_tod_1378",
+"grund_hansebezug",
+"zug_nach_tangermuende"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/013": {
-"entitaet": "buergermeister",
-"bezeichnung": "Rudolf Opitz",
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Karl IV.",
 "eigenschaften": [
-"partei"
+"amt",
+"ernennung",
+"lebensdaten",
+"plan",
+"zweitsitz"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/014": {
-"entitaet": "buergermeister",
-"bezeichnung": "Jürgen Pyrdok",
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Friedrich I. von Brandenburg",
 "eigenschaften": [
-"partei",
-"wahl"
+"amt",
+"belehnung",
+"lebensdaten",
+"residenz"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/015": {
-"entitaet": "buergermeister",
-"bezeichnung": "Steffen Schilm",
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Johann Cicero",
 "eigenschaften": [
-"amtszeit",
-"partei",
-"wahl"
+"amt",
+"grund_residenzverlust",
+"residenzverlegung"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/016": {
-"entitaet": "ortschaft",
-"bezeichnung": "Bölsdorf",
+"entitaet": "ereignis",
+"bezeichnung": "Rebellion von 1488 gegen die Biersteuer",
 "eigenschaften": [
-"eingemeindet_nach",
-"ortschaftsrat",
-"ortschaftsverfassung"
+"folge",
+"grund"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/017": {
-"entitaet": "ortschaft",
-"bezeichnung": "Buch",
+"entitaet": "stadtbrand",
+"bezeichnung": "Stadtbrand von 1617",
 "eigenschaften": [
-"eingemeindet_nach",
-"ortschaftsrat",
-"ortschaftsverfassung"
+"ausmass",
+"folgen",
+"schuldbekenntnis"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/018": {
-"entitaet": "ortschaft",
-"bezeichnung": "Grobleben",
+"entitaet": "stadtbrand",
+"bezeichnung": "Stadtbrand von 1617",
 "eigenschaften": [
-"eingemeindet_nach",
-"ortschaftsrat",
-"ortschaftsverfassung"
+"ausmass",
+"datum",
+"folgen",
+"schuldvorwurf"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/019": {
-"entitaet": "ortschaft",
-"bezeichnung": "Hämerten",
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Grete Minde",
 "eigenschaften": [
-"eingemeindet_nach",
-"ortschaftsrat",
-"ortschaftsverfassung"
+"beschuldigung",
+"schicksal",
+"wirkung"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/020": {
-"entitaet": "ortschaft",
-"bezeichnung": "Langensalzwedel",
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Grete Minde",
 "eigenschaften": [
-"eingemeindet_nach",
-"ortschaftsrat",
-"ortschaftsverfassung"
+"denkmal",
+"lebensdaten",
+"motiv",
+"schuldvorwurf",
+"status",
+"vorbild"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/021": {
-"entitaet": "ortschaft",
-"bezeichnung": "Miltern",
+"entitaet": "denkmal",
+"bezeichnung": "Denkmal für Kaiser Karl IV.",
 "eigenschaften": [
-"eingemeindet_nach",
-"ortschaftsrat",
-"ortschaftsverfassung"
+"einweihung",
+"form",
+"standort"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/022": {
-"entitaet": "ortschaft",
-"bezeichnung": "Storkau",
+"entitaet": "denkmal",
+"bezeichnung": "Denkmal des Kurfürsten Friedrich I.",
 "eigenschaften": [
-"eingemeindet_nach",
-"ortschaftsrat",
-"ortschaftsverfassung"
+"einweihung",
+"form",
+"standort"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/023": {
-"entitaet": "ehemalige_landgemeinde",
-"bezeichnung": "Carlbau",
+"entitaet": "denkmal",
+"bezeichnung": "Denkmal der Grete Minde",
 "eigenschaften": [
-"eingemeindung"
+"einweihung",
+"form",
+"standort"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/024": {
-"entitaet": "partnerstadt",
-"bezeichnung": "Lich",
+"entitaet": "denkmal",
+"bezeichnung": "Denkmal für Soldaten und zivile Flüchtlinge (Elbbrücke 1945)",
 "eigenschaften": [
-"land"
+"erinnert_an"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/025": {
-"entitaet": "partnerstadt",
-"bezeichnung": "Minden",
+"entitaet": "gedenkstein",
+"bezeichnung": "Gedenkstein für Ernst Drong und Fritz Schulenburg",
 "eigenschaften": [
-"land"
+"erinnert_an",
+"standort"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/026": {
-"entitaet": "partnerstadt",
-"bezeichnung": "Tavarnelle Val di Pesa",
+"entitaet": "gedenkstein",
+"bezeichnung": "Gedenkstein Billberge",
 "eigenschaften": [
-"land"
+"erinnert_an",
+"todesumstaende"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/027": {
-"entitaet": "partnerstadt",
-"bezeichnung": "Wissembourg (deutsch Weißenburg)",
+"entitaet": "ereignis",
+"bezeichnung": "Sturm auf Tangermünde durch US-Truppen (Einmarsch)",
 "eigenschaften": [
-"land"
+"beschreibung",
+"datum"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/028": {
+"entitaet": "ereignis",
+"bezeichnung": "Ereignisse im August 1933 im Rathaus",
+"eigenschaften": [
+"beschreibung",
+"folge",
+"ort"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/029": {
+"entitaet": "juedische_gemeinde",
+"bezeichnung": "Jüdische Gemeinde Tangermünde",
+"eigenschaften": [
+"beschreibung",
+"schicksal"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/030": {
+"entitaet": "friedhof",
+"bezeichnung": "Jüdischer Friedhof",
+"eigenschaften": [
+"bedeutung",
+"standort"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/031": {
+"entitaet": "stolpersteine",
+"bezeichnung": "Stolpersteine für drei jüdische Familien",
+"eigenschaften": [
+"anzahl",
+"verlegung"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/032": {
+"entitaet": "stadtmauer",
+"bezeichnung": "Stadtmauer Tangermünde",
+"eigenschaften": [
+"baubeginn",
+"bauweise",
+"erhaltung",
+"grund_nicht_abgetragen",
+"hoehe",
+"renovierung"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/033": {
+"entitaet": "stadttor",
+"bezeichnung": "Neustädter Tor",
+"eigenschaften": [
+"bauzeit",
+"bedeutung"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/034": {
+"entitaet": "stadttor",
+"bezeichnung": "Elbtor",
+"eigenschaften": [
+"bauzeit",
+"verbindung"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/035": {
+"entitaet": "stadttor",
+"bezeichnung": "Hünerdorfer Tor",
+"eigenschaften": [
+"beschreibung"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/036": {
+"entitaet": "rathaus",
+"bezeichnung": "Historisches Rathaus (Altes Rathaus)",
+"eigenschaften": [
+"bauzeit",
+"bedeutung_fuer_ort",
+"beherbergt",
+"standort",
+"stil"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/037": {
+"entitaet": "rathaus",
+"bezeichnung": "Altes Rathaus Tangermünde",
+"eigenschaften": [
+"bauzeit",
+"beherbergt"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/038": {
+"entitaet": "auszeichnung",
+"bezeichnung": "Schönstes Rathaus (Das Rathaus im d-a-ch, Kategorie drei Dächer)",
+"eigenschaften": [
+"grund",
+"jahr_wahl",
+"kategorie",
+"platz"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/039": {
+"entitaet": "auszeichnung",
+"bezeichnung": "Deutschlands schönste Kleinstadt (Travelbook-Abstimmung)",
+"eigenschaften": [
+"anbieter",
+"jahr",
+"platz"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/040": {
+"entitaet": "auszeichnung",
+"bezeichnung": "Zweite lebenswerteste Stadt (HOTEL.DE)",
+"eigenschaften": [
+"anbieter",
+"platz"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/041": {
+"entitaet": "auszeichnung",
+"bezeichnung": "Zehn schönste Kleinstädte (GEO Magazin)",
+"eigenschaften": [
+"anbieter",
+"ergebnis"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/042": {
+"entitaet": "kirche",
+"bezeichnung": "St. Stephanskirche",
+"eigenschaften": [
+"akustik",
+"bauform",
+"bedeutung_fuer_ort",
+"nordturm_hoehe"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/043": {
+"entitaet": "kirche",
+"bezeichnung": "St.-Stephans-Kirche",
+"eigenschaften": [
+"ausstattung",
+"besonderheit_turm",
+"konfession"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/044": {
+"entitaet": "orgel",
+"bezeichnung": "Schererorgel",
+"eigenschaften": [
+"bedeutung_fuer_ort",
+"standort",
+"superlativ"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/045": {
+"entitaet": "orgel",
+"bezeichnung": "Schererorgel",
+"eigenschaften": [
+"erbauer",
+"standort"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/046": {
+"entitaet": "uhr",
+"bezeichnung": "Astronomische Uhr der St.-Stephans-Kirche",
+"eigenschaften": [
+"gestaltung",
+"standort"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/047": {
+"entitaet": "kirche",
+"bezeichnung": "Salzkirche (Sankt-Elisabeth-Kapelle)",
+"eigenschaften": [
+"erste_urkundliche_erwaehnung",
+"gruendung",
+"heutige_nutzung",
+"nutzung_18_jh",
+"nutzung_kirche"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/048": {
+"entitaet": "kirche",
+"bezeichnung": "Nikolaikirche (am Neustädter Tor)",
+"eigenschaften": [
+"lage",
+"status"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/049": {
+"entitaet": "kirche",
+"bezeichnung": "Kirche Zur Heiligsten Dreifaltigkeit",
+"eigenschaften": [
+"baustil",
+"bauzeit",
+"standort",
+"zugehoerigkeit"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/050": {
+"entitaet": "museum",
+"bezeichnung": "Burgmuseum Schloßfreiheit",
+"eigenschaften": [
+"baujahr",
+"gebaeude",
+"thema"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/051": {
+"entitaet": "museum",
+"bezeichnung": "Burgmuseum Schloßfreiheit",
+"eigenschaften": [
+"baujahr",
+"gebaeude"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/052": {
+"entitaet": "museum",
+"bezeichnung": "Heimatmuseum im alten Rathaus (Stadtgeschichtliches Museum Tangermünde)",
+"eigenschaften": [
+"standort",
+"thema"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/053": {
+"entitaet": "museum",
+"bezeichnung": "Museum Zeitzeug",
+"eigenschaften": [
+"standort",
+"thema"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/054": {
+"entitaet": "turm",
+"bezeichnung": "Eulenturm",
+"eigenschaften": [
+"beschreibung"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/055": {
+"entitaet": "turm",
+"bezeichnung": "Schrotturm",
+"eigenschaften": [
+"nutzung",
+"typ"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/056": {
+"entitaet": "turm",
+"bezeichnung": "Putinnen",
+"eigenschaften": [
+"baujahr",
+"beschreibung",
+"genauigkeit_namensherkunft",
+"namensherkunft"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/057": {
+"entitaet": "bauwerk",
+"bezeichnung": "Rossfurt",
+"eigenschaften": [
+"beschreibung"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/058": {
+"entitaet": "bauwerk",
+"bezeichnung": "Steigberg",
+"eigenschaften": [
+"bedeutung_fuer_ort",
+"beschreibung"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/059": {
+"entitaet": "bauwerk",
+"bezeichnung": "Kirchstraße 23 (ehemaliges Bürgerhaus)",
+"eigenschaften": [
+"baujahr",
+"bedeutung",
+"besonderheit",
+"inschrift"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/060": {
+"entitaet": "bauwerk",
+"bezeichnung": "Fachwerkbauten des 17. Jahrhunderts",
+"eigenschaften": [
+"besonderheit",
+"entstehung"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/061": {
+"entitaet": "bauwerk",
+"bezeichnung": "Diesterweg-Gymnasium",
+"eigenschaften": [
+"baujahr",
+"status"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/062": {
+"entitaet": "skulptur",
+"bezeichnung": "Skulpturen des VI. Internationalen Steinbildhauersymposiums Sachsen-Anhalt",
+"eigenschaften": [
+"anlass",
+"bedeutung_fuer_ort",
+"standort",
+"teilnehmer"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/063": {
+"entitaet": "brunnen",
+"bezeichnung": "Stadtbrunnen an der St.-Stephans-Kirche",
+"eigenschaften": [
+"bauzeit",
+"gestaltung",
+"inhalt"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/064": {
+"entitaet": "bauwerk",
+"bezeichnung": "Schrotturm-nahe Stadtmauerecke an der Schulstraße",
+"eigenschaften": [
+"beschreibung"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/065": {
 "entitaet": "wappen",
 "bezeichnung": "Stadtwappen",
 "eigenschaften": [
@@ -254648,548 +254781,197 @@
 ],
 "berichtigungen": 0
 },
-"542-tangermuende/029": {
+"542-tangermuende/066": {
 "entitaet": "flagge",
 "bezeichnung": "Stadtflagge",
 "eigenschaften": [
-"gestaltung"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/030": {
-"entitaet": "burg",
-"bezeichnung": "Burg Tangermünde",
-"eigenschaften": [
-"ausbau",
-"erstmals_erwaehnt",
-"residenz_hohenzollern"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/031": {
-"entitaet": "burg",
-"bezeichnung": "Burg Tangermünde",
-"eigenschaften": [
-"bauwerke",
-"bedeutung_fuer_ort",
-"erhaltungszustand"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/032": {
-"entitaet": "altstadt",
-"bezeichnung": "Altstadt Tangermünde",
-"eigenschaften": [
-"ddr_zeit",
-"grund",
-"nach_wende",
-"unveraendert_im_19_jahrhundert"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/033": {
-"entitaet": "altstadt",
-"bezeichnung": "Altstadt Tangermünde",
-"eigenschaften": [
-"bedeutung_fuer_ort",
-"denkmalschutz",
-"stadtbild"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/034": {
-"entitaet": "stadtmauer",
-"bezeichnung": "Stadtmauer Tangermünde",
-"eigenschaften": [
-"baubeginn",
-"erhaltungszustand",
-"hoehe",
-"nicht_abgetragen",
-"renovierung_18_jahrhundert",
-"tore"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/035": {
-"entitaet": "stadttor",
-"bezeichnung": "Hünerdorfer Tor",
-"eigenschaften": [
-"bauzeit",
-"lage"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/036": {
-"entitaet": "stadttor",
-"bezeichnung": "Neustädter Tor",
-"eigenschaften": [
-"bauzeit",
-"lage"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/037": {
-"entitaet": "stadttor",
-"bezeichnung": "Elbtor",
-"eigenschaften": [
-"bauzeit",
-"lage"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/038": {
-"entitaet": "turm",
-"bezeichnung": "Putinnen",
-"eigenschaften": [
-"anzahl",
-"bauzeit",
-"namensherkunft"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/039": {
-"entitaet": "hohlweg",
-"bezeichnung": "Rossfurt",
-"eigenschaften": [
-"beschreibung",
-"verlauf"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/040": {
-"entitaet": "treppe_bauwerk",
-"bezeichnung": "Steigberg",
-"eigenschaften": [
-"bedeutung_fuer_ort",
-"beschreibung"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/041": {
-"entitaet": "turm",
-"bezeichnung": "Eulenturm",
-"eigenschaften": [
-"beherbergt"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/042": {
-"entitaet": "turm",
-"bezeichnung": "Schrotturm",
-"eigenschaften": [
-"beschreibung",
-"nutzung"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/043": {
-"entitaet": "turm",
-"bezeichnung": "Südwestlicher Eckturm der Stadtbefestigung an der Schulstraße",
-"eigenschaften": [
-"lage"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/044": {
-"entitaet": "rathaus",
-"bezeichnung": "Historisches Rathaus",
-"eigenschaften": [
-"bauzeit",
-"einordnung",
-"lage",
-"schauwand",
-"stil"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/045": {
-"entitaet": "kirche",
-"bezeichnung": "St.-Stephans-Kirche",
-"eigenschaften": [
-"ausbau",
-"bedeutung_fuer_ort",
-"gewoelbe",
-"superlativ"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/046": {
-"entitaet": "kirche",
-"bezeichnung": "St.-Stephans-Kirche",
-"eigenschaften": [
-"astronomische_uhr",
-"orgel"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/047": {
-"entitaet": "brunnen",
-"bezeichnung": "Stadtbrunnen an der St.-Stephans-Kirche",
-"eigenschaften": [
-"baujahr",
-"gestaltung",
-"motive"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/048": {
-"entitaet": "kapelle",
-"bezeichnung": "Sankt-Elisabeth-Kapelle (Salzkirche)",
-"eigenschaften": [
-"erstmals_erwaehnt",
-"gruendung",
-"heutige_nutzung",
-"nutzung_historisch"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/049": {
-"entitaet": "kirche",
-"bezeichnung": "Kirche St. Elisabeth (Salzkirche) am Zollensteig",
-"eigenschaften": [
-"nutzung",
-"status"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/050": {
-"entitaet": "kirche",
-"bezeichnung": "Kirche Zur Heiligsten Dreifaltigkeit",
-"eigenschaften": [
-"baustil",
-"bauzeit",
-"lage",
-"pfarrei"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/051": {
-"entitaet": "kirche",
-"bezeichnung": "Nikolaikirche",
-"eigenschaften": [
-"heutige_nutzung",
-"lage",
-"status"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/052": {
-"entitaet": "gemeinschaft",
-"bezeichnung": "Landeskirchliche Gemeinschaft der evangelischen Kirche",
-"eigenschaften": [
-"sitz"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/053": {
-"entitaet": "gemeinschaft",
-"bezeichnung": "Vaterhaus Tangermünde (freie christliche Gemeinde)",
-"eigenschaften": [
-"sitz"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/054": {
-"entitaet": "gemeinschaft",
-"bezeichnung": "Neuapostolische Kirche",
-"eigenschaften": [
-"sitz"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/055": {
-"entitaet": "museum",
-"bezeichnung": "Burgmuseum Schloßfreiheit",
-"eigenschaften": [
-"bauzeit",
-"standort",
-"superlativ"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/056": {
-"entitaet": "museum",
-"bezeichnung": "Stadtgeschichtliches Museum im historischen Rathaus (im Text auch „Heimatmuseum“)",
-"eigenschaften": [
-"thema"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/057": {
-"entitaet": "museum",
-"bezeichnung": "Museum Zeitzeug",
-"eigenschaften": [
-"standort",
-"thema"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/058": {
-"entitaet": "denkmal",
-"bezeichnung": "Denkmal für Kaiser Karl IV.",
-"eigenschaften": [
-"art",
-"einweihung",
-"kuenstler",
-"standort"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/059": {
-"entitaet": "denkmal",
-"bezeichnung": "Denkmal für Kurfürst Friedrich I. von Brandenburg",
-"eigenschaften": [
-"art",
-"einweihung",
-"kuenstler",
-"standort"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/060": {
-"entitaet": "denkmal",
-"bezeichnung": "Denkmal der Grete Minde",
-"eigenschaften": [
-"art",
-"einweihung",
-"kuenstler",
-"standort"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/061": {
-"entitaet": "denkmal",
-"bezeichnung": "Denkmal zur Erinnerung an Soldaten und zivile Flüchtlinge am Übergang über die alte Elbbrücke",
-"eigenschaften": [
-"erinnert_an"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/062": {
-"entitaet": "denkmal",
-"bezeichnung": "Gedenkstein für Ernst Drong und Fritz Schulenburg",
-"eigenschaften": [
-"erinnert_an",
-"standort"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/063": {
-"entitaet": "denkmal",
-"bezeichnung": "Gedenkstein für zwei verschleppte Polen",
-"eigenschaften": [
-"erinnert_an",
-"grund_der_hinrichtung"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/064": {
-"entitaet": "denkmal",
-"bezeichnung": "Stolpersteine",
-"eigenschaften": [
-"anzahl_familien",
-"verlegung"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/065": {
-"entitaet": "friedhof",
-"bezeichnung": "Jüdischer Friedhof",
-"eigenschaften": [
-"bedeutung",
-"lage"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/066": {
-"entitaet": "gebaeude",
-"bezeichnung": "Bürgerhaus Kirchstraße 23",
-"eigenschaften": [
-"bedeutung_fuer_ort",
-"besonderheit",
-"datierung"
+"farben",
+"zusatz"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/067": {
-"entitaet": "gebaeude",
-"bezeichnung": "Ehemaliges Schulhaus Kirchstraße 40",
+"entitaet": "stadtrat",
+"bezeichnung": "Stadtrat Tangermünde",
 "eigenschaften": [
-"heutige_nutzung",
-"status"
+"ergebnis_2024",
+"kommunalwahl",
+"mitglieder"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/068": {
-"entitaet": "kloster",
-"bezeichnung": "Dominikanerkloster (Ruine)",
+"entitaet": "buergermeister",
+"bezeichnung": "Steffen Schilm",
 "eigenschaften": [
-"entstanden",
-"zustand"
+"amtszeit",
+"partei",
+"wahl"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/069": {
-"entitaet": "ereignis",
-"bezeichnung": "Stadtbrand 1617",
+"entitaet": "buergermeister",
+"bezeichnung": "Jürgen Pyrdok",
 "eigenschaften": [
-"ausmass",
-"datum",
-"folge",
-"motiv_laut_zuschreibung",
-"schuldzuweisung"
+"partei",
+"wahl"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/070": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Grete Minde",
+"entitaet": "buergermeister",
+"bezeichnung": "Rudolf Opitz",
 "eigenschaften": [
-"erinnerung",
-"lebensdaten",
-"literarische_verarbeitung",
-"rolle",
-"tod"
+"partei"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/071": {
-"entitaet": "ereignis",
-"bezeichnung": "Misshandlungen im Rathaus (August 1933)",
+"entitaet": "buergermeister",
+"bezeichnung": "Fritz Hofmeister",
 "eigenschaften": [
-"betroffene",
-"folge",
-"ort",
-"taeter"
+"amt",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/072": {
-"entitaet": "ereignis",
-"bezeichnung": "Verfolgung der jüdischen Bevölkerung",
+"entitaet": "buergermeister",
+"bezeichnung": "Steffen Schilm (Bürgermeister der Kaiser- und Hansestadt)",
 "eigenschaften": [
-"folge",
-"verlauf"
+"amt",
+"rolle"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/073": {
-"entitaet": "ereignis",
-"bezeichnung": "Zerstörung durch US-Artilleriebeschuss (Zweiter Weltkrieg)",
+"entitaet": "ortsteil",
+"bezeichnung": "Bölsdorf",
 "eigenschaften": [
-"folge"
+"eingemeindung",
+"status"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/074": {
-"entitaet": "ereignis",
-"bezeichnung": "Einmarsch US-Soldaten",
+"entitaet": "ortsteil",
+"bezeichnung": "Buch",
 "eigenschaften": [
-"art",
-"datum"
+"eingemeindung",
+"status"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/075": {
-"entitaet": "ereignis",
-"bezeichnung": "Rebellion von 1488",
+"entitaet": "ortsteil",
+"bezeichnung": "Grobleben",
 "eigenschaften": [
-"folge",
-"grund"
+"eingemeindung",
+"status"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/076": {
-"entitaet": "bauwerk",
-"bezeichnung": "Elbbrücke (1933 fertiggestellt, im Norden der Stadt)",
+"entitaet": "ortsteil",
+"bezeichnung": "Hämerten",
 "eigenschaften": [
-"fertigstellung",
-"nutzung_1945",
-"ueberquerung",
-"zerstoerung"
+"eingemeindung",
+"status"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/077": {
-"entitaet": "bauwerk",
-"bezeichnung": "Neue Elbebrücke und nördliche Ortsumfahrung",
+"entitaet": "ortsteil",
+"bezeichnung": "Langensalzwedel",
 "eigenschaften": [
-"bauzeit",
-"grund",
-"superlativ"
+"eingemeindung",
+"status"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/078": {
-"entitaet": "bundesstrasse",
-"bezeichnung": "B 188",
+"entitaet": "ortsteil",
+"bezeichnung": "Miltern",
 "eigenschaften": [
-"frueher",
-"lage",
-"verbindung"
+"eingemeindung",
+"status"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/079": {
-"entitaet": "bundesstrasse",
-"bezeichnung": "B 107",
+"entitaet": "ortsteil",
+"bezeichnung": "Storkau",
 "eigenschaften": [
-"lage",
-"verbindung"
+"eingemeindung",
+"status"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/080": {
-"entitaet": "bahnstrecke",
-"bezeichnung": "Bahnstrecke Stendal–Tangermünde",
+"entitaet": "ortsteil",
+"bezeichnung": "Carlbau",
 "eigenschaften": [
-"betreiber_damals",
-"betreiber_heute",
-"grund_des_baus",
-"haltepunkte",
-"verbindung"
+"eingemeindung"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/081": {
-"entitaet": "bahnlinie",
-"bezeichnung": "Regionalbahnlinie RB33",
+"entitaet": "ortsteil",
+"bezeichnung": "Billberge",
 "eigenschaften": [
-"betreiber",
-"strecke"
+"beschreibung"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/082": {
-"entitaet": "fahrzeug",
-"bezeichnung": "Doppelstock-Schienenbus „Alma“",
+"entitaet": "sirenenanlage",
+"bezeichnung": "Sirenenanlage Miltern",
 "eigenschaften": [
-"betreiber",
-"hersteller"
+"bauform",
+"foerderung",
+"funktion",
+"grundlage",
+"reichweite",
+"standort"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/083": {
-"entitaet": "hafen",
-"bezeichnung": "Tangermünder Hafen (Elbhafen)",
+"entitaet": "gewerbegebiet",
+"bezeichnung": "Gewerbepark Tangermünde",
 "eigenschaften": [
-"gueterbahnhof"
+"branchen",
+"einschraenkung",
+"entfernung_a2",
+"entfernung_b188",
+"entfernung_elbe",
+"erschliessung",
+"flaeche_brutto",
+"flaeche_netto",
+"gewerbesteuerhebesatz",
+"grundflaechenzahl",
+"lage",
+"verfuegbare_flaeche"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/084": {
-"entitaet": "bahnstrecke",
-"bezeichnung": "Berlin-Lehrter Eisenbahn",
+"entitaet": "wirtschaftsstandort",
+"bezeichnung": "Wirtschaftsstandort Tangermünde",
 "eigenschaften": [
-"tangermuende"
+"bedeutung_fuer_ort",
+"charakter",
+"funktion"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/085": {
-"entitaet": "bahnstrecke",
-"bezeichnung": "Kleinbahn Tangermünde–Lüderitz",
+"entitaet": "industriegebiet",
+"bezeichnung": "Industrie- und Wohngebiete im Norden der Stadt",
 "eigenschaften": [
-"verbindung"
+"entstehung",
+"lage"
 ],
 "berichtigungen": 0
 },
@@ -255197,616 +254979,679 @@
 "entitaet": "betrieb",
 "bezeichnung": "Zuckerraffinerie Tangermünde",
 "eigenschaften": [
-"gruendung",
-"superlativ",
-"zuckergeschaeft_heute"
+"abriss",
+"bedeutung_fuer_ort",
+"gruender",
+"grund_bahnstrecke",
+"heute",
+"schokolade"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/087": {
-"entitaet": "betrieb",
-"bezeichnung": "Ehemalige Schokoladenfabrik Tangermünde",
-"eigenschaften": [
-"abriss"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/088": {
 "entitaet": "produkt",
-"bezeichnung": "Schokolade „Feodora“",
+"bezeichnung": "Schokolade \"Feodora\"",
 "eigenschaften": [
 "hersteller",
 "heute"
 ],
 "berichtigungen": 0
 },
+"542-tangermuende/088": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Friedrich Theodor Meyer (1796–1884)",
+"eigenschaften": [
+"beruf",
+"lebensdaten"
+],
+"berichtigungen": 0
+},
 "542-tangermuende/089": {
 "entitaet": "betrieb",
-"bezeichnung": "DE-VAU-GE Gesundkostwerk",
+"bezeichnung": "DE-VAU-GE Produktionsstätte Tangermünde",
 "eigenschaften": [
+"bedeutung_fuer_ort",
 "branche"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/090": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Friedrich Theodor Meyer (1796-1884)",
+"entitaet": "betrieb",
+"bezeichnung": "Klärwerk Tangermünde",
 "eigenschaften": [
-"lebensdaten",
-"taetigkeit"
+"beschreibung"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/091": {
-"entitaet": "bauwerk",
-"bezeichnung": "Diesterweg-Gymnasium",
-"eigenschaften": [
-"bauzeit",
-"schulart"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/092": {
-"entitaet": "schule",
-"bezeichnung": "Sekundarschule „Hinrich Brunsberg“",
-"eigenschaften": [],
-"berichtigungen": 0
-},
-"542-tangermuende/093": {
-"entitaet": "schule",
-"bezeichnung": "Grundschule Tangermünde",
-"eigenschaften": [],
-"berichtigungen": 0
-},
-"542-tangermuende/094": {
-"entitaet": "schule",
-"bezeichnung": "Privatschule Tangermünde",
-"eigenschaften": [],
-"berichtigungen": 0
-},
-"542-tangermuende/095": {
-"entitaet": "verein",
-"bezeichnung": "TSV Tangermünde 1990 e. V.",
-"eigenschaften": [
-"bekannt_durch",
-"superlativ"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/096": {
-"entitaet": "veranstaltung",
-"bezeichnung": "Nährstangenturnier (Judo)",
-"eigenschaften": [
-"bekanntheit",
-"veranstalter"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/097": {
-"entitaet": "verein",
-"bezeichnung": "FSV Saxonia Tangermünde",
+"entitaet": "fest",
+"bezeichnung": "Tangermünder Töpfermarkt",
 "eigenschaften": [
 "bedeutung_fuer_ort",
-"gruendung",
-"mitglieder",
-"sportart"
-],
-"berichtigungen": 0
-},
-"542-tangermuende/098": {
-"entitaet": "veranstaltung",
-"bezeichnung": "Tangermünder Elbdeichmarathon",
-"eigenschaften": [
-"angebot",
-"einordnung",
-"rhythmus",
+"charakter",
+"gruender",
+"kulisse",
+"organisation",
+"reichweite",
 "teilnehmer"
 ],
 "berichtigungen": 0
 },
-"542-tangermuende/099": {
-"entitaet": "film",
-"bezeichnung": "TV-Krimis von Werner Toelcke",
+"542-tangermuende/092": {
+"entitaet": "fest",
+"bezeichnung": "Tangermünder Burgfest",
 "eigenschaften": [
-"drehort"
+"auflage",
+"beschreibung"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/093": {
+"entitaet": "fest",
+"bezeichnung": "22. Altmärkisches Heimatfest",
+"eigenschaften": [
+"bedeutung_fuer_ort",
+"erstmals_gastgeber",
+"motto",
+"partner",
+"rhythmus"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/094": {
+"entitaet": "drehort",
+"bezeichnung": "Filmkulisse Tangermünde",
+"eigenschaften": [
+"beschreibung",
+"filme"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/095": {
+"entitaet": "bahnstrecke",
+"bezeichnung": "Bahnstrecke Stendal–Tangermünde",
+"eigenschaften": [
+"betreiber_frueher",
+"betreiber_heute",
+"geschichte_1871",
+"takt",
+"verbindung"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/096": {
+"entitaet": "bahnhof",
+"bezeichnung": "Haltepunkt Tangermünde",
+"eigenschaften": [
+"bedienung"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/097": {
+"entitaet": "bahnhof",
+"bezeichnung": "Haltepunkt Tangermünde West",
+"eigenschaften": [
+"bedienung"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/098": {
+"entitaet": "schienenbus",
+"bezeichnung": "Alma",
+"eigenschaften": [
+"taufname",
+"typ"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/099": {
+"entitaet": "bahnstrecke",
+"bezeichnung": "Kleinbahn Tangermünde–Lüderitz",
+"eigenschaften": [
+"verbindung"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/100": {
-"entitaet": "film",
-"bezeichnung": "Rotfuchs (DEFA)",
+"entitaet": "hafen",
+"bezeichnung": "Tangermünder Elbhafen",
 "eigenschaften": [
-"darsteller",
-"drehort"
+"bedeutung_fuer_ort",
+"geschichte"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/101": {
-"entitaet": "film",
-"bezeichnung": "LEO – Ein fast perfekter Typ (Kinderserie)",
+"entitaet": "hafen",
+"bezeichnung": "Hafenpromenade",
 "eigenschaften": [
-"drehort"
+"bedeutung_fuer_ort"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/102": {
-"entitaet": "film",
-"bezeichnung": "Das Traumpaar",
+"entitaet": "bruecke",
+"bezeichnung": "Alte Elbbrücke",
 "eigenschaften": [
-"darsteller",
-"drehort"
+"bedeutung",
+"fertigstellung",
+"nachkriegs_nutzung",
+"zerstoerung"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/103": {
-"entitaet": "film",
-"bezeichnung": "Die Kinder meines Bruders (Fernsehfilm)",
+"entitaet": "bruecke",
+"bezeichnung": "Neue Elbebrücke",
 "eigenschaften": [
-"drehort",
-"regie"
+"bauzeit",
+"bedeutung_fuer_ort"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/104": {
-"entitaet": "film",
-"bezeichnung": "Mit Herz und Holly (ZDF-Herzkino-Reihe, vier Fernsehfilme)",
+"entitaet": "strasse",
+"bezeichnung": "Bundesstraße 188",
 "eigenschaften": [
-"drehort"
+"anbindung",
+"geschichte",
+"verlauf"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/105": {
-"entitaet": "partnerstadt",
-"bezeichnung": "Städtepartnerschaften",
+"entitaet": "strasse",
+"bezeichnung": "Bundesstraße 107",
 "eigenschaften": [
-"anzahl"
+"anbindung",
+"verlauf"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/106": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Johann von Buch",
+"entitaet": "verein",
+"bezeichnung": "TSV Tangermünde 1990 e. V.",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"bedeutung_fuer_ort",
+"besonderheit"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/107": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Friedrich II.",
+"entitaet": "verein",
+"bezeichnung": "FSV Saxonia Tangermünde",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"beschreibung",
+"gruendung",
+"mitglieder"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/108": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Albrecht Achilles",
+"entitaet": "lauf_veranstaltung",
+"bezeichnung": "Tangermünder Elbdeichmarathon",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"angebot",
+"bedeutung_fuer_ort",
+"rhythmus"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/109": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Magdalena",
+"entitaet": "bad",
+"bezeichnung": "Freibad Tangermünde",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"traeger_unterstuetzung"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/110": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Johann Dietrich Sprecher",
+"entitaet": "partnerstadt",
+"bezeichnung": "Lich",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"land"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/111": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Carl Lebrecht Noething",
+"entitaet": "partnerstadt",
+"bezeichnung": "Minden",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"land"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/112": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Samuel Gottfried Borsche",
+"entitaet": "partnerstadt",
+"bezeichnung": "Tavarnelle Val di Pesa",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"land"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/113": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Ludwig von Borstell",
+"entitaet": "partnerstadt",
+"bezeichnung": "Wissembourg (Weißenburg)",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"land"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/114": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Johann Friedrich Kolle",
+"bezeichnung": "Johann von Buch",
 "eigenschaften": [
-"bezug",
+"beruf",
 "lebensdaten",
-"taetigkeit"
+"werk"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/115": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Friedrich Ludwig III. Truchsess zu Waldburg",
+"bezeichnung": "Friedrich II. (Kurfürst von Brandenburg)",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"amt",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/116": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Ludwig von Corvin-Wiersbitzky",
+"bezeichnung": "Albrecht Achilles",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"amt",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/117": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Wilhelm Floto",
+"bezeichnung": "Magdalena",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"amt",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/118": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Max Rötger",
+"bezeichnung": "Johann Dietrich Sprecher",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/119": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Wilhelm von Becker",
+"bezeichnung": "Carl Lebrecht Noething",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/120": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Conrad Steinbrecht",
+"bezeichnung": "Samuel Gottfried Borsche",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/121": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Carl Hartwich",
+"bezeichnung": "Ludwig von Borstell",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/122": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Carl Heins",
+"bezeichnung": "Johann Friedrich Kolle",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/123": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Friedrich Theodor Meyer (1870-1928)",
+"bezeichnung": "Friedrich Ludwig III. Truchsess zu Waldburg",
 "eigenschaften": [
-"bezug",
-"ehrung",
-"lebensdaten",
-"taetigkeit"
+"bedeutung",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/124": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Wilhelm Bartz",
+"bezeichnung": "Ludwig von Corvin-Wiersbitzky",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/125": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Fritz Schröder",
+"bezeichnung": "Wilhelm Floto",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/126": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Konrad Meyer",
+"bezeichnung": "Max Rötger",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/127": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Walter Meyer",
+"bezeichnung": "Wilhelm von Becker",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/128": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Dietrich Neumann",
+"bezeichnung": "Conrad Steinbrecht",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/129": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Hansgünter Meyer",
+"bezeichnung": "Carl Hartwich",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/130": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Burghard Stück",
+"bezeichnung": "Carl Heins",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/131": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Reinhold Haberlandt",
+"bezeichnung": "Friedrich Theodor Meyer (1870–1928)",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"beruf",
+"ehrung",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/132": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Almuth Berger",
+"bezeichnung": "Wilhelm Bartz",
 "eigenschaften": [
-"bezug",
-"geburtsjahr",
-"taetigkeit"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/133": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Falco Werkentin",
+"bezeichnung": "Fritz Schröder",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/134": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Andreas Mehl",
+"bezeichnung": "Konrad Meyer",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/135": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Wolf D. Hartmann",
+"bezeichnung": "Walter Meyer",
 "eigenschaften": [
-"bezug",
-"geburtsjahr",
-"taetigkeit"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/136": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Ingo Schulze",
+"bezeichnung": "Dietrich Neumann",
 "eigenschaften": [
-"bezug",
-"geburtsjahr",
-"taetigkeit"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/137": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Reinhard Weis",
+"bezeichnung": "Hansgünter Meyer",
 "eigenschaften": [
-"bezug",
-"geburtsjahr",
-"taetigkeit"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/138": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Michael Liwowski",
+"bezeichnung": "Burghard Stück",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/139": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Frank Lizureck",
+"bezeichnung": "Reinhold Haberlandt",
 "eigenschaften": [
-"bezug",
-"geburtsjahr",
-"taetigkeit"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/140": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Tatjana Meissner",
+"bezeichnung": "Almuth Berger",
 "eigenschaften": [
-"bezug",
-"geburtsjahr",
-"taetigkeit"
+"beruf",
+"geburtsjahr"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/141": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Laura Müller",
+"bezeichnung": "Falco Werkentin",
 "eigenschaften": [
-"bezug",
-"geburtsjahr",
-"taetigkeit"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/142": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Karl IV.",
+"bezeichnung": "Andreas Mehl",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"plan",
-"taetigkeit",
-"zweitsitz"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/143": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Friedrich I. von Brandenburg",
+"bezeichnung": "Wolf D. Hartmann",
 "eigenschaften": [
-"bezug",
-"lebensdaten",
-"taetigkeit"
+"beruf",
+"geburtsjahr"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/144": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Johann Cicero",
+"bezeichnung": "Ingo Schulze",
 "eigenschaften": [
-"bezug",
-"taetigkeit"
+"beruf",
+"geburtsjahr"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/145": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Johann III. von Blankenfelde",
+"bezeichnung": "Reinhard Weis",
 "eigenschaften": [
-"lebensdaten",
-"taetigkeit"
+"beruf",
+"geburtsjahr"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/146": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Otto von Grote",
+"bezeichnung": "Michael Liwowski",
 "eigenschaften": [
-"lebensdaten",
-"taetigkeit"
+"beruf",
+"lebensdaten"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/147": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Wilhelm Zahn",
+"bezeichnung": "Frank Lizureck",
 "eigenschaften": [
-"lebensdaten",
-"taetigkeit"
+"beruf",
+"geburtsjahr"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/148": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Wilhelm Mehl",
+"bezeichnung": "Tatjana Meissner",
 "eigenschaften": [
-"lebensdaten",
-"taetigkeit"
+"beruf",
+"geburtsjahr"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/149": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Fritz Hofmeister",
+"bezeichnung": "Laura Müller",
 "eigenschaften": [
-"lebensdaten",
-"taetigkeit"
+"beruf",
+"geburtsjahr"
 ],
 "berichtigungen": 0
 },
 "542-tangermuende/150": {
 "entitaet": "persoenlichkeit",
+"bezeichnung": "Wilhelm Zahn",
+"eigenschaften": [
+"beruf",
+"bezug",
+"lebensdaten"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/151": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Wilhelm Mehl",
+"eigenschaften": [
+"beruf",
+"bezug",
+"lebensdaten"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/152": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Johann III. von Blankenfelde",
+"eigenschaften": [
+"amt",
+"bezug",
+"lebensdaten"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/153": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Otto von Grote",
+"eigenschaften": [
+"amt",
+"lebensdaten",
+"mitgliedschaft"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/154": {
+"entitaet": "persoenlichkeit",
 "bezeichnung": "Ulrich Siegmund",
 "eigenschaften": [
+"beruf",
 "geburtsjahr",
-"taetigkeit",
 "wohnort"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/155": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Ernst Drong und Fritz Schulenburg",
+"eigenschaften": [
+"beschreibung"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/156": {
+"entitaet": "ereignis",
+"bezeichnung": "Eingemeindung von sieben Orten nach Tangermünde",
+"eigenschaften": [
+"beteiligte_orte",
+"datum",
+"folge"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/157": {
+"entitaet": "museum",
+"bezeichnung": "Schulzens Zeitreise",
+"eigenschaften": [
+"beschreibung"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/158": {
+"entitaet": "museum",
+"bezeichnung": "Kupferschmiedemuseum Tangermünde",
+"eigenschaften": [
+"beschreibung"
+],
+"berichtigungen": 0
+},
+"542-tangermuende/159": {
+"entitaet": "tierwelt",
+"bezeichnung": "Schlussfolgerung",
+"eigenschaften": [
+"beschreibung"
 ],
 "berichtigungen": 0
 },
@@ -255814,363 +255659,286 @@
 "entitaet": "ort",
 "bezeichnung": "Hämerten",
 "eigenschaften": [
-"  bundesland",
-"  entfernung_stendal",
-"  entfernung_tangermuende",
-"  lage_gewaesser",
-"  landkreis",
-"  landschaft",
-"  nachbarorte",
-"  ortsart",
-"  ortschaftsgliederung",
-"  siedlungsform"
+"bauform",
+"bundesland",
+"entfernung_stendal",
+"entfernung_tangermuende",
+"erste_erwaehnung",
+"gruendung_vermutung",
+"gruendung_vermutung_2",
+"ist_ortsteil_von",
+"lage",
+"landkreis",
+"nachbarorte",
+"namensherkunft",
+"ortsart"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/002": {
-"entitaet": "ort",
-"bezeichnung": "Hämerten",
+"entitaet": "bevoelkerung",
+"bezeichnung": "bevoelkerung",
 "eigenschaften": [
-"  ersterwaehnung",
-"  gruendung_hypothese",
-"  weitere_namensformen"
+"einwohner_1946",
+"einwohner_2023"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/003": {
-"entitaet": "ort",
-"bezeichnung": "Hämerten",
+"entitaet": "wohnplatz",
+"bezeichnung": "Bahnhof Hämerten",
 "eigenschaften": [
-"  bedeutung_name",
-"  gruendung_durch",
-"  namensherkunft"
+"art",
+"bahnverbindung",
+"zugehoerigkeit"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/004": {
-"entitaet": "ort",
-"bezeichnung": "Hämerten",
+"entitaet": "fluss",
+"bezeichnung": "Elbe",
 "eigenschaften": [
-"  besitz_halbes_dorf"
+"bedeutung_fuer_ort",
+"lage_zum_ort"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/005": {
-"entitaet": "ort",
-"bezeichnung": "Hämerten",
+"entitaet": "schutzgebiet",
+"bezeichnung": "FFH-Gebiet Elbaue zwischen Derben und Schönhausen",
 "eigenschaften": [
-"  ortschaftsverfassung",
-"  zugehoerigkeit"
+"art",
+"lage",
+"teil_von"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/006": {
-"entitaet": "ort",
-"bezeichnung": "Hämerten",
+"entitaet": "deich",
+"bezeichnung": "Elbedeich bei Hämerten",
 "eigenschaften": [
-"  verwaltungsgeschichte"
+"bedeutung_fuer_ort",
+"deichbruch",
+"deichordnung_altmark",
+"lastenverteilung",
+"zeugnis"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/007": {
-"entitaet": "eingemeindung",
-"bezeichnung": "Eingemeindung der Gemeinde Hämerten nach Tangermünde",
+"entitaet": "kirche",
+"bezeichnung": "evangelische Dorfkirche Hämerten",
 "eigenschaften": [
-"  aufnehmende_stadt",
-"  gemeinderatsbeschluss",
-"  genehmigung",
-"  vorher",
-"  wirksam_ab"
+"bauform",
+"baumaterial",
+"dachwerk_faelldatum",
+"standort",
+"superlativ"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/008": {
-"entitaet": "ortschaftsrat",
-"bezeichnung": "Ortschaftsrat Hämerten",
+"entitaet": "kirchengemeinde",
+"bezeichnung": "evangelische Kirchengemeinde Hämerten",
 "eigenschaften": [
-"  mitglieder"
+"aelteste_kirchenbuecher",
+"status"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/009": {
-"entitaet": "ortschaftsratswahl",
-"bezeichnung": "Ortschaftsratswahl 2024",
+"entitaet": "pfarrei",
+"bezeichnung": "Pfarrei St. Elisabeth",
 "eigenschaften": [
-"  abgegebene_stimmen",
-"  datum",
-"  gewaehlte_ortschaftsraete",
-"  gewaehlte_ortschaftsraetinnen",
-"  sieger",
-"  wahlberechtigte",
-"  wahlbeteiligung"
+"sitz",
+"zustaendig_fuer"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/010": {
-"entitaet": "ortsbuergermeister",
-"bezeichnung": "Astrid Baklarz",
+"entitaet": "friedhof",
+"bezeichnung": "Ortsfriedhof Hämerten",
 "eigenschaften": [
-"  amt",
-"  gewaehlt"
+"kirche",
+"umgebung"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/011": {
-"entitaet": "ortsbuergermeister",
-"bezeichnung": "Christine Bahr",
+"entitaet": "denkmal",
+"bezeichnung": "Kriegerdenkmal",
 "eigenschaften": [
-"  amt"
+"standort",
+"zweck"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/012": {
-"entitaet": "buergermeister",
-"bezeichnung": "Annedore Voß",
+"entitaet": "denkmal",
+"bezeichnung": "preußischer Rundsockelstein",
 "eigenschaften": [
-"  superlativ"
+"schutzstatus"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/013": {
-"entitaet": "einwohnerentwicklung",
-"bezeichnung": "Einwohnerentwicklung Hämerten",
+"entitaet": "denkmal",
+"bezeichnung": "preußischer Ganzmeilenobelisk",
 "eigenschaften": [
-"  einwohner_1734",
-"  einwohner_1801",
-"  einwohner_1925",
-"  einwohner_1946",
-"  einwohner_1993",
-"  einwohner_2006",
-"  einwohner_2010",
-"  einwohner_2023"
+"schutzstatus"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/014": {
-"entitaet": "kirchengemeinde",
-"bezeichnung": "Evangelische Kirchengemeinde Hämerten",
+"entitaet": "sage",
+"bezeichnung": "Sage von den Riesen an der Elbe",
 "eigenschaften": [
-"  betreut_durch",
-"  frueher"
+"erzaehlt_von",
+"inhalt",
+"namensherkunft"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/015": {
-"entitaet": "kirchenbuch",
-"bezeichnung": "Kirchenbücher der Kirchengemeinde Hämerten",
+"entitaet": "bruecke",
+"bezeichnung": "Elbebrücke Hämerten",
 "eigenschaften": [
-"  aelteste_ueberlieferte_kirchenbuecher"
+"art",
+"superlativ",
+"verkehrswege"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/016": {
-"entitaet": "pfarrei",
-"bezeichnung": "St. Elisabeth (Tangermünde)",
+"entitaet": "faehre",
+"bezeichnung": "fiskalische Fähranstalt bei Hämerten",
 "eigenschaften": [
-"  bistum",
-"  dekanat",
-"  zustaendig_fuer"
+"betrieb_eingestellt"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/017": {
-"entitaet": "kirche",
-"bezeichnung": "Evangelische Dorfkirche Hämerten",
+"entitaet": "ritterhof",
+"bezeichnung": "Ritterhof Hämerten",
 "eigenschaften": [
-"  bauform",
-"  bauweise",
-"  faelldatum_eichendachwerk",
-"  lage",
-"  superlativ"
+"besitzer",
+"schicksal"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/018": {
-"entitaet": "friedhof",
-"bezeichnung": "Ortsfriedhof Hämerten",
+"entitaet": "grundherrschaft",
+"bezeichnung": "Familie von Itzenplitz auf Jerchel",
 "eigenschaften": [
-"  einfassung",
-"  lage"
+"besitz",
+"patronatsrecht"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/019": {
-"entitaet": "denkmal",
-"bezeichnung": "Kriegerdenkmal Hämerten",
+"entitaet": "plünderung",
+"bezeichnung": "plünderung",
 "eigenschaften": [
-"  gedenken_an",
-"  standort"
+"ausloeser",
+"beschreibung",
+"zeitraum"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/020": {
-"entitaet": "denkmal",
-"bezeichnung": "Preußischer Rundsockelstein",
+"entitaet": "graeberfeld",
+"bezeichnung": "La-Tène-Zeit-Gräberfeld auf dem Hermsberge",
 "eigenschaften": [
-"  schutz"
+"ausgrabung_1903",
+"dokumentation",
+"epoche",
+"lage",
+"vorgeschichte"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/021": {
-"entitaet": "denkmal",
-"bezeichnung": "Preußischer Ganzmeilenobelisk",
+"entitaet": "grabhuegel",
+"bezeichnung": "grabhuegel",
 "eigenschaften": [
-"  schutz"
+"anzahl",
+"deutung",
+"erstmals_berichtet"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/022": {
-"entitaet": "sage",
-"bezeichnung": "Sage von den Riesen an der Elbe",
+"entitaet": "fundstelle",
+"bezeichnung": "spätrömische Funde Hämerten",
 "eigenschaften": [
-"  erzaehlt_von",
-"  inhalt",
-"  namensherkunft"
+"aufbewahrung",
+"funde",
+"zeitraum"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/023": {
-"entitaet": "deich",
-"bezeichnung": "Elbedeich bei Hämerten",
+"entitaet": "fundstelle",
+"bezeichnung": "slawische Grubenhäuser Hämerten",
 "eigenschaften": [
-"  bedeutung_fuer_ort",
-"  deichordnung",
-"  grund_lastenverteilung"
+"fund",
+"zeitraum"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/024": {
-"entitaet": "hochwasser",
-"bezeichnung": "Elbhochwasser 1425",
+"entitaet": "eingemeindung",
+"bezeichnung": "eingemeindung",
 "eigenschaften": [
-"  folge",
-"  jahr",
-"  zeugnis"
+"aufnehmende_stadt",
+"beschluss_gemeinderat",
+"genehmigt_durch",
+"ortschaftsverfassung",
+"verwaltungsgemeinschaft"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/025": {
-"entitaet": "ereignis",
-"bezeichnung": "Plünderung im Dreißigjährigen Krieg",
+"entitaet": "ortschaftsrat",
+"bezeichnung": "Ortschaftsrat Hämerten",
 "eigenschaften": [
-"  betroffen",
-"  taeter",
-"  zeit"
+"gruendung_mitglieder",
+"wahl_2024_sieger",
+"wahl_2024_sitze",
+"wahl_2024_wahlberechtigte",
+"wahl_2024_wahlbeteiligung"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/026": {
-"entitaet": "ritterhof",
-"bezeichnung": "Ritterhof in Hämerten",
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Astrid Baklarz",
 "eigenschaften": [
-"  besitzer",
-"  besitzwechsel"
+"amt"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/027": {
-"entitaet": "ritterhof",
-"bezeichnung": "zwei später gegründete Ritterhöfe derer von Buchholz",
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Christine Bahr",
 "eigenschaften": [
-"  anzahl",
-"  besitzwechsel"
+"amt"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/028": {
-"entitaet": "patronatsrecht",
-"bezeichnung": "Patronatsrecht über die Kirche Hämerten",
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Annedore Voß",
 "eigenschaften": [
-"  inhaber"
+"amt"
 ],
 "berichtigungen": 0
 },
 "543-haemerten/029": {
-"entitaet": "faehre",
-"bezeichnung": "Fiskalische Fähranstalt bei Hämerten",
+"entitaet": "verein",
+"bezeichnung": "Altmärker Motorsportfreunde Tangermünde e.V.",
 "eigenschaften": [
-"  betrieb_eingestellt"
-],
-"berichtigungen": 0
-},
-"543-haemerten/030": {
-"entitaet": "eisenbahnbruecke",
-"bezeichnung": "Elbebrücke Hämerten",
-"eigenschaften": [
-"  inbetriebnahme",
-"  superlativ",
-"  ueberquert"
-],
-"berichtigungen": 0
-},
-"543-haemerten/031": {
-"entitaet": "bahnhof",
-"bezeichnung": "Bahnhof Hämerten",
-"eigenschaften": [
-"  betreiber",
-"  regionalbahnlinie",
-"  takt",
-"  verlauf"
-],
-"berichtigungen": 0
-},
-"543-haemerten/032": {
-"entitaet": "schutzgebiet",
-"bezeichnung": "FFH-Gebiet Elbaue zwischen Derben und Schönhausen",
-"eigenschaften": [
-"  lage",
-"  teil_von",
-"  typ"
-],
-"berichtigungen": 0
-},
-"543-haemerten/033": {
-"entitaet": "radweg",
-"bezeichnung": "Elberadweg",
-"eigenschaften": [
-"  lage_ort"
-],
-"berichtigungen": 0
-},
-"543-haemerten/034": {
-"entitaet": "grabhuegel",
-"bezeichnung": "Zwei Grabhügel bei Hämerten",
-"eigenschaften": [
-"  anzahl",
-"  deutung",
-"  erwaehnung"
-],
-"berichtigungen": 0
-},
-"543-haemerten/035": {
-"entitaet": "graeberfeld",
-"bezeichnung": "La-Tène-Zeit-Gräberfeld auf dem Hermsberge",
-"eigenschaften": [
-"  ausgrabung",
-"  befunde",
-"  fruehere_grabung",
-"  lage",
-"  zeit"
-],
-"berichtigungen": 0
-},
-"543-haemerten/036": {
-"entitaet": "fund",
-"bezeichnung": "Spätrömische Funde Hämerten",
-"eigenschaften": [
-"  geborgen",
-"  gegenstaende",
-"  verbleib",
-"  zeit"
-],
-"berichtigungen": 0
-},
-"543-haemerten/037": {
-"entitaet": "fund",
-"bezeichnung": "Slawische Grubenhäuser",
-"eigenschaften": [
-"  datierung",
-"  entdeckt"
+"sitz"
 ],
 "berichtigungen": 0
 },
@@ -256178,10 +255946,13 @@
 "entitaet": "ort",
 "bezeichnung": "Schönhausen (Elbe)",
 "eigenschaften": [
+"art",
 "bundesland",
 "entfernung_magdeburg",
+"historische_region",
 "lage_zur_elbe",
-"lage_zwischen_staedten",
+"lage_zwischen",
+"landkreis",
 "richtung_magdeburg"
 ],
 "berichtigungen": 0
@@ -256190,7 +255961,13 @@
 "entitaet": "ort",
 "bezeichnung": "Schönhausen (Elbe)",
 "eigenschaften": [
-"landkreis"
+"eigentum_bismarck_seit",
+"gruendung",
+"gruendung_durch",
+"grund_eigentumswechsel",
+"grund_zerstoerung",
+"zerstoerung",
+"zugehoerigkeit_nach_reformation"
 ],
 "berichtigungen": 0
 },
@@ -256198,8 +255975,8 @@
 "entitaet": "ort",
 "bezeichnung": "Schönhausen (Elbe)",
 "eigenschaften": [
-"gueltig_bis_jahr",
-"zugehoerigkeit_tangermuendescher_kreis"
+"einwohner",
+"stichtag"
 ],
 "berichtigungen": 0
 },
@@ -256207,7 +255984,8 @@
 "entitaet": "ort",
 "bezeichnung": "Schönhausen (Elbe)",
 "eigenschaften": [
-"zugehoerigkeit"
+"hoechste_einwohnerzahl",
+"jahr_hoechstwert"
 ],
 "berichtigungen": 0
 },
@@ -256215,7 +255993,9 @@
 "entitaet": "ort",
 "bezeichnung": "Schönhausen (Elbe)",
 "eigenschaften": [
-"zugehoerigkeit"
+"anteil_evangelisch",
+"anteil_katholisch",
+"einwohner"
 ],
 "berichtigungen": 0
 },
@@ -256223,335 +256003,101 @@
 "entitaet": "ort",
 "bezeichnung": "Schönhausen (Elbe)",
 "eigenschaften": [
-"eingegliedert_in"
+"bevoelkerungsanstieg",
+"grund_anstieg"
 ],
 "berichtigungen": 0
 },
 "544-schoenhausen/007": {
-"entitaet": "ort",
-"bezeichnung": "Schönhausen (Elbe)",
+"entitaet": "verwaltungszugehoerigkeit",
+"bezeichnung": "Tangermündescher Kreis (Altmark)",
 "eigenschaften": [
-"zugehoerigkeit",
-"zugehoerigkeit_ddr_bezirk"
+"zugehoerigkeit"
 ],
 "berichtigungen": 0
 },
 "544-schoenhausen/008": {
-"entitaet": "verbandsgemeinde",
-"bezeichnung": "Elbe-Havel-Land",
+"entitaet": "verwaltungszugehoerigkeit",
+"bezeichnung": "Kurmark",
 "eigenschaften": [
-"sitz",
-"weitere_gemeinden"
+"zugehoerigkeit"
 ],
 "berichtigungen": 0
 },
 "544-schoenhausen/009": {
-"entitaet": "gutsbezirk",
-"bezeichnung": "Gutsbezirk Schönhausen",
+"entitaet": "verwaltungszugehoerigkeit",
+"bezeichnung": "Kreis Jerichow II (später Landkreis Jerichow II)",
 "eigenschaften": [
-"aufgegangen",
-"entstehung"
+"zugehoerigkeit"
 ],
 "berichtigungen": 0
 },
 "544-schoenhausen/010": {
-"entitaet": "exklave",
-"bezeichnung": "Exklave des Gutsbezirks Schönhausen",
+"entitaet": "verwaltungszugehoerigkeit",
+"bezeichnung": "Landkreis Genthin",
 "eigenschaften": [
-"flaeche",
-"zugehoerig_zu"
+"zugehoerigkeit"
 ],
 "berichtigungen": 0
 },
 "544-schoenhausen/011": {
-"entitaet": "ort",
-"bezeichnung": "Schönhausen (Elbe)",
+"entitaet": "verwaltungszugehoerigkeit",
+"bezeichnung": "Kreis Havelberg",
 "eigenschaften": [
-"gruendung",
-"gruendung_durch"
+"ab_1990",
+"zugehoerigkeit",
+"zwischen_1952_und_1990"
 ],
 "berichtigungen": 0
 },
 "544-schoenhausen/012": {
-"entitaet": "ort",
-"bezeichnung": "Schönhausen (Elbe)",
+"entitaet": "verwaltungszugehoerigkeit",
+"bezeichnung": "Landkreis Stendal",
 "eigenschaften": [
-"herrschaft_nach_reformation"
+"grund",
+"zugehoerigkeit"
 ],
 "berichtigungen": 0
 },
 "544-schoenhausen/013": {
-"entitaet": "ort",
-"bezeichnung": "Schönhausen (Elbe)",
+"entitaet": "gutsbezirk",
+"bezeichnung": "Gutsbezirk Schönhausen",
 "eigenschaften": [
-"eigentuemer",
-"grund_eigentumswechsel"
+"ende",
+"entstehung"
 ],
 "berichtigungen": 0
 },
 "544-schoenhausen/014": {
-"entitaet": "zerstoerung",
-"bezeichnung": "Zerstörung im Dreißigjährigen Krieg",
+"entitaet": "nachbargemeinde",
+"bezeichnung": "Fischbeck",
 "eigenschaften": [
-"ausmass",
-"betroffen",
-"jahr",
-"verursacher"
+"exklave_zugeschlagen",
+"historische_region",
+"lage",
+"verbindung"
 ],
 "berichtigungen": 0
 },
 "544-schoenhausen/015": {
-"entitaet": "familie",
-"bezeichnung": "Familie von Bismarck",
+"entitaet": "verbandsgemeinde",
+"bezeichnung": "Elbe-Havel-Land",
 "eigenschaften": [
-"besitz_in_schoenhausen",
-"grablege"
+"verwaltungssitz",
+"weitere_mitgliedsgemeinden"
 ],
 "berichtigungen": 0
 },
 "544-schoenhausen/016": {
-"entitaet": "schloss",
-"bezeichnung": "Schloss I",
+"entitaet": "ortsteil",
+"bezeichnung": "Hohengöhren",
 "eigenschaften": [
-"abriss",
-"bauherr",
-"enteignung",
-"erhalten_teil",
-"fertigstellung",
-"geburtsort_von",
-"grund_sprengung"
+"eingemeindung",
+"zugehoerigkeit"
 ],
 "berichtigungen": 0
 },
 "544-schoenhausen/017": {
-"entitaet": "gebaeude",
-"bezeichnung": "Torhaus",
-"eigenschaften": [
-"beherbergt",
-"grund_erhalt",
-"teil_von"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/018": {
-"entitaet": "rittergut",
-"bezeichnung": "Rittergut Schönhausen I",
-"eigenschaften": [
-"enteignung",
-"flaeche",
-"uebernahme",
-"zugehoeriger_park"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/019": {
-"entitaet": "rittergut",
-"bezeichnung": "Rittergut Schönhausen II",
-"eigenschaften": [
-"erinnerung_an_park",
-"flaeche"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/020": {
-"entitaet": "schloss",
-"bezeichnung": "Schloss II",
-"eigenschaften": [
-"bauherr",
-"bauzeit_beginn"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/021": {
-"entitaet": "schloss",
-"bezeichnung": "Schloss II",
-"eigenschaften": [
-"eigentuemer",
-"grund_eigentumswechsel",
-"vorher"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/022": {
-"entitaet": "schloss",
-"bezeichnung": "Schloss II",
-"eigenschaften": [
-"eigentuemer"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/023": {
-"entitaet": "schloss",
-"bezeichnung": "Schloss II",
-"eigenschaften": [
-"eigentuemer",
-"erwerb",
-"grund_schenkung"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/024": {
-"entitaet": "schloss",
-"bezeichnung": "Schloss II",
-"eigenschaften": [
-"nutzung_als_schule",
-"nutzung_heute",
-"zustand"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/025": {
-"entitaet": "museum",
-"bezeichnung": "Bismarck-Museum im Schloss I",
-"eigenschaften": [
-"bestand",
-"eingerichtet",
-"standort"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/026": {
-"entitaet": "museum",
-"bezeichnung": "Bismarck-Museum im Schloss II (historisch)",
-"eigenschaften": [
-"aufgeloest",
-"eingerichtet",
-"objekte_nach_wernigerode",
-"sammlung_teil_nach_aumuehle",
-"standort"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/027": {
-"entitaet": "park",
-"bezeichnung": "Barocker Park",
-"eigenschaften": [
-"enthaelt",
-"stil",
-"zugehoerigkeit"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/028": {
-"entitaet": "statue",
-"bezeichnung": "Herkules-Statue",
-"eigenschaften": [
-"material",
-"standort",
-"zustand"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/029": {
-"entitaet": "sage",
-"bezeichnung": "Schrotschuss auf die Herkules-Statue",
-"eigenschaften": [
-"betrifft",
-"grund_verschandelung",
-"ueberlieferung"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/030": {
-"entitaet": "friedhof",
-"bezeichnung": "Friedhof Schönhausen",
-"eigenschaften": [
-"erweitert_durch",
-"erweiterung_auf"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/031": {
-"entitaet": "kirche",
-"bezeichnung": "Dorfkirche St. Marien und Willebrord",
-"eigenschaften": [
-"baujahr",
-"material",
-"sanierung_kirchturm",
-"stil",
-"superlativ",
-"taufkirche_von",
-"zugehoerigkeit"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/032": {
-"entitaet": "kirche",
-"bezeichnung": "Katholische Kirche St. Michael (Trübenstraße)",
-"eigenschaften": [
-"architekt",
-"bauzeit",
-"benannt_nach",
-"entstehung_gottesdienststation",
-"grund_aufgabe",
-"grundsteinlegung",
-"letzte_heilige_messe",
-"naechste_katholische_kirche",
-"profanierung",
-"verkauf",
-"weihe",
-"zugehoerigkeit"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/033": {
-"entitaet": "pfarrbereich",
-"bezeichnung": "Pfarrbereich Schönhausen",
-"eigenschaften": [
-"kirchenkreis",
-"propstsprengel",
-"sitz",
-"weitere_gemeinden"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/034": {
-"entitaet": "ort",
-"bezeichnung": "Schönhausen (Elbe)",
-"eigenschaften": [
-"einwohner",
-"stand"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/035": {
-"entitaet": "ort",
-"bezeichnung": "Schönhausen (Elbe)",
-"eigenschaften": [
-"einwohnerentwicklung",
-"grund_anstieg_2005_2010"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/036": {
-"entitaet": "ort",
-"bezeichnung": "Schönhausen (Elbe)",
-"eigenschaften": [
-"einwohner_2014",
-"einwohner_2022"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/037": {
-"entitaet": "ort",
-"bezeichnung": "Schönhausen (Elbe)",
-"eigenschaften": [
-"anteil_evangelisch_2011",
-"anteil_katholisch_2011",
-"bezugsgroesse"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/038": {
-"entitaet": "ortsteil",
-"bezeichnung": "Hohengöhren",
-"eigenschaften": [
-"eingemeindet_am",
-"zugehoerigkeit"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/039": {
 "entitaet": "ortsteil",
 "bezeichnung": "Hohengöhren-Damm",
 "eigenschaften": [
@@ -256559,7 +256105,7 @@
 ],
 "berichtigungen": 0
 },
-"544-schoenhausen/040": {
+"544-schoenhausen/018": {
 "entitaet": "ortsteil",
 "bezeichnung": "Schönhausen-Damm",
 "eigenschaften": [
@@ -256567,146 +256113,281 @@
 ],
 "berichtigungen": 0
 },
-"544-schoenhausen/041": {
-"entitaet": "gemeinderat",
-"bezeichnung": "Gemeinderat Schönhausen",
+"544-schoenhausen/019": {
+"entitaet": "ortsteil",
+"bezeichnung": "Schönhausen (Ortsteil)",
 "eigenschaften": [
-"mitglieder"
+"einwohner"
 ],
 "berichtigungen": 0
 },
-"544-schoenhausen/042": {
-"entitaet": "kommunalwahl",
-"bezeichnung": "Kommunalwahl 2024",
-"eigenschaften": [
-"datum",
-"ergebnis_afd",
-"ergebnis_alternative_waehlerliste_schoenhausen",
-"ergebnis_cdu",
-"ergebnis_einzelbewerber_florian_tschofen",
-"ergebnis_einzelbewerber_ronald_jankowsky",
-"wahlbeteiligung"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/043": {
-"entitaet": "kommunalwahl",
-"bezeichnung": "Kommunalwahl 2019",
-"eigenschaften": [
-"ergebnis_alternative_waehlerliste_schoenhausen",
-"ergebnis_cdu",
-"ergebnis_die_linke",
-"ergebnis_fdp",
-"ergebnis_spd"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/044": {
+"544-schoenhausen/020": {
 "entitaet": "buergermeister",
 "bezeichnung": "Alfons Dobkowicz",
 "eigenschaften": [
-"amtszeit"
+"amt"
 ],
 "berichtigungen": 0
 },
-"544-schoenhausen/045": {
+"544-schoenhausen/021": {
 "entitaet": "buergermeister",
 "bezeichnung": "Holger Borowski",
 "eigenschaften": [
-"amtszeit",
+"amt",
+"grund_ruecktritt",
 "ruecktritt"
 ],
 "berichtigungen": 0
 },
-"544-schoenhausen/046": {
+"544-schoenhausen/022": {
 "entitaet": "buergermeister",
 "bezeichnung": "Jürgen Mund",
 "eigenschaften": [
-"amtszeit",
+"amt",
+"grund_ruecktritt",
 "partei",
 "ruecktritt",
 "wahl"
 ],
 "berichtigungen": 0
 },
-"544-schoenhausen/047": {
+"544-schoenhausen/023": {
 "entitaet": "buergermeister",
 "bezeichnung": "Maik Mund",
 "eigenschaften": [
+"amt",
 "amtszeit",
-"amtszeit_laenge",
 "partei",
 "wahl"
 ],
 "berichtigungen": 0
 },
-"544-schoenhausen/048": {
+"544-schoenhausen/024": {
+"entitaet": "gemeinderat",
+"bezeichnung": "Gemeinderat Schönhausen (Wahl 2024)",
+"eigenschaften": [
+"ergebnis",
+"kommunalwahl",
+"mitglieder",
+"wahlbeteiligung"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/025": {
+"entitaet": "gemeinderat",
+"bezeichnung": "Gemeinderat Schönhausen (Wahl 2019)",
+"eigenschaften": [
+"ergebnis",
+"mitglieder"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/026": {
 "entitaet": "wappen",
 "bezeichnung": "Wappen von Schönhausen",
 "eigenschaften": [
 "blasonierung",
+"gemeindefarben",
 "genehmigung",
 "grundlage",
 "neugestaltung"
 ],
 "berichtigungen": 0
 },
-"544-schoenhausen/049": {
-"entitaet": "gemeindefarben",
-"bezeichnung": "Gemeindefarben",
-"eigenschaften": [
-"farben",
-"herleitung"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/050": {
+"544-schoenhausen/027": {
 "entitaet": "flagge",
-"bezeichnung": "Gemeindeflagge",
+"bezeichnung": "Flagge von Schönhausen",
 "eigenschaften": [
-"farben",
-"mittig_belegt_mit",
-"streifung"
+"muster",
+"wappen"
 ],
 "berichtigungen": 0
 },
-"544-schoenhausen/051": {
+"544-schoenhausen/028": {
 "entitaet": "partnergemeinde",
 "bezeichnung": "Kirchlinteln",
 "eigenschaften": [
-"bundesland"
+"land",
+"partner_von"
 ],
 "berichtigungen": 0
 },
-"544-schoenhausen/052": {
-"entitaet": "bundesstrasse",
-"bezeichnung": "B 107",
+"544-schoenhausen/029": {
+"entitaet": "schloss",
+"bezeichnung": "Schloss I (Schloss Schönhausen I)",
 "eigenschaften": [
-"liegt_an_ort",
-"verlauf"
+"abriss",
+"bauherr",
+"enteignung",
+"fertigstellung",
+"flaeche_rittergut",
+"geburtsort_von",
+"grund_abriss",
+"rittergut"
 ],
 "berichtigungen": 0
 },
-"544-schoenhausen/053": {
+"544-schoenhausen/030": {
+"entitaet": "gebaeude",
+"bezeichnung": "Torhaus (Seitenflügel von Schloss I)",
+"eigenschaften": [
+"erhaltungsgrund",
+"heutige_nutzung",
+"zustand"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/031": {
+"entitaet": "schloss",
+"bezeichnung": "Schloss II",
+"eigenschaften": [
+"baubeginn",
+"bauherr",
+"bedeutung_fuer_ort",
+"eigentuemer_1830",
+"eigentuemer_1885",
+"grund_schenkung",
+"nutzung_heute",
+"rittergut_flaeche",
+"schule",
+"zustand"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/032": {
+"entitaet": "museum",
+"bezeichnung": "Bismarckmuseum",
+"eigenschaften": [
+"bestand",
+"eingerichtet",
+"standort"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/033": {
+"entitaet": "museum",
+"bezeichnung": "Bismarckmuseum (Vorläufer im Schloss II)",
+"eigenschaften": [
+"aufgeloest",
+"eingerichtet",
+"standort",
+"teilsammlung",
+"verbleib_objekte"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/034": {
+"entitaet": "park",
+"bezeichnung": "Barocker Park (Schloss I)",
+"eigenschaften": [
+"enthaelt",
+"stil",
+"zugehoerigkeit_frueher"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/035": {
+"entitaet": "park",
+"bezeichnung": "Park von Schloss II (ehemals)",
+"eigenschaften": [
+"status",
+"zeuge",
+"zugehoerigkeit_frueher"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/036": {
+"entitaet": "statue",
+"bezeichnung": "Herkulesstatue",
+"eigenschaften": [
+"material",
+"schaden",
+"standort",
+"ursache_schaden"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/037": {
+"entitaet": "gebaeude",
+"bezeichnung": "Gaertner-Haus",
+"eigenschaften": [
+"architektur",
+"urspruengliche_zweckbestimmung",
+"verwaltungsbezug"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/038": {
+"entitaet": "friedhof",
+"bezeichnung": "Friedhof Schönhausen",
+"eigenschaften": [
+"erweiterung"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/039": {
+"entitaet": "kirche",
+"bezeichnung": "Dorfkirche St. Marien und Willebrord",
+"eigenschaften": [
+"erbaut",
+"grablege",
+"kirchturm_sanierung",
+"stil",
+"superlativ",
+"taufkirche"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/040": {
+"entitaet": "pfarrbereich",
+"bezeichnung": "Pfarrbereich Schönhausen (evangelisch)",
+"eigenschaften": [
+"kirchenkreis",
+"mitgliedsorte",
+"propstsprengel",
+"sitz"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/041": {
+"entitaet": "kirche",
+"bezeichnung": "Katholische Kirche (Erzengel Michael)",
+"eigenschaften": [
+"anlass_gottesdienststation",
+"architekt",
+"bau_unterstuetzt_durch",
+"bauzeit",
+"grund_letzte_messe",
+"grundsteinlegung",
+"letzte_messe",
+"naechste_katholische_kirche",
+"patron",
+"profanierung",
+"verkauf",
+"weihe",
+"zugehoerigkeit"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/042": {
 "entitaet": "bahnhof",
 "bezeichnung": "Bahnhof Schönhausen (Elbe)",
 "eigenschaften": [
 "bedienung",
-"lage",
-"takt"
+"lage"
 ],
 "berichtigungen": 0
 },
-"544-schoenhausen/054": {
-"entitaet": "eisenbahnstrecke",
+"544-schoenhausen/043": {
+"entitaet": "bahnstrecke",
 "bezeichnung": "Berlin-Lehrter Eisenbahn",
 "eigenschaften": [
-"verlauf_am_ort"
+"lage"
 ],
 "berichtigungen": 0
 },
-"544-schoenhausen/055": {
-"entitaet": "eisenbahnstrecke",
+"544-schoenhausen/044": {
+"entitaet": "schnellfahrstrecke",
 "bezeichnung": "Schnellfahrstrecke Hannover–Berlin",
 "eigenschaften": [
 "halt_in_schoenhausen",
@@ -256714,7 +256395,16 @@
 ],
 "berichtigungen": 0
 },
-"544-schoenhausen/056": {
+"544-schoenhausen/045": {
+"entitaet": "strasse",
+"bezeichnung": "B 107",
+"eigenschaften": [
+"lage",
+"verlauf"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/046": {
 "entitaet": "buslinie",
 "bezeichnung": "Linie 900",
 "eigenschaften": [
@@ -256723,9 +256413,25 @@
 ],
 "berichtigungen": 0
 },
-"544-schoenhausen/057": {
-"entitaet": "unfall",
-"bezeichnung": "Eisenbahnunfall 1917",
+"544-schoenhausen/047": {
+"entitaet": "buslinie",
+"bezeichnung": "PlusBus (Bahn-Bus-Landesnetz Sachsen-Anhalt)",
+"eigenschaften": [
+"rolle"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/048": {
+"entitaet": "gewaesser",
+"bezeichnung": "Elbe",
+"eigenschaften": [
+"lage_zum_ort"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/049": {
+"entitaet": "ereignis",
+"bezeichnung": "Eisenbahnunfall 1917 (Zusammenstoß Sonderzug und Güterzug)",
 "eigenschaften": [
 "beteiligt",
 "datum",
@@ -256734,150 +256440,408 @@
 ],
 "berichtigungen": 0
 },
-"544-schoenhausen/058": {
+"544-schoenhausen/050": {
 "entitaet": "persoenlichkeit",
 "bezeichnung": "Georg Friedrich von Bismarck",
 "eigenschaften": [
+"beruf",
 "bezug",
-"funktion",
+"lebensdaten"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/051": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "August Adam Heinrich von Bismark",
+"eigenschaften": [
+"beruf",
+"bezug",
+"lebensdaten"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/052": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Karl Wilhelm Ferdinand von Bismarck",
+"eigenschaften": [
+"beruf",
+"bezug",
+"lebensdaten",
+"vater_von"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/053": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "August II. von Bismarck",
+"eigenschaften": [
+"bezug",
+"lebensdaten"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/054": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Bernhard von Bismarck",
+"eigenschaften": [
+"beruf",
+"bezug",
+"lebensdaten"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/055": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Otto von Bismarck",
+"eigenschaften": [
+"amt_in_schoenhausen",
+"beruf",
+"bezug",
+"familie_umzug",
+"geburtsdatum",
+"lebensdaten",
+"nach_tod_des_vaters_1845",
+"taufe",
+"weitere_stationen"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/056": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Busso von Bismarck",
+"eigenschaften": [
+"beruf",
+"bezug",
+"lebensdaten"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/057": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Alwin Belger",
+"eigenschaften": [
+"beruf",
+"bezug",
+"lebensdaten"
+],
+"berichtigungen": 0
+},
+"544-schoenhausen/058": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Hannah von Bredow",
+"eigenschaften": [
+"bezug",
+"haltung",
 "lebensdaten"
 ],
 "berichtigungen": 0
 },
 "544-schoenhausen/059": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "August Adam Heinrich von Bismark",
+"bezeichnung": "Otto Fürst von Bismarck",
 "eigenschaften": [
+"beruf",
 "bezug",
-"funktion",
 "lebensdaten"
 ],
 "berichtigungen": 0
 },
 "544-schoenhausen/060": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Karl Wilhelm Ferdinand von Bismarck",
+"bezeichnung": "Ernst August Gaertner",
 "eigenschaften": [
-"bezug",
-"funktion",
-"lebensdaten"
+"amt",
+"bedeutung_fuer_ort",
+"beruf",
+"ersteigerung_schloss_II",
+"lebensdaten",
+"leistung",
+"leistung_2",
+"nachfolger_schloss_II"
 ],
 "berichtigungen": 0
 },
 "544-schoenhausen/061": {
 "entitaet": "persoenlichkeit",
-"bezeichnung": "Bernhard von Bismarck",
-"eigenschaften": [
-"bezug",
-"funktion",
-"lebensdaten"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/062": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Otto von Bismarck",
-"eigenschaften": [
-"amt",
-"bezug",
-"familie_zieht_weg",
-"funktion",
-"geburt",
-"lebensdaten",
-"politische_stationen",
-"taufe",
-"uebernahme"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/063": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Busso von Bismarck",
-"eigenschaften": [
-"bezug",
-"funktion",
-"lebensdaten"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/064": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Alwin Belger",
-"eigenschaften": [
-"bezug",
-"funktion",
-"lebensdaten"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/065": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Hannah von Bredow",
-"eigenschaften": [
-"bezug",
-"funktion",
-"lebensdaten"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/066": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Otto Fürst von Bismarck",
-"eigenschaften": [
-"bezug",
-"funktion",
-"lebensdaten"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/067": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "Ernst August Gaertner",
-"eigenschaften": [
-"amt_uebernommen",
-"bedeutung_fuer_ort",
-"besitz",
-"bezug",
-"funktion",
-"lebensdaten",
-"wirken"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/068": {
-"entitaet": "gebaeude",
-"bezeichnung": "Gaertner-Haus",
-"eigenschaften": [
-"architektur",
-"ausstattung",
-"ehemalige_zweckbestimmung",
-"verwaltung_bismarckschen_guts"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/069": {
-"entitaet": "persoenlichkeit",
-"bezeichnung": "August Emil Gaertner",
-"eigenschaften": [
-"bezug",
-"uebernahme"
-],
-"berichtigungen": 0
-},
-"544-schoenhausen/070": {
-"entitaet": "persoenlichkeit",
 "bezeichnung": "Annett Louisan",
 "eigenschaften": [
+"beruf",
 "bezug",
-"funktion",
-"lebensdaten"
+"geburtsjahr"
 ],
 "berichtigungen": 0
 },
 "545-grosswudicke/001": {
-"entitaet": "",
-"bezeichnung": "",
-"eigenschaften": [],
+"entitaet": "ort",
+"bezeichnung": "ort",
+"eigenschaften": [
+"bewohnte_gemeindeteile",
+"bundesland",
+"gemarkung",
+"lage",
+"landkreis",
+"typ",
+"wohnplaetze"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/002": {
+"entitaet": "ort",
+"bezeichnung": "ort",
+"eigenschaften": [
+"gemeinde",
+"ist_ortsteil_von",
+"ortsverfassung"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/003": {
+"entitaet": "ort",
+"bezeichnung": "ort",
+"eigenschaften": [
+"einstufung"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/004": {
+"entitaet": "ort",
+"bezeichnung": "ort",
+"eigenschaften": [
+"anzahl_baudenkmale"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/005": {
+"entitaet": "bahnhof",
+"bezeichnung": "Bahnhof Großwudicke",
+"eigenschaften": [
+"betreiber",
+"linie",
+"strecke",
+"takt",
+"verlauf"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/006": {
+"entitaet": "verwaltungsakt",
+"bezeichnung": "Umbenennung von Wudicke in Großwudicke",
+"eigenschaften": [
+"betroffen",
+"datum",
+"ergebnis"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/007": {
+"entitaet": "verwaltungsakt",
+"bezeichnung": "Vereinigung von Gutsbezirk und Landgemeinde Großwudicke",
+"eigenschaften": [
+"beschreibung",
+"datum",
+"ergebnis"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/008": {
+"entitaet": "verwaltungsakt",
+"bezeichnung": "Zusammenschluss zur Gemeinde Wudicke",
+"eigenschaften": [
+"datum",
+"ergebnis"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/009": {
+"entitaet": "verwaltungsakt",
+"bezeichnung": "Zuordnung zum Kreis Havelberg",
+"eigenschaften": [
+"datum",
+"ergebnis",
+"vorher"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/010": {
+"entitaet": "verwaltungsakt",
+"bezeichnung": "Umgliederung in den Kreis Rathenow und Umbenennung in Großwudicke",
+"eigenschaften": [
+"datum",
+"ergebnis"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/011": {
+"entitaet": "wappen",
+"bezeichnung": "Wappen von Großwudicke",
+"eigenschaften": [
+"blasonierung",
+"eintragung",
+"genehmigung",
+"stifter",
+"zweck"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/012": {
+"entitaet": "rittergut",
+"bezeichnung": "Rittergut Großwudicke",
+"eigenschaften": [
+"eigentuemer",
+"eigentuemer_zeitraum",
+"hinweis"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/013": {
+"entitaet": "rittergut",
+"bezeichnung": "Rittergut Großwudicke",
+"eigenschaften": [
+"eigentuemer",
+"folgewohnsitz",
+"verkauf"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/014": {
+"entitaet": "rittergut",
+"bezeichnung": "Rittergut Großwudicke",
+"eigenschaften": [
+"eigentuemer",
+"eigentuemer_zuletzt",
+"flaeche",
+"hauptwohnsitz_eigentuemer"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/015": {
+"entitaet": "kapelle",
+"bezeichnung": "Waldkapelle",
+"eigenschaften": [
+"errichtet",
+"nutzung",
+"versetzung",
+"wiedereinweihung",
+"zweck"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/016": {
+"entitaet": "kapelle",
+"bezeichnung": "Schlosskapelle (evangelisch), Am Gutspark 1",
+"eigenschaften": [
+"ausstattung",
+"bauform",
+"baujahr",
+"status"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/017": {
+"entitaet": "gutspark",
+"bezeichnung": "Gutspark",
+"eigenschaften": [
+"status"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/018": {
+"entitaet": "gutsanlage",
+"bezeichnung": "Gutsanlage mit Wirtschaftsgebäuden",
+"eigenschaften": [
+"bestandteile",
+"lage",
+"status"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/019": {
+"entitaet": "herrenhaus",
+"bezeichnung": "Herrenhaus des Gutes Großwudicke",
+"eigenschaften": [
+"abriss",
+"ausweichquartier",
+"eigentuemer",
+"nachfolgebau"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/020": {
+"entitaet": "schule",
+"bezeichnung": "Schule, Parkstraße 5",
+"eigenschaften": [
+"gestaltung",
+"kuenstler",
+"status"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/021": {
+"entitaet": "ereignis",
+"bezeichnung": "Forderung nach Mauerfall und Deutscher Einheit bei den Feierlichkeiten zum 1. Mai 1989",
+"eigenschaften": [
+"bedeutung",
+"kontext",
+"quelle_der_angabe",
+"superlativ",
+"traeger",
+"zeitpunkt"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/022": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Wilhelm Ziemann",
+"eigenschaften": [
+"beruf",
+"geburtsort",
+"lebensdauer"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/023": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Adda von Klitzing, geborene von Rohr",
+"eigenschaften": [
+"geburtsort",
+"lebensdauer",
+"rolle"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/024": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Karl von Rohr-Levetzow",
+"eigenschaften": [
+"aufgewachsen_in",
+"haltung",
+"lebensdauer",
+"rang",
+"tod"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/025": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Friedrich von Rohr-Levetzow",
+"eigenschaften": [
+"erste_ehefrau",
+"funktion",
+"lebte_auf_gut_bis",
+"rang",
+"wohnsitz"
+],
+"berichtigungen": 0
+},
+"545-grosswudicke/026": {
+"entitaet": "persoenlichkeit",
+"bezeichnung": "Rittmeister August von Möllendorff",
+"eigenschaften": [
+"rang",
+"stiftung",
+"wohnort",
+"zweck_der_stiftung"
+],
 "berichtigungen": 0
 },
 "546-werder/001": {

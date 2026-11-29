@@ -1,3 +1,342 @@
-Die Eingabe enthält nur den Ortsnamen „Großwudicke“. Es fehlen die Quelltext-Abschnitte (`=== QUELLE: <Adresse> | <Art> ===`) und der optionale ZEUGEN-Block. Ohne Quelltext gibt es nichts zu extrahieren, und ich erfinde keine Fakten.
-
-Bitte die Quelltexte nachreichen, dann erstelle ich die Entitätsliste nach dem vorgegebenen Format.
+```
+ENTITÄT: ort
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  typ: Ortsteil
+  lage: direkt an der B 188 und direkt an der westlich verlaufenden Landesgrenze zu Sachsen-Anhalt
+  landkreis: Havelland
+  bundesland: Brandenburg
+  gemarkung: Großwudicke
+  bewohnte_gemeindeteile: Buckow, Kleinbuckow (auch Klein Buckow), Kleinwudicke
+  wohnplaetze: Forsthaus, Schäferei, Ziegelei
+GUELTIG_AB:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ort
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  gemeinde: Milower Land
+  ist_ortsteil_von: Gemeinde Milower Land
+  ortsverfassung: hat einen Ortsbeirat und einen Ortsvorsteher (nach brandenburgischer Kommunalverfassung und Hauptsatzung)
+GUELTIG_AB: 2003
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  einstufung: galt als „adliches Kirchdorf“ mit Rittergut und Schäferei
+GUELTIG_AB: 1820
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: ort
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  anzahl_baudenkmale: 4 (laut Liste der Baudenkmale in Milower Land)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Großwudicke
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  strecke: Eisenbahnstrecke Lehrter Bahn
+  linie: Regionalbahnlinie RB 34
+  betreiber: HANS
+  takt: zweistündlich
+  verlauf: Rathenow – Schönhausen (Elbe) – Hämerten – Stendal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: verwaltungsakt
+BEZEICHNUNG: Umbenennung von Wudicke in Großwudicke
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  datum: 3. Mai 1912
+  betroffen: Landgemeinde und Gutsbezirk Wudicke
+  ergebnis: umbenannt in Großwudicke
+GUELTIG_AB: 1912
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: verwaltungsakt
+BEZEICHNUNG: Vereinigung von Gutsbezirk und Landgemeinde Großwudicke
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  datum: 30. September 1928
+  ergebnis: Gutsbezirk Großwudicke mit Landgemeinde Großwudicke vereinigt
+  beschreibung: Das Rittergut war bis dahin juristisch ein eigenständiger Ort; an den Besitzverhältnissen änderte sich nichts.
+GUELTIG_AB: 1928
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: verwaltungsakt
+BEZEICHNUNG: Zusammenschluss zur Gemeinde Wudicke
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  datum: 20. Juli 1950
+  ergebnis: bis dahin eigenständige Gemeinden Buckow und Großwudicke zur Gemeinde Wudicke zusammengeschlossen
+GUELTIG_AB: 1950
+GUELTIG_BIS: 1957
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: verwaltungsakt
+BEZEICHNUNG: Zuordnung zum Kreis Havelberg
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  datum: 25. Juli 1952
+  vorher: Landkreis Jerichow II im späteren Land Sachsen-Anhalt
+  ergebnis: Gemeinde Wudicke dem Kreis Havelberg zugeordnet (Verwaltungsreform)
+GUELTIG_AB: 1952
+GUELTIG_BIS: 1957
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: verwaltungsakt
+BEZEICHNUNG: Umgliederung in den Kreis Rathenow und Umbenennung in Großwudicke
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  datum: 1. Januar 1957
+  ergebnis: Kreis Rathenow im Bezirk Potsdam, gleichzeitig umbenannt in Großwudicke
+GUELTIG_AB: 1957
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen von Großwudicke
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  blasonierung: In Silber eine eingebogene blaue Spitze, belegt mit einem silbernen Mühlrad, begleitet vorne von einem spitzbedachten, beknauften roten Kirchturm und hinten von einem gold-bewehrten, widersehenden halben roten Adler am Spalt
+  genehmigung: 16. Juni 1998 durch das Ministerium des Innern (für die ehemalige Gemeinde)
+  eintragung: 18. Februar 2013, Deutsche Ortswappenrolle (DOWR) des HEROLD, Registratur 16 BR
+  stifter: Gemeinde Milower Land
+  zweck: Symbol der örtlich-lokalen Identität außerhalb von Amtshandlungen
+GUELTIG_AB: 1998
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: rittergut
+BEZEICHNUNG: Rittergut Großwudicke
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  eigentuemer: Familie von Jaeckel (vertreten durch Wilhelm (von) Jaeckel)
+  eigentuemer_zeitraum: Mitte des 19. Jahrhunderts (genauigkeit: ca.)
+  hinweis: Familie erst 1861 nobilitiert
+GUELTIG_AB: 1850
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ENTITÄT: rittergut
+BEZEICHNUNG: Rittergut Großwudicke
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  eigentuemer: altes Adelsgeschlecht von Rohr (Friedrich von Rohr-Levetzow lebte vor 1888 mit seiner ersten Frau Bertha von Winterfeld auf dem Gut)
+  verkauf: vor 1915 durch die Familie von Rohr verkauft
+  folgewohnsitz: Familie von Rohr wohnte danach auf Leddin im Ruppiner Land
+GUELTIG_BIS: 1915
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: rittergut
+BEZEICHNUNG: Rittergut Großwudicke
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  eigentuemer: Familie von Gontard
+  flaeche: 1451 ha (mit Kleinwudicke), davon 1086 ha Waldbestand (Stand 1922)
+  hauptwohnsitz_eigentuemer: Berlin (Ende der 1920er Jahre)
+  eigentuemer_zuletzt: Erben von Paul von Gontard (vor 1945)
+GUELTIG_AB: 1922
+GUELTIG_BIS: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: kapelle
+BEZEICHNUNG: Waldkapelle
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  errichtet: 1778 durch Rittmeister August von Möllendorff aus Kleinwudicke
+  zweck: Taufen, Trauungen und Beerdigungen für die Bewohner
+  nutzung: vierzig Jahre ungenutzt, danach Versetzung
+  versetzung: Beginn Ende 2021 nach Jerchel
+  wiedereinweihung: September 2023 in Jerchel
+GUELTIG_AB: 1778
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: kapelle
+BEZEICHNUNG: Schlosskapelle (evangelisch), Am Gutspark 1
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  bauform: achtseitiger Bau mit Dachturm
+  baujahr: 1737
+  ausstattung: Kanzelaltar aus dem 18. Jahrhundert
+  status: Baudenkmal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: gutspark
+BEZEICHNUNG: Gutspark
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  status: Baudenkmal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: gutsanlage
+BEZEICHNUNG: Gutsanlage mit Wirtschaftsgebäuden
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  lage: Hauptstraße, Kossatenstraße
+  bestandteile: Wirtschaftsgebäude
+  status: Baudenkmal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: herrenhaus
+BEZEICHNUNG: Herrenhaus des Gutes Großwudicke
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  ausweichquartier: Schweizerische Gesandtschaft in Berlin (1943 bis März 1945)
+  abriss: 1973
+  nachfolgebau: eingeschossiger Wohnbau auf den Fundamenten des Herrenhauses
+  eigentuemer: Erben von Paul von Gontard
+GUELTIG_AB: 1943
+GUELTIG_BIS: 1973
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: schule
+BEZEICHNUNG: Schule, Parkstraße 5
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  gestaltung: straßenseitige Fassade mit Porzellanmosaik
+  kuenstler: Karl Mertens, Bildhauer aus Rathenow
+  status: Baudenkmal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ereignis
+BEZEICHNUNG: Forderung nach Mauerfall und Deutscher Einheit bei den Feierlichkeiten zum 1. Mai 1989
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  zeitpunkt: im Vorfeld des 1. Mai 1989
+  kontext: Feierlichkeiten zum 1. Mai, einer der höchsten Feiertage in der DDR
+  superlativ: erstmals in der Geschichte der DDR öffentlich Mauerfall und Deutsche Einheit gefordert
+  traeger: Mitglieder der Freiwilligen Feuerwehr, in Uniform
+  bedeutung: Weltgeschichte vorweggenommen
+  quelle_der_angabe: Recherchen des Historikers Jens Schöne
+GUELTIG_AB: 1989
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Wilhelm Ziemann
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  geburtsort: Großwudicke
+  lebensdauer: 1808-1881
+  beruf: Missionar
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Adda von Klitzing, geborene von Rohr
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  geburtsort: Großwudicke
+  lebensdauer: 1876-1956
+  rolle: Gutsbesitzerin auf Schloss Demerthin
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Karl von Rohr-Levetzow
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  lebensdauer: 1878-1945
+  rang: Oberstleutnant
+  aufgewachsen_in: Großwudicke
+  haltung: Gegner des NS-Regimes
+  tod: 1945 zusammen mit seiner Ehefrau Ehrengard Gräfin von Zedlitz und Trützschler ermordet
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Friedrich von Rohr-Levetzow
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  rang: Major a. D.
+  wohnsitz: Gut Großwudicke
+  lebte_auf_gut_bis: vor 1888 (genauigkeit: vor)
+  funktion: Inhaber des von Levetzow'schen Geldfideikommiss
+  erste_ehefrau: Bertha von Winterfeld
+GUELTIG_BIS: 1888
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Rittmeister August von Möllendorff
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Großwudicke
+QUELLE: https://de.wikipedia.org/wiki/Großwudicke | Wikipedia
+EIGENSCHAFTEN:
+  rang: Rittmeister
+  wohnort: Kleinwudicke
+  stiftung: ließ 1778 die Waldkapelle errichten
+  zweck_der_stiftung: Taufen, Trauungen und Beerdigungen für die Bewohner
+GUELTIG_AB: 1778
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+```

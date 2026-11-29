@@ -1,0 +1,996 @@
+ZIELORT: Schönhausen (Gemeinde)
+LAGE: 57 km nordöstlich von Magdeburg (Luftlinie, Ortsmitte zu Stadtmitte)
+ARTIKEL: Schönhausen (Elbe)
+
+GRUNDDATEN:
+  landkreis: Stendal  [dewiki Infobox]
+  bundesland: Sachsen-Anhalt  [dewiki Infobox]
+  einwohner: 2077  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 74,09  [Wikidata P2046]
+  dichte_ew_km2: 28  [berechnet aus Einwohner und Fläche]
+  kfz: SDL (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 34 | 32 — MEHRERE WERTE  [Wikidata P2044; dewiki Infobox; Altbestand geo.sqlite (GeoNames 2836587)]
+  naechste_grossstadt: Magdeburg, 57 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  km_landeshauptstadt: Magdeburg, 57 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json)]
+  bahnhof: Bahnhof Schönhausen (Elbe), Haltepunkt Hohengöhren  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  plz: 39524  [Wikidata P281]
+  vorwahl: 039323  [Wikidata P473]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: AfD 42,1 %, CDU 20,2 %, BSW 10,6 %, SPD 10,6 %, Die Linke 9 %; Wahlbeteiligung 82,7 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 77,7 % im Bundesland (Ort 82,7 %, Abstand 5 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+  buergermeister: Maik Mund (parteilos) — AKTUALITÄT NICHT GEPRÜFT  [dewiki Infobox, Stand 2026-11-28]
+  partnerstaedte: Kirchlinteln  [Wikidata P190]
+
+ZEUGEN (OpenStreetMap, Gemeindegrenze; belegt nur, dass es die Sache gibt):
+  Bahnhof: Schönhausen (Elbe)
+  Gipfel: Räuberberg
+  Sportstätte: Turnhalle
+  Burg/Denkmal: Herkulesstatue
+  Burg/Denkmal: Russisches Kriegsdenkmal
+  Burg/Denkmal: Gefallenendenkmal
+  Burg/Denkmal: Gemeinde Schönhausen
+  Gewässer: Elbe
+  Betrieb: Kläranlage Schönhausen
+  Museum: Bismarckmuseum
+  Radweg: Katteroute (27 km)
+  Radweg: Klosterroute Altmark (27 km)
+
+PLAN:
+  Karte 1: FACETTE ALLTAG (Ersatz: FREIZEIT), Geschichte, D, wahre Option an Stelle 3
+  Karte 2: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 4
+  Karte 3: FACETTE FREIZEIT (Ersatz: ALLTAG), Geschichte, D, wahre Option an Stelle 1
+  Karte 4: FACETTE INFRA (Ersatz: LAGE), Geschichte, A, wahre Option an Stelle 2
+  Karte 5: FACETTE LAGE (Ersatz: GESCHICHTE), Geschichte, A, wahre Option an Stelle 3
+  Karte 6: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, B, Lüge an Stelle 3
+  Karte 7: FACETTE POLITIK, Klassiker, EIGENSCHAFT wahl_btw25: Wahlbeteiligung in Prozent – AUFFÄLLIG: 82,7 % gegen 77,7 % im Bundesland; als Vergleich fragen, Spannen um den Landeswert legen; C, wahre Spanne an Stelle 1
+  Zusatzkarten 8 bis 10 (nur wenn FAKTEN es hergeben): je ein weiteres Charakteristikum, Facette frei, Familie A, B oder D, auf einem bisher ungenutzten Fakt; Stelle der Lösung frei, aber anders als bei der Karte davor
+
+LETZTER_PIN: Hämerten (Ortsteil von Tangermünde)
+  landkreis: Landkreis Stendal — GILT FÜR DIE GEMEINDE TANGERMÜNDE  [Wikidata P131]
+  einwohner: 235  [dewiki Infobox, Stand 2023-12-31]
+  flaeche_km2: 6,74  [Wikidata P2046]
+  kfz: SDL (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus) — GILT FÜR DIE GEMEINDE TANGERMÜNDE  [Wikidata P395]
+  hoehe_m: 34 | 36 — MEHRERE WERTE  [Wikidata P2044; dewiki Infobox; Altbestand geo.sqlite (GeoNames 2911257)]
+  naechste_grossstadt: Magdeburg, 57 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  ersterwaehnung: 1150  [dewiki, Extraktion Schicht 1 (Ortsblock)]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: AfD 39,5 %, CDU 19,4 %, SPD 11,4 %, BSW 10,5 %, Die Linke 9,9 %; Wahlbeteiligung 78,1 % — GILT FÜR DIE GEMEINDE TANGERMÜNDE  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 77,7 % im Bundesland (Ort 78,1 %, Abstand 0,4 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+
+FAHRT: Wiehre, Waldsee, Altstadt, Stühlinger, Neuburg, Herdern, Zähringen, Brühl, Oberau, Haslach, Sankt Georgen, Vauban, Weingarten, Betzenhausen, Mooswald, Landwasser, Lehen, Rieselfeld, Dietenbach, Opfingen, Tiengen, Munzingen, Waltershofen, Ebnet, Littenweiler, Kappel, Merzhausen, Au, Horben, Günterstal, Ebringen, Schallstadt, Bad Krozingen, Staufen, Heitersheim, Müllheim, Waldkirch, Hochdorf, Gundelfingen, Denzlingen, Glottertal, March, Umkirch, Gottenheim, Merdingen, Bötzingen, Eichstetten, Vörstetten, Reute, Teningen, Bahlingen, Riegel, Endingen, Ihringen, Vogtsburg, Oberrotweil, Achkarren, Burkheim, Bischoffingen, Bickensohl, Oberbergen, Schelingen, Sasbach, Leiselheim, Wyhl, Forchheim, Breisach, Gündlingen, Niederrimsingen, Oberrimsingen, Kirchzarten, Stegen, St. Peter, St. Märgen, Oberried, Buchenbach, Höllental, Hinterzarten, Breitnau, Titisee, Titisee-Neustadt, Feldberg, Schluchsee, Lenzkirch, Eisenbach, Friedenweiler, Löffingen, Bräunlingen, Hüfingen, Donaueschingen, Bad Dürrheim, Villingen-Schwenningen, Tuningen, Rottweil, Oberndorf am Neckar, Sulz am Neckar, Empfingen, Horb am Neckar, Eutingen im Gäu, Bondorf, Gäufelden, Herrenberg, Kayh, Altingen, Breitenholz, Entringen, Pfäffingen, Poltringen, Reusten, Ammerbuch, Tübingen, Unterjesingen, Hagelloch, Weststadt, Waldhäuser Ost, Bebenhausen, Lustnau, Pfrondorf, Südstadt, Derendingen, Weilheim, Kilchberg, Bühl, Hirschau, Dettenhausen, Kirchentellinsfurt, Kusterdingen, Gomaringen, Dußlingen, Wurmlingen, Rottenburg am Neckar, Starzach, Emmendingen, Kenzingen, Herbolzheim, Lahr, Friesenheim, Offenburg, Appenweier, Renchen, Achern, Bühl, Baden-Baden, Rastatt, Durmersheim, Karlsruhe, Stutensee, Graben-Neudorf, Waghäusel, Hockenheim, Schwetzingen, Mannheim, Ladenburg, Weinheim, Laudenbach, Heppenheim, Bensheim, Zwingenberg, Seeheim-Jugenheim, Darmstadt, Langen, Neu-Isenburg, Frankfurt am Main, Rüsselsheim, Weiterstadt, Groß-Gerau, Bischofsheim, Mainz, Wiesbaden, Walluf, Eltville am Rhein, Oestrich-Winkel, Geisenheim, Rüdesheim am Rhein, Lorch, Kaub, St. Goarshausen, Kestert, Kamp-Bornhofen, Osterspai, Braubach, Lahnstein, Vallendar, Andernach, Weißenthurm, Koblenz, Rhens, Spay, Boppard, St. Goar, Oberwesel, Bacharach, Niederheimbach, Trechtingshausen, Bingen, Ingelheim, Alzey, Bodenheim, Nackenheim, Nierstein, Oppenheim, Guntersblum, Osthofen, Worms, Frankenthal, Ludwigshafen, Speyer, Landau, Bruchsal, Vaihingen an der Enz, Ludwigsburg, Karlsbad, Remchingen, Pforzheim, Niefern-Öschelbronn, Wurmberg, Heimsheim, Rutesheim, Leonberg, Sindelfingen, Leinfelden-Echterdingen, Stuttgart, Esslingen am Neckar, Ostfildern, Denkendorf, Wendlingen am Neckar, Plochingen, Kirchheim unter Teck, Aichelberg, Ebersbach an der Fils, Uhingen, Göppingen, Eislingen/Fils, Süßen, Gingen an der Fils, Kuchen, Gruibingen, Mühlhausen im Täle, Geislingen an der Steige, Merklingen, Amstetten, Dornstadt, Ulm, Neu-Ulm, Elchingen, Leipheim, Günzburg, Offingen, Burgau, Jettingen-Scheppach, Zusmarshausen, Dinkelscherben, Adelsried, Gessertshausen, Neusäß, Gersthofen, Augsburg, Friedberg, Kissing, Mering, Dasing, Adelzhausen, Odelzhausen, Althegnenberg, Mammendorf, Maisach, Sulzemoos, Olching, Gröbenzell, Dachau, Karlsfeld, München, Geisingen, Immendingen, Engen, Singen, Radolfzell am Bodensee, Stockach, Bodman-Ludwigshafen, Überlingen, Uhldingen-Mühlhofen, Meersburg, Friedrichshafen, Eriskirch, Langenargen, Kressbronn am Bodensee, Nonnenhorn, Wasserburg (Bodensee), Lindau, Sigmarszell, Hergatz, Wangen im Allgäu, Leutkirch im Allgäu, Aitrach, Memmingen, Mindelheim, Türkheim, Bad Wörishofen, Buchloe, Igling, Landsberg am Lech, Greifenberg, Inning am Ammersee, Wörthsee, Gilching, Germering, Eching, Neufahrn bei Freising, Hallbergmoos, Freising, Moosburg an der Isar, Allershausen, Kranzberg, Würzburg, Veitshöchheim, Thüngersheim, Zellingen, Himmelstadt, Karlstadt, Gemünden am Main, Lohr am Main, Partenstein, Heigenbrücken, Laufach, Hösbach, Goldbach, Aschaffenburg, Kahl am Main, Großkrotzenburg, Hanau, Maintal, Offenbach am Main, Kist, Helmstadt, Marktheidenfeld, Wertheim, Weibersbrunn, Stockstadt am Main, Seligenstadt, Obertshausen, Kelsterbach, Raunheim, Niedernhausen, Idstein, Hünfelden, Limburg an der Lahn, Elz, Diez, Montabaur, Heiligenroth, Ransbach-Baumbach, Höhr-Grenzhausen, Bad Breisig, Sinzig, Remagen, Bonn, Bornheim, Brühl, Hürth, Köln, Leverkusen, Langenfeld, Düsseldorf, Ratingen, Duisburg, Mülheim an der Ruhr, Essen, Gelsenkirchen, Bochum, Dortmund, Kamen, Hamm, Ahlen, Oelde, Rheda-Wiedenbrück, Gütersloh, Bielefeld, Herford, Löhne, Bad Oeynhausen, Porta Westfalica, Minden, Bückeburg, Stadthagen, Haste, Wunstorf, Seelze, Hannover, Lehrte, Uetze, Meinersen, Leiferde, Gifhorn, Calberlah, Wolfsburg, Oebisfelde-Weferlingen, Miesterhorst, Mieste, Solpke, Gardelegen, Jävenitz, Uchtspringe, Vinzelberg, Stendal, Staffelde, Tangermünde, Hämerten, Schönhausen, Großwudicke, Rathenow, Nennhausen, Wustermark, Dallgow-Döberitz, Falkensee, Berlin, Spandau, Moabit, Mitte, Friedrichshain, Runkel, Weilburg, Löhnberg, Leun, Solms, Wetzlar, Lahnau, Gießen, Reiskirchen, Grünberg, Homberg (Ohm), Alsfeld, Kirchheim, Niederaula, Bad Hersfeld, Friedewald, Wildeck, Gerstungen, Herleshausen, Eisenach, Waltershausen, Gotha, Nesse-Apfelstädt, Weimar, Jena, Stadtroda, Hermsdorf, Eisenberg, Weißenfels, Bad Dürrenberg, Schkeuditz, Landsberg, Dessau-Roßlau, Coswig (Anhalt), Niemegk, Beelitz, Michendorf, Potsdam, Werder (Havel), Groß Kreutz, Brandenburg an der Havel, Kirchmöser, Wusterwitz, Genthin, Güsen, Burg, Möser, Biederitz, Magdeburg, Rheinbrohl, Leubsdorf, Unkel, Erpel, Bad Honnef, Königswinter, Troisdorf, Neustadt (Wied), Windhagen, Vettelschoß, Asbach, Hennef, Sankt Augustin, Siegburg, Lohmar, Rösrath, Leichlingen, Solingen, Hilden, Haan, Erkrath, Mettmann, Wülfrath, Wuppertal, Velbert, Heiligenhaus, Hattingen, Heisingen, Neuwied, Altwied, Rengsdorf, Niederbieber, Segendorf, Datzeroth, Niederbreitbach, Oberbieber, Melsbach, Hardert, Ehlscheid, Kurtscheid, Roßbach, Hausen (Wied), Bonefeld, Straßenhaus, Oberhonnefeld-Gierend, Willroth, Horhausen, Hümmerich, Krunkel, Breitscheid, Kloster Marienhaus, Wolfenacker, Kupferdreh, Überruhr, Bergerhausen, Rellinghausen, Stadtwald, Fischlaken, Werden, Burgaltendorf, Steele, Byfang, Rüttenscheid, Bredeney, Huttrop, Kettwig, Schuir, Heidhausen, Haarzopf, Margarethenhöhe, Südostviertel, Freisenbruch, Langenhagen, Isernhagen, Burgwedel, Adelheidsdorf, Celle, Hambühren, Winsen (Aller), Wietze, Nienhagen, Wathlingen, Wienhausen, Lachendorf, Eschede, Bergen, Südheide, Faßberg
+
+FAKTEN (Zielort Schönhausen):
+ID: 544-schoenhausen/001
+```
+ENTITÄT: ort
+BEZEICHNUNG: Schönhausen (Elbe)
+FACETTE: LAGE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  art: Gemeinde im Landkreis Stendal
+  bundesland: Sachsen-Anhalt
+  landkreis: Stendal
+  entfernung_magdeburg: 70 [km]
+  richtung_magdeburg: nördlich
+  lage_zur_elbe: östliche Seite der Elbe
+  lage_zwischen: halbem Wege zwischen Stendal und Rathenow
+  historische_region: Altmark (ohne Ortsteile), obwohl ostelbisch gelegen
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 544-schoenhausen/002
+ENTITÄT: ort
+BEZEICHNUNG: Schönhausen (Elbe)
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: Anfang des 13. Jahrhunderts (genauigkeit: ca.)
+  gruendung_durch: Bischof von Havelberg
+  zugehoerigkeit_nach_reformation: Kurfürstentum Brandenburg
+  eigentum_bismarck_seit: 1562
+  grund_eigentumswechsel: Permutationsvertrag (Gebietstausch)
+  zerstoerung: 1642 durch die Schweden schwer zerstört
+  grund_zerstoerung: Dreißigjähriger Krieg
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/003
+ENTITÄT: ort
+BEZEICHNUNG: Schönhausen (Elbe)
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 2077 [Einwohner]
+  stichtag: 31. Dezember 2025
+GUELTIG_AB: 2025
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/004
+ENTITÄT: ort
+BEZEICHNUNG: Schönhausen (Elbe)
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  hoechste_einwohnerzahl: 3281 [Einwohner]
+  jahr_hoechstwert: 1946
+GUELTIG_AB: 1946
+GUELTIG_BIS: 1946
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 544-schoenhausen/005
+ENTITÄT: ort
+BEZEICHNUNG: Schönhausen (Elbe)
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 2317 [Einwohner]
+  anteil_evangelisch: 21 [%] (genauigkeit: rund)
+  anteil_katholisch: 3 [%] (genauigkeit: knapp)
+GUELTIG_AB: 2011
+GUELTIG_BIS: 2011
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/006
+ENTITÄT: ort
+BEZEICHNUNG: Schönhausen (Elbe)
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  bevoelkerungsanstieg: Anstieg der Einwohnerzahl
+  grund_anstieg: Eingemeindungen
+GUELTIG_AB: 2005
+GUELTIG_BIS: 2010
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 544-schoenhausen/007
+ENTITÄT: verwaltungszugehoerigkeit
+BEZEICHNUNG: Tangermündescher Kreis (Altmark)
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Tangermündescher Kreis in der Altmark
+GUELTIG_AB: -
+GUELTIG_BIS: 1807
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/008
+ENTITÄT: verwaltungszugehoerigkeit
+BEZEICHNUNG: Kurmark
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Kurmark
+GUELTIG_AB: 1807
+GUELTIG_BIS: 1813
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/009
+ENTITÄT: verwaltungszugehoerigkeit
+BEZEICHNUNG: Kreis Jerichow II (später Landkreis Jerichow II)
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Kreis Jerichow II, preußische Provinz Sachsen
+GUELTIG_AB: 1813
+GUELTIG_BIS: 1950
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/010
+ENTITÄT: verwaltungszugehoerigkeit
+BEZEICHNUNG: Landkreis Genthin
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Landkreis Genthin im Land Sachsen-Anhalt
+GUELTIG_AB: 1950
+GUELTIG_BIS: 1952
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/011
+ENTITÄT: verwaltungszugehoerigkeit
+BEZEICHNUNG: Kreis Havelberg
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Kreis Havelberg
+  zwischen_1952_und_1990: DDR-Bezirk Magdeburg
+  ab_1990: Land Sachsen-Anhalt
+GUELTIG_AB: 1952
+GUELTIG_BIS: 1994
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/012
+ENTITÄT: verwaltungszugehoerigkeit
+BEZEICHNUNG: Landkreis Stendal
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Landkreis Stendal
+  grund: Kreisreform 1994
+GUELTIG_AB: 1994
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 544-schoenhausen/013
+ENTITÄT: gutsbezirk
+BEZEICHNUNG: Gutsbezirk Schönhausen
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  entstehung: 1910 durch Vereinigung der Gutsbezirke Schönhausen I und II
+  ende: 30. September 1928, Hauptteil mit der Landgemeinde Schönhausen vereinigt
+GUELTIG_AB: 1910
+GUELTIG_BIS: 1928
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/014
+ENTITÄT: nachbargemeinde
+BEZEICHNUNG: Fischbeck
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  lage: nahe bei Schönhausen
+  historische_region: Altmark
+  exklave_zugeschlagen: 13 [ha] (kam 1928 zur Landgemeinde Fischbeck)
+  verbindung: Buslinie 900 führt über Fischbeck
+GUELTIG_AB: 1928
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 544-schoenhausen/015
+ENTITÄT: verbandsgemeinde
+BEZEICHNUNG: Elbe-Havel-Land
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  verwaltungssitz: Schönhausen (Elbe)
+  weitere_mitgliedsgemeinden: 5
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 544-schoenhausen/016
+ENTITÄT: ortsteil
+BEZEICHNUNG: Hohengöhren
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Hohengöhren
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Gemeinde Schönhausen (Elbe)
+  eingemeindung: 1. Januar 2010
+GUELTIG_AB: 2010
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 544-schoenhausen/017
+ENTITÄT: ortsteil
+BEZEICHNUNG: Hohengöhren-Damm
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Hohengöhren-Damm
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Gemeinde Schönhausen (Elbe)
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/018
+ENTITÄT: ortsteil
+BEZEICHNUNG: Schönhausen-Damm
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Schönhausen-Damm
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  zugehoerigkeit: Gemeinde Schönhausen (Elbe)
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/019
+ENTITÄT: ortsteil
+BEZEICHNUNG: Schönhausen (Ortsteil)
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Schönhausen
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 1680 [Einwohner]
+GUELTIG_AB: 2022
+GUELTIG_BIS: 2022
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 544-schoenhausen/020
+ENTITÄT: buergermeister
+BEZEICHNUNG: Alfons Dobkowicz
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  amt: Bürgermeister
+GUELTIG_AB: 2008
+GUELTIG_BIS: 2015
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/021
+ENTITÄT: buergermeister
+BEZEICHNUNG: Holger Borowski
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  amt: Bürgermeister
+  ruecktritt: 2019
+  grund_ruecktritt: gesundheitliche Gründe
+GUELTIG_AB: 2015
+GUELTIG_BIS: 2019
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/022
+ENTITÄT: buergermeister
+BEZEICHNUNG: Jürgen Mund
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  amt: Bürgermeister
+  partei: CDU
+  wahl: 29. September 2019 mit 87,3 [%] der gültigen Stimmen
+  ruecktritt: 2023
+  grund_ruecktritt: gesundheitliche Gründe
+GUELTIG_AB: 2019
+GUELTIG_BIS: 2023
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/023
+ENTITÄT: buergermeister
+BEZEICHNUNG: Maik Mund
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  amt: Bürgermeister
+  partei: parteilos
+  wahl: 14. April 2024 mit 54,1 [%] der gültigen Stimmen
+  amtszeit: 7 [Jahre]
+GUELTIG_AB: 2024
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 544-schoenhausen/024
+ENTITÄT: gemeinderat
+BEZEICHNUNG: Gemeinderat Schönhausen (Wahl 2024)
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  mitglieder: 14 (zuzüglich Bürgermeister)
+  kommunalwahl: 9. Juni 2024
+  wahlbeteiligung: 69,2 [%]
+  ergebnis: Alternative Wählerliste Schönhausen 55,8 % (8 Sitze); CDU 23,1 % (3 Sitze); AfD 15,7 % (2 Sitze); Einzelbewerber Ronald Jankowsky 3,2 % (1 Sitz); Einzelbewerber Florian Tschofen 2,2 % (0 Sitze)
+GUELTIG_AB: 2024
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/025
+ENTITÄT: gemeinderat
+BEZEICHNUNG: Gemeinderat Schönhausen (Wahl 2019)
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  mitglieder: 14 (zuzüglich Bürgermeister)
+  ergebnis: Alternative Wählerliste Schönhausen 14,4 % (2 Sitze); CDU 43,7 % (6 Sitze); SPD 25,0 % (4 Sitze); Die Linke 9,5 % (1 Sitz); FDP 7,5 % (1 Sitz)
+GUELTIG_AB: 2019
+GUELTIG_BIS: 2024
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 544-schoenhausen/026
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen von Schönhausen
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  blasonierung: In Blau ein von drei silbernen Eichenblättern bewinkeltes goldenes Kleeblatt
+  grundlage: Stammwappen des Adelsgeschlechts derer von Bismarck
+  neugestaltung: Kommunalheraldiker Jörg Mantzsch
+  genehmigung: 24. April 2006 durch den Landkreis
+  gemeindefarben: Weiß-Blau (abgeleitet von Hauptmotiv und Schildfarben)
+GUELTIG_AB: 2006
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 544-schoenhausen/027
+ENTITÄT: flagge
+BEZEICHNUNG: Flagge von Schönhausen
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  muster: weiß-blau (1:1) gestreift
+  wappen: mittig mit dem Gemeindewappen belegt
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/028
+ENTITÄT: partnergemeinde
+BEZEICHNUNG: Kirchlinteln
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  land: Niedersachsen
+  partner_von: Schönhausen (Elbe)
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 544-schoenhausen/029
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss I (Schloss Schönhausen I)
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  rittergut: Schönhausen I
+  flaeche_rittergut: etwa 560 [ha]
+  fertigstellung: um 1700 (genauigkeit: ca.)
+  bauherr: Familie von Bismarck
+  geburtsort_von: Otto von Bismarck (am 1. April 1815)
+  enteignung: 1945, entschädigungslos
+  abriss: 2. August 1958, gesprengt
+  grund_abriss: auf Betreiben der DDR-Führung, die es als Symbol des preußischen Militarismus ansah
+GUELTIG_AB: -
+GUELTIG_BIS: 1958
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/030
+ENTITÄT: gebaeude
+BEZEICHNUNG: Torhaus (Seitenflügel von Schloss I)
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  zustand: erhalten, als einziger Teil von Schloss I
+  erhaltungsgrund: Mut einer einzelnen Person, die sich weigerte, das Haus zu verlassen
+  heutige_nutzung: Bismarckmuseum
+GUELTIG_AB: 1958
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/031
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss II
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  bauherr: August II. von Bismarck (1666–1732)
+  baubeginn: 1729
+  zustand: als Ensemble erhalten
+  bedeutung_fuer_ort: gibt einen Eindruck der ehemaligen Pracht der beiden Rittergüter Schönhausens
+  rittergut_flaeche: etwa 560 [ha] (wie Schönhausen I)
+  eigentuemer_1830: Ernst August Gaertner, ersteigert (überschuldet)
+  eigentuemer_1885: Schenkung „von der deutschen Nation“ an Bismarck
+  grund_schenkung: 70. Geburtstag Bismarcks
+  schule: 1950 bis 2005, zuletzt Sekundarschule Otto von Bismarck
+  nutzung_heute: multifunktionales Bürgerzentrum der Verbandsgemeinde Elbe-Havel-Land (seit 2012)
+GUELTIG_AB: 1729
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/032
+ENTITÄT: museum
+BEZEICHNUNG: Bismarckmuseum
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  eingerichtet: 1998
+  standort: Torhaus (Seitenflügel) von Schloss I
+  bestand: Einrichtungsgegenstände des Schlosses I
+GUELTIG_AB: 1998
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/033
+ENTITÄT: museum
+BEZEICHNUNG: Bismarckmuseum (Vorläufer im Schloss II)
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  eingerichtet: 1891, noch zu Lebzeiten Bismarcks
+  standort: Schloss II
+  aufgeloest: 1948
+  verbleib_objekte: Großteil 1949 ins neu gegründete Feudalmuseum im Schloss Wernigerode
+  teilsammlung: 1920er-Jahr im Quelltext nicht eindeutig lesbar, nach Aumühle (Villa Alter Forsthof), Grundstock des Bismarck-Museums Friedrichsruh
+GUELTIG_AB: 1891
+GUELTIG_BIS: 1948
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 544-schoenhausen/034
+ENTITÄT: park
+BEZEICHNUNG: Barocker Park (Schloss I)
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  stil: barock
+  zugehoerigkeit_frueher: Rittergut Schönhausen I
+  enthaelt: Herkulesstatue
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/035
+ENTITÄT: park
+BEZEICHNUNG: Park von Schloss II (ehemals)
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  status: ehemals vorhanden
+  zeuge: Straße „Am Park“ am Anwesen hinten
+  zugehoerigkeit_frueher: Rittergut Schönhausen II
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 544-schoenhausen/036
+ENTITÄT: statue
+BEZEICHNUNG: Herkulesstatue
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  material: Sandstein
+  standort: Barocker Park (Schloss I)
+  schaden: Hinterteil verschandelt
+  ursache_schaden: Schrotschuss Bismarcks, in Wut abgegeben nach einer erfolglosen Jagd (genauigkeit: vermutlich, der Überlieferung nach)
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 544-schoenhausen/037
+ENTITÄT: gebaeude
+BEZEICHNUNG: Gaertner-Haus
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  architektur: ansprechend, mit ansprechender Ausstattung
+  urspruengliche_zweckbestimmung: Wohnung einer Dame der Bismarckfamilie
+  verwaltungsbezug: von hier aus führte Ernst August Gaertner vermutlich die Verwaltung des Bismarckschen Gutes (genauigkeit: vermutlich)
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 544-schoenhausen/038
+ENTITÄT: friedhof
+BEZEICHNUNG: Friedhof Schönhausen
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  erweiterung: durch Ernst August Gaertner auf eigenem Gelände
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 544-schoenhausen/039
+ENTITÄT: kirche
+BEZEICHNUNG: Dorfkirche St. Marien und Willebrord
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  erbaut: 1212 (geweiht)
+  stil: romanische Backsteinkirche
+  superlativ: „Ältestes Gebäude des Ortes“
+  taufkirche: Otto von Bismarck (1815)
+  grablege: Familie Bismarck im Kirchturm
+  kirchturm_sanierung: durch Ernst August Gaertner
+GUELTIG_AB: 1212
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 544-schoenhausen/040
+ENTITÄT: pfarrbereich
+BEZEICHNUNG: Pfarrbereich Schönhausen (evangelisch)
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  sitz: Schönhausen
+  mitgliedsorte: Ferchels, Hohengöhren, Lübars-Neuermark, Molkenberg, Schollene
+  kirchenkreis: Stendal
+  propstsprengel: Stendal-Magdeburg (Evangelische Kirche in Mitteldeutschland)
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/041
+ENTITÄT: kirche
+BEZEICHNUNG: Katholische Kirche (Erzengel Michael)
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1955-1958
+  architekt: Johannes Reuter
+  bau_unterstuetzt_durch: Bonifatiuswerk
+  grundsteinlegung: 1956
+  weihe: 26. September 1959
+  patron: Erzengel Michael
+  anlass_gottesdienststation: Zuzug katholischer Evakuierter (ab Saar-Offensive 1939) und Vertriebener
+  letzte_messe: um 1994
+  grund_letzte_messe: zurückgehende Besucherzahlen
+  profanierung: 1. Juli 2004 (Trübenstraße)
+  verkauf: um 2007
+  zugehoerigkeit: Kirchengemeinde Tangermünde (seit 1976)
+  naechste_katholische_kirche: Dreifaltigkeitskirche Tangermünde, rund 7 km entfernt
+GUELTIG_AB: 1959
+GUELTIG_BIS: 2004
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/042
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Schönhausen (Elbe)
+FACETTE: INFRA
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  lage: nördlich des Ortes an der Berlin-Lehrter Eisenbahn
+  bedienung: Regionalbahnlinie RB 34 (Rathenow – Großwudicke – Hämerten – Stendal) im Zwei-Stunden-Takt
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/043
+ENTITÄT: bahnstrecke
+BEZEICHNUNG: Berlin-Lehrter Eisenbahn
+FACETTE: INFRA
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  lage: nördlich des Ortes, mit Bahnhof Schönhausen
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 544-schoenhausen/044
+ENTITÄT: schnellfahrstrecke
+BEZEICHNUNG: Schnellfahrstrecke Hannover–Berlin
+FACETTE: INFRA
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  halt_in_schoenhausen: nein (fährt ohne Halt vorbei)
+  lage: führt unmittelbar nördlich der Berlin-Lehrter Eisenbahn am Ort vorbei
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/045
+ENTITÄT: strasse
+BEZEICHNUNG: B 107
+FACETTE: INFRA
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: zwischen Havelberg und Genthin
+  lage: Schönhausen liegt an der B 107
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/046
+ENTITÄT: buslinie
+BEZEICHNUNG: Linie 900
+FACETTE: INFRA
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: Stendal/Tangermünde – Fischbeck – Schönhausen – Klietz – Havelberg – Glöwen
+  betreiber: Stendalbus
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/047
+ENTITÄT: buslinie
+BEZEICHNUNG: PlusBus (Bahn-Bus-Landesnetz Sachsen-Anhalt)
+FACETTE: INFRA
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  rolle: erbringt unter anderem den öffentlichen Personennahverkehr in Schönhausen
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 544-schoenhausen/048
+ENTITÄT: gewaesser
+BEZEICHNUNG: Elbe
+FACETTE: LAGE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  lage_zum_ort: Schönhausen liegt auf der östlichen Seite der Elbe
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/049
+ENTITÄT: ereignis
+BEZEICHNUNG: Eisenbahnunfall 1917 (Zusammenstoß Sonderzug und Güterzug)
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  datum: 16. Oktober 1917
+  beteiligt: Sonderzug mit Kindern und Güterzug
+  tote: 26
+  verletzte: 16
+GUELTIG_AB: 1917
+GUELTIG_BIS: 1917
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 544-schoenhausen/050
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Georg Friedrich von Bismarck
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  bezug: Sohn der Gemeinde
+  lebensdaten: 1697–1767
+  beruf: Senior des Domstifts und Domherr zu Havelberg
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/051
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: August Adam Heinrich von Bismark
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  bezug: Sohn der Gemeinde
+  lebensdaten: 1739–1813
+  beruf: preußischer Generalleutnant
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/052
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Karl Wilhelm Ferdinand von Bismarck
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  bezug: Sohn der Gemeinde
+  lebensdaten: 1771–1845
+  beruf: preußischer Landedelmann
+  vater_von: Otto von Bismarck
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/053
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: August II. von Bismarck
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 15. Mai 1666–18. Juni 1732
+  bezug: Bauherr von Schloss II (ab 1729)
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/054
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Bernhard von Bismarck
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  bezug: Sohn der Gemeinde
+  lebensdaten: 1810–1893
+  beruf: preußischer Kammerherr und Landrat
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/055
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Otto von Bismarck
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  bezug: Sohn der Gemeinde, geboren im Schloss I
+  geburtsdatum: 1. April 1815
+  lebensdaten: 1815–1898
+  beruf: erster Kanzler des Deutschen Reiches
+  taufe: 1815 in der Dorfkirche
+  familie_umzug: 1816 nach Pommern
+  nach_tod_des_vaters_1845: übernahm das Gut Schönhausen I
+  amt_in_schoenhausen: Deichhauptmann der Mittelelbe in Jerichow
+  weitere_stationen: Vereinigter Landtag 1847, Preußischer Landtag 1849, Frankfurt 1851, Gesandter in Petersburg 1859
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/056
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Busso von Bismarck
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  bezug: Sohn der Gemeinde
+  lebensdaten: 1824–1887
+  beruf: Richter, Mitglied des Preußischen Abgeordnetenhauses
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/057
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Alwin Belger
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  bezug: Sohn der Gemeinde
+  lebensdaten: 1891–1945
+  beruf: Pädagoge und Schriftsteller
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/058
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Hannah von Bredow
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  bezug: Tochter der Gemeinde
+  lebensdaten: 1893–1971
+  haltung: Gegnerin des Nationalsozialismus
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/059
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Otto Fürst von Bismarck
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  bezug: Sohn der Gemeinde
+  lebensdaten: 1897–1975
+  beruf: Politiker (DNVP, NSDAP, CDU)
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/060
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Ernst August Gaertner
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1794–1862
+  beruf: Unternehmer, Magdeburger Kaufmann, später Stadtrat Magdeburgs
+  ersteigerung_schloss_II: 1830 (überschuldetes Schloss)
+  bedeutung_fuer_ort: engagierter Förderer Schönhausens
+  leistung: Sanierung des Kirchturms mit der Grablege der Bismarcks
+  leistung_2: Erweiterung des Friedhofs auf eigenem Gelände
+  amt: übernahm das Amt des Deichhauptmanns und später die Verwaltung des Bismarckschen Gutes
+  nachfolger_schloss_II: Sohn August Emil Gaertner (ab 1862)
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 544-schoenhausen/061
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Annett Louisan
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: -
+QUELLE: https://de.wikipedia.org/wiki/Schönhausen_(Elbe) | Wikipedia
+EIGENSCHAFTEN:
+  bezug: in Schönhausen aufgewachsen
+  geburtsjahr: 1977
+  beruf: Musikerin
+GUELTIG_AB: -
+GUELTIG_BIS: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+```
+
