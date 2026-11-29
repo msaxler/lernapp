@@ -1,0 +1,1582 @@
+ID: 563-braunschweig/001
+ENTITÄT: ort
+BEZEICHNUNG: Braunschweig
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  lage: Südosten des Landes Niedersachsen
+  kreisfreie_stadt: true
+  flaeche: 192 [km²]
+  hoehe_mittel: 70 [m über NHN]
+  tiefster_punkt: alte Okerschleife Fettwinkel, 62 [m über NHN]
+  zugehoerigkeit: Metropolregion Hannover-Braunschweig-Göttingen-Wolfsburg (seit 2005)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 563-braunschweig/002
+ENTITÄT: ort
+FACETTE: LAGE
+QUELLE: https://www.braunschweig.de/leben/stadtportraet/index.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  superlativ: größte Stadt zwischen Hannover und Berlin
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/003
+ENTITÄT: ort
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 252811 [Einwohner]
+  superlativ: zweitgrößte Stadt Niedersachsens nach Hannover
+  grossstadt_seit: 1890
+  anzahl_stadtbezirke: 12
+GUELTIG_AB: 2025
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 563-braunschweig/004
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  erste_urkundliche_erwaehnung: 1031 [Jahr]
+  grund: Weiheurkunde der Magnikirche
+  gruendungslegende: Der Braunschweigischen Reimchronik zufolge im Jahr 861 gegründet; Experten bezweifeln diese Quelle
+  stadtgruender_sage: Brun(o), Ahnherr der Brunonen
+  genauigkeit: vermutlich
+  herrscher: Brunonen, später Welfen (Übergang der Stadt 1142 an Heinrich den Löwen)
+  superlativ: Region Braunschweig forschungsintensivste Region Europas (laut Eurostat)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/005
+ENTITÄT: hanse
+BEZEICHNUNG: Hanse-Mitgliedschaft Braunschweigs
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  mitgliedschaft_ab: Mitte 13. Jahrhundert
+  bedeutung_fuer_ort: Braunschweig war als Vorort besonders bedeutend; Vorort des Sächsischen Quartiers
+  mitglied_bis_1669: zu den letzten neun Hansestädten
+GUELTIG_AB: 1250
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/006
+ENTITÄT: ereignis
+BEZEICHNUNG: Erlangung der städtischen Unabhängigkeit
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 1432
+  grund: Die Landesherren hatten ihre Residenz wegen zunehmender Spannungen mit der Bürgerschaft nach Wolfenbüttel verlegt
+  folge: Braunschweig war eine der unruhigsten Städte des spätmittelalterlichen Europa
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/007
+ENTITÄT: ereignis
+BEZEICHNUNG: Eroberung durch die Welfen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 1671
+  beschreibung: Streitmacht der Welfen-Fürsten eroberte die Stadt; damit endete die Epoche der unabhängigen Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/008
+ENTITÄT: ereignis
+BEZEICHNUNG: Einführung der Reformation
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  datum: 1528
+  beschreibung: Durch Rat und Bürger mit der von Johannes Bugenhagen ausgearbeiteten Kirchenordnung
+  folge: Die Stadt war über Jahrhunderte überwiegend evangelisch-lutherisch
+  bekannt_fuer: Kirchenordnung, über die Stadt hinaus berühmt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/009
+ENTITÄT: ehrentitel
+BEZEICHNUNG: Reformationsstadt Europas
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  verliehen_2017: durch die Gemeinschaft Evangelischer Kirchen in Europa
+GUELTIG_AB: 2017
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/010
+ENTITÄT: ehrentitel
+BEZEICHNUNG: Stadt der Wissenschaft 2007
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  verliehen_durch: Stifterverband für die Deutsche Wissenschaft
+  grund: Engagement für die Vernetzung von Wissenschaft mit Wirtschaft und Kultur sowie für die Öffnung der Wissenschaft für die Bürger
+GUELTIG_AB: 2007
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/011
+ENTITÄT: beiname
+BEZEICHNUNG: Deutsche Siedlungsstadt
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  anlass: Anlehnung an NS-Ehrentitel deutscher Städte; die Stadt gab sich den Beinamen während der NS-Zeit
+  beschreibung: Entstehung nationalsozialistischer Mustersiedlungen wie der „Dietrich-Klagges-Stadt“ (heute Gartenstadt)
+GUELTIG_AB: 1933
+GUELTIG_BIS: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 563-braunschweig/012
+ENTITÄT: rüstungswirtschaft
+BEZEICHNUNG: Rüstungszentrum im Nationalsozialismus
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Der Freistaat wurde 1933–1945 zu einem Rüstungszentrum des Deutschen Reichs ausgebaut
+  kriegswichtige_betriebe: Niedersächsische Motorenwerke, Flugzeugwerke Braunschweig, Büssing NAG, MIAG, Luther-Werke, Voigtländer u. a.
+  zwangsarbeit: 802 Lager jeder Art in Stadt und Land
+GUELTIG_AB: 1933
+GUELTIG_BIS: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/013
+ENTITÄT: ereignis
+BEZEICHNUNG: Luftangriff vom 15. Oktober 1944
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  datum: 1944-10-15
+  beschreibung: 233 Lancaster-Bomber der Royal Air Force warfen etwa 200.000 Phosphor-, Brand- und Sprengbomben ab
+  folge: zweieinhalb Tage wütender Feuersturm; mehr als 1000 Tote
+  superlativ: verheerendster Bombenangriff auf Braunschweig
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 563-braunschweig/014
+ENTITÄT: ereignis
+BEZEICHNUNG: Zerstörung der Innenstadt im Zweiten Weltkrieg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  grund: alliierte Luftangriffe im Zweiten Weltkrieg
+  zerstoerung_innenstadt: 90 [%]
+  zerstoerung_stadt: 42 [%]
+  einwohner_kriegsende: 149641 [Einwohner]
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 563-braunschweig/015
+ENTITÄT: wiederaufbau
+BEZEICHNUNG: Wiederaufbau und Trümmerräumung nach 1945
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  trümmervolumen: 3,7 [Mio. m³]
+  trümmerraeumung_dauer: 17 [Jahre]
+  beschreibung: Innenstadt als „autogerechte Stadt“ neu geplant; mehr als hundert Gebäude für den Hauptbahnhof abgerissen
+  fortgesetzt_bis: 1963 offiziell für beendet erklärt
+GUELTIG_AB: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/016
+ENTITÄT: traditionsinseln
+BEZEICHNUNG: Traditionsinseln der Innenstadt
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  anzahl: 5
+  beschreibung: Um Dom, Aegidienkirche, Magnikirche, Martinikirche und Michaeliskirche; unzerstörte oder wiederaufgebaute Bereiche
+  schutz: gesetzlicher Schutz seit 1963; ins Leben gerufen von Landeskonservator Kurt Seeleke
+  bedeutung_fuer_ort: Bewahren das historische Stadtbild der Innenstadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/017
+ENTITÄT: ort
+BEZEICHNUNG: Burgplatz
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/burgplatz.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Zentrum der welfischen Macht im 12. Jahrhundert; „Herz der Stadt“
+  fruehere_nutzung: Fürstensitz der Brunonen (ab dem 9. Jahrhundert)
+  grundriss: noch heute mittelalterlicher Grundriss
+  ensemble: Burg Dankwarderode, Dom St. Blasii, Vieweghaus, Fachwerkbauten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 563-braunschweig/018
+ENTITÄT: wahrzeichen
+BEZEICHNUNG: Braunschweiger Löwe (Burglöwe)
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_burgloewe.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  aufstellung: 1166
+  genauigkeit: um
+  grund: Heinrich der Löwe ließ ihn als Wahrzeichen seiner Macht und Gerichtsbarkeit errichten
+  material: Bronzeguss, ehemals vergoldet
+  superlativ: erste monumentale Freifigur nördlich der Alpen
+  superlativ_2: älteste erhaltene Großplastik des Mittelalters nördlich der Alpen (laut Wikipedia)
+  bedeutung_fuer_ort: Wahrzeichen und Wappentier der Stadt; offiziell 1953 in der Hauptsatzung festgelegt
+  geschichte_standort: 1943 im Rammelsberg-Stollen versteckt (Krieg); 1945 zurückgekehrt; 1978 restauriert; 1999 durch Kopie ersetzt
+  aktueller_standort: Kopie auf dem Burgplatz, Original im Herzog Anton Ulrich-Museum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/019
+ENTITÄT: sage
+BEZEICHNUNG: Heinrich und sein Löwe
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_burgloewe.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Heinrich und sein Löwe sind unzertrennlich miteinander verbunden; es gibt zahlreiche Varianten der Sage
+  genauigkeit: vermutlich
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 563-braunschweig/020
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Heinrich der Löwe
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten_top10.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  residenz: Braunschweig als Residenz, zu der er die Stadt ausbaute
+  bauwerke: Burg Dankwarderode und Braunschweiger Dom
+  bedeutung_fuer_ort: Wappentier der Stadt, Gründer der welfischen Macht in Braunschweig
+  grabstaette: Dom St. Blasii, neben seiner Gemahlin Mathilde
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/021
+ENTITÄT: dom
+BEZEICHNUNG: Dom St. Blasii
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_dom.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  art: evangelisch-lutherischer Dom, ehemalige Stiftskirche; Bischofskirche der Landeskirche
+  bauzeit: 1173-1195 (Top-10-Seite nennt 1173-1226)
+  grund: Heinrich der Löwe bestimmte die Kirche als seine Grabstätte
+  grabstaetten: Heinrich der Löwe und Mathilde; Otto IV. und Beatrix von Schwaben
+  superlativ: Imervardkreuz gilt als eines der bedeutendsten romanischen Werke; Krypta ältester Teil des Doms
+  besucher: 325000 [Besucher pro Jahr] genauigkeit: rund (Umfrage 2013; Rang 8 der bestbesuchten evangelischen Kirchen)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/022
+ENTITÄT: krypta
+BEZEICHNUNG: Krypta und Welfengruft des Doms
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_dom.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  superlativ: älteste Teil des Braunschweiger Doms (romanische Unterkirche)
+  anzahl_saerge: 21
+  welfengruft_bau: 1935-1937 unter den Nationalsozialisten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/023
+ENTITÄT: kunstwerk
+BEZEICHNUNG: Imervardkreuz
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_dom.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit: 1150-1200 (2. Hälfte 12. Jahrhundert)
+  meister: Imervard
+  superlativ: eines der bedeutendsten romanischen Skulpturen auf deutschem Boden (Wikipedia)
+  material: Holz, Viernagelkreuz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/024
+ENTITÄT: burg
+BEZEICHNUNG: Burg Dankwarderode
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten_top10.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit: 1160-1175
+  grund_umbau: Brand (mehrere Jahrhunderte Veränderung)
+  neuerrichtung: 1887-1906 im neuromanischen Stil durch Ludwig Winter
+  besonderheit: prunkvoller Rittersaal im Obergeschoss
+  besucherstatus: bis auf Weiteres geschlossen
+  bedeutung_fuer_ort: Residenz Heinrichs des Löwen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/025
+ENTITÄT: schloss
+BEZEICHNUNG: Residenzschloss
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_residenzschloss.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit_original: 1831-1841 nach Plänen von Carl Theodor Ottmer
+  abriss: 1960 (nach Zerstörung im Zweiten Weltkrieg)
+  wiederaufbau: 2006, Hauptfassade mit mehr als 600 Originalteilen weitgehend originalgetreu
+  nutzung: Schlossmuseum, Stadtarchiv, Stadtbibliothek, Kulturinstitut
+  besonderheit: Schlossmuseum mit rekonstruiertem Thronsaal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 563-braunschweig/026
+ENTITÄT: einkaufszentrum
+BEZEICHNUNG: Schloss-Arkaden
+FACETTE: ALLTAG
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_residenzschloss.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: benachbart zum Residenzschloss
+  anzahl_geschaefte: 150 [Geschäfte und Restaurants] genauigkeit: ca.
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 563-braunschweig/027
+ENTITÄT: skulptur
+BEZEICHNUNG: Quadriga mit Brunonia
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/schloss.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  superlativ: größte Quadriga Europas mit Wagenlenkerin
+  figur: Stadtgöttin Brunonia
+  hoehe: 9 [m] genauigkeit: mehr als
+  gewicht: 25,8 [t]
+  bedeutung_fuer_ort: Schutzpatronin, wacht über die Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 563-braunschweig/028
+ENTITÄT: denkmal
+BEZEICHNUNG: Reiterstandbilder vor dem Residenzschloss
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/schloss.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  dargestellt: Carl Wilhelm Ferdinand (1735-1806), Herzog von Braunschweig-Wolfenbüttel; Friedrich Wilhelm (1771-1815), Herzog zu Braunschweig und Lüneburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/029
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Friedrich Wilhelm („Schwarzer Herzog“)
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_dom.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lebensdaten: 1771-1815
+  beiname: Schwarzer Herzog
+  grund_beiname: galt als Freiheitsheld
+  tod: 1815 bei Waterloo
+  grabstaette: Sarg in der Krypta des Doms (kürzlich restauriert)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/030
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Carl Theodor Ottmer
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_residenzschloss.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geboren: Braunschweig (laut Wikipedia)
+  werk: Architekt des Residenzschlosses (1831-1841); Villa Richmond (1833-1838)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 563-braunschweig/031
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Ludwig Winter
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten_top10.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beruf: Stadtbaurat und Architekt
+  werk: Neuerrichtung der Burg Dankwarderode (1887-1906, neuromanisch); Rathaus (neogotisch)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/032
+ENTITÄT: rathaus
+BEZEICHNUNG: Rathaus auf dem Platz der Deutschen Einheit
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten_top10.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1894
+  stil: neugotisch
+  architekt: Ludwig Winter
+  turmhoehe: 61 [m]
+  superlativ: eine der besten Aussichten über die Stadt vom Turm
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/033
+ENTITÄT: aussichtspunkt
+BEZEICHNUNG: Rathausturm
+FACETTE: FREIZEIT
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten_top10.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hoehe: 61 [m]
+  stufen: 161
+  beschreibung: überragt die Dächer der Stadt; eine der besten Aussichten über die Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/034
+ENTITÄT: denkmal
+BEZEICHNUNG: Berliner-Mauer-Fragment mit Gedenkplatte
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/burgplatz.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: Platz der Deutschen Einheit
+  beschreibung: Fragment der ehemaligen Berliner Mauer mit Gedenkplatte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 563-braunschweig/035
+ENTITÄT: platz
+BEZEICHNUNG: Altstadtmarkt
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_altstadt-markt.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  angelegt: 12. Jahrhundert, als Zentrum der Teilstadt Altstadt
+  historische_funktion: Hauptmarkt und Messeplatz, Jahrmarkt und Hinrichtungsstätte, Austragungsort von Reiterspielen, Huldigungen und Prozessionen
+  superlativ: seit 700 Jahren wird hier gehandelt
+  bedeutung_fuer_ort: einst das wirtschaftliche Zentrum der Stadt, heute beliebter Sightseeing-Ort
+  besonderheit: traditioneller Wochenmarkt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/036
+ENTITÄT: brunnen
+BEZEICHNUNG: Marienbrunnen
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/altstadtmarkt.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1408
+  material: in Blei gegossen
+  superlativ: einzigartiges Zeugnis spätgotischer Handwerkskunst
+  bedeutung_fuer_ort: natürlicher Mittelpunkt des Altstadtmarkts
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 563-braunschweig/037
+ENTITÄT: rathaus
+BEZEICHNUNG: Altstadtrathaus
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/altstadtmarkt.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  vorgaenger: Rathaus in der Altstadt um 1253 nachweisbar
+  einordnung: eines der eindrucksvollsten mittelalterlichen Baudenkmäler
+  besonderheit: an der Wand die Braunschweiger Elle eingelassen (historisches Handelsmaß)
+  museum: Städtisches Museum mit Ausstellung im Gebäude (Museum Altstadtrathaus)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/038
+ENTITÄT: gebaeude
+BEZEICHNUNG: Gewandhaus
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/altstadtmarkt.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  giebel: Renaissancegiebel, 1590/91
+  frueher: Lager- und Umschlagplatz der Gewandschneider-Gilde
+  heute: Sitz der Industrie- und Handelskammer
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/039
+ENTITÄT: gebaeude
+BEZEICHNUNG: Stechinelli-Haus
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/altstadtmarkt.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1630
+  umgestaltung: 1690
+  wiederaufbau: nach dem Zweiten Weltkrieg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/040
+ENTITÄT: gebaeude
+BEZEICHNUNG: Altes Zoll- und Landwehrhaus
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/altstadtmarkt.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1643
+  superlativ: letzter, prunkvoller Typ des Braunschweiger Fachwerks mittelalterlicher Prägung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/041
+ENTITÄT: gebaeude
+BEZEICHNUNG: Haus zu den sieben Türmen
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/altstadtmarkt.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ersterwaehnung: 1249
+  besonderheit: mittelalterlicher Vorgängerbau war mit sieben Türmchen geschmückt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/042
+ENTITÄT: kirche
+BEZEICHNUNG: St. Martinikirche
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/altstadtmarkt.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit: 1101-1400 (12.-14. Jahrhundert)
+  funktion: im 12. Jahrhundert als Pfarrkirche des Weichbildes Altstadt errichtet
+  bedeutung_fuer_ort: Teil des Altstadtmarkt-Ensembles
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/043
+ENTITÄT: kirche
+BEZEICHNUNG: Magnikirche
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_hinter_magni_kirche.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erwaehnung: Weihurkunde von 1031
+  superlativ: älteste Erwähnung der Stadt
+  genauigkeit: gilt als
+  bauzeit: 11. Jahrhundert (Wikipedia: zu den ältesten Kirchenbauten)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/044
+ENTITÄT: kirche
+BEZEICHNUNG: Jakobskirche
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 801-900
+  superlativ: zählt zu den ältesten Kirchenbauten der Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 563-braunschweig/045
+ENTITÄT: turm
+BEZEICHNUNG: Andreaskirche
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  turmhoehe: 93 [m]
+  superlativ: über Jahrhunderte das höchste Bauwerk der Stadt
+  inoffizielles_wahrzeichen: gilt als altes, inoffizielles Wahrzeichen; wies den Weg nach Braunschweig
+  genauigkeit: gilt als
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/046
+ENTITÄT: kirche
+BEZEICHNUNG: Liebfrauenmünster St. Aegidien
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: katholische Hauptkirche in Braunschweig
+  vorgaenger: Kirche eines ehemaligen Benediktinerklosters
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 563-braunschweig/047
+ENTITÄT: viertel
+BEZEICHNUNG: Magniviertel
+FACETTE: FREIZEIT
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_magni-viertel.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: eines der ältesten erhaltenen Viertel der Stadt; Fachwerkhäuser, kleine Geschäfte, Cafés
+  bekannt_als: legendäres studentisches Kneipenviertel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/048
+ENTITÄT: gebaeude
+BEZEICHNUNG: Ackerhof 2
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/sehenswuerdigkeiten_top10.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1432
+  superlativ: ältestes datierbares Fachwerkhaus Braunschweigs
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 563-braunschweig/049
+ENTITÄT: gebaeude
+BEZEICHNUNG: Happy Rizzi House
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten_top10.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bau: 1999 am Rand des Magniviertels
+  beschreibung: Pop-Art-Fassade von James Rizzi
+  superlativ: weltweit einzigartig
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/050
+ENTITÄT: fest
+BEZEICHNUNG: Braunschweiger Weihnachtsmarkt
+FACETTE: FREIZEIT
+QUELLE: https://www.braunschweig.de/weihnachtsmarkt/index.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  tradition: über 300 Jahre
+  bekanntheit: überregional bekannt
+  standort: rund um den Dom St. Blasii und die Burg Dankwarderode sowie auf dem Platz der Deutschen Einheit
+  anzahl_staende: 140 [Stände] genauigkeit: rund
+  superlativ: mehrfach zum schönsten Weihnachtsmarkt Norddeutschlands gekürt
+  besonderheit: überdachte Flöße im historischen Burggraben als beliebter Treffpunkt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/051
+ENTITÄT: fest
+BEZEICHNUNG: Magnifest
+FACETTE: FREIZEIT
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_magni-viertel.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  seit: 1974
+  besucher: bis zu 100000 [Besucher] (laut Wikipedia)
+  ort: Magniviertel
+  bedeutung_fuer_ort: Stadtfest mit überregionaler Anziehung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 563-braunschweig/052
+ENTITÄT: fest
+BEZEICHNUNG: Schoduvel
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  art: Karnevalsumzug am Sonntag vor Rosenmontag
+  laenge: 6 [km] genauigkeit: mehr als
+  superlativ: größter Karnevalsumzug Norddeutschlands
+  herkunft: Name aus „duvel“ (Teufel) und „scho-“ (scheuchen); Brauch, böse Geister zu verscheuchen
+  erste_erwaehnung: 1293 im Braunschweiger Stadtbuch
+  besucher: rund 250000 [Besucher]
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/053
+ENTITÄT: produkt
+BEZEICHNUNG: Braunschweiger Mumme
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  ursprung: Mittelalter (vor 1390)
+  bedeutung_fuer_ort: international bekanntes Bier, das bis heute erhältlich ist
+  beschreibung: heute alkoholfrei in Dosen und seit 2008 wieder als dunkles Bier in Flaschen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/054
+ENTITÄT: produkt
+BEZEICHNUNG: Braunschweiger (Wurst)
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  art: grobe Mettwurst von weicher Konsistenz
+  bekanntheit: international bekannt; in den USA als feinere Teewurst erhältlich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/055
+ENTITÄT: gericht
+BEZEICHNUNG: Braunkohl
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: traditionelles Braunschweiger Wintergericht (Grünkohl, hier „Braunkohl“ genannt)
+  grund_name: Bezeichnung erklärt sich historisch, da es eine besondere Kohlsorte war, die früher rund um die Stadt angebaut wurde
+  typisch: mit Bregenwurst und Salzkartoffeln nach dem ersten Frost
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/056
+ENTITÄT: gebaeck
+BEZEICHNUNG: Ulen un Apen
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: typisch braunschweigisches Backwerk in Form von Eulen und Meerkatzen
+  herkunft: geht auf Till Eulenspiegel zurück, der als Bäckergeselle gearbeitet haben soll
+  genauigkeit: soll
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 563-braunschweig/057
+ENTITÄT: brauerei
+BEZEICHNUNG: Hofbrauhaus Wolters
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: eine von zwei großen Brauereien der Stadt
+  anzahl_brauereien_heute: 4 (von einst über 300)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/058
+ENTITÄT: brauerei
+BEZEICHNUNG: Privatbrauerei Schadt
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: kleinere Privatbrauerei mit angeschlossenem Brauereigasthaus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 563-braunschweig/059
+ENTITÄT: brauerei
+BEZEICHNUNG: National-Jürgens-Brauerei
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  wiedereroeffnet: 2017 unter altem Namen
+  beschreibung: braut Craft-Bier für den regionalen Vertrieb
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 563-braunschweig/060
+ENTITÄT: betrieb
+BEZEICHNUNG: VW-Werk Braunschweig (Vorwerk)
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 1938 (erstes Volkswagen-Werk)
+  bedeutung_fuer_ort: Automobilindustrie ist nach wie vor einer der wichtigsten Industriezweige der Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/061
+ENTITÄT: betrieb
+BEZEICHNUNG: Siemens-Werk Braunschweig
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: weltweit führend in der Bahnautomation
+  herkunft: geht auf Heinrich Büssing zurück
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/062
+ENTITÄT: betrieb
+BEZEICHNUNG: Nordzucker AG
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  unternehmenssitz: Braunschweig
+  superlativ: zweitgrößter deutscher Produzent von Zuckererzeugnissen
+  bedeutung_fuer_ort: Braunschweig ist seit etwa 1850 Zentrum der Zuckerindustrie
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/063
+ENTITÄT: betrieb
+BEZEICHNUNG: Wilhelm Schimmel Pianofortefabrik
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: größter deutscher Hersteller von Klavieren und Flügeln
+  bedeutung_fuer_ort: Braunschweig ist eines der Zentren des deutschen Musikinstrumentenbaus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/064
+ENTITÄT: betrieb
+BEZEICHNUNG: Heimbs Kaffee (Kaffeeröster)
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  gegruendet: 1880
+  beschreibung: traditionsreicher Kaffeeröster
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 563-braunschweig/065
+ENTITÄT: klinik
+BEZEICHNUNG: Städtisches Klinikum Braunschweig
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  mitarbeiter: 3900 [Mitarbeiter] (Stand 2014)
+  standorte: 3
+  bedeutung_fuer_ort: zu den größten Arbeitgebern der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/066
+ENTITÄT: flughafen
+BEZEICHNUNG: Flughafen Braunschweig-Wolfsburg (Forschungsflughafen)
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  lage: Waggum
+  eigenname: Forschungsflughafen Braunschweig
+  seit: 1935 eigener Flughafen
+  superlativ: weltweit erste automatische satellitengesteuerte Flugzeuglandung (1990)
+  bedeutung_fuer_ort: Konzentration von Forschungseinrichtungen (DLR, TU, Luftfahrt-Bundesamt)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/067
+ENTITÄT: beiname
+BEZEICHNUNG: Stadt der Flieger
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  anlass: Landung des Luftschiffs „Hansa“ am 13. Oktober 1912
+  beschreibung: Bezeichnung als „Stadt der Flieger“ in der Folge der Landung
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 563-braunschweig/068
+ENTITÄT: buslinie
+BEZEICHNUNG: Kraftomnibus-Linie Wendeburg–Braunschweig
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 1904
+  initiator: Heinrich Büssing
+  superlativ: erste und älteste Omnibuslinie der Welt, die bis heute noch befahren wird
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/069
+ENTITÄT: eisenbahn
+BEZEICHNUNG: Eisenbahnstrecke Braunschweig–Wolfenbüttel
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 1838
+  superlativ: erste deutsche Staatseisenbahn
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/070
+ENTITÄT: bahnhof
+BEZEICHNUNG: Hauptbahnhof Braunschweig
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 1960
+  ersetzt: Kopfbahnhof von 1845
+  grund: mehr als hundert Gebäude wurden für ihn abgerissen
+  bedeutung_fuer_ort: Systemhalt für IC- und ICE-Netz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/071
+ENTITÄT: projekt
+BEZEICHNUNG: Stadtpilot („Leonie“)
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  datum: 2011
+  ort: Wilhelminischer Ring
+  superlativ: weltweit erstes selbstfahrendes Auto im hohen innerstädtischen Verkehrsaufkommen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/072
+ENTITÄT: garnison
+BEZEICHNUNG: Bundeswehr-Garnison Braunschweig
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: im Kalten Krieg Schwerpunktstandort des Heeres; fast die gesamte Panzergrenadierbrigade stationiert
+  ende: letzter aktiver Kampftruppenteil (Panzerbataillon 24) zum 31.12.2003 aufgelöst
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/073
+ENTITÄT: ort
+BEZEICHNUNG: Stadtbezirke
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  anzahl: 12
+  seit: 1. November 2021
+  beschreibung: Stadtbezirksräte mit Mitgliedern je nach Einwohnerzahl (7 bis 19)
+GUELTIG_AB: 2021
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/074
+ENTITÄT: ratswahl
+BEZEICHNUNG: Ratswahl Braunschweig 2026
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  datum: 13. September 2026
+  wahlbeteiligung: 64.5 [%]
+  staerkste_fraktion: SPD (bestätigt)
+  zweitstaerkste: Grüne vor CDU
+  ratsmitglieder: 56 (zuzüglich Oberbürgermeister)
+GUELTIG_AB: 2026
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/075
+ENTITÄT: buergermeister
+BEZEICHNUNG: Thorsten Kornblum
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  partei: SPD
+  amtsantritt: 1. November 2021
+  wahl: Direktwahl 2021 (Stichwahl gegen Kaspar Haller, CDU)
+  vorgaenger: Ulrich Markurth (SPD), seit 2014 im Amt
+GUELTIG_AB: 2021
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/076
+ENTITÄT: eingemeindung
+BEZEICHNUNG: Gebietsreform 1974
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  datum: 1. März 1974
+  stadtteile: 22
+  einwohner_danach: 271213 [Einwohner] (bisheriger Höchststand)
+  herkunft: Landkreis Braunschweig, Landkreis Gifhorn und Landkreis Wolfenbüttel
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/077
+ENTITÄT: ortsteil
+BEZEICHNUNG: Riddagshausen
+ORTSTEIL_BEZUG: Riddagshausen
+FACETTE: LAGE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_kloster_riddagshausen.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: ehemaliges Klosterdorf vor den Toren Braunschweigs mit Fachwerkhäusern und Gutshäusern; Ruhe und Beschaulichkeit
+  eingemeindet: seit 1934 Gemeinde von Braunschweig
+  bedeutung_fuer_ort: touristischer Anziehungspunkt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/078
+ENTITÄT: kloster
+BEZEICHNUNG: Kloster Riddagshausen
+ORTSTEIL_BEZUG: Riddagshausen
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_kloster_riddagshausen.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gegruendet: 1145
+  orden: Zisterzienser
+  grund_erschliessung: Der Ortsteil wurde durch die Zisterziensermönche erschlossen
+  museum: Zisterziensermuseum im mittelalterlichen Torhaus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/079
+ENTITÄT: kirche
+BEZEICHNUNG: Klosterkirche St. Mariae Riddagshausen
+ORTSTEIL_BEZUG: Riddagshausen
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_kloster_riddagshausen.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit: 1216-1275
+  stil: frühgotische dreischiffige Pfeilerbasilika
+  superlativ: eines der ältesten gotischen Bauwerke Deutschlands
+  besonderheit: Zisterzienserkirchen haben keine Türme, nur einen Dachreiter
+  nutzung: seit 1568 evangelisch-lutherische Gemeindekirche
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 563-braunschweig/080
+ENTITÄT: naturschutzgebiet
+BEZEICHNUNG: Naturschutzgebiet Riddagshausen
+ORTSTEIL_BEZUG: Riddagshausen
+FACETTE: LAGE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_kloster_riddagshausen.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  flaeche: 526 [Hektar]
+  ausweisung: 1936 zum Naturschutzgebiet erklärt
+  beschreibung: Teichlandschaft, von den Mönchen angelegt; Lebensraum seltener Tier- und Pflanzenarten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/081
+ENTITÄT: naturschutzgebiet
+BEZEICHNUNG: Naturschutzgebiet und Europareservat Riddagshausen
+ORTSTEIL_BEZUG: Riddagshausen
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: größte Grünfläche Braunschweigs
+  ausweisung_europareservat: seit 1962
+  beschreibung: Krickente und Zwergtaucher; Teiche aus der Zisterzienserzeit
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/082
+ENTITÄT: gewaesser
+BEZEICHNUNG: Teichlandschaft Riddagshausen
+ORTSTEIL_BEZUG: Riddagshausen
+FACETTE: LAGE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten_top10.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  angelegt: 12. und 13. Jahrhundert
+  grund: Fischzucht, angelegt von den Zisterziensermönchen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/083
+ENTITÄT: garten
+BEZEICHNUNG: Klostergarten Riddagshausen
+ORTSTEIL_BEZUG: Riddagshausen
+FACETTE: FREIZEIT
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_kloster_riddagshausen.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: auf der Ostseite der Klosterkirche anhand alter Beschreibungen rekonstruiert; Schaugarten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 563-braunschweig/084
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Richmond
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_schloss_richmond.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit: 1769-1774
+  bauherrin: Herzogin Augusta, finanziert aus ihrem Privatvermögen
+  anlass: Geburt des Thronfolgers Karl Georg August (1766) sicherte Augustas Rolle am Hof; höfischer Anlass für den Bau
+  namensherkunft: nach Richmond upon Thames bei London, der Heimat der Prinzessin
+  stil: außen spätbarock, innen frühklassizistisch
+  bedeutung_fuer_ort: heute repräsentative Zwecke, Kultureinrichtung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/085
+ENTITÄT: park
+BEZEICHNUNG: Richmondpark
+FACETTE: FREIZEIT
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_schloss_richmond.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  entwurf: Lancelot Brown (Ausführung ab 1768 durch Hofgärtner Götze)
+  superlativ: einer der ältesten Landschaftsgärten Kontinentaleuropas
+  flaeche: rund 4 [Hektar] (Außenbereich des Schlosses)
+  besonderheit: Rhododendren-Blüte; Spielmannsteich mit Rundtempel (2000 aufgestellt)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/086
+ENTITÄT: park
+BEZEICHNUNG: Richmondpark (Landschaftsgarten)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  angelegt: 1768 durch Herzogin Augusta
+  superlativ: zählt zu den frühesten Landschaftsgärten in Norddeutschland
+  vergleich: zeitgleich mit dem Wörlitzer Park bei Dessau
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/087
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Herzogin Augusta
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_schloss_richmond.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  herkunft: englische Prinzessin
+  lebensdaten: 1737-1813
+  bedeutung_fuer_ort: Namensgeberin des Richmond-Ensembles; Refugium in Braunschweig
+  genauigkeit: nach Angabe der Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ID: 563-braunschweig/088
+ENTITÄT: fluss
+BEZEICHNUNG: Oker
+FACETTE: LAGE
+QUELLE: https://www.braunschweig.de/tourismus/stadtnatur/index.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge_im_stadtring: 7.8 [km]
+  grund_bedeutung: ursprünglich Teil der Stadtbefestigung; umschließt die Innenstadt wie ein Ring
+  nutzung: Kanu, Tretboot, SUP, Floß; Floßtouren mit Stadtgeschichte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/089
+ENTITÄT: fluss
+BEZEICHNUNG: Oker
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: begünstigte durch eine für den Handel wichtige Furt die Stadtentwicklung; Grenze zwischen Bistümern Halberstadt und Hildesheim seit etwa 800
+  schiffbar: ab Braunschweig schiffbar, wichtig für Handel
+  grund_umflutgraeben: zur besseren Verteidigung im Mittelalter angelegt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/090
+ENTITÄT: grünzug
+BEZEICHNUNG: Wallring
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: folgt den Okerumflutgräben
+  beschreibung: durchgängiger Grünbereich um die Innenstadt
+  bedeutung_fuer_ort: eines der bedeutendsten städtebaulichen und stadthistorischen Elemente
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/091
+ENTITÄT: berg
+BEZEICHNUNG: Geitelder Berg
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  hoehe: 111 [m über NHN]
+  superlativ: höchste Erhebung der Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 563-braunschweig/092
+ENTITÄT: museum
+BEZEICHNUNG: Herzog Anton Ulrich-Museum
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  gegruendet: 1754
+  bedeutung_fuer_ort: bedeutendstes Museum der Stadt; kunsthistorisch international bedeutend
+  superlativ: ältestes Museum Deutschlands und drittältestes öffentlich zugängliches Museum der Welt
+  besonderheit: Originallöwe des Burgplatzes ist hier ausgestellt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/093
+ENTITÄT: museum
+BEZEICHNUNG: Braunschweigisches Landesmuseum
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  gegruendet: 1891
+  sitz: Vieweghaus am Burgplatz
+  superlativ: einziges Geschichtsmuseum in Trägerschaft des Landes Niedersachsen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/094
+ENTITÄT: museum
+BEZEICHNUNG: Naturhistorisches Museum
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  gegruendet: 1754
+  superlativ: ältestes Naturkundemuseum in Deutschland
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/095
+ENTITÄT: objekt
+BEZEICHNUNG: Ballon „Ad astra“
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1783
+  besitz: Städtisches Museum
+  superlativ: ältestes erhaltenes Flugobjekt der Welt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/096
+ENTITÄT: zoo
+BEZEICHNUNG: Zoo Braunschweig
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 1964
+  tiere: 300 [Tiere aus 50 Arten]
+  besitz: Familienbesitz
+  schwesterzoo: Tierpark Essehof in Lehre (etwa 15 km entfernt)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/097
+ENTITÄT: universitaet
+BEZEICHNUNG: Technische Universität Braunschweig
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  gegruendet: 1745 als Collegium Carolinum
+  superlativ: älteste technisch-naturwissenschaftliche Universität in Deutschland
+  bedeutung_fuer_ort: Wissenschaftsstandort mit Forschungsschwerpunkt Mobilität
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/098
+ENTITÄT: hochschule
+BEZEICHNUNG: Hochschule für Bildende Künste Braunschweig
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  gegruendet: 1963
+  superlativ: einzige Kunsthochschule Niedersachsens
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/099
+ENTITÄT: bildungseinrichtung
+BEZEICHNUNG: Deutsche Müllerschule Braunschweig
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: weltweit einziger staatlich geprüfter Abschluss als Verfahrenstechniker für Mühlenbau, Getreide- und Futtermittelwirtschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 563-braunschweig/100
+ENTITÄT: bundesbehoerde
+BEZEICHNUNG: Physikalisch-Technische Bundesanstalt (PTB)
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: legt mit ihren Atomuhren die Zeit in Deutschland fest
+  seit: 1978 (Zeitgesetz)
+  besonderheit: Impuls für Funkuhren, ausgestrahlt über den Sender DCF77
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/101
+ENTITÄT: museum
+BEZEICHNUNG: ZeitSchiene
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  art: Freilichtmuseum entlang eines Ringgleises
+  laenge: 5.5 [km]
+  eroeffnung: 2008
+  besonderheit: ausgestellt wird der Weltmeisterzug von 1954
+  beschreibung: stellt Wirtschafts- und Verkehrsgeschichte dar; verband über 50 Industrieunternehmen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/102
+ENTITÄT: sportverein
+BEZEICHNUNG: Eintracht Braunschweig
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  bekanntester_sportverein: Braunschweig
+  gruendungsmitglied: Fußball-Bundesliga 1963
+  superlativ: einziger bedeutender Titel: Deutscher Meister 1967
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/103
+ENTITÄT: sportverein
+BEZEICHNUNG: Braunschweig Lions
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  sportart: American Football
+  superlativ: Rekordmeister des German Bowl mit zwölf Titeln
+  beschreibung: bundesweit erfolgreich; Eurobowl-Titel 1999, 2003 und 2015 bis 2018
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/104
+ENTITÄT: turnier
+BEZEICHNUNG: Sparkassen Open
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  art: ATP-Challenger-Tennisturnier im Bürgerpark
+  seit: 1994 (bis 2010 NordLB Open)
+  superlativ: größtes Profitennisturnier Niedersachsens; gilt als Top-3-Challenger-Turnier weltweit
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/105
+ENTITÄT: lauf
+BEZEICHNUNG: Braunschweiger Nachtlauf
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  seit: 1987
+  teilnehmer: 13000 [Teilnehmer] genauigkeit: rund
+  zuschauer: 40000 [Zuschauer]
+  superlativ: zweitgrößte Laufveranstaltung Niedersachsens
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/106
+ENTITÄT: rennen
+BEZEICHNUNG: Rund um den Elm
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: ältestes deutsches Straßenradrennen
+  ausrichter: Radsportverein Braunschweig 1923 (seit 1926)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 563-braunschweig/107
+ENTITÄT: festival
+BEZEICHNUNG: Braunschweig International Film Festival
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  seit: 1987 (als Internationales Filmfest Braunschweig)
+  superlativ: größtes Filmfestival Niedersachsens
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/108
+ENTITÄT: theater
+BEZEICHNUNG: Staatstheater Braunschweig
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  art: staatliches Fünfspartentheater mit A-Orchester
+  ursprung: Vorgängerhaus 1690 von Herzog Anton Ulrich begründet
+  uraufführung: Lessings „Emilia Galotti“ (1772) und Goethes „Faust“ (1829) im Herzoglichen Opernhaus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/109
+ENTITÄT: denkmal
+BEZEICHNUNG: Lessing-Denkmal
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 1853
+  hoehe: 2.6 [m]
+  kuenstler: Georg Howaldt, Braunschweiger Erzgießer
+  superlativ: erstes Standbild der Stadt, das einen Menschen darstellt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/110
+ENTITÄT: denkmal
+BEZEICHNUNG: Eulenspiegel-Brunnen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  bezug: Till Eulenspiegel, der der Überlieferung nach in einer Bäckerei an dieser Stelle Eulen und Meerkatzen buk
+  figuren: Eulen und Meerkatzen rund um den Brunnen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 563-braunschweig/111
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Till Eulenspiegel
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  geburtsort: wahrscheinlich nicht weit von Braunschweig (Kneitlingen)
+  genauigkeit: wahrscheinlich
+  bezug: spielte im 14. Jahrhundert etliche Streiche in der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 563-braunschweig/112
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Carl Friedrich Gauß
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  geburtsort: Braunschweig
+  beiname: Fürst der Mathematiker
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/113
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Konrad Koch
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/leben/stadtportraet/index.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  wirken: Lehrer am Martino-Katharineum; führte 1874 das Fußballspiel in Deutschland ein
+  verdienst: Einführung der deutschen Fußballregeln
+  geburtsort: Braunschweig
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/114
+ENTITÄT: gymnasium
+BEZEICHNUNG: Gymnasium Martino-Katharineum
+FACETTE: GESCHICHTE
+QUELLE: https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/altstadtmarkt.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  superlativ: älteste Braunschweiger Schule
+  bezug: Konrad Koch führte hier 1874 das Fußballspiel ein
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 563-braunschweig/115
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Wilhelm Raabe
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  bezug: Schriftsteller, mit Braunschweig verbunden
+  gedenkstaette: Raabe-Haus, sein letztes Wohnhaus, seit 1948 Gedenkstätte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 563-braunschweig/116
+ENTITÄT: gedenkstaette
+BEZEICHNUNG: Gedenkstätte KZ-Außenlager Schillstraße
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  bezug: eines von zwei Außenlagern des KZ Neuengamme in der Stadt
+  beschreibung: Offenes Archiv mit Dokumenten, Erlebnisberichten und Forschungen zur Geschichte des Lagers
+  seit: Mai 2000 konzipiert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/117
+ENTITÄT: ereignis
+BEZEICHNUNG: Übergabe der Stadt 1945
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  datum: 12. April 1945
+  beschreibung: Übergabe nach Verhandlungen zwischen Kampfkommandant Karl Veith und US-General Leland S. Hobbs; US-Truppen besetzten die Stadt kampflos
+  folge: am 5. Juni 1945 Übernahme durch die British Army; Braunschweig in der britischen Besatzungszone
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/118
+ENTITÄT: ereignis
+BEZEICHNUNG: Einführung des Bürgerpark-Wasserbehälters
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Wasserbehälter im Bürgerpark deckt Verbrauchsspitzen ab und dient der Druckerhaltung im Netz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+---
+ID: 563-braunschweig/119
+ENTITÄT: park
+BEZEICHNUNG: Bürgerpark
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  flaeche: 42 [Hektar]
+  superlativ: eine der ältesten und viertgrößte Parkanlage der Stadt
+  lage: ehemalige südöstliche Okeraue, südlich des Stadtzentrums
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/120
+ENTITÄT: wappen
+BEZEICHNUNG: Stadtwappen (Löwe)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: roter Löwe im silbernen Schild; Stadtfarben Rot und Weiß
+  bekannt_seit: mindestens 1366/1367
+  wappenbrief: 1438 durch König Albrecht II. bestätigt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/121
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Kiryat Tivon (Israel)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  seit: 1985/86 Städtepartnerschaft; Kontakte seit 1968
+  beschreibung: israelische Partnerstadt
+  bedeutung_fuer_ort: Bindung in der Städtepartnerschafts-Kette
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/122
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Magdeburg (Deutschland)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  seit: 1987
+  land: Deutschland
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/123
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Bath (Vereinigtes Königreich)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  seit: 1971
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/124
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Nîmes (Frankreich)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  seit: 1962
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/125
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Bandung (Indonesien)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  seit: 1960
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/126
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Sousse (Tunesien)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  seit: 1980
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/127
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Kasan (Russland)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  seit: 1988
+  art: Städtefreundschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/128
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Omaha (Vereinigte Staaten)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  seit: 1992
+  art: Städtefreundschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/129
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Zhuhai (Volksrepublik China)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  seit: 2011
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 563-braunschweig/130
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Nelson Mandela Bay (Südafrika)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Braunschweig | Wikipedia
+EIGENSCHAFTEN:
+  seit: 2024
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8

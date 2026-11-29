@@ -1,0 +1,1244 @@
+ENTITÄT: ort
+BEZEICHNUNG: Königslutter am Elm
+FACETTE: LAGE
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 16085 [Einwohner]
+  einwohner_summe_ortsteile: 16012 (Stand 30.06.2025)
+  flaeche: 130,56 [km²]
+  bebaute_flaeche: 5,45 [km²]
+  hoehe_ueber_meeresspiegel: 150 [m]
+  landschaft: Waldlandschaft
+  bahnanschluss: Bahnhof am Ort
+  flughafen_braunschweig_entfernung: ca. 25 [km]
+  autobahnanschluss_entfernung: ca. 6 [km] (A 2)
+  verkehr: ÖPNV; Bundesstraße 1 von Braunschweig nach Helmstedt
+  ortsraete: Ortsrat in der Kernstadt, Ortsräte in 17 Ortschaften
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ort
+BEZEICHNUNG: Königslutter am Elm (Stadtgeschichte)
+FACETTE: GESCHICHTE
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/Geschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erstmals_bezeugt: 1150 (als Dorf Lutter; "sicherlich wesentlich älter")
+  entwicklung: aus dem Dorf Lutter entwickelte sich unter dem Schutz einer Wasserburg ein Marktort
+  stadtrecht_verliehen: um 1400 [genauigkeit: um]
+  eingemeindet_1924: Oberlutter und Stiftlutter
+  eingemeindet_1974: 17 Ortsteile, Bevölkerung auf über 16.000 gestiegen
+  aufbluehen_begruendet_durch: Brauttätigkeit (Ducksteinbier)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ort
+BEZEICHNUNG: Königslutter am Elm (Wikipedia)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  namensherkunft: nach dem Bach Lutter, der in Ortsnähe einer starken Quelle entspringt; seit Ende des 14. Jh. Königslutter, wobei "König" an Kaiser Lothar von Süpplingenburg erinnert
+  erste_urkundliche_erwaehnung: 1135 (als Lûtere; Gemeinde-Webseite nennt 1150, Widerspruch)
+  marktflecken: 1318 unter der Bezeichnung "forum Luttere"
+  entwicklung_beguenstigt_durch: günstige Verkehrslage an der Handelsstraße Braunschweig–Magdeburg; Elmkalksteinhandel; Wallfahrten zum Kaiserdom; Duckstein-Bier
+  postexpedition: seit dem 17. Jahrhundert
+  lage: am Nordostrand des Elm, im Naturpark Elm-Lappwald
+  entfernung_braunschweig: ca. 23 [km] westlich
+  entfernung_wolfsburg: ca. 20 [km] nördlich
+  entfernung_helmstedt: ca. 15 [km] östlich (Kreisstadt)
+  landkreis: Helmstedt
+  verwaltungsform: Einheitsgemeinde
+  hoechster_punkt: Nordhang des Drachenberges, 312 m ü. NHN
+  fernstrasse: Deutsche Fachwerkstraße
+  konfessionsstatistik: 43,1 % evangelisch, 7,9 % katholisch, 49,0 % konfessionslos/andere (Zensus 2022, Stand Mai 2022)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: ort
+BEZEICHNUNG: Königslutter am Elm (Tourismus)
+FACETTE: LAGE
+QUELLE: https://www.koenigslutter.de/Tourismus-Kultur/Entdecken-Sie-unsere-Schätze-/Sehenswürdigkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beiname: "Tor zum Elm"
+  bedeutung_fuer_ort: Ausgangspunkt für Wanderungen und Radtouren in den Elm und Dorm
+  bedeutung_fuer_ort: Ziel für Städte- und Tagungsreisende
+  geschichte: Königslutter war die Stadt des Kaisers Lothar III.
+  namensgeber_fuer_ort: Ducksteinbier stammt aus Königslutter
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: hoehenzug
+BEZEICHNUNG: Elm
+FACETTE: LAGE
+QUELLE: https://www.koenigslutter.de/Tourismus-Kultur/Entdecken-Sie-unsere-Schätze-/Sehenswürdigkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Königslutter liegt am nördlichen Rand des Elm
+  superlativ: Norddeutschlands größter geschlossener Buchenwald
+  bedeutung_fuer_ort: hoher Erholungswert für Einwohner und Besucher
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: berg
+BEZEICHNUNG: Drachenberg
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  hoehe: 312 [m ü. NHN]
+  superlativ: höchster natürlicher Punkt der Gemeinde und des Landkreises Helmstedt
+  lage: Nordhang im Gemeindegebiet; Gipfel im Landkreis Wolfenbüttel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: kaiserdom
+BEZEICHNUNG: Kaiserdom (St. Peter und Paul)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  bauherr: Kaiser Lothar III.
+  baujahr: 1135 (als Klosterkirche des von ihm gegründeten Benediktinerklosters)
+  bauform: kreuzförmige Pfeilerbasilika
+  superlativ: erstes Großgewölbe nördlich des Harzes
+  superlativ: Kreuzgang zählt zu den schönsten Deutschlands
+  bildhauerarbeiten: lombardische Steinmetze
+  wallfahrt: bekannter Wallfahrtsort im späten Mittelalter; Hauptwallfahrtstag am 29. Juni (Peter-und-Pauls-Tag); Wallfahrer aus Lübeck, Lüneburg, dem Rheinland und Thüringen
+  grabstaetten: Kaiser Lothar III., Kaiserin Richenza, Heinrich der Stolze
+  bedeutung_fuer_ort: Wahrzeichen des Ortes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: kaiserdom
+BEZEICHNUNG: Kaiserdom (Leitbild)
+FACETTE: KULTUR_FREIZEIT
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/Leitbild-Königslutter/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Das Erscheinungsbild der Stadt ist durch den Kaiserdom und sein einzigartiges Umfeld geprägt
+  bedeutung_fuer_ort: Domstadt; Königslutter besitzt ein reiches geschichtliches und kulturelles Erbe
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: naturdenkmal
+BEZEICHNUNG: Kaiser-Lothar-Linde
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  standort: vor dem Kaiserdom
+  alter: 900 [Jahre; genauigkeit: fast]
+  stammumfang: 12,37 [m] (Stand 2015)
+  bedeutung: Naturdenkmal von überregionaler Bedeutung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: museum
+BEZEICHNUNG: Kaiserdom-Museum
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  standort: ehemalige Steinmetzschule
+  seit: 1986
+GUELTIG_AB: 1986
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Kaiser Lothar III.
+FACETTE: GESCHICHTE
+QUELLE: https://www.koenigslutter.de/Tourismus-Kultur/Entdecken-Sie-unsere-Schätze-/Sehenswürdigkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  superlativ: letzter deutscher Kaiser aus dem sächsischen Geschlecht
+  bedeutung_fuer_ort: Königslutter war seine Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: museum
+BEZEICHNUNG: Museum für mechanische Musikinstrumente
+FACETTE: FREIZEIT
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/Leitbild-Königslutter/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  kuerzel: MMM
+  bedeutung_fuer_ort: gehört zu den unverwechselbaren Highlights der Stadt; Teil der touristischen und kulturellen Infrastruktur
+  standort: Vor dem Kaiserdom 3–5 (Stempelstelle, Gemeinde-Webseite Radweg)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: museum
+BEZEICHNUNG: Freilicht- und Erlebnismuseum Ostfalen (FEMO)
+FACETTE: FREIZEIT
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/Leitbild-Königslutter/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  traeger: Freilicht- und Erlebnismuseum Ostfalen e. V.
+  bedeutung_fuer_ort: gehört zu den unverwechselbaren Highlights der Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: geopark_infozentrum
+BEZEICHNUNG: Geopark-Informationszentrum
+FACETTE: FREIZEIT
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/Leitbild-Königslutter/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  teil_von: GeoPark Harz. Braunschweiger Land. Ostfalen (Teilgebiet Braunschweiger Land)
+  bedeutung_fuer_ort: gehört zu den unverwechselbaren Highlights der Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: museum
+BEZEICHNUNG: Europäisches Frauenkulturmuseum
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  gegruendet: 2010
+  traeger: Europäisches Frauenkulturmuseum e.V.
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: altstadt
+BEZEICHNUNG: Historische Altstadt
+FACETTE: GESCHICHTE
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/Leitbild-Königslutter/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauweise: mittelalterliche Fachwerk- und Barockfassaden
+  bedeutung_fuer_ort: prägt das heutige Erscheinungsbild der Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: stadtmauer
+BEZEICHNUNG: Stadtmauer Königslutter
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  entstehung: spätes 13. oder frühes 14. Jahrhundert [genauigkeit: vermutlich]
+  erweiterung: 15. Jahrhundert
+  erhalten: ca. 100 [m] langes Stück, denkmalgeschützt; übrige Mauer abgetragen
+  grund_abriss: keine praktische Bedeutung mehr
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: burg
+BEZEICHNUNG: Wasserburg östlich des Ortes
+FACETTE: GESCHICHTE
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/Geschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1200 [genauigkeit: um]
+  bauherr: Herzog von Braunschweig
+  standort: unmittelbar östlich des Ortes
+  grund_entstehung: Schutz für den Ort; in ihrem Schutz entwickelte sich Königslutter zum Marktort
+  standort_wikipedia: Burg Lutter im Bereich des heutigen Amtsgerichtes (Widerspruch zur Lage östlich)
+GUELTIG_AB: 1200
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ENTITÄT: ducksteinbier
+BEZEICHNUNG: Ducksteinbier
+FACETTE: GESCHICHTE
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/Geschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  art: wohlschmeckendes Weizenbier
+  brauberechtigung: 73 Brauhäuser
+  export: bis in die Niederlande
+  geschaetzt_am: Hof Friedrich Wilhelm I.
+  grund_aufbluehen: Brautätigkeit in Königslutter bewirkte das Aufblühen der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ducksteinbier
+BEZEICHNUNG: Ducksteinbier (Wikipedia)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  art: obergärig, Weizenbier
+  brauwasser: kalkhaltiges Bachwasser der Lutter
+  export: Magdeburg, Halle, Leipzig, Berlin, Hamburg, Kassel und Niederlande
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: fest
+BEZEICHNUNG: Ducksteinfest
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  ort: Marktplatz
+  sponsor: Hersteller-Brauerei
+GUELTIG_AB: 1989
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: fest
+BEZEICHNUNG: Domfest
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  ort: im Umkreis des Kaiserdoms
+  rhythmus: jeden Sommer
+GUELTIG_AB: 1982
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: fest
+BEZEICHNUNG: Elm-Bergturnfest
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: traditionelles, jährlich organisiertes Bergsportfest zwischen Königslutter und Schöppenstedt
+  ort: Tetzelstein
+  superlativ: zweitältestes Bergsportfest Deutschlands
+GUELTIG_AB: 1866
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: turnier
+BEZEICHNUNG: Viktoria Cup
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  art: Hallenfußballturnier
+  superlativ: größtes Hallenfußballturnier im Landkreis Helmstedt
+  ausrichter: SV Viktoria Königslutter
+GUELTIG_AB: 1996
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ausflugsziel
+BEZEICHNUNG: Tetzelstein
+FACETTE: FREIZEIT
+QUELLE: https://www.koenigslutter.de/Tourismus-Kultur/Entdecken-Sie-unsere-Schätze-/Sehenswürdigkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: ca. 6 [km] südlich des Kaiserdoms, am höchsten Punkt der L 290 (Ferienstraße Alpen-Ostsee) zwischen Königslutter und Schöppenstedt
+  denkmal: Tetzeldenkmal
+  waldgaststaette: Tetzelstein, 1894 von Hermann Fricke errichtet; 2022-2023 saniert
+  superlativ: ältester Kiosk Niedersachsens (1920 errichtet, auf dem privaten Gelände)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: sage
+BEZEICHNUNG: Tetzelsage
+FACETTE: GESCHICHTE
+QUELLE: https://www.koenigslutter.de/Tourismus-Kultur/Entdecken-Sie-unsere-Schätze-/Sehenswürdigkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  inhalt: Der Ablasskrämer Johannes Tetzel verkauft hier einem Räuber und Mörder einen päpstlichen Ablassbrief und wird danach von ihm beraubt und erschlagen (Tetzelstein)
+  genauigkeit: "der Sage nach"
+  beleg: Ob Tetzel jemals vor Ort war, ist nicht belegbar; ein Schriftwechsel mit dem Abt des Klosters in Königslutter weist auf eine Besuchsabsicht hin
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: gewaesser
+BEZEICHNUNG: Lutter
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Namensgeber des Ortes Lutter, später Königslutter
+  lage: entspringt in Ortsnähe einer starken Quelle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: quelle
+BEZEICHNUNG: Lutterspring
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  eigentlich: Abt-Johann-Fabricius-Quelle
+  quellenhaus: aus Elmkalkstein, 1708; benannt nach dem Abt des Kaiserdoms als Bauherrn
+  superlativ: eine der stärksten Quellen im norddeutschen Raum
+  schuettung: 230 [l/s, durchschnittlich]
+  tagesmenge: 20000 [m³/Tag]
+  nutzung: Trinkwassergewinnung
+  bedeutung_fuer_ort: touristisches Ausflugsziel für Elmbesucher
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Naturpark Elm-Lappwald
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lage: Königslutter liegt mitten im Naturpark
+  bedeutung_fuer_ort: Naherholungsgebiet direkt vor der Haustür
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: themenstrasse
+BEZEICHNUNG: Deutsche Fachwerkstraße
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: führt durch Königslutter
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: bundesstrasse
+BEZEICHNUNG: B 1
+FACETTE: INFRA
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  verlauf: von Braunschweig nach Helmstedt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: autobahn
+BEZEICHNUNG: A 2
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  anschluss: Königslutter, durch die Reichsautobahn Nr. 6 (heutige A 2)
+  lage: ca. 6 [km] nördlich der Kernstadt, nördlich des Ortsteils Ochsendorf
+GUELTIG_AB: 1936
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Königslutter
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  strecke: Bahnstrecke Braunschweig–Magdeburg
+  betreiber_personenverkehr: DB Regio
+  linie: Regionalbahn RB 40 (Braunschweig Hbf–Magdeburg Hbf)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: radweg
+BEZEICHNUNG: Städtepartnerschaftsradweg
+FACETTE: FREIZEIT
+QUELLE: https://www.koenigslutter.de/Tourismus-Kultur/Radfahren-Wandern/Städtepartnerschaftsradweg/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge: 110 [km, genauigkeit: rund]
+  verbindet: Braunschweig und Magdeburg
+  charakter: länderübergreifend, von Rathaus zu Rathaus, meist abseits vielbefahrener Straßen, Stempelstellen
+  stempelstelle_koenigslutter: Touristinformation im Rathaus; Museum Mechanischer Musikinstrumente; Geopark-Informationszentrum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Gommern
+FACETTE: POLITIK
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/Städtepartnerschaft/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  land: Sachsen-Anhalt
+  partnerschaft_seit: 29.06.1990
+GUELTIG_AB: 1990
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Taunton
+FACETTE: POLITIK
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/Städtepartnerschaft/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  land: England (Vereinigtes Königreich)
+  partnerschaft_seit: 04.09.1992
+  partnerschaftsverein: Friends of Taunton
+GUELTIG_AB: 1992
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Opalenica
+FACETTE: POLITIK
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/Städtepartnerschaft/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  land: Polen
+  partnerschaft_seit: 03.10.1998
+  partnerschaftsverein: Freundschaft Königslutter am Elm – Opalenica in Polen (FKO)
+GUELTIG_AB: 1998
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen von Königslutter
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: im goldenen Schild erhebt sich aus den silbernen Wellen der Lutter ein blauer Löwe
+  loewe: landesherrlich-welfischer Löwe in lüneburgischer Gestalt, obwohl Königslutter nicht zum lüneburgischen Teil gehörte
+  erster_nachweis: Urkunde vom 10.08.1470 (wahrscheinlich älter, aus der Zeit 1400–1409)
+  festlegung: Beschluss des braunschweigischen Prinzregenten Albrecht vom 14.08.1905
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: buergermeister
+BEZEICHNUNG: Alexander Hoppe
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  partei: SPD
+  wahlergebnis_2019: 57,88 [%]
+  wahlergebnis_2011: 31,32 [%]
+GUELTIG_AB: 2011
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ENTITÄT: ortsbuergermeister
+BEZEICHNUNG: Kurt Bötel
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  partei: CDU
+  amt: Ortsbürgermeister von Königslutter
+  ortsrat_mitglieder: 11
+GUELTIG_AB: 2016
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ENTITÄT: rat
+BEZEICHNUNG: Rat der Stadt Königslutter am Elm
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  ratsmitglieder: 30
+  kommunalwahl_2026: 13.09.2026, Wahlbeteiligung 69,48 [%]
+  sitzverteilung_2026: CDU 9, SPD 8, AfD 5, GRÜNE 3, UWG 2, Die Linke 2, FDP 1
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: fusionsverhandlungen
+BEZEICHNUNG: Fusionsverhandlungen mit Wolfsburg
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  beschluss: Rat Königslutter 14.03.2013 einstimmig; Rat Wolfsburg 13.03.2013 ebenfalls
+  ergebnis: 2014 fallen gelassen
+GUELTIG_AB: 2013
+GUELTIG_BIS: 2014
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Kernstadt Königslutter
+FACETTE: POLITIK
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 9054 (Stand 30.06.2025)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Beienrode
+FACETTE: POLITIK
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 539 (Stand 30.06.2025)
+GUELTIG_AB: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Boimstorf
+FACETTE: POLITIK
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 355 (Stand 30.06.2025)
+GUELTIG_AB: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Bornum
+FACETTE: POLITIK
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 916 (Stand 30.06.2025)
+GUELTIG_AB: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Glentorf
+FACETTE: POLITIK
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 390 (Stand 30.06.2025)
+GUELTIG_AB: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Groß Steinum
+FACETTE: POLITIK
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 381 (Stand 30.06.2025)
+GUELTIG_AB: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Klein Steimke
+FACETTE: POLITIK
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 156 (Stand 30.06.2025)
+GUELTIG_AB: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Lauingen
+FACETTE: POLITIK
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 830 (Stand 30.06.2025)
+GUELTIG_AB: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Lelm
+FACETTE: POLITIK
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 675 (Stand 30.06.2025)
+GUELTIG_AB: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Ochsendorf
+FACETTE: POLITIK
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 487 (Stand 30.06.2025)
+GUELTIG_AB: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Rhode
+FACETTE: POLITIK
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 436 (Stand 30.06.2025)
+GUELTIG_AB: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Rieseberg
+FACETTE: POLITIK
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 378 (Stand 30.06.2025)
+GUELTIG_AB: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Rotenkamp
+FACETTE: POLITIK
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 209 (Stand 30.06.2025)
+GUELTIG_AB: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Rottorf
+FACETTE: POLITIK
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 488 (Stand 30.06.2025)
+GUELTIG_AB: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Scheppau
+FACETTE: POLITIK
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 206 (Stand 30.06.2025)
+GUELTIG_AB: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Schickelsheim
+FACETTE: POLITIK
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zugehoerig_zu: Stadt Königslutter am Elm
+GUELTIG_AB: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Sunstedt
+FACETTE: POLITIK
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 321 (Stand 30.06.2025)
+GUELTIG_AB: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ortsteil
+BEZEICHNUNG: Uhry
+FACETTE: POLITIK
+QUELLE: https://www.koenigslutter.de/Unsere-Stadt/Stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 149 (Stand 30.06.2025)
+GUELTIG_AB: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: siedlung
+BEZEICHNUNG: Langeleben
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lage: im Elm
+  zugehoerig_zu: Königslutter am Elm
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: kirche
+BEZEICHNUNG: Stadtkirche St. Sebastian und St. Fabian
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lage: Stadtmitte, am Marktplatz
+  gemeinde: Stadtkirchengemeinde Königslutter (Evangelisch-lutherische Landeskirche Braunschweig)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: kirche
+BEZEICHNUNG: St. Mariä Himmelfahrt
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  konfession: katholisch
+  lage: Bahnhofstraße
+  vorgaengerbau: 1914 erbaut
+  pfarrgemeinde: seit 2008 St. Ludgeri in Helmstedt
+GUELTIG_AB: 1969
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: propstei
+BEZEICHNUNG: Propstei Königslutter
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  traeger: Evangelisch-lutherische Landeskirche in Braunschweig
+  umfasst: Cremlingen, Königslutter, Lehre, Süpplingen und Umgebung sowie nördliche Ortsteile von Braunschweig
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: apotheke
+BEZEICHNUNG: Rats-Apotheke
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  bestehen: seit 1561
+GUELTIG_AB: 1561
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: brand
+BEZEICHNUNG: Rathausbrand
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 1571
+  betroffen: Rathaus
+  folge: Stadtarchiv vernichtet; größere Lücken in der Überlieferung der örtlichen Siedlungsgeschichte
+GUELTIG_AB: 1571
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: berufsbildende_schule
+BEZEICHNUNG: Steinmetzschule Königslutter
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  standort: seit 1941 unmittelbar neben dem Kaiserdom, seit 1985 in unmittelbarer Nähe des Steinmetzzentrums
+  art: Berufsbildende Schule
+GUELTIG_AB: 1941
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: bildungsstaette
+BEZEICHNUNG: Bildungszentrum für das Steinmetz- und Bildhauer-Handwerk
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  traeger: Handwerkskammer Braunschweig
+  bedeutung: überregionale Bildungsstätte
+GUELTIG_AB: 1981
+GUELTIG_BIS: 2022
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: klinik
+BEZEICHNUNG: AWO Psychiatriezentrum
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  art: Fachkrankenhaus der Arbeiterwohlfahrt, mit Klinik für forensische Psychiatrie
+  lage: Südwesten der Stadt
+  betten: 557 stationär, 92 teilstationär, 91 Plätze forensische Psychiatrie
+  personal: rund 1050 Beschäftigte, etwa 100 Ausbildungsplätze
+  bedeutung_fuer_ort: größter Arbeitgeber im Landkreis Helmstedt
+  pflichtversorgung: rund 880.000 Menschen
+  erstes_gebaeude: 1865 eröffnet
+GUELTIG_AB: 1865
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: veranstaltung
+BEZEICHNUNG: Tag der Braunschweigischen Landschaft
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  ausrichter: Königslutter
+  beschreibung: Kulturfest
+GUELTIG_AB: 2008
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Georg August Heinrich Mühlenbein
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1764-1845
+  beruf: Arzt, Hofrat, herzoglicher Leibmedicus, Homöopath
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Friedrich Wilhelm Culemann
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1766-1812
+  beruf: Militäringenieur und Kartograf
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Friedrich Bernhard Culemann
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1770-1845
+  beruf: Verleger
+  bedeutung: gründete hier seinen ersten Verlag mit Druckerei
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Wilhelm Bode
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1779-1854
+  beruf: Jurist, Politiker, Magistratsdirektor von Braunschweig
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Peter Krukenberg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1787-1865
+  beruf: Mediziner
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Heinrich Wilhelm Justus Wolff
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1789-1844
+  beruf: evangelischer Theologe, Hamburger Hauptpastor
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Friedrich Wilhelm Karl Uhde
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1805-1877
+  beruf: leitender Forstbeamter im Herzogtum Braunschweig
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: August Wilhelm Julius Uhde
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1807-1861
+  beruf: Mathematiker und Astronom
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: August Culemann
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1810-1891
+  beruf: Verwaltungsjurist und Kreisdirektor
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Heinrich Thiele
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1814-1886
+  beruf: lutherischer Theologe, Pädagoge, Hofprediger, Landtagsabgeordneter
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Albrecht Gerstell
+FACETTE: KULTUR_FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1819-1883
+  beruf: Schriftsteller und Dichter
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Friedrich David Theodor Müller
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1828-1877
+  beruf: Historiker
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Anna Vorwerk
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1839-1900
+  beruf: Frauenrechtlerin
+  bezug: Tochter der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Anna Esser, geb. Müller
+FACETTE: KULTUR_FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1850-1932
+  beruf: deutsch-österreichische Schriftstellerin
+  bezug: Tochter der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Hermann Fricke
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1851-1906
+  beruf: Baumeister (braunschweigischer Hofbaumeister)
+  werk: Waldgaststätte Tetzelstein (1894)
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Carl Friedrich Wilhelm Krukenberg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1852-1889
+  beruf: Physiologe
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Wilhelm Scholz
+FACETTE: KULTUR_FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1863-1939
+  beruf: Schriftsteller und Antiquar
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Werner Schrader
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Rottorf
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1895-1944
+  beruf: Lehrer, Offizier und Widerstandskämpfer gegen das NS-Regime
+  bezug: geboren in Rottorf
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Karl Apel
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1897-nach 1965
+  beruf: Theologe
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Paul-Friedrich Nebelung
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1900-1990
+  beruf: Landrat und Reichstagsabgeordneter (NSDAP)
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Fritz Wolters
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Sunstedt
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1905-1981
+  beruf: Bauingenieur, Baubeamter und Hochschullehrer
+  bezug: im Ortsteil Sunstedt geboren
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Willi Thiele
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1915-2000
+  beruf: Verwaltungspräsident in Braunschweig
+  ehrung: Ehrenbürger Königslutters
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Heinz-Bruno Krieger
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1920-1999
+  beruf: Heimatforscher
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Hermann Kracht
+FACETTE: KULTUR_FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1929-2011
+  beruf: Bildhauer
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Bodo Seidenthal
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1947-2024
+  beruf: Politiker (SPD), Mitglied des Bundestages
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Wolfgang Schlüter
+FACETTE: KULTUR_FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: *1948
+  beruf: Schriftsteller und Übersetzer
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Margot Albrecht
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: *1949
+  beruf: Politikerin (CDU), Landtagsabgeordnete
+  bezug: Tochter der Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Werner Gürtler
+FACETTE: KULTUR_FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: *1950
+  beruf: Jazzmusiker
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Jürgen Bernhard Kuck
+FACETTE: KULTUR_FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1952-2025
+  beruf: Künstler und Kunstpädagoge
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Jürgen Ensthaler
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: *1952
+  beruf: Jurist und Richter am Bundespatentgericht
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Christel Klinzmann
+FACETTE: KULTUR_FREIZEIT
+ORTSTEIL_BEZUG: Rottorf
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: *1954
+  beruf: Fußballspielerin und -trainerin
+  bezug: geboren in Rottorf
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Peter Kerlin
+FACETTE: KULTUR_FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: *1954
+  beruf: Folkmusiker
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Eckhard Scholz
+FACETTE: WIRTSCHAFT_ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: *1963
+  beruf: Maschinenbauingenieur und Automobilmanager
+  bezug: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Georg Wilhelm Wahnschaffe
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1710-1791
+  wirken_vor_ort: 1734–1740 „Fürstl. Herrenmüller“ in Königslutter; ab 1737 Besitzer eines Brauhauses
+  spaeter: Verwaltungsbeamter und Gutsherr
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Gotthard Friedrich Stender
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1714-1796
+  beruf: lutherischer Geistlicher, Autor und Erfinder
+  wirken_vor_ort: 1760 bis 1763 Gründungsrektor der Realschule in Königslutter
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Johann Balthasar Lüderwald
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Glentorf
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1722-1796
+  beruf: Theologe
+  wirken_vor_ort: ab 1747 Pfarrer von Glentorf
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Samuel Hahnemann
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1755-1843
+  beruf: Begründer der Homöopathie
+  wirken_vor_ort: Arztpraxis 1796–1799 in Königslutter
+  grund_weggang: wegen seiner selbst hergestellten Medikamente von Apothekern angefeindet
+GUELTIG_AB: 1796
+GUELTIG_BIS: 1799
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Georg Friedrich Wilhelm Alers
+FACETTE: KULTUR_FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1811-1891
+  beruf: Forstsachverständiger und Schriftsteller
+  werk: Fachbuch über den Calvörder Forst
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Thilo Maatsch
+FACETTE: KULTUR_FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1900-1983
+  beruf: Bauhaus-Künstler
+  wirken_vor_ort: verbrachte seinen Lebensabend in Königslutter
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Gordon Banks
+FACETTE: KULTUR_FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Königslutter_am_Elm | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1937-2019
+  beruf: Fußballweltmeister 1966 mit England
+  wirken_vor_ort: Ende der 1950er Jahre Spieler des SV Viktoria Königslutter
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85

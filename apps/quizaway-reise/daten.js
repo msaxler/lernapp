@@ -115662,6 +115662,2222 @@ window.QA_DATEN = {
 "km_vom_vorigen": 6.2
 },
 {
+"slug": "557-niederndodeleben",
+"name": "Niederndodeleben",
+"lat": 52.13444,
+"lon": 11.49861,
+"karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "eigenes Schwimmbad im Schrotetal",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Niederndodeleben",
+"steckbrief": "Ortsteil von Hohe Börde mit rund 4.300 Einwohnern, 9 km westlich von Magdeburg.",
+"frage": "Die Ortsgeschichte nennt für die Jahre 1958 bis 1963 den Bau einer Freizeitanlage. Welche?",
+"optionen": [
+"Man baute eine Eissporthalle.",
+"Man baute ein Schwimmbad.",
+"Man baute eine Pferderennbahn.",
+"Man baute ein Freilichttheater."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Gebaut wurde ein Schwimmbad. Ein Freilichttheater liegt nahe, denn solche Bühnen entstanden in jener Zeit vielerorts; die Ortsgeschichte nennt aber das Bad. Für ein Dorf war ein eigenes Schwimmbad damals viel. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.niederndodeleben.de/de/geschichte",
+"faktencheck": "korrigiert",
+"id": "557-niederndodeleben/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Pfarrhaus als Wiege der Ost-SPD",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Niederndodeleben",
+"steckbrief": "Ortsteil von Hohe Börde mit rund 4.300 Einwohnern, 9 km westlich von Magdeburg.",
+"frage": "Am 26. August 1989 stellte der Theologe Markus Meckel aus Niederndodeleben mit Mitstreitern in Berlin einen Aufruf vor. Wozu rief er auf?",
+"optionen": [
+"Er rief zur Gründung einer Umweltgruppe auf.",
+"Er rief zur Verweigerung des Wehrdienstes auf.",
+"Er rief zur Gründung einer sozialdemokratischen Partei auf.",
+"Er rief zur Ausreise in den Westen auf."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Meckel und Martin Gutzeit riefen zur Gründung einer sozialdemokratischen Partei auf, der SDP. Am 7. Oktober 1989 wurde sie im Pfarrhaus von Schwante gegründet. Eine Umweltgruppe liegt nahe, weil sich die DDR-Opposition oft unter dem Dach der Kirche sammelte. Vorgestellt wurde der Aufruf bei einem Menschenrechtsseminar der Berliner Golgathagemeinde. So hat ein Dorf vor Magdeburg einen Anteil an der Wende. Richtig war 3.",
+"quelle": "bundesregierung.de; Friedrich-Ebert-Stiftung, fes.de/feshistory/gruendung-sdp",
+"faktencheck": "korrigiert",
+"id": "557-niederndodeleben/v0.9/2",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Zuckerfabrik prägte das Dorf",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Niederndodeleben",
+"steckbrief": "Ortsteil von Hohe Börde mit rund 4.300 Einwohnern, 9 km westlich von Magdeburg.",
+"frage": "Die Ortsgeschichte nennt einen Betrieb, der jahrzehntelang im Ort arbeitete. Was wurde dort verarbeitet?",
+"optionen": [
+"Dort wurde Braunkohle zu Briketts gepresst.",
+"Dort wurde Kalisalz zu Dünger verarbeitet.",
+"Dort wurden Ziegel aus Lehm gebrannt.",
+"Dort wurden Zuckerrüben zu Zucker verarbeitet."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Es war die Aktien-Zuckerfabrik. Kalisalz liegt nahe, weil in Sachsen-Anhalt Kali abgebaut wird; die Ortsgeschichte nennt aber die Zuckerfabrik. Die Fabrik hat ihren Betrieb längst eingestellt; sie verarbeitete, was auf den Feldern ringsum wuchs. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.niederndodeleben.de/de/geschichte",
+"faktencheck": "korrigiert",
+"id": "557-niederndodeleben/v0.9/3",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "zwischen Wartberg und Schrotetal",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Niederndodeleben",
+"steckbrief": "Ortsteil von Hohe Börde mit rund 4.300 Einwohnern, 9 km westlich von Magdeburg.",
+"frage": "Zwei Landmarken prägen die Lage des Orts: die höchste Erhebung der Magdeburger Börde gleich nebenan und ein Bach, der mitten durch den Ort fließt. Welche sind es?",
+"optionen": [
+"Es sind der Große Wartberg und die Schrote.",
+"Es sind das Elbufer und die Ohre.",
+"Es sind der Harzrand und die Bode.",
+"Es sind der Hakel und die Selke."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Der Große Wartberg ist mit 145,7 m die höchste Erhebung der Magdeburger Börde. Er liegt auf halbem Weg zwischen Irxleben und Niederndodeleben. Die Schrote teilt den Ort in zwei Teile. Elbe und Ohre liegen nahe, weil beide zur Gegend um Magdeburg gehören; doch die Elbe fließt durch Magdeburg, also östlich des Orts. Richtig war 1.",
+"quelle": "Volksstimme, volksstimme.de",
+"faktencheck": "korrigiert",
+"id": "557-niederndodeleben/v0.9/4",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Kreuz Magdeburg auf Niederndodelebener Flur",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Niederndodeleben",
+"steckbrief": "Ortsteil von Hohe Börde mit rund 4.300 Einwohnern, 9 km westlich von Magdeburg.",
+"frage": "Bei Niederndodeleben liegt das Autobahnkreuz Magdeburg. Welche Autobahnen kreuzen sich dort?",
+"optionen": [
+"Dort kreuzen sich A 2 und A 9.",
+"Dort kreuzen sich A 2 und A 14.",
+"Dort kreuzen sich A 14 und A 38.",
+"Dort kreuzen sich A 2 und A 39."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Am Kreuz Magdeburg trifft die A 2 von Hannover nach Berlin auf die A 14 Richtung Leipzig. Die A 9 liegt nahe, weil auch sie Richtung Leipzig führt. Gleich beim Ort überquert die A 14 auf einer Brücke das Tal der Schrote. Dass das nach der Landeshauptstadt benannte Kreuz hier liegt, zeigt, wie nah der Ort an Magdeburg liegt. Richtig war 2.",
+"quelle": "Die Autobahn GmbH, autobahn.de; Volksstimme, volksstimme.de",
+"faktencheck": "korrigiert",
+"id": "557-niederndodeleben/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Kriegsvolk im Dorf vor Magdeburg",
+"rang": 7,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Niederndodeleben",
+"steckbrief": "Ortsteil von Hohe Börde mit rund 4.300 Einwohnern, 9 km westlich von Magdeburg.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Im Dreißigjährigen Krieg wurde der Ort nicht geplündert.",
+"Unter Napoleon wurden französische Truppen im Ort einquartiert.",
+"In der Reformationszeit wurden die Einwohner evangelisch."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Gelogen ist die Schonung: Truppen Tillys und Pappenheims plünderten den Ort aus. Verdächtiger wirkt oft die Napoleon-Aussage, weil man fremde Soldaten kaum in einem Dorf erwartet; doch auch sie lagen hier im Quartier. Tillys Heer zog damals gegen das nahe Magdeburg. Die Lage vor der großen Stadt brachte dem Dorf immer wieder fremde Truppen. Die Lüge war 1.",
+"quelle": "Gemeinde-Webseite, www.niederndodeleben.de/de/geschichte",
+"faktencheck": "bestätigt",
+"id": "557-niederndodeleben/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "dicht besiedeltes Dorf vor Magdeburg",
+"rang": 8,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Niederndodeleben",
+"steckbrief": "Ortsteil von Hohe Börde mit rund 4.300 Einwohnern, 9 km westlich von Magdeburg.",
+"frage": "Wie viele Einwohner kommen in Niederndodeleben auf einen Quadratkilometer?",
+"optionen": [
+"unter 40",
+"40 bis unter 80",
+"80 bis unter 120",
+"120 und mehr"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Es sind rund 153 Einwohner je Quadratkilometer: rund 4.300 Menschen auf gut 28 Quadratkilometern, Stand 2012. Eine der mittleren Spannen liegt nahe, weil man sich einen Ort zwischen Feldern dünn besiedelt vorstellt. Doch für ein Dorf ist Niederndodeleben groß, und es liegt nah an Magdeburg. Richtig war 4.",
+"quelle": "GRUNDDATEN, berechnet aus Einwohner (Wikidata P1082, Stand 2012-08-04) und Fläche (Wikidata P2046)",
+"faktencheck": "bestätigt",
+"id": "557-niederndodeleben/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Zichorienblüte im Ortswappen",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Niederndodeleben",
+"steckbrief": "Ortsteil von Hohe Börde mit rund 4.300 Einwohnern, 9 km westlich von Magdeburg.",
+"frage": "Das Ortswappen zeigt unten eine blaue Blüte. Worauf deutet sie laut Wappendeutung hin?",
+"optionen": [
+"Sie deutet auf Kornblumen in den Feldern hin.",
+"Sie deutet auf Flachsanbau und Leinenweberei hin.",
+"Sie deutet auf den Anbau von Zichorie hin.",
+"Sie deutet auf Blaufärberei mit Waid hin."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Die Blüte ist eine Wegwarte oder Zichorie; sie deutet auf den hier stark betriebenen Anbau dieser Feldfrucht hin. Die Kornblume liegt nahe, weil sie als blaue Feldblume vertrauter ist. Aus Zichorienwurzeln machte man Kaffee-Ersatz. Der rot-silberne Schild steht für das Erzstift Magdeburg; zusammen zeigt das Wappen Herrschaft und Feldbau des Orts. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Niederndodeleben",
+"faktencheck": "bestätigt",
+"id": "557-niederndodeleben/v0.9/8",
+"tisch": false
+}
+],
+"anschluss_von": "556-magdeburg",
+"anschluss": [
+"Magdeburg ist rund achtmal so dicht besiedelt wie Niederndodeleben.",
+"Niederndodelebens Wappen zeigt die Farben des Erzstifts Magdeburg."
+],
+"anschluesse": {
+"556-magdeburg": [
+"Magdeburg ist rund achtmal so dicht besiedelt wie Niederndodeleben.",
+"Niederndodelebens Wappen zeigt die Farben des Erzstifts Magdeburg."
+]
+},
+"ags": "15083298",
+"ortsteil": true,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Rund 4.300 Einwohner auf gut 28 Quadratkilometern, 9 km westlich von Magdeburg, zwischen Großem Wartberg (145 m) und Schrote."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Erstmals 937 urkundlich erwähnt, seit 1952 mit Schnarsleben vereint, seit 2010 Ortsteil der Gemeinde Hohe Börde."
+},
+{
+"facette": "ALLTAG",
+"text": "Im Gemeindegebiet liegen die Bioraffinerie Magdeburg – Niederndodeleben I und die Historische Mühle Schnarsleben."
+},
+{
+"facette": "FREIZEIT",
+"text": "Familiensportbad Schrotetal, Wartberghalle und Sportplatz; dazu der Kleine, Mittlere und Große Holunderradweg und der Braunschweiger Jacobsweg."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof an der Strecke Magdeburg–Braunschweig, Grundschule und Ganztags-Sekundarschule, drei Kitas, in der Flur das Kreuz Magdeburg."
+},
+{
+"facette": "POLITIK",
+"text": "In der Gemeinde Hohe Börde wählten 2025 im Bund 82,1 Prozent, mehr als im Land; stärkste Partei war die AfD."
+}
+],
+"km_vom_vorigen": 9.7
+},
+{
+"slug": "558-eilsleben",
+"name": "Eilsleben",
+"lat": 52.14972,
+"lon": 11.21667,
+"karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Dorf mit dem Ansehen einer Stadt",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Eilsleben",
+"steckbrief": "Gemeinde mit rund 3.500 Einwohnern, 28 km westlich von Magdeburg.",
+"frage": "Am Ende des Mittelalters hatte Eilsleben das Ansehen einer Stadt. Welchen Grund nennt die Ortsgeschichte dafür?",
+"optionen": [
+"Es hatte Tore, ein Rathaus und eine Ratswaage.",
+"Ein Kaiser hatte ihm förmlich Stadtrecht verliehen.",
+"Es war Sitz eines Bischofs mit Dom.",
+"Es war Hauptstadt einer eigenen Grafschaft."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein förmliches Stadtrecht liegt nahe, doch Eilsleben hatte am Ende des Mittelalters nur das Ansehen einer Stadt. Die Ortsgeschichte nennt dafür eine Mauer, die den Ort teilweise umschloss, Tore, ein Rathaus, eine Ratswaage zum amtlichen Wiegen und das Recht, Bier zu brauen. Dem Recht nach blieb Eilsleben trotzdem ein Dorf. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Eilsleben",
+"faktencheck": "korrigiert",
+"id": "558-eilsleben/v0.9/1",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Tischlereimuseum im alten Bauernhof",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Eilsleben",
+"steckbrief": "Gemeinde mit rund 3.500 Einwohnern, 28 km westlich von Magdeburg.",
+"frage": "In einem alten Bauernhof an der Ostendstraße ist ein Museum untergebracht. Wovon erzählt es?",
+"optionen": [
+"Es erzählt von der Landtechnik der Börde.",
+"Es erzählt vom Tischlerhandwerk und der Holzverarbeitung.",
+"Es erzählt von Zuckerrüben und Zuckerfabriken.",
+"Es erzählt von Puppen und altem Spielzeug."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein alter Bauernhof lässt an Landtechnik denken. Doch das Tischlereimuseum Rüdiger Timme an der Ostendstraße widmet sich der Geschichte des Tischlerhandwerks und der Holzverarbeitung. Für einen Ort mit rund 3.500 Einwohnern ist ein eigenes Handwerksmuseum eine kleine Besonderheit. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Eilsleben",
+"faktencheck": "unsicher",
+"id": "558-eilsleben/v0.9/2",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "im Tal der oberen Aller",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Eilsleben",
+"steckbrief": "Gemeinde mit rund 3.500 Einwohnern, 28 km westlich von Magdeburg.",
+"frage": "Eilsleben liegt in einem Flusstal, an einer feuchten Niederung. Welchem Fluss gehört dieses Tal?",
+"optionen": [
+"Es liegt im Tal der oberen Ohre.",
+"Es liegt im Tal der oberen Bode.",
+"Es liegt im Tal der oberen Aller.",
+"Es liegt im Tal der oberen Holtemme."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Die Bode liegt nahe, denn sie fließt durch die Börde. Eilsleben aber liegt im Tal der Oberen Aller, am Allerbruch, einer feuchten Niederung. Nach dem Fluss heißt auch die Verbandsgemeinde Obere Aller, die ihren Sitz in Eilsleben hat. Ganz oben im Tal verzeichnet OpenStreetMap die Allerquelle im Ortsteil Gehringsdorf. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Eilsleben; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "558-eilsleben/v0.9/3",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Karnevalsverein „Die Allertaler“",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Eilsleben",
+"steckbrief": "Gemeinde mit rund 3.500 Einwohnern, 28 km westlich von Magdeburg.",
+"frage": "Im Vereinsverzeichnis der Gemeinde steht der Verein „Die Allertaler“. Was für ein Verein ist das?",
+"optionen": [
+"Er ist ein Heimatchor für Volkslieder.",
+"Er ist ein Wanderverein im Allertal.",
+"Er ist ein Angelverein an der Aller.",
+"Er ist ein Verein für den Karneval."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Der Name klingt nach Wandern oder Angeln an der Aller. Doch „Die Allertaler“ sind die Eilslebener Karnevals-Gesellschaft, kurz EKG, und stehen so im Vereinsverzeichnis der Gemeinde. 2016 feierte der Verein schon seine 60. Saison, mit Prunksitzungen und Umzug durch den Ort. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.gemeinde-eilsleben.de/verzeichnis/index.php?mandatstyp=2; Volksstimme, 05.02.2016",
+"faktencheck": "korrigiert",
+"id": "558-eilsleben/v0.9/4",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Kompromisswappen aus Brau- und Familienwappen",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Eilsleben",
+"steckbrief": "Gemeinde mit rund 3.500 Einwohnern, 28 km westlich von Magdeburg.",
+"frage": "Das Gemeindewappen von Eilsleben entstand als Kompromiss. Welche beiden Vorlagen wurden darin verbunden?",
+"optionen": [
+"Ein Brau-Wappen und ein altes Familienwappen.",
+"Die Wappen zweier eingemeindeter Ortsteile.",
+"Ein Kirchensiegel und das Wappen des Landkreises.",
+"Ein Mühlrad und eine Getreideähre."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ortsteil-Wappen liegen nahe, weil viele Gemeindewappen alte Dörfer vereinen. In Eilsleben aber fanden im Gemeinderat weder das bekannte Brau-Wappen eines Gastwirts mit Braurecht noch das kaum bekannte Familienwappen derer von Eilsleben eine Mehrheit. So verband man beide: Die rot-silberne Farbe teilen sie, der Buchstabe E steht für Eilsleben. Wer das Wappen sieht, sieht einen Kompromiss aus Wirtshaus und Familiengeschichte. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Eilsleben",
+"faktencheck": "unsicher",
+"id": "558-eilsleben/v0.9/5",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Autobahn, Bundesstraße und Bahn am Ort",
+"rang": 4,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Eilsleben",
+"steckbrief": "Gemeinde mit rund 3.500 Einwohnern, 28 km westlich von Magdeburg.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Eilsleben liegt an der Bundesstraße 245.",
+"Eilsleben hat eine Anschlussstelle der A 14.",
+"2002 endete der Personenverkehr nach Blumenberg."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Die Bahnzeile klingt am ehesten erfunden, stimmt aber: 2002 endete der Personenverkehr nach Blumenberg. Auch die Bundesstraße 245 stimmt. Gelogen war die A 14 – die Anschlussstelle Eilsleben liegt an der A 2, der Ost-West-Autobahn durch die Börde. Mit Bahnhof, Bundesstraße und Autobahn ist der Ort für rund 3.500 Einwohner gut angebunden. Die Lüge war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Eilsleben",
+"faktencheck": "bestätigt",
+"id": "558-eilsleben/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "dünn besiedelte, große Gemeindefläche",
+"rang": 10,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Eilsleben",
+"steckbrief": "Gemeinde mit rund 3.500 Einwohnern, 28 km westlich von Magdeburg im Landkreis Börde.",
+"frage": "Wie viele Einwohner leben in Eilsleben durchschnittlich auf einem Quadratkilometer?",
+"optionen": [
+"unter 30",
+"30 bis unter 50",
+"50 bis unter 80",
+"80 und mehr"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Die Nähe zu Magdeburg lässt an eine dichter besiedelte Gemeinde denken. Doch rund 3.500 Einwohner verteilen sich auf gut 55 Quadratkilometer, das ergibt etwa 63 je Quadratkilometer. Für eine Gemeinde dieser Größe ist das viel Fläche je Kopf. Richtig war 3.",
+"quelle": "GRUNDDATEN, berechnet aus Einwohnern (Wikidata P1082, Stand 2025-12-31) und Fläche (Wikidata P2046)",
+"faktencheck": "bestätigt",
+"id": "558-eilsleben/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Doppelort, eine Hälfte wurde Wüstung",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Eilsleben",
+"steckbrief": "Gemeinde mit rund 3.500 Einwohnern, 28 km westlich von Magdeburg.",
+"frage": "Bis 1480 gab es zwei Orte: Westereilsleben und Ostereilsleben. Was wurde aus Ostereilsleben?",
+"optionen": [
+"Es besteht bis heute als eigener Ortsteil.",
+"Es wurde aufgegeben und fiel wüst.",
+"Es bildet heute den Ortskern von Eilsleben.",
+"Es lebt unter neuem Namen als Nachbardorf fort."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Naheliegend ist, dass Ostereilsleben im heutigen Ort aufging, denn der Name Eilsleben lebt ja fort. Doch Ostereilsleben wurde aufgegeben und ist eine Wüstung, also ein verlassener Ort. Bis 1480 lagen beide Orte nebeneinander. Heute trägt nur noch ein Eilsleben den Namen – ohne Himmelsrichtung. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Eilsleben",
+"faktencheck": "unsicher",
+"id": "558-eilsleben/v0.9/8",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Skatweltmeister aus dem Ort",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Eilsleben",
+"steckbrief": "Gemeinde mit rund 3.500 Einwohnern, 28 km westlich von Magdeburg.",
+"frage": "Ein Versicherungsvertreter in Eilsleben wurde Weltmeister. In welcher Disziplin?",
+"optionen": [
+"Er wurde Weltmeister im Schach.",
+"Er wurde Weltmeister im Darts.",
+"Er wurde Weltmeister im Kegeln.",
+"Er wurde Weltmeister im Skat."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Schach liegt nahe, denn bei Weltmeistern im Denksport denkt man zuerst daran. Frank Dreyer, laut Ortsartikel Versicherungsvertreter in Eilsleben, wurde aber Skatweltmeister. Skat ist in Mitteldeutschland ein echtes Volksspiel. Für einen Ort mit rund 3.500 Einwohnern ist ein Weltmeister aus dem Alltagsleben eine Geschichte, die man gern weitererzählt. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Eilsleben",
+"faktencheck": "unsicher",
+"id": "558-eilsleben/v0.9/9",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "jungsteinzeitliche Siedlungsfunde",
+"rang": 9,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Eilsleben",
+"steckbrief": "Gemeinde mit rund 3.500 Einwohnern, 28 km westlich von Magdeburg.",
+"frage": "Funde zeigen, seit wann die Gemarkung Eilsleben besiedelt ist. Seit welcher Epoche?",
+"optionen": [
+"Sie ist seit der Jungsteinzeit besiedelt.",
+"Sie ist seit der Bronzezeit besiedelt.",
+"Sie ist seit der Römerzeit besiedelt.",
+"Sie ist seit der Völkerwanderung besiedelt."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Die Bronzezeit liegt nahe, weil man frühe Siedler oft mit Metallwerkzeug verbindet. Funde in der Gemarkung, also der Flur des Orts, zeigen aber: Die Besiedlung begann vor weit über 5000 Jahren in der Jungsteinzeit, mit der Linearbandkeramischen Kultur, benannt nach dem Bandmuster ihrer Tongefäße. Lange vor jeder Urkunde lebten in der Eilsleber Flur also schon Menschen. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Eilsleben",
+"faktencheck": "bestätigt",
+"id": "558-eilsleben/v0.9/10",
+"tisch": false
+}
+],
+"anschluss_von": "557-niederndodeleben",
+"anschluss": [
+"Eilsleben liegt gut dreimal so weit von Magdeburg wie Niederndodeleben.",
+"Eilsleben hat fast doppelt so viel Fläche wie Niederndodeleben."
+],
+"anschluesse": {
+"557-niederndodeleben": [
+"Eilsleben liegt gut dreimal so weit von Magdeburg wie Niederndodeleben.",
+"Eilsleben hat fast doppelt so viel Fläche wie Niederndodeleben."
+]
+},
+"ags": "15083190",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Rund 3.500 Einwohner auf gut 55 Quadratkilometern, 28 Kilometer westlich von Magdeburg; Wartsberg 179 Meter, Allerquelle in Gehringsdorf."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Erstmals erwähnt 1145; Denkmäler sind Seehäuser Tor, Hinkelstein, Herrenhaus Drackenstedt und Schloss Ovelgünne."
+},
+{
+"facette": "ALLTAG",
+"text": "Sitz der Verbandsgemeinde Obere Aller; als Betrieb verzeichnet OpenStreetMap die EXPAN GmbH."
+},
+{
+"facette": "FREIZEIT",
+"text": "Freibad, Tischlereimuseum, Schützenverein von 1909, Ferkeltaxenradweg und seit 2013 der Braunschweiger Jacobsweg."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhöfe Eilsleben und Dreileben-Drackenstedt, Haltepunkt Ovelgünne; Autobahn A 2 und Bundesstraße 245."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: AfD 35,5 Prozent vor CDU 20,6 Prozent; Wahlbeteiligung 79,9 Prozent, Land 77,7 Prozent."
+}
+],
+"km_vom_vorigen": 19.3
+},
+{
+"slug": "559-marienborn",
+"name": "Marienborn",
+"lat": 52.2,
+"lon": 11.11667,
+"karten": [
+{
+"facette": "ALLTAG",
+"charakteristikum": "eigenes Steinkohlebergwerk im Klosterdorf",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Marienborn",
+"steckbrief": "Ortsteil von Sommersdorf mit gut 500 Einwohnern, 34 km südöstlich von Wolfsburg.",
+"frage": "Marienborn hatte einst ein eigenes Steinkohlebergwerk. Welchen Grund nennt die Ortsgeschichte dafür, dass es stilllag?",
+"optionen": [
+"Das Kloster verbot den Abbau auf Stiftsland.",
+"Grubenwasser flutete die Stollen immer wieder.",
+"Den Bergleuten fehlte Holz für die Stützen.",
+"Für die Kohle fanden sich zu wenige Abnehmer."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Bei einem stillgelegten Bergwerk denkt man zuerst an Wasser oder erschöpfte Flöze. In Marienborn lag es am mangelnden Absatz: Die Kohle fand zu wenige Käufer. Gegründet hatten das Bergwerk Privatleute aus Magdeburg und Neu-Haldensleben. Für ein Dorf von heute gut 500 Einwohnern ist ein eigenes Kohlebergwerk eine Überraschung; Marienborn war nicht nur Kloster- und Wallfahrtsort. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Marienborn",
+"faktencheck": "unsicher",
+"id": "559-marienborn/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Grenzübergang als Einschüchterungsarchitektur",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Marienborn",
+"steckbrief": "Ortsteil von Sommersdorf mit gut 500 Einwohnern, 34 km südöstlich von Wolfsburg.",
+"frage": "Die DDR baute den Grenzübergang Marienborn 1972 bis 1974 neu und deutlich größer. Wie beschreibt die Gedenkstätte die Anlage aus Sicht der Westreisenden?",
+"optionen": [
+"als einschüchternde Festung",
+"als offenes Tor ohne Kontrollen",
+"als Messegelände mit Ausstellungshallen",
+"als Ort, an dem man kaum warten musste"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Die DDR wollte mit dem Neubau zwar einen modernen Staat zeigen und viele Reisende schnell abfertigen. Für Reisende aus dem Westen war die Anlage aber eine einschüchternde Festung, verbunden mit Angst und langem Warten. Knapp die Hälfte des Geländes ist erhalten. Wer heute auf der A2 vorbeifährt, passiert das einstige Symbol der Teilung Europas. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Marienborn",
+"faktencheck": "korrigiert",
+"id": "559-marienborn/v0.9/2",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Gedenkstätte im früheren Stasi-Dienstgebäude",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Marienborn",
+"steckbrief": "Ortsteil von Sommersdorf mit gut 500 Einwohnern, 34 km südöstlich von Wolfsburg.",
+"frage": "Die Gedenkstätte Deutsche Teilung hat ihr Dokumentationszentrum in einem Gebäude des früheren Grenzübergangs. Wozu diente es zu DDR-Zeiten?",
+"optionen": [
+"Dort war die Tankstelle für Transitreisende.",
+"Dort arbeitete die Passkontrolle der Stasi.",
+"Dort übernachteten Lastwagenfahrer im Transitverkehr.",
+"Dort waren die Diensthunde untergebracht."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Naheliegend wären Fernfahrer, denn über den Übergang rollte der Transitverkehr nach West-Berlin. Das Gebäude war aber der Dienstsitz der Stasi-„Passkontrolleinheit“. Heute zeigt dort eine Dauerausstellung, wie die Grenzübergangsstelle funktionierte und wie sie entstand. In Marienborn lässt sich das DDR-Grenzregime an der A2 nachempfinden. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Marienborn",
+"faktencheck": "korrigiert",
+"id": "559-marienborn/v0.9/3",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "eigener Bahnhof im 500-Einwohner-Dorf",
+"rang": 5,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Marienborn",
+"steckbrief": "Ortsteil von Sommersdorf mit gut 500 Einwohnern, 34 km südöstlich von Wolfsburg.",
+"frage": "Welches dieser vier Dinge gibt es in Marienborn?",
+"optionen": [
+"ein Hallenbad",
+"eine Klinik",
+"ein Bahnhof",
+"eine Brauerei"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Hallenbad oder eine Klinik klingt nach Grundversorgung, doch für ein Dorf dieser Größe wäre das selten. Marienborn hat einen Bahnhof an der Strecke Braunschweig–Magdeburg, an dem Regionalzüge halten. Für ein Dorf mit gut 500 Einwohnern ist ein eigener Bahnhof bemerkenswert; die Strecke verbindet Niedersachsen und Sachsen-Anhalt. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Marienborn; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "559-marienborn/v0.9/4",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Dorf auf dem Höhenzug zwischen zwei Tälern",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Marienborn",
+"steckbrief": "Ortsteil von Sommersdorf mit gut 500 Einwohnern, 34 km südöstlich von Wolfsburg.",
+"frage": "Marienborn liegt auf einem Höhenzug. Welche Landschaft setzt er nach der Ortsbeschreibung fort?",
+"optionen": [
+"Er setzt den Harz nach Norden fort.",
+"Er setzt den Elm nach Osten fort.",
+"Er setzt den Hakel nach Norden fort.",
+"Er setzt den Lappwald nach Süden fort."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Der Elm liegt nah und ist bekannter, deshalb denkt man zuerst an ihn. Marienborn liegt aber auf dem Höhenzug, der den Lappwald nach Süden fortsetzt und über das Hohe Holz bis Oschersleben reicht. Nach Osten fällt das Gelände zum oberen Allertal ab, nach Westen zur Schöninger Aue. Marienborn liegt also oben zwischen zwei Tälern. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Marienborn",
+"faktencheck": "unsicher",
+"id": "559-marienborn/v0.9/5",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "bekannter Name, kleines Dorf",
+"rang": 8,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Marienborn",
+"steckbrief": "Marienborn ist ein Ortsteil von Sommersdorf in Sachsen-Anhalt, 34 km südöstlich von Wolfsburg.",
+"frage": "Marienborn hat knapp zehn Quadratkilometer Fläche. Wie viele Einwohner hatte der Ort im Jahr 2011?",
+"optionen": [
+"unter 300",
+"300 bis unter 700",
+"700 bis unter 1.500",
+"1.500 und mehr"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Marienborn hatte 2011 genau 531 Einwohner. Wer den Namen aus der Geschichte der deutschen Teilung kennt, schätzt leicht höher, doch der bekannte Name gehört einem Dorf. Auf knapp zehn Quadratkilometern kommen rund 53 Menschen auf einen Quadratkilometer; das ist dünn besiedelt. Richtig war 2.",
+"quelle": "Wikidata P1082, Stand 2011-05-03; Fläche Wikidata P2046",
+"faktencheck": "bestätigt",
+"id": "559-marienborn/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Marienquelle im redenden Wappen",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Marienborn",
+"steckbrief": "Ortsteil von Sommersdorf mit gut 500 Einwohnern, 34 km südöstlich von Wolfsburg.",
+"frage": "Marienborn führt ein redendes Wappen mit einem goldenen Brunnen. Was zeigt es außerdem?",
+"optionen": [
+"Daraus steigt ein betender Hirte empor.",
+"Daraus wächst eine weiße Lilie empor.",
+"Daraus wächst die gekrönte Gottesmutter mit Kind.",
+"Daraus wächst ein grüner Lindenbaum."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Der Hirte liegt nahe, denn der Überlieferung nach soll einem frommen Hirten Maria erschienen sein. Das Wappen zeigt aber die Erscheinung selbst: die goldbekrönte Gottesmutter mit dem Jesuskind über blauer Fontäne. „Redend“ heißt es, weil es den Ortsnamen ins Bild setzt: Marien-Born, Marien-Quelle. So steckt die Wallfahrtsgeschichte des Orts in seinem Zeichen. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Marienborn",
+"faktencheck": "unsicher",
+"id": "559-marienborn/v0.9/8",
+"tisch": false
+}
+],
+"anschluss_von": "558-eilsleben",
+"anschluss": [
+"Eilsleben hat gut sechsmal so viele Einwohner wie Marienborn."
+],
+"anschluesse": {
+"558-eilsleben": [
+"Eilsleben hat gut sechsmal so viele Einwohner wie Marienborn."
+]
+},
+"ags": "15083485",
+"ortsteil": true,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Ortsteil von Sommersdorf, 34 km südöstlich von Wolfsburg, auf einem Höhenzug zwischen Allertal und Schöninger Aue; Bach Wirbke, Brockenblick."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Alter Wallfahrts- und Klosterort, bis 2010 eigene Gemeinde; von 1945 bis 1990 Grenzübergang an der Transitstrecke nach West-Berlin."
+},
+{
+"facette": "ALLTAG",
+"text": "Gut 530 Einwohner auf knapp zehn Quadratkilometern; früher lebte man von Ackerbau, Viehzucht und Handwerk, es gab ein Steinkohlebergwerk."
+},
+{
+"facette": "FREIZEIT",
+"text": "Gedenkstätte Deutsche Teilung, Schloss Marienborn, Opferstein, Räuberhauptmann-Rose-Höhle, Braunschweiger Jacobsweg und Radweg grenzenlos-Route."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof an der Strecke Braunschweig–Magdeburg, dazu die Autobahn 2 am früheren Grenzübergang."
+},
+{
+"facette": "POLITIK",
+"text": "Bei der Bundestagswahl 2025 kam die AfD in der Gemeinde Sommersdorf auf 44,2 Prozent, die Wahlbeteiligung lag über dem Landeswert."
+}
+],
+"km_vom_vorigen": 8.8
+},
+{
+"slug": "560-helmstedt",
+"name": "Helmstedt",
+"lat": 52.22806,
+"lon": 11.01056,
+"karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Theater mitten im Wald",
+"rang": 3,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Helmstedt",
+"steckbrief": "Stadt mit rund 25.000 Einwohnern, 27 km südöstlich von Wolfsburg.",
+"frage": "Welches dieser vier Dinge gibt es in Helmstedt?",
+"optionen": [
+"Eine Sommerrodelbahn",
+"Eine Eissporthalle",
+"Ein Theater im Wald",
+"Ein Planetarium"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Eine Eissporthalle hätte zu einer Kreisstadt gepasst, ein Theater erwartet man am Markt. Das Brunnentheater aber steht im Wald, in Bad Helmstedt. Sein Vorgänger war ein Kurtheater, das der Wirt des Gesundbrunnens erbaute; ein Neubau ersetzte es später. Für eine Stadt mit rund 25.000 Einwohnern ist ein Theater im Wald ungewöhnlich; es ist ein Ziel für Ausflügler. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.stadt-helmstedt.de/tourismus-kultur/stadtgeschichte/stadtchronik.html; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "560-helmstedt/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "einstige Universitätsstadt mit Juleum",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Helmstedt",
+"steckbrief": "Stadt mit rund 25.000 Einwohnern, 27 km südöstlich von Wolfsburg.",
+"frage": "Helmstedt war einst Universitätsstadt: Herzog Julius gründete die Academia Julia. Wie kam die Universität an ihr Ende?",
+"optionen": [
+"Ein Großbrand zerstörte das Juleum samt Hörsälen.",
+"Der Herzog verlegte sie in seine Residenzstadt.",
+"Der Helmstedter Stadtrat ließ sie schließen.",
+"Der König von Westfalen ließ sie auflösen."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Brand liegt nahe, denn Brände waren in alten Städten häufig. Doch das Juleum, der palastartige Renaissancebau der einstigen Universität, steht noch; Besucher können es in der Altstadt bewundern. Das Ende verfügte Jérôme Bonaparte, König von Westfalen und Bruder Napoleons: Er löste die Helmstedter Universität auf. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.stadt-helmstedt.de/tourismus-kultur/stadtgeschichte/stadtchronik.html; www.stadt-helmstedt.de/tourismus-kultur/helmstedt-erleben/rundgaenge-erlebnisfuehrungen/historisch.html",
+"faktencheck": "korrigiert",
+"id": "560-helmstedt/v0.9/2",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "vom Kohlerevier zum Entsorger",
+"rang": 4,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Helmstedt",
+"steckbrief": "Stadt mit rund 25.000 Einwohnern, 27 km südöstlich von Wolfsburg.",
+"frage": "Welche dieser vier Anlagen gibt es in Helmstedt?",
+"optionen": [
+"Eine Abfallverwertungsanlage",
+"Ein Stahlwerk",
+"Eine Papierfabrik",
+"Ein Zementwerk"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Stahlwerk klingt nach Industrieregion, doch Helmstedt prägte die Kohle: Der Braunkohleabbau der Braunschweigischen Kohlen-Bergwerke prägte die Region. 1998 nahm ihre Anlage den Betrieb auf, die Restabfall thermisch behandelt. Als der Tagebau ausgekohlt und das Kraftwerk Offleben stillgelegt war, wandelte sich das Unternehmen zum Entsorger. Aus dem Kohlerevier wurde ein Entsorgungsstandort. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.stadt-helmstedt.de/tourismus-kultur/stadtgeschichte/stadtchronik.html; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "560-helmstedt/v0.9/3",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "hügelige Altstadt mit Bergkirche",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Helmstedt",
+"steckbrief": "Stadt mit rund 25.000 Einwohnern, 27 km südöstlich von Wolfsburg.",
+"frage": "Die Kirche St. Stephani nennt man „Ecclesia in monte“. Worauf bezieht sich der Beiname?",
+"optionen": [
+"Ihre Stifter waren Bergleute aus dem Revier.",
+"Sie liegt erhöht auf einer Anhöhe der Stadt.",
+"Ein Mönch vom Berg Athos hat sie geweiht.",
+"Ihr hoher Turm überragt alle Häuser der Stadt."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein hoher Turm liegt nahe, doch der geplante Turm wurde nie gebaut; die Kirche hat ein mächtiges Westwerk. Den Beinamen „Kirche auf dem Berg“ trägt sie wegen ihrer erhöhten Lage; nach Angabe der Stadt liegt sie an der höchsten Stelle der Stadt. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.stadt-helmstedt.de/tourismus-kultur/helmstedt-erleben/kirchen.html",
+"faktencheck": "korrigiert",
+"id": "560-helmstedt/v0.9/4",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Grenzbahnhof der deutschen Teilung",
+"rang": 1,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Helmstedt",
+"steckbrief": "Stadt mit rund 25.000 Einwohnern, 27 km südöstlich von Wolfsburg.",
+"frage": "Welches dieser vier Dinge gibt es in Helmstedt?",
+"optionen": [
+"Eine Straßenbahn",
+"Einen Binnenhafen",
+"Einen Bahnhof, der früher Grenzbahnhof war",
+"Eine Polizeiakademie"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Binnenhafen klingt nach Industriestadt. Helmstedt aber wurde nach dem Krieg Grenzstadt zur DDR. Sein Bahnhof war einer der wenigen Bahnhöfe, über die Interzonenzüge zwischen West und Ost fahren durften. An die Teilung erinnert heute das Zonengrenz-Museum in der Stadt. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Helmstedt; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "560-helmstedt/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Klosterstadt des Heiligen Ludger",
+"rang": 5,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Helmstedt",
+"steckbrief": "Stadt mit rund 25.000 Einwohnern, 27 km südöstlich von Wolfsburg.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Mönche aus Fulda gründeten das Kloster St. Ludgerus.",
+"Bis ins späte Mittelalter unterstand Helmstedt dem Klosterabt.",
+"Ein Magdeburger Erzbischof ließ die Stadt einst zerstören."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Fulda klingt plausibel, es war ein großes Missionskloster. Doch der Name verrät es: Der Heilige Ludger gründete hier eine Missionszelle, aus der sich das Benediktiner-Kloster St. Ludgerus entwickelte. Sein ehemaliges Eingangsportal, das Türkentor, wurde nach seiner Zerstörung wieder aufgebaut. Die Lüge war 1.",
+"quelle": "Gemeinde-Webseite, www.stadt-helmstedt.de/tourismus-kultur/stadtgeschichte/stadtchronik.html",
+"faktencheck": "korrigiert",
+"id": "560-helmstedt/v0.9/6",
+"tisch": false
+},
+{
+"facette": "POLITIK",
+"charakteristikum": "Wahlbeteiligung deutlich unter dem Land",
+"rang": 9,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Helmstedt",
+"steckbrief": "Stadt mit rund 25.000 Einwohnern, 27 km südöstlich von Wolfsburg.",
+"frage": "Bei der Bundestagswahl 2025 gingen in Niedersachsen 83,4 Prozent wählen. Wie hoch war die Wahlbeteiligung in Helmstedt?",
+"optionen": [
+"unter 80 Prozent",
+"80 bis unter 83,4 Prozent",
+"83,4 bis unter 86 Prozent",
+"86 Prozent und mehr"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Man tippt leicht auf den Landesschnitt, denn auffällig wirkt die Stadt nicht. Bei der Bundestagswahl am 23. Februar 2025 gingen aber nur 78,3 Prozent wählen, gut fünf Punkte weniger als in Niedersachsen. Mehr als jeder fünfte Wahlberechtigte blieb also zu Hause; stärkste Kraft wurde die CDU mit 27,2 Prozent vor AfD und SPD. Richtig war 1.",
+"quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23; Landeswert: Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes",
+"faktencheck": "bestätigt",
+"id": "560-helmstedt/v0.9/7",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "denkmalgeschütztes Freibad im Wald",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Helmstedt",
+"steckbrief": "Stadt mit rund 25.000 Einwohnern, 27 km südöstlich von Wolfsburg.",
+"frage": "Im Lappwald liegt das Waldbad Birkerteich, ein Freibad unter Denkmalschutz. Was gilt als sein Wahrzeichen?",
+"optionen": [
+"Es ist ein Badehaus aus der Kurbad-Zeit.",
+"Es ist ein künstlicher Wasserfall am Becken.",
+"Es ist der Sprungturm am Sprungbecken.",
+"Es ist eine alte Birke am Teich."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Der Name lädt zur Birke ein, doch Wahrzeichen ist der Sprungturm über dem Sprungbecken. Das Bad geht auf einen Helmstedter Badeverein zurück und gehört heute der Stadt. Becken, Sprungturm, Umkleiden und Liegewiesen stehen als Baudenkmal unter Schutz: eine Freizeitanlage der Nachkriegszeit voller Optimismus und Leichtigkeit. Dass eine Stadt dieser Größe ein solches Bad mitten im Wald pflegt, fällt auf. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.stadt-helmstedt.de/tourismus-kultur/freizeitangebote-vereine/waldbad-birkerteich/geschichte-denkmalschutz.html",
+"faktencheck": "bestätigt",
+"id": "560-helmstedt/v0.9/8",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Großsteingräber vor der Stadt",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Helmstedt",
+"steckbrief": "Stadt mit rund 25.000 Einwohnern, 27 km südöstlich von Wolfsburg.",
+"frage": "Vor den Toren Helmstedts liegen die Lübbensteine. Was sind sie?",
+"optionen": [
+"Es sind Grenzsteine einer früheren Landesgrenze.",
+"Es sind vorgeschichtliche Großsteingräber.",
+"Es sind Mühlsteine einer verfallenen Wassermühle.",
+"Es sind Reste einer mittelalterlichen Burg."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Grenzsteine liegen nahe, alte Steine am Weg markierten oft Grenzen. Die Lübbensteine sind aber weit älter: Es sind Großsteingräber, also Grabkammern aus mächtigen Steinblöcken, angelegt in der Vorgeschichte. Erhalten sind zwei solche Gräber. Sie zeigen, dass hier schon lange vor Kloster und Stadt Menschen lebten. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.stadt-helmstedt.de/tourismus-kultur/stadtgeschichte/stadtchronik.html; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "560-helmstedt/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "559-marienborn",
+"anschluss": [
+"Der Grenzübergang Helmstedt-Marienborn trägt die Namen beider Orte.",
+"Helmstedt hat fast fünfzigmal so viele Einwohner wie Marienborn."
+],
+"anschluesse": {
+"559-marienborn": [
+"Der Grenzübergang Helmstedt-Marienborn trägt die Namen beider Orte.",
+"Helmstedt hat fast fünfzigmal so viele Einwohner wie Marienborn."
+]
+},
+"ags": "03154028",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Helmstedt liegt in einer Senke zwischen Elm und Lappwald, an der Grenze zu Sachsen-Anhalt, 27 km südöstlich von Wolfsburg."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Klosterstadt des Heiligen Ludger, einst Mitglied der Hanse und Universitätsstadt; nach 1945 Grenzstadt zur DDR."
+},
+{
+"facette": "ALLTAG",
+"text": "Kreisstadt mit rund 25.000 Einwohnern auf knapp 67 Quadratkilometern; die Kohle prägte Landschaft und Arbeit, heute die Entsorgung."
+},
+{
+"facette": "FREIZEIT",
+"text": "Brunnentheater und Waldbad Birkerteich im Lappwald, Julius-Bad in der Innenstadt, Juleum, Zonengrenzmuseum, Naturpark Elm-Lappwald, Braunschweiger Jacobsweg."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof an der Strecke Braunschweig–Magdeburg, drei Anschlüsse an der A2, Helios-Klinik; Partnerstädte von Vitré bis Albuquerque."
+},
+{
+"facette": "POLITIK",
+"text": "Bei der Bundestagswahl 2025 lag die CDU mit 27,2 Prozent knapp vor AfD (24) und SPD (22,4)."
+}
+],
+"km_vom_vorigen": 7.9
+},
+{
+"slug": "561-suepplingen",
+"name": "Süpplingen",
+"lat": 52.22694,
+"lon": 10.905,
+"karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Bergwerksschacht verschlämmte nach Maschinenschaden",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Süpplingen",
+"steckbrief": "Süpplingen ist eine Gemeinde mit knapp 1.700 Einwohnern, 24 km südlich von Wolfsburg.",
+"frage": "Der Bergwerksschacht Nordschacht lag in der Gemarkung Süpplingen. Warum wurde er aufgegeben?",
+"optionen": [
+"Ein Grubenbrand machte ihn unbrauchbar.",
+"Ein Maschinenschaden legte die Entwässerung lahm.",
+"Ein Einsturz verschüttete die Förderstrecken.",
+"Eine Explosion zerstörte die Förderanlage."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Brand oder Explosion liegen nahe, denn so kennt man Grubenunglücke aus Nachrichten und Geschichtsbüchern. Am Nordschacht kam das Ende leiser: Ein Maschinenschaden legte die Entwässerung lahm, der Schacht verschlämmte und wurde einige Jahre später aufgegeben. Der Bergbau hat im Ort eine Spur hinterlassen: Der Wohnplatz Nordschacht östlich von Süpplingen trägt den Namen des Schachts. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Süpplingen",
+"faktencheck": "unsicher",
+"id": "561-suepplingen/v0.9/1",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Brett- und LAN-Spieleverein im Dorf",
+"rang": 4,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Süpplingen",
+"steckbrief": "Süpplingen ist eine Gemeinde mit knapp 1.700 Einwohnern, 24 km südlich von Wolfsburg.",
+"frage": "Welches dieser vier Dinge gibt es in Süpplingen?",
+"optionen": [
+"ein Freibad",
+"ein Heimatmuseum",
+"ein Verein für Brett- und LAN-Spiele",
+"eine Brauerei"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Freibad oder Heimatmuseum traut man einem Dorf eher zu, so etwas kennt man aus vielen Orten. In Süpplingen gibt es stattdessen den Verein Meeples Süpplingen, der LAN-Partys in der Nord-Elm-Halle veranstaltet; Meeples heißen die kleinen Holzfiguren vieler Brettspiele. Ein Freibad hat die Samtgemeinde in Räbke. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.samtgemeinde-nord-elm.de/freizeit-tourismus/ferienprogramm-1",
+"faktencheck": "korrigiert",
+"id": "561-suepplingen/v0.9/2",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Schunter-Aue nahe der Quelle",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Süpplingen",
+"steckbrief": "Süpplingen ist eine Gemeinde mit knapp 1.700 Einwohnern, 24 km südlich von Wolfsburg.",
+"frage": "Durch Süpplingen fließt die Schunter. Wo an ihrem Lauf liegt der Ort?",
+"optionen": [
+"Die Schunter entspringt mitten in Süpplingen.",
+"Die Schunter mündet in Süpplingen.",
+"Die Schunter streift nur den Gemeinderand.",
+"Ihre Quelle liegt nur wenige Orte flussaufwärts."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Quelle oder Mündung liegen nahe, weil man einen Fluss im Dorf gern an solchen Punkten festmacht. Die Schunter entspringt aber oberhalb von Räbke und fließt durch Räbke, Frellstedt, Süpplingen und Süpplingenburg. Süpplingen liegt damit nah an der Quelle, in einer Auenlandschaft, die die Samtgemeinde reizvoll nennt. Richtig war 4.",
+"quelle": "Gemeinde-Webseite, www.samtgemeinde-nord-elm.de/freizeit-tourismus; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "561-suepplingen/v0.9/3",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Zucker und Braunkohle als Industrie",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Süpplingen",
+"steckbrief": "Süpplingen ist eine Gemeinde mit knapp 1.700 Einwohnern, 24 km südlich von Wolfsburg.",
+"frage": "In der zweiten Hälfte des 19. Jahrhunderts begann um Süpplingen die Industrialisierung. Worauf stützte sie sich vor allem?",
+"optionen": [
+"Zuckerverarbeitung und Braunkohleabbau waren ihre Schwerpunkte.",
+"Textilfabriken und Webereien waren ihre Schwerpunkte.",
+"Eisenhütten und Maschinenbau waren ihre Schwerpunkte.",
+"Glashütten und Porzellanmanufakturen waren ihre Schwerpunkte."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Webereien oder Hochöfen liegen nahe, denn so sehen die bekannten Bilder der Industrialisierung aus. Um Süpplingen setzte sie ab der zweiten Hälfte des 19. Jahrhunderts auf zwei andere Schwerpunkte: Zuckerverarbeitung und Braunkohleabbau. Die Industrie der Gegend stand auf Zucker und Kohle, für ein heutiges Dorf mit knapp 1.700 Einwohnern ein überraschend industrielles Kapitel. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Süpplingen",
+"faktencheck": "unsicher",
+"id": "561-suepplingen/v0.9/4",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "zwei Kirchen, zwei Konfessionen",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Süpplingen",
+"steckbrief": "Süpplingen ist eine Gemeinde mit knapp 1.700 Einwohnern, 24 km südlich von Wolfsburg.",
+"frage": "In Süpplingen steht an der Breiten Straße die Kirche St. Bonifatius. Welcher Konfession gehört sie an?",
+"optionen": [
+"Sie ist eine evangelisch-lutherische Kirche.",
+"Sie ist eine römisch-katholische Kirche.",
+"Sie ist eine evangelisch-reformierte Kirche.",
+"Sie ist eine orthodoxe Kirche."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Evangelisch-lutherisch liegt nahe: Die Kirchengemeinde Süpplingen ist lutherisch, und ihre Kirche St. Lambertus steht ebenfalls an der Breiten Straße. St. Bonifatius, Breite Straße 26, ist dagegen römisch-katholisch und gehört zur Pfarrgemeinde St. Ludgeri in Helmstedt. Zwei Kirchen zweier Konfessionen an einer Straße sind für ein Dorf mit knapp 1.700 Einwohnern nicht selbstverständlich. Richtig war 2.",
+"quelle": "Gemeinde-Webseite, www.samtgemeinde-nord-elm.de/die-samtgemeinde/kirchen",
+"faktencheck": "korrigiert",
+"id": "561-suepplingen/v0.9/5",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Verwaltungssitz ohne Bahnhof, Partner Süplingen",
+"rang": 2,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Süpplingen",
+"steckbrief": "Süpplingen ist eine Gemeinde mit knapp 1.700 Einwohnern, 24 km südlich von Wolfsburg.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Süpplingen ist Sitz der Samtgemeinde Nord-Elm.",
+"Süpplingen hat einen eigenen Bahnhof.",
+"Süpplingen hat die Partnergemeinde Süplingen."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Gelogen ist der Bahnhof: Süpplingen hat heute keinen eigenen, zum Zug geht es etwa nach Frellstedt an der Strecke Braunschweig–Magdeburg. Das Freibad klingt nach Lüge, liegt aber im Nachbarort Räbke in derselben Samtgemeinde. Süpplingen, ein Dorf mit knapp 1.700 Einwohnern, ist Sitz der Samtgemeinde Nord-Elm mit sechs Gemeinden. Die Lüge war 2.",
+"quelle": "Gemeinde-Webseite, www.samtgemeinde-nord-elm.de/freizeit-tourismus. Die CHARAKTERISTIK und der RANG-Grund (Partnerschaft) müssen angepasst werden.",
+"faktencheck": "korrigiert",
+"id": "561-suepplingen/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "viel Fläche für ein kleines Dorf",
+"rang": 7,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Süpplingen",
+"steckbrief": "Süpplingen ist eine Gemeinde mit knapp 1.700 Einwohnern, 24 km südlich von Wolfsburg.",
+"frage": "Wie groß ist die Fläche der Gemeinde Süpplingen?",
+"optionen": [
+"unter 2 km²",
+"2 bis unter 4 km²",
+"4 bis unter 8 km²",
+"8 km² und mehr"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Bei einem Dorf mit knapp 1.700 Einwohnern denkt man an wenige Quadratkilometer, weil man vor allem die Häuser vor Augen hat. Zur Gemeinde gehört aber das ganze Land rundherum: 10,41 Quadratkilometer. Das sind rund 160 Einwohner je Quadratkilometer, ein locker besiedeltes Gemeindegebiet. Richtig war 4.",
+"quelle": "Wikidata P2046",
+"faktencheck": "bestätigt",
+"id": "561-suepplingen/v0.9/7",
+"tisch": false
+}
+],
+"anschluss_von": "560-helmstedt",
+"anschluss": [
+"Süpplingen liegt etwa 6 km westlich von Helmstedt.",
+"Helmstedt hat rund fünfzehnmal so viele Einwohner wie Süpplingen."
+],
+"anschluesse": {
+"560-helmstedt": [
+"Süpplingen liegt etwa 6 km westlich von Helmstedt.",
+"Helmstedt hat rund fünfzehnmal so viele Einwohner wie Süpplingen."
+]
+},
+"ags": "03154021",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "An der Schunter, 24 km südlich von Wolfsburg, um 110 Meter hoch; der Hagenberg erreicht 142 Meter."
+},
+{
+"facette": "GESCHICHTE",
+"text": "888 als Sophingi erstmals erwähnt; der Wohnplatz Nordschacht östlich des Dorfs ist nach einem Bergwerksschacht benannt."
+},
+{
+"facette": "ALLTAG",
+"text": "Knapp 1.700 Einwohner auf gut 10 Quadratkilometern; heute gibt es einen Entsorgungsbetrieb und eine Kläranlage."
+},
+{
+"facette": "FREIZEIT",
+"text": "Schützenbrüderschaft mit Schützenhaus, VfL und Spielvereinigung am Sportplatz, Ehrenmal für die Gefallenen beider Weltkriege."
+},
+{
+"facette": "INFRA",
+"text": "An der Bundesstraße 1, Buslinien 390 und 396; nächster Bahnhof Frellstedt; Sitz der Samtgemeinde Nord-Elm."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025 in der Samtgemeinde Nord-Elm: CDU vor AfD und SPD, Wahlbeteiligung 86 Prozent."
+}
+],
+"km_vom_vorigen": 7.2
+},
+{
+"slug": "562-koenigslutter",
+"name": "Königslutter am Elm",
+"lat": 52.25,
+"lon": 10.81667,
+"karten": [
+{
+"facette": "ALLTAG",
+"charakteristikum": "Psychiatriezentrum als größter Arbeitgeber",
+"rang": 2,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Königslutter am Elm",
+"steckbrief": "Die Stadt hat gut 15.000 Einwohner und liegt 20 km südlich von Wolfsburg.",
+"frage": "Welches dieser vier Dinge gibt es in Königslutter?",
+"optionen": [
+"eine große psychiatrische Fachklinik",
+"ein Braunkohletagebau",
+"ein Kohlekraftwerk",
+"eine Erdölraffinerie"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Tagebau und Kraftwerk liegen nahe, denn der Landkreis Helmstedt ist als Braunkohlerevier bekannt. In Königslutter steht aber das AWO Psychiatriezentrum, ein psychiatrisches Fachkrankenhaus der Arbeiterwohlfahrt. Mit weit über 1.000 Beschäftigten gehört es zu den größten Arbeitgebern im Landkreis Helmstedt. Für eine Stadt mit gut 15.000 Einwohnern ist das ein ungewöhnlich großer Betrieb. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Königslutter_am_Elm; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "562-koenigslutter/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Kaiserdom mit Werk lombardischer Steinmetze",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Königslutter am Elm",
+"steckbrief": "Gut 15.000 Einwohner, 20 km südlich von Wolfsburg am Nordrand des Elm.",
+"frage": "Der Kaiserdom ist das Wahrzeichen von Königslutter. Aus welcher Gegend kamen die Steinmetze seiner Bildhauerarbeiten?",
+"optionen": [
+"Sie kamen aus der Normandie in Frankreich.",
+"Sie kamen aus der Lombardei in Italien.",
+"Sie kamen aus Flandern im heutigen Belgien.",
+"Sie kamen aus Byzanz am Bosporus."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Frankreich liegt nahe, denn bei mittelalterlichen Kirchen denken viele an französische Vorbilder. Die Bildhauerarbeiten am Kaiserdom stammen aber von Steinmetzen aus Oberitalien, oft „lombardisch“ genannt. Als ihr Meister gilt Nikolaus von Verona, dessen Signatur man im Jagdfries vermutet. Gebaut wurde der Dom als Klosterkirche eines Benediktinerklosters. Für eine Stadt mit gut 15.000 Einwohnern ist das ein ungewöhnlich großes Wahrzeichen. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Königslutter_am_Elm",
+"faktencheck": "korrigiert",
+"id": "562-koenigslutter/v0.9/2",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Museum für mechanische Musikinstrumente",
+"rang": 5,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Königslutter am Elm",
+"steckbrief": "Die Stadt hat gut 15.000 Einwohner und liegt 20 km südlich von Wolfsburg.",
+"frage": "Welches dieser vier Dinge findet man in Königslutter?",
+"optionen": [
+"eine Sommerrodelbahn",
+"eine Sternwarte",
+"ein Museum für mechanische Musikinstrumente",
+"einen Freizeitpark"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Eine Sommerrodelbahn am Elmrand wäre denkbar, doch Königslutter hat das Museum für mechanische Musikinstrumente, kurz MMM, in der Straße Vor dem Kaiserdom. Gemeint sind Instrumente, die ohne Musiker von selbst spielen. Die Stadt zählt das Museum zu ihren unverwechselbaren Highlights. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.koenigslutter.de/Unsere-Stadt/Stadtportrait/Leitbild-Königslutter/; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "562-koenigslutter/v0.9/3",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "eigene Berufsschule für Steinmetze",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Königslutter am Elm",
+"steckbrief": "Gut 15.000 Einwohner, 20 km südlich von Wolfsburg im Landkreis Helmstedt.",
+"frage": "Königslutter hat eine besondere Berufsschule, die nach einem Handwerk benannt ist. Nach welchem?",
+"optionen": [
+"nach dem Handwerk der Brauer",
+"nach dem Handwerk der Orgelbauer",
+"nach dem Handwerk der Glasmaler",
+"nach dem Handwerk der Steinmetze"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Neben einem Dom liegt der Orgelbau nahe, doch die Schule heißt Steinmetzschule Königslutter. Heute ist sie eine Berufsbildende Schule für Steinmetze und Steinbildhauer. Das passt zum Kaiserdom, dessen Bildhauerarbeiten schon im Mittelalter Steinmetze schufen. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Königslutter_am_Elm",
+"faktencheck": "korrigiert",
+"id": "562-koenigslutter/v0.9/4",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Bach aus starker Quelle als Namensgeber",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Königslutter am Elm",
+"steckbrief": "Die Stadt hat gut 15.000 Einwohner und liegt am Elm, 20 km südlich von Wolfsburg.",
+"frage": "Königslutter verdankt seinen Namen zum Teil der Lutter. Was ist die Lutter?",
+"optionen": [
+"Lutter heißt ein Bach aus einer starken Quelle.",
+"Lutter hieß früher der Höhenzug Elm.",
+"Lutter ist ein altes Wort für Lehm.",
+"Lutter hieß ein Handelsweg nach Magdeburg."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Der Elm liegt nahe, denn die Stadt trägt ihn im Namen. Die Lutter ist aber ein Bach. Sie entspringt in Ortsnähe am Lutterspring, einer starken Quelle, deren Wasser der Trinkwassergewinnung dient. Das Quellhaus am Lutterspring ist ein Ausflugsziel für Elmbesucher. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Königslutter_am_Elm; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "562-koenigslutter/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Duckstein-Bier ließ die Stadt aufblühen",
+"rang": 6,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Königslutter am Elm",
+"steckbrief": "Gut 15.000 Einwohner, 20 km südlich von Wolfsburg.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Das Duckstein-Bier aus Königslutter war ein Weizenbier.",
+"Das Duckstein-Bier wurde bis in die Niederlande ausgeführt.",
+"Am Hof Friedrich Wilhelms I. war Duckstein verboten."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Verbot klingt nach strenger Hofordnung, doch am Hof Friedrich Wilhelms I. wurde das Duckstein-Bier sehr geschätzt. Brauberechtigt waren zahlreiche Brauhäuser der Stadt. Laut Stadt bewirkte vor allem die Brautätigkeit ihr Aufblühen; Bier war für Königslutter mehr als ein Getränk. Die Lüge war 3.",
+"quelle": "Gemeinde-Webseite, www.koenigslutter.de/Unsere-Stadt/Stadtportrait/Geschichte/",
+"faktencheck": "korrigiert",
+"id": "562-koenigslutter/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "weitläufige Flächenstadt mit wenig Dichte",
+"rang": 10,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Königslutter am Elm",
+"steckbrief": "Die Stadt hat gut 15.000 Einwohner und liegt 20 km südlich von Wolfsburg am Rand des Elm.",
+"frage": "Wie viele Einwohner kommen in Königslutter auf einen Quadratkilometer?",
+"optionen": [
+"unter 50",
+"50 bis unter 100",
+"100 bis unter 200",
+"200 und mehr"
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Gut 15.000 Einwohner klingen nach einer dichten Kleinstadt, doch sie verteilen sich auf rund 131 Quadratkilometer. So kommen auf einen Quadratkilometer nur rund 117 Menschen. Königslutter ist damit eher eine weitläufige Flächenstadt als ein enges Städtchen. Richtig war 3.",
+"quelle": "GRUNDDATEN, berechnet aus Wikidata P1082 (Einwohner, Stand 2025-12-31) und Wikidata P2046 (Fläche)",
+"faktencheck": "bestätigt",
+"id": "562-koenigslutter/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Kaisername im Ortsnamen",
+"rang": 9,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Königslutter am Elm",
+"steckbrief": "Gut 15.000 Einwohner, 20 km südlich von Wolfsburg im Landkreis Helmstedt.",
+"frage": "An wen erinnert das „König“ im Namen Königslutter?",
+"optionen": [
+"Der Name ehrt Kaiser Friedrich Barbarossa.",
+"Der Name erinnert an Kaiser Lothar III.",
+"Der Name ehrt Preußens König Friedrich den Großen.",
+"Der Name ehrt König Heinrich I."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Barbarossa liegt nahe, er ist einer der bekanntesten Kaiser des Mittelalters. Das „König“ im Namen erinnert aber an Kaiser Lothar III., auch Lothar von Süpplingenburg genannt. Laut Stadt war Königslutter seine Stadt. Den Namen Königslutter trägt der Ort seit dem Ende des 14. Jahrhunderts. So steckt im Ortsschild ein Stück Kaisergeschichte. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Königslutter_am_Elm",
+"faktencheck": "unsicher",
+"id": "562-koenigslutter/v0.9/8",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Weltmeister im Kleinstadtverein",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Königslutter am Elm",
+"steckbrief": "Die Stadt hat gut 15.000 Einwohner und liegt 20 km südlich von Wolfsburg.",
+"frage": "Ende der 1950er Jahre spielte ein späterer Fußballweltmeister beim SV Viktoria Königslutter. Mit welchem Land wurde er Weltmeister?",
+"optionen": [
+"Er wurde mit Deutschland Weltmeister.",
+"Er wurde mit Brasilien Weltmeister.",
+"Er wurde mit Italien Weltmeister.",
+"Er wurde mit England Weltmeister."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Kleinstadtverein bei Wolfsburg lässt an Deutschland denken. Es war aber Gordon Banks, der 1966 mit England Weltmeister wurde. Ende der 1950er Jahre war er als Soldat einer britischen Fernmeldeeinheit in Königslutter stationiert. Er stand beim SV Viktoria im Tor und lernte dort seine Frau Ursula kennen. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Königslutter_am_Elm; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "562-koenigslutter/v0.9/9",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Tetzelstein und die Sage vom erschlagenen Ablasskrämer",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Königslutter am Elm",
+"steckbrief": "Gut 15.000 Einwohner, 20 km südlich von Wolfsburg am Nordrand des Elm.",
+"frage": "Am Tetzelstein bei Königslutter soll der Ablasskrämer Johannes Tetzel etwas erlebt haben. Was erzählt die Sage?",
+"optionen": [
+"Sein Ablasskunde, ein Räuber, beraubte und erschlug ihn.",
+"Er vergrub hier eine Truhe voll Ablassgeld.",
+"Er predigte hier gegen Luther und floh.",
+"Er verirrte sich und erfror im Winter."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein vergrabener Schatz klingt nach typischer Sage, doch hier geht es um Sünde und Strafe: Der Sage nach verkaufte Tetzel einem Räuber und Mörder einen päpstlichen Ablassbrief, ein Papier gegen Sündenstrafen, und wurde danach von ihm beraubt und erschlagen. Ob Tetzel je hier war, ist nicht belegbar. Heute stehen am Tetzelstein an der Straße nach Schöppenstedt ein Tetzeldenkmal und eine Waldgaststätte. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.koenigslutter.de/Tourismus-Kultur/Entdecken-Sie-unsere-Schätze-/Sehenswürdigkeiten/",
+"faktencheck": "bestätigt",
+"id": "562-koenigslutter/v0.9/10",
+"tisch": false
+}
+],
+"anschluss_von": "561-suepplingen",
+"anschluss": [
+"Königslutter hat gut neunmal so viele Einwohner wie Süpplingen.",
+"Zur evangelischen Propstei Königslutter gehört auch Süpplingen."
+],
+"anschluesse": {
+"561-suepplingen": [
+"Königslutter hat gut neunmal so viele Einwohner wie Süpplingen.",
+"Zur evangelischen Propstei Königslutter gehört auch Süpplingen."
+]
+},
+"ags": "03154013",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Gut 15.000 Einwohner, 20 km südlich von Wolfsburg am Nordrand des Elm, Norddeutschlands größtem geschlossenem Buchenwald."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Stadt Kaiser Lothars III. mit dem Kaiserdom als Wahrzeichen; Stadtrecht um 1400; einst durch Duckstein-Bier aufgeblüht."
+},
+{
+"facette": "ALLTAG",
+"text": "AWO Psychiatriezentrum als großer Arbeitgeber, dazu Papierfabrik, Streiff Gewerbepark, Logpark Ochsendorf und Brauwerk2010."
+},
+{
+"facette": "FREIZEIT",
+"text": "Museum für mechanische Musikinstrumente, Freilichtmuseum FEMO, Bad Lutterwelle, Braunschweiger Jakobsweg, Kaiserdom-Route und Romanik-Radweg."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof an der Strecke Braunschweig–Magdeburg, B 1, A 2 rund 6 km nördlich; Partnerstädte Gommern, Taunton, Opalenica."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: CDU 28,4 %, SPD 24,7 %, AfD 19,4 %; Wahlbeteiligung 84,2 %, knapp über Landesschnitt."
+}
+],
+"km_vom_vorigen": 6.5
+},
+{
+"slug": "563-braunschweig",
+"name": "Braunschweig",
+"lat": 52.26917,
+"lon": 10.52111,
+"karten": [
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Karnevalsumzug Schoduvel im Norden",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Braunschweig",
+"steckbrief": "Großstadt mit rund 253.000 Einwohnern, 55 km Luftlinie von Hannover.",
+"frage": "Braunschweigs großer Karnevalsumzug heißt Schoduvel. Woher kommt der Name?",
+"optionen": [
+"Er bedeutet „Schauzug“ auf Plattdeutsch.",
+"Er geht auf eine Schuhmacherzunft zurück.",
+"Er bezeichnet die schönen Wagen des Umzugs.",
+"Er bedeutet, den Teufel zu verscheuchen."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. „Scho“ klingt nach schön, doch der Name setzt sich aus „scho-“ für scheuchen und „duvel“ für Teufel zusammen. Dahinter steht der alte Brauch, böse Geister zu verscheuchen; schon 1293 soll das Braunschweiger Stadtbuch ihn erwähnen. Für eine Stadt fern der rheinischen Karnevalshochburgen überrascht das: Der Schoduvel am Sonntag vor Rosenmontag gilt als größter Karnevalsumzug Norddeutschlands. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Braunschweig",
+"faktencheck": "korrigiert",
+"id": "563-braunschweig/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Bronzelöwe als Zeichen herzoglicher Macht",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Braunschweig",
+"steckbrief": "Großstadt mit rund 253.000 Einwohnern, 55 km Luftlinie von Hannover.",
+"frage": "Heinrich der Löwe ließ auf dem Burgplatz einen Löwen aus Bronze errichten. Wofür stand er?",
+"optionen": [
+"Er zeigte die Macht und Gerichtsbarkeit des Herzogs.",
+"Er war ein Geschenk des Kaisers.",
+"Er schmückte einen Brunnen für den Markt.",
+"Er erinnerte an einen Sieg im Kreuzzug."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Geschenk des Kaisers klingt naheliegend, denn Herrscher verschenkten gern Kunstwerke. Doch Heinrich ließ den Löwen selbst errichten, als Wahrzeichen seiner Macht und Gerichtsbarkeit; der Sage nach waren er und sein Löwe unzertrennlich. Bis heute ist der Löwe das Wappentier Braunschweigs: Auf dem Burgplatz steht eine Kopie, das Original steht im Herzog Anton Ulrich-Museum. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_burgloewe.php",
+"faktencheck": "unsicher",
+"id": "563-braunschweig/v0.9/2",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Grünkohl heißt hier Braunkohl",
+"rang": 7,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Braunschweig",
+"steckbrief": "Großstadt mit rund 253.000 Einwohnern, 55 km Luftlinie von Hannover.",
+"frage": "In Braunschweig heißt Grünkohl traditionell „Braunkohl“. Woher kommt dieser Name?",
+"optionen": [
+"Er wurde früher in Braunbier gegart.",
+"Eine eigene Kohlsorte wuchs früher um die Stadt.",
+"Der Name ehrt die Stadt Braunschweig.",
+"Er wurde als Wintervorrat dunkel geräuchert."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Am nächsten liegt die Stadt selbst, denn „Braun“ steckt ja in Braunschweig. Der Name kommt aber von der Farbe: Eine alte Sorte, der mannshohe Langkohl, hatte bräunlich-violette Blätter; zudem wird der Kohl beim Kochen braun. Die Saison beginnt mit dem ersten Frost, serviert wird er mit Bregenwurst und Kartoffeln. Wer im Winter durch Braunschweig fährt, sollte also nach Braunkohl fragen, nicht nach Grünkohl. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Braunschweig",
+"faktencheck": "korrigiert",
+"id": "563-braunschweig/v0.9/3",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Okerring um die Innenstadt",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Braunschweig",
+"steckbrief": "Großstadt mit rund 253.000 Einwohnern, 55 km Luftlinie von Hannover.",
+"frage": "Die Oker umschließt Braunschweigs Innenstadt wie ein Ring. Wie kam es dazu?",
+"optionen": [
+"Er entstand erst beim Wiederaufbau nach dem Krieg.",
+"Ein Herzog ließ einen Zierkanal für Gondeln anlegen.",
+"Die Wasserläufe gehörten zur Stadtbefestigung.",
+"Ein Bergsturz drängte den Fluss in einen Bogen."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Zierkanal liegt nahe, weil viele Residenzstädte Wasserläufe zum Vergnügen anlegten. Der Okerring war aber ursprünglich Teil der Stadtbefestigung: Das Wasser schützte die Innenstadt rundum. Heute paddelt man dort mit Kanu oder Tretboot. Wer am Wasser entlanggeht, folgt der alten Verteidigungslinie einmal um die Braunschweiger Innenstadt. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.braunschweig.de/tourismus/stadtnatur/index.php",
+"faktencheck": "bestätigt",
+"id": "563-braunschweig/v0.9/4",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Atomuhren bestimmen Deutschlands Zeit",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Braunschweig",
+"steckbrief": "Großstadt mit rund 253.000 Einwohnern, 55 km Luftlinie von Hannover.",
+"frage": "Die gesetzliche Zeit für ganz Deutschland wird in Braunschweig festgelegt. Welche Einrichtung tut das?",
+"optionen": [
+"Das übernimmt die Technische Universität Braunschweig.",
+"Das übernimmt das Luftfahrt-Bundesamt.",
+"Das übernimmt das Zentrum für Luft- und Raumfahrt.",
+"Das übernimmt die Physikalisch-Technische Bundesanstalt."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Universität oder Luftfahrtforschung liegen nahe, denn Braunschweig ist voller Forschung, gerade rund um den Forschungsflughafen. Die Zeit aber legt die Physikalisch-Technische Bundesanstalt mit ihren Atomuhren fest. Ihr Signal geht über den Sender DCF77 an die Funkuhren. Wer in Deutschland auf eine Funkuhr schaut, liest also Braunschweiger Zeit ab. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Braunschweig",
+"faktencheck": "bestätigt",
+"id": "563-braunschweig/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Zisterzienser-Klosterdorf mit Teichen",
+"rang": 5,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Braunschweig",
+"steckbrief": "Großstadt mit rund 253.000 Einwohnern, 55 km Luftlinie von Hannover.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Die Klosterkirche Riddagshausen trägt zwei hohe Türme.",
+"Zisterziensermönche legten die Teiche in Riddagshausen an.",
+"Die Teiche von Riddagshausen liegen im Naturschutzgebiet."
+],
+"art": "luege",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Zwei Türme passen zum Bild einer großen Klosterkirche, wie man es von Domen kennt. Zisterzienserkirchen aber haben keine Türme, nur einen Dachreiter, ein kleines Türmchen auf dem Dach. Die Mönche erschlossen den Ort und legten die Teiche zur Fischzucht an, heute ein Naturschutzgebiet. So liegt vor den Toren der Stadt ein stilles Klosterdorf mit Fachwerk und Wasser. Die Lüge war 1.",
+"quelle": "Gemeinde-Webseite, www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_kloster_riddagshausen.php",
+"faktencheck": "korrigiert",
+"id": "563-braunschweig/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "weitläufige, locker besiedelte Großstadt",
+"rang": 10,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Braunschweig",
+"steckbrief": "Großstadt mit rund 253.000 Einwohnern, 55 km Luftlinie von Hannover.",
+"frage": "Wie viele Einwohner leben in Braunschweig im Schnitt auf einem Quadratkilometer?",
+"optionen": [
+"unter 800",
+"800 bis unter 1.600",
+"1.600 bis unter 2.500",
+"2.500 und mehr"
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Bei einer Großstadt denkt man an dichte Häuserblocks und schätzt leicht zu hoch. Braunschweig ist aber weitläufig: Auf knapp 193 Quadratkilometern leben rund 253.000 Menschen, im Schnitt also gut 1.300 je Quadratkilometer. Für eine Stadt dieser Größe ist das eher locker besiedelt. Richtig war 2.",
+"quelle": "GRUNDDATEN, berechnet aus Einwohner (Wikidata P1082, Stand 2025-12-31) und Fläche (Wikidata P2046)",
+"faktencheck": "bestätigt",
+"id": "563-braunschweig/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "englisches Schloss einer Herzogin",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Braunschweig",
+"steckbrief": "Großstadt mit rund 253.000 Einwohnern, 55 km Luftlinie von Hannover.",
+"frage": "Schloss Richmond in Braunschweig trägt einen englischen Namen. Warum?",
+"optionen": [
+"Der Name bedeutet „reicher Berg“ für die Lage.",
+"Ein englischer Gesandter ließ es bauen.",
+"Es erinnert an die Heimat der Bauherrin.",
+"Der Name ehrt einen Sieg über Frankreich."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein englischer Gesandter liegt nahe, denn wer sonst sollte einem Braunschweiger Schloss einen englischen Namen geben? Bauherrin war aber Herzogin Augusta, eine englische Prinzessin. Der Name verweist auf Richmond upon Thames bei London, ihre Heimat; den Bau bezahlte sie aus ihrem Privatvermögen. So ist das Schloss bis heute ein Gruß aus England. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_schloss_richmond.php",
+"faktencheck": "unsicher",
+"id": "563-braunschweig/v0.9/8",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Wiege des deutschen Fußballs",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Braunschweig",
+"steckbrief": "Großstadt mit rund 253.000 Einwohnern, 55 km Luftlinie von Hannover.",
+"frage": "Das Fußballspiel kam über Braunschweig nach Deutschland. Wer führte es dort ein?",
+"optionen": [
+"Ein Lehrer an einem Braunschweiger Gymnasium.",
+"Ein englischer Kaufmann auf Geschäftsreise.",
+"Ein Offizier, der es in England sah.",
+"Ein Student, der es aus Oxford mitbrachte."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Ein Engländer liegt nahe, denn der Fußball kam von der Insel. Als Wegbereiter gilt aber Konrad Koch, gebürtiger Braunschweiger und Lehrer am Gymnasium Martino-Katharineum; 1874 führte er dort mit seinem Kollegen August Hermann das Spiel ein, ein Jahr später legte er erste deutsche Fußballregeln vor. So hat die Stadt einen eigenen Platz in der deutschen Sportgeschichte. Richtig war 1.",
+"quelle": "Gemeinde-Webseite, www.braunschweig.de/leben/stadtportraet/index.php",
+"faktencheck": "korrigiert",
+"id": "563-braunschweig/v0.9/9",
+"tisch": false
+},
+{
+"facette": "ALLTAG",
+"charakteristikum": "Eulen-und-Meerkatzen-Gebäck nach Eulenspiegel",
+"rang": 9,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Braunschweig",
+"steckbrief": "Großstadt mit rund 253.000 Einwohnern, 55 km Luftlinie von Hannover.",
+"frage": "Ein typisch Braunschweiger Gebäck hat die Form von Eulen und Meerkatzen. Auf wen soll es zurückgehen?",
+"optionen": [
+"Auf Wilhelm Raabe und eine seiner Erzählungen.",
+"Auf Till Eulenspiegel als Bäckergesellen.",
+"Auf Carl Friedrich Gauß und eine Wette.",
+"Auf den Erzgießer Georg Howaldt."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Raabe und Gauß liegen nahe, weil beide mit Braunschweig verbunden sind; doch die Eulen verraten es. Der Überlieferung nach arbeitete Till Eulenspiegel in Braunschweig als Bäckergeselle und buk Eulen und Meerkatzen; daran erinnert auch der Eulenspiegel-Brunnen am Bäckerklint, wo einst die Eulenspiegel-Bäckerei stand. So lebt der Schelm, der wahrscheinlich nicht weit von der Stadt geboren wurde, im Braunschweiger Gebäck weiter. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Braunschweig",
+"faktencheck": "korrigiert",
+"id": "563-braunschweig/v0.9/10",
+"tisch": false
+}
+],
+"anschluss_von": "562-koenigslutter",
+"anschluss": [
+"Braunschweig hat gut sechzehnmal so viele Einwohner wie Königslutter.",
+"Braunschweig hat nur knapp anderthalbmal die Fläche von Königslutter."
+],
+"anschluesse": {
+"562-koenigslutter": [
+"Braunschweig hat gut sechzehnmal so viele Einwohner wie Königslutter.",
+"Braunschweig hat nur knapp anderthalbmal die Fläche von Königslutter."
+]
+},
+"ags": "03101000",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Großstadt im Südosten Niedersachsens an der Oker, gut 70 Meter hoch, knapp 193 km² groß, 55 km von Hannover."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Stadt Heinrichs des Löwen: Burgplatz mit Burg Dankwarderode und Dom, der Löwe als Wappentier, einst Hansestadt."
+},
+{
+"facette": "ALLTAG",
+"text": "Rund 253.000 Einwohner; Volkswagen, Siemens-Bahntechnik, Nordzucker und Schimmel-Klaviere, dazu Mumme-Bier und Braunschweiger Mettwurst."
+},
+{
+"facette": "FREIZEIT",
+"text": "Herzog Anton Ulrich-Museum, Staatstheater, Kneipen im Magniviertel, Weihnachtsmarkt am Dom, Eintracht Braunschweig und Zoo."
+},
+{
+"facette": "INFRA",
+"text": "ICE-Halt am Hauptbahnhof, Forschungsflughafen in Waggum, Technische Universität, Kennzeichen BS, Partnerstädte wie Bath, Nîmes und Magdeburg."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: SPD und CDU gleichauf bei 22,6 Prozent, Grüne 18 Prozent; Beteiligung 83,4 Prozent wie im Land."
+}
+],
+"km_vom_vorigen": 20.2
+},
+{
+"slug": "564-vechelde",
+"name": "Vechelde",
+"lat": 52.26083,
+"lon": 10.37194,
+"karten": [
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Burg durch Lösegeld verloren",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Vechelde",
+"steckbrief": "Gemeinde mit rund 18.000 Einwohnern, 11 km westlich von Braunschweig.",
+"frage": "Die Familie von Vechelde konnte ihre Burg Vechelde nicht halten. Welchen Grund nennt die Ortsgeschichte?",
+"optionen": [
+"Ein Hochwasser unterspülte die Mauern der Burg.",
+"Die Familie starb auf der Burg aus.",
+"Ein Lösegeld erschöpfte das Geld der Familie.",
+"Die Burg fiel durch Heirat an Fremde."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein Burgverlust klingt nach Naturgewalt oder Aussterben, das liegt nahe. Doch Bernart von Vechelde wurde in einer Fehde um den Hildesheimer Bischofsstuhl gefangen genommen und musste ein hohes Lösegeld zahlen. Das erschöpfte die Geldmittel der Familie. Sie zog nach Braunschweig und wurde dort ein einflussreiches Patriziergeschlecht, das den Namen dieses Orts trug. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Vechelde",
+"faktencheck": "unsicher",
+"id": "564-vechelde/v0.9/1",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Yachthafen mitten im Binnenland",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Vechelde",
+"steckbrief": "Rund 18.000 Einwohner, 11 km westlich von Braunschweig, im Landkreis Peine.",
+"frage": "Vechelde liegt weit von jeder Küste und hat doch einen Yachthafen. An welchem Gewässer liegt er?",
+"optionen": [
+"Er liegt an der Oker.",
+"Er liegt an der Aue.",
+"Er liegt direkt am Mittellandkanal.",
+"Er liegt am Stichkanal Salzgitter."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Der Mittellandkanal liegt nahe, denn er ist die bekannte Wasserstraße der Region. Der Yachthafen Am Heidanger bei Wedtlenstedt liegt aber am Stichkanal Salzgitter, einer Bundeswasserstraße, die den Mittellandkanal mit den Hafenanlagen von Salzgitter verbindet. Mit 90 Liegeplätzen bekommt so eine Gemeinde im Binnenland einen richtigen Hafen. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Vechelde; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "564-vechelde/v0.9/2",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Übergang vom Harzvorland ins Tiefland",
+"rang": 5,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Vechelde",
+"steckbrief": "Gemeinde mit rund 18.000 Einwohnern, 11 km westlich von Braunschweig.",
+"frage": "Welche Landschaft umgibt die Gemeinde Vechelde?",
+"optionen": [
+"Vechelde liegt am Rand der Hildesheimer Börde.",
+"Vechelde liegt in einem engen Mittelgebirgstal.",
+"Vechelde liegt in der Marsch hinter Deichen.",
+"Vechelde liegt auf einer hohen Kalkhochfläche."
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Wer an norddeutsches Flachland denkt, landet schnell bei Marsch und Deich. Vechelde liegt aber am Rand der Hildesheimer Börde: Im Süden der Gemeinde prägen weite Ackerflächen auf reichen Lößböden das Bild. Im Norden geht das Ackerland in Heide über, dort findet man eine Endmoränen-Landschaft. Richtig war 1.",
+"quelle": "Gemeinde Vechelde, vechelde.de/leben/gemeindeportrait/kurzportrait/",
+"faktencheck": "korrigiert",
+"id": "564-vechelde/v0.9/3",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Museum im alten Bauernhof",
+"rang": 3,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Vechelde",
+"steckbrief": "Gemeinde im Landkreis Peine, 11 km westlich von Braunschweig, rund 18.000 Einwohner.",
+"frage": "Im Ortsteil Bodenstedt zeigt das Museum „ZeitRäume“ begehbare Räume. In welchem Gebäude ist es untergebracht?",
+"optionen": [
+"Es steckt in einer früheren Dorfschule.",
+"Es steckt in einem ehemaligen Bauernhof.",
+"Es steckt in einem stillgelegten Bahnhof.",
+"Es steckt in einer alten Wassermühle."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Eine alte Dorfschule liegt nahe, denn viele Heimatmuseen sitzen in einer. Die ZeitRäume Bodenstedt sind aber in einem ehemaligen Bauernhof untergebracht. Begehbare Räume im überlieferten Originalzustand erzählen von kulturhistorisch und politisch bedeutsamen Hintergründen der letzten 130 Jahre. So wird der Hof in Bodenstedt selbst zum Ausstellungsstück. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Vechelde; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "564-vechelde/v0.9/4",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Fabriktor als KZ-Gedenkstätte",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Vechelde",
+"steckbrief": "Gemeinde mit rund 18.000 Einwohnern, 11 km westlich von Braunschweig.",
+"frage": "In Vechelde steht noch das Eingangstor der ehemaligen Jutespinnerei. Welche Rolle hat dieses Tor heute?",
+"optionen": [
+"Es ist heute der Eingang eines Sportplatzes.",
+"Es erinnert an einen Großbrand der Spinnerei.",
+"Es erinnert an Opfer eines KZ-Außenlagers.",
+"Es erinnert an ein Grubenunglück der Region."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Ein altes Fabriktor wirkt wie ein Industriedenkmal, darum liegt ein Unglück in der Fabrik nahe. Das Tor der Jutespinnerei, kurz Jutetor, ist aber eine Gedenkstätte für die Opfer des KZ-Außenlagers Vechelde. So trägt ein Stück Industriegeschichte heute die Erinnerung an die NS-Zeit im Ort. Richtig war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Vechelde; OpenStreetMap",
+"faktencheck": "bestätigt",
+"id": "564-vechelde/v0.9/5",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Bahnhalt zwischen Hannover und Braunschweig",
+"rang": 7,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Vechelde",
+"steckbrief": "Gemeinde mit rund 18.000 Einwohnern, 11 km westlich von Braunschweig.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Im Hauptort gibt es ein Gymnasium und eine Realschule.",
+"Am Bahnhof Vechelde halten heute keine Personenzüge.",
+"Im Hauptort gabeln sich zwei Bundesstraßen."
+],
+"art": "luege",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Zwei weiterführende Schulen klingen für eine Landgemeinde nach viel, stimmen aber: Im Hauptort gibt es das Julius-Spiegelberg-Gymnasium und eine Realschule. Auch die Straßen stimmen: Vechelde liegt an der Gabelung der Bundesstraßen 1 und 65. Gelogen ist der Bahnhof: Er liegt an der Strecke Hannover–Braunschweig, und dort halten Regionalexpress-Züge. So erreicht man beide Großstädte mit der Bahn. Die Lüge war 2.",
+"quelle": "Gemeinde Vechelde, vechelde.de (Unsere Ortschaften); Fahrplan Vechelde, bahnhof.de",
+"faktencheck": "korrigiert",
+"id": "564-vechelde/v0.9/6",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "knapp unter 20.000 Einwohnern",
+"rang": 9,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Vechelde",
+"steckbrief": "Gemeinde im Landkreis Peine, 11 km westlich von Braunschweig, gut 76 Quadratkilometer groß.",
+"frage": "Wie viele Einwohner hat die Gemeinde Vechelde?",
+"optionen": [
+"unter 20.000",
+"20.000 bis unter 35.000",
+"35.000 bis unter 60.000",
+"60.000 und mehr"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Die Nähe zu Braunschweig und die große Fläche lassen an eine Stadt mit mehr als 20.000 Menschen denken. Tatsächlich zählt Vechelde 18.060 Einwohner, knapp unter der Grenze. Verteilt auf gut 76 Quadratkilometer sind das rund 237 Menschen je Quadratkilometer. Richtig war 1.",
+"quelle": "Wikidata P1082, Stand 2025-12-31; Wikidata P2046",
+"faktencheck": "bestätigt",
+"id": "564-vechelde/v0.9/7",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Wappenfarben aus Treue zum Altkreis",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Vechelde",
+"steckbrief": "Gemeinde mit rund 18.000 Einwohnern, 11 km westlich von Braunschweig.",
+"frage": "Das Vechelder Wappen zeigt auf Blau einen goldenen Schrägbalken mit drei roten Rosen. Warum wählte man Blau und Gold?",
+"optionen": [
+"Blau und Gold stehen für Himmel und Korn.",
+"Sie zeigten Anhänglichkeit an den Landkreis Braunschweig.",
+"Sie stammen unverändert vom Wappen derer von Vechelde.",
+"Sie kamen von der Partnerstadt Valkeakoski."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Die Rosen erinnern an ein Adelswappen, darum liegt die Familie nahe. Tatsächlich ist das Wappen eine farbliche Abwandlung des Schildes der Familie von Vechelde. Die Farben Blau und Gold sollten die Anhänglichkeit an den Landkreis Braunschweig ausdrücken, zu dem Vechelde damals gehörte. Die spätere Großgemeinde übernahm das Wappen; es steht auch mitten auf der blau-gelben Gemeindeflagge. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Vechelde",
+"faktencheck": "unsicher",
+"id": "564-vechelde/v0.9/8",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Tor für 17 Ortschaften",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Vechelde",
+"steckbrief": "Gemeinde mit rund 18.000 Einwohnern, 11 km westlich von Braunschweig.",
+"frage": "Am westlichen Ortseingang des Hauptorts steht das „Tor der Ortschaften“. Aus welchem Anlass entstand es?",
+"optionen": [
+"Vechelde feierte damit seine Erhebung zur Stadt.",
+"Es entstand zur Eröffnung eines Gewerbegebiets.",
+"Es erinnert an einen Besuch des Bundespräsidenten.",
+"Die Gemeinde feierte damit ihr vierzigjähriges Bestehen."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Ein Tor am Ortseingang lässt an eine Stadterhebung denken. Vechelde ist aber keine Stadt: Das Tor der Ortschaften entstand zum vierzigjährigen Bestehen der Gemeinde, in der 17 Ortschaften zusammengefasst wurden. Wer von Westen kommt, fährt am Ortseingang des Hauptorts daran vorbei. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Vechelde; OpenStreetMap",
+"faktencheck": "unsicher",
+"id": "564-vechelde/v0.9/9",
+"tisch": false
+}
+],
+"anschluss_von": "563-braunschweig",
+"anschluss": [
+"Vechelde wählte 2025 eifriger als Braunschweig: 88 gegen 83,4 Prozent.",
+"Vechelde grenzt unmittelbar an die Stadt Braunschweig."
+],
+"anschluesse": {
+"563-braunschweig": [
+"Vechelde wählte 2025 eifriger als Braunschweig: 88 gegen 83,4 Prozent.",
+"Vechelde grenzt unmittelbar an die Stadt Braunschweig."
+]
+},
+"ags": "03157007",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "11 km westlich von Braunschweig, links der Oker, an Aue und Stichkanal Salzgitter, gut 76 Quadratkilometer groß."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Seit 1974 eine Gemeinde aus 17 Ortschaften; das Wappen mit drei Rosen geht auf die Familie von Vechelde zurück."
+},
+{
+"facette": "ALLTAG",
+"text": "Rund 18.000 Einwohner im Landkreis Peine, Kennzeichen PE; im Ort sitzt der Betrieb Galvanotec Kessel."
+},
+{
+"facette": "FREIZEIT",
+"text": "Hallenbad, Schlosspark, Yachthafen Am Heidanger, Museum ZeitRäume Bodenstedt, Peiner Wasserroute und Braunschweiger Jacobsweg."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhof an der Strecke Hannover–Braunschweig, Bundesstraßen 1 und 65, Gymnasium und Realschule im Hauptort."
+},
+{
+"facette": "POLITIK",
+"text": "Bundestagswahl 2025: CDU vor SPD, Wahlbeteiligung 88 Prozent, deutlich über dem Landeswert von 83,4 Prozent."
+}
+],
+"km_vom_vorigen": 10.2
+},
+{
+"slug": "565-peine",
+"name": "Peine",
+"lat": 52.32028,
+"lon": 10.23361,
+"karten": [
+{
+"facette": "ALLTAG",
+"charakteristikum": "Ortsname als Wort für Stahlträger",
+"rang": 1,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Peine",
+"steckbrief": "Peine hat rund 51.000 Einwohner und liegt 21 km westlich von Braunschweig.",
+"frage": "In der Bauwirtschaft hat das Wort „Peiner“ eine eigene Bedeutung. Was ist damit gemeint?",
+"optionen": [
+"Gemeint ist ein Bagger mit kurzem Ausleger.",
+"Gemeint ist ein Stahlträger für den Bau.",
+"Gemeint ist ein Betonmischer auf einem Lastwagen.",
+"Gemeint ist eine Sorte Pflasterstein."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Ein „Peiner“ ist ein breitflanschiger Stahlträger, also einer mit breiten Querplatten. Eine Baumaschine liegt nahe, weil Bauleute ihre Geräte gern nach Herstellern benennen. Dahinter steht die Peiner Träger GmbH, die in Peine ein Elektrostahlwerk betreibt und heute zur Salzgitter AG gehört. So wandert der Name einer Stadt mit rund 51.000 Einwohnern in die Fachsprache. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Peine",
+"faktencheck": "korrigiert",
+"id": "565-peine/v0.9/1",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Sally Perels Geburtsort, der Damm",
+"rang": 2,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Peine",
+"steckbrief": "Peine, eine Stadt mit rund 51.000 Einwohnern, liegt 21 km westlich von Braunschweig.",
+"frage": "Sally Perels Autobiographie „Ich war Hitlerjunge Salomon“ wurde verfilmt. Er wurde in Peine geboren – aber wo genau?",
+"optionen": [
+"Er kam in Stederdorf zur Welt.",
+"Er kam in Vöhrum zur Welt.",
+"Er kam auf dem Damm zur Welt.",
+"Er kam in Dungelbeck zur Welt."
+],
+"art": "richtig",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Perel kam am 21. April 1925 auf dem Damm zur Welt. Stederdorf oder Vöhrum liegen nahe, weil sie heute große Ortsteile sind. Perel überlebte den Holocaust, weil er sich als Hitlerjunge ausgab. Im Jahr 2000 verlieh ihm seine Geburtsstadt den Ehrenring, und seit 2023 begeht Peine jedes Jahr einen Sally-Perel-Tag. Richtig war 3.",
+"quelle": "Gemeinde-Webseite, www.peine.de/de/rathaus/stadtportraet/stadtarchiv/",
+"faktencheck": "korrigiert",
+"id": "565-peine/v0.9/2",
+"tisch": false
+},
+{
+"facette": "FREIZEIT",
+"charakteristikum": "Freischießen, Peines fünfte Jahreszeit",
+"rang": 6,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Peine",
+"steckbrief": "Peine hat rund 51.000 Einwohner und liegt 21 km westlich von Braunschweig.",
+"frage": "Peines großes Schützenfest heißt „Freischießen“ und gilt als „Peines 5. Jahreszeit“. Woher kommt der Name?",
+"optionen": [
+"Jeder Bürger durfte dort ohne Gebühr mitschießen.",
+"Geschossen wurde unter freiem Himmel.",
+"Der Name erinnert an eine beendete Belagerung.",
+"Man konnte sich von Bürgerpflichten freischießen."
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Der Überlieferung nach konnten sich die Peiner beim Schießen von bürgerlichen Pflichten „freischießen“. „Unter freiem Himmel“ liegt nahe, weil man „frei“ heute meist so versteht. Getragen wird das Fest von sieben Korporationen, also Vereinen, ohne die es laut Stadt „undenkbar“ wäre; den Bürgerkönig schießen die drei Bürgerkorporationen aus. Richtig war 4.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Peine",
+"faktencheck": "korrigiert",
+"id": "565-peine/v0.9/3",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Klinikum in kommunaler Hand",
+"rang": 10,
+"familie": "D",
+"sorte": "Geschichte",
+"ort": "Peine",
+"steckbrief": "Peine hat rund 51.000 Einwohner und liegt 21 km westlich von Braunschweig.",
+"frage": "Welches dieser vier Dinge gibt es in Peine?",
+"optionen": [
+"ein Klinikum",
+"eine Kurklinik",
+"ein Freilichtmuseum",
+"ein Besucherbergwerk"
+],
+"art": "richtig",
+"loesung": 1,
+"rueckseite": "Du hattest [Option] getippt. Peine hat ein Klinikum, das frühere Kreiskrankenhaus. Die Kurklinik liegt nahe, weil sie fast gleich klingt. Für eine Kreisstadt mit rund 51.000 Einwohnern gehört ein Krankenhaus dazu; getragen wird es heute allein vom Landkreis Peine. Richtig war 1.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Peine; OpenStreetMap",
+"faktencheck": "korrigiert",
+"id": "565-peine/v0.9/4",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "Sternplatz nach Pariser Vorbild",
+"rang": 4,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Peine",
+"steckbrief": "Peine hat rund 51.000 Einwohner und liegt 21 km westlich von Braunschweig.",
+"frage": "Am Peiner Hagenmarkt münden sieben Straßen sternförmig in einen kreisrunden Platz. Aus welchem Land stammte das Vorbild für die Anlage?",
+"optionen": [
+"Das Vorbild stammte aus Italien.",
+"Das Vorbild stammte aus Frankreich.",
+"Das Vorbild stammte aus England.",
+"Das Vorbild stammte aus Österreich."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Angelegt wurde der Hagenmarkt um 1900 nach französischem Vorbild; er misst etwa 100 Meter im Durchmesser. Italien oder Österreich liegen nahe, weil man prächtige Plätze dort vermutet. Heute ist er Markt- und Festplatz; wer durch Peine fährt, erkennt den Platz am Stern aus sieben Straßen. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Peine",
+"faktencheck": "korrigiert",
+"id": "565-peine/v0.9/5",
+"tisch": false
+},
+{
+"facette": "GESCHICHTE",
+"charakteristikum": "Eule als Wahrzeichen, Wolf im Wappen",
+"rang": 5,
+"familie": "B",
+"sorte": "Geschichte",
+"ort": "Peine",
+"steckbrief": "Peine hat rund 51.000 Einwohner und liegt 21 km westlich von Braunschweig.",
+"frage": "Zwei dieser Aussagen stimmen, eine ist gelogen. Welche?",
+"optionen": [
+"Im Stadtpark sitzt eine Bronzeeule auf einem Findling.",
+"Peine wird auch „Eulenstadt“ oder „Eulennest“ genannt.",
+"Das Peiner Stadtwappen zeigt eine schwarze Eule."
+],
+"art": "luege",
+"loesung": 3,
+"rueckseite": "Du hattest [Option] getippt. Im Wappen springt ein schwarzer Wolf über zwei goldenen Garben; eine Eule fehlt. Sie liegt nahe, weil Peine Eulenstadt heißt. Woher die Eule stammt, ist nicht eindeutig geklärt. Sicher ist nur, dass aus einem Spottnamen ein Wahrzeichen wurde, auf das die Peiner heute stolz sind. Die Lüge war 3.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Peine",
+"faktencheck": "korrigiert",
+"id": "565-peine/v0.9/6",
+"tisch": false
+},
+{
+"facette": "LAGE",
+"charakteristikum": "weites Stadtgebiet mit vielen Ortsteilen",
+"rang": 9,
+"familie": "C",
+"sorte": "Klassiker",
+"ort": "Peine",
+"steckbrief": "Peine hat rund 51.000 Einwohner und liegt 21 km westlich von Braunschweig.",
+"frage": "Wie groß ist das Stadtgebiet von Peine mit allen Ortsteilen?",
+"optionen": [
+"unter 50 km²",
+"50 bis unter 80 km²",
+"80 bis unter 110 km²",
+"110 bis unter 140 km²"
+],
+"art": "richtig",
+"loesung": 4,
+"rueckseite": "Du hattest [Option] getippt. Das Stadtgebiet misst knapp 120 Quadratkilometer. Kleiner zu tippen liegt nahe, weil man an die Kernstadt denkt; doch zur Stadt gehören viele eingemeindete Dörfer. Bei rund 51.000 Einwohnern kommen so 426 Menschen auf einen Quadratkilometer. Richtig war 4.",
+"quelle": "Wikidata P2046; Einwohner Wikidata P1082, Stand 2025-12-31",
+"faktencheck": "bestätigt",
+"id": "565-peine/v0.9/7",
+"tisch": false
+},
+{
+"facette": "INFRA",
+"charakteristikum": "Binnenhafen am Mittellandkanal",
+"rang": 8,
+"familie": "A",
+"sorte": "Geschichte",
+"ort": "Peine",
+"steckbrief": "Peine hat rund 51.000 Einwohner und liegt 21 km westlich von Braunschweig.",
+"frage": "Peine liegt weit im Binnenland und hat trotzdem einen eigenen Hafen. An welchem Gewässer liegt er?",
+"optionen": [
+"Er liegt an der Fuhse.",
+"Er liegt am Mittellandkanal.",
+"Er liegt an der Aller.",
+"Er liegt am Elbe-Seitenkanal."
+],
+"art": "richtig",
+"loesung": 2,
+"rueckseite": "Du hattest [Option] getippt. Peines Hafen liegt am Mittellandkanal und ist direkt an ihn angeschlossen. Die Fuhse liegt nahe, weil sie durch Peine fließt. Mitten in der flachen Geest verbindet der Kanal die Stahlstadt so mit dem Netz der Wasserstraßen. Richtig war 2.",
+"quelle": "Wikipedia, de.wikipedia.org/wiki/Peine",
+"faktencheck": "korrigiert",
+"id": "565-peine/v0.9/10",
+"tisch": false
+}
+],
+"anschluss_von": "564-vechelde",
+"anschluss": [
+"Peine hat fast dreimal so viele Einwohner wie Vechelde.",
+"Vechelde wählte 2025 eifriger als Peine: 88 gegen 81 Prozent."
+],
+"anschluesse": {
+"564-vechelde": [
+"Peine hat fast dreimal so viele Einwohner wie Vechelde.",
+"Vechelde wählte 2025 eifriger als Peine: 88 gegen 81 Prozent."
+]
+},
+"ags": "03157006",
+"ortsteil": false,
+"steckbrief": [
+{
+"facette": "LAGE",
+"text": "Peine liegt 68 Meter hoch an der Fuhse auf der Geest; Naturschutzgebiete Wendesser Moor und Fuhsetal; knapp 120 km² Fläche."
+},
+{
+"facette": "GESCHICHTE",
+"text": "Um 1220 von Gunzelin von Wolfenbüttel gegründet, Stadtrechte 1223, Reste der Burg im Burgpark, Beiname Eulenstadt."
+},
+{
+"facette": "ALLTAG",
+"text": "Stahlstadt mit dem Elektrostahlwerk der Peiner Träger GmbH, dazu Härke-Brauerei, Schokoladenfabrik und Logistikzentren im Gewerbegebiet Peine-Ost."
+},
+{
+"facette": "FREIZEIT",
+"text": "Freischießen, Highland Gathering, Punkfestival Refuse; Hallen- und Freibad, Kreismuseum, Stadttheater Peiner Festsäle, Fuhse-Radweg, Peiner Wasserroute."
+},
+{
+"facette": "INFRA",
+"text": "Bahnhöfe Peine, Stederdorf und Vöhrum, direkt an der A 2, Hafen am Mittellandkanal, Klinikum Peine."
+},
+{
+"facette": "POLITIK",
+"text": "Bei der Bundestagswahl 2025 lag die SPD mit 27,4 Prozent vor CDU und AfD; Wahlbeteiligung 81,1 Prozent."
+}
+],
+"km_vom_vorigen": 11.5
+},
+{
 "slug": "333-rheinbrohl",
 "name": "Rheinbrohl",
 "lat": 50.495,
@@ -115847,7 +118063,7 @@ window.QA_DATEN = {
 "tisch": false
 }
 ],
-"anschluss_von": "556-magdeburg",
+"anschluss_von": "565-peine",
 "anschluss": [],
 "anschluesse": {
 "47-andernach": [
@@ -115952,7 +118168,7 @@ window.QA_DATEN = {
 },
 "ags": "07138063",
 "ortsteil": false,
-"km_vom_vorigen": 350.1
+"km_vom_vorigen": 285.7
 },
 {
 "slug": "334-leubsdorf",

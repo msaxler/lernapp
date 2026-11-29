@@ -1,0 +1,426 @@
+ENTITÄT: ort
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  ist_ortsteil_von: Sommersdorf
+  gemeindestatus: Ortsteil der Gemeinde Sommersdorf
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: eingemeindung
+BEZEICHNUNG: Eingemeindung von Marienborn nach Sommersdorf
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  datum: 1. Januar 2010
+  vorher: selbstständige Gemeinde Marienborn
+  nachher: Ortsteil der Gemeinde Sommersdorf
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ort
+BEZEICHNUNG: Marienborn
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  landkreis: Börde
+  bundesland: Sachsen-Anhalt
+  gelaende: liegt auf einem Höhenzug, der sich in südlicher Fortsetzung des Lappwaldes über das Hohe Holz bis Oschersleben (Bode) hinzieht
+  gelaendeabfall: östlich zum oberen Allertal, westlich zur Schöninger Aue
+  entfernung_helmstedt: 8 [km]
+  entfernung_magdeburg: 40 [km], genauigkeit: ca.
+  nachbargemarkungen_bis_niedersachsen: Harbke, Morsleben, Sommersdorf
+  namensherkunft_grenzuebergang: Die Gemarkung grenzt im Westen nicht an Niedersachsen; daraus lässt sich vermuten, warum der ehemalige Grenzübergang Marienborn so heißt, genauigkeit: vermutlich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: berg
+BEZEICHNUNG: Rodenberg
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  hoehe: 207 [m ü. NN]
+  lage: nahe Marienborn
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: berg
+BEZEICHNUNG: Fuchsberge
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  hoehe: 202 [m ü. NN]
+  lage: nahe Marienborn
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: wallfahrtsort
+BEZEICHNUNG: Marienborn
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  superlativ: zählt zu den historisch ältesten Wallfahrtsorten innerhalb Deutschlands
+  erscheinung: um das Jahr 1000 erschien einem frommen Hirten die Jungfrau Maria, genauigkeit: ca.
+  marienstatue: Dort soll eine Marienstatue vom Himmel gefallen sein, genauigkeit: vermutlich
+  gruendung_hospital: Nach der Überlieferung wurden an dieser Stelle ein Hospital und Armenasyl gegründet, genauigkeit: vermutlich
+  quelle_entstehung: Am Ende des 12. Jahrhunderts entsprang ein Quell („Marienborn“) mit heilender Wirkung
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: kloster
+BEZEICHNUNG: Kloster Marienborn
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  art: Frauenkloster und adeliges Damenstift
+  anlass_siedlung: Im Anschluss an das Kloster siedelten sich Dienstleute und Handwerker an
+  kloster_und_rittergut: ehemaliges Kloster- und Rittergut
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ENTITÄT: vorwerk
+BEZEICHNUNG: Vorwerk des Klosters Marienborn
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Bestand 1750 als einzige Ansiedlung; aus dem Vorwerk hatte sich noch kein Dorf gebildet
+GUELTIG_AB: 1750
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ort
+BEZEICHNUNG: Dorf Marienborn
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  unterstand: Kloster Marienborn
+  kolonistenwohnungen: 6
+  feuerstellen: 52
+  obergericht: Amt Sommerschenburg
+  untergerichte: Klostergerichte
+  frondienst: 300 [Tage pro Jahr, an das Stift zu leisten]
+  erwerbsgrundlage: Ackerbau, Viehzucht, Handwerk und Tagelöhnerarbeit
+GUELTIG_AB: 1785
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: gemeinde
+BEZEICHNUNG: Gemeinde Marienborn
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  status: selbstständige Gemeinde bis zur Eingemeindung nach Sommersdorf
+GUELTIG_BIS: 2009
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: zerstoerung
+BEZEICHNUNG: Plünderung und Verwüstung im Dreißigjährigen Krieg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  ursache: Dreißigjähriger Krieg
+  wirkung: Dorf wurde geplündert und verwüstet und lag eine Zeit lang völlig verlassen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ort
+BEZEICHNUNG: Marienborn
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  haeuser_anfang_17_jh: 30
+  haeuser_mehrfach_genutzt: teils von zwei oder drei Familien
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: bergwerk
+BEZEICHNUNG: Steinkohlebergwerk Marienborn
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1781
+  investoren: Privatleute aus Magdeburg und Neu-Haldensleben
+  stillstand_grund: mangelnder Absatz, das Bergwerk lag still
+GUELTIG_AB: 1781
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ort
+BEZEICHNUNG: Marienborn
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 273
+GUELTIG_AB: 1781
+GUELTIG_BIS: 1781
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ort
+BEZEICHNUNG: Marienborn
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  einwohner_jahresstand: 2003: 511; 2004: 512; 2005: 516; 2006: 511; 2007: 523; 2008: 504 (jeweils zum 31. Dezember)
+GUELTIG_AB: 2003
+GUELTIG_BIS: 2008
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: bahnhof
+BEZEICHNUNG: Marienborn
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  strecke: Braunschweig–Magdeburg
+  eroeffnet: 15. September 1872
+GUELTIG_AB: 1872
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Frank Frenkel
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  amt: letzter Bürgermeister der Gemeinde Marienborn
+  superlativ: letzter Bürgermeister der Gemeinde Marienborn
+GUELTIG_BIS: 2009
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen von Marienborn
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  genehmigt: 20. April 2006 durch den Landkreis
+  motiv: auf grünem Grund wächst aus einem gemauerten goldenen Brunnen mit blauer Fontäne die goldbekrönte Gottesmutter mit goldenem Gewand und dem Jesuskind mit Reichsapfel; ihre linke Hand segnet über die Fontäne
+  farben: Gelb–Grün
+  bedeutung_fuer_ort: Das redende Wappen, das Ortsnamen und Erscheinung wiedergibt, ist vermutlich das Prägendste, das den Ort in Vergangenheit und Zukunft begleitet, genauigkeit: vermutlich
+GUELTIG_AB: 2006
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: grenzuebergangsstelle
+BEZEICHNUNG: Grenzübergangsstelle Helmstedt-Marienborn (GÜST)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  einrichtung_grund: Im Sommer 1945 richteten die alliierten Siegermächte den Übergang ein, als die innerdeutsche Grenze entstand
+  ausbau: Anfang der 1970er Jahre durch die DDR zu einer Festung an der Transitstrecke zwischen BRD und West-Berlin
+  ausbaukosten: 70 [Mio. Ost-Mark], genauigkeit: ca.
+  groesse: 35 [ha], superlativ: mit 35 Hektar größter europäischer Grenzübergang
+  personal_zuletzt: 1000 [DDR-Grenzsoldaten, Zöllner, Stasimitarbeiter und Zivilangestellte]
+  abfertigung_1984_1989: 10,5 Mio. Personenwagen und Motorräder, 4,9 Mio. Lastwagen, 140.000 Busse; zusammen 34,6 Mio. Reisende
+  bauweise_absicht: Abfertigungsgebäude größer als nötig gebaut, um Reisende einzuschüchtern (Stasi: „Operative Psychologie“)
+  blickfang: graues, überdachtes Terminal mit Kontrollhäuschen
+  erhalten: Kontrollbox des DDR-Zolls, Führungsturm
+  funktionsende: mit der Wirtschafts- und Währungsunion zum 1. Juli 1990 endgültig verloren
+GUELTIG_AB: 1945
+GUELTIG_BIS: 1990
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: gedenkstaette
+BEZEICHNUNG: Gedenkstätte Deutsche Teilung Marienborn
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  traeger: Land Sachsen-Anhalt
+  standort: auf dem Gebiet der ehemaligen Grenzübergangsstelle
+  hauptgebaeude: früheres Dienstgebäude der Stasi-„Passkontrolleinheit“, heute Dokumentationszentrum
+  dauerausstellung: zwei Ebenen, multimedial zur Geschichte der deutschen Teilung und Wiedervereinigung (Ursachen der Teilung, Ausbildung der DDR-Grenzsoldaten, Fluchtversuche, Ausbau und Abbau von Mauer und Stacheldraht)
+  flaeche: 7,5 [ha]
+  zustand: denkmalgerecht saniert
+  besonderheit: Das DDR-Grenzregime an der Bundesautobahn 2 kann nachempfunden werden, während anderswo in Deutschland kaum noch Zeugnisse der Trennung zu sehen sind
+  bedeutung_fuer_ort: Ort des Gedenkens, des politischen Lernens und der Begegnung, nach dem Wandel vom Bollwerk
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ort
+BEZEICHNUNG: Marienborn
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: früher weltbekanntes Symbol der Teilung Europas
+GUELTIG_AB: 1945
+GUELTIG_BIS: 1990
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: begriff
+BEZEICHNUNG: Generation Marienborn
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  definiert_von: Karl Schlögel, Essay in „Aus Politik und Zeitgeschichte“
+  bedeutung: durch die „Marienborn-Erfahrung“ geprägte Generation
+GUELTIG_AB: 2009
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: ruine
+BEZEICHNUNG: ehemaliges Kloster- und Rittergut
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  zustand: Ruinen und geborstene Dächer
+  schaden_grund: In 40 Jahren als LPG baulich in Mitleidenschaft gezogen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: kirche
+BEZEICHNUNG: Stiftskirche des Klosters
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  entstehung: 1200, genauigkeit: ca.
+  kreuzgang: erbaut im 15. Jahrhundert
+  ausstattung: geschnitzte und vergoldete Flügelaltäre
+  umbau: 1895 unter Leitung von Paul Lehmgrübner renoviert und umgebaut
+  bedeutung_fuer_ort: gehört zu den Schätzen des Ortes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: pfarrhaus
+BEZEICHNUNG: Pfarrhaus Marienborn
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: gehört zu den Schätzen des Ortes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ENTITÄT: orangerie
+BEZEICHNUNG: Orangerie Marienborn
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  erscheinung: erinnert an einen römischen Tempel
+  bedeutung_fuer_ort: gehört zu den Schätzen des Ortes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: brunnenkapelle
+BEZEICHNUNG: Brunnenkapelle Marienborn
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  architekt: Peter Joseph Krahe, braunschweigischer Hofbaumeister
+  bauweise: auf alten Fundamenten errichtet
+  bedeutung_fuer_ort: gehört zu den Schätzen des Ortes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Peter Joseph Krahe
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1758-1840
+  beruf: braunschweigischer Hofbaumeister
+  wirkung: errichtete die Brunnenkapelle in Marienborn
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: historische_verbindung
+BEZEICHNUNG: Verbindungslinie zum Kloster Marienberg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  partner: Kloster Marienberg bei Helmstedt
+  art: historische Verbindungslinie
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ENTITÄT: kultstaette
+BEZEICHNUNG: Opferstein
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  umfeld: Teil des historischen Umfelds Marienborns (Opfersteine und Kultstätten)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: kultstaette
+BEZEICHNUNG: Räuberhauptmann Rose Höhle
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  umfeld: Kultstätte im historischen Umfeld Marienborns
+  bezug: Räuberhauptmann Rose
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: kultstaette
+BEZEICHNUNG: Teufelsgrund
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  umfeld: Kultstätte im historischen Umfeld Marienborns
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: hügelgrab
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  epoche: prähistorisch
+  umfeld: Teil des historischen Umfelds Marienborns
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: handelsweg
+BEZEICHNUNG: Bierweg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: durch das „Mordthal“
+  zeit: um das Jahr 1000, genauigkeit: ca.
+  bedeutung: wichtiger Handelsweg zur Zeit der Marienerscheinung
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Conrad Johann Koch
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  beruf: Ökonom und Politiker
+  lebensdaten: 1797-1880
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Andrew Kiefer
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  beruf: US-amerikanischer Politiker
+  lebensdaten: 1832-1904
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Wilhelm Koch
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  beruf: Jurist und Ministerialbeamter
+  lebensdaten: 1863-1942
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Werner Guballa
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Marienborn | Wikipedia
+EIGENSCHAFTEN:
+  beruf: Weihbischof
+  lebensdaten: 1944-2012
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8

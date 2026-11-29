@@ -1,5 +1,5 @@
 {
- "erzeugt": "2026-11-28",
+ "erzeugt": "2026-11-29",
  "katalog": [
   {
    "schluessel": "bundesland",
@@ -954,7 +954,27 @@
   "Magdeburg: hoehe_m 64 (Wikidata P2044) gegen 50 (Wikidata P2044)",
   "Magdeburg: hoehe_m 64 (Wikidata P2044) gegen 56 (dewiki Infobox)",
   "Magdeburg: hoehe_m 64 (Wikidata P2044) gegen 50 (Altbestand staedte.json)",
-  "Magdeburg: hoehe_m 64 (Wikidata P2044) gegen 47 (Altbestand geo.sqlite (GeoNames 2874545))"
+  "Magdeburg: hoehe_m 64 (Wikidata P2044) gegen 47 (Altbestand geo.sqlite (GeoNames 2874545))",
+  "Niederndodeleben: hoehe_m 89 (Wikidata P2044) gegen 79 (dewiki Infobox)",
+  "Niederndodeleben: hoehe_m 89 (Wikidata P2044) gegen 80 (Altbestand geo.sqlite (GeoNames 2863083))",
+  "Eilsleben: einwohner 3509 (Wikidata P1082) gegen 2282 (Altbestand geo.sqlite (GeoNames 2931838))",
+  "Eilsleben: kfz WZL (Wikidata P395) gegen BÖ (Altbestand geo.sqlite (Kreis 15083))",
+  "Eilsleben: hoehe_m 148 (Wikidata P2044) gegen 134 (Altbestand geo.sqlite (GeoNames 2931838))",
+  "Marienborn: hoehe_m 154 (Wikidata P2044) gegen 165 (dewiki Infobox)",
+  "Marienborn: hoehe_m 154 (Wikidata P2044) gegen 168 (Altbestand geo.sqlite (GeoNames 2873621))",
+  "Helmstedt: geo.sqlite hat für Kreis 03154 kein Kennzeichen",
+  "Helmstedt: hoehe_m 123 (Wikidata P2044) gegen 136 (Altbestand staedte.json)",
+  "Helmstedt: hoehe_m 123 (Wikidata P2044) gegen 136 (Altbestand geo.sqlite (GeoNames 2906676))",
+  "Süpplingen: Briefwahl nur auf Ebene der Verbandsgemeinde Nord-Elm; Wahlergebnis gilt für die Verbandsgemeinde",
+  "Süpplingen: geo.sqlite hat für Kreis 03154 kein Kennzeichen",
+  "Königslutter am Elm: geo.sqlite hat für Kreis 03154 kein Kennzeichen",
+  "Königslutter am Elm: kfz HE (Wikidata P395) gegen NOM (Altbestand staedte.json)",
+  "Königslutter am Elm: hoehe_m 134 (Wikidata P2044) gegen 150 (dewiki Infobox)",
+  "Vechelde: geo.sqlite hat für Kreis 03157 kein Kennzeichen",
+  "Vechelde: hoehe_m 74 (Wikidata P2044) gegen 82 (Altbestand geo.sqlite (GeoNames 2817813))",
+  "Peine: geo.sqlite hat für Kreis 03157 kein Kennzeichen",
+  "Peine: kfz PE (Wikidata P395) gegen PW (Altbestand staedte.json)",
+  "Peine: kfz PE (Wikidata P395) gegen PW (Altbestand kfz_kennzeichen.csv)"
  ],
  "orte": [
   {
@@ -83057,6 +83077,1625 @@
        "Elbe"
       ],
       "quelle": "Altbestand staedte.json"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "557-niederndodeleben",
+   "rolle": "ziel",
+   "name": "Niederndodeleben",
+   "einheit": "Ortsteil von Hohe Börde",
+   "wikidata": "Q687995",
+   "lat": 52.13444,
+   "lon": 11.49861,
+   "gemeindeschluessel": "15083298",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Landkreis Börde",
+      "quelle": "Wikidata P131",
+      "hinweis": "gilt für die Gemeinde Hohe Börde, nicht für den Stadtteil allein"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Sachsen-Anhalt",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 4307,
+      "quelle": "Wikidata P1082",
+      "stand": "2012-08-04"
+     },
+     {
+      "wert": 4307,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2863083)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 28.11,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 153,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "BK",
+      "quelle": "Wikidata P395",
+      "hinweis": "gilt für die Gemeinde Hohe Börde, nicht für den Stadtteil allein"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 89,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 79,
+      "quelle": "dewiki Infobox",
+      "abweichend": true
+     },
+     {
+      "wert": 80,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2863083)",
+      "abweichend": true
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Magdeburg",
+       "km": 9
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "9 km westlich von Magdeburg (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Magdeburg",
+       "km": 9
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "eingemeindung": [
+     {
+      "wert": "2010-01-01",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "39167"
+      ],
+      "quelle": "Wikidata P281"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "039204"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "AfD",
+       "anteile_prozent": {
+        "AfD": 40.3,
+        "CDU": 21.1,
+        "BSW": 10.4,
+        "SPD": 9.5,
+        "Die Linke": 8.8
+       },
+       "wahlbeteiligung_prozent": 82.1,
+       "gueltige_zweitstimmen": 12451
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "gilt für die Gemeinde Hohe Börde, nicht für den Stadtteil allein"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "558-eilsleben",
+   "rolle": "ziel",
+   "name": "Eilsleben",
+   "einheit": "Gemeinde",
+   "wikidata": "Q573458",
+   "lat": 52.14972,
+   "lon": 11.21667,
+   "gemeindeschluessel": "15083190",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Börde",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Sachsen-Anhalt",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 3509,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 2282,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2931838)",
+      "abweichend": true
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 55.61,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 63,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "WZL",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "BÖ",
+      "quelle": "Altbestand geo.sqlite (Kreis 15083)",
+      "abweichend": true
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 148,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 148,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 134,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2931838)",
+      "abweichend": true
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Magdeburg",
+       "km": 28
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "28 km westlich von Magdeburg (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Magdeburg",
+       "km": 28
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Dreileben-Drackenstedt",
+       "Bahnhof Eilsleben",
+       "Haltepunkt Ovelgünne"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "39365"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "39365"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "039409"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "AfD",
+       "anteile_prozent": {
+        "AfD": 35.5,
+        "CDU": 20.6,
+        "BSW": 13.8,
+        "SPD": 12.2,
+        "Die Linke": 10.0
+       },
+       "wahlbeteiligung_prozent": 79.9,
+       "gueltige_zweitstimmen": 2385
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Beatrix Kämz",
+       "partei": "CDU"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-29",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "559-marienborn",
+   "rolle": "ziel",
+   "name": "Marienborn",
+   "einheit": "Ortsteil von Sommersdorf",
+   "wikidata": "Q667587",
+   "lat": 52.2,
+   "lon": 11.11667,
+   "gemeindeschluessel": "15083485",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Stadtkreis Sommersdorf",
+      "quelle": "Wikidata P131",
+      "hinweis": "gilt für die Gemeinde Sommersdorf, nicht für den Stadtteil allein"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Sachsen-Anhalt",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 531,
+      "quelle": "Wikidata P1082",
+      "stand": "2011-05-03"
+     },
+     {
+      "wert": 531,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2873621)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 9.98,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 53,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 154,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 165,
+      "quelle": "dewiki Infobox",
+      "abweichend": true
+     },
+     {
+      "wert": 168,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2873621)",
+      "abweichend": true
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Wolfsburg",
+       "km": 34
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "34 km südöstlich von Wolfsburg (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Magdeburg",
+       "km": 36
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "eingemeindung": [
+     {
+      "wert": "2010-01-01",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "39365"
+      ],
+      "quelle": "Wikidata P281"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "039400"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "AfD",
+       "anteile_prozent": {
+        "AfD": 44.2,
+        "CDU": 18.5,
+        "BSW": 11.0,
+        "SPD": 9.7,
+        "Die Linke": 8.4
+       },
+       "wahlbeteiligung_prozent": 81.7,
+       "gueltige_zweitstimmen": 883
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "gilt für die Gemeinde Sommersdorf, nicht für den Stadtteil allein"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "560-helmstedt",
+   "rolle": "ziel",
+   "name": "Helmstedt",
+   "einheit": "Stadt",
+   "wikidata": "Q486562",
+   "lat": 52.22806,
+   "lon": 11.01056,
+   "gemeindeschluessel": "03154028",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Helmstedt",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Helmstedt",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 25048,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 25099,
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": 25515,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2906676)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 66.74,
+      "quelle": "Wikidata P2046"
+     },
+     {
+      "wert": 66.74,
+      "quelle": "Altbestand staedte.json"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 375,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "HE",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "HE",
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": "HE",
+      "quelle": "Altbestand kfz_kennzeichen.csv"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 123,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 123,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 136,
+      "quelle": "Altbestand staedte.json",
+      "abweichend": true
+     },
+     {
+      "wert": 136,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2906676)",
+      "abweichend": true
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Wolfsburg",
+       "km": 27
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "27 km südöstlich von Wolfsburg (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 88
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Barmke",
+       "Bahnhof Emmerstedt",
+       "Bahnhof Helmstedt",
+       "Bahnhof Offleben"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "38350"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "38350",
+       "38372"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05351",
+       "05352",
+       "05356"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 27.2,
+        "AfD": 24.0,
+        "SPD": 22.4,
+        "Die Linke": 7.5,
+        "GRÜNE": 7.2
+       },
+       "wahlbeteiligung_prozent": 78.3,
+       "gueltige_zweitstimmen": 14567
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Rudolf Meyer-Sorge",
+       "partei": "SPD"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-29",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "partnerstaedte": [
+     {
+      "wert": [
+       "Albuquerque",
+       "Vitré",
+       "Chard",
+       "Fiuggi",
+       "Haldensleben",
+       "Swetlahorsk",
+       "Orăștie",
+       "Konakli"
+      ],
+      "quelle": "Wikidata P190"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "561-suepplingen",
+   "rolle": "ziel",
+   "name": "Süpplingen",
+   "einheit": "Gemeinde",
+   "wikidata": "Q647295",
+   "lat": 52.22694,
+   "lon": 10.905,
+   "gemeindeschluessel": "03154021",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Helmstedt",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Helmstedt",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 1667,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 1857,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2824603)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 10.41,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 160,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "HE",
+      "quelle": "Wikidata P395"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 108,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 108,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 111,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2824603)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Wolfsburg",
+       "km": 24
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "24 km südlich von Wolfsburg (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 81
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "38373"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "38373"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05355"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 28.4,
+        "AfD": 25.5,
+        "SPD": 21.6,
+        "GRÜNE": 7.3,
+        "Die Linke": 5.9
+       },
+       "wahlbeteiligung_prozent": 86.1,
+       "gueltige_zweitstimmen": 3954
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "gilt für die Verbandsgemeinde Nord-Elm, nicht für die Gemeinde allein; die Briefwahl wird dort für alle Gemeinden gemeinsam ausgezählt"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Harald Schulze"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-29",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "562-koenigslutter",
+   "rolle": "ziel",
+   "name": "Königslutter am Elm",
+   "einheit": "Stadt",
+   "wikidata": "Q39596",
+   "lat": 52.25,
+   "lon": 10.81667,
+   "gemeindeschluessel": "03154013",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Helmstedt",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Helmstedt",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 15293,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 15395,
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": 16419,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2885800)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 131.12,
+      "quelle": "Wikidata P2046"
+     },
+     {
+      "wert": 131.13,
+      "quelle": "Altbestand staedte.json"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 117,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "HE",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "NOM",
+      "quelle": "Altbestand staedte.json",
+      "abweichend": true
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 134,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 150,
+      "quelle": "dewiki Infobox",
+      "abweichend": true
+     },
+     {
+      "wert": 136,
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": 136,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2885800)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Wolfsburg",
+       "km": 20
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "20 km südlich von Wolfsburg (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 75
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Boimstorf-Rotenkamp",
+       "Bahnhof Königslutter",
+       "Haltepunkt Bornum (b Königslutter)",
+       "Haltepunkt Glentorf",
+       "Haltepunkt Lelm (Kr Helmstedt)"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "38154"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "38154"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05353",
+       "05365"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 28.4,
+        "SPD": 24.7,
+        "AfD": 19.4,
+        "GRÜNE": 9.6,
+        "Die Linke": 6.2
+       },
+       "wahlbeteiligung_prozent": 84.2,
+       "gueltige_zweitstimmen": 10377
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Alexander Hoppe",
+       "partei": "SPD"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-29",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "partnerstaedte": [
+     {
+      "wert": [
+       "Taunton",
+       "Reinbek"
+      ],
+      "quelle": "Wikidata P190"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "563-braunschweig",
+   "rolle": "ziel",
+   "name": "Braunschweig",
+   "einheit": "Stadt",
+   "wikidata": "Q2773",
+   "lat": 52.26917,
+   "lon": 10.52111,
+   "gemeindeschluessel": "03101000",
+   "eigenschaften": {
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 252811,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 252962,
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": 244715,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2945024)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 192.7,
+      "quelle": "Wikidata P2046"
+     },
+     {
+      "wert": 192.7,
+      "quelle": "Altbestand staedte.json"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 1312,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "BS",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "BS",
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": "BS",
+      "quelle": "Altbestand geo.sqlite (Kreis 03101)"
+     },
+     {
+      "wert": "BS",
+      "quelle": "Altbestand kfz_kennzeichen.csv"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 75,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 73,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 75,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 72,
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": 72,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2945024)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Braunschweig",
+       "km": 1
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "1 km nordwestlich von Braunschweig (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 55
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Alter Braunschweiger Bahnhof",
+       "Bahnhof Braunschweig Nord",
+       "Bahnhof Braunschweig Nordost",
+       "Bahnhof Braunschweig Ost",
+       "Bahnhof Braunschweig-Broitzem",
+       "Bahnhof Braunschweig-Gliesmarode",
+       "Bahnhof Braunschweig-Querum",
+       "Bahnhof Dibbesdorf-Hondelage",
+       "Bahnhof Leiferde (Braunschweig)",
+       "Bahnhof Rautheim",
+       "Bahnhof Schapen",
+       "Braunschweig Hauptbahnhof",
+       "Haltepunkt Geitelde",
+       "Haltepunkt Kl. Schöppenstedt-Waldfrieden",
+       "Haltepunkt Querumerstrasse",
+       "Ostbahnhof",
+       "Westbahnhof (Braunschweig)"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     },
+     {
+      "wert": {
+       "kategorie": 2,
+       "bahnhof_name": "Braunschweig Hauptbahnhof",
+       "fernverkehr": true,
+       "ice_halt": true
+      },
+      "quelle": "Altbestand bahnhof.json"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "38100",
+       "38100–38126",
+       "38114",
+       "38126"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "38100",
+       "38102",
+       "38104",
+       "38106",
+       "38108",
+       "38110",
+       "38112",
+       "38114",
+       "38116",
+       "38118",
+       "38120",
+       "38122",
+       "38124",
+       "38126"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05300",
+       "05307",
+       "05309",
+       "0531",
+       "05341"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "SPD",
+       "anteile_prozent": {
+        "SPD": 22.6,
+        "CDU": 22.6,
+        "GRÜNE": 18.0,
+        "AfD": 13.3,
+        "Die Linke": 11.6
+       },
+       "wahlbeteiligung_prozent": 83.4,
+       "gueltige_zweitstimmen": 154570
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "{{#statements:P6}}",
+       "partei": "SPD"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-29",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "partnerstaedte": [
+     {
+      "wert": [
+       "Bandung",
+       "Bath",
+       "Kirjat Tiw’on",
+       "Magdeburg",
+       "Nîmes",
+       "Sousse",
+       "Zhuhai",
+       "Omaha",
+       "Kasan"
+      ],
+      "quelle": "Wikidata P190"
+     }
+    ],
+    "gewaesser": [
+     {
+      "wert": [
+       "Oker"
+      ],
+      "quelle": "Altbestand staedte.json"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "564-vechelde",
+   "rolle": "ziel",
+   "name": "Vechelde",
+   "einheit": "Gemeinde",
+   "wikidata": "Q554288",
+   "lat": 52.26083,
+   "lon": 10.37194,
+   "gemeindeschluessel": "03157007",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Peine",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Peine",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 18060,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 16219,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2817813)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 76.24,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 237,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "PE",
+      "quelle": "Wikidata P395"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 74,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 77,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 82,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2817813)",
+      "abweichend": true
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Braunschweig",
+       "km": 11
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "11 km westlich von Braunschweig (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 45
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Vechelde"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "38159"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "38159"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05300",
+       "05302"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 28.9,
+        "SPD": 24.7,
+        "AfD": 18.7,
+        "GRÜNE": 10.4,
+        "Die Linke": 6.1
+       },
+       "wahlbeteiligung_prozent": 88.0,
+       "gueltige_zweitstimmen": 12313
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Olaf Marotz",
+       "partei": "SPD"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-29",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "partnerstaedte": [
+     {
+      "wert": [
+       "Valkeakoski",
+       "Niemodlin",
+       "Biederitz"
+      ],
+      "quelle": "Wikidata P190"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "565-peine",
+   "rolle": "ziel",
+   "name": "Peine",
+   "einheit": "Stadt",
+   "wikidata": "Q6850",
+   "lat": 52.32028,
+   "lon": 10.23361,
+   "gemeindeschluessel": "03157006",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Peine",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Peine",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Niedersachsen",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 51005,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 50987,
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": 49953,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2855047)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 119.84,
+      "quelle": "Wikidata P2046"
+     },
+     {
+      "wert": 119.84,
+      "quelle": "Altbestand staedte.json"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 426,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "PE",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "PW",
+      "quelle": "Altbestand staedte.json",
+      "abweichend": true
+     },
+     {
+      "wert": "PW",
+      "quelle": "Altbestand kfz_kennzeichen.csv",
+      "abweichend": true
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 68,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 68,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 68,
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": 68,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2855047)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Braunschweig",
+       "km": 21
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "21 km westlich von Braunschweig (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Hannover",
+       "km": 34
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Peine",
+       "Bahnhof Stederdorf",
+       "Bahnhof Vöhrum"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "31224–31228"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "31224",
+       "31226",
+       "31228"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "05171"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "SPD",
+       "anteile_prozent": {
+        "SPD": 27.4,
+        "CDU": 24.2,
+        "AfD": 20.6,
+        "GRÜNE": 8.6,
+        "Die Linke": 8.0
+       },
+       "wahlbeteiligung_prozent": 81.1,
+       "gueltige_zweitstimmen": 28726
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Klaus Saemann",
+       "partei": "SPD"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-11-29",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "partnerstaedte": [
+     {
+      "wert": [
+       "Aschersleben",
+       "Heywood",
+       "Rochdale",
+       "Greater Manchester",
+       "Tripoli",
+       "Heinola"
+      ],
+      "quelle": "Wikidata P190"
      }
     ],
     "kueste": [

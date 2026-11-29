@@ -1,0 +1,991 @@
+{
+ "ort": "562-koenigslutter",
+ "gebiet": "Gemeindegrenze",
+ "kategorien": {
+  "Bahnhof": [
+   {
+    "name": "Königslutter",
+    "zusatz": "",
+    "wikipedia": "en:Königslutter station",
+    "website": "https://www.bahnhof.de/koenigslutter",
+    "tags": {
+     "railway": "station"
+    }
+   }
+  ],
+  "Burg/Denkmal": [
+   {
+    "name": "Mahnmal Euthanasie",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.awo-psychiatriezentrum.de/unternehmen/geschichte/#gedenkstaette",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Steinkammer von Groß Steinum",
+    "zusatz": "",
+    "wikipedia": "de:Steinkammer von Groß Steinum",
+    "website": null,
+    "tags": {
+     "historic": "archaeological_site"
+    }
+   },
+   {
+    "name": "Gedenkstein Pappelhof",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Gedenkstein Britischer Horchposten Langeleben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Ehrenmal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Jägerstein",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Ehrenmal 1. und 2.Weltkrieg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Gedenkstein der Stadt Köngislutter",
+    "zusatz": "",
+    "wikipedia": "de:KZ-Außenlager Schandelah",
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Gedenktafel",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Rieseberg-Morde",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Herrenhaus Schickelsheim",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "manor"
+    }
+   },
+   {
+    "name": "Rittergut Rottorf",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "manor"
+    }
+   }
+  ],
+  "Natur": [
+   {
+    "name": "Lutterspring",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "spring"
+    }
+   },
+   {
+    "name": "Kreuzquelle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "spring"
+    }
+   },
+   {
+    "name": "Troch",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "spring"
+    }
+   }
+  ],
+  "Aussicht": [
+   {
+    "name": "FEMO Geopunkt Uhry",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   },
+   {
+    "name": "Rastplatz am Badeholz",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   }
+  ],
+  "Freizeit": [
+   {
+    "name": "Elfenpfad Langeleben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://femo-online.de/langeleb.html",
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Schierpkebach-Quellhaus",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "yes",
+     "natural": "spring",
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Brauwerk2010",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.brauwerk2010.de/",
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Kaiserdom",
+    "zusatz": "seit 1170",
+    "wikipedia": "de:Kaiserdom (Königslutter)",
+    "website": "https://www.kaiserdom-koenigslutter.de/",
+    "tags": {
+     "amenity": "place_of_worship",
+     "historic": "church",
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Burgruine Langeleben",
+    "zusatz": "",
+    "wikipedia": "de:Burg Langeleben",
+    "website": null,
+    "tags": {
+     "historic": "castle",
+     "tourism": "attraction"
+    }
+   }
+  ],
+  "Gipfel": [
+   {
+    "name": "Darnekenberg",
+    "zusatz": "178 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Buchberg",
+    "zusatz": "116 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Kampberg",
+    "zusatz": "278 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Kleiberg",
+    "zusatz": "130 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Renzelsberg",
+    "zusatz": "126 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Haidberg",
+    "zusatz": "115 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Rieseberg",
+    "zusatz": "157 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Heiliger Berg",
+    "zusatz": "107 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Wolfsberg",
+    "zusatz": "108 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Butterberg",
+    "zusatz": "100 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Stehlerberg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Ziegenberg",
+    "zusatz": "107 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Lehrberg",
+    "zusatz": "131 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Heineberg",
+    "zusatz": "160 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Mühlenberg",
+    "zusatz": "110 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Großer Kleiberg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Sandberg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   }
+  ],
+  "Kultur": [
+   {
+    "name": "Kammerlichtspiele Königslutter",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.kammerlichtspiele-koenigslutter.de/",
+    "tags": {
+     "amenity": "cinema"
+    }
+   },
+   {
+    "name": "Kunstverein Malerkapelle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.kunstverein-malerkapelle.de",
+    "tags": {
+     "amenity": "arts_centre"
+    }
+   }
+  ],
+  "Sportstätte": [
+   {
+    "name": "MTV Sunstedt v.1924 e.V.",
+    "zusatz": "soccer",
+    "wikipedia": null,
+    "website": "https://www.fussball.de/verein/mtv-sunstedt-v1924-ev-niedersachsen/-/id/00ES8GN71C000010VV0AG08LVUPGND5I",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "soccer"
+    }
+   },
+   {
+    "name": "Flugmodellclub Königslutter",
+    "zusatz": "model aerodrome",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "model_aerodrome"
+    }
+   },
+   {
+    "name": "AeC Braunschweig Modellflug",
+    "zusatz": "model aerodrome",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "model_aerodrome"
+    }
+   },
+   {
+    "name": "Jürgen-Gerke-Halle",
+    "zusatz": "multi",
+    "wikipedia": null,
+    "website": "https://www.tsgkoenigslutter.de/willkommen.html",
+    "tags": {
+     "leisure": "sports_hall",
+     "sport": "multi"
+    }
+   },
+   {
+    "name": "Saal Arfmann",
+    "zusatz": "multi",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_hall",
+     "sport": "multi"
+    }
+   }
+  ],
+  "Betrieb": [
+   {
+    "name": "Weber Lifttechnik GmbH",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.weber-lifttechnik.de/",
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Strube D&S",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Axel Ulrich - Orthopädie",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Elm-Bau",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Elmschlosserei",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Streiff Gewerbepark Königslutter",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Papierfabrik",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Logpark Ochsendorf",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.bauwo.de/aktuelle-projekte/logpark-ochsendorf",
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Biogasanlage Glentorf",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Arnold André",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.arnold-andre.info",
+    "tags": {
+     "man_made": "works"
+    }
+   }
+  ],
+  "Gewässer": [
+   {
+    "name": "Schunter",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Scheppau",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Uhrau",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Heidteichsriede",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Neindorfer Bach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Lutter",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Schierpkebach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Meerrettigsgrund",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Rabenbeck",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Grenzgraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Teichgraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Fettlochgraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   }
+  ],
+  "Schutzgebiet": [
+   {
+    "name": "Naturschutzgebiet Lutterlandbruch",
+    "zusatz": "",
+    "wikipedia": "de:Lutterlandbruch",
+    "website": null,
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   },
+   {
+    "name": "Naturschutzgebiet Rieseberg",
+    "zusatz": "",
+    "wikipedia": "de:Rieseberg (Naturschutzgebiet)",
+    "website": null,
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   },
+   {
+    "name": "Rieseberger Moor",
+    "zusatz": "",
+    "wikipedia": "de:Rieseberger Moor",
+    "website": "https://www.nlwkn.niedersachsen.de/naturschutz/schutzgebiete/die_einzelnen_naturschutzgebiete/-43560.html",
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   },
+   {
+    "name": "Naturpark Elm-Lappwald",
+    "zusatz": "",
+    "wikipedia": "de:Naturpark Elm-Lappwald",
+    "website": null,
+    "tags": {}
+   },
+   {
+    "name": "Naturdenkmal Bornumer Erdfall und Teich",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {}
+   }
+  ],
+  "Museum": [
+   {
+    "name": "Museum für mechanische Musikinstrumente",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.museen-koenigslutter.de/",
+    "tags": {
+     "tourism": "museum"
+    }
+   }
+  ],
+  "Bildung": [
+   {
+    "name": "Bildungszentrum für das Steinmetz- und Bildhauer-Handwerk",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "college"
+    }
+   }
+  ],
+  "Klinik": [
+   {
+    "name": "AWO Psychiatriezentrum",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.awo-psychiatriezentrum.de/",
+    "tags": {
+     "amenity": "hospital"
+    }
+   }
+  ],
+  "Bad": [
+   {
+    "name": "Lutterwelle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.stadtwerke-koenigslutter.de/lutterwelle/",
+    "tags": {
+     "leisure": "water_park"
+    }
+   }
+  ],
+  "Wanderweg": [
+   {
+    "name": "Elm Rundwanderweg 23",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Elm Rundwanderweg 19",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "4 Wälder Rundweg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Elm Rundwanderweg 17",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Dorm Rundwanderweg 1",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Elm Rundwanderweg 22",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Elm Rundwanderweg 20",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Elm Rundwanderweg 14",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Elm Rundwanderweg 24",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Dorm Rundwanderweg 3",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Zielwanderweg Erkerode-Heinrichsruh",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Dorm Rundwanderweg 2",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Elm Rundwanderweg 16",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Zielwanderweg Königslutter Schunterquelle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Zielwanderweg Bornum/Abbenrode-Reitling-Tetzelstein",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Zielwanderweg Königslutter-Lutterspring-Tetzelstein",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Dorm Rundwanderweg 4",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Elmkreisel",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.elm-boerde.de/radfahren-wandern/elmkreisel-wandern/",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Braunschweiger Jacobsweg",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": "https://www.thzbs.de/braunschweiger-jakobsweg",
+    "tags": {
+     "route": "hiking"
+    }
+   }
+  ],
+  "Radweg": [
+   {
+    "name": "FEMO-Süd Lutterspring",
+    "zusatz": "10 km",
+    "wikipedia": null,
+    "website": "https://www.elm-boerde.de/radfahren-wandern/femo-sued-lutterspring/",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Romanik-Radweg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Radroutennetz Wolfenbüttel",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Städtepartnerschaftsradweg Etappe BS-HE",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://staedtepartnerschaftsradweg.de/",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Kaiserdom-Route",
+    "zusatz": "50 km",
+    "wikipedia": null,
+    "website": "https://www.elm-boerde.de/radfahren-wandern/kaiserdom-route/",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Kulturschätze rund um den Elm",
+    "zusatz": "103 km",
+    "wikipedia": null,
+    "website": "https://www.elm-boerde.de/radfahren-wandern/kulturschaetze-rund-um-den-elm/",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Nordelm Route",
+    "zusatz": "49 km",
+    "wikipedia": null,
+    "website": "https://die-region.de/leben-freizeit/ausfluege/aktiv-in-der-region-unterwegs/touren-detailseite/tour/nordelm-route/",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "FEMO-Nord Lutterheide",
+    "zusatz": "27 km",
+    "wikipedia": null,
+    "website": "https://www.elm-boerde.de/radfahren-wandern/femo-nord-lutterheide/",
+    "tags": {
+     "route": "bicycle"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "stufe": "stufe2-portraet",
+ "ort": "560-helmstedt",
+ "prompt": "prompt-stufe2-v0.1.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5"
+ ],
+ "eingabe_zeichen": 20374,
+ "token_ein": 297596,
+ "token_aus": 9822,
+ "usage": {
+  "input_tokens": 14,
+  "cache_creation_input_tokens": 47402,
+  "cache_read_input_tokens": 250180,
+  "output_tokens": 9822,
+  "output_tokens_details": {
+   "thinking_tokens": 4673
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 47402,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 7370,
+    "cache_read_input_tokens": 53930,
+    "cache_creation_input_tokens": 889,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 889
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 0.7682932999999998,
+ "sekunden": 130,
+ "fehler": false,
+ "zeit": "2026-11-30T00:08:17"
+}

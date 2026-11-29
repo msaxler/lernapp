@@ -1,0 +1,320 @@
+ENTITÄT: ort
+BEZEICHNUNG: Süpplingen
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Süpplingen | Wikipedia
+EIGENSCHAFTEN:
+  lage: an der Schunter
+  entfernung_zur_kreisstadt_helmstedt: wert: 6, genauigkeit: "ca." [km]
+  lage_zu_helmstedt: 6 km westlich der Kreisstadt Helmstedt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: ort
+BEZEICHNUNG: Süpplingen
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Süpplingen | Wikipedia
+EIGENSCHAFTEN:
+  verwaltungsgliederung: Gemeinde im Landkreis Helmstedt
+  bundesland: Niedersachsen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ENTITÄT: ort
+BEZEICHNUNG: Süpplingen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Süpplingen | Wikipedia
+EIGENSCHAFTEN:
+  verkehrsanbindung: Bundesstraße 1
+  oepnv: VRB-Buslinien 390 und 396, betrieben durch KVG Braunschweig
+  naechster_bahnhof: Frellstedt an der Bahnstrecke Braunschweig–Magdeburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: ort
+BEZEICHNUNG: Süpplingen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süpplingen | Wikipedia
+EIGENSCHAFTEN:
+  erste_erwaehnung: 888
+  erste_erwaehnung_als: Sophingi, in einer Tauschurkunde
+  superlativ: "im Jahr 888 erstmals als Sophingi in einer Tauschurkunde erwähnt"
+GUELTIG_BIS: 888
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: berg
+BEZEICHNUNG: Hagenberg
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Süpplingen | Wikipedia
+EIGENSCHAFTEN:
+  hoehe: 142 [m ü. NHN]
+  superlativ: "höchster natürlicher Punkt der Gemeinde"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: gewaesser
+BEZEICHNUNG: Schunter
+FACETTE: LAGE
+QUELLE: https://www.samtgemeinde-nord-elm.de/freizeit-tourismus | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  entspringt: oberhalb von Räbke
+  fliesst_durch: Räbke, Frellstedt, Süpplingen und Süpplingenburg
+  landschaft: reizvolle Auenlandschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: wohnplatz
+BEZEICHNUNG: Nordschacht
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Nordschacht
+QUELLE: https://de.wikipedia.org/wiki/Süpplingen | Wikipedia
+EIGENSCHAFTEN:
+  lage: östlich der Ortslage von Süpplingen
+  zugehoerigkeit: Gemeindegliederung von Süpplingen
+  namensherkunft: geht auf einen gleichnamigen Bergwerksschacht zurück
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: bergwerk
+BEZEICHNUNG: Nordschacht
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süpplingen | Wikipedia
+EIGENSCHAFTEN:
+  lage: Gemarkung Süpplingen
+  tiefe: 54 [m]
+  abgeteuft: 1885-1888
+  zugehoerigkeit: Schachtanlage Prinz Wilhelm in Wolsdorf (bestand seit 1821)
+  transport: Drahtseilbahn ab 1890 zur Norddeutschen Zuckerraffinerie Frellstedt
+  hauptabnehmer: Norddeutsche Zuckerraffinerie Frellstedt
+  aufgabe: 1921
+  grund_der_aufgabe: 1917 Maschinenschaden, dadurch fiel die Entwässerung aus, der Schacht verschlämmte
+GUELTIG_AB: 1885
+GUELTIG_BIS: 1921
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: industrialisierung
+BEZEICHNUNG: Industrialisierung im Gebiet um Süpplingen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süpplingen | Wikipedia
+EIGENSCHAFTEN:
+  beginn: zweite Hälfte des 19. Jahrhunderts
+  schwerpunkte: Zuckerverarbeitung, Braunkohleabbau
+GUELTIG_AB: 1850
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: wirtschaftszweig
+BEZEICHNUNG: Zuckerverarbeitung
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Süpplingen | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Schwerpunkt der Industrialisierung im Gebiet um Süpplingen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: bergbau
+BEZEICHNUNG: Braunkohleabbau
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süpplingen | Wikipedia
+EIGENSCHAFTEN:
+  foerderverfahren: Tagebau
+  wurzeln: wert: 1770, genauigkeit: "ca."
+  bedeutung_fuer_ort: Schwerpunkt der Industrialisierung im Gebiet um Süpplingen
+GUELTIG_AB: 1770
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: kirchengemeinde
+BEZEICHNUNG: Kirchengemeinde Süpplingen mit Süpplingenburg
+FACETTE: GESCHICHTE
+QUELLE: https://www.samtgemeinde-nord-elm.de/die-samtgemeinde/kirchen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  konfession: evangelisch-lutherisch
+  pfarrverband: Pfarrverband Ost
+  umfasst: Süpplingen und Süpplingenburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ENTITÄT: kirche
+BEZEICHNUNG: St. Lambertus
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süpplingen | Wikipedia
+EIGENSCHAFTEN:
+  konfession: evangelisch-lutherisch
+  lage: Ortsmitte
+  kirchengemeinde_gehoert_zu: Propstei Königslutter
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: kirche
+BEZEICHNUNG: St. Bonifatius
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süpplingen | Wikipedia
+EIGENSCHAFTEN:
+  konfession: römisch-katholisch
+  lage: Breite Straße
+  erbaut: 1899
+  pfarrgemeinde: St. Ludgeri in Helmstedt (seit 2008)
+GUELTIG_AB: 1899
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: buergermeister
+BEZEICHNUNG: Harald Schulze
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Süpplingen | Wikipedia
+EIGENSCHAFTEN:
+  amt: ehrenamtlicher Bürgermeister
+  partei_liste: GfS (Gemeinschaft für Süpplingen)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: gemeinderat
+BEZEICHNUNG: Gemeinderat Süpplingen 2026
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Süpplingen | Wikipedia
+EIGENSCHAFTEN:
+  sitze_gfs: 9
+  wahlbeteiligung_2026: 66,6 [%]
+  beschreibung: Die Quelle widerspricht sich. Der Fließtext nennt 10 Sitze (GfS 9, AfD 1), die Tabelle nennt 11 Sitze (LuB 9, AfD 2).
+GUELTIG_AB: 2026
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Friedrich-Wilhelm Evers
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süpplingen | Wikipedia
+EIGENSCHAFTEN:
+  beruf: Politiker
+  partei: CDU
+  lebensdaten: 1914-2003
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Albert Paxmann
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süpplingen | Wikipedia
+EIGENSCHAFTEN:
+  beruf: Politiker
+  partei: SPD
+  lebensdaten: 1908-1974
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ENTITÄT: samtgemeinde
+BEZEICHNUNG: Samtgemeinde Nord-Elm
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Süpplingen | Wikipedia
+EIGENSCHAFTEN:
+  sitz_in_suepplingen: true
+  anzahl_mitgliedsgemeinden: 6
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: partnergemeinde
+BEZEICHNUNG: Noyant-la-Gravoyère
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Süpplingen | Wikipedia
+EIGENSCHAFTEN:
+  land: Frankreich
+  partnerschaftsform: Städtepartnerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: partnergemeinde
+BEZEICHNUNG: Süplingen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Süpplingen | Wikipedia
+EIGENSCHAFTEN:
+  land: Sachsen-Anhalt
+  partnerschaftsform: Städtepartnerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: partnergemeinde
+BEZEICHNUNG: Dudar
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Süpplingen | Wikipedia
+EIGENSCHAFTEN:
+  land: Ungarn
+  partnerschaftsform: Städtepartnerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ENTITÄT: baugebiet
+BEZEICHNUNG: Baugebiet Süpplingen (neues)
+FACETTE: ALLTAG
+QUELLE: https://www.samtgemeinde-nord-elm.de/wirtschaft-baugebiete/baugebiete/suepplingen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  verfuegbare_baugrundstuecke: zurzeit keine
+  status: Die Gemeinde berät derzeit über ein neues Baugebiet
+  interessenliste: wird derzeit nicht geführt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ENTITÄT: verein
+BEZEICHNUNG: Schützenbrüderschaft Süpplingen
+FACETTE: FREIZEIT
+QUELLE: https://www.samtgemeinde-nord-elm.de/freizeit-tourismus/ferienprogramm-1 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  taetigkeit: Schießsport (Lichtpunkt, Luftgewehr, Luftpistole) und Jugendtraining
+  vereinshaus: Schützenhaus Süpplingen, Helmstedter Straße
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ENTITÄT: verein
+BEZEICHNUNG: Meeples Süpplingen e.V.
+FACETTE: FREIZEIT
+QUELLE: https://www.samtgemeinde-nord-elm.de/freizeit-tourismus/ferienprogramm-1 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  taetigkeit: Spielen (Brettspiele, LAN-Spiele)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+---
+ENTITÄT: verein
+BEZEICHNUNG: TATAMI Süpplingen e.V.
+FACETTE: FREIZEIT
+QUELLE: https://www.samtgemeinde-nord-elm.de/freizeit-tourismus/ferienprogramm-1 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  taetigkeit: Spiel- und Bewegungsangebote für Kinder
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.4
+---
+ENTITÄT: verein
+BEZEICHNUNG: Verein zur Erhaltung der Dorfgemeinschaft Süpplingen e.V.
+FACETTE: FREIZEIT
+QUELLE: https://www.samtgemeinde-nord-elm.de/freizeit-tourismus/ferienprogramm-1 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zweck: Erhaltung der Dorfgemeinschaft Süpplingen
+  zusammenarbeit: veranstaltet Angebote gemeinsam mit der Gemeinde Süpplingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ENTITÄT: verein
+BEZEICHNUNG: Spielvereinigung Süpplingen
+FACETTE: FREIZEIT
+QUELLE: https://www.samtgemeinde-nord-elm.de/freizeit-tourismus/ferienprogramm-1 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Verein, unterstützt Veranstaltungen am Sportplatz Süpplingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.4
+---
+ENTITÄT: verein
+BEZEICHNUNG: VfL Süpplingen
+FACETTE: FREIZEIT
+QUELLE: https://www.samtgemeinde-nord-elm.de/freizeit-tourismus/vereine-und-verbaende-suepplingen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Verein in Süpplingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.4
+---
+ENTITÄT: feuerwehr
+FACETTE: INFRA
+QUELLE: https://www.samtgemeinde-nord-elm.de/freizeit-tourismus/vereine-und-verbaende-suepplingen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ortsbrandmeister: Florian Reimann
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5

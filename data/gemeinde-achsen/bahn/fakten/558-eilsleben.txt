@@ -1,0 +1,550 @@
+ID: 558-eilsleben/001
+```
+ENTITÄT: ort
+BEZEICHNUNG: Eilsleben
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  typ: Gemeinde im Landkreis Börde
+  landschaft: Tal der Oberen Aller am Allerbruch
+  entfernung_zu_magdeburg: 30 [km], genauigkeit: ca., richtung: westlich
+  verwaltungssitz_von: Verbandsgemeinde Obere Aller
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/002
+ENTITÄT: ort
+BEZEICHNUNG: Eilsleben
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  ansehen: "hatte das Ansehen einer Stadt" (zum Ende des Mittelalters)
+  grund: Ort war teilweise von einer Mauer mit zwei Toren umschlossen und besaß ein Rathaus, eine Ratswaage und das Recht des Bierbrauens
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 558-eilsleben/003
+ENTITÄT: ort
+BEZEICHNUNG: Eilsleben
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  erste_erwaehnung: 1145
+GUELTIG_AB: 1145
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 558-eilsleben/004
+ENTITÄT: besiedlung
+BEZEICHNUNG: Jungsteinzeitliche Besiedlung der Gemarkung Eilsleben
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  beginn: vor weit über 5000 Jahren
+  epoche: Jungsteinzeit (Linearbandkeramische Kultur)
+  beleg: Funde in der Gemarkung Eilsleben
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 558-eilsleben/005
+ENTITÄT: ort
+BEZEICHNUNG: Westereilsleben
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  status: eigenständiger Ort neben Ostereilsleben
+GUELTIG_BIS: 1480
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 558-eilsleben/006
+ENTITÄT: wuestung
+BEZEICHNUNG: Ostereilsleben
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  status: aufgegeben
+  bestand: bis 1480 neben Westereilsleben
+GUELTIG_BIS: 1480
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 558-eilsleben/007
+ENTITÄT: burg
+BEZEICHNUNG: Beverburg/Bärburg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  urkundlich_belegt: 1206 (im Zusammenhang mit ihrer Zerstörung)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 558-eilsleben/008
+ENTITÄT: stadtmauer
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  umschliessung: Ort teilweise umschlossen (zum Ende des Mittelalters)
+  tore: 2
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 558-eilsleben/009
+ENTITÄT: stadttor
+BEZEICHNUNG: Seehäuser Stadttor
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  kategorie: Sehenswürdigkeit
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 558-eilsleben/010
+ENTITÄT: wasserturm
+BEZEICHNUNG: Wasserturm Eilsleben
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  kategorie: Sehenswürdigkeit
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ID: 558-eilsleben/011
+ENTITÄT: menhir
+BEZEICHNUNG: Langer Stein (Menhir von Eilsleben)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  kategorie: Sehenswürdigkeit
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 558-eilsleben/012
+ENTITÄT: kirche
+BEZEICHNUNG: St. Lorenz (evangelische Kirche)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  konfession: evangelisch
+  lage: Ortsmitte
+  kirchenkreis: Egeln
+  bauzeit_kirchenschiff: 1856-1858
+  turm_stil: frühgotisch
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/013
+ENTITÄT: orgel
+BEZEICHNUNG: Orgel der St.-Lorenz-Kirche
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  erbauer: Adolf Reubke
+  baujahr: 1858
+  umbau: 1923 durch Wilhelm Rühlmann
+  register: 25 [Register], auf zwei Manualen und Pedal
+  bemerkung: beachtenswert
+GUELTIG_AB: 1858
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 558-eilsleben/014
+ENTITÄT: kirche
+BEZEICHNUNG: Herz-Jesu-Kirche (katholisch)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  konfession: katholisch
+  lage: Ummendorfer Straße
+  bauzeit: 1896-1897
+  baustil: Neogotik
+  zugehoerigkeit: Pfarrei St. Marien mit Sitz in Oschersleben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/015
+ENTITÄT: museum
+BEZEICHNUNG: Tischlereimuseum Rüdiger Timme
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  thema: Geschichte des Tischlerhandwerks und der Holzverarbeitung
+  gebaeude: alter Bauernhof an der Ostendstraße
+  oeffentlich_zugaenglich: seit den 1990er Jahren
+GUELTIG_AB: 1990
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/016
+ENTITÄT: verein
+BEZEICHNUNG: Schützenverein Eilsleben 1909 e.V.
+FACETTE: FREIZEIT
+QUELLE: https://www.gemeinde-eilsleben.de/verzeichnis/index.php?mandatstyp=2 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  art: Schützenverein
+  gruendungsjahr: 1909 (Jahreszahl im Vereinsnamen)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ID: 558-eilsleben/017
+ENTITÄT: verein
+BEZEICHNUNG: EKG "Die Allertaler" e.V.
+FACETTE: FREIZEIT
+QUELLE: https://www.gemeinde-eilsleben.de/verzeichnis/index.php?mandatstyp=2 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  art: Karnevalsverein (laut Vereinswebsite karnevalineilsleben.de)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+---
+ID: 558-eilsleben/018
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Eilsleben
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  lage_an: Bahnstrecke Braunschweig–Magdeburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/019
+ENTITÄT: bahnstrecke
+BEZEICHNUNG: Bahnstrecke Blumenberg–Eilsleben
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  personenverkehr: seit 2002 nicht mehr bedient
+  güterverkehr: seit 2002 ruhend
+GUELTIG_AB: 2002
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 558-eilsleben/020
+ENTITÄT: bundesstrasse
+BEZEICHNUNG: B 245
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: Eilsleben liegt an der B 245
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/021
+ENTITÄT: anschlussstelle
+BEZEICHNUNG: Anschlussstelle Eilsleben
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  autobahn: A 2
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/022
+ENTITÄT: verbandsgemeinde
+BEZEICHNUNG: Verbandsgemeinde Obere Aller
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  sitz: Eilsleben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/023
+ENTITÄT: wappen
+BEZEICHNUNG: Gemeindewappen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  genehmigt: 10. Oktober 1991 durch das Regierungspräsidium Magdeburg
+  entstehung: Kompromiss aus dem Brau-Wappen (Zunft-Wappen eines Gastwirts mit Braurecht) und dem alten Familienwappen derer von Eilsleben; beide Ausgangsvarianten hatten im Gemeinderat keine Mehrheit
+  bedeutung: Buchstabe "E" als typisches, redendes Element für Eilsleben; gemeinsame rot-silberne Tinktur; Spaltung aus der Mitte gerückt als Zeichen der Entstehung in heutiger Zeit
+  bekanntheit: das Brau-Wappen ist bekannt, da es vom Dorfclub, der Freiwilligen Feuerwehr und dem Karnevalsverein verwendet wurde
+  bekanntheit_familienwappen: den meisten Bürgern nicht bekannt
+GUELTIG_AB: 1991
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 558-eilsleben/024
+ENTITÄT: flagge
+BEZEICHNUNG: Gemeindeflagge
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  aufbau: horizontal in gleich breite Streifen, oben Rot, unten Weiß (Silber)
+  wappen: mittig aufgelegt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 558-eilsleben/025
+ENTITÄT: gemeinderat
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  mitglieder: 16, zuzüglich der Bürgermeisterin
+  kommunalwahl: 9. Juni 2024
+  wahlbeteiligung: 61.9 [%]
+  sitzverteilung_2024: laut Tabelle CDU 8, AfD 1, Freie Wählergemeinschaft Wormsdorf 2, Die Linke 1, Einzelbewerber 3 (Summe 14)
+  beschreibung: Quelle widersprüchlich: Fließtext nennt für die AfD drei Sitze, davon zwei unbesetzt; die Tabelle nennt einen Sitz
+GUELTIG_AB: 2024
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ID: 558-eilsleben/026
+ENTITÄT: buergermeister
+BEZEICHNUNG: Manfred Jordan
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  partei: parteilos
+  amtszeit: 1994-2022
+GUELTIG_AB: 1994
+GUELTIG_BIS: 2022
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/027
+ENTITÄT: buergermeister
+BEZEICHNUNG: Matthias Finke
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  partei: parteilos
+  wahl: Stichwahl am 24. April 2022 mit 61,7 % der gültigen Stimmen
+  ruecktritt: 2024
+  grund: berufliche Gründe
+  beschreibung: Liste nennt die Amtszeit 2022–2025
+GUELTIG_AB: 2022
+GUELTIG_BIS: 2024
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 558-eilsleben/028
+ENTITÄT: buergermeister
+BEZEICHNUNG: Beatrix Kämz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  partei: CDU
+  wahl: 16. März 2025 mit 55,1 % der gültigen Stimmen
+  amtszeit_dauer: 7 Jahre [Jahre]
+GUELTIG_AB: 2025
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/029
+ENTITÄT: ortsteil
+BEZEICHNUNG: Wormsdorf
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindet: 1. Januar 2010 nach Eilsleben
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/030
+ENTITÄT: ortsteil
+BEZEICHNUNG: Drackenstedt
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindet: 1. September 2010 per Gesetz nach Eilsleben
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/031
+ENTITÄT: ortsteil
+BEZEICHNUNG: Druxberge
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindet: 1. September 2010 per Gesetz nach Eilsleben
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/032
+ENTITÄT: ortsteil
+BEZEICHNUNG: Ovelgünne
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindet: 1. September 2010 per Gesetz nach Eilsleben
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/033
+ENTITÄT: ortsteil
+BEZEICHNUNG: Gehringsdorf
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  status: Ortsteil der Gemeinde Eilsleben (Eingemeindungsdatum nicht genannt)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 558-eilsleben/034
+ENTITÄT: ortsteil
+BEZEICHNUNG: Siegersleben
+FACETTE: POLITIK
+QUELLE: https://www.gemeinde-eilsleben.de/verzeichnis/index.php?mandatstyp=2 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  status: in Adressen als "OT Siegersleben" geführt
+  beschreibung: in der Wikipedia-Ortsteilliste nicht aufgeführt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+---
+ID: 558-eilsleben/035
+ENTITÄT: ort
+BEZEICHNUNG: Eilsleben
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  kreis: Kreis Wanzleben
+GUELTIG_AB: 1952
+GUELTIG_BIS: 1994
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/036
+ENTITÄT: ort
+BEZEICHNUNG: Eilsleben
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  bezirk: DDR-Bezirk Magdeburg
+GUELTIG_AB: 1952
+GUELTIG_BIS: 1990
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/037
+ENTITÄT: ort
+BEZEICHNUNG: Eilsleben
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  kreis: Bördekreis
+GUELTIG_AB: 1994
+GUELTIG_BIS: 2007
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/038
+ENTITÄT: ort
+BEZEICHNUNG: Eilsleben
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  kreis: Landkreis Börde
+GUELTIG_AB: 2007
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/039
+ENTITÄT: ort
+BEZEICHNUNG: Eilsleben
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  bundesland: Sachsen-Anhalt
+GUELTIG_AB: 1990
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/040
+ENTITÄT: ort
+BEZEICHNUNG: Eilsleben
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 2304
+GUELTIG_AB: 1990
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/041
+ENTITÄT: ort
+BEZEICHNUNG: Eilsleben
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 3899 (Stand 31.12.2010)
+  grund: Anstieg der Einwohnerzahl zwischen 2005 und 2010 durch Eingemeindungen
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/042
+ENTITÄT: ort
+BEZEICHNUNG: Eilsleben
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  einwohner: 3509 [Einwohner] (Stand 31.12.2025)
+GUELTIG_AB: 2025
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/043
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Sabine Bode
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1947
+  beruf: Journalistin
+  bezug: Tochter der Gemeinde (Liste "Söhne und Töchter der Gemeinde")
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/044
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Carla Bodendorf
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1953
+  beruf: Leichtathletin
+  bezug: Tochter der Gemeinde (Liste "Söhne und Töchter der Gemeinde")
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/045
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Christa Ludewig
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1953
+  beruf: Politikerin (CDU), Lehrerin in Eilsleben
+  bezug: Lehrerin in Eilsleben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/046
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Frank Dreyer
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1973
+  beruf: Versicherungsvertreter in Eilsleben
+  titel: Skatweltmeister
+  bezug: Persönlichkeit mit Bezug zu Eilsleben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 558-eilsleben/047
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Dominique Schaak
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Eilsleben | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1990
+  beruf: Autorennfahrer
+  bezug: Schulbesuch in Eilsleben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+```

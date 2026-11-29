@@ -1,0 +1,50 @@
+{
+ "stufe": "karten-portraet",
+ "ort": "558-eilsleben",
+ "prompt": "prompt-karten-v0.9.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5"
+ ],
+ "eingabe_zeichen": 47701,
+ "token_ein": 43803,
+ "token_aus": 51537,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 36384,
+  "cache_read_input_tokens": 7417,
+  "output_tokens": 51537,
+  "output_tokens_details": {
+   "thinking_tokens": 39779
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 36384,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 51537,
+    "cache_read_input_tokens": 7417,
+    "cache_creation_input_tokens": 36384,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 36384
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 1.3233034,
+ "sekunden": 438,
+ "fehler": false,
+ "zeit": "2026-11-29T23:44:17"
+}
