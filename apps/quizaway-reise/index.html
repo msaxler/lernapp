@@ -133,7 +133,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   <section class="scr rail" id="s-start">
     <div class="top"><!-- Build-Nummer (Mike 2026-11-14): bei jeder Veröffentlichung hochzählen, damit ein veralteter Stand sofort auffällt;
          gleiche Zählung für quizaway.pages.dev und das Artifact (Build 75 = Artifact vom Handy, 76 = erster Stand aus dem Repo) -->
-    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 92</span><button id="theme">System</button></div>
+    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 93</span><button id="theme">System</button></div>
     <div class="plate" style="font-size:1.6rem">QuizAway</div>
     <p class="meta">Ein Ort kommt näher. Erst die eigene Theorie, dann die Geschichte. Ein Urteil je Frage – allein oder nach der Diskussion im Auto.</p>
     <!-- Spielart (Mike 28.10.): Quiz oder Reiseführer (die Geschichten werden beim Erreichen erzählt statt gefragt) -->
@@ -710,7 +710,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   }
 
   // ---- Position: Simulation oder GPS ----
-  var rt = null, pos = null, gpsId = null, gpsFehler = '', letzteFixe = [], rtF = null, gpsGrob = null, grobFixe = [];
+  var rt = null, pos = null, gpsId = null, gpsFehler = '', letzteFixe = [], rtF = null, gpsGrob = null, grobFixe = [], sprungKette = [];
   function uhr(){ return fahrt.quelle === 'sim' ? fahrt.sim.t : Date.now() / 1000; }   // Fahrzeit in Sekunden
   // simulierter Spaziergang: Polygonzug durch die Punkte (fahrt.weg) in der Ebene von rt.ref
   function wegBauen(weg){
@@ -759,9 +759,22 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
         var grob = c.accuracy > FENSTER.gps_genau_max, genauMax = fahrt.fuss ? FENSTER.gps_genau_max : FENSTER.gps_grob_max;
         // Sprung: Weg über die Unschärfe beider Fixe hinaus, sonst würfe jeder grobe Fix den nächsten hinaus
         var weg = pos && pos.t ? Math.max(0, Math.hypot(q.x - pos.x, q.y - pos.y) - c.accuracy - (pos.genau || 0)) : 0;
-        if(c.accuracy > genauMax || (pos && pos.t && weg / Math.max(1, now - pos.t) > FENSTER.gps_sprung_max)){
+        var zuGrob = c.accuracy > genauMax, sprung = !zuGrob && pos && pos.t && weg / Math.max(1, now - pos.t) > FENSTER.gps_sprung_max;
+        // Sprung-Kette (Mike 30.11. im Zug: „immer noch gelegentlich GPS springt“): ein einzelner Ausreißer bleibt draußen; stimmen
+        // aber drei Fixe hintereinander am neuen Ort überein (untereinander kein Sprung), war die alte Position falsch oder es gab
+        // ein Funkloch – dann gilt der neue Ort, die Richtung wird neu aufgebaut
+        if(sprung){
+          var kl = sprungKette[sprungKette.length - 1];
+          if(kl && Math.max(0, Math.hypot(q.x - kl.x, q.y - kl.y) - c.accuracy - kl.genau) / Math.max(1, now - kl.t) <= FENSTER.gps_sprung_max) sprungKette.push({ x: q.x, y: q.y, t: now, genau: c.accuracy });
+          else sprungKette = [{ x: q.x, y: q.y, t: now, genau: c.accuracy }];
+          if(sprungKette.length >= 3){ sprung = false; sprungKette = []; letzteFixe = []; grobFixe = []; pos = null; ereignis('gps-neuer-ort'); }
+        } else if(!zuGrob) sprungKette = [];
+        if(zuGrob || sprung){
           fahrt.gpsVerworfen = (fahrt.gpsVerworfen || 0) + 1;
-          gpsGrob = { genau: Math.round(c.accuracy), sprung: c.accuracy <= genauMax, max: genauMax, t: now }; gpsFehler = ''; return;
+          // fürs Protokoll: die letzten 300 verworfenen Fixe mit Grund
+          var vw = fahrt.verworfen = fahrt.verworfen || []; if(vw.length >= 300) vw.shift();
+          vw.push({ t: Math.round(now), lat: Math.round(c.latitude * 1e5) / 1e5, lon: Math.round(c.longitude * 1e5) / 1e5, genau: Math.round(c.accuracy), art: zuGrob ? 'ungenau' : 'sprung' });
+          gpsGrob = { genau: Math.round(c.accuracy), sprung: !zuGrob, max: genauMax, t: now }; gpsFehler = ''; return;
         }
         if(grob){
           // grober Fix (Mike 30.11. im Zug: dauerhaft ± 200 m – ohne Richtung galt die Fahrt als Stillstand, Michendorf und Werder
@@ -1567,7 +1580,8 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
                                 start: fahrt.start, ende: fahrt.ende, ort_der_fahrt: fahrt.ortDerFahrt || null, notiz: fahrt.notiz || '',
                                 orte_im_topf: fahrt.orte.length, zeiten: 'Sekunden ab Fahrtbeginn',
                                 route: fahrt.route ? { von: fahrt.route.von, bis: fahrt.route.bis, km: fahrt.route.km, punkte: fahrt.route.coords.length } : (fahrt.routeFehler || null),
-                                fenster_je_ort: orte, ereignisse: fahrt.ereignisse, fragen: fahrt.log, spur: spur }, null, 1);
+                                fenster_je_ort: orte, ereignisse: fahrt.ereignisse, fragen: fahrt.log, spur: spur,
+                                verworfen: (fahrt.verworfen || []).map(function(v){ return Object.assign({}, v, { t: v.t - Math.round(t0) }); }) }, null, 1);
     var ok = function(){ $('e-hinweis').textContent = 'Protokoll in der Zwischenablage – bitte in den Feldtest-Bogen oder an Claude geben.'; };
     var zeigen = function(){ var t = $('e-protokoll-text'); t.hidden = false; t.value = text; t.focus(); t.select();
       $('e-hinweis').textContent = 'Kopieren hier nicht möglich – das Protokoll steht markiert im Feld unten.'; };
