@@ -137,7 +137,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   <section class="scr rail" id="s-start">
     <div class="top"><!-- Build-Nummer (Mike 2026-11-14): bei jeder Veröffentlichung hochzählen, damit ein veralteter Stand sofort auffällt;
          gleiche Zählung für quizaway.pages.dev und das Artifact (Build 75 = Artifact vom Handy, 76 = erster Stand aus dem Repo) -->
-    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 97</span><button id="theme">System</button></div>
+    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 98</span><button id="theme">System</button></div>
     <div class="plate" style="font-size:1.6rem">QuizAway</div>
     <p class="meta">Ein Ort kommt näher. Erst die eigene Theorie, dann die Geschichte. Ein Urteil je Frage – allein oder nach der Diskussion im Auto.</p>
     <!-- Spielart (Mike 28.10.): Quiz oder Reiseführer (die Geschichten werden beim Erreichen erzählt statt gefragt) -->
@@ -1166,6 +1166,8 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
       .sort(function(a, b){ return a[1] - b[1]; }).slice(0, 3).map(function(x){ return x[0]; });
     return gesp.concat(voraus);
   }
+  // Zeit bis zum Ort (Mike 30.11.): für Orte, an denen man gerade vorbei ist, keine Sekunden mehr („in 0 s“)
+  function zeitBis(t){ return t > 5 ? 'in ' + fmtZeit(t) : t > -10 ? 'jetzt' : 'vorbei'; }
   function karteZeichnen(){
     var r = raum(), h = '', push = istPush();
     var nGesp = fahrt.orte.filter(function(f){ return f.karten && f.karten.length; }).length;
@@ -1220,11 +1222,11 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
       else if(f.zustand === 'skip'){ cls = 'skip'; zus = 'übersprungen'; blass = true; }
       if(push && !n && (f.zustand === 'vorschau' || f.zustand === 'faellig') && f.lage){
         cls = 'next';
-        zus = f.lage.still ? fmtKm(f.lage.dist) : (f.lage.t > 0 ? 'in ' + fmtZeit(f.lage.t) : 'jetzt') + (f.lage.lat > FENSTER.strecke ? ' · aus der Nähe, ' + fmtKm(f.lage.lat) + ' seitlich' : '');
+        zus = f.lage.still ? fmtKm(f.lage.dist) : zeitBis(f.lage.t) + (f.lage.lat > FENSTER.strecke ? ' · aus der Nähe, ' + fmtKm(f.lage.lat) + ' seitlich' : '');
         if(f.gleichBis > uhr()) zus += ' · gleich';
       }
       if(fahrt.raum === 'alle' && !n && cls === 'todo' && f.lage){
-        zus = f.lage.still ? fmtKm(f.lage.dist) : 'in ' + fmtZeit(Math.max(0, f.lage.t)) + (f.lage.lat > FENSTER.strecke ? ' · ' + fmtKm(f.lage.lat) + ' seitlich' : '');
+        zus = f.lage.still ? fmtKm(f.lage.dist) : zeitBis(f.lage.t) + (f.lage.lat > FENSTER.strecke ? ' · ' + fmtKm(f.lage.lat) + ' seitlich' : '');
       }
       // zu Fuß: statt der Entfernung zur Ortsmitte der nächste Punkt des Orts
       if(fahrt.fuss && f.punkt && (cls === 'next' || cls === 'todo')) zus = f.punkt.name + ' · ' + fmtM(f.punkt.dist) + (f.punktFaellig ? ' · hier' : '');
