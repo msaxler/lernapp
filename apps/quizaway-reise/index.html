@@ -133,7 +133,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   <section class="scr rail" id="s-start">
     <div class="top"><!-- Build-Nummer (Mike 2026-11-14): bei jeder Veröffentlichung hochzählen, damit ein veralteter Stand sofort auffällt;
          gleiche Zählung für quizaway.pages.dev und das Artifact (Build 75 = Artifact vom Handy, 76 = erster Stand aus dem Repo) -->
-    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 88</span><button id="theme">System</button></div>
+    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 89</span><button id="theme">System</button></div>
     <div class="plate" style="font-size:1.6rem">QuizAway</div>
     <p class="meta">Ein Ort kommt näher. Erst die eigene Theorie, dann die Geschichte. Ein Urteil je Frage – allein oder nach der Diskussion im Auto.</p>
     <!-- Spielart (Mike 28.10.): Quiz oder Reiseführer (die Geschichten werden beim Erreichen erzählt statt gefragt) -->
@@ -740,6 +740,15 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     return gpsGrob.sprung ? 'Position springt, verworfen (' + (fahrt.gpsVerworfen || 0) + ')'
                           : 'Signal zu ungenau: ± ' + gpsGrob.genau + ' m (Grenze ' + gpsGrob.max + ' m, ' + (fahrt.gpsVerworfen || 0) + ' verworfen) – ans Fenster oder ins Freie';
   }
+  // GPS-Spur alle 10 s fürs Protokoll, seit Build 89 auch für grobe Fixe (30.11.: 24 min Zugfahrt mit ± 200 m, Spur leer)
+  function spurNotieren(c, now, v, hx, hy){
+    var sp = fahrt.spur = fahrt.spur || [];
+    if(sp.length && now - sp[sp.length - 1].t < 10) return;
+    if(sp.length >= 2000) sp.shift();
+    sp.push({ t: Math.round(now), lat: Math.round(c.latitude * 1e5) / 1e5, lon: Math.round(c.longitude * 1e5) / 1e5,
+              kmh: Math.round((v || 0) * 3.6), kurs: hx || hy ? Math.round((Math.atan2(hx, hy) * 180 / Math.PI + 360) % 360) : null,
+              genau: Math.round(c.accuracy) });
+  }
   function gpsStarten(){
     if(!navigator.geolocation){ gpsFehler = 'Dieses Gerät meldet kein GPS.'; return; }
     try{
@@ -764,6 +773,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
           var gv = (c.speed != null && c.speed >= 0) ? c.speed : klar ? gd / (now - ga.t) : 0;
           pos = { x: q.x, y: q.y, hx: klar ? gdx / gd : (pos ? pos.hx : 0), hy: klar ? gdy / gd : (pos ? pos.hy : 0), v: gv,
                   genau: Math.round(c.accuracy), t: now, grob: !klar && !(pos && pos.hx) };
+          spurNotieren(c, now, gv, pos.hx, pos.hy);
           gpsFehler = ''; gpsGrob = null; return;
         }
         grobFixe = [];
@@ -777,13 +787,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
         gpsFehler = ''; gpsGrob = null;
         // GPS-Spur alle 10 s fürs Protokoll (Feldtest 2026-10-19: Fahrtrichtung und Zeitfenster kippten im Wiedtal, ohne Spur
         // nicht messbar): Fahrzeit, Position, Tempo, Kurs, Genauigkeit
-        var sp = fahrt.spur = fahrt.spur || [];
-        if(!sp.length || now - sp[sp.length - 1].t >= 10){
-          if(sp.length >= 2000) sp.shift();
-          sp.push({ t: Math.round(now), lat: Math.round(c.latitude * 1e5) / 1e5, lon: Math.round(c.longitude * 1e5) / 1e5,
-                    kmh: Math.round((v || 0) * 3.6), kurs: hx || hy ? Math.round((Math.atan2(hx, hy) * 180 / Math.PI + 360) % 360) : null,
-                    genau: Math.round(c.accuracy) });
-        }
+        spurNotieren(c, now, v, hx, hy);
       }, function(e){ gpsFehler = 'GPS: ' + (e.code === 1 ? 'Zugriff verweigert' : e.code === 2 ? 'keine Position' : 'Zeitüberschreitung') + '. „Jetzt“ startet den nächsten Ort von Hand.'; },
       { enableHighAccuracy: true, maximumAge: 2000, timeout: 20000 });
     }catch(e){ gpsFehler = 'GPS nicht verfügbar: ' + e.message; }
