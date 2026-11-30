@@ -84,6 +84,9 @@ button:focus-visible{outline:3px solid var(--spine);outline-offset:2px}
 .stop{position:relative;line-height:1.3}
 .stop b{font-family:var(--display);font-weight:500}
 .stop small{display:block;color:var(--muted)}
+.stop .art{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:6px;background:var(--accent);color:var(--accent-fg);font-size:.75em;font-weight:700;vertical-align:middle;white-space:nowrap}
+.stop .art.grund{background:none;color:var(--muted);border:1px solid var(--line);font-weight:400}
+.stop.grundort b{color:var(--muted);font-weight:400}
 .stop.blass{opacity:.55}
 .pin{position:absolute;left:-33px;top:1px;width:22px;height:22px;border-radius:50%;border:3px solid var(--spine);background:var(--bg)}
 .pin.hit{background:var(--spine)}
@@ -137,7 +140,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   <section class="scr rail" id="s-start">
     <div class="top"><!-- Build-Nummer (Mike 2026-11-14): bei jeder Veröffentlichung hochzählen, damit ein veralteter Stand sofort auffällt;
          gleiche Zählung für quizaway.pages.dev und das Artifact (Build 75 = Artifact vom Handy, 76 = erster Stand aus dem Repo) -->
-    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 98</span><button id="theme">System</button></div>
+    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 99</span><button id="theme">System</button></div>
     <div class="plate" style="font-size:1.6rem">QuizAway</div>
     <p class="meta">Ein Ort kommt näher. Erst die eigene Theorie, dann die Geschichte. Ein Urteil je Frage – allein oder nach der Diskussion im Auto.</p>
     <!-- Spielart (Mike 28.10.): Quiz oder Reiseführer (die Geschichten werden beim Erreichen erzählt statt gefragt) -->
@@ -1234,7 +1237,14 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
         h += '<div class="stop"><i class="pin next"></i><span class="next-line">Nächster Ort: <b>' + o.name + '</b></span></div>';
         return;
       }
-      h += '<div class="stop' + (blass ? ' blass' : '') + '" data-i="' + i + '"><i class="pin ' + cls + '"></i><b>' + o.name + '</b>' + (zus ? '<small>' + zus + '</small>' : '') + '</div>';
+      // Porträt oder nur Grunddaten? (Mike 30.11.: „wie erkenne ich, ob es dort Storys gibt“) – kommende Orte mit Geschichten
+      // tragen das gelbe Schild „N Geschichten“, Orte ohne Porträt stehen grau mit „nur Grunddaten“
+      var grundOrt = f.slug.indexOf('de:') === 0, kommt = !n && !f.steckGehoert && (cls === 'next' || cls === 'todo'), marke = '';
+      if(kommt && fahrt.raum === 'alle'){
+        var frei = grundOrt ? 0 : freieKarten(i).length;
+        marke = grundOrt ? '<span class="art grund">nur Grunddaten</span>' : '<span class="art">' + (frei === 1 ? '1 Geschichte' : frei + ' Geschichten') + '</span>';
+      }
+      h += '<div class="stop' + (blass ? ' blass' : '') + (kommt && grundOrt ? ' grundort' : '') + '" data-i="' + i + '"><i class="pin ' + cls + '"></i><b>' + o.name + '</b>' + marke + (zus ? '<small>' + zus + '</small>' : '') + '</div>';
     });
     if(gpsGrenze >= 0 && gpsGrenze === reihe.length && reihe.length) h += gpsMarke;
     if(!posGesetzt) h += '<div class="stop"><i class="pin pos"></i><small>Streckenende</small></div>';
