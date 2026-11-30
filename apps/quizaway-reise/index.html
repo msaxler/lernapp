@@ -133,7 +133,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   <section class="scr rail" id="s-start">
     <div class="top"><!-- Build-Nummer (Mike 2026-11-14): bei jeder Veröffentlichung hochzählen, damit ein veralteter Stand sofort auffällt;
          gleiche Zählung für quizaway.pages.dev und das Artifact (Build 75 = Artifact vom Handy, 76 = erster Stand aus dem Repo) -->
-    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 93</span><button id="theme">System</button></div>
+    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 94</span><button id="theme">System</button></div>
     <div class="plate" style="font-size:1.6rem">QuizAway</div>
     <p class="meta">Ein Ort kommt näher. Erst die eigene Theorie, dann die Geschichte. Ein Urteil je Frage – allein oder nach der Diskussion im Auto.</p>
     <!-- Spielart (Mike 28.10.): Quiz oder Reiseführer (die Geschichten werden beim Erreichen erzählt statt gefragt) -->
@@ -780,7 +780,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
           // grober Fix (Mike 30.11. im Zug: dauerhaft ± 200 m – ohne Richtung galt die Fahrt als Stillstand, Michendorf und Werder
           // zogen ungelesen vorbei): Richtung und Tempo aus den groben Fixen der letzten 60 s, sobald der Weg das Dreifache der
           // Unschärfe übersteigt (bei 100 km/h nach rund 20 s); darunter nur der Ort, Richtung bleibt
-          grobFixe.push({ x: q.x, y: q.y, t: now, genau: c.accuracy }); grobFixe = grobFixe.filter(function(f){ return now - f.t < 60; });
+          grobFixe.push({ x: q.x, y: q.y, t: now, genau: c.accuracy }); grobFixe = grobFixe.filter(function(f){ return now - f.t < 180; });
           var ga = grobFixe[0], gdx = q.x - ga.x, gdy = q.y - ga.y, gd = Math.hypot(gdx, gdy);
           var klar = gd >= 3 * Math.max(c.accuracy, ga.genau) && now - ga.t >= 5;
           var gv = (c.speed != null && c.speed >= 0) ? c.speed : klar ? gd / (now - ga.t) : 0;
@@ -878,10 +878,22 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   function ereignis(art, ort){ fahrt.ereignisse.push({ art: art, ort: ort || null, fahrzeit: istPush() ? Math.round(uhr()) : null, zeit: new Date().toISOString() }); }
 
   // ---- Takt: jede Sekunde Position und Fenster ----
+  // Position zwischen den Fixen fortschreiben (Mike 30.11.: „Entfernungen auf der Fahrtkarte öfter aktualisieren“ – im Zug kommen
+  // die Fixe teils nur alle ein bis zwei Minuten): letzter Fix + Tempo × Zeit in Fahrtrichtung, höchstens 90 s lang; der nächste
+  // Fix ersetzt die Schätzung. Nur bei bekannter Richtung und Fahrt, nicht zu Fuß.
+  var fixPos = null, schaetzPos = null;
+  function posFortschreiben(){
+    if(fahrt.quelle !== 'gps' || fahrt.fuss) return;
+    if(pos !== schaetzPos){ fixPos = pos; fixPos.emp = Date.now() / 1000; }   // neuer Fix vom Gerät
+    var dt = Math.min(90, Date.now() / 1000 - fixPos.emp);
+    if(dt < 2 || !(fixPos.hx || fixPos.hy) || fixPos.v * 3.6 < FENSTER.still_kmh){ pos = schaetzPos = fixPos; return; }
+    pos = schaetzPos = Object.assign({}, fixPos, { x: fixPos.x + fixPos.hx * fixPos.v * dt, y: fixPos.y + fixPos.hy * fixPos.v * dt, geschaetzt: Math.round(dt) });
+  }
   var ticker = setInterval(function(){
     if(!fahrt || fahrt.ende || !istPush() || !rt) return;
     if(fahrt.quelle === 'sim') simSchritt(1);
     if(!pos) { if(aktivScreen() === 's-karte') karteZeichnen(); return; }
+    posFortschreiben();
     fensterPruefen();
     var sc = aktivScreen();
     // nach „Karte“ aus einer Frage heraus ruhen die Pushs kurz, damit man abschließen oder wählen kann (Mike 28.10.: am Ziel
@@ -1109,7 +1121,8 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     }
     else if(fahrt.quelle === 'sim') st = 'Simulation · ' + fahrt.sim.kmh + ' km/h · ×' + fahrt.sim.f + ' · ' + fmtKm(fahrt.sim.s) + ' von ' + fmtKm(rt.laenge) + (fahrt.sim.pause ? ' · angehalten' : '');
     else if(fahrt.quelle === 'gps'){
-      st = gpsFehler || (pos && !gpsGrob ? 'GPS · ' + Math.round(pos.v * 3.6) + ' km/h · Genauigkeit ' + pos.genau + ' m' + (pos.grob ? ' (grob: nur Nähe, keine Fahrtrichtung)' : '') : 'GPS · ' + gpsWarteText());
+      st = gpsFehler || (pos && !gpsGrob ? 'GPS · ' + Math.round(pos.v * 3.6) + ' km/h · Genauigkeit ' + pos.genau + ' m' + (pos.grob ? ' (grob: nur Nähe, keine Fahrtrichtung)' : '')
+                                         + (pos.geschaetzt >= 10 ? ' · letzte Position vor ' + pos.geschaetzt + ' s' : '') : 'GPS · ' + gpsWarteText());
       if(route) st += posR ? ' · Route ' + fmtKm(posR.s) + ' von ' + fmtKm(route.laenge) : ' · neben der Route (Fahrtrichtung gilt)';
       else if(fahrt.routeFehler) st += ' · ' + fahrt.routeFehler;
     }
@@ -1317,7 +1330,10 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     var ersteHier = !(f.karten && f.karten.length);
     // Zeitbudget (Mike 30.11., Brandenburg: „eher zu viel“): rund eine Minute Vorlesen je Ort (ERZAEHL_ZEICHEN, etwa 14 Zeichen
     // je Sekunde), der Steckbrief zählt mit; mindestens eine Geschichte, höchstens n
-    var budget = ERZAEHL_ZEICHEN - (ersteHier && o.steckbrief ? o.steckbrief.map(function(s){ return s.text; }).join(' ').length : 0);
+    // Steckbrief unterwegs kurz (Mike 30.11., Güsen: „Ortsporträt sicher über eine Minute, dann noch eine Story“): nur die ersten
+    // drei Facetten – Lage, Geschichte, Alltag; Freizeit, Verkehr und Wahl bleiben dem Antippen auf der Fahrtkarte
+    var steckKurz = ersteHier && o.steckbrief && o.steckbrief.length ? o.steckbrief.slice(0, 3).map(function(s){ return s.text; }).join(' ') : '';
+    var budget = ERZAEHL_ZEICHEN - steckKurz.length;
     while(karten.length < n && freieKarten(i).length){
       var k = karteWaehlen(i), kl = ((k.charakteristikum || '') + erzaehltext(k)).length;
       if(karten.length && kl > budget) break;
@@ -1331,7 +1347,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     var pushText = wie === 'push' ? 'Ort in Sicht' : wie === 'jetzt' ? 'Jetzt' : '';
     if(fahrt.fuss && pushText) pushText = karten[0] && karten[0].punkt ? 'Hier: ' + karten[0].punkt[2] : 'Du bist in ' + o.name;
     var teile = [];
-    if(ersteHier && o.steckbrief && o.steckbrief.length) teile.push(o.steckbrief.map(function(s){ return s.text; }).join(' '));
+    if(steckKurz) teile.push(steckKurz);
     karten.forEach(function(k){
       var kopf = k.charakteristikum ? k.charakteristikum.charAt(0).toUpperCase() + k.charakteristikum.slice(1).replace(/[.]$/, '') + '. ' : '';
       teile.push(kopf + erzaehltext(k));
