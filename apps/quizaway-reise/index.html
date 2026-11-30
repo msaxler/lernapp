@@ -137,7 +137,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   <section class="scr rail" id="s-start">
     <div class="top"><!-- Build-Nummer (Mike 2026-11-14): bei jeder Veröffentlichung hochzählen, damit ein veralteter Stand sofort auffällt;
          gleiche Zählung für quizaway.pages.dev und das Artifact (Build 75 = Artifact vom Handy, 76 = erster Stand aus dem Repo) -->
-    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 96</span><button id="theme">System</button></div>
+    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 97</span><button id="theme">System</button></div>
     <div class="plate" style="font-size:1.6rem">QuizAway</div>
     <p class="meta">Ein Ort kommt näher. Erst die eigene Theorie, dann die Geschichte. Ein Urteil je Frage – allein oder nach der Diskussion im Auto.</p>
     <!-- Spielart (Mike 28.10.): Quiz oder Reiseführer (die Geschichten werden beim Erreichen erzählt statt gefragt) -->
@@ -1031,19 +1031,28 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
       if(f.zustand === 'gespielt' || f.zustand === 'ausgefallen') return;
       var l = lage(i);
       if(fahrt.raum === 'alle' && l.dist > 40000){ if(f.lage) delete f.lage; if(f.zustand === 'vorschau') f.zustand = 'fern'; return; }
+      // Entfernt man sich? (Mike 30.11. im Zug hinter Magdeburg: die Richtung aus Mobilfunk-Ortung stimmt nicht immer, und im
+      // Stand zählt nur die Entfernung.) Unabhängig von der Richtung: kleinste Entfernung merken – liegt der Ort schon
+      // mindestens 1 km (bei grober Ortung die doppelte Unschärfe) weiter weg als beim nächsten Punkt, liegt er hinter uns.
+      if(fahrt.quelle === 'gps'){
+        // gemessen am letzten echten Fix, nicht an der fortgeschriebenen Schätzung (die springt beim nächsten Fix zurück)
+        var fp = fixPos || pos, oo = raum().orte[i], oq = xy(oo.lat, oo.lon, rt.ref), dr = Math.hypot(oq.x - fp.x, oq.y - fp.y);
+        if(!(f.minDist <= dr)) f.minDist = Math.round(dr);
+        l.weg = dr > f.minDist + Math.max(1000, 2 * (fp.genau || 0));
+      }
       lagen[i] = l;
-      if(l.still && f.zustand !== 'aktiv' && l.dist <= FENSTER.still_radius && l.dist < bestDist && !(f.karten && f.karten.length)){ bestDist = l.dist; naechsterStill = i; }
+      if(l.still && !l.weg && f.zustand !== 'aktiv' && l.dist <= FENSTER.still_radius && l.dist < bestDist && !(f.karten && f.karten.length)){ bestDist = l.dist; naechsterStill = i; }
     });
     fahrt.orte.forEach(function(f, i){
       var l = lagen[i]; if(!l) return;
       f.lage = l;
       // Städte abseits der Autobahn haben ein breiteres Fenster (Ort.korridor, Mike 2026-10-13: bis 7 km)
       var kor = raum().orte[i].korridor || FENSTER.korridor;
-      if(f.slug.indexOf('de:') !== 0 && !(f.karten && f.karten.length) && !l.still && l.t >= 0 && l.t <= FENSTER.vorschau && l.lat <= kor) geschichteInSicht = true;
+      if(f.slug.indexOf('de:') !== 0 && !(f.karten && f.karten.length) && !l.still && !l.weg && l.t >= 0 && l.t <= FENSTER.vorschau && l.lat <= kor) geschichteInSicht = true;
       // Nähe-Regel (Mike 2026-10-19): ein Ort in unmittelbarer Nähe erscheint immer, auch abseits der Route oder der Richtung
       var nah = !l.still && l.dist <= FENSTER.nah && f.slug.indexOf('de:') !== 0;
-      var inVorschau = l.still ? l.dist <= FENSTER.still_radius : (nah || (l.t >= 0 && l.t <= FENSTER.vorschau && l.lat <= kor));
-      var faellig = l.still ? i === naechsterStill : (nah || (l.t <= FENSTER.ausloesung && l.t > -FENSTER.nachlauf && l.lat <= kor));
+      var inVorschau = l.still ? l.dist <= FENSTER.still_radius && !l.weg : (nah || (!l.weg && l.t >= 0 && l.t <= FENSTER.vorschau && l.lat <= kor));
+      var faellig = l.still ? i === naechsterStill : (nah || (!l.weg && l.t <= FENSTER.ausloesung && l.t > -FENSTER.nachlauf && l.lat <= kor));
       if(l.still && f.zustand === 'faellig' && i !== naechsterStill && !(f.karten && f.karten.length)) f.zustand = 'vorschau';
       if(!l.still && l.t < 0 && f.ev.vorschau && !f.ev.passiert){ f.ev.passiert = now; }
       // Ort abseits der Route: „passiert“, sobald er die Nähe wieder verlässt (sonst bliebe er fällig, bis er gespielt ist)
@@ -1142,7 +1151,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   // ---- Fahrtkarte ----
   // Welche Orte die Fahrtkarte zeigt: ohne GPS die ganze Strecke; mit GPS (Topf aller Orte) die gespielten in der
   // Reihenfolge des Spiels und danach die nächsten drei voraus (in Sicht zuerst)
-  function inReichweite(l){ return l.still ? l.dist <= 15000 : (l.t > -FENSTER.nachlauf && l.lat <= 10000); }
+  function inReichweite(l){ return !l.weg && (l.still ? l.dist <= 15000 : (l.t > -FENSTER.nachlauf && l.lat <= 10000)); }
   function fahrtReihe(){
     var alle = fahrt.orte.map(function(_, i){ return i; });
     if(fahrt.raum !== 'alle') return alle;
