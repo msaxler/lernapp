@@ -133,7 +133,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   <section class="scr rail" id="s-start">
     <div class="top"><!-- Build-Nummer (Mike 2026-11-14): bei jeder Veröffentlichung hochzählen, damit ein veralteter Stand sofort auffällt;
          gleiche Zählung für quizaway.pages.dev und das Artifact (Build 75 = Artifact vom Handy, 76 = erster Stand aus dem Repo) -->
-    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 91</span><button id="theme">System</button></div>
+    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 92</span><button id="theme">System</button></div>
     <div class="plate" style="font-size:1.6rem">QuizAway</div>
     <p class="meta">Ein Ort kommt näher. Erst die eigene Theorie, dann die Geschichte. Ein Urteil je Frage – allein oder nach der Diskussion im Auto.</p>
     <!-- Spielart (Mike 28.10.): Quiz oder Reiseführer (die Geschichten werden beim Erreichen erzählt statt gefragt) -->
@@ -846,7 +846,15 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     if(!fahrt.vor) still();
     tonFreigeben(); fahrtLaufen();
   };
+  var wachSperre = null, wachStand = navigator.wakeLock ? '' : 'fehlt';
+  function wachHalten(){
+    try{
+      if(!navigator.wakeLock || document.hidden || (wachSperre && !wachSperre.released)) return;
+      navigator.wakeLock.request('screen').then(function(l){ wachSperre = l; wachStand = ''; }, function(){ wachStand = 'abgelehnt'; });
+    }catch(e){ wachStand = 'abgelehnt'; }
+  }
   function fahrtLaufen(){
+    wachHalten();
     rt = routeBauen(raum());
     route = fahrt.route && fahrt.route.coords ? routeAufbauen(fahrt.route.coords) : null;
     rtF = fahrt.fuss && fahrt.quelle === 'sim' && fahrt.weg && fahrt.weg.length > 1 ? wegBauen(fahrt.weg) : null;
@@ -870,6 +878,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     else if(sc === 's-frage' || sc === 's-leiter') unterbrechung();
     // mit dem Topf aller Gemeinden (über 10.000 Orte) nur alle 10 s speichern
     if(fahrt.raum !== 'alle' || (takt = (takt + 1) % 10) === 0) sichern('fahrt', fahrt);
+    if(takt === 0 || fahrt.raum !== 'alle') wachHalten();
   }, 1000);
   var takt = 0;
 
@@ -1092,6 +1101,8 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
       else if(fahrt.routeFehler) st += ' · ' + fahrt.routeFehler;
     }
     else st = 'Durchtippen · eigenes Tempo';
+    if(istPush() && wachStand) st += wachStand === 'fehlt' ? ' · ⚠ Bildschirm bitte selbst anlassen (Browser kann ihn nicht wach halten)'
+                                                         : ' · ⚠ Bildschirm kann ausgehen (Energiesparmodus?)';
     $('k-status').textContent = st;
     // Positionsmarke nur bei Simulation zwischen die Orte setzen
     var posGesetzt = fahrt.quelle !== 'sim' || !!fahrt.fuss;
@@ -1572,8 +1583,11 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   };
 
   // Bildschirm anlassen (unterwegs)
-  try{ if(navigator.wakeLock) navigator.wakeLock.request('screen').catch(function(){}); }catch(e){}
-  document.addEventListener('visibilitychange', function(){ try{ if(!document.hidden && navigator.wakeLock) navigator.wakeLock.request('screen').catch(function(){}); }catch(e){} });
+  // Seit Build 92 (Mike 30.11.): die Sperre wird gehalten und geprüft – bisher nur beim Laden und beim Zurückkommen angefordert;
+  // ging sie verloren (Energiesparmodus, Systemdialog), merkte es niemand. wachHalten() läuft bei Fahrtbeginn und alle 10 s im Takt;
+  // hält das Gerät die Sperre nicht, steht es in der Statuszeile.
+  wachHalten();
+  document.addEventListener('visibilitychange', wachHalten);
 
   // Für Tests von außen (Konsole): Zustand lesen
   window.QA_PROTO = { fahrt: function(){ return fahrt; }, fenster: FENSTER, route: function(){ return route; },
