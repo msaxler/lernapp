@@ -114,6 +114,10 @@ button:focus-visible{outline:3px solid var(--spine);outline-offset:2px}
 .choice .opt small{display:block;color:var(--muted);font-size:13px}
 .row{display:flex;gap:8px;flex-wrap:wrap}
 .row .opt{flex:1 1 30%;min-height:48px;justify-content:center}
+.treffer{position:absolute;left:0;right:0;top:100%;z-index:5;margin-top:4px;background:var(--surface);border:2px solid var(--accent);border-radius:12px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.treffer button{display:block;width:100%;text-align:left;padding:12px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--fg);font:inherit;min-height:48px}
+.treffer button:last-child{border-bottom:0} .treffer .leer{padding:12px;color:var(--muted)}
+.suche input.gewaehlt{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
 .tally{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
 .tally div{border:2px solid var(--line);border-radius:12px;padding:8px 4px}
 .tally b{display:block;font-family:var(--display);font-size:1.6rem;font-variant-numeric:tabular-nums;line-height:1.2}
@@ -133,7 +137,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   <section class="scr rail" id="s-start">
     <div class="top"><!-- Build-Nummer (Mike 2026-11-14): bei jeder Veröffentlichung hochzählen, damit ein veralteter Stand sofort auffällt;
          gleiche Zählung für quizaway.pages.dev und das Artifact (Build 75 = Artifact vom Handy, 76 = erster Stand aus dem Repo) -->
-    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 95</span><button id="theme">System</button></div>
+    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 96</span><button id="theme">System</button></div>
     <div class="plate" style="font-size:1.6rem">QuizAway</div>
     <p class="meta">Ein Ort kommt näher. Erst die eigene Theorie, dann die Geschichte. Ein Urteil je Frage – allein oder nach der Diskussion im Auto.</p>
     <!-- Spielart (Mike 28.10.): Quiz oder Reiseführer (die Geschichten werden beim Erreichen erzählt statt gefragt) -->
@@ -179,8 +183,17 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
         <button class="opt" data-route="1">Geplante Route<br><small>Orte entlang der Straße voraus</small></button>
       </div>
       <div class="row" id="route-orte" style="margin-top:8px" hidden>
-        <select id="route-von" aria-label="Start" style="flex:1 1 45%;min-height:44px;font:inherit;border:2px solid var(--line);border-radius:12px;background:var(--surface);color:var(--fg);padding:6px"></select>
-        <select id="route-bis" aria-label="Ziel" style="flex:1 1 45%;min-height:44px;font:inherit;border:2px solid var(--line);border-radius:12px;background:var(--surface);color:var(--fg);padding:6px"></select>
+        <!-- Suchfeld statt langer Liste (Mike 30.11.): Namen tippen, Treffer antippen; die select-Elemente halten nur noch den Wert -->
+        <div class="suche" style="flex:1 1 100%;position:relative">
+          <input id="route-von-suche" type="search" autocomplete="off" autocapitalize="words" enterkeyhint="done" placeholder="Start – Namen tippen" aria-label="Start suchen" style="width:100%;min-height:44px;font:inherit;border:2px solid var(--line);border-radius:12px;background:var(--surface);color:var(--fg);padding:6px">
+          <div id="route-von-treffer" class="treffer" hidden></div>
+          <select id="route-von" aria-label="Start" hidden></select>
+        </div>
+        <div class="suche" style="flex:1 1 100%;position:relative">
+          <input id="route-bis-suche" type="search" autocomplete="off" autocapitalize="words" enterkeyhint="done" placeholder="Ziel – Namen tippen" aria-label="Ziel suchen" style="width:100%;min-height:44px;font:inherit;border:2px solid var(--line);border-radius:12px;background:var(--surface);color:var(--fg);padding:6px">
+          <div id="route-bis-treffer" class="treffer" hidden></div>
+          <select id="route-bis" aria-label="Ziel" hidden></select>
+        </div>
       </div>
       <div class="note" id="route-info"></div>
     </div>
@@ -628,18 +641,50 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     gruppe('#route .opt', 'route', 'route', Number);
     $('route-wahl').hidden = wahlStart.quelle !== 'gps' || fuss;
     $('route-orte').hidden = !(wahlStart.quelle === 'gps' && wahlStart.route === 1 && !fuss);
-    if(!$('route-von').options.length){
+    if(!$('route-von').options.length){   // einmal beim ersten Zeichnen
+      var suchListe = null;
       var namen = ALLE.orte.filter(function(o){ return o.slug.indexOf('de:') !== 0; })
         .sort(function(a, b){ return a.name.localeCompare(b.name, 'de'); });
       ['route-von', 'route-bis'].forEach(function(id){
         $(id).innerHTML = '<option value="">' + (id === 'route-von' ? 'Start …' : 'Ziel …') + '</option>' +
           namen.map(function(o){ return '<option value="' + o.slug + '">' + o.name + '</option>'; }).join('');
         $(id).onchange = function(){ wahlStart[id === 'route-von' ? 'routeVon' : 'routeBis'] = this.value; sichern('wahl', wahlStart); };
+        // Suchfeld: Treffer, deren Name mit dem Getippten beginnt, zuerst; dann Treffer mitten im Namen; Umlaute egal (ä = ae = a)
+        var feld = $(id + '-suche'), liste = $(id + '-treffer');
+        var glatt = function(t){ return t.toLowerCase().replace(/ä/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u').replace(/ß/g, 'ss').replace(/ae/g, 'a').replace(/oe/g, 'o').replace(/ue/g, 'u').replace(/[^a-z0-9]/g, ''); };
+        // Gesucht wird in allen Orten (Mike 30.11.: „wenn die Orte nicht in der Liste sind“): Orte mit Geschichten zuerst, dann alle
+        // übrigen Städte und Gemeinden mit ihrem Kreis – für Start und Ziel zählen nur die Koordinaten
+        var key = id === 'route-von' ? 'routeVon' : 'routeBis';
+        var anzeige = function(o){ var g = o.slug.indexOf('de:') === 0 && o.grund; return o.name + (g && g.kreis && g.kreis[0] !== o.name ? ' (' + g.kreis[0] + ')' : (!g && o.ortsteil ? ' (Ortsteil)' : '')); };
+        var waehlen = function(o){
+          wahlStart[key] = o ? o.slug : ''; sichern('wahl', wahlStart);
+          feld.value = o ? anzeige(o) : ''; feld.classList.toggle('gewaehlt', !!o); liste.hidden = true; if(o) feld.blur();
+          $('route-info').textContent = routeInfoText();
+        };
+        feld.oninput = function(){
+          var q = glatt(feld.value);
+          if(wahlStart[key]){ wahlStart[key] = ''; sichern('wahl', wahlStart); feld.classList.remove('gewaehlt'); $('route-info').textContent = routeInfoText(); }
+          if(!q){ liste.hidden = true; return; }
+          if(!suchListe) suchListe = ALLE.orte.map(function(o){ return { o: o, g: glatt(o.name), p: o.slug.indexOf('de:') === 0 ? 1 : 0 }; })
+                                              .sort(function(a, b){ return a.p - b.p || a.o.name.localeCompare(b.o.name, 'de'); });
+          var vorn = [], mitte = [];
+          suchListe.forEach(function(e){ var i = e.g.indexOf(q); if(i === 0) vorn.push(e.o); else if(i > 0 && q.length >= 3) mitte.push(e.o); });
+          var tr = vorn.concat(mitte).slice(0, 8);
+          liste.innerHTML = ''; liste.hidden = false;
+          if(!tr.length){ liste.innerHTML = '<div class="leer">Keine Stadt oder Gemeinde mit diesem Namen – Ortsteile bitte über ihre Gemeinde suchen</div>'; return; }
+          tr.forEach(function(o){ var b = document.createElement('button'); b.type = 'button'; b.textContent = anzeige(o);
+            b.onpointerdown = function(ev){ ev.preventDefault(); }; b.onclick = function(){ waehlen(o); }; liste.appendChild(b); });
+        };
+        feld.onfocus = function(){ feld.select(); };
+        // Enter nimmt den ersten Treffer; Verlassen des Felds schließt die Liste (ein angefangener Name ohne Wahl bleibt ungewählt)
+        feld.onkeydown = function(ev){ if(ev.key === 'Enter'){ var b = liste.querySelector('button'); if(b && !liste.hidden) b.click(); else feld.blur(); } };
+        feld.onblur = function(){ setTimeout(function(){ liste.hidden = true; }, 150); };
+        feld._zeigen = function(){ var o = wahlStart[key] ? ALLE.orte.filter(function(x){ return x.slug === wahlStart[key]; })[0] : null; feld.value = o ? anzeige(o) : ''; feld.classList.toggle('gewaehlt', !!o); };
       });
     }
     $('route-von').value = wahlStart.routeVon || ''; $('route-bis').value = wahlStart.routeBis || '';
-    $('route-info').textContent = wahlStart.quelle === 'gps' && wahlStart.route === 1
-      ? 'Die Route wird beim Start einmal vom Routendienst geholt (Auto-Straßen, dafür kurz Netz nötig). Orte bis 1 km neben der Route kommen der Reihe nach; Orte in unmittelbarer Nähe immer.' : '';
+    ['route-von', 'route-bis'].forEach(function(id){ if(document.activeElement !== $(id + '-suche')) $(id + '-suche')._zeigen(); });
+    $('route-info').textContent = routeInfoText();
     gruppe('#sim-tempo .opt', 'kmh', 'kmh', Number);
     gruppe('#sim-faktor .opt', 'f', 'f', Number);
     $('sim-wahl').hidden = wahlStart.quelle !== 'sim';
@@ -870,6 +915,12 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
       if(!navigator.wakeLock || document.hidden || (wachSperre && !wachSperre.released)) return;
       navigator.wakeLock.request('screen').then(function(l){ wachSperre = l; wachStand = ''; }, function(){ wachStand = 'abgelehnt'; });
     }catch(e){ wachStand = 'abgelehnt'; }
+  }
+  function routeInfoText(){
+    if(!(wahlStart.quelle === 'gps' && wahlStart.route === 1)) return '';
+    var fehlt = !wahlStart.routeVon ? 'Start' : !wahlStart.routeBis ? 'Ziel' : wahlStart.routeVon === wahlStart.routeBis ? 'ein anderes Ziel' : '';
+    return (fehlt ? 'Noch ' + fehlt + ' wählen: Namen tippen und einen Treffer antippen. ' : '')
+      + 'Die Route wird beim Start einmal vom Routendienst geholt (Auto-Straßen, dafür kurz Netz nötig). Orte bis 1 km neben der Route kommen der Reihe nach; Orte in unmittelbarer Nähe immer.';
   }
   function fahrtLaufen(){
     wachHalten();
