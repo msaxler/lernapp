@@ -133,7 +133,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   <section class="scr rail" id="s-start">
     <div class="top"><!-- Build-Nummer (Mike 2026-11-14): bei jeder Veröffentlichung hochzählen, damit ein veralteter Stand sofort auffällt;
          gleiche Zählung für quizaway.pages.dev und das Artifact (Build 75 = Artifact vom Handy, 76 = erster Stand aus dem Repo) -->
-    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 94</span><button id="theme">System</button></div>
+    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 95</span><button id="theme">System</button></div>
     <div class="plate" style="font-size:1.6rem">QuizAway</div>
     <p class="meta">Ein Ort kommt näher. Erst die eigene Theorie, dann die Geschichte. Ein Urteil je Frage – allein oder nach der Diskussion im Auto.</p>
     <!-- Spielart (Mike 28.10.): Quiz oder Reiseführer (die Geschichten werden beim Erreichen erzählt statt gefragt) -->
@@ -763,6 +763,11 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
         // Sprung-Kette (Mike 30.11. im Zug: „immer noch gelegentlich GPS springt“): ein einzelner Ausreißer bleibt draußen; stimmen
         // aber drei Fixe hintereinander am neuen Ort überein (untereinander kein Sprung), war die alte Position falsch oder es gab
         // ein Funkloch – dann gilt der neue Ort, die Richtung wird neu aufgebaut
+        // Mobilfunk-Ortung (Protokoll 30.11.: im Zug kein Satellitenempfang, die Position steht 30–90 s auf einem Funkmast und
+        // springt dann 4–7 km weiter): gegen den letzten Fix sieht jeder Mastwechsel wie ein Sprung aus. Bei groben Fixen zählt
+        // deshalb das Tempo über die lange Basis (ältester grober Fix der letzten 180 s, mindestens 30 s alt)
+        if(sprung && grob && grobFixe.length && now - grobFixe[0].t >= 30
+           && Math.max(0, Math.hypot(q.x - grobFixe[0].x, q.y - grobFixe[0].y) - c.accuracy - grobFixe[0].genau) / (now - grobFixe[0].t) <= FENSTER.gps_sprung_max) sprung = false;
         if(sprung){
           var kl = sprungKette[sprungKette.length - 1];
           if(kl && Math.max(0, Math.hypot(q.x - kl.x, q.y - kl.y) - c.accuracy - kl.genau) / Math.max(1, now - kl.t) <= FENSTER.gps_sprung_max) sprungKette.push({ x: q.x, y: q.y, t: now, genau: c.accuracy });
@@ -884,7 +889,10 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   var fixPos = null, schaetzPos = null;
   function posFortschreiben(){
     if(fahrt.quelle !== 'gps' || fahrt.fuss) return;
-    if(pos !== schaetzPos){ fixPos = pos; fixPos.emp = Date.now() / 1000; }   // neuer Fix vom Gerät
+    if(pos !== schaetzPos){   // neuer Fix vom Gerät; steht er grob auf demselben Punkt (Funkmast), läuft die Uhr der Schätzung weiter
+      var gleich = fixPos && pos.genau > FENSTER.gps_genau_max && Math.hypot(pos.x - fixPos.x, pos.y - fixPos.y) < 50;
+      pos.emp = gleich ? fixPos.emp : Date.now() / 1000; fixPos = pos;
+    }
     var dt = Math.min(90, Date.now() / 1000 - fixPos.emp);
     if(dt < 2 || !(fixPos.hx || fixPos.hy) || fixPos.v * 3.6 < FENSTER.still_kmh){ pos = schaetzPos = fixPos; return; }
     pos = schaetzPos = Object.assign({}, fixPos, { x: fixPos.x + fixPos.hx * fixPos.v * dt, y: fixPos.y + fixPos.hy * fixPos.v * dt, geschaetzt: Math.round(dt) });
@@ -1087,7 +1095,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   function fahrtReihe(){
     var alle = fahrt.orte.map(function(_, i){ return i; });
     if(fahrt.raum !== 'alle') return alle;
-    var gesp = alle.filter(function(i){ var f = fahrt.orte[i]; return (f.karten && f.karten.length) || f.zustand === 'aktiv'; })
+    var gesp = alle.filter(function(i){ var f = fahrt.orte[i]; return (f.karten && f.karten.length) || f.steckGehoert || f.zustand === 'aktiv'; })
                    .sort(function(a, b){ return (fahrt.orte[a].ev.start || 0) - (fahrt.orte[b].ev.start || 0); });
     var voraus = alle.filter(function(i){
       var f = fahrt.orte[i], l = f.lage;
@@ -1136,7 +1144,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     // die Position steht an der Grenze dazwischen
     var reihe = fahrtReihe(), gpsGrenze = -1;
     if(fahrt.quelle === 'gps' && fahrt.raum === 'alle')
-      gpsGrenze = reihe.filter(function(i){ var f = fahrt.orte[i]; return (f.karten && f.karten.length) || f.zustand === 'aktiv'; }).length;
+      gpsGrenze = reihe.filter(function(i){ var f = fahrt.orte[i]; return (f.karten && f.karten.length) || f.steckGehoert || f.zustand === 'aktiv'; }).length;
     var gpsMarke = '<div class="stop"><i class="pin pos"></i><small>' + (fahrt.fuss ? 'Du bist hier' : 'Du bist hier' + (pos && !gpsGrob ? ' · ' + Math.round(pos.v * 3.6) + ' km/h' : '')) + '</small>'
                  + (orientText && orientBis > uhr() ? '<small style="display:block">' + orientText + '</small>' : '') + '</div>';
     reihe.forEach(function(i, k){
@@ -1145,7 +1153,8 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
       if(!posGesetzt && rt.ortS[i] > fahrt.sim.s){ h += '<div class="stop"><i class="pin pos"></i><small>Position</small></div>'; posGesetzt = true; }
       var n = (f.ergebnisse || []).length, tr = (f.ergebnisse || []).filter(function(x){ return x === 'hit'; }).length;
       var erz = (f.ergebnisse || []).filter(function(x){ return x === 'erzaehlt'; }).length;
-      if(n && erz === n){ cls = 'hit'; zus = n === 1 ? 'eine Geschichte gehört' : n + ' Geschichten gehört'; }   // Reiseführer: kein „0 von 2 richtig“
+      if(!n && f.steckGehoert){ cls = 'hit'; zus = 'Steckbrief gehört'; }
+      else if(n && erz === n){ cls = 'hit'; zus = n === 1 ? 'eine Geschichte gehört' : n + ' Geschichten gehört'; }   // Reiseführer: kein „0 von 2 richtig“
       else if(n){ cls = tr * 2 >= n - erz ? 'hit' : ''; zus = tr + ' von ' + (n - erz) + ' richtig'; }
       else if(f.zustand === 'ausgefallen'){ cls = 'skip'; zus = 'passiert – antippen zum Nachspielen'; blass = true; }
       else if(f.zustand === 'skip'){ cls = 'skip'; zus = 'übersprungen'; blass = true; }
@@ -1327,16 +1336,17 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     // drei, sonst weniger und lieber weiter mit dem nächsten Ort“. Rund 30 s je Geschichte; „Mehr zu …“ bringt weiter zwei.
     var i = fahrt.aktiv, o = raum().orte[i], f = fahrt.orte[i], karten = [];
     var n = fahrt.fuss ? 1 : wie === 'mehr' ? 2 : geschichtenZahl(i);
-    var ersteHier = !(f.karten && f.karten.length);
+    var ersteHier = !(f.karten && f.karten.length) && !f.steckGehoert;
     // Zeitbudget (Mike 30.11., Brandenburg: „eher zu viel“): rund eine Minute Vorlesen je Ort (ERZAEHL_ZEICHEN, etwa 14 Zeichen
     // je Sekunde), der Steckbrief zählt mit; mindestens eine Geschichte, höchstens n
-    // Steckbrief unterwegs kurz (Mike 30.11., Güsen: „Ortsporträt sicher über eine Minute, dann noch eine Story“): nur die ersten
-    // drei Facetten – Lage, Geschichte, Alltag; Freizeit, Verkehr und Wahl bleiben dem Antippen auf der Fahrtkarte
-    var steckKurz = ersteHier && o.steckbrief && o.steckbrief.length ? o.steckbrief.slice(0, 3).map(function(s){ return s.text; }).join(' ') : '';
+    // Steckbrief und Budget (Mike 30.11., Güsen und Burg: „Steckbrief über 60 Sekunden ist OK, dann aber keine zusätzliche Story“):
+    // der Steckbrief kommt ganz; danach nur Geschichten, die noch ins Budget passen – nach einem langen Steckbrief also keine.
+    // Ohne Steckbrief (ältere Orte, zweiter Besuch, „Mehr zu …“) mindestens eine Geschichte.
+    var steckKurz = ersteHier && o.steckbrief && o.steckbrief.length ? o.steckbrief.map(function(s){ return s.text; }).join(' ') : '';
     var budget = ERZAEHL_ZEICHEN - steckKurz.length;
     while(karten.length < n && freieKarten(i).length){
       var k = karteWaehlen(i), kl = ((k.charakteristikum || '') + erzaehltext(k)).length;
-      if(karten.length && kl > budget) break;
+      if((karten.length || steckKurz) && kl > budget) break;
       budget -= kl;
       karten.push(k); f.karten = (f.karten || []).concat([k.id]); f.ergebnisse = (f.ergebnisse || []).concat(['erzaehlt']);
       (gespielt[fahrt.raum] = gespielt[fahrt.raum] || []).push(k.id);
@@ -1347,7 +1357,9 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     var pushText = wie === 'push' ? 'Ort in Sicht' : wie === 'jetzt' ? 'Jetzt' : '';
     if(fahrt.fuss && pushText) pushText = karten[0] && karten[0].punkt ? 'Hier: ' + karten[0].punkt[2] : 'Du bist in ' + o.name;
     var teile = [];
-    if(steckKurz) teile.push(steckKurz);
+    if(steckKurz){ teile.push(steckKurz); f.steckGehoert = true;
+      if(!karten.length) fahrt.log.push({ ort: o.slug, name: o.name, karte: 'steckbrief', familie: '-', sorte: 'Steckbrief', status: 'erzaehlt', wie: wie || 'weiter',
+                                          fahrzeit: istPush() ? Math.round(uhr()) : null, vorlesen: !!fahrt.vor, zeit: new Date().toISOString() }); }
     karten.forEach(function(k){
       var kopf = k.charakteristikum ? k.charakteristikum.charAt(0).toUpperCase() + k.charakteristikum.slice(1).replace(/[.]$/, '') + '. ' : '';
       teile.push(kopf + erzaehltext(k));
@@ -1516,7 +1528,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   // Wie es nach der Auflösung weitergeht (v0.3.1 §1a, §5): steht ein anderer Ort an, endet dieser nach der Frage;
   // sonst im Dreierblock weiter; nach drei „Noch mehr zu diesem Ort?“
   function auflBar(){
-    var f = fahrt.orte[aktuell.i], o = aktuell.ort, n = f.karten.length;
+    var f = fahrt.orte[aktuell.i], o = aktuell.ort, n = (f.karten || []).length;
     var rest = freieKarten(aktuell.i).length;
     var w = istPush() ? wartender(aktuell.i) : -1;
     var letzterPull = !istPush() && fahrt.pos + 1 >= fahrt.orte.length;
