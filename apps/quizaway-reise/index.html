@@ -133,7 +133,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   <section class="scr rail" id="s-start">
     <div class="top"><!-- Build-Nummer (Mike 2026-11-14): bei jeder Veröffentlichung hochzählen, damit ein veralteter Stand sofort auffällt;
          gleiche Zählung für quizaway.pages.dev und das Artifact (Build 75 = Artifact vom Handy, 76 = erster Stand aus dem Repo) -->
-    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 90</span><button id="theme">System</button></div>
+    <span class="sp">Feldtest-Prototyp · Spielkonzept v0.3.1 · Build 91</span><button id="theme">System</button></div>
     <div class="plate" style="font-size:1.6rem">QuizAway</div>
     <p class="meta">Ein Ort kommt näher. Erst die eigene Theorie, dann die Geschichte. Ein Urteil je Frage – allein oder nach der Diskussion im Auto.</p>
     <!-- Spielart (Mike 28.10.): Quiz oder Reiseführer (die Geschichten werden beim Erreichen erzählt statt gefragt) -->
@@ -865,7 +865,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     var sc = aktivScreen();
     // nach „Karte“ aus einer Frage heraus ruhen die Pushs kurz, damit man abschließen oder wählen kann (Mike 28.10.: am Ziel
     // kam nach jedem „Gleich“ sofort der nächste Ort, ein Beenden war nicht möglich)
-    if(sc === 's-karte'){ var w = fahrt.pushPause > uhr() ? -1 : wartender(-1); if(w >= 0) ortStarten(w, 'push'); else karteZeichnen(); }
+    if(sc === 's-karte'){ var w = fahrt.pushPause > uhr() ? -1 : wartender(-1); if(w >= 0) ortStarten(w, 'push'); else { orientierung(); karteZeichnen(); } }
     else if(sc === 's-aufl'){ if(!fuehrerWeiter()) auflBar(); }
     else if(sc === 's-frage' || sc === 's-leiter') unterbrechung();
     // mit dem Topf aller Gemeinden (über 10.000 Orte) nur alle 10 s speichern
@@ -971,6 +971,32 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   // mindestens die Pause des Takts her ist (TAKT) – bei über 10.000 Gemeinden käme sonst fast jeden Kilometer einer (Test 2026-10-07)
   // Vorrang (Mike 2026-10-07): ist ein Ort mit Geschichten-Karten in Sicht, wartet die Grundversorgung
   var geschichteInSicht = false;
+  // Orientierung nach langer Stille (Mike 30.11.): wurde im Reiseführer ORIENT_STILLE Sekunden nichts vorgelesen und ist kein
+  // Geschichten-Ort in Sicht, kommt ein Satz zum größten Ort ohne Porträt bis ORIENT_KM seitlich – „Rechts liegt Ziesar, 3 Kilometer
+  // entfernt, rund 2.400 Einwohner, Landkreis Potsdam-Mittelmark.“ Keine Karte, kein Bildschirmwechsel; Takt „Ruhig“ bleibt still.
+  var ORIENT_STILLE = 420, ORIENT_M = 5000, orientText = '', orientBis = 0;
+  function orientierung(){
+    if(fahrt.modus !== 'fuehrer' || fahrt.fuss || fahrt.quelle === 'pull' || TAKT[fahrt.takt || 'dicht'] === Infinity) return;
+    var now = uhr();
+    if(!fahrt.orientAb) fahrt.orientAb = now;
+    if(now - Math.max(fahrt.orientAb, fahrt.letzterPush || 0, fahrt.letzterTon || 0) < ORIENT_STILLE) return;
+    if(geschichteInSicht || !pos || !(pos.hx || pos.hy) || pos.v * 3.6 < FENSTER.still_kmh || fahrt.quelle === 'sim') return;
+    var best = -1, bestEw = 0, schon = fahrt.orientiert = fahrt.orientiert || {};
+    fahrt.orte.forEach(function(f, i){
+      if(f.slug.indexOf('de:') !== 0 || schon[f.slug] || !f.lage || f.lage.dist > ORIENT_M) return;
+      var g = raum().orte[i].grund; if(g && g.ew > bestEw){ bestEw = g.ew; best = i; }
+    });
+    if(best < 0) return;
+    var o = raum().orte[best], g = o.grund, q = xy(o.lat, o.lon, rt.ref), dx = q.x - pos.x, dy = q.y - pos.y;
+    var quer = dx * pos.hy - dy * pos.hx, km = Math.max(1, Math.round(Math.hypot(dx, dy) / 1000));
+    var wo = Math.abs(quer) < 700 ? 'Hier liegt ' + g.name : (quer > 0 ? 'Rechts' : 'Links') + ' liegt ' + g.name + ', ' + (km === 1 ? 'einen Kilometer' : km + ' Kilometer') + ' entfernt';
+    var kreis = g.kreis && !g.kreis[1] && g.kreis[0] !== g.name ? ', ' + (/kreis/i.test(g.kreis[0]) ? '' : 'Kreis ') + g.kreis[0] : '';
+    orientText = wo + ', rund ' + rund(g.ew) + ' Einwohner' + kreis + '.';
+    orientBis = now + 90; schon[f_slug(best)] = 1; fahrt.letzterTon = now;
+    ereignis('orientierung', f_slug(best));
+    sprich(orientText);
+  }
+  function f_slug(i){ return fahrt.orte[i].slug; }
   function grundDarf(f, now){
     if(f.slug.indexOf('de:') !== 0) return true;
     var pause = TAKT[fahrt.takt || 'dicht'];
@@ -1074,7 +1100,8 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     var reihe = fahrtReihe(), gpsGrenze = -1;
     if(fahrt.quelle === 'gps' && fahrt.raum === 'alle')
       gpsGrenze = reihe.filter(function(i){ var f = fahrt.orte[i]; return (f.karten && f.karten.length) || f.zustand === 'aktiv'; }).length;
-    var gpsMarke = '<div class="stop"><i class="pin pos"></i><small>' + (fahrt.fuss ? 'Du bist hier' : 'Du bist hier' + (pos && !gpsGrob ? ' · ' + Math.round(pos.v * 3.6) + ' km/h' : '')) + '</small></div>';
+    var gpsMarke = '<div class="stop"><i class="pin pos"></i><small>' + (fahrt.fuss ? 'Du bist hier' : 'Du bist hier' + (pos && !gpsGrob ? ' · ' + Math.round(pos.v * 3.6) + ' km/h' : '')) + '</small>'
+                 + (orientText && orientBis > uhr() ? '<small style="display:block">' + orientText + '</small>' : '') + '</div>';
     reihe.forEach(function(i, k){
       var f = fahrt.orte[i], o = ortVon(f.slug), cls = 'todo', zus = '', blass = false;
       if(k === gpsGrenze) h += gpsMarke;
@@ -1294,7 +1321,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     sichern('fahrt', fahrt); sichern('gespielt', gespielt);
     auflBar(); show('s-aufl');
     sprich((pushText ? pushText + '. ' : '') + o.name + '. ' + teile.join(' '));
-    zurKarteNachErzaehlung();
+    zurKarteNachErzaehlung(); fahrt.letzterTon = uhr();
   }
   // Reiseführer unterwegs (Mike 30.11.: „bleibt stehen, wechselt nicht zur Fahrtkarte“ · „ich will beim Reiseführer gar nichts
   // klicken“): der Takt (jede Sekunde) prüft auf dem Erzähl-Bildschirm, ob das Vorlesen fertig ist. Wartet schon der nächste Ort,
