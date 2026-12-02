@@ -1,381 +1,664 @@
 ID: 104-kirchheim-teck/001
-ENTITÄT: mahnmal
+ENTITÄT: denkmal
 BEZEICHNUNG: Mahnmal zum Gedenken an die zivilen Opfer des Nationalsozialismus
-ORTSTEIL_BEZUG: Kirchheim
+FACETTE: GESCHICHTE
 QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Historisches/Denkmal | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  kuenstler: Monika Majer
-  standort_detail: Alter Friedhof, unter einer Blutbuche
-  material: Metallstangen, rostige Spruchbänder
-  raumtyp: begehbarer Raum
-  zeitraum_gedenkbereich: 1933-1945
-  opferkategorien_texte: psychisch Kranke (Grafeneck), Behinderte (Grafeneck), Kinder (Luftangriffe), russische Kriegsgefangene, Zigeuner, Lehrer (politisch), Zwangssterilisierte, Frauen (Flucht), polnische Zwangsarbeiter, Pfarrer (Widerstand), Kommunisten, Juden, Homosexuelle, KZ-Häftlinge (Auschwitz), Asoziale
-  finanzierung: Sockelbetrag Stadt, Unterstützung Verschönerungsverein, Kirchen, Spenden
+  standort: Alter Friedhof unter einer Blutbuche
   blickachse: zum Soldatendenkmal
-  angrenzung: Gräber russischer Zwangsarbeiter
+  anlage_komponenten: Metallstangen mit sich überlagernden rostigen Spruchbändern
+  künstler: Monika Majer
+  zeitraum_opfer: 1933-1945
+  beschreibung: begehbarer Raum zur Auseinandersetzung mit Schicksalen ziviler Opfer
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 104-kirchheim-teck/002
-ENTITÄT: friedhof
-BEZEICHNUNG: Alter Friedhof
-ORTSTEIL_BEZUG: Kirchheim
-QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Historisches/Denkmal | Gemeinde-Webseite
+ENTITÄT: altstadt
+DESIGNAT: Historische Altstadt von Kirchheim unter Teck
+FACETTE: LAGE
+QUELLE: https://www.kirchheim-teck.de/de/Wirtschaft-Bauen/Planen-Bauen/Planen-und-Bauen-in-der-Altstadt | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  enthaelt: Mahnmal, Soldatendenkmal, Gräber russischer Zwangsarbeiter
-  besonderheit: Blutbuche im Friedhof
+  denkmalschutzstatus: Gesamtanlage gemäß § 19 DSchG geschützt
+  bedeutung_fuer_ort: Wahrzeichen der Stadt mit Schloss, Martinskirche, Kornhaus, Bastion, Fachwerkrathaus
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 104-kirchheim-teck/003
-ENTITÄT: gedenksteine
-BEZEICHNUNG: Stolpersteine
-ORTSTEIL_BEZUG: Kirchheim
-QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  anzahl: 14
-  material: Messing
-  standort_typ: vor dem letzten selbstgewählten Wohnort
-  zweck: Gedenken an Opfer des Nationalsozialismus
-  angebracht_im_pflaster: true
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 104-kirchheim-teck/004
-ENTITÄT: ort
-BEZEICHNUNG: Kirchheim unter Teck
-QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/Fruehgeschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erstgenannt: 960
-  originalname_960: Chiricheim
-  verfuegung: Königsurkunde Otto des Großen
-  empfaenger_960: Bischof Hartbert von Chur
-  menschliche_spuren_beginn: ca. 5000 v.Chr.
-IST_VERMUTLICH_AKTUELL: true
-GUELTIG_AB: 960
 VERTRAUEN_EXTRAKTION: 0.95
 ---
-ID: 104-kirchheim-teck/005
-ENTITÄT: kirche
-BEZEICHNUNG: Martinskirche
-ORTSTEIL_BEZUG: Kirchheim
-QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte | Gemeinde-Webseite
+ID: 104-kirchheim-teck/003
+ENTITÄT: museum
+BEZEICHNUNG: Literarisches Museum im Max-Eyth-Haus
+FACETTE: FREIZEIT
+QUELLE: https://www.kirchheim-teck.de/de/Freizeit-Tourismus/Aktiv-Sehenswert/In-Kirchheim-unter-Teck/Museen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beschreibung: Teil des Altstadtkerns, malerischer Akzent
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  gebaeude: Max-Eyth-Haus
+  baujahr_gebaeude: um 1540
+  gebaeude_funktion_urspruenglich: Lateinschule
+  superlativ: ältestes Fachwerkhaus der Innenstadt (neben dem Schloss)
+  gebaeude_umwidmung_datum: 1923
+  gebaeude_umwidmung_grund: Geburtsort Max Eyth
+  museum_eroeffnung: 1994
+  schwerpunkt: Max Eyth (1836-1906) als Dichter und Ingenieur
+  erdgeschoss_ausstellung: Werke Johann Simon Kerner (1755-1830), Botaniker
+  personen_gewuerdigt: Max Eyth, Hermann Kurz (1813-1873), Hans Bethge (1876-1946), Hermann Hesse (1877-1962)
+  bedeutung_fuer_ort: erinnert an Kirchheimer Literaten und Schriftsteller
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 104-kirchheim-teck/004
+ENTITÄT: museum
+BEZEICHNUNG: Feuerwehrmuseum Kirchheim
+FACETTE: FREIZEIT
+QUELLE: https://www.kirchheim-teck.de/de/Freizeit-Tourismus/Aktiv-Sehenswert/In-Kirchheim-unter-Teck/Museen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  flaeche: 780 Quadratmeter
+  betrieb: ehrenamtlich
+  schwerpunkte: historische Feuerwehrtechnik, alte Ausrüstungen
+  ausstellungsstuecke_besonderheit: Magirus-Dampfspritze von 1908, Hansa-Lloyd-Löschfahrzeug von 1937
+  superlativ: weltweit einzigartige Exponate zur historischen Feuerwehrtechnik
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 104-kirchheim-teck/005
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Kirchheim
+FACETTE: LAGE
+QUELLE: https://www.kirchheim-teck.de/de/Freizeit-Tourismus/Aktiv-Sehenswert/In-Kirchheim-unter-Teck/Museen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1538-1560
+  architekturstil: Renaissance
+  original_zweck: herzogliche Residenz und Festung
+  funktion_17_19_jhdt: Witwensitz für württembergische Herzoginnen
+  anzahl_herzoginnen: 6
+  heutige_nutzung: Sitz des Pädagogischen Fachseminars seit 1947
+  traeger: Staatliche Schlösser und Gärten Baden-Württembergs
+  bedeutung_fuer_ort: Wahrzeichen, beherrschte Stadtbild über Jahrhunderte
+  komponenten: herzogliche Wohnräume für Besucher, Kasematten, Graben, Bastion
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 104-kirchheim-teck/006
-ENTITÄT: gebaeude
-BEZEICHNUNG: Rathaus
-ORTSTEIL_BEZUG: Kirchheim
-QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/Mittelalter-und-Neuzeit | Gemeinde-Webseite
+ENTITÄT: strasse
+BEZEICHNUNG: Deutsche Fachwerkstraße
+FACETTE: FREIZEIT
+QUELLE: https://www.kirchheim-teck.de/radfahren | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bautyp: Fachwerkbau
-  bauzeit: 1722-1728
-  qualitaetsaussage: eines der schoensten Fachwerkbauten
-  standort: Marktplatz
-  grund_standortwechsel: herzogliche Regierung stellte alten Platz nicht mehr zur Verfuegung
-  alter_standort: Straßenkreuz (Markt-/Max-Eyth-Str.)
-GUELTIG_AB: 1722
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+  route_art: ausgeschilderter Radweg
+  laenge: ca. 540 Kilometer
+  anzahl_fachwerkstadte: 24
+  verlauf: Mosbach am Neckar bis Meersburg
+  position_kirchheim: südlicher Teil, östliche Strecke
+  beschreibung: verbindet Fachwerkstädte miteinander
+  bedeutung_fuer_ort: Kirchheim als Etappenpunkt einer überregionalen Route
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
 ---
 ID: 104-kirchheim-teck/007
-ENTITÄT: schloss
-BEZEICHNUNG: Schloss
-ORTSTEIL_BEZUG: Kirchheim
-QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/Mittelalter-und-Neuzeit | Gemeinde-Webseite
+ENTITÄT: kunstweg
+BEZEICHNUNG: Kirchheimer Kunstweg
+FACETTE: FREIZEIT
+QUELLE: https://www.kirchheim-teck.de/Geschichten-unter-Teck | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  befestigung: Kasematten, Graben, Bastion
-  funktion_frueh: Sitz des württembergischen Hofes
-  funktion_spaeter: Witwensitz (17. Jh. bis spätes 19. Jh.)
-  bewohnerinnen: Sechs Herzoginnen
-  errichtung_grund: Erhebung Kirchheims zur Landesfestung
-GUELTIG_AB: 1534
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+  beschreibung: Sammlung zeitgenössischer Werke
+  kuenstler: deutsche und internationale Künstler
+  orte: Innenstadt und Ötlingen
+  gueltig_ab: 2004
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 104-kirchheim-teck/008
-ENTITÄT: burg
-BEZEICHNUNG: Burg Teck
-ORTSTEIL_BEZUG: Kirchheim
-QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/Mittelalter-und-Neuzeit | Gemeinde-Webseite
+ENTITÄT: markt
+BEZEICHNUNG: Wollmarkt
+FACETTE: GESCHICHTE
+QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/Historische-Maerkte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erste_nennung: 1152
-  erste_nennung_quelle: Urkunde Friedrich Barbarossas
-  status_1525: Ruine
-  grund_zerstaerung: Bauernkrieg
-  funktion: Herrschafts- und Verwaltungsmittelpunkt der Zähringer
-GUELTIG_BIS: 1525
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.93
+  gueltig_ab: 1819
+  gueltig_bis: 1914
+  bedeutung_original: größter Wollmarkt in Süddeutschland
+  konkurrenz_geschlagen: Göppingen, Cannstatt
+  zeit_jahr: Woche von Johanni (24. Juni)
+  festcharakter: Riesenfest mit Schulfrei für Kinder
+  superlativ: bedeutendster Markt in Kirchheims Geschichte
+  grund_bedeutung: trieb Industrialisierung voran, Textilindustrie
+  beschreibung: in Markttagen fast so viele Fremde wie Einwohner
+  gueltig_ab_wiederbelebung: 2010 historischer Markt wiederbelebt
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 104-kirchheim-teck/009
-ENTITÄT: geschlechtsreihe
-BEZEICHNUNG: Herzöge von Teck
-QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/Mittelalter-und-Neuzeit | Gemeinde-Webseite
+ENTITÄT: markt
+BEZEICHNUNG: Märzenmarkt
+FACETTE: FREIZEIT
+QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/Historische-Maerkte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gruender: Adalbert (Sohn Bertolds IV. der Zähringer)
-  gründungsjahr_eigenbezeichnung: 1187
-  stammburg: Burg Teck
-  herkunft: Erbaufteilung nach Bertolds IV. Tod 1186
-  charakterisierung: kein eigentliches Herzogtum, kleine territoriale Basis
-  spatere_entwicklung: verlieren schrittweise ihre Herrschaft ab 14. Jh., veräußern bis 1381 komplette Herrschaft
-  neue_residenz: Mindelheim (bayerisch Schwaben)
-GUELTIG_AB: 1187
-GUELTIG_BIS: 1381
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
+  termin: erster Montag des Monats März
+  dauer: viertägig
+  komponenten: großer Vergnügungspark auf dem Ziegelwasen
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 104-kirchheim-teck/010
 ENTITÄT: markt
-BEZEICHNUNG: Wollmarkt / Landeswollmarkt
-ORTSTEIL_BEZUG: Kirchheim
+BEZEICHNUNG: Gallusmarkt
+FACETTE: FREIZEIT
 QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/Historische-Maerkte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  betriebszeit: 1819-1914
-  standort: Freihofareal
-  superlativ: groesster Wollmarkt in Sueddeutschland
-  konkurrenzvergleich: schlug Göppingen und Cannstatt aus dem Felde
-  saisonalitaet: Woche von Johanni (24. Juni)
-  charakter: Riesenfest
-  bedeutung_lokal: schulfrei fuer Kinder
-  arbeitskraefte: Wolltreppler (Kinder/beduerftige), die Wolle in Säcken festzustampften
-  nachbelebung: 2010 als historischer Markt wiederbelebt
-GUELTIG_AB: 1819
-GUELTIG_BIS: 1914
-GUELTIG_AB: 2010
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  termin: erster Montag des Monats November
+  dauer: viertägig
+  komponenten: Vergnügungspark
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 104-kirchheim-teck/011
-ENTITÄT: eisenbahn
-BEZEICHNUNG: Privateisenbahnlinie Unterboihingen - Kirchheim
-QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/Industrialisierung | Gemeinde-Webseite
+ENTITÄT: ort
+BEZEICHNUNG: Kirchheim unter Teck
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
 EIGENSCHAFTEN:
-  erbaujahr: 1864
-  superlativ: erste Privatbahn Württembergs
-  uebernahme_oeffentlich: 1899
-  nachfolgelinie: Strecke Kirchheim - Oberlenningen (ab 1899 staatlich)
-  folgen: zog Metall verarbeitende Industrie in die Stadt
-GUELTIG_AB: 1864
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
+  lage_absolut: ca. 25 km südöstlich von Stuttgart
+  lage_regional: Region Stuttgart, europäische Metropolregion Stuttgart
+  lage_relativ: Albvorland der mittleren Schwäbischen Alb
+  rang_landkreis: drittgrößte Stadt des Landkreises Esslingen
+  funktion: Mittelzentrum für umliegende Gemeinden
+  status_ab: 1956 Große Kreisstadt
+  verwaltungsgemeinschaft: mit Dettingen unter Teck und Notzingen
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 104-kirchheim-teck/012
-ENTITÄT: institution
-BEZEICHNUNG: Stadarchiv
-ORTSTEIL_BEZUG: Kirchheim
-QUELLE: https://www.kirchheim-teck.de/stadtarchiv/Aussergewoehnliche-Quellen-zur-Stadtgeschichte- | Gemeinde-Webseite
+ENTITÄT: ort
+DESIGNAT: Kirchheim unter Teck
+FACETTE: ALLTAG
+QUELLE: https://www.kirchheim-teck.de/de/Wirtschaft-Bauen/Wirtschaftsstandort/Zahlen,-Daten,-Fakten | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  funktion: Gedaechtnis der Stadt
-  bestaende: zentrale Akten, Bänder, Pläne, Fotografien, Urkunden
-  thema: Geschichte Kirchheims unter Teck und dessen Entwicklung
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  bevoelkerung: 42324
+  stand_bevoelkerung: 30.09.2025
+  auslaender_anzahl: 6652
+  markungs_flaeche: 4047 Hektar
+  bevoelkerungsdichte: 991 Einwohner pro Quadratkilometer
+  arbeitslosenquote: 4.8%
+  vermoeglichst_beschaeftigte_am_wohnort: 17711
+  einpendler_anzahl: 13848
+  auspendler_anzahl: 12048
+  versicherungspflichtig_beschaeftigte: 19514
+  betriebe_anzahl: 2265
+  hebesatz_gewerbesteuer: 390
+  hebesatz_grundsteuer_a: 225
+  hebesatz_grundsteuer_b: 203
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 104-kirchheim-teck/013
-ENTITÄT: veranstaltungsreihe
-BEZEICHNUNG: Geschichte(n) unter Teck
-ORTSTEIL_BEZUG: Kirchheim
-QUELLE: https://www.kirchheim-teck.de/Geschichten-unter-Teck | Gemeinde-Webseite
+ENTITÄT: ort
+DESIGNAT: Kirchheim unter Teck
+FACETTE: INFRA
+QUELLE: https://www.kirchheim-teck.de/de/Wirtschaft-Bauen/Wirtschaftsstandort/Zahlen,-Daten,-Fakten | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  charakter: unterhaltsame und lehrreiche Vortragsreihe
-  leiter: Dr. Frank Bauer (Stadtarchivar)
-  thema_fruehsemester_2026: Ur- und Frühgeschichte, Besiedlung der Region
-  ort: Büchereisaal (2. OG)
-  teilnahmegebuehr: kostenfrei
-  anmeldung_erforderlich: ja
-GUELTIG_AB: 2026
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  lage_autobahn: direkt an der Autobahn A8 (Karlsruhe-Stuttgart-München)
+  anschlussstellen: Kirchheim-West und Kirchheim-Ost
+  fahrzeit_messe_flughafen_stuttgart: 15 Minuten
+  bahnanbindung: S1-Linie Stuttgart
+  neckarhafen_entfernung: 7 Kilometer Plochingen
+  bundesstrasse: 297 (Lorch-Tübingen)
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 104-kirchheim-teck/014
-ENTITÄT: person
-BEZEICHNUNG: Christoph Gottlieb Breining
-QUELLE: https://www.kirchheim-teck.de/stadtarchiv/Aussergewoehnliche-Quellen-zur-Stadtgeschichte- | Gemeinde-Webseite
+ENTITÄT: ort
+DESIGNAT: Kirchheim unter Teck
+FACETTE: ALLTAG
+QUELLE: https://www.kirchheim-teck.de/de/Wirtschaft-Bauen/Wirtschaftsstandort/Zahlen,-Daten,-Fakten | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lebensdaten: 1822-1902
-  geburtsort: Kirchheim unter Teck
-  vater: Georg Friedrich Breining (Webermeister)
-  spaetere_taetigkeit: Lehrer in Bissingen und Schorndorf
-  werk: Lebenserinnerungen (verfasst spaete 1890er Jahre fuer Kinder und Enkel)
-  inhalt_werk: Detailaufnahme des biedermeierlichen Kirchheim der 1820er und 1830er Jahre
-  besonderheit: persoenliche Erinnerungen und Anekdoten, Alltagsszenen
-GUELTIG_AB: 1822
-GUELTIG_BIS: 1902
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 104-kirchheim-teck/015
-ENTITÄT: person
-BEZEICHNUNG: Philipp Jakob Manz
-QUELLE: https://www.kirchheim-teck.de/Geschichten-unter-Teck | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  lebensdaten: 1861-1936
-  beruf: Architekt
-  spezialisierung: Fabrik- und Industriearchitektur
-  zeitraum_schaffen: Jahrhundertwende und erste Jahrzehnte 20. Jh.
-  geografischer_fokus: deutscher Suedwesten
-  bedeutung: Ikonischer Status in der Architekturgeschichte
-  bezug_kirchheim: hier nahm sein Aufstieg seinen Anfang
-  fuehrung: 31.10.2026 Fuehrung zum Werk
-GUELTIG_AB: 1861
-GUELTIG_BIS: 1936
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 104-kirchheim-teck/016
-ENTITÄT: person
-BEZEICHNUNG: Ernst Heinrich Heinkel
-QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/Kirchheimer-Strassen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  lebensdaten: 1888-1958
-  geburtsort: Grubach (heute Remshalden)
-  todeort: Stuttgart
-  ausbildung: Maschinenbaustudium TH Stuttgart ab 1907
-  wendepunkt: Zeuge Absturz Zeppelin LZ4 in Echterdingen, wandte sich Flugmaschinenbau zu
-  erste_erfahrungen: mit Friedrich Münzer in dessen Werkstatt, Bau Flugapparat
-  albatros: Wechsel 1912, konstruierte Albatros B.II, Eintritt erster Flugzeugtyp 1.WK
-  hansa_brandenburg: 1914 Werksdirektor
-  eigengruendung: 1922 Ernst-Heinkel-Flugzeugwerke in Rostock
-  wiederaufbau_nach_1wk: Versailler Vertrag kurzzeitig Produktionsstopp, dann Expansion
-  nsdap_eintritt: 1933
-  flugzeuge_ns: He 111
-  konflikte: haeufige Auseinandersetzungen mit Parteiführung, besonders SS
-  auszeichnung: 1937 Wehrwirtschaftsführer
-  kriegsproduktion: ca. 50.000 Mitarbeiter bei Kriegsbeginn, darunter Zwangsarbeiter und KZ-Häftlinge
-GUELTIG_AB: 1888
-GUELTIG_BIS: 1958
-IST_VERMUTLICH_AKTUELL: false
+  schlafgelegenheiten_anzahl: 637
+  uebernachtungen_anzahl: 53892
+  stand_uebernachtungen: 31.12.2023
+  auslaender_uebernachtungen_anzahl: 8487
+  aufenthaltsdauer_tage: 2.1
+IST_VERMUTUNG_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 104-kirchheim-teck/017
-ENTITÄT: organisation
-BEZEICHNUNG: NSDAP
-ORTSTEIL_BEZUG: Kirchheim
-QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/20.-Jahrhundert | Gemeinde-Webseite
+ID: 104-kirchheim-teck/015
+ENTITÄT: ort
+DESIGNAT: Kirchheim unter Teck
+FACETTE: GESCHICHTE
+QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  aktivitaet_anfang_1920er: Anhaenger bemerkbar
-  status_1923: Hochburg der rechten Bewegung in Württemberg
-  status_1931: relativ bedeutungslose politische Gruppierung
-  wahlleistung_1932_november: 35% der Stimmen
-  wahlleistung_1933_maerz: 49% der Stimmen
-  machtergreifung_1933: Eintritte sprunghaft
-  mitglieder_1945: 1228 Mitglieder in vier Ortsgruppen
-GUELTIG_AB: 1920
-GUELTIG_BIS: 1945
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  erstmennung_datum: 960
+  erstmennung_grund: Königsurkunde Ottos des Großen, übergabe an Bischof Hartbert von Chur
+  siedlung_frueheste_spuren: Jungsteinzeit
+  siedlung_kelten: belegt
+  siedlung_roemer: Römerstraßen Verbindung Kastell Köngen über Kastell Urspring
+  siedlung_alemannen: 3.-8. Jahrhundert, Reihengräberfriedhöfe
+  stadterhoebung_datum: um 1220/1230
+  stadterhoebung_vorbild: Freiburger Recht
+  stadtrecht_datum: 1261
+  marktrecht_datum: 1059
+  muenzstaette_datum: 1059
+  stadtmauer_datum: 1293
+  stadtsiegel_datum: 1295
+  grund_stadtsiegel: Wecken (Symbol Herzöge von Teck)
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 104-kirchheim-teck/016
+ENTITÄT: ort
+DESIGNAT: Kirchheim unter Teck
+FACETTE: GESCHICHTE
+QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/Mittelalter-und-Neuzeit | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  landesfestung_ab: 1534
+  landesfestung_grund: Herzog Ulrich Reformationspolitik
+  landesfestung_ausbauphasen: 1538-1541 große Befestigungsanlage, 1538-1560 Schloss
+  komponenten_befestigung: Stadtmauer, Zwingermauer, 4 Bastionen, Stadtgraben
+  stadt_abbau_befestigung_ab: Anfang 19. Jahrhundert
+  grund_abbau: Kriegstechnik moderner, Erhaltungskosten
+  stadtbrand_datum: 1690
+  stadtbrand_zerstoerungen: 257 Häuser, 114 Scheuern
+  stadtbrand_ueberlebende_gebaeude: nur 4 innerhalb Stadtmauern
+  stadtbrand_folge: Wiederaufbau nach herzoglicher Bauordnung (einheitliches Stadtbild)
+  rathaus_neubau_ab: 1722-1724
+  rathaus_grund_standortwechsel: herzogliche Regierung entzog alten Platz
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 104-kirchheim-teck/017
+ENTITÄT: ort
+DESIGNAT: Kirchheim unter Teck
+FACETTE: ALLTAG
+QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/Industrialisierung | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  industrialisierung_start: 19. Jahrhundert mit Textilgewerbe
+  industrialisierung_grund: Wollmarkt seit 1819
+  bahnverbindung_datum: 1864
+  bahnverbindung_name: erste Privatbahn Württembergs (Unterboihingen-Kirchheim)
+  bahnverbindung_folge: Ansiedlung Metall verarbeitende Industrie
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
 ---
 ID: 104-kirchheim-teck/018
-ENTITÄT: ortsteil
-BEZEICHNUNG: Ötlingen
+ENTITÄT: ort
+DESIGNAT: Kirchheim unter Teck
+FACETTE: GESCHICHTE
 QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/20.-Jahrhundert | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  verwaeltnis_gegenwaertig: Stadtteil von Kirchheim
-  eingemeindung: 1935
-GUELTIG_AB: 1935
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  nsdap_hochburg_1923: true
+  nsdap_wahlstimmen_nov_1932: 35%
+  nsdap_wahlstimmen_maerz_1933: 49%
+  nsdap_ortsgruppen_ab_1934: 4
+  nsdap_mitglieder_kriegsende: 1228
+  eingemeindungen_1935: Ötlingen und Lindorf
+  fluechtlinge_aufnahme_ab: 1945
+  fluechtlinge_aufnahme_bis: 1947
+  fluechtlinge_anzahl: ca. 7000
+  bevoelkerung_vor_fluechtlingen: ca. 13000
+  folgen_expansion: neue Industriegebiete, verbesserte Verkehr, Wohngebiete, Schulen, Sportstaetten
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
 ---
 ID: 104-kirchheim-teck/019
-ENTITÄT: ortsteil
-BEZEICHNUNG: Lindorf
-QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/20.-Jahrhundert | Gemeinde-Webseite
+ENTITÄT: ort_stadtteil
+DESIGNAT: Ötlingen
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
 EIGENSCHAFTEN:
-  verhaeltnis_gegenwaertig: Stadtteil von Kirchheim
-  eingemeindung: 1935
-GUELTIG_AB: 1935
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  entfernung_kirchheim_kern: ca. 2.5 Kilometer westlich
+  bevoelkerung: ca. 6400
+  markungs_flaeche: 375 Hektar
+  verbindung_kirchheim: durch Gewerbegebiet zusammengewachsen
+  erstmennung_datum: 788
+  erstmennung_quelle: Lorscher Codex
+  erstmennung_name: Adiningen
+  eingemeindung_datum: 1935
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
 ---
 ID: 104-kirchheim-teck/020
-ENTITÄT: ortsteil
-BEZEICHNUNG: Nabern
-QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/20.-Jahrhundert | Gemeinde-Webseite
+ENTITÄT: ort_stadtteil
+DESIGNAT: Lindorf
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
 EIGENSCHAFTEN:
-  verhaeltnis_gegenwaertig: Stadtteil von Kirchheim
-  eingemeindung: 1974-01-01
-GUELTIG_AB: 1974
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  entfernung_kirchheim_kern: ca. 2 Kilometer westlich (andere Seite A8)
+  bevoelkerung: ca. 1500
+  markungs_flaeche: 262 Hektar
+  erstmennung_datum: 1090
+  erstmennung_quelle: Bempflinger Vertrag
+  eingemeindung_datum: 1935
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
 ---
 ID: 104-kirchheim-teck/021
-ENTITÄT: ortsteil
-BEZEICHNUNG: Jesingen
-QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/20.-Jahrhundert | Gemeinde-Webseite
+ENTITÄT: ort_stadtteil
+DESIGNAT: Nabern
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
 EIGENSCHAFTEN:
-  verhaeltnis_gegenwaertig: Stadtteil von Kirchheim
-  eingemeindung: 1974-09-01
-GUELTIG_AB: 1974
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  entfernung_kirchheim_kern: ca. 4 Kilometer südöstlich
+  lage: am Fuß der Burg Teck
+  bevoelkerung: ca. 1900
+  markungs_flaeche: 443 Hektar
+  erstmennung_datum: 861
+  erstmennung_quelle: Schenkungsurkunde von Pfalzgraf Rudolf Alaholfinger
+  flugplatz: Verkehrslandeplatz Nabern als zweiter Flugplatz Kirchheims
+  eingemeindung_datum: 1974
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
 ---
 ID: 104-kirchheim-teck/022
-ENTITÄT: stadt
-BEZEICHNUNG: Kirchheim unter Teck
-QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/Mittelalter-und-Neuzeit | Gemeinde-Webseite
+ENTITÄT: ort_stadtteil
+DESIGNAT: Jesingen
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
 EIGENSCHAFTEN:
-  errichtung_stadt: um 1220/1230 durch Herzöge von Teck
-  stadtrecht_nachweise: 1249 Stadtbürger erwähnt, 1261 in Urkunde Dominikanerinnenkloster
-  stadtmauer: 1293
-  siegel_stadt: 1295 (Symbol Wecken - Herzöge von Teck)
-  marktrecht: vor 1059 vorhanden (Münzrecht setzt Marktrecht voraus)
-  typische_merkmale_ende_13jh: Stadtmauer, Kirchen, Klöster, Spital
-  uebergang_herrschaft: 1381 an Württemberg
-  errichtung_oberamtsstadt: nach 1381 durch Württemberg
-IST_VERMUTLICH_AKTUELL: true
-GUELTIG_AB: 1220
-VERTRAUEN_EXTRAKTION: 0.92
+  entfernung_kirchheim_kern: ca. 2 Kilometer südöstlich
+  bevoelkerung: ca. 3600
+  markungs_flaeche: 574 Hektar
+  erstmennung_datum: 769
+  erstmennung_quelle: Lorscher Codex
+  erstmennung_name: Osingen
+  superlativ: ältester schriftlich erwähnter Teilort von Kirchheim
+  eingemeindung_datum: 1974
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
 ---
 ID: 104-kirchheim-teck/023
-ENTITÄT: stadt
-BEZEICHNUNG: Kirchheim unter Teck
-QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/Mittelalter-und-Neuzeit | Gemeinde-Webseite
+ENTITÄT: kirche
+BEZEICHNUNG: Martinskirche
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
 EIGENSCHAFTEN:
-  errichtung_zur_landesfestung: 1534 durch Herzog Ulrich von Württemberg
-  grund_festung: nach 1519 Plünderung und Absetzung des Rates
-  reform: Einführung Reformation 1534
-  bauaktivitaeten_16jh_2h: rege (Kornhaus, Schloss mit Kasematten, Graben, Bastion)
-  wohlstand_16jh: relativ wohlhabend zu Beginn
-  auswirkungen_30krieg: Einquartierungen, Plünderung, Brandschatzung, Pest, massive Dezimierung Bevölkerung
-  lage_17_18jh: Franzoseneinfälle, Spanischer Erbfolgekrieg
-GUELTIG_AB: 1534
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+  erstmennung_datum: 960
+  neubau_errichtung: Mitte 15. Jahrhundert
+  architekturstil: Gotik
+  funktion: evangelische Hauptkirche der Stadt
+  superlativ: Dekanatskirche des Dekanats Kirchheim unter Teck
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
 ---
 ID: 104-kirchheim-teck/024
-ENTITÄT: stadt
-BEZEICHNUNG: Kirchheim unter Teck
-QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/20.-Jahrhundert | Gemeinde-Webseite
+ENTITÄT: kirche
+BEZEICHNUNG: St. Ulrich
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
 EIGENSCHAFTEN:
-  einwohner_1939: etwas ueber 13000
-  fluechtlinge_aufnahme: April 1945 - Ende 1947 annähernd 7000 Heimatvertriebene
-  wirtschaftlicher_aufschwung: folgende Jahrzehnte
-  neue_infrastruktur: Industriegebiete, verbesserte Verkehrsverhältnisse, Wohngebiete, Schulen, Sportstätten
-  projekte_beispiele: Industriegebiet Bohnau, Südumgehung, Bahnhofsverlegung, Wohngebiet Schafhof, Teck-Center mit Stadthalle, Schlossgymnasium
-  innenstadtsanierung: erhaelt Anerkennung fuer Erhalt historisch Gewachsenen
-  verwaltungsaenderungen_1973: Kreis Nürtingen aufgelöst, Sitz Landratsamt nach Esslingen
-  gemeindereform_1974: Eingliederung Nabern (01.01.1974), Jesingen (01.09.1974)
-  charakterisierung_gegenwaertig: gelungene Einheit von Stadt und Landschaft mit besonderer Atmosphäre, Stadt zum Zurückkehren, gutes Wohnklima
-GUELTIG_AB: 1939
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+  baujahr: 1910
+  konfession: katholisch
+  grund_bau: erste katholische Kirche seit Neuzeit
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 104-kirchheim-teck/025
-ENTITÄT: brand
-BEZEICHNUNG: Stadtbrand
-ORTSTEIL_BEZUG: Kirchheim
-QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/Mittelalter-und-Neuzeit | Gemeinde-Webseite
+ENTITÄT: kirche
+BEZEICHNUNG: Maria Königin
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
 EIGENSCHAFTEN:
-  ereignisdatum: 1690
-  zersterung: 257 Haeuser, 114 Scheuern
-  ueberlebende_gebaeude: 4 innerhalb der Stadtmauern
-  folgen: Wiederaufbau nach herzoglicher Bauordnung, vorschrift gleiche Stockwerkshöhe, keine Vorstöße/Erker
-  stadtbild_folge: typisches einheitliches Kirchheimer Stadtbild seit 300+ Jahren
-  rathaus_konflikt: Streit um Rathaus-Neubau bis 1722, herzogliche Regierung verweigerte alten Platz
-GUELTIG_AB: 1690
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.93
+  baujahr: 1967
+  konfession: katholisch
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/026
+ENTITÄT: gebaeude
+BEZEICHNUNG: Kornhaus
+FACETTE: LAGE
+QUELLE: https://www.kirchheim-teck.de/de/Freizeit-Tourismus/Aktiv-Sehenswert/In-Kirchheim-unter-Teck/Museen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: um 1550
+  lage: Kirchheimer Innenstadt
+  funktion_original: Kornhaus
+  funktion_heute: Kultureinrichtungen (Sachgebiet Museen, Kunstbeirat, VHS Kulturring, Kunstverein)
+  status_bau: vorübergehend geschlossen wegen Umbaumaßnahmen
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.80
+---
+ID: 104-kirchheim-teck/027
+ENTITÄT: gebaeude
+BEZEICHNUNG: Altes Haus
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: vor 1690
+  funktion_original: Stadttorherberge
+  superlativ: eines der ältesten Gebäude der Stadt (mit Max-Eyth-Haus)
+  grund_erhaeltung: überdauerte großen Stadtbrand 1690
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/028
+ENTITÄT: gebaeude
+BEZEICHNUNG: Rathaus Kirchheim
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1722-1724
+  baustil: Fachwerkbau
+  bewertung: zu den schönsten Fachwerkbauten zählend
+  features: Kassettendecke, Mondphasenuhr
+  grund_neubau: Verlegung nach Stadtbrand 1690
+  bedeutung_fuer_ort: Wahrzeichen der Stadt
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 104-kirchheim-teck/029
+ENTITÄT: gebaeude
+BEZEICHNUNG: Schlössle
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  baujahr_kern: 1427
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/030
+ENTITÄT: gebaeude
+BEZEICHNUNG: Wachthaus
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: einzigst erhaltenes von ehemals vier Wachthäusern
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+---
+ID: 104-kirchheim-teck/031
+ENTITÄT: gebaeude
+BEZEICHNUNG: Spital
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 14. Jahrhundert
+  vollname: Hl.-Geist-Spital
+  grund_stiftung_original: 1360 Herzog Friedrich von Teck
+  beschreibung: entwickelte sich zu einem der reichsten Spitäler in der Grafschaft Württemberg
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/032
+ENTITÄT: burg
+BEZEICHNUNG: Burg Teck
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  erstmennung_datum: 1152
+  erstmennung_quelle: Urkunde Friedrich Barbarossas
+  baujahr_ca: um 1060
+  funktion_original: Herrschafts- und Verwaltungsmittelpunkt Herzöge von Teck
+  status_1525: zur Ruine seit Bauernkrieg
+  lage: einige Kilometer südlich bei Owen (Teck)
+  bedeutung_fuer_ort: namensgebend für Stadt
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 104-kirchheim-teck/033
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Max Eyth
+FACETTE: GESCHICHTE
+QUELLE: https://www.kirchheim-teck.de/de/Freizeit-Tourismus/Aktiv-Sehenswert/In-Kirchheim-unter-Teck/Museen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geborensdatum: 06.05.1836
+  geburtsorstadt: Kirchheim unter Teck
+  sterbedatum: 1906
+  berufe: Ingenieur, Dichter
+  bedeutung_fuer_ort: namensgebend für Max-Eyth-Haus und Max-Eyth-Straße
+  eltern: Prof. Dr. Eduard Eyth (Oberpräzeptor der Lateinschule), Julie Eyth geb. v. Capoll
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 104-kirchheim-teck/034
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Konrad Widerholt
+FACETTE: GESCHICHTE
+QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geborensdatum: 20.04.1598
+  sterbedatum: 13.06.1667
+  wirkungsort: Kirchheim unter Teck
+  funktion: Festungskommandant Hohentwiel, ab 1650 Obervogt Kirchheim
+  bedeutung_fuer_ort: Festungsgeschichte, Gedenkmünze, Namensgebung Konrad-Widerholt-Halle
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 104-kirchheim-teck/035
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Henriette von Württemberg
+FACETTE: GESCHICHTE
+QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geborensdatum: 22.04.1780
+  sterbedatum: 02.01.1857
+  wirkungsort: Kirchheim unter Teck
+  funktion: Herzogin, Wohltäterin
+  beschreibung: hielt sich häufig in der Stadt auf, stiftete Wohltätiges
+  bedeutung_fuer_ort: Förderin der Stadt, soziales Wirken
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/036
+ENTITÄT: partnerstadt
+DESIGNAT: Rambouillet
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  stadt_land: Frankreich
+  stadtteilpartnerschaft_ab: 1967
+  grund_partnerschaft: kulturelle und wirtschaftliche Verbindung
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 104-kirchheim-teck/037
+ENTITÄT: partnerstadt
+DESIGNAT: Kalocsa
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  stadt_land: Ungarn
+  stadtteilpartnerschaft_ab: 1997
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/038
+ENTITÄT: partnerstadt
+DESIGNAT: Bački Petrovac
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  stadt_land: Serbien
+  stadtteilpartnerschaft_ab: 2017
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/039
+ENTITÄT: infrastruktur
+DESIGNAT: Bahnverbindung
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  strecke: Wendlingen nach Oberlenningen (Teckbahn)
+  bahnhoefe_haltepunkte: Kirchheim (Teck)-Ötlingen, Kirchheim (Teck), Kirchheim (Teck) Süd
+  s_bahn_linie: S1
+  s_bahn_takt: 30-Minuten-Takt
+  regional_bahn: stündlich bis Oberlenningen
+  gueterzug: mehrmals wöchentlich nach Dettingen
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 104-kirchheim-teck/040
+ENTITÄT: infrastruktur
+DESIGNAT: Flugplaetze
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Verkehrslandeplatz Nabern, Segelflugplatz Hahnweide
+  kommerziell_angeflogen: false
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/041
+ENTITÄT: infrastruktur
+DESIGNAT: Denkmalschutz_Rampe_Natter
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Startrampet für Raketenflugzeug Bachem Ba 349 Natter
+  baujahr: 1945
+  anzahl_urspruenglich: 3 Startrampen im Hasenholz-Wald
+  status_heute: 1 verbleibend öffentlich zugänglich
+  grund_abbau: Bauarbeiten S21
+  anmerkung: Startrampe auf Heuberg-Truppenübungsplatz in Militärsperrgebiet
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/042
+ENTITÄT: industrie
+DESIGNAT: Recaro
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  branche: Sitzhersteller
+  bedeutung_fuer_ort: bekanntes Unternehmen mit Sitz in Kirchheim
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/043
+ENTITÄT: industrie
+DESIGNAT: Leki
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  branche: Wander- und Skistockhersteller
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/044
+ENTITÄT: industrie
+DESIGNAT: Schempp-Hirth Flugzeugbau
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  branche: Flugzeugbau
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/045
+ENTITÄT: industrie
+DESIGNAT: Mosolf
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  branche: Logistik, Automobillogistik
+  hauptsitz: Kirchheim unter Teck
+  beschreibung: größte Unternehmen auf dem Gebiet der Automobillogistik in ganz Europa
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/046
+ENTITÄT: infrastruktur
+DESIGNAT: Medius Klinik Kirchheim
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  betten_anzahl: 435
+  mitarbeiter_anzahl: 900
+  beschreibung: größter Arbeitgeber in Kirchheim
+  grund: Kreiskrankenhaus des Landkreises Esslingen, psychiatrische Abteilung seit Februar 2017
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90

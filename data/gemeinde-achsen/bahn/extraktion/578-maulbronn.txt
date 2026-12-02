@@ -1,0 +1,555 @@
+ENTITÄT: ort
+BEZEICHNUNG: Maulbronn
+FACETTE: LAGE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Maulbronn | Wikipedia
+EIGENSCHAFTEN:
+  lage_region: Enzkreis, Baden-Württemberg
+  lage_detail: zwischen Vaihingen an der Enz und Bretten
+  region_kulturell: Region Nordschwarzwald
+  naturpark: Naturpark Stromberg-Heuchelberg
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Maulbronn
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://www.maulbronn.de/de/unsere-stadt/geschichte/maulbronn | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung_politische_gemeinde: 1838
+  grundung_grund: Gemeindebildungsvertrag mit Hoheits- und Steuererhebungsrechten
+  stadterhebung: 1886
+  bevoelkerung_bei_stadterhebung: 1170
+  bevoelkerung_1939: 1615
+  eingemeindung_schmie: 1970
+  zusammenschluss_zaisersweiher: 1975
+  bevoelkerung_aktuell: 6600
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Maulbronn
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
+QUELLE: https://www.maulbronn.de/de/unsere-stadt/stadt-maulbronn/kurzportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bevoelkerung: 6600
+  anteil_nichtdeutsche: 1000
+  arbeitsplaetze_vor_ort: 2000
+  besucher_jährlich: 260000
+  verkehrsanbindung_bahn: Stadtbahnhaltepunkt Maulbronn-West
+  verkehrsanbindung_autobahn: A8-Anschlussstellen Pforzheim Nord und Ost
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Kloster Maulbronn
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Maulbronn | Wikipedia
+EIGENSCHAFTEN:
+  grundung: 1147
+  grundung_grund: Schenkung des Bischofs von Speyer an Zisterzienserorden
+  status_weltkulturerbe: 1993
+  bedeutung_fuer_ort: hat die Stadt weltweit bekannt gemacht
+GUELTIG_AB: 1147
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Kloster Maulbronn
+FACETTE: KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://www.maulbronn.de/de/unsere-stadt/stadt-maulbronn/kurzportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  besucher_jaehrlich: 260000
+  besucher_herkunft: Deutschland und Ausland
+  unesco_weltkulturerbe: seit 1993
+  beschreibung: UNESCO-Weltkulturerbe Klosteranlage
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Bahnhof Maulbronn West
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Maulbronn | Wikipedia
+EIGENSCHAFTEN:
+  gründung: 1853
+  lage_zum_zentrum: ca. 3,5 km, im Wald
+  bahn_typ: Station an der Westbahn Bietigheim-Bissingen–Bruchsal
+  bahnstrecke_intern: Nebenbahn mit regulärer Personenverkehr bis 1973
+  bedeutung_fuer_ort: Anschluss an Württembergische Eisenbahn
+GUELTIG_AB: 1853
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Badesee Tiefer See
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: https://www.maulbronn.de/de/leben-wohnen/sport-freizeit/badesee-tiefer-see | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  anlage: von Zisterziensermönchen
+  zeitpunkt_anlage: vermutlich erste Hälfte 12. Jahrhundert
+  ursprungszweck: Wasserreservoir und Fischzucht
+  nutzung_als_badesee: seit 1898
+  status_2020: offener Badesee
+  status_2026: seit Januar unter Sanierung
+  gespeist_durch: Salzach (entspringt nordöstlich von Maulbronn)
+  bedeutung_fuer_ort: beliebter Treffpunkt
+GUELTIG_AB: 1898
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Evangelisches Seminar Maulbronn
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Maulbronn | Wikipedia
+EIGENSCHAFTEN:
+  begruendung: 1556
+  typ: evangelische Klosterschule
+  heutige_bezeichnung: Evangelisches Seminar
+  beschreibung: Gymnasium mit Internat für Klassen 9-12
+  beruehmt_schueler: Friedrich Hölderlin, Hermann Hesse, Johannes Kepler
+GUELTIG_AB: 1556
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Salzach-Gymnasium Maulbronn
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
+QUELLE: https://www.maulbronn.de/de/unsere-stadt/geschichte/maulbronn | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  grundung_gebaeude: 1890
+  erweiterungen: 1975, 1994
+  schueler: ca. 360
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Schule am Silahopp
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
+QUELLE: https://www.maulbronn.de/de/unsere-stadt/geschichte/maulbronn | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Grund- und Hauptschule mit Werkrealschulzug
+  grundung_gebaeude: Oktober 1964
+  erweiterungen: 1981, 2000
+  schueler: über 400
+  beschreibung: moderne Schule mit Ganztagesbetreuung
+GUELTIG_AB: 1964
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Kinderzentrum Maulbronn
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
+QUELLE: https://www.maulbronn.de/de/unsere-stadt/geschichte/maulbronn | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Spezialklinik für Kinderneurologie und Sozialpädiatrie
+  bekanntheit: bundesweit bekannt
+  angebote: Ambulanz und Fortbildungsbereich
+  bedeutung_fuer_ort: bekannte Fachklinik
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Schmie
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Schmie
+QUELLE: https://www.maulbronn.de/de/unsere-stadt/geschichte/schmie | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  grundung_vermutung: Karolingerzeit
+  urkundliche_erwaehnung_als_gauname: 788
+  urkundliche_erwaehnung_als_ort: 1308
+  herkunft_name: keltischer Flussname
+  grenzfunktion: bis 1504 württembergischer Grenzort zur Pfalz
+  geleitwechsel_station: Grenzstation zwischen Württemberg und Pfalz
+  eingemeindet: 1970
+  bevoelkerung_aktuell: ca. 800
+GUELTIG_AB: 788
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Dorfmuseum Schmie (Steinhauerstube)
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: Schmie
+QUELLE: https://www.maulbronn.de/de/unsere-stadt/geschichte/schmie | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  untergebracht_in: Altes Rathaus von 1563
+  bezeichnung: Steinhauerstube - Das Dorfmuseum
+  beschreibung: Dorfmuseum
+GUELTIG_AB: 1563
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Zaisersweiher
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Zaisersweiher
+QUELLE: https://www.maulbronn.de/de/unsere-stadt/geschichte/zaisersweiher | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  grundung: Karolingerzeit
+  urkundliche_erwaehnung: 1100 in Stiftungsurkunde Kloster Sinsheim
+  urspruenglicher_name: Ceidolfeswilare
+  klostervereinigung: 1975 (1. Januar)
+  bevoelkerung_bei_vereinigung: ca. 1300
+  bevoelkerung_aktuell: ca. 1600
+  begruender_vermutung: Grundherr der Kraichgaufamilie Zaisolfe
+GUELTIG_AB: 1100
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Eppinger Linien
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Maulbronn | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Verteidigungslinie aus dem späten 17. Jahrhundert
+  zeitpunkt: Ende 17. Jahrhundert
+  zweck: Schutz gegen französische Truppen
+  verlauf_maulbronn: Teilstück im Wald
+GUELTIG_AB: 1670
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Kunstsammlung Heinrich
+FACETTE: KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Maulbronn | Wikipedia
+EIGENSCHAFTEN:
+  typ: Kunstmuseum
+  traeger: Stiftung der Stadt Maulbronn
+  schwerpunkt: Berliner Malerei 1970er-1980er Jahre
+  untergebracht_in: ehemaliges Wirtschaftsgebäude des Klosters
+  urspruengliche_funktion: Scheune mit Viehställen und Heuböden
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Freizeitexpress Kloster Maulbronn
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
+QUELLE: https://www.maulbronn.de/de/wirtschaft-bauen-umwelt/mobilitaet/freizeitexpress-kloster-maulbronn | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Ausflugszug
+  beschreibung: verbindet Klosterstadt mit Bahnhof Maulbronn West
+  strecke: Tübingen/Horb/Nagold/Calw/Pforzheim nach Maulbronn
+  betrieb_zeitpunkt: Sonn- und Feiertags Mai bis Mitte Oktober, diverse Festwochenenden
+  anschlussbahnhof: Maulbronn West (Anschlüsse von/nach Mühlacker, Stuttgart, Bretten, Bruchsal)
+  besonderheit: Fahrradmitnahme möglich
+  bezug_literatur: auf Spuren Hermann Hesses
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Weinanbau
+FACETTE: WIRTSCHAFT
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Maulbronn | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: frühestes wirtschaftliches Standbein
+  lage_weinstraße: an der Württemberger Weinstraße
+  lagen: Reichshalde, Eilfingerberg, Klosterstück
+  großlage: Stromberg, Bereich Württembergisch Unterland
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Weinlage Maulbronner Eilfingerberg
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Maulbronn | Wikipedia
+EIGENSCHAFTEN:
+  anlage: von Zisterziensermönchen
+  zeitpunkt_anlage: vor ca. 850 Jahren
+  herkunft_name: Sage der "eilf Finger" in Fastenzeiten
+  boden_typ: in der Region selten zu findender Bodentyp
+  bewertung: als wertvollste Rebhügel des ganzen Landes eingestuft
+GUELTIG_AB: 1150
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Maulbronner Schilfsandstein (Natursteinabbau)
+FACETTE: WIRTSCHAFT
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Maulbronn | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Naturstein, seit Zisterziensern abgebaut
+  entwicklung_ab: um 1871 Neustart Bauperiode
+  auswirkung: explosionsartiger Wirtschaftsaufschwung
+  export: weit über die Region hinaus
+  beschaeftigung: Steinhauerbetriebe wie Firma Burrer
+  bedeutung_heute: untergeordnete Rolle
+GUELTIG_AB: 1871
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Städtepartnerschaft Valdahon
+FACETTE: POLITIK
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Maulbronn | Wikipedia
+EIGENSCHAFTEN:
+  partnerstadt: Valdahon, Frankreich
+  beschreibung: Partnerschaft
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Skulpturenweg Maulbronn
+FACETTE: KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Maulbronn | Wikipedia
+EIGENSCHAFTEN:
+  grundung: 2011
+  lage: Talaue der Salzach
+  anzahl_skulpturen: 8
+  kuenstler: ueberregional bekannte Künstler
+GUELTIG_AB: 2011
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Stromberg-Murrtal-Radweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Maulbronn | Wikipedia
+EIGENSCHAFTEN:
+  typ: Landes-Radfernweg
+  laenge: 166 km
+  verbindung: von Karlsruhe nach Gaildorf
+  durchfuehrung: Rheinradweg mit Kocher-Jagst-Radweg verbindend
+  passagen_maulbronn: von Neulingen über Kleinvillars, Maulbronn, Stadtteil Zaisersweiher nach Vaihingen/Enz
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Eppinger-Linien-Weg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: Witness aus OpenStreetMap; bestätigt durch https://www.maulbronn.de/de/leben-wohnen/sport-freizeit/badesee-tiefer-see | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge: 75 km
+  typ: Fernwanderweg
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Hügelland-Wanderweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: Witness aus OpenStreetMap
+EIGENSCHAFTEN:
+  typ: Wanderweg
+  region: Hügelland
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Sportzentrum Maulbronn
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
+QUELLE: https://www.maulbronn.de/de/leben-wohnen/sport-freizeit/sportstaetten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ausstattung: 2 Rasenfußballplätze, Leichtathletik-Kampfbahn, Tartanplatz für Volleyball/Basketball/Handball, Hochsprunganlage, Weitsprung- und Werferanlage
+  nutzung: Austragungsplatz für Wettkämpfe und Turniere
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: karakteristikum
+BEZEICHNUNG: Sporthalle Schefenacker
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
+QUELLE: https://www.maulbronn.de/de/leben-wohnen/sport-freizeit/sportstaetten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: große in 3 Teilbereiche abtrennbare Sporthalle
+  ausstattung: Tribünenbereich
+  nutzung: Schulen, Vereine, Wettkämpfe und Turniere
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Mimar-Sinan-Moschee
+FACETTE: KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Maulbronn | Wikipedia
+EIGENSCHAFTEN:
+  traeger: DITIB
+  gruendung: 2001
+  gebetsraum: 750 m²
+  minarett_hoehe: 19 m
+GUELTIG_AB: 2001
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: bürgermeister
+BEZEICHNUNG: Aaron Treut
+FACETTE: POLITIK
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Maulbronn | Wikipedia
+EIGENSCHAFTEN:
+  amtsantritt: 1. Juli 2023
+  wahl_ergebnis: 69,7 Prozent
+  wahl_datum: 2. April 2023
+  partei: parteilos
+  vorgaenger: Andreas Felchle
+GUELTIG_AB: 2023
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Wochenmarkt Klosterhof
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG:
+QUELLE: https://www.maulbronn.de/de/wirtschaft-bauen-umwelt/handel-wochenmarkt-einkaufen/seite-1/suche | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Markt mit regionalen Produkten
+  ort: Klosterhof
+  oeffnungstag: Mittwoch
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Verein mit überörtlicher Bekanntheit – Maulbronner Kammerchor
+FACETTE: KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Maulbronn | Wikipedia
+EIGENSCHAFTEN:
+  sitz: Kloster Maulbronn
+  beschreibung: Maulbronner Kammerchor mit überörtlicher Bekanntheit
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Badesee Tiefer See
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://www.maulbronn.de/de/leben-wohnen/sport-freizeit/badesee-tiefer-see | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  referenz_literatur: Hermann Hesse schrieb 1891 an Eltern über den See
+  bedeutung_fuer_hesse: "Spiegelfläche" als Naturerleben
+  bevoelkerung_nutzer: Einheimische und Gäste
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8

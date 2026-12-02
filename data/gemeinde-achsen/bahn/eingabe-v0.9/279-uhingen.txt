@@ -1,0 +1,987 @@
+ZIELORT: Uhingen (Stadt)
+LAGE: 32 km östlich von Stuttgart (Luftlinie, Ortsmitte zu Stadtmitte)
+ARTIKEL: Uhingen
+
+GRUNDDATEN:
+  landkreis: Göppingen  [dewiki Infobox]
+  bundesland: Baden-Württemberg  [dewiki Infobox]
+  einwohner: 14.203  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 24,79  [Wikidata P2046; Altbestand staedte.json]
+  dichte_ew_km2: 573  [berechnet aus Einwohner und Fläche]
+  kfz: GP (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 295 | 292  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json; Altbestand geo.sqlite (GeoNames 2820407)]
+  naechste_grossstadt: Stuttgart, 32 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  km_landeshauptstadt: Stuttgart, 32 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json)]
+  plz: 73062–73066  [Wikidata P281]
+  vorwahl: 07161, 07163  [Wikidata P473]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: CDU 30,3 %, AfD 26,2 %, SPD 14,6 %, GRÜNE 9,1 %, FDP 5,6 %, Die Linke 5,1 %; Wahlbeteiligung 82,9 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 83,4 % im Bundesland (Ort 82,9 %, Abstand 0,5 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+  buergermeister: Matthias Wittlinger (CDU) — AKTUALITÄT NICHT GEPRÜFT  [dewiki Infobox, Stand 2026-10-13]
+
+ZEUGEN (OpenStreetMap, Gemeindegrenze; belegt nur, dass es die Sache gibt):
+  Bahnhof: Uhingen
+  Museum: Heimatmuseum im Berchtoldshof
+  Aussicht: Panoramablick
+  Aussicht: Uhinger Aussicht
+  Aussicht: Sparwieser Seniorenschaukel
+  Burg/Denkmal: Alfons Waggershauser
+  Burg/Denkmal: Schloss Filseck
+  Gipfel: Diegelsberger Platte (463 m)
+  Gewässer: Fils
+  Sportstätte: Filseckhalle (multi)
+  Sportstätte: Haldenberg-Sporthalle (multi;swimming)
+  Sportstätte: Turnhalle TGV Holzhausen
+  Sportstätte: Tennisclub (tennis)
+  Betrieb: Kolberg Percussion GmbH
+  Betrieb: Gotthold Haller Spedition GmbH
+  Betrieb: Helmut Rossmanith GmbH
+  Betrieb: Eulenhof
+  Betrieb: blechMonster
+  Betrieb: Karl Neubrand GmbH
+  Betrieb: Stäbler GmbH
+  Betrieb: UMA
+  Bad: Freibad Uhingen
+  Bad: Schwimmsportzentrum Achim Gall
+  Freizeit: Haldenberg Stadion (multi)
+  Kultur: Uditorium (seit 2004)
+  Schutzgebiet: Charlottensee
+  Radweg: Filstalroute
+  Radweg: Östliche Schurwaldroute
+  Radweg: Route der Industriekultur im Filstal
+
+PLAN:
+  Karte 1: FACETTE ALLTAG (Ersatz: FREIZEIT), Geschichte, D, wahre Option an Stelle 1
+  Karte 2: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 2
+  Karte 3: FACETTE FREIZEIT (Ersatz: ALLTAG), Geschichte, D, wahre Option an Stelle 3
+  Karte 4: FACETTE INFRA (Ersatz: LAGE), Geschichte, A, wahre Option an Stelle 4
+  Karte 5: FACETTE LAGE (Ersatz: GESCHICHTE), Geschichte, A, wahre Option an Stelle 1
+  Karte 6: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, B, Lüge an Stelle 3
+  Karte 7: FACETTE INFRA, Klassiker, EIGENSCHAFT einwohner: Einwohnerzahl (Ersatz: Fläche der Gemarkung), C, wahre Spanne an Stelle 3
+  Zusatzkarten 8 bis 10 (nur wenn FAKTEN es hergeben): je ein weiteres Charakteristikum, Facette frei, Familie A, B oder D, auf einem bisher ungenutzten Fakt; Stelle der Lösung frei, aber anders als bei der Karte davor
+
+LETZTER_PIN: Ebersbach an der Fils (Stadt)
+  landkreis: Göppingen  [dewiki Infobox]
+  einwohner: 15.550  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 26,26  [Wikidata P2046; Altbestand staedte.json]
+  kfz: GP (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 292 | 280  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json; Altbestand geo.sqlite (GeoNames 2933959)]
+  naechste_grossstadt: Stuttgart, 26 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  bahnhof: Bahnhof Ebersbach (Fils)  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: CDU 33,1 %, AfD 19,3 %, SPD 16 %, GRÜNE 10,8 %, Die Linke 6,7 %, FDP 5,6 %; Wahlbeteiligung 83,3 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 83,4 % im Bundesland (Ort 83,3 %, Abstand 0,1 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+
+FAHRT: Wiehre, Waldsee, Altstadt, Stühlinger, Neuburg, Herdern, Zähringen, Brühl, Oberau, Haslach, Sankt Georgen, Vauban, Weingarten, Betzenhausen, Mooswald, Landwasser, Lehen, Rieselfeld, Dietenbach, Opfingen, Tiengen, Munzingen, Waltershofen, Ebnet, Littenweiler, Kappel, Merzhausen, Au, Horben, Günterstal, Ebringen, Schallstadt, Bad Krozingen, Staufen, Heitersheim, Müllheim, Waldkirch, Hochdorf, Gundelfingen, Denzlingen, Glottertal, March, Umkirch, Gottenheim, Merdingen, Bötzingen, Eichstetten, Vörstetten, Reute, Teningen, Bahlingen, Riegel, Endingen, Ihringen, Vogtsburg, Oberrotweil, Achkarren, Burkheim, Bischoffingen, Bickensohl, Oberbergen, Schelingen, Sasbach, Leiselheim, Wyhl, Forchheim, Breisach, Gündlingen, Niederrimsingen, Oberrimsingen, Kirchzarten, Stegen, St. Peter, St. Märgen, Oberried, Buchenbach, Höllental, Hinterzarten, Breitnau, Titisee, Titisee-Neustadt, Feldberg, Schluchsee, Lenzkirch, Eisenbach, Friedenweiler, Löffingen, Bräunlingen, Hüfingen, Donaueschingen, Bad Dürrheim, Villingen-Schwenningen, Tuningen, Rottweil, Oberndorf am Neckar, Sulz am Neckar, Empfingen, Horb am Neckar, Eutingen im Gäu, Bondorf, Gäufelden, Herrenberg, Kayh, Altingen, Breitenholz, Entringen, Pfäffingen, Poltringen, Reusten, Ammerbuch, Tübingen, Unterjesingen, Hagelloch, Weststadt, Waldhäuser Ost, Bebenhausen, Lustnau, Pfrondorf, Südstadt, Derendingen, Weilheim, Kilchberg, Bühl, Hirschau, Dettenhausen, Kirchentellinsfurt, Kusterdingen, Gomaringen, Dußlingen, Wurmlingen, Rottenburg am Neckar, Starzach, Emmendingen, Kenzingen, Herbolzheim, Ringsheim, Rust, Ettenheim, Mahlberg, Kippenheim, Lahr, Friesenheim, Hohberg, Offenburg, Appenweier, Renchen, Achern, Ottersweier, Bühl, Sinzheim, Baden-Baden, Rastatt, Muggensturm, Durmersheim, Ettlingen, Karlsruhe, Weingarten, Stutensee, Graben-Neudorf, Waghäusel, Hockenheim, Schwetzingen, Mannheim, Ladenburg, Weinheim, Laudenbach, Heppenheim, Bensheim, Zwingenberg, Seeheim-Jugenheim, Darmstadt, Langen, Neu-Isenburg, Frankfurt am Main, Rüsselsheim, Weiterstadt, Groß-Gerau, Bischofsheim, Mainz, Wiesbaden, Walluf, Eltville am Rhein, Oestrich-Winkel, Geisenheim, Rüdesheim am Rhein, Lorch, Kaub, St. Goarshausen, Kestert, Kamp-Bornhofen, Osterspai, Braubach, Lahnstein, Vallendar, Andernach, Weißenthurm, Koblenz, Rhens, Spay, Boppard, St. Goar, Oberwesel, Bacharach, Niederheimbach, Trechtingshausen, Bingen, Ingelheim, Alzey, Bodenheim, Nackenheim, Nierstein, Oppenheim, Guntersblum, Osthofen, Worms, Frankenthal, Ludwigshafen, Speyer, Landau, Bruchsal, Knittlingen, Maulbronn, Illingen, Vaihingen an der Enz, Ludwigsburg, Karlsbad, Remchingen, Pforzheim, Niefern-Öschelbronn, Wurmberg, Heimsheim, Rutesheim, Leonberg, Sindelfingen, Leinfelden-Echterdingen, Stuttgart, Esslingen am Neckar, Ostfildern, Denkendorf, Wendlingen am Neckar, Plochingen, Kirchheim unter Teck, Weilheim an der Teck, Aichelberg, Ebersbach an der Fils, Uhingen, Göppingen, Eislingen/Fils, Süßen, Gingen an der Fils, Kuchen, Gruibingen, Mühlhausen im Täle, Drackenstein, Geislingen an der Steige, Merklingen, Nellingen, Amstetten, Dornstadt, Ulm, Neu-Ulm, Elchingen, Nersingen, Leipheim, Günzburg, Offingen, Burgau, Jettingen-Scheppach, Zusmarshausen, Horgau, Dinkelscherben, Adelsried, Gessertshausen, Diedorf, Neusäß, Gersthofen, Augsburg, Friedberg, Kissing, Mering, Dasing, Adelzhausen, Odelzhausen, Althegnenberg, Mammendorf, Mammendorf, Maisach, Sulzemoos, Bergkirchen, Olching, Gröbenzell, Dachau, Karlsfeld, Pasing, München, Geisingen, Immendingen, Engen, Singen, Radolfzell am Bodensee, Stockach, Bodman-Ludwigshafen, Überlingen, Uhldingen-Mühlhofen, Meersburg, Friedrichshafen, Eriskirch, Langenargen, Kressbronn am Bodensee, Nonnenhorn, Wasserburg (Bodensee), Lindau, Sigmarszell, Hergatz, Wangen im Allgäu, Leutkirch im Allgäu, Aitrach, Memmingen, Mindelheim, Türkheim, Bad Wörishofen, Buchloe, Igling, Landsberg am Lech, Greifenberg, Inning am Ammersee, Wörthsee, Gilching, Germering, Eching, Neufahrn bei Freising, Hallbergmoos, Freising, Moosburg an der Isar, Allershausen, Kranzberg, Würzburg, Veitshöchheim, Thüngersheim, Zellingen, Himmelstadt, Karlstadt, Gemünden am Main, Lohr am Main, Partenstein, Heigenbrücken, Laufach, Hösbach, Goldbach, Aschaffenburg, Kahl am Main, Großkrotzenburg, Hanau, Maintal, Offenbach am Main, Kist, Helmstadt, Marktheidenfeld, Wertheim, Weibersbrunn, Stockstadt am Main, Seligenstadt, Obertshausen, Kelsterbach, Raunheim, Niedernhausen, Idstein, Hünfelden, Limburg an der Lahn, Elz, Diez, Montabaur, Heiligenroth, Ransbach-Baumbach, Höhr-Grenzhausen, Bad Breisig, Sinzig, Remagen, Bonn, Bornheim, Brühl, Hürth, Köln, Leverkusen, Langenfeld, Düsseldorf, Ratingen, Duisburg, Mülheim an der Ruhr, Essen, Gelsenkirchen, Bochum, Dortmund, Kamen, Hamm, Ahlen, Oelde, Rheda-Wiedenbrück, Gütersloh, Bielefeld, Herford, Löhne, Bad Oeynhausen, Porta Westfalica, Minden, Bückeburg, Stadthagen, Haste, Wunstorf, Seelze, Hannover, Lehrte, Uetze, Meinersen, Leiferde, Gifhorn, Calberlah, Wolfsburg, Oebisfelde-Weferlingen, Miesterhorst, Mieste, Solpke, Gardelegen, Jävenitz, Uchtspringe, Vinzelberg, Stendal, Staffelde, Tangermünde, Hämerten, Schönhausen, Großwudicke, Rathenow, Nennhausen, Wustermark, Dallgow-Döberitz, Falkensee, Berlin, Spandau, Moabit, Mitte, Friedrichshain, Runkel, Weilburg, Löhnberg, Leun, Solms, Wetzlar, Lahnau, Gießen, Reiskirchen, Grünberg, Homberg (Ohm), Alsfeld, Kirchheim, Niederaula, Bad Hersfeld, Friedewald, Wildeck, Gerstungen, Herleshausen, Eisenach, Waltershausen, Gotha, Nesse-Apfelstädt, Weimar, Jena, Stadtroda, Hermsdorf, Eisenberg, Weißenfels, Bad Dürrenberg, Schkeuditz, Landsberg, Dessau-Roßlau, Coswig (Anhalt), Niemegk, Beelitz, Michendorf, Potsdam, Werder (Havel), Groß Kreutz, Brandenburg an der Havel, Kirchmöser, Wusterwitz, Genthin, Güsen, Burg, Möser, Biederitz, Magdeburg, Niederndodeleben, Eilsleben, Marienborn, Helmstedt, Süpplingen, Königslutter am Elm, Braunschweig, Vechelde, Peine, Rheinbrohl, Leubsdorf, Unkel, Erpel, Bad Honnef, Königswinter, Troisdorf, Neustadt (Wied), Windhagen, Vettelschoß, Asbach, Hennef, Sankt Augustin, Siegburg, Lohmar, Rösrath, Leichlingen, Solingen, Hilden, Haan, Erkrath, Mettmann, Wülfrath, Wuppertal, Velbert, Heiligenhaus, Hattingen, Heisingen, Neuwied, Altwied, Rengsdorf, Niederbieber, Segendorf, Datzeroth, Niederbreitbach, Oberbieber, Melsbach, Hardert, Ehlscheid, Kurtscheid, Roßbach, Hausen (Wied), Bonefeld, Straßenhaus, Oberhonnefeld-Gierend, Willroth, Horhausen, Hümmerich, Krunkel, Breitscheid, Kloster Marienhaus, Wolfenacker, Kupferdreh, Überruhr, Bergerhausen, Rellinghausen, Stadtwald, Fischlaken, Werden, Burgaltendorf, Steele, Byfang, Rüttenscheid, Bredeney, Huttrop, Kettwig, Schuir, Heidhausen, Haarzopf, Margarethenhöhe, Südostviertel, Freisenbruch, Langenhagen, Isernhagen, Burgwedel, Adelheidsdorf, Celle, Hambühren, Winsen (Aller), Wietze, Nienhagen, Wathlingen, Wienhausen, Lachendorf, Eschede, Bergen, Südheide, Faßberg
+
+FAKTEN (Zielort Uhingen):
+ID: 279-uhingen/001
+ENTITÄT: ort
+FACETTE: LAGE | GESCHICHTE | ALLTAG | INFRA | POLITIK
+QUELLE: https://www.uhingen.de/Wirtschaft-Bauen/Standort-Uhingen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  name: Uhingen
+  bundesland: Baden-Württemberg
+  landkreis: Göppingen
+  region: Region Stuttgart
+  regierungsbezirk: Stuttgart
+  entfernung_stuttgart_km: 35
+  entfernung_goeppingen_km: 6
+  entfernung_kirchheim_teck_km: 14
+  lage_geografisch: Filstal (mittleres)
+  hoehe_minimum_m: 256
+  hoehe_maximum_m: 483
+  einwohner_zahl: 13500
+  einwohner_zahl_genauigkeit: "ca."
+  stadtteile: Diegelsberg, Nassachmühle, Nassach, Baiereck, Holzhausen, Sparwiesen
+  stadtrecht_seit: 1997
+  stadtrecht_seit_monat_tag: 1. Juni
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 279-uhingen/002
+ENTITÄT: ort
+DESIGNATI: Uhingen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  namensherkunft: Reicht in die Merowingerzeit zurück; überliefert den Namen eines gewissen Uigo, dem als Sippenältestem, Grundherrn oder Siedlungsgründer eine wichtige Rolle zukam
+  ersterwähnung_schriftlich_jahr: 1275
+  ersterwahnung_quelle: Zehntregister des Bistums Konstanz
+  besiedlung_archaeologisch_ab_jahrhundert: 6./7. Jahrhundert
+  besiedlung_fund: Gräberfeld mit etwa zehn Körpergräbern, zum Teil mit Beigaben (1976 archäologisch erschlossen)
+  besiedlung_fund_ort: Gewann Säuwasen (nördlich der Fils)
+  brand_jahr: 1634
+  brand_grund: Nach Schlacht bei Nördlingen; kaiserliche Truppen verwüsteten Württemberg
+  anschluss_eisenbahn_jahr: 1847
+  anschluss_eisenbahn_monat_tag: 11. Oktober
+  anschluss_eisenbahn_strecke: Plochingen bis Süßen
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 1634
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 279-uhingen/003
+ENTITÄT: gebaeude
+BEZEICHNUNG: Rathaus
+FACETTE: GESCHICHTE | ALLTAG | INFRA
+ORTSTEIL_BEZUG: (Hauptort)
+QUELLE: https://www.uhingen.de/Leben-in-Uhingen/Liebenswertes-Uhingen/Historisch/Historische-Gebaeude | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  alter_relativ: wohl ältestes Gebäude der Stadt (zusammen mit Cäcilienkirche)
+  superlativ: ältestes Rathaus weit und breit, das seit mehr als 500 Jahren als Sitz der Verwaltung genutzt wird
+  funktion_urspruenglich: Verwaltungssitz, Trauort, Hochzeitsfestort, Ausschanksort
+  nutzung_bis_18jhd: Trauungen und Hochzeitsfeste mit Küche
+  wirtschaftsgerechtigkeit_bis: 1830
+  umbauten_jahr: 1950/51
+  bauteile_fachwerk_freigelegt: 1972
+  bauteile_fachwerk_beschreibung: schönes Fachwerk am Nordgiebel mit Uhr und luftigem Dachreiter
+  nutzung_heute: Bürgermeisters Zimmer, Hauptamt, Einwohnermeldebehörde, Trauzimmer
+  bedeutung_fuer_ort: Verwaltungssitz seit über 500 Jahren; Wahrzeichen mit charakteristischem Fachwerk
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 279-uhingen/004
+ENTITÄT: gebaeude
+BEZEICHNUNG: Altes Schulhaus
+FACETTE: GESCHICHTE | ALLTAG | INFRA
+ORTSTEIL_BEZUG: (Hauptort, neben Rathaus)
+QUELLE: https://www.uhingen.de/Leben-in-Uhingen/Liebenswertes-Uhingen/Historisch/Historische-Gebaeude | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbaut_jahr: 1816
+  urspruengliche_funktion: Wohnhaus und Scheune
+  erstbesitzer: Wilhelm Gottfried Hosch (Schultheiß und Verwaltungsaktuar, 1810-1851)
+  erwerb_gemeinde_jahr: 1874
+  umgestaltung_1874: zwei Schulsäle und zwei Lehrerwohnungen
+  infrastruktur_1884: Klohäusle hinzugefügt
+  schulraum_erweiterung_1884: weitere Schulräume hinten an Rathaus angebaut
+  schulnutzung_bis: 1907
+  anbau_westseite_jahr: 1985
+  nutzung_heute: Stadtkämmerei und Stadtbauamt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/005
+ENTITÄT: museum
+BEZEICHNUNG: Heimatmuseum im Berchtoldshof
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: (Hauptort)
+QUELLE: https://www.uhingen.de/Leben-in-Uhingen/Liebenswertes-Uhingen/Historisch/Historische-Gebaeude | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ort: Berchtoldshof
+  beherbergung_seit: 1983/84 (Renovierung)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/006
+ENTITÄT: museum
+BEZEICHNUNG: Foto-Museum
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: (Hauptort)
+QUELLE: https://www.uhingen.de/Leben-in-Uhingen/Liebenswertes-Uhingen/Historisch/Historische-Gebaeude | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ort: Berchtoldshof
+  beherbergung_seit: 2023
+  beherbergung_davor: Rathaus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/007
+ENTITÄT: gebaeude
+BEZEICHNUNG: Berchtoldshof
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: (Hauptort)
+QUELLE: https://www.uhingen.de/Leben-in-Uhingen/Liebenswertes-Uhingen/Historisch/Historische-Gebaeude | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Württembergisches Lehen über Jahrhunderte; eines der größten Anwesen in Uhingen
+  ersterwahnung_jahr: 1477
+  ersterwahnung_quelle: Lagerbuch, Seite 243 (Staatsarchiv Stuttgart)
+  verwalter_1477: Ulrich Cleib und Gyfer Rumpold (je zur Hälfte)
+  besitzer_ab_1848: Familie Kohler
+  uebergang_1903: durch Heirat von Friedericke Kohler mit Andreas Geiger zur Familie Geiger
+  erwerb_gemeinde_jahr: 1980
+  renovierung_grundlegend_jahr: 1983/84
+  nutzung_heute: Stadtmuseum Uhingen, Foto-Museum, Stadtbücherei, Musikschule
+  bedeutung_fuer_ort: Kulturzentrum mit Museum und Bücherei; Ankerpunkt der Lokalkultur
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 279-uhingen/008
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Filseck
+FACETTE: GESCHICHTE | FREIZEIT | KULTUR | LAGE
+ORTSTEIL_BEZUG: (oberhalb Uhingen)
+QUELLE: https://www.uhingen.de/Leben-in-Uhingen/Liebenswertes-Uhingen/Historisch/Historische-Gebaeude | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage_geografisch: oberhalb von Uhingen, im Nah- und Erholungsgebiet Naturpark Schloss Filseck
+  beschreibung: Burg, später Renaissance-Schloss
+  bau_burg_urspruenglich_jahr: 1230
+  bau_burg_urspruenglich_bauherr: vermutlich Graf Egino von Aichelberg (Stauferzeit)
+  bau_burg_urspruenglich_bauherr_genauigkeit: vermutlich
+  areal_ar: 16
+  areal_bewertung: beachtliche Größe (zum Vergleich Staufeneck 7 Ar)
+  ersterwahnung_vollstaendig_jahr: 1268
+  ersterwahnung_vollstaendig_person: Ritter Ernst von Filseck (Dienstmann Grafen von Aichelberg)
+  besitz_aichelberg_bis: 1318
+  verkauf_1318_an: Graf Eberhard I. von Württemberg
+  besitz_reusenstein_ab_mitte_14jhd: Herren von Reußenstein
+  besitz_reusenstein_dauer_jahre: 200
+  umbau_renaissance_jahr: 1597-1598
+  umbau_renaissance_bauherr: Burkhardt von Berlichingen
+  bauteile_nord_ostflugel: Erbaut unter Burkhardt; erhielten heutige bauliche Gestalt
+  brand_jahr: 1971
+  brand_monat: Mai
+  brand_folge: Ökonomieflügel (auch Quelle sagt "Ökonomieflügel das Opfer eines Großbrandes")
+  restaurierung_jahre: 1989-1994
+  restaurierung_kosten_millionen_mark: 23
+  restaurierung_kosten_staatl_anteil_millionen_mark: 5
+  restaurierung_einweihungswoche: Juni 1994
+  restaurierung_traeger: Landkreis Göppingen (seit 1986)
+  besitz_seit_2008: Filseck-Stiftung der Kreissparkasse Göppingen
+  nutzung_heute: Restaurant, Säle, Wohnungen, Kulturamt des Landkreises, Kreisarchiv, Kreisarchäologie, Dokumentation Schlossgeschichte
+  nutzung_heute_kulturelle: Veranstaltungs- und Tagungsstätte, gastronomische Angebote, Kulturstätte
+  landschaftspark_erstellung_jahr: 2019
+  landschaftspark_inhalt: Lehr- und Rundwege
+  bedeutung_fuer_ort: Wichtiges Ausflugsziel; Wahrzeichen und Kulturdenkmal; bekannt weit über Region hinaus (Förderkreis und Verein „Musik auf Schloss Filseck")
+  bedeutung_fuer_region: Machen Schloss Filseck und Uhingen weithin bekannt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 279-uhingen/009
+ENTITÄT: kirche
+BEZEICHNUNG: Evangelische Cäcilienkirche
+FACETTE: GESCHICHTE | KULTUR | LAGE
+ORTSTEIL_BEZUG: (Hauptort)
+QUELLE: https://www.uhingen.de/Leben-in-Uhingen/Liebenswertes-Uhingen/Historisch/Historische-Gebaeude | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  alter_relativ: wohl ältestes Gebäude der Stadt (zusammen mit Rathaus)
+  weihe_datum: 10. August 1519
+  weihe_originalname: Pfarrkirche zur Heiligen Cäcilie
+  bauteile_spätgotik: Chor
+  bauteile_spätgotik_baujahr: 1519
+  evangelisch_seit: 1534
+  evangelisch_seit_charakter: ununterbrochen Ort des evangelischen Gottesdienstes
+  renovierung_umbau_jahr: 1693
+  renovierung_umbau_grund: "inmitten der Wirren des türkisch-französischen Krieges"
+  renovierung_umbau_baubefund: Kirche baufällig geworden, Gemeindeglieder befanden sich „samptlich bei Haltung des Gottesdienstes in Gefahr des Leibs und Lebens"
+  renovierung_umbau_massnahmen: Kirchenschiff erhöht und verbreitert
+  renovierung_umbau_dokumentation: Gedenkstein in Sakristei
+  wappen_turmseite_beschreibung: gräflich-württembergisches Wappen in Stein an Nordseite des Turms
+  turm_alter: älter als jetzige Kirche
+  glocke_aelteste_jahr: 1466
+  glocke_aelteste_groesse: heute zweitgrößte
+  glocke_aelteste_inschrift: trägt die Namen der vier Evangelisten
+  bedeutung_fuer_ort: Eines der ältesten Gebäude; wichtiges Kulturdenkmal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 279-uhingen/010
+ENTITÄT: kirchengemeinde
+FACETTE: ALLTAG | POLITIK
+ORTSTEIL_BEZUG: (Hauptort + Ortsteile)
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  religion: evangelisch
+  anteil_bevoelkerung_prozent: 53.4
+  filialorte_historisch: Diegelsberg, Holzhausen, Sparwiesen (von alters her)
+  baiereck_uebergang_jahr: 2016
+  baiereck_uebergang_beschreibung: kirchlich in evangelischen Kirchengemeinde Uhingen aufgegangen
+  kirchenbezirk: Göppingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/011
+ENTITÄT: kirchengemeinde
+FACETTE: ALLTAG | POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  religion: römisch-katholisch
+  anteil_bevoelkerung_prozent: 31.1
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/012
+ENTITÄT: kirchengemeinde
+FACETTE: ALLTAG | POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  religion: islamisch
+  anteil_bevoelkerung_prozent: 5.8
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/013
+ENTITÄT: kirche
+BEZEICHNUNG: Pauluskirche
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: Diegelsberg
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  bau_jahr: 1957
+  architekt: Walter Ruff
+  fenster_kunstler: Adolf Valentin Saile
+  fenster_motiv: Chorfenster Majestas Domini/Weltgericht
+  sgraffito: Paulus-Sgraffito am Turm von Adolf Valentin Saile
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 279-uhingen/014
+ENTITÄT: kirche
+BEZEICHNUNG: Christuskirche
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: Holzhausen
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  bau_jahr: 1964
+  anbau_jahr: 2003
+  fenster_kunstler: Adolf Valentin Saile
+  fenster_technik: farbige Südwand aus Glasbeton (Dallglas)
+  fenster_jahr: 1964
+  glasfenster_kunstler: Helmut Edelmann (Uhinger Glasschleifer)
+  glasfenster_motiv: vier große Glasschliff-Fenster im Saal (Evangelistensymbole)
+  glasfenster_technik: Flachglas-Radierung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 279-uhingen/015
+ENTITÄT: kirche
+BEZEICHNUNG: Auferstehungskirche
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: Sparwiesen
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  bau_jahr: 1960
+  erweiterung_umbau_jahr: 2004
+  fenster_kunstler: Adolf Valentin Saile
+  fenster_altarwand_motiv: Auferstehung des Lazarus
+  fenster_sakristei: vorhanden
+  wandgemaelde_kunstler: Regine Schönthaler (Stuttgarter Kunstmalerin)
+  wandgemaelde_jahr: 1996
+  wandgemaelde_ueberarbeitung_jahr: 2001
+  wandgemaelde_ort: innen Nordwand
+  wandgemaelde_motiv: ungegenständlich Jesu Lebensspur von der Geburt bis zur Auferstehung im Spannungsfeld zwischen Himmel und Erde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 279-uhingen/016
+ENTITÄT: kirche
+BEZEICHNUNG: Kirche Baiereck
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: Baiereck
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  bau_jahr: 1595
+  umbau_umgestaltung_jahr: 1849
+  bauform: Dachreiter
+  fenster_kunstler: Adolf Valentin Saile
+  fenster_jahr: 1953
+  fenster_motiv: Passion und Auferstehung zu Joh. 13,34
+  fenster_art: Farbglasfenster
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 279-uhingen/017
+ENTITÄT: betrieb
+BEZEICHNUNG: Allgaier-Group
+FACETTE: WIRTSCHAFT | GESCHICHTE | INFRASTRUKTUR
+QUELLE: https://www.uhingen.de/Leben-in-Uhingen/Liebenswertes-Uhingen/Historisch/Stadtgeschichte-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruender: Georg Allgaier (gelernter Werkzeugmacher)
+  gruendung_jahr: 1906
+  gruendung_ort: Hattenhofen
+  produktion_urspruenglich: Schnitt- und Stanzwerkzeuge
+  produktion_heute: Werkzeuge, Pressteile, Komponenten für Automobilindustrie, Sieb- und Aufbereitungsanlagen
+  bekanntheit_historisch: Traktoren
+  bedeutung_fuer_ort: größtes Unternehmen am Ort; Stütze der Wirtschaft
+  standort_transport: eigener Gleisanschluss an Bahnhof Uhingen
+  maschine_rangieren: Köf (Rangierlokomotive)
+  beschaeftigung_anzahl: (im Kontext der ca. 4000 Beschäftigten in allen Uhinger Betrieben)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/018
+ENTITÄT: betrieb
+BEZEICHNUNG: Kolberg Percussion
+FACETTE: WIRTSCHAFT | KULTUR
+QUELLE: https://www.uhingen.de/Leben-in-Uhingen/Liebenswertes-Uhingen/Historisch/Stadtgeschichte-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bestand_seit: 1968
+  bestand_typ: Familienunternehmen
+  produktion: Percussioninstrumente und Orchestermobiliar
+  bedeutung_regional: bekannt in der Branche
+  bedeutung_fuer_ort: Prägender Betrieb der Industriekultur
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 279-uhingen/019
+ENTITÄT: betrieb
+BEZEICHNUNG: Confiserie Bosch GmbH
+FACETTE: WIRTSCHAFT | KULTUR
+QUELLE: https://www.uhingen.de/Leben-in-Uhingen/Liebenswertes-Uhingen/Historisch/Stadtgeschichte-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruender: Adolf Bosch (aus Remstal)
+  gruendung_jahr: 1911
+  gruendung_ort: Bahnhofstraße 11, Uhingen
+  gruendung_typ: Konditorei
+  produktion: schwäbische Backware Wibele
+  bekanntheit: überregional bekannt
+  bedeutung_fuer_ort: Traditioneller Betrieb mit regionale Spezialitäten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/020
+ENTITÄT: betrieb
+BEZEICHNUNG: Mühle Röhm
+FACETTE: GESCHICHTE | WIRTSCHAFT
+QUELLE: https://www.uhingen.de/Leben-in-Uhingen/Liebenswertes-Uhingen/Historisch/Stadtgeschichte-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ersterwahnung_jahr: 1550
+  ersterwahnung_bezeichnung: Untere Mühle
+  ersterwahnung_funktion: Säge-, Schleif- und Gipsmühle
+  erweiterung_jahr: 1718
+  erweiterung_funktion: Getreidemahlwerk
+  bedeutung_fuer_ort: Charakteristikum der Industriekultur
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 279-uhingen/021
+ENTITÄT: betrieb
+BEZEICHNUNG: Spinnweberei Uhingen
+FACETTE: GESCHICHTE | WIRTSCHAFT
+QUELLE: https://www.uhingen.de/Leben-in-Uhingen/Liebenswertes-Uhingen/Historisch/Stadtgeschichte-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baubeginn_jahr: 1894
+  baubeginn_originalname: Mechanische Weberei Rothschild
+  standort: in der Nähe des Uhinger Bahnhofs
+  bedeutung_fuer_ort: Industriekultur; Prägender Industriebetrieb
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 279-uhingen/022
+ENTITÄT: betrieb
+BEZEICHNUNG: Bleicherei, Färberei und Appreturanstalt Uhingen
+FACETTE: GESCHICHTE | WIRTSCHAFT
+QUELLE: https://www.uhingen.de/Leben-in-Uhingen/Liebenswertes-Uhingen/Historisch/Stadtgeschichte-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruender_anzahl: fünf Stuttgarter Industrielle
+  gruendung_typ: Aktiengesellschaft
+  erwerb_grundstueck_jahr: 1869
+  erwerb_grundstueck_urspruenglich: Gelände einer Holzschleiferei
+  beschreibung: Textilunternehmen (Weberei und Textilausrüstung)
+  standort_areal_hektar: 1.25 (Spinnweberei-Areal)
+  standort_areal_nutzung: Mix aus produzierendem Gewerbe, Wohnen und Büroflächen für Dienstleistungen
+  bedeutung_fuer_ort: Industriekultur; Ankerpunkt der wirtschaftlichen Entwicklung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 279-uhingen/023
+ENTITÄT: betrieb
+BEZEICHNUNG: Bemo-Modelleisenbahnen
+FACETTE: WIRTSCHAFT | KULTUR
+QUELLE: https://www.uhingen.de/Leben-in-Uhingen/Liebenswertes-Uhingen/Historisch/Stadtgeschichte-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung_jahr: 1976
+  gruender_konstrukteur: Harald Göbel
+  gruender_gesellschafter: Beuttenmüller und Schüler
+  produktion: Modelleisenbahnen im H0-Maßstab 1:87
+  bedeutung_fuer_ort: Fachbetrieb der Industriekultur
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 279-uhingen/024
+ENTITÄT: abbau_gelaende
+BEZEICHNUNG: Epplesee
+FACETTE: GESCHICHTE | FREIZEIT | INFRASTRUKTUR | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  gruender: Karl Epple (aus Bad Cannstatt)
+  gruendung_jahr: 1919
+  gruendung_urspruenglich: Fuhrgeschäft
+  umwandlung: später Kiesabbau
+  abbau_formalisierung_jahr: 1934-1935
+  pachtvertrag_datum: 29. März 1935
+  pachtpreis_reichspfennig_qm: 75
+  pachtvertrag_zahlung_initial: 5000 Reichsmark
+  bedingung: außer Stammbelegschaft nur Arbeiter aus Uhingen
+  beschaeftigung_1954: 16 von 18 Arbeitern aus Ort
+  abbau_intensitaet: abschnittsweise; Gemeinde erhielt Gegenwert für ca. 60 Ar vierteljährlich
+  beschraenkung_abbau_richtung: Gemeinde gestattete nicht bis zur Bleicherei zu graben
+  verlegung_abbau: südlich der Fils auf Gewannen Unterziel und Pfingstwasen
+  transport_infrastruktur: Hildsche Brücke; Gleise für Loren zum Kieswerk
+  wassernutzung_taeglich_liter_million: 1.5 (zur Reinigung des Kieses)
+  abbau_ende_vermutlich: 1963-1965
+  abbau_entlassung_jahr: 1965
+  entlassung_grund: gegen Bezahlung einer Ablösesumme
+  gewaesser_entstandung: Gruben füllten sich mit Grundwasser, ein Teich blieb erhalten für Betriebsbedarf
+  naturschutz_ergebnis: Fischereiverein Uhingen gegründet August 1955; pachtete Fischrechte; Uferbefestigung mit Büschen und Bäumen; Verhinderung der Auffüllung des Sees
+  fauna: Eisvogel beheimatet
+  bedeutung_fuer_ort: Erholungsgelaende nach Abbau; Naturschutzaktivitäten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/025
+ENTITÄT: gewässer
+BEZEICHNUNG: Charlottensee
+FACETTE: LAGE | INFRASTRUKTUR
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  lage: südlich zwischen der Kernstadt und Sparwiesen
+  status: Naturschutzgebiet
+  flora: Gelbe Teichrosen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 279-uhingen/026
+ENTITÄT: radweg
+BEZEICHNUNG: Filstalroute
+FACETTE: FREIZEIT | INFRASTRUKTUR
+QUELLE: Zeugen (OpenStreetMap) | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Radweg durchs Filstal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 279-uhingen/027
+ENTITÄT: radweg
+BEZEICHNUNG: Östliche Schurwaldroute
+FACETTE: FREIZEIT | INFRASTRUKTUR
+QUELLE: Zeugen (OpenStreetMap) | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Radweg durch Schurwald
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 279-uhingen/028
+ENTITÄT: radweg
+BEZEICHNUNG: Route der Industriekultur im Filstal
+FACETTE: FREIZEIT | KULTUR | INFRASTRUKTUR
+QUELLE: https://www.uhingen.de/Leben-in-Uhingen/Liebenswertes-Uhingen/Historisch/Stadtgeschichte-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  projektorganisation: Verband Region Stuttgart und 16 Gemeinden des Filstals
+  projekttyp: Radroute
+  projektzielsetzung: wichtige und interessante Orte der Industriekultur miteinander verknüpfen; vielfältige und spannende Industriegeschichte erschließen
+  ankerpunkte_in_uhingen: Stadtkern, Gerber Park, Mühle Röhm, Bemo-Modelleisenbahnen, Spinnweberei Uhingen, Confiserie Bosch, ehemalige Bleicherei/Färberei/Appreturanstalt, Kolberg Percussion, ehemaliges Kieswerk am Epplesee
+  stationen_uhingen: 9 ausgeschilderte Stationen
+  fortsetzung: nach Ebersbach
+  begleitheft: kostenlos erhältlich; als PDF verfügbar
+  bedeutung_fuer_ort: Wichtige Dokumentation und Vermittlung der Industriegeschichte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/029
+ENTITÄT: radschnellweg
+BEZEICHNUNG: RS 14 Filstal
+FACETTE: INFRASTRUKTUR
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  strecke_von: Geislingen an der Steige
+  strecke_bis: Reichenbach an der Fils
+  status_completion: teilweise fertiggestellt
+  status_in_uhingen: Stagnation; Planungen ruhen
+  gemeinderat_entscheidung_jahr: 2023
+  gemeinderat_entscheidung: mehrheitlich gegen Fortsetzung der Planung auf Uhinger Gebiet
+  folge: droht dauerhaft Lücke im ansonsten zükünftig durchgehenden Radschnellweg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 279-uhingen/030
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bahnhof Uhingen
+FACETTE: INFRASTRUKTUR | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  strecke: Filstalbahn Stuttgart-Neu-Ulm
+  inbetriebnahme_jahr: 1847
+  inbetriebnahme_monat_tag: 11. Oktober
+  inbetriebnahme_streckenabschnitt: Plochingen bis Süßen
+  betreiber_metropolexpress: Arverio Deutschland
+  betreiber_regional_express: Deutsche Bahn
+  verkehrsfrequenz_metropolexpress: halbstündlich nach Stuttgart und Geislingen/Ulm
+  verkehrsfrequenz_regional_express: unregelmäßig am Morgen
+  gleise_hauptgleise: zwei (Richtung Stuttgart und Ulm)
+  gleise_rangieren: mehrere
+  nutzung_rangiergleise_bis: Mitte 1990er Jahre (täglich)
+  betrieb_gleisanschluss: Firma Allgaier (häufig genutzt)
+  betrieb_rangierlokomotive: Köf
+  drittes_gleis_abbau_jahr: Mitte 2005
+  abbau_grund: im Normalbetrieb nicht benötigt
+  folge_abbau: Verspätungen nicht mehr überholt möglich in Uhingen; nur noch am Bahnhof Göppingen und Ebersbach (Fils)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/031
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Busverkehr
+FACETTE: INFRASTRUKTUR
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Uhingen ist Knotenpunkt des regionalen Nahverkehrs
+  verkehrsunternehmen_metropolexpress: Arverio Deutschland
+  verkehrsunternehmen_regional: Omnibusverkehr Göppingen (hauptsächlich)
+  verkehrsverbund: Verkehrs- und Tarifverbund Stuttgart (seit Januar 2021)
+  linien_zu_goeppingen: 911, 914, 915
+  linien_zu_ebersbach: 916
+  linien_zu_kirchheim: 914
+  linien_zu_ortsteil_nassachtal_diegelsberg: 918
+  linien_zu_zell_aichelberg: 922 (über Sparwiesen und Hattenhofen)
+  linien_zu_rechberghausen: 915 (über Holzhausen, Wangen, Oberwälden)
+  linien_zu_albershausen: 911
+  buergerbus_name: ULi (Uhinger Linie)
+  buergerbus_start_datum: 22. Dezember 2008
+  buergerbus_fahrten: stündlich auf drei verschiedenen Strecken
+  buergerbus_fahrschein_einzelfahrt_euro: 1.50
+  buergerbus_fahrer: ehrenamtlich
+  buergerbus_betreiber: Bürgerbus-Verein Uhingen
+  buergerbus_finanzierung: Mitgliedsbeiträge
+  buergerbus_logo_design: Schüler-AG
+  buergerbus_name_herkunft: Bürgerbefragung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/032
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesstraße 10
+FACETTE: INFRASTRUKTUR
+QUELLE: https://www.uhingen.de/Wirtschaft-Bauen/Standort-Uhingen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: vierspurig am Ortsrand verlaufend
+  bedeutung_fuer_ort: Uhingen schnell erreichbar; Stadt nicht vom Verkehr verstopft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 279-uhingen/033
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesstraße 297
+FACETTE: INFRASTRUKTUR
+QUELLE: https://www.uhingen.de/Wirtschaft-Bauen/Standort-Uhingen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: direkte Anbindung zu Autobahnen
+  strecke_verbindung: Lorch–Tübingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 279-uhingen/034
+ENTITÄT: infrastruktur
+BESCHREIBUNG: Glasfaserausbau
+FACETTE: INFRA
+QUELLE: https://www.uhingen.de/Wirtschaft-Bauen/Standort-Uhingen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  unternehmen: Deutsche Glasfaser
+  baubeginn_jahr: 2025
+  baubeginn_monat: Sommer
+  ziel: digitale Infrastruktur für schnellen Datenaustausch
+  status_vorher_stadtgebiet: gute Breitbandversorgung
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2025
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 279-uhingen/035
+ENTITÄT: freizeitstaette
+BEZEICHNUNG: Freibad Uhingen
+FACETTE: FREIZEIT | INFRASTRUKTUR
+QUELLE: Zeugen (OpenStreetMap) | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Bad
+  charakter: Freibad
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 279-uhingen/036
+ENTITÄT: freizeitstaette
+BEZEICHNUNG: Schwimmsportzentrum Achim Gall
+FACETTE: FREIZEIT | INFRASTRUKTUR
+QUELLE: Zeugen (OpenStreetMap) | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Hallenbad
+  charakter: Sportzentrum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 279-uhingen/037
+ENTITÄT: sportstätte
+BEZEICHNUNG: Filseckhalle
+FACETTE: INFRASTRUKTUR | FREIZEIT
+QUELLE: Zeugen (OpenStreetMap)
+EIGENSCHAFTEN:
+  typ: Sporthalle
+  charakter: multi-funktional
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 279-uhingen/038
+ENTITÄT: sportstätte
+BEZEICHNUNG: Haldenberg-Sporthalle
+FACETTE: INFRASTRUKTUR | FREIZEIT
+QUELLE: Zeugen (OpenStreetMap)
+EIGENSCHAFTEN:
+  typ: Sporthalle
+  charakter: multi-funktional; mit Schwimmbad
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 279-uhingen/039
+ENTITÄT: sportstätte
+BEZEICHNUNG: Haldenberg-Stadion
+FACETTE: INFRASTRUKTUR | FREIZEIT
+QUELLE: Zeugen (OpenStreetMap)
+EIGENSCHAFTEN:
+  typ: Stadion
+  charakter: multi-funktional
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 279-uhingen/040
+ENTITÄT: kulturzentrum
+BEZEICHNUNG: Uditorium
+FACETTE: KULTUR | INFRASTRUKTUR
+QUELLE: Zeugen (OpenStreetMap) | https://www.uhingen.de/Kultur-Freizeit | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bestand_seit: 2004
+  bestand_typ: Stadthalle
+  raeume_zahl: zwei
+  raum_groß_plaetze: 600
+  raum_klein_plaetze: 180
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 279-uhingen/041
+ENTITÄT: archiv
+BEZEICHNUNG: Stadtarchiv Uhingen
+FACETTE: KULTUR | GESCHICHTE | INFRASTRUKTUR
+QUELLE: https://www.uhingen.de/Leben-in-Uhingen/Liebenswertes-Uhingen/Historisch/Stadtgeschichte-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bestaende_orte_zahl: 8
+  bestaende_orte: Uhingen (seit 1997 Stadt Uhingen), Baiereck, Diegelsberg, Holzhausen, Nassach, Nassachmühle, Sparwiesen, Unterhütt
+  bestaende_erschliessung_jahre: bis ca. 1995
+  bestaende_stadtuhingen_ab_jahr: 1567
+  bestaende_besonderheit: Rechnungen Schloss Filseck 1761-1851
+  bestaende_familiengeschichte: "Steinbuch-Unterlagen" (Sammlung historischer Uhinger Familiennamen mit Quellennachweisen)
+  bestaende_bildarchiv: umfangreich; geordnet
+  bestaende_kartenbestand: historischer
+  bestaende_fachbibliothek: Verwaltungsbibliothek speziell zu Uhinger Themen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/042
+ENTITÄT: fuehrung
+BEZEICHNUNG: Historischer Rundgang
+FACETTE: KULTUR | FREIZEIT
+QUELLE: https://www.uhingen.de/Leben-in-Uhingen/Liebenswertes-Uhingen/Historisch/Stadtgeschichte-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  stationen_zahl: 18
+  stationen_typ: sehenswerte historische Gebäude und Orte
+  stationen_informationen: Tafeln mit Wissenswertem und Interessantem
+  industriekultur_stationen: 9 ausgeschilderte Stationen entlang Route der Industriekultur
+  begleitheft_verfuegbarkeit: kostenlos im Rathaus und in der Bücherei; als PDF
+  beschreibung: Rundgang durch die Stadtgeschichte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/043
+ENTITÄT: veranstaltung
+BEZEICHNUNG: Kandelhock
+FACETTE: KULTUR | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: größte gemeinschaftliche Veranstaltung der Vereine
+  termine_monat_woche: letztes Juni-Wochenende (wiederkehrend)
+  besucher: tausende (jedes Jahr)
+  bedeutung_fuer_ort: Wichtiges Fest; kultureller Höhepunkt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 279-uhingen/044
+ENTITÄT: politisches_amt
+BEZEICHNUNG: Bürgermeister
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: (Hauptort)
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  amtszeit_jahre: 8
+  wahl_typ: direkt gewählt
+  stimmberechtigung_in_rat: ja
+  amtsinhaber_seit_2005: Matthias Wittlinger
+  amtsinhaber_seit_2005_partei: CDU
+  amtsinhaber_bisherige_ab_1964: Karl Gerhard Jahn (1964–1981), Klaus Walter (1981–2005)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/045
+ENTITÄT: gemeindeorgane
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  gemeinderat_zahl_heute: 34
+  gemeinderat_zahl_vorher: 28
+  gemeinderat_charakter: unechte Teilortswahl; ehrenamtlich
+  gemeinderat_vorsitzender: Bürgermeister
+  gemeinderat_wahl_jahr: 2024
+  gemeinderat_wahlbeteiligung_prozent: 60.03
+  ortschaftsrat_stadte: Holzhausen, Nassachtal/Diegelsberg, Sparwiesen
+  ortschaftsrat_wahl_jahr: 2024
+  ortschaftsrat_mitglieder_pro_stadtteil: 10
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/046
+ENTITÄT: wappen
+FACETTE: GESCHICHTE | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  blasonierung: In Rot ein silberner Wellenbalken und ein rechtes silbernes Obereck
+  fleckenzeichen_historisch_18jhd: Gänsfuß
+  wappen_entwurf_jahr: 1912
+  wappen_entwurf_quelle: Archivdirektion Stuttgart
+  bedeutung_obereck: Wappen der Grafen von Aichelberg (Besitzer bis 1332)
+  bedeutung_wellenbalken: Symbol für die Fils (Fluss durch den Ort)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/047
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Martin Cleß
+FACETTE: GESCHICHTE | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1491–1552
+  geburt_ort: Uhingen
+  beruf_titel: Pfarrer und Reformator
+  bedeutung: Sohn der Stadt
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 1552
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/048
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Eugen Wolff-Filseck
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1873–1937
+  geburt_ort: Uhingen
+  beruf_titel: Maler
+  kunststil: Impressionismus
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 1937
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/049
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Minna Vortisch
+FACETTE: GESCHICHTE | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1874–1976
+  geburt_ort: Uhingen
+  beruf_titel: Politikerin
+  bedeutung: Vorkämpferin der Frauenemanzipation
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 1976
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/050
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Erich Geßmann
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1909–2008
+  geburt_ort: Holzhausen (Stadtteil von Uhingen)
+  beruf_titel: Bildhauer und Grafiker
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 2008
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/051
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Volkmar Denner
+FACETTE: WIRTSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1956
+  geburt_ort: Uhingen
+  position_titel: ehemaliger Vorsitzender der Geschäftsführung der Robert Bosch GmbH
+  bedeutung: führende Wirtschaftspersönlichkeit
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/052
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Jörg F. Zimmermann
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1940
+  geburt_ort: Uhingen
+  beruf_titel: Glaskünstler
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/053
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Simon Schempp
+FACETTE: FREIZEIT | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1988
+  verbundenheit_ort: wuchs in Uhingen auf
+  beruf_titel: Biathlet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 279-uhingen/054
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Adolf Valentin Saile
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  geburt_ort: Stuttgart
+  beruf_titel: Glaskünstler
+  schaffen_fuer_uhingen: Farbfenster in allen evangelischen Gebäuden Uhingens nach dem Zweiten Weltkrieg
+  werke_cäcilienkirche: drei Chorfenster (Weihnachten, Passion/Ostern, Majestas Domini/Werke der Barmherzigkeit) 1964
+  werke_gemeindehaus: Erzengel Michaels Kampf mit dem Bösen (1959)
+  werke_friedhofsgebäude: Kreuzabnahme, Auferstehung (1949); 1981 zur Aussegnungshalle mit Lichtband
+  werke_kirchen_ortsteile: Pauluskirche Diegelsberg, Christuskirche Holzhausen, Auferstehungskirche Sparwiesen, Kirche Baiereck
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 279-uhingen/055
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Kindergaerten
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  anzahl_gesamt: 11
+  anzahl_in_hauptort: 6
+  gruppen_gesamt: 21
+  gruppen_in_hauptort: 10
+  plaetze_gesamt: 520
+  plaetze_in_hauptort: 245
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 279-uhingen/056
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Schulen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Uhingen | Wikipedia
+EIGENSCHAFTEN:
+  schulen_auflistung: Hieberschule (Grund- und Gemeinschaftsschule), Grundschule Holzhausen, Grundschule Sparwiesen, Grundschule Nassachmühle, Haldenberg-Realschule, Filseckschule (Sonderschule), Musikschule, Volkshochschule
+  kindertagestaetten: 1
+  kindertagestaetten_gruppen: 4
+  kindertagestaetten_plaetze: 86
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 279-uhingen/057
+ENTITÄT: infrastruktur
+BESCHREIBUNG: Natur und Umwelt
+FACETTE: LAGE | ALLTAG
+QUELLE: https://www.uhingen.de/Wirtschaft-Bauen/Umwelt-und-Energie | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  fliessgewaesser: Fils, Bäche Butzbach, Pfuhlbach, Blaubach, Tobelbach, Unterlochbach, Riedenbach, Rennenbach, Nassach
+  beschreibung_bedeutung: Fließende Gewässer prägen das Landschaftsbild; sind Anziehungspunkte für Mittagspause und Freizeitgestaltung
+  flora_fauna_bewertung: vielfältige Flora und Fauna
+  stadtverwaltung_massnahmen: diverse Maßnahmen zum Erhalt und zur Pflege der malerischen Natur
+  nachhaltigkeit_bau: Ressourcen schonender Energieverbrauch und kluges Energiemanagement bei Neubauten und Sanierungen
+  beratung_partner: Energieagentur des Landkreises
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+

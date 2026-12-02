@@ -1,0 +1,755 @@
+{
+ "ort": "580-weilheim-teck",
+ "gebiet": "Gemeindegrenze",
+ "kategorien": {
+  "Gipfel": [
+   {
+    "name": "Egelsberg",
+    "zusatz": "428 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Limburg",
+    "zusatz": "598 m",
+    "wikipedia": "de:Limburg (Weilheim an der Teck)",
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Reutenberg",
+    "zusatz": "537 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   }
+  ],
+  "Sportstätte": [
+   {
+    "name": "Lehrschwimmhalle",
+    "zusatz": "swimming",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "swimming"
+    }
+   },
+   {
+    "name": "Sporthalle Wühle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "MFG Weilheim",
+    "zusatz": "model aerodrome",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "model_aerodrome"
+    }
+   }
+  ],
+  "Aussicht": [
+   {
+    "name": "Tuchbleiche",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   },
+   {
+    "name": "Boßler",
+    "zusatz": "794 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   },
+   {
+    "name": "Mörikefels",
+    "zusatz": "774 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   }
+  ],
+  "Burg/Denkmal": [
+   {
+    "name": "Fliegerdenkmal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Burg Limburg",
+    "zusatz": "seit 1060",
+    "wikipedia": "de:Burg Limburg (Schwäbische Alb)",
+    "website": null,
+    "tags": {
+     "historic": "archaeological_site"
+    }
+   },
+   {
+    "name": "Kriegsgefallenendenkmal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Düsenjägerabsturz Jan. 1958",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "ehemalige Burg Lichteneck",
+    "zusatz": "",
+    "wikipedia": "de:Ruine Lichteneck (Weilheim an der Teck)",
+    "website": null,
+    "tags": {
+     "historic": "castle"
+    }
+   }
+  ],
+  "Natur": [
+   {
+    "name": "Kazmaierhöhle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "cave_entrance"
+    }
+   }
+  ],
+  "Freizeit": [
+   {
+    "name": "Höchstgelegener Weinberg Württembergs",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Lindachstadion",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "stadium"
+    }
+   },
+   {
+    "name": "Hepsisauer Motorsportverein e.V.",
+    "zusatz": "motocross",
+    "wikipedia": null,
+    "website": "https://www.hmv-hepsisau.de/",
+    "tags": {
+     "leisure": "track",
+     "sport": "motocross"
+    }
+   }
+  ],
+  "Gewässer": [
+   {
+    "name": "Häringer Bach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Triebbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Zipfelbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Winterhaldenbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Ehnisbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Federbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Seebach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Kohlesbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Lindach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Weilerbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Gehaibach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Windbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   }
+  ],
+  "Betrieb": [
+   {
+    "name": "Gewerbegebiet Tobelwasen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Fischer Weilheim",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Handel und Mack",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   }
+  ],
+  "Bad": [
+   {
+    "name": "Freibad Weilheim",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "public_bath",
+     "landuse": "recreation_ground",
+     "leisure": "water_park"
+    }
+   },
+   {
+    "name": "Kleinkindbecken",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "swimming_pool"
+    }
+   }
+  ],
+  "Schutzgebiet": [
+   {
+    "name": "Randecker Maar mit Zipfelbachschlucht",
+    "zusatz": "",
+    "wikipedia": "de:Randecker Maar mit Zipfelbachschlucht",
+    "website": null,
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   },
+   {
+    "name": "Kurzer Wasen - Roter Wasen",
+    "zusatz": "",
+    "wikipedia": "de:Kurzer Wasen-Roter Wasen",
+    "website": null,
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   },
+   {
+    "name": "Biosphärengebiet Schwäbische Alb",
+    "zusatz": "seit 2008",
+    "wikipedia": "de:Biosphärengebiet Schwäbische Alb",
+    "website": "https://www.biosphaerengebiet-alb.de/",
+    "tags": {}
+   },
+   {
+    "name": "Biosphärengebiet Schwäbische Alb (Kernzone)",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   }
+  ],
+  "Brauerei/Winzer": [
+   {
+    "name": "Kelter",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "craft": "winery"
+    }
+   }
+  ],
+  "Radweg": [
+   {
+    "name": "Alb-Neckar-Radweg",
+    "zusatz": "213.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Radweg Weilheim Nabern",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Radweg Holzmaden - Aichelberg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Deutsche Fachwerkstraße Abschnitt Kirchheim-Blaubeuren",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.deutsche-fachwerkstrasse.de/",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Radweg Lauter Alb Lindach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.landkreis-esslingen.de/,Lde/start/tourismus/test+radfahren.html",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Württemberger Tälerradweg",
+    "zusatz": "273 km",
+    "wikipedia": "de:Württemberger Tälerradweg",
+    "website": "https://www.wuerttembergertaelerradweg.de",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Schwäbische Alb Radweg",
+    "zusatz": "417 km",
+    "wikipedia": null,
+    "website": "https://www.schwaebischealb.de/rad/schwaebische-alb-radweg",
+    "tags": {
+     "route": "bicycle"
+    }
+   }
+  ],
+  "Wanderweg": [
+   {
+    "name": "HW 7 - Schwäbische-Alb-Oberschwaben-Weg",
+    "zusatz": "240 km",
+    "wikipedia": "de:Schwäbische-Alb-Oberschwaben-Weg",
+    "website": "https://wege.albverein.net/hauptwanderwege/hw7/",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weilheim Rundweg 41",
+    "zusatz": "4.3 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weilheim Rundweg 14",
+    "zusatz": "11.9 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Häringen - Neidlingen - Hepsisau",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "blaue Raute Hepsisau Bissingen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Hepsisau - Auchtert",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Ziegelhütte - Hepsisau",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Wolfscherre - Eckwälden",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Aichelberg - Kaltenwanghof",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Äußerer Zugangsweg des SAV",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weilheim Rundweg 21",
+    "zusatz": "2.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weilheim Rundweg 13",
+    "zusatz": "6.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weilheim Rundweg 31",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weilheim Rundweg 32",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weilheim Rundweg 51",
+    "zusatz": "5.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weilheim Rundweg 52",
+    "zusatz": "2.1 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weilheim Rundweg 53",
+    "zusatz": "4.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weilheim Rundweg 61",
+    "zusatz": "3.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weilheim Rundweg 63",
+    "zusatz": "3.3 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weilheim Rundweg 66",
+    "zusatz": "5.9 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weilheim Rundweg 68",
+    "zusatz": "5.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weilheim Rundweg 42",
+    "zusatz": "3.9 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "HW 1 - Schwäbische-Alb-Nordrand-Weg",
+    "zusatz": "360 km",
+    "wikipedia": "de:Schwäbische-Alb-Nordrand-Weg",
+    "website": "https://wege.albverein.net/hauptwanderwege/hw1/",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weilheim - Hepsisau",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weilheim - Häringen - Sickenbühl",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weilheim - Limburg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Auchtert - Mörikefels",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Albtraufgänger",
+    "zusatz": "112.2 km",
+    "wikipedia": "de:Albtraufgänger",
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Wanderweg zum Boßlerhaus",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Wolfbühlrunde",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Boßlerrunde",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "blaue Raute Deutsches Haus - Häringen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Boßler-Steig",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   }
+  ]
+ }
+}

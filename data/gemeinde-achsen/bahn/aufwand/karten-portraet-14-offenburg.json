@@ -1,0 +1,50 @@
+{
+ "stufe": "karten-portraet",
+ "ort": "14-offenburg",
+ "prompt": "prompt-karten-v0.9.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5"
+ ],
+ "eingabe_zeichen": 85921,
+ "token_ein": 64956,
+ "token_aus": 53219,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 58052,
+  "cache_read_input_tokens": 6902,
+  "output_tokens": 53219,
+  "output_tokens_details": {
+   "thinking_tokens": 41633
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 58052,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 53219,
+    "cache_read_input_tokens": 6902,
+    "cache_creation_input_tokens": 58052,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 58052
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 1.5301844,
+ "sekunden": 450,
+ "fehler": false,
+ "zeit": "2026-12-02T02:47:16"
+}

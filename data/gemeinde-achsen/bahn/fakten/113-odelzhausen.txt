@@ -1,368 +1,702 @@
 ID: 113-odelzhausen/001
 ENTITÄT: ort
+FACETTE: LAGE | GESCHICHTE | ALLTAG | INFRA | POLITIK
 QUELLE: https://www.odelzhausen.de/rathaus/ueber-odelzhausen/daten-und-fakten | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erste_urkundliche_erwahnung: 814 n. Chr.
-  erste_urkundliche_erwahnung_name: Otolteshusir
-  namensherkunft: Von Otolt oder Odholt, dem Sippenältesten, der etwa um 600 n. Chr. oder früher lebte
+  erste_nennung: 814
+  erste_nennung_name: Otolteshusir
+  namensherkunft: benannt nach Otolt oder Odholt, Sippenältester um 600 n.Chr. oder früher
+  lage_region: Oberbayern
+  lage_entfernung_muenchen: 22 km
+  lage_entfernung_muenchen_richtung: nördlich
+  lage_region_beschreibung: zwischen München und Augsburg
+  lage_bahnanbindung: an der Bundesautobahn A8
+  gemeindefläche: 3047 ha
+  einwohner: 5867
+  einwohner_stand: 2022-12
   marktrecht_seit: 1803
-  gemeindeflache_ha: 3047
-  einwohnerzahl: 5867 Einwohner Stand 12/2022
-  lage: Oberbayern, 22 km nördlich von München, zwischen München und Augsburg
-  autobahn: Bundesautobahn 8, ca. 500 m Entfernung (Ausfahrt Odelzhausen)
+  pfarrei_seit: 1923-03-01
+  eigene_verwaltung_seit: 2017-01-01
+  grundschule: ja
+  mittelschule: ja
+  realschule: ja
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 113-odelzhausen/002
 ENTITÄT: ort
+FACETTE: GESCHICHTE | ALLTAG | POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
 EIGENSCHAFTEN:
-  status: Gemeinde und Dorf
-  landkreis: Dachau
-  regierungsbezirk: Oberbayern
-  region: westlicher Landkreis Dachau
-  verwaltung_eigenstaendig_seit: 1.1.2017
-  gemeindeteile_anzahl: 15
+  fluss_am_ort: Glonn
+  fluss_am_ort_typ: Amper-Zufluss
+  gruendung_grund: ausreichend Ackerfluren und Weideflächen zur bäuerlichen Existenz
+  hofmark_seit: 1440
+  hofmark_geschichte: Adelshofmark mit wechselnden Besitzern
+  siedlungstypen_anzahl_teile: 15 Gemeindeteile
   gemarkungen: Ebertshausen, Höfa, Odelzhausen, Sittenbach, Taxa
-  eingemeindungen: Taxa (1.4.1971), Ebertshausen (1.7.1972), Sittenbach (1.1.1976), Höfa (1.5.1978)
-  einwohnerwachstum_1988_2018: von 3265 auf 5128 (Steigerung 57,1%)
+  einwohnerentwicklung_1988: 3265
+  einwohnerentwicklung_2018: 5128
+  einwohnerentwicklung_prozent: 57.1
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 113-odelzhausen/003
+ENTITÄT: ort_wappen
+BEZEICHNUNG: Wappen Odelzhausen
+FACETTE: GESCHICHTE | ALLTAG
+QUELLE: https://www.odelzhausen.de/rathaus/ueber-odelzhausen/daten-und-fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: In Blau ein roter Schrägbalken mit drei silbernen heraldischen Rosen mit goldenen Butzen und goldenen Kelchblättern; rechts ein achtstrahliger goldener Stern mit silbernem Ei
+  rosen_herkunft: Wappen der Familie Minucci bzw. Törring-Minucci
+  rosen_bedeutung: Geschichte als Adelshofmark seit 1440 und wechselnde Besitzer seit 17. Jahrhundert
+  stern_herkunft: Kloster Maria Stern in Taxa seit 17. Jahrhundert
+  stern_bedeutung_ursprung: Bildnis von Maria innerhalb eines Sternenkranzes auf Hühnerei
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
-ID: 113-odelzhausen/003
-ENTITÄT: burg
+ID: 113-odelzhausen/004
+ENTITÄT: schloss
 BEZEICHNUNG: Schloss Odelzhausen
+FACETTE: GESCHICHTE | FREIZEIT | ALLTAG
 QUELLE: https://www.odelzhausen.de/rathaus/ueber-odelzhausen/daten-und-fakten | Gemeinde-Webseite
 EIGENSCHAFTEN:
   bauzeit: 1247
   urspruengliche_funktion: Burg
-  aktuelle_funktion: Hotel und Gastwirtschaft mit Brauerei
-  ereignis_30jaehriger_krieg: Schloss wurde geplündert
-GUELTIG_AB: 1247
+  zeitliche_funktion_mittelalter: Adelssitz mit wechselnden Besitzern
+  zeitliche_funktion_heute: Hotel und Gastwirtschaft
+  zeitliche_funktion_heute_brauerei: ja
+  krieg_zerstoerung: 30-jähriger Krieg - geplündert
+  superlativ: bedeutender Adelssitz der Region seit 13. Jahrhundert
+  bedeutung_fuer_ort: Wahrzeichen und kulturelles Zentrum
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 113-odelzhausen/004
-ENTITÄT: kloster
-BEZEICHNUNG: Kloster Taxa (Kloster Maria Stern)
-ORTSTEIL_BEZUG: Taxa
-QUELLE: https://www.odelzhausen.de/rathaus/ueber-odelzhausen/daten-und-fakten | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  orden: reformierte Augustiner-Barfüßer
-  wallfahrtsort_status_1665: einer der meistbesuchten Wallfahrtsorte in Altbayern
-  wunderzeichen_wallfahrt: Bildnis von Maria innerhalb eines Sternenkranzes auf einem Hühnerei
-  wallfahrtsbuechel_verfasser: Abraham a Sancta Clara
-  wallfahrtsbuechel_jahr: 1685
-  saeularisierung_aufhebung: 1803
-  zerstoerung_jahr: 1802
-  zerstoerung_grund: Im Zuge der Säkularisierung dem Erdboden gleichgemacht, zuvor Besitztümer versteigert
-GUELTIG_AB: 17 Jahrhundert
-GUELTIG_BIS: 1803
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 113-odelzhausen/005
-ENTITÄT: kapelle
-BEZEICHNUNG: Kapelle Maria Stern
-ORTSTEIL_BEZUG: Taxa
+ENTITÄT: brauerei
+BEZEICHNUNG: Schlossbrauerei Odelzhausen
+FACETTE: ALLTAG | FREIZEIT
 QUELLE: https://www.odelzhausen.de/rathaus/ueber-odelzhausen/daten-und-fakten | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erbaut: 1848
-  zweck: Ersatzbau an der Stelle des ehemaligen Klosters
-GUELTIG_AB: 1848
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 113-odelzhausen/006
-ENTITÄT: kirche
-BEZEICHNUNG: Katholische Pfarrkirche St. Benedikt
-QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
-EIGENSCHAFTEN:
-  konfession: katholisch
-  typ: Pfarrkirche
-  pfarrei_errichtung: 1. März 1923
-  ereignis_30jaehriger_krieg: Kirche brannte aus
-GUELTIG_AB: vor 1923
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 113-odelzhausen/007
-ENTITÄT: kirche
-BEZEICHNUNG: Katholische Filialkirche Unschuldige Kinder
-ORTSTEIL_BEZUG: Essenbach
-QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
-EIGENSCHAFTEN:
-  konfession: katholisch
-  typ: Filialkirche
-  kunstwerk: Fresken aus dem 16. Jahrhundert
+  lage: im Schloss Odelzhausen
+  bedeutung_fuer_ort: historischer Betrieb in Schloss
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 113-odelzhausen/008
-ENTITÄT: muehle
-BEZEICHNUNG: Furthmühle
-QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+ID: 113-odelzhausen/006
+ENTITÄT: kloster
+BEZEICHNUNG: Kloster Taxa / Kloster Maria Stern
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Taxa
+QUELLE: https://www.odelzhausen.de/rathaus/ueber-odelzhausen/daten-und-fakten | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  typ: Wassermühle
-  ursprung_datierung: 12. Jahrhundert
-  aktuelle_funktion: Sägewerk mit Museum und Café
-GUELTIG_AB: 12 Jahrhundert
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 113-odelzhausen/009
-ENTITÄT: kindergarten
-BEZEICHNUNG: Kinderhaus Sandburg
-QUELLE: https://www.odelzhausen.de/wohnen-und-soziales/kitas/kinderhaus-sandburg | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  adresse: Hadersrieder Str. 2, 85235 Odelzhausen
-  leitung: Fr. Claßen
-  krippenplaetze: 6
-  kindergartenplaetze: 70
-  integrative_kindergartenplaetze: 10
-IST_VERMUTLICH_AKTUELL: true
+  bestand_ab: 1600
+  bestand_typ_genauigkeit: seit 17. Jahrhundert
+  bestand_bis: 1802
+  wallfahrtsort_rang_1665: einer der meistbesuchten Wallfahrtsorte in Altbayern
+  grund_wallfahrt: Bildnis von Maria innerhalb eines Sternenkranzes auf Hühnerei
+  grund_wallfahrt_genauigkeit: vermutlich
+  prediger_wallfahrtsbuch: Abraham a Santa Clara verfasste 1685 Wallfahrtsbüchlein
+  bauorden: reformierte Augustiner-Barfüßer
+  zerstoerung_grund: Säkularisation
+  zerstoerung_jahr: 1802
+  zerstoerung_detail: dem Erdboden gleichgemacht, Besitztümer versteigert
+  zerstoerung_gebaeude: Kirche bald nach 1802 abgerissen
+  superlativ: meistbesuchter Wallfahrtsort Altbayerns 1665
+  bedeutung_fuer_ort: religiöses Zentrum, Grund für Ruf Odelzhausens
+GUELTIG_BIS: 1802
+IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.95
 ---
-ID: 113-odelzhausen/010
-ENTITÄT: schule
-BEZEICHNUNG: Grund- und Mittelschule Odelzhausen
+ID: 113-odelzhausen/007
+ENTITÄT: kapelle
+BEZEICHNUNG: Kapelle Maria Stern / Geiselwies-Kapelle
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Odelzhausen / Sittenbach
+QUELLE: https://www.odelzhausen.de/rathaus/ueber-odelzhausen/daten-und-fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbaut: 1848
+  grund_erbauung: an der Stelle des 1802 abgerissenen Klosters
+  stil: kleine Kapelle
+  bedeutung_fuer_ort: Nachfolgebau des Klosters Maria Stern
+GUELTIG_AB: 1848
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 113-odelzhausen/008
+ENTITÄT: kapelle
+BEZEICHNUNG: Geiselwies-Kapelle
+FACETTE: FREIZEIT | GESCHICHTE
+QUELLE: https://www.odelzhausen.de/freizeit-und-tourismus/foerderstiftung-geiselwies | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  foerderstiftung_gruendung: 2026-01-01
+  foerderstiftung_ziel: dauerhafte Förderung des Erhalts und der Zugänglichmachung für die Öffentlichkeit
+  stiftungsrat_zusammensetzung: 1. Bürgermeister, 2 Mitglieder Eigentümerfamilie, 2 Mitglieder Pfarrkirchenstiftung St. Laurentius Sittenbach, 2 Gemeinderäte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 113-odelzhausen/009
+ENTITÄT: kirche
+BEZEICHNUNG: Katholische Pfarrkirche St. Benedikt
+FACETTE: ALLTAG | GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
 EIGENSCHAFTEN:
-  schultypen: Grund- und Mittelschule
+  konfession: katholisch
+  pfarrkirche_seit: 1923-03-01
+  krieg_ereignis: 30-jähriger Krieg - Kirche brannte aus
+  kunst_malerei: Gemälde zur Ausgestaltung von Ludwig Kandler (1856-1927)
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 113-odelzhausen/010
+ENTITÄT: kirche
+BEZEICHNUNG: Katholische Filialkirche Unschuldige Kinder
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: Essenbach / Odelzhausen
+QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+EIGENSCHAFTEN:
+  konfession: katholisch
+  fresken_zeitraum: 16. Jahrhundert
+  kunstgeschichtliche_bedeutung: Fresken aus dem 16. Jahrhundert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 113-odelzhausen/011
-ENTITÄT: schule
-BEZEICHNUNG: Staatliche Realschule Odelzhausen
-QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+ENTITÄT: kirche
+BEZEICHNUNG: Friedenskirche Dachau / Friedensinsel Odelzhausen
+FACETTE: ALLTAG
+QUELLE: https://www.odelzhausen.de/freizeit-und-tourismus/vereine-und-verbaende | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  schultyp: Realschule
+  konfession: evangelisch
+  nachbarschaftshilfe_programm: ja
+  gemeindeprogramm: Eltern-Kind-Programm
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.8
 ---
 ID: 113-odelzhausen/012
 ENTITÄT: radweg
 BEZEICHNUNG: Räuber-Kneißl-Radweg
+FACETTE: FREIZEIT | GESCHICHTE
 QUELLE: https://www.odelzhausen.de/freizeit-und-tourismus/rad-und-fusswege/raeuber-kneissl | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  laenge_km: 110
-  etappen: 4
-  gemeinden_beteiligt: Bergkirchen, Gröbenzell, Karlsfeld, Maisach, Odelzhausen, Pfaffenhofen a.d. Glonn, Sulzemoos
-  benannt_nach: Mathias Kneißl (1875-1902)
-  benannt_nach_grund: in den Gemeinden gelebt, als „Kneißl Hias", „Räuber Kneißl" oder „Schachenmüller-Hias" bekannt
-  rastplaetze_gesamt: 9
-  etappe_4_strecke: Sulzemoos – Odelzhausen – Pfaffenhofen a.d. Glonn
-  etappe_4_laenge_km: 27,3
-  besonderheiten_odelzhausen: Glonnpark als Rastmöglichkeit
+  laenge: 110 km
+  laenge_info_quelle: 4 Etappen à 20-30 km
+  gemeinden: Bergkirchen, Gröbenzell, Karlsfeld, Maisach, Odelzhausen, Pfaffenhofen a.d. Glonn, Sulzemoos
+  namensgeber: Mathias Kneißl
+  namensgeber_zeitraum: 1875-1902
+  namensgeber_beiname: Räuber Kneißl, Kneißl Hias, Schachenmüller-Hias
+  rastplaetze: 9 offizielle Kneißl-Rastplätze
+  stempelboxen: ja
+  thema: Lokalgeschichte von Mathias Kneißl
+  spielplatz: geplant in Sulzemoos bis Juni
+  rastmoeglichkeiten_odelzhausen: Glonnpark Odelzhausen, Kapelle Maria Stern Odelzhausen
+  verbund: WestAllianz München
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 113-odelzhausen/013
-ENTITÄT: musikfestival
-BEZEICHNUNG: Riding Higher Benefiz Festival
-QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+ENTITÄT: radweg
+BEZEICHNUNG: 7-Klösterweg
+FACETTE: FREIZEIT | GESCHICHTE
+QUELLE: https://www.odelzhausen.de/freizeit-und-tourismus/rad-und-fusswege/7-kloesterweg | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  veranstaltung_seit: 2001
+  laenge_gesamt: 100 km
+  laenge_teilrouten: 3 Teilrouten zw. 25 und 50 km
+  kloester_anzahl: 7
+  thema: Geschichte und Geistesleben der Klöster Bayerns
+  klostervermittlung: historischer Hintergrund, Kunstgeschichte, Geistliches Leben
+  bedeutung_fuer_ort: Klöster sind Schatz des Dachauer Landes
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 113-odelzhausen/014
-ENTITÄT: wappen
-QUELLE: https://www.odelzhausen.de/rathaus/ueber-odelzhausen/daten-und-fakten | Gemeinde-Webseite
+ENTITÄT: radweg
+BEZEICHNUNG: Sonnenweg
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://www.odelzhausen.de/freizeit-und-tourismus/rad-und-fusswege/sonnenweg | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  blasonierung: In Blau ein roter Schrägbalken, der mit drei silbernen heraldischen Rosen mit goldenen Butzen und goldenen Kelchblättern belegt ist; rechts ein achtstrahliger goldener Stern, der mit einem silbernen Ei belegt ist
-  hauptfarben: Blau, Rot, Silber, Gold
-  haupt_element_1: roter Schrägbalken
-  haupt_element_2: drei heraldische Rosen
-  haupt_element_3: achtstrahliger goldener Stern mit silbernem Ei
-  symbolik_rosen: Stammen aus dem Wappen der Familie Minucci bzw. Törring-Minucci; repräsentieren die Geschichte des Ortes als Adelshofmark seit 1440 und die häufig wechselnden Besitzer seit dem 17. Jahrhundert
-  symbolik_stern: Verweist auf das seit dem 17. Jahrhundert in Taxa bestehende Kloster Maria Stern
+  laenge: 42 km
+  thema: erneuerbare Energien, Energieeffizienz, Energieeinsparung
+  startpunkt: Altomünster
+  route_beschaffenheit: flache Abschnitte und gelegentliche Steigungen
+  betriebe_beteiligung: gewerbliche, öffentliche, private Betriebe
+  stationen_odelzhausen: BioEnergiePark Oberwinden, Firma Kiehl
+  stationen_region: Hackschnitzelwerk Nassl (Deutenhofen), Lehrpark Petersberg, Oberhandenzhofer Mühle, Solarkraftwerk Sulzemoos, Solarfeld Miegersbach
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 113-odelzhausen/015
-ENTITÄT: hofmark
-BEZEICHNUNG: Hofmark Odelzhausen
-QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+ENTITÄT: radweg
+BEZEICHNUNG: Altbaierischer Oxenweg
+FACETTE: FREIZEIT | GESCHICHTE
+QUELLE: https://www.odelzhausen.de/freizeit-und-tourismus/rad-und-fusswege/oxenweg | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erste_erwaehnung: 1440
-  bedeutung: Adelshofmark, dörflicher Immunitätsbezirk mit niederer Gerichtsbarkeit
-  familie_minucci_herrschaft_beginn: 1718
-  familie_minucci_herrschaft_ende: ca. 1835
-  umwandlung_zu_patrimonialgericht: 1820
-GUELTIG_AB: 1440
-GUELTIG_BIS: ca. 1835
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  laenge_gesamtstrecke: 600 km
+  laenge_abschnitt: 42 km
+  laenge_abschnitt_gebiet: im Landkreis Dachau
+  zeitraum_viehtrieb: 1350-1750
+  route_start: ungarische Puszta
+  route_ziel: Augsburg
+  route_ziel_detail: Augsburger Stadtmetzg (Schlachtort der Oxen)
+  tiere: Graurinder
+  schwierigkeit: mittel
+  hoehenmeter_abschnitt: 250
+  infotafeln: ja
+  kunstelemente: Skulptur zwischen Pipinsried und Altomünster, Steinochse in Harthausen
+  bedeutung_fuer_ort: historischer Handelsweg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 113-odelzhausen/016
-ENTITÄT: partnergemeinde
-BEZEICHNUNG: Amelia
-QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+ENTITÄT: radweg_lokal
+BEZEICHNUNG: Klosterrunde
+FACETTE: FREIZEIT
+QUELLE: https://www.odelzhausen.de/freizeit-und-tourismus/rad-und-fusswege/klosterrunde-odelzhausen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  land: Italien
-  partnerschaft_begruendet: 2018
-GUELTIG_AB: 2018
+  startpunkt: Glonnpark Odelzhausen
+  distanz: 5.83 km
+  hoehenmeter: 41.1
+  belag: geteerte Geh- und Radwege, Kies-, Erd- und Wiesenwege
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 113-odelzhausen/017
-ENTITÄT: buergermeister
-BEZEICHNUNG: Markus Trinkl
-QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+ENTITÄT: golfclub
+BEZEICHNUNG: Golfclub München-West Odelzhausen
+FACETTE: FREIZEIT
+QUELLE: https://www.odelzhausen.de/freizeit-und-tourismus/vereine-und-verbaende | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  rang: 1. Bürgermeister
-  amtsantritt: Herbst 2020
-  partei_2014_2020: parteilos
-  partei_ab_2020: CSU
-  wahl_2020_stimmen_prozent: 91,1
-  wahl_2026_stimmen_prozent: 77,9
-GUELTIG_AB: 2020
+  adresse: Hofgut Todtenried 3
+  kontaktperson: Andreas Körprich
+  telefon: 08134/99880
+  email: info@gcmw.de
+  bedeutung_fuer_ort: Freizeitangebot und überörtliche Bekanntheit
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 113-odelzhausen/018
-ENTITÄT: buergermeister
-BEZEICHNUNG: Johann Heitmair
-QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+ENTITÄT: golfanlage
+BEZEICHNUNG: 5-Loch Akademieplatz Golf
+FACETTE: FREIZEIT
+QUELLE: OpenStreetMap (ZEUGEN) | Landesportal
 EIGENSCHAFTEN:
-  rang: 2. Bürgermeister
-  partei: CSU
-  amtszeit_seit_mindestens: 2008
-GUELTIG_AB: 2008
+  locher: 5
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.7
 ---
 ID: 113-odelzhausen/019
-ENTITÄT: buergermeister
-BEZEICHNUNG: Wolfgang Steininger
-QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+ENTITÄT: gipfel
+BEZEICHNUNG: Schweinsberg
+FACETTE: LAGE
+QUELLE: OpenStreetMap (ZEUGEN) | Landesportal
 EIGENSCHAFTEN:
-  rang: 3. Bürgermeister
-  partei: Freie Wähler
-  amtszeit_seit_mindestens: 2008
-GUELTIG_AB: 2008
+  hoehe: 520 m
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 113-odelzhausen/020
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Johannes Mathesius
-QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+ENTITÄT: gipfel
+BEZEICHNUNG: Fuchsberg
+FACETTE: LAGE
+QUELLE: OpenStreetMap (ZEUGEN) | Landesportal
 EIGENSCHAFTEN:
-  lebensdaten: 1504–1565
-  beruf: Pfarrer und lutherischer Reformator
-  verbindung_odelzhausen: Erzieher auf Schloss Odelzhausen
-GUELTIG_AB: 1504
-GUELTIG_BIS: 1565
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  hoehe: 518 m
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 113-odelzhausen/021
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Hans Wilhelm Hundt
-QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+ENTITÄT: gipfel
+BEZEICHNUNG: Miegersberg
+FACETTE: LAGE
+QUELLE: OpenStreetMap (ZEUGEN) | Landesportal
 EIGENSCHAFTEN:
-  lebensdaten: 1560–1630
-  status: Herr
-  herrschaft: auf Sulzemoos und Odelzhausen
-GUELTIG_AB: 1560
-GUELTIG_BIS: 1630
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  beschreibung: Höhe nicht dokumentiert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
 ---
 ID: 113-odelzhausen/022
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Abraham a Sancta Clara
-QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+ENTITÄT: gipfel
+BEZEICHNUNG: Goldberg
+FACETTE: LAGE
+QUELLE: OpenStreetMap (ZEUGEN) | Landesportal
 EIGENSCHAFTEN:
-  lebensdaten: 1644–1709
-  beruf: katholischer Prediger und Poet der Barockzeit
-  werk_odelzhausen: Wallfahrtsbüchlein zum Kloster Maria Stern Taxa
-  werk_odelzhausen_jahr: 1685
-GUELTIG_AB: 1644
-GUELTIG_BIS: 1709
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  hoehe: 523 m
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 113-odelzhausen/023
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Ludwig Kandler
-QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+ENTITÄT: gipfel
+BEZEICHNUNG: Taxaberg
+FACETTE: LAGE
+QUELLE: OpenStreetMap (ZEUGEN) | Landesportal
 EIGENSCHAFTEN:
-  lebensdaten: 1856–1927
-  beruf: deutscher Maler
-  werk_odelzhausen: Gemälde zur Ausgestaltung der Pfarrkirche St. Benedikt
-GUELTIG_AB: 1856
-GUELTIG_BIS: 1927
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  hoehe: 532 m
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 113-odelzhausen/024
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Sebastian Bauer
+ENTITÄT: gewaesser
+BEZEICHNUNG: Glonn
+FACETTE: LAGE
 QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
 EIGENSCHAFTEN:
-  lebensdaten: 1867–1931
-  beruf: katholischer Geistlicher und Politiker
-  funktion_odelzhausen: Pastor
-GUELTIG_AB: 1867
-GUELTIG_BIS: 1931
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  typ: Fluss / Flusszufluss
+  flusstyp_hauptfluss: Amper-Zufluss
+  bedeutung_fuer_ort: Grund der Ortsgruendung (Ackerfluren und Weideflächen)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 113-odelzhausen/025
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Gerhard Hund
-QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Glonntal
+FACETTE: LAGE
+QUELLE: OpenStreetMap (ZEUGEN) | Landesportal
 EIGENSCHAFTEN:
-  lebensdaten: 1932–2024
-  beruf: Mathematiker und Informatiker
-  residenz: 2007 bis 2012 in Odelzhausen
-GUELTIG_AB: 1932
-GUELTIG_BIS: 2024
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  beschreibung: Naturschutzgebiet im Gemeindegebiet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
 ---
 ID: 113-odelzhausen/026
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Vera F. Birkenbihl
+ENTITÄT: betrieb_industrie
+BEZEICHNUNG: Gentherm
+FACETTE: ALLTAG
 QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
 EIGENSCHAFTEN:
-  lebensdaten: 1946–2011
-  beruf: deutsche Managementtrainerin und Sachbuchautorin
-  residenz: 2004 bis 2008 in Odelzhausen
-GUELTIG_AB: 1946
-GUELTIG_BIS: 2011
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  ehemaliger_name: W.E.T. Automotive Systems AG
+  branche: Automotiveindustrie
+  bedeutung_fuer_ort: ansässiges Unternehmen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 113-odelzhausen/027
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Willi Winkler
+ENTITÄT: betrieb_industrie
+BEZEICHNUNG: Hoffmann Group
+FACETTE: ALLTAG
 QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
 EIGENSCHAFTEN:
-  geburtsahr: 1957
-  beruf: deutscher Journalist
+  funktion: Betriebseinrichtungslager
+  bedeutung_fuer_ort: Unternehmen in der Gemeinde
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 113-odelzhausen/028
-ENTITÄT: unternehmen
-BEZEICHNUNG: Gentherm
-QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+ENTITÄT: betrieb
+BEZEICHNUNG: Firma Kiehl
+FACETTE: ALLTAG
+QUELLE: https://www.odelzhausen.de/freizeit-und-tourismus/rad-und-fusswege/sonnenweg | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ehemaliger_name: W.E.T. Automotive Systems AG
-  ansaessig_odelzhausen: ja
+  branche: umweltfreundliche Putzmittel
+  standort_im_sonnenweg: ja
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 113-odelzhausen/029
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Umspannwerk Odelzhausen
+FACETTE: INFRA
+QUELLE: OpenStreetMap (ZEUGEN) | Landesportal
+EIGENSCHAFTEN:
+  beschreibung: Elektroinfrastruktur
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 113-odelzhausen/030
+ENTITÄT: markt
+BEZEICHNUNG: Christkindlmarkt
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://www.odelzhausen.de/wohnen-und-soziales/maerkte/11481-2 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  termin_wiederkehrend: 1. Adventswochenende
+  angebotstypen: Essen, Trinken, Kunsthandwerk, Dekoration, Geschenke
+  angebote_musik: Blaskapelle Odelzhausen, Blaskapelle Sittenbach
+  aussteller_anzahl_genauigkeit: ca. 20
+  attraktion_neu: Eisstockschießbahn auf der Pfarrwiese
+  bedeutung_fuer_ort: Traditioneller Adventsmarkt
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 113-odelzhausen/029
-ENTITÄT: unternehmen
-BEZEICHNUNG: Hoffmann Group
+ID: 113-odelzhausen/031
+ENTITÄT: markt
+BEZEICHNUNG: Marienmarkt
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://www.odelzhausen.de/wohnen-und-soziales/maerkte/marienmarkt | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Wochenmarkt mit Textilien, Lebensmitteln, Kunsthandwerk
+  standort_temporaer: Marktstraße (wegen Bauarbeiten am Marktplatz)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 113-odelzhausen/032
+ENTITÄT: markt
+BEZEICHNUNG: Regionalmarkt
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://www.odelzhausen.de/wohnen-und-soziales/maerkte/regionalmarkt | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gueltig_bis: 2027-06
+  grund_aussetzung: Bauarbeiten am Ortszentrum
+  angebot: qualitativ hochwertige, regionale, saisonale Produkte
+  ziel: Stärkung des lokalen Ortszentrum und Bewusstsein für Herkunft von Lebensmitteln
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 2027-06
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 113-odelzhausen/033
+ENTITÄT: fest
+BEZEICHNUNG: Sommerfest Odelzhausen
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://www.odelzhausen.de/wohnen-und-soziales/maerkte/sommerfest | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  termin_wiederkehrend: Sommer (Regelmäßigkeit jährlich)
+  ort: Rund um das Rathaus
+  programm: Livemusik Blaskapellen, Spiele für Kinder, Essen und Getränke von Vereinen, gemütliches Beisammensein
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 113-odelzhausen/034
+ENTITÄT: museum
+BEZEICHNUNG: Furthmühle
+FACETTE: FREIZEIT | GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
 EIGENSCHAFTEN:
-  betriebsstaette: Betriebseinrichtungslager in Odelzhausen
+  ursprungsfunktion: Wassermühle
+  bauzeit: ursprünglich 12. Jahrhundert
+  nutzung_heute: Sägewerk mit Museum und Café
+  bedeutung_fuer_ort: Kulturerbe und Freizeitangebot
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 113-odelzhausen/035
+ENTITÄT: buecherei
+BEZEICHNUNG: Verbandsbücherei Odelzhausen
+FACETTE: ALLTAG | INFRA
+QUELLE: https://www.odelzhausen.de/freizeit-und-tourismus/buecherei | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  leitung: Dragana Thibaut
+  gemeinden_beteiligung: Odelzhausen, Pfaffenhofen a.d. Glonn, Sulzemoos, Schulverband, Katholischer Pfarrverband
+  bestand_medien: 11000
+  bestand_kategorien: Bilderbücher, Leseanfänger, Kinder- und Jugendromane, Romane für Erwachsene, Sachbücher, Englischsprachige Literatur, Hörbücher
+  neuankauf_frequenz: 3-4 Mal im Jahr
+  neuankauf_menge: ca. 900 Bücher
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 113-odelzhausen/036
+ENTITÄT: schule_erwachwenenbildung
+BEZEICHNUNG: VHS Odelzhausen Pfaffenhofen an der Glonn Sulzemoos
+FACETTE: ALLTAG | INFRA
+QUELLE: https://www.odelzhausen.de/freizeit-und-tourismus/vhs | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  leitung: Anett Koch
+  status: gemeinnütziger Verein
+  angebot: Kurse in Beruf, Gesellschaft, Kultur, Gesundheit
+  geschaeftsstelle: Odelzhausen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 113-odelzhausen/037
+ENTITÄT: kindertagesstaette
+BEZEICHNUNG: Kinderhaus Sandburg
+FACETTE: ALLTAG | INFRA
+QUELLE: https://www.odelzhausen.de/wohnen-und-soziales/kitas/kinderhaus-sandburg | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  leitung: Fr. Claßen
+  plaetze_krippe: 6
+  plaetze_kindergarten: 70
+  plaetze_kindergarten_integrativ: 10
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 113-odelzhausen/038
+ENTITÄT: ortsteil
+BEZEICHNUNG: Taxa
+FACETTE: ALLTAG | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung: 1971-04-01
+  kloster_hauptort: Kloster Maria Stern
+  kloster_bedeutung: meistbesuchter Wallfahrtsort Altbayerns 1665
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 113-odelzhausen/039
+ENTITÄT: ortsteil
+BEZEICHNUNG: Ebertshausen
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung: 1972-07-01
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 113-odelzhausen/040
+ENTITÄT: ortsteil
+BEZEICHNUNG: Sittenbach
+FACETTE: ALLTAG | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung: 1976-01-01
+  gemeindehaus_baujahr: 1911
+  kapelle_geiselwies: bemerkenswert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 113-odelzhausen/041
+ENTITÄT: ortsteil
+BEZEICHNUNG: Höfa
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung: 1978-05-01
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 113-odelzhausen/042
+ENTITÄT: buergermmeister
+BEZEICHNUNG: Markus Trinkl
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+EIGENSCHAFTEN:
+  amtsantritt: 2020-09
+  partei_2026: CSU
+  partei_2020: parteilos
+  wahl_2020_stimmen: 91.1
+  wahl_2026_stimmen: 77.9
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 113-odelzhausen/043
+ENTITÄT: administration
+BEZEICHNUNG: Verwaltungsreform Odelzhausen
+FACETTE: POLITIK | INFRA
+QUELLE: https://www.odelzhausen.de/rathaus/ueber-odelzhausen/daten-und-fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eigene_verwaltung_seit: 2017-01-01
+  administration_vorher: Verwaltungsgemeinschaft Odelzhausen
+  verwaltungsgemeinschaft_aufgeloest: 2016-12-31
+  beschreibung: jede Gemeinde hat seither eine eigene Verwaltung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 113-odelzhausen/044
+ENTITÄT: verband
+BEZEICHNUNG: WestAllianz München
+FACETTE: POLITIK | ALLTAG | INFRA
+QUELLE: https://www.odelzhausen.de/wirtschaft-oepnv-bau-energie/westallianz-muenchen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung_jahr: 2011
+  gruendung_datum: 2011-09-30
+  gruendung_form_initial: GbR
+  gruendung_form_jetzt: Zweckverband (seit 2015-07-13)
+  gemeinden: Bergkirchen, Karlsfeld, Maisach, Odelzhausen, Pfaffenhofen a.d. Glonn, Sulzemoos, Gröbenzell (seit 2017)
+  ziel: interkommunale Zusammenarbeit für Bildung, Wirtschaft, Energie, Kultur, Mobilität, Naherholung, Tourismus
+  bedeutung_fuer_ort: regionale wirtschaftliche und kulturelle Zusammenarbeit
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 113-odelzhausen/045
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Amelia
+FACETTE: POLITIK | ALLTAG
+QUELLE: https://www.odelzhausen.de/freizeit-und-tourismus/partnerstadt-amelia | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  land: Italien
+  region: Umbrien
+  lage: nördlich von Rom
+  einwohner: 12000
+  stadtkern: mittelalterlich
+  buergermeisterin_amelia: Laura Pernazza
+  buergermeister_odelzhausen: Markus Trinkl
+  partnerschaft_unterzeichnung: feierlich mit Delegation
+  delegation_groesse: 60 Personen
+  vorbereitung_dauer_jahre: 2 Jahrzehnte
+  bedeutung_fuer_ort: Internationale Partnerschaft
+GUELTIG_AB: 2018
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 113-odelzhausen/046
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Johannes Mathesius
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1504-1565
+  beruf: Pfarrer
+  reformatorische_bewegung: lutherischer Reformator
+  verbindung_odelzhausen: Erzieher auf Schloss Odelzhausen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 113-odelzhausen/047
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Abraham a Sancta Clara
+FACETTE: GESCHICHTE | ALLTAG
+QUELLE: https://www.odelzhausen.de/rathaus/ueber-odelzhausen/daten-und-fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lebensjahre: 1644-1709
+  beruf: katholischer Prediger und Poet
+  kunstepocha: Barockzeit
+  verbindung_odelzhausen: verfasste 1685 Wallfahrtsbüchlein für Kloster Taxa
+  bekanntheit: berühmter Prediger
+  bedeutung_fuer_ort: Popularisierung des Klosters Maria Stern als Wallfahrtsort
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 113-odelzhausen/048
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Ludwig Kandler
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1856-1927
+  beruf: deutscher Maler
+  verbindung_odelzhausen: Gemälde zur Ausgestaltung der Kirche St. Benedikt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 113-odelzhausen/049
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Vera F. Birkenbihl
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1946-2011
+  beruf: Managementtrainerin und Sachbuchautorin
+  aufenthalt_odelzhausen: 2004-2008
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 113-odelzhausen/050
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Gerhard Hund
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1932-2024
+  beruf: Mathematiker und Informatiker
+  aufenthalt_odelzhausen: 2007-2012
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 113-odelzhausen/051
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Bundesautobahn 8
+FACETTE: INFRA | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Odelzhausen | Wikipedia
+EIGENSCHAFTEN:
+  strecke: Stuttgart–München
+  bedeutung_fuer_ort: Verkehrsanbindung, wirtschaftliche Lage
+  abfahrt_odelzhausen: Odelzhausen (ca. 500 m zur Ortsmitte)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 113-odelzhausen/052
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Busverbindungen Odelzhausen
+FACETTE: INFRA
+QUELLE: https://www.odelzhausen.de/wirtschaft-oepnv-bau-energie/verkehr/bus | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  buslinien: 703, 721, 721V, 721W, X731, X732, X733
+  betreiber: MVV
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9

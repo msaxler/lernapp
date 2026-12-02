@@ -1,0 +1,496 @@
+ENTITÄT: ort
+BEZEICHNUNG: Drackenstein
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Drackenstein | Wikipedia
+EIGENSCHAFTEN:
+  lage: am Hang zwischen dem Gosbachtal und der Hochfläche der Schwäbischen Alb
+  entfernung_kreisstadt_göppingen: 25 km
+  postleitzahl: 73345
+  landratsamt: Landratsamt Göppingen
+  regierungspraesident: Regierungspräsidium Stuttgart
+  bundesland: Baden-Württemberg
+  flaeche_gesamt: 568 ha
+  wald: 136 ha
+  landwirtschaftsfläche: 368 ha
+  siedlung_verkehr: 59 ha
+  unland: 4 ha
+  gewaesser: 1 ha
+  einwohner: 446
+  einwohner_gueltig_ab: 2025
+  superlativ: kleinste Gemeinde in der Region Stuttgart
+  ortsteilstruktur: Oberdrackenstein, Unterdrackenstein, Kölleshof
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Drackenstein
+FACETTE: GESCHICHTE
+QUELLE: https://www.drackenstein.de/gemeinde-drackenstein/historisches/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erste_erwaehnung_datum: 1207-07-01
+  erste_erwaehnung_kontext: Bischof Werner von Constanz bestätigte Stiftung des Kirchensatzes durch Anselm von Justigen
+  herren_14_jh: Westernach
+  herren_15_jh: Westerstetten
+  herren_linie_ab_1343: Westernach-Drackenstein
+  verkauf_1589: Eitel Fritz von Westerstetten verkaufte Dorf und Burg an Kaspar Bernhard von Rechberg, dieser veräußerte noch 1589 an Rudolf von Helfenstein
+  reichsteil_ab_1627: 2/3 Kurfürstentum Bayern, 1/3 Fürstentum Fürstenberg
+  bayerischer_besitz_ab: 1752
+  mediatisierung_1806: an Königreich Württemberg
+  oberamt_zuordnung: zunächst Oberamt Wiesensteig, dann Oberamt Geislingen
+  kreis_1938: Landkreis Göppingen
+  besatzungszone_1945_1952: Amerikanische Zone, Württemberg-Baden
+  gvv_gruendung: 1972
+  gvv_name: Gemeindeverwaltungsverbandes Oberes Filstal (Mitglieder: Drackenstein, Gruibingen, Hohenstadt, Mühlhausen im Täle, Stadt Wiesensteig)
+  bestandsgarantie: Bestandsgarantie des Landes Baden-Württemberg
+  namenherkunft: möglicherweise auf Drachensage zurückgehend
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Unterdrackenstein
+FACETTE: LAGE
+QUELLE: https://www.drackenstein.de/gemeinde-drackenstein/historisches/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: auf Bergvorsprung in Niederung Gosbachtales
+  kirche_standort: ja (St. Michaelskirche)
+  pfarrhaus_standort: ja
+  tuffsteinfelsen: ja, Halbkreis bildend
+  sonneneinstrahlung: Sonne Mitte Dezember bis Lichtmess nur per Schein gegenüberliegenden Bergs sichtbar
+  gebaeude_anzahl_1842: 40
+  mahlmuehlen_1842: 2
+  oelmuehle_1842: 1
+  tuffsteinbruch_sommerbetrieb: ja, beschäftigte mehrere Einwohner
+  wohlhabenheit_vergleich: weniger wohlhabend als Oberstein
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Oberdrackenstein
+FACETTE: LAGE
+QUELLE: https://www.drackenstein.de/gemeinde-drackenstein/historisches/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: auf der Hochfläche der Schwäbischen Alb gelegen
+  entfernung_zu_unterstein: 1/4 Stunde
+  verbindung: Steige
+  wasserversorgung_historisch: Hülbenwasser wegen hoher Lage
+  gebaeude_anzahl_1842: 27
+  wohlhabenheit_vergleich: wohlhabender als Unterstein
+  marienkapelle: ja (1853, neugotisch)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: St. Michaelskirche
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Unterdrackenstein
+QUELLE: https://www.drackenstein.de/gemeinde-drackenstein/historisches/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: auf Tuffsteinfelsen, frei, an Kante ca. 20m hoher Kalkfelsen
+  bauzeitteile_frueh: 15. Jahrhundert
+  umbau_hauptbau: 1753 fast von Grund auf neu gebaut
+  grablege: Herren von Westerstetten
+  hochaltar: "Glanzstück" Drackensteins, vermutlich Ulmer Schule um 1480, veräußert 2. Hälfte 19. Jh., Teile Kaiser-Friedrich-Museum Berlin, Teile Württembergisches Landesmuseum Stuttgart
+  kunstwerke_sonstige: altdeutsche Gemälde auf Goldgrund, Grabmähler Ritter von Westerstetten
+  bedeutung_fuer_ort: sichtbares Unikat am Fuße Drackensteiner Hangs, gut sichtbar von A8 Richtung Stuttgart
+  weltzugehoerigkeit: katholisch
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kapelle
+BEZEICHNUNG: Marienkapelle
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Oberdrackenstein
+QUELLE: https://www.drackenstein.de/gemeinde-drackenstein/historisches/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1853
+  stil: neugotisch
+  grund_errichtung: Bewohner wollten nicht mehr zu Gottesdienst nach Unterdrackenstein gehen; stellten Bauplatz zur Verfügung
+  besonderheit_besitzverhalt: steht auf Grund der "Bürger von Drackenstein", nicht Kirche
+  weltzugehoerigkeit: katholisch
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: grotte
+BEZEICHNUNG: Mariengrotte
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Unterdrackenstein
+QUELLE: https://www.drackenstein.de/gemeinde-drackenstein/historisches/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: in Kalktuffterrasse unterhalb Kirche
+  beschreibung: 10m hohe, 10m breite, natürliche Höhle ("Primärhöhle")
+  marienbild: 1889 aufgestellt durch Pfarrer Garb
+  nutzung_religioes: Mai-Andachten gefeiert
+  bedeutung_fuer_ort: Ausflugsziel, bekannte Sehenswürdigkeit
+  legendenverbindung: soll unterirdischen Gang zu Altar der Kirche und ehemaligem Schloss haben (1753 zugemauert)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: hoehle
+BEZEICHNUNG: Todtenloch
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Unterdrackenstein
+QUELLE: https://www.drackenstein.de/gemeinde-drackenstein/historisches/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: in Tuffsteinfelsen unter der Kirche
+  dimension: 40 Fuß hoch, etwa 12 Fuß breit
+  eingang: 4 Fuß hohe Spalte in unterirdischen Gang
+  legendenverbindung: soll mit Altar der Kirche und ehemaligem Schloss verbunden gewesen sein
+  zumauerung: 1753
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: wasserlauf
+BEZEICHNUNG: Gosbach
+FACETTE: LAGE
+QUELLE: https://www.drackenstein.de/gemeinde-drackenstein/historisches/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  alternativer_name: Frauenbach
+  flussgebiet: Gosbachtal
+  karstquelle_hauptquelle: "Schloßbuckel" oberhalb Unterdrackenstein
+  wasser_charakteristik: mit chemisch gelöstem Kalk gesättigt
+  flussgebiet_gemeinsam: 1751 Morgen gemeinsame Markung mit Gosbach
+  verlauf_modern: verdolt unter Kirche, Friedhof, Häusern
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: wasserfall
+BEZEICHNUNG: Drackensteiner Wasserfall
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Unterdrackenstein
+QUELLE: https://de.wikipedia.org/wiki/Drackenstein | Wikipedia
+EIGENSCHAFTEN:
+  verursacher: Gosbach (Gos)
+  hoehe_sturz: ca. 20 m
+  beschreibung: stürzt über Kalktuffterrasse ins Tal hinab
+  besonderheit_betriebnahme: historisch durch Mühler zu eigenem Nutzen verwendet, bei gewöhnlichem Wasserstand nur auf Bestellung aus Bassin herabgelassen
+  geopark_status: UNESCO Geopark Schwäbische Alb Geopoint
+  bedeutung_fuer_ort: Merkmal und touristisches Ausflugsziel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: terrasse
+BEZEICHNUNG: Drackensteiner Tuffterrasse
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Unterdrackenstein
+QUELLE: https://de.wikipedia.org/wiki/Drackenstein | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: vom Gosbach gebildete Terrasse aus Kalktuff
+  breite: 20 m
+  auf_terrasse: Kirche, Friedhof, ein paar Häuser
+  zusammensetzung: bemooste Ablagerungen von Kalktuff über Jahrhunderte akkumuliert
+  hoehlen_enthalten: mehrere "Primärhöhlen" darunter Mariengrotte
+  naturdenkmal: ja
+  geopoint_status: UNESCO Geopark Schwäbische Alb Geotop
+  bedeutung_fuer_ort: besonderes Geotop und Geopoint, touristisches Ausflugsziel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Drackenstein
+FACETTE: GESCHICHTE
+QUELLE: https://www.drackenstein.de/gemeinde-drackenstein/historisches/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: auf Bergvorsprung hinter Dörfchen Unterdrackenstein, nahe Oberdrackenstein (Schlossberg)
+  bewohner: Herren von Westerstetten
+  abriss_jahr: 1679
+  grund_abriss: Baufälligkeit
+  erkennbarkeit_heute: Stelle noch erkennbar an Steinhaufen
+  legendenverbindung: soll unterirdischen Gang zur Mariengrotte und zum Todtenloch haben (1753 zugemauert)
+GUELTIG_BIS: 1679
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Autobahn A8 - Drackensteiner Hang
+FACETTE: INFRA
+QUELLE: https://www.drackenstein.de/gemeinde-drackenstein/historisches/drackensteiner-hang | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: einzigartige, zweigeteilte Fahrtrichtungen an Albkante, überwindet 250m Höhe
+  abstiegslinie_bau: 1936-1937, wie Gürtel um Berghang
+  aufstiegslinie_bau_geplant: 1938-1942 (Kriegsunterbrechung)
+  aufstiegslinie_fertigstellung: 1955-1956
+  separation_grund: schwierige topographische Verhältnisse
+  zeitraum_einspurigkeit: 1937-1957 gesamter Verkehr über eine Fahrspur
+  kunstbauten: zahlreiche Brücken
+  bedeutung_fuer_ort: prägt Landschaft sichtbar
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: tunnel
+BEZEICHNUNG: Nasenfelstunnel
+FACETTE: INFRA
+QUELLE: https://www.drackenstein.de/gemeinde-drackenstein/historisches/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: beim Albabstieg der A8
+  superlativ: ältester und kürzester Autobahntunnel Deutschlands
+  laenge: 60 m
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: tunnel
+BEZEICHNUNG: Lämmerbuckeltunnel
+FACETTE: INFRA
+QUELLE: https://www.drackenstein.de/gemeinde-drackenstein/historisches/drackensteiner-hang | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: am Drackensteiner Hang Aufstiegstrasse
+  bauzeit: 1942-1945
+  nutzung_kriegszeit: als Rüstungsfabrik genutzt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: hoehle
+BEZEICHNUNG: Drachenloch
+FACETTE: GESCHICHTE
+QUELLE: https://www.drackenstein.de/gemeinde-drackenstein/historisches/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: am Drackensteiner Hang
+  status_heute: beim Bau der Autobahn zugeschüttet
+  bedeutung_fuer_ort: möglicherweise Namensgeber der Gemeinde
+  legendenverbindung: Zentrum der Drackensteiner Sage
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: sage
+BEZEICHNUNG: Drackensteiner Sage
+FACETTE: GESCHICHTE
+QUELLE: https://www.drackenstein.de/gemeinde-drackenstein/historisches/drackensteiner-sage | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Drache entführte Tochter des Kaisers von Marokko übers Wasser, hielt sie im Drachenloch gefangen; Junker von Westerstetten befreite Prinzessin, tötete Drachen, heiratete sie
+  verfasser_literarische_fassung: Johanna Sänger ("Der Drache von Drackenstein")
+  bedeutung_fuer_ort: möglicherweise Namensgeber Drackenstein
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: infrastruktur_archaeologie
+BEZEICHNUNG: Alblimes
+FACETTE: LAGE
+QUELLE: https://www.drackenstein.de/gemeinde-drackenstein/historisches/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: römische Militärstraße (nicht Mauer, Wall oder Palisaden)
+  zeit_periode: spätes 1. Jahrhundert n. Chr.
+  region: Schwäbische Alb
+  laenge_gesamt: knapp 135 km
+  anfang_ort: Rottweil (Arae Flaviae)
+  end_ort: Heidenheim an der Brenz (Aquileia)
+  kastelle_verbindung: verband Kastelle Clarena (Donnstetten) und Ad Lunam (Urspring)
+  bauweise: Straßendamm aus lokalem Gestein mit Entwässerungsgräben, Fahrbahn mit Kies und Schotter
+  kastell_abstaende: ca. 25 km (ein Tagemarsch)
+  fund_drackenstein: gut erhaltene Teile ausgegraben bei Autobahnneubau
+  bedeutung: erste Abgrenzung des römischen Reiches
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: windpark
+BEZEICHNUNG: Windpark Drackenstein
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Drackenstein | Wikipedia
+EIGENSCHAFTEN:
+  inbetriebnahme: 2020
+  anlagen_anzahl: 5
+  anlagen_typ: Nordex N131/3300
+  leistung_gesamt: 16.5 MW
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kindergarten
+BEZEICHNUNG: Gemeindekindergarten Drackenstein
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Oberdrackenstein
+QUELLE: https://www.drackenstein.de/leben-wohnen/kindergarten/ueber-uns | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Ortsmitte, oberhalb Dorfhaus, später in neuen Räumen auf "Burg Drackenstein" am Hummelberg
+  traegerschaft_ab_2001: Gemeinde Drackenstein (vorher Katholische Kirchengemeinde)
+  neubau_jahr: 2004
+  krippengruppe_ab: 2014
+  altersgruppen: 1 Jahr bis Schuleintritt (halbe Krippengruppe + Kindergartengruppe)
+  team_groesse_2026: 4 Erzieherinnen, 1 Duales Studium, 2 Aushilfskräfte
+  oeffnung: allen Familien offen, unabhängig von Konfession, Kultur, sozialem Hintergrund
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: freiwillige_feuerwehr
+BEZEICHNUNG: Freiwillige Feuerwehr Drackenstein
+FACETTE: INFRA
+QUELLE: https://www.drackenstein.de/gemeinde-drackenstein/freiwillige-feuerwehr/ueber-uns | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  struktur: Einsatzabteilung, Jugendfeuerwehr, Altersabteilung
+  personalstaerke_einsatz: 35 Angehörige (9 Kameradinnen, 26 Kameraden, Alter 18-61)
+  jugendfeuerwehr_mitglieder: 13
+  zugfuehrer: 2
+  gruppenfuehrer: 4
+  truppfuehrer: 14
+  atemschutzgeraetetraeger: 11
+  sprechfunker: 21
+  fahrer_ce_klasse: 6
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: verein
+BEZEICHNUNG: Schützenkameradschaft Drackenstein e.V.
+FACETTE: FREIZEIT
+QUELLE: https://www.drackenstein.de/freizeit-tourismus/vereine/seite-1/suche-none | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  kategorisierung: Sport
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Albtraufroute
+FACETTE: FREIZEIT
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  typ: Radweg/Themenweg
+  bedeutung_fuer_ort: touristisches Merkmal, Fahrradtourismus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: August Ramminger
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Drackenstein | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1899-1975
+  beruf: Bundestagsabgeordneter und Journalist
+  geburtsort: Drackenstein
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: wappen
+BEZEICHNUNG: Drackensteiner Wappen
+FACETTE: GESCHICHTE
+QUELLE: https://www.drackenstein.de/gemeinde-drackenstein/historisches/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  blasonierung: In Gold auf grünem Dreiberg ein feuerspeiender roter Drache
+  typ: redender Ortswappen
+  entwurf_jahr: 1959
+  entwurf_autor: Archivdirektion Stuttgart
+  verleihung_datum: 1959-12-15
+  verleihung_behoerde: Innenministerium
+  flagge: rot-gelb
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: gemeinderat
+BEZEICHNUNG: Gemeinderat Drackenstein
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Drackenstein | Wikipedia
+EIGENSCHAFTEN:
+  mitglieder: 8 (ehrenamtlich)
+  wahlmodus: Mehrheitswahl
+  wahlbeteiligung_2024: 77.6%
+  wahlbeteiligung_2019: 67.8%
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: buergermeister
+BEZEICHNUNG: Roland Lang
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Drackenstein | Wikipedia
+EIGENSCHAFTEN:
+  amtsbeginn: 2019
+  status: ehrenamtlich
+  vorgaenger: Klaus-Dieter Apelt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_betrieb
+BEZEICHNUNG: Steinbruch mit Bau- und Fuhrunternehmen
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Drackenstein | Wikipedia
+EIGENSCHAFTEN:
+  lage: Ortsrand Richtung Hohenstadt
+  status: vorhanden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: infrastruktur_gemeinwesen
+BEZEICHNUNG: Dorfhaus Drackenstein
+FACETTE: FREIZEIT
+QUELLE: https://www.drackenstein.de/freizeit-tourismus/sport-gesundheit/kurse | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  nutzung: Versammlungsort für Sportgruppen und Veranstaltungen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: schule
+BEZEICHNUNG: Schulhaus Drackenstein
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Unterdrackenstein
+QUELLE: https://de.wikipedia.org/wiki/Drackenstein | Wikipedia
+EIGENSCHAFTEN:
+  lage: Unterdrackenstein neben Kirche und Friedhof
+  status_heute: 2016 abgebrochen
+  grund_schliessung: geringe Einwohnerzahl, Schüler besuchen Schulen in Bad Ditzenbach und Deggingen
+GUELTIG_BIS: 2016
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_wasser
+BEZEICHNUNG: Bodensee-Wasserversorgung
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Drackenstein | Wikipedia
+EIGENSCHAFTEN:
+  anschluss_ab: 20. Jahrhundert
+  bedeutung: löste Wassermangelprobleme Oberdrackenseins
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8

@@ -1,0 +1,783 @@
+{
+ "ort": "576-weingarten-baden",
+ "gebiet": "Gemeindegrenze",
+ "kategorien": {
+  "Freizeit": [
+   {
+    "name": "Untere Mühle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "http://ka.stadtwiki.net/Untere_M%C3%BChle_(Weingarten)",
+    "tags": {
+     "man_made": "watermill",
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Wartturm",
+    "zusatz": "seit 1589",
+    "wikipedia": "de:Wartturm (Weingarten)",
+    "website": "https://www.weingarten-baden.de/freizeit-tourismus/sehenswertes/wartturm-heimatmuseum",
+    "tags": {
+     "historic": "building",
+     "man_made": "tower",
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Vogelpark Waldbrücke",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "zoo"
+    }
+   },
+   {
+    "name": "Oberer Vogelpark Weingarten",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "park",
+     "tourism": "zoo"
+    }
+   }
+  ],
+  "Natur": [
+   {
+    "name": "Sallenbusch Brunnen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "spring"
+    }
+   }
+  ],
+  "Gipfel": [
+   {
+    "name": "Hohes Bild",
+    "zusatz": "254 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Hinterer Heuberg",
+    "zusatz": "252 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Kirchberg",
+    "zusatz": "236 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Vorderer Heuberg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Katzenberg",
+    "zusatz": "249 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Hinterkatzenberg",
+    "zusatz": "253 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   }
+  ],
+  "Burg/Denkmal": [
+   {
+    "name": "Burg Schmalenstein",
+    "zusatz": "seit C13",
+    "wikipedia": "de:Burg Schmalenstein",
+    "website": null,
+    "tags": {
+     "historic": "castle"
+    }
+   },
+   {
+    "name": "Der Winzer",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Gedenkstein für Wolfgang Holler & Cornelia Becker",
+    "zusatz": "seit 1982",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Weingartener Moor",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "monument"
+    }
+   },
+   {
+    "name": "Katzenberg-Rebanlage",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Sallenbusch",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Gedenkstein Liverdunplatz",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   }
+  ],
+  "Sportstätte": [
+   {
+    "name": "Bad. Gesundheitszentrum",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "Walzbachbad",
+    "zusatz": "swimming",
+    "wikipedia": null,
+    "website": "https://www.weingarten-baden.de/freizeit-tourismus/freizeit-bademoeglichkeiten/schwimmbad",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "swimming"
+    }
+   },
+   {
+    "name": "Hallenbad Weingarten",
+    "zusatz": "swimming",
+    "wikipedia": null,
+    "website": "https://www.weingarten-baden.de/freizeit-tourismus/freizeit-bademoeglichkeiten/schwimmbad",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "swimming"
+    }
+   },
+   {
+    "name": "Fußballvereinigung Weingarten",
+    "zusatz": "soccer",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "soccer"
+    }
+   },
+   {
+    "name": "Mineralix-Arena",
+    "zusatz": "multi",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_hall",
+     "sport": "multi"
+    }
+   },
+   {
+    "name": "Freibad Weingarten",
+    "zusatz": "swimming",
+    "wikipedia": null,
+    "website": "https://www.weingarten-baden.de/freizeit-tourismus/freizeit-bademoeglichkeiten/schwimmbad",
+    "tags": {
+     "landuse": "recreation_ground",
+     "leisure": "sports_centre",
+     "sport": "swimming"
+    }
+   },
+   {
+    "name": "Walzbachhalle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "Schützenhaus Weingarten",
+    "zusatz": "shooting",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "shooting"
+    }
+   },
+   {
+    "name": "GEGGUS Sportpark",
+    "zusatz": "multi",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "recreation_ground",
+     "leisure": "sports_centre",
+     "sport": "multi"
+    }
+   },
+   {
+    "name": "Sportanlage Im Bruch",
+    "zusatz": "multi",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "multi"
+    }
+   },
+   {
+    "name": "MSC Weingarten",
+    "zusatz": "motor",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "motor"
+    }
+   }
+  ],
+  "Bahnhof": [
+   {
+    "name": "Weingarten (Baden)",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "station"
+    }
+   }
+  ],
+  "Betrieb": [
+   {
+    "name": "PPG Industries Lackfabrik GmbH",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Kieswerk Weingarten",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Verbandskläranlage der Gemeinden Walzbachtal und Weingarten",
+    "zusatz": "seit 1975",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial",
+     "man_made": "wastewater_plant"
+    }
+   },
+   {
+    "name": "Klebchemie M. G. Becker",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://kleiberit.com",
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Industriegebiet Nord",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Industriegebiet West",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Klocke",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://klocke.com/",
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Geggus",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Bauhof",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Rhein Petroleum Bohrung Steig 1",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   }
+  ],
+  "Gewässer": [
+   {
+    "name": "Pfinzüberleitung",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Walzbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Weingartener Entlastungskanal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Pfinzkorrektion",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Weingarter Bach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Ruchgraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Grenzgraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Werrenhäuslesgraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Kreuzlachgraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Ruschgraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Breitwiesengraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   }
+  ],
+  "Schutzgebiet": [
+   {
+    "name": "Steppenheide am Bittberg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "wood"
+    }
+   },
+   {
+    "name": "Ungeheuerklamm",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://rips-dienste.lubw.baden-wuerttemberg.de/rips/ripsservices/apps/naturschutz/schutzgebiete/steckbrief.aspx?id=919001000160",
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   },
+   {
+    "name": "Steinbruch Mauertal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "quarry"
+    }
+   },
+   {
+    "name": "Weingartener Wiesental",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://rips-dienste.lubw.baden-wuerttemberg.de/rips/ripsservices/apps/naturschutz/schutzgebiete/steckbrief.aspx?id=2159003000008",
+    "tags": {}
+   },
+   {
+    "name": "Bockshäldenhohl",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {}
+   },
+   {
+    "name": "Husarenberg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {}
+   },
+   {
+    "name": "Steinbruch Sohl",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "quarry"
+    }
+   },
+   {
+    "name": "Weingartener Moor-Bruchwald Grötzingen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://rips-dienste.lubw.baden-wuerttemberg.de/rips/ripsservices/apps/naturschutz/schutzgebiete/steckbrief.aspx?id=919001000095",
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   }
+  ],
+  "Brauerei/Winzer": [
+   {
+    "name": "Winzergenossenschaft Weingarten",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "craft": "winery"
+    }
+   }
+  ],
+  "Bad": [
+   {
+    "name": "Baby Pool",
+    "zusatz": "swimming",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "swimming_pool",
+     "sport": "swimming"
+    }
+   }
+  ],
+  "Museum": [
+   {
+    "name": "Heimatmuseum Weingarten",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.bhv-weingarten.de/weingarten-erleben/heimatmuseum/",
+    "tags": {
+     "tourism": "museum"
+    }
+   }
+  ],
+  "Wanderweg": [
+   {
+    "name": "Weinpfad Kraichgau",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Odenwaldklub HW 52, Rhein-Kraichgau-Weg, Leimersheimer Fähre - Weingarten - Großvillars",
+    "zusatz": "41 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Odenwald-Vogesen-Weg Teil 2",
+    "zusatz": "182.3 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weingarten Bahnhofstraße - Weingartener Moor",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Badischer Jakobusweg -nördlicher Teil-",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.badische-jakobusgesellschaft.de/",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Über sanfte Hügel zur Schönen Aussicht",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weiherbach - Weingarten Marktplatz",
+    "zusatz": "3.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weingarten Bahnhofstraße - Weingarten Marktplatz",
+    "zusatz": "0.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Jöhlingen Naturfreundehaus - Weingarten Marktplatz",
+    "zusatz": "3.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weingarten Friedhof - Weingarten Marktplatz",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Alte Speyerer Grenze - Heuberg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Waldersteig - Alte Speyerer Grenze",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Bei Werrabronn - Waldersteig",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Bei Werrabronn - Weingartener Moor",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Großer Wald - Alte Speyerer Grenze",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Waldersteig - Mauertal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Mauertal - Weiherbach",
+    "zusatz": "0.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weingarten Bahnhof - Weingarten Bahnhofstraße",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   }
+  ],
+  "Radweg": [
+   {
+    "name": "Paneuropa Route - part Germany 1",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Radnetz KA Ldkr",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   }
+  ]
+ }
+}

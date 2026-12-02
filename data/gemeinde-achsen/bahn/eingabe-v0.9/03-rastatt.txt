@@ -1,0 +1,831 @@
+ZIELORT: Rastatt (Stadt)
+LAGE: 22 km südwestlich von Karlsruhe (Luftlinie, Ortsmitte zu Stadtmitte)
+ARTIKEL: Rastatt
+
+GRUNDDATEN:
+  landkreis: Rastatt  [dewiki Infobox]
+  bundesland: Baden-Württemberg  [dewiki Infobox]
+  einwohner: 50.753  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 58,98  [Wikidata P2046; Altbestand staedte.json]
+  dichte_ew_km2: 861  [berechnet aus Einwohner und Fläche]
+  kfz: RA (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 123 | 124 | 126  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json; Altbestand geo.sqlite (GeoNames 2850257)]
+  naechste_grossstadt: Karlsruhe, 22 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  km_landeshauptstadt: Stuttgart, 72 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json)]
+  ersterwaehnung: 1084  [dewiki, Extraktion Schicht 1 (Ortsblock)]
+  bahnhof: Bahnhof Rastatt, Bahnhof Wintersdorf (Baden)  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  plz: 76437  [Wikidata P281]
+  vorwahl: 07222, 07229  [Wikidata P473]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: AfD 31,4 %, CDU 28,2 %, SPD 13,8 %, GRÜNE 7,8 %, Die Linke 6,1 %; Wahlbeteiligung 75,5 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 83,4 % im Bundesland (Ort 75,5 %, Abstand 7,9 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+  buergermeister: Monika Müller (SPD) — AKTUALITÄT NICHT GEPRÜFT  [dewiki Infobox, Stand 2026-10-03]
+  partnerstaedte: Orange, New Britain, Fano, Woking, Almería  [Wikidata P190]
+
+ZEUGEN (OpenStreetMap, Gemeindegrenze; belegt nur, dass es die Sache gibt):
+  Bahnhof: Rastatt
+  Bahnhof: Rastatt Beinle (seit 2002)
+  Kultur: Kellertheater
+  Kultur: Reithalle
+  Kultur: BadnerHalle
+  Kultur: FORUM (seit 2015)
+  Freizeit: Plittersdorf
+  Freizeit: GETINGE Experience Center
+  Freizeit: Gartenstadt Zay
+  Freizeit: Aalschokker Heini
+  Freizeit: Kasematten am Südring
+  Freizeit: Garnisonslazarett
+  Freizeit: Körnermagazin
+  Freizeit: Sibylla Augusta Mural
+  Museum: Wehrgeschichtliches Museum
+  Museum: Erinnerungsstätte für die Freiheitsbewegungen in der deutschen Geschichte
+  Museum: Riedmuseum
+  Museum: Städtische Galerie Fruchthalle
+  Museum: Schloss Favorite
+  Museum: Archäologisches Landesmuseum BW, Außenstelle Rastatt
+  Museum: Stadtmuseum (seit ~170)
+  Museum: Westwall-Bunker
+  Burg/Denkmal: Gedenkstein an Gesandtenmord 28.04.1799
+  Burg/Denkmal: Berthold Simon (seit 2013)
+  Burg/Denkmal: Cäcilie Mayer (seit 2013)
+  Burg/Denkmal: Else Werheimer (seit 2013)
+  Burg/Denkmal: Herrmann Translateur (seit 2013)
+  Burg/Denkmal: Isaak Werheimer (seit 2013)
+  Burg/Denkmal: Johanna Simon (seit 2013)
+  Burg/Denkmal: Josef Julius Mayer (seit 2013)
+  Betrieb: Siemens Building Technologies HVAC Products
+  Betrieb: Mercedes-Benz AG Werk Rastatt (seit 1992)
+  Betrieb: Getinge Deutschland GmbH
+  Betrieb: Kieswerk Kaltenbach
+  Betrieb: Abwasserverband Murg Gruppenklärwerk Rastatt
+  Betrieb: 220-kV-Umspannwerk Kuppenheim
+  Betrieb: basi Gase+Technik
+  Betrieb: Ruf Betten
+  Aussicht: Aussichtsplattform Tunnelbau
+  Gewässer: Altrhein
+  Gewässer: Bannwasser
+  Sportstätte: Rauentaler Tennis Club e.V. (tennis)
+  Sportstätte: Oberwaldhalle (multi)
+  Sportstätte: Sporthalle der August-Renner-Realschule (multi)
+  Sportstätte: Sporthalle HLA (multi)
+  Sportstätte: Sporthalle Josef-Durler-Schule (multi)
+  Sportstätte: Sporthalle Hans-Thoma-Schule (multi)
+  Brauerei/Winzer: Hopfenschlingel
+  Brauerei/Winzer: Engel
+  Brauerei/Winzer: 3 Tannen Brennerei
+  Brauerei/Winzer: Brauerei Franz
+  Schutzgebiet: Untere Murg
+  Schutzgebiet: Rastatter Rheinaue
+  Schutzgebiet: Woogsee (FND)
+  Schutzgebiet: Auenwälder und Feuchtwiesen westlich von Ötigheim
+  Schutzgebiet: Rastatter Ried (NSG)
+  Schutzgebiet: Rastatter Bruch
+  Radweg: MÖBS-Radrundweg
+  Wanderweg: Murgtal-Wanderweg
+
+PLAN:
+  Karte 1: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 3
+  Karte 2: FACETTE FREIZEIT (Ersatz: ALLTAG), Geschichte, A, wahre Option an Stelle 4
+  Karte 3: FACETTE LAGE (Ersatz: GESCHICHTE), Geschichte, A, wahre Option an Stelle 1
+  Karte 4: FACETTE ALLTAG (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 2
+  Karte 5: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 3
+  Karte 6: FACETTE INFRA (Ersatz: LAGE), Geschichte, B, Lüge an Stelle 2
+  Karte 7: FACETTE POLITIK, Klassiker, EIGENSCHAFT wahl_btw25: Wahlbeteiligung in Prozent – AUFFÄLLIG: 75,5 % gegen 83,4 % im Bundesland; als Vergleich fragen, Spannen um den Landeswert legen; C, wahre Spanne an Stelle 1
+  Zusatzkarten 8 bis 10 (nur wenn FAKTEN es hergeben): je ein weiteres Charakteristikum, Facette frei, Familie A, B oder D, auf einem bisher ungenutzten Fakt; Stelle der Lösung frei, aber anders als bei der Karte davor
+
+LETZTER_PIN: Baden-Baden (Stadt)
+  einwohner: 56.952  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 140,19  [Wikidata P2046; Altbestand staedte.json]
+  kfz: BAD (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 181 | 161 | 169 — MEHRERE WERTE  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json; Altbestand geo.sqlite (GeoNames 2953504)]
+  naechste_grossstadt: Karlsruhe, 30 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  bahnhof: Alter Bahnhof, Baden-Baden, Baden-Baden Haueneberstein, Baden-Baden Rebland  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: CDU 34,5 %, AfD 18,5 %, SPD 14,3 %, GRÜNE 13,6 %, FDP 6,5 %, Die Linke 5,5 %; Wahlbeteiligung 80,1 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 83,4 % im Bundesland (Ort 80,1 %, Abstand 3,3 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+
+FAHRT: Wiehre, Waldsee, Altstadt, Stühlinger, Neuburg, Herdern, Zähringen, Brühl, Oberau, Haslach, Sankt Georgen, Vauban, Weingarten, Betzenhausen, Mooswald, Landwasser, Lehen, Rieselfeld, Dietenbach, Opfingen, Tiengen, Munzingen, Waltershofen, Ebnet, Littenweiler, Kappel, Merzhausen, Au, Horben, Günterstal, Ebringen, Schallstadt, Bad Krozingen, Staufen, Heitersheim, Müllheim, Waldkirch, Hochdorf, Gundelfingen, Denzlingen, Glottertal, March, Umkirch, Gottenheim, Merdingen, Bötzingen, Eichstetten, Vörstetten, Reute, Teningen, Bahlingen, Riegel, Endingen, Ihringen, Vogtsburg, Oberrotweil, Achkarren, Burkheim, Bischoffingen, Bickensohl, Oberbergen, Schelingen, Sasbach, Leiselheim, Wyhl, Forchheim, Breisach, Gündlingen, Niederrimsingen, Oberrimsingen, Kirchzarten, Stegen, St. Peter, St. Märgen, Oberried, Buchenbach, Höllental, Hinterzarten, Breitnau, Titisee, Titisee-Neustadt, Feldberg, Schluchsee, Lenzkirch, Eisenbach, Friedenweiler, Löffingen, Bräunlingen, Hüfingen, Donaueschingen, Bad Dürrheim, Villingen-Schwenningen, Tuningen, Rottweil, Oberndorf am Neckar, Sulz am Neckar, Empfingen, Horb am Neckar, Eutingen im Gäu, Bondorf, Gäufelden, Herrenberg, Kayh, Altingen, Breitenholz, Entringen, Pfäffingen, Poltringen, Reusten, Ammerbuch, Tübingen, Unterjesingen, Hagelloch, Weststadt, Waldhäuser Ost, Bebenhausen, Lustnau, Pfrondorf, Südstadt, Derendingen, Weilheim, Kilchberg, Bühl, Hirschau, Dettenhausen, Kirchentellinsfurt, Kusterdingen, Gomaringen, Dußlingen, Wurmlingen, Rottenburg am Neckar, Starzach, Emmendingen, Kenzingen, Herbolzheim, Ringsheim, Rust, Ettenheim, Mahlberg, Kippenheim, Lahr, Friesenheim, Hohberg, Offenburg, Appenweier, Renchen, Achern, Ottersweier, Bühl, Sinzheim, Baden-Baden, Rastatt, Muggensturm, Durmersheim, Ettlingen, Karlsruhe, Weingarten, Stutensee, Graben-Neudorf, Waghäusel, Hockenheim, Schwetzingen, Mannheim, Ladenburg, Weinheim, Laudenbach, Heppenheim, Bensheim, Zwingenberg, Seeheim-Jugenheim, Darmstadt, Langen, Neu-Isenburg, Frankfurt am Main, Rüsselsheim, Weiterstadt, Groß-Gerau, Bischofsheim, Mainz, Wiesbaden, Walluf, Eltville am Rhein, Oestrich-Winkel, Geisenheim, Rüdesheim am Rhein, Lorch, Kaub, St. Goarshausen, Kestert, Kamp-Bornhofen, Osterspai, Braubach, Lahnstein, Vallendar, Andernach, Weißenthurm, Koblenz, Rhens, Spay, Boppard, St. Goar, Oberwesel, Bacharach, Niederheimbach, Trechtingshausen, Bingen, Ingelheim, Alzey, Bodenheim, Nackenheim, Nierstein, Oppenheim, Guntersblum, Osthofen, Worms, Frankenthal, Ludwigshafen, Speyer, Landau, Bruchsal, Knittlingen, Maulbronn, Illingen, Vaihingen an der Enz, Ludwigsburg, Karlsbad, Remchingen, Pforzheim, Niefern-Öschelbronn, Wurmberg, Heimsheim, Rutesheim, Leonberg, Sindelfingen, Leinfelden-Echterdingen, Stuttgart, Esslingen am Neckar, Ostfildern, Denkendorf, Wendlingen am Neckar, Plochingen, Kirchheim unter Teck, Weilheim an der Teck, Aichelberg, Ebersbach an der Fils, Uhingen, Göppingen, Eislingen/Fils, Süßen, Gingen an der Fils, Kuchen, Gruibingen, Mühlhausen im Täle, Drackenstein, Geislingen an der Steige, Merklingen, Nellingen, Amstetten, Dornstadt, Ulm, Neu-Ulm, Elchingen, Nersingen, Leipheim, Günzburg, Offingen, Burgau, Jettingen-Scheppach, Zusmarshausen, Horgau, Dinkelscherben, Adelsried, Gessertshausen, Diedorf, Neusäß, Gersthofen, Augsburg, Friedberg, Kissing, Mering, Dasing, Adelzhausen, Odelzhausen, Althegnenberg, Mammendorf, Mammendorf, Maisach, Sulzemoos, Bergkirchen, Olching, Gröbenzell, Dachau, Karlsfeld, Pasing, München, Geisingen, Immendingen, Engen, Singen, Radolfzell am Bodensee, Stockach, Bodman-Ludwigshafen, Überlingen, Uhldingen-Mühlhofen, Meersburg, Friedrichshafen, Eriskirch, Langenargen, Kressbronn am Bodensee, Nonnenhorn, Wasserburg (Bodensee), Lindau, Sigmarszell, Hergatz, Wangen im Allgäu, Leutkirch im Allgäu, Aitrach, Memmingen, Mindelheim, Türkheim, Bad Wörishofen, Buchloe, Igling, Landsberg am Lech, Greifenberg, Inning am Ammersee, Wörthsee, Gilching, Germering, Eching, Neufahrn bei Freising, Hallbergmoos, Freising, Moosburg an der Isar, Allershausen, Kranzberg, Würzburg, Veitshöchheim, Thüngersheim, Zellingen, Himmelstadt, Karlstadt, Gemünden am Main, Lohr am Main, Partenstein, Heigenbrücken, Laufach, Hösbach, Goldbach, Aschaffenburg, Kahl am Main, Großkrotzenburg, Hanau, Maintal, Offenbach am Main, Kist, Helmstadt, Marktheidenfeld, Wertheim, Weibersbrunn, Stockstadt am Main, Seligenstadt, Obertshausen, Kelsterbach, Raunheim, Niedernhausen, Idstein, Hünfelden, Limburg an der Lahn, Elz, Diez, Montabaur, Heiligenroth, Ransbach-Baumbach, Höhr-Grenzhausen, Bad Breisig, Sinzig, Remagen, Bonn, Bornheim, Brühl, Hürth, Köln, Leverkusen, Langenfeld, Düsseldorf, Ratingen, Duisburg, Mülheim an der Ruhr, Essen, Gelsenkirchen, Bochum, Dortmund, Kamen, Hamm, Ahlen, Oelde, Rheda-Wiedenbrück, Gütersloh, Bielefeld, Herford, Löhne, Bad Oeynhausen, Porta Westfalica, Minden, Bückeburg, Stadthagen, Haste, Wunstorf, Seelze, Hannover, Lehrte, Uetze, Meinersen, Leiferde, Gifhorn, Calberlah, Wolfsburg, Oebisfelde-Weferlingen, Miesterhorst, Mieste, Solpke, Gardelegen, Jävenitz, Uchtspringe, Vinzelberg, Stendal, Staffelde, Tangermünde, Hämerten, Schönhausen, Großwudicke, Rathenow, Nennhausen, Wustermark, Dallgow-Döberitz, Falkensee, Berlin, Spandau, Moabit, Mitte, Friedrichshain, Runkel, Weilburg, Löhnberg, Leun, Solms, Wetzlar, Lahnau, Gießen, Reiskirchen, Grünberg, Homberg (Ohm), Alsfeld, Kirchheim, Niederaula, Bad Hersfeld, Friedewald, Wildeck, Gerstungen, Herleshausen, Eisenach, Waltershausen, Gotha, Nesse-Apfelstädt, Weimar, Jena, Stadtroda, Hermsdorf, Eisenberg, Weißenfels, Bad Dürrenberg, Schkeuditz, Landsberg, Dessau-Roßlau, Coswig (Anhalt), Niemegk, Beelitz, Michendorf, Potsdam, Werder (Havel), Groß Kreutz, Brandenburg an der Havel, Kirchmöser, Wusterwitz, Genthin, Güsen, Burg, Möser, Biederitz, Magdeburg, Niederndodeleben, Eilsleben, Marienborn, Helmstedt, Süpplingen, Königslutter am Elm, Braunschweig, Vechelde, Peine, Rheinbrohl, Leubsdorf, Unkel, Erpel, Bad Honnef, Königswinter, Troisdorf, Neustadt (Wied), Windhagen, Vettelschoß, Asbach, Hennef, Sankt Augustin, Siegburg, Lohmar, Rösrath, Leichlingen, Solingen, Hilden, Haan, Erkrath, Mettmann, Wülfrath, Wuppertal, Velbert, Heiligenhaus, Hattingen, Heisingen, Neuwied, Altwied, Rengsdorf, Niederbieber, Segendorf, Datzeroth, Niederbreitbach, Oberbieber, Melsbach, Hardert, Ehlscheid, Kurtscheid, Roßbach, Hausen (Wied), Bonefeld, Straßenhaus, Oberhonnefeld-Gierend, Willroth, Horhausen, Hümmerich, Krunkel, Breitscheid, Kloster Marienhaus, Wolfenacker, Kupferdreh, Überruhr, Bergerhausen, Rellinghausen, Stadtwald, Fischlaken, Werden, Burgaltendorf, Steele, Byfang, Rüttenscheid, Bredeney, Huttrop, Kettwig, Schuir, Heidhausen, Haarzopf, Margarethenhöhe, Südostviertel, Freisenbruch, Langenhagen, Isernhagen, Burgwedel, Adelheidsdorf, Celle, Hambühren, Winsen (Aller), Wietze, Nienhagen, Wathlingen, Wienhausen, Lachendorf, Eschede, Bergen, Südheide, Faßberg
+
+FAKTEN (Zielort Rastatt):
+ID: 03-rastatt/001
+ENTITÄT: ort
+BEZEICHNUNG: Rastatt
+FACETTE: LAGE | LANDSCHAFT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Oberrheinische Tiefebene, etwa 22 km südwestlich von Karlsruhe, etwa 12 km nördlich von Baden-Baden
+  region: Baden-Württemberg
+  gewässer: Murg fließt durch Stadtgebiet, Rhein bildet Westgrenze
+  einwohner: 50195
+  einwohner_jahr: 2020
+  ist_kreisstadt: true
+  ist_große_kreisstadt: true
+  gueltig_ab: 1956
+GUELTIG_AB: 1956
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/002
+ENTITÄT: ort
+FACETTE: GESCHICHTE | IDENTITÄT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erstmalige_erwaehnung: 1084
+  erstmalige_erwaehnung_name: Rastetten
+  erstmalige_erwaehnung_quelle: Handschrift des Klosters Hirsau
+  marktrecht_verleihung: 1404
+  marktrecht_verleiher: König Ruprecht
+  beschreibung: Rastatt wurde im 18. Jahrhundert zur barocken Residenzstadt der Markgrafschaft Baden-Baden ausgebaut, war im 19. Jahrhundert eine Bundesfestung und bis ins ausgehende 20. Jahrhundert Garnisonsstadt
+GUELTIG_AB: 1084
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/003
+ENTITÄT: wappen
+BEZEICHNUNG: Stadtwappen Rastatt
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/stadtwappen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: gespalten, vorne badischer roter Schrägbalken auf goldenem Hintergrund, hinten goldene Weinleiter auf rotem Hintergrund
+  genehmigung_jahr: 1895
+  neubestätigung_jahr: 1995
+  namensherkunft: Weinleiter wird mundartlich "Raste" genannt, spielt auf Marktflecken Rastetten an
+  bedeutung_fuer_ort: verweist auf Rastatts historische Rolle als Umschlagplatz im oberrheinischen Weinhandel und auf Zugehörigkeit zu Baden
+GUELTIG_AB: 1895
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/004
+ENTITÄT: schloss
+BEZEICHNUNG: Residenzschloss Rastatt
+FACETTE: LAGE | LANDSCHAFT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2909196 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ort: Kernstadt Rastatt
+  architektur_stil: Barock
+  bedeutung_fuer_ort: Wahrzeichen der Stadt, bedeutendstes Baudenkmal
+  superlativ: älteste Barockresidenz am Oberrhein
+GUELTIG_AB: 1705
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/005
+ENTITÄT: schloss
+BEZEICHNUNG: Residenzschloss Rastatt
+FACETTE: GESCHICHTE | IDENTITÄT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  grundsteinlegung: 1698
+  grundstein_leger: Markgraf Ludwig Wilhelm
+  bauzeit: 1698-1705
+  architekt: Domenico Egidio Rossi
+  einzug_erste_bewohner: Oktober 1705
+  einzug_erste_bewohner_person: Markgraf Ludwig Wilhelm von Baden-Baden
+  einzug_weiterer_bewohner_1705_mai_6: Markgraf Ludwig Wilhelm zog mit Familie in Seitenflügel
+  entwurf: Jagdschloss ab 1700 zur Residenz ausgebaut
+  vorbilder: Versailles, Wiener Adelsschloss
+  todesjahr_ludwig_wilhelm: 1707
+  nachfolgerin: Markgräfin Sibylla Augusta
+  bedeutung_ereignis_1714: Rastatter Frieden unterzeichnet (Beendigung Spanischer Erbfolgekrieg)
+  residenz_bis: 1771
+  ende_residenzprivilegien: 1771 beim Aussterben Baden-Badener Linie
+  nutzung_19jhd: Festungshauptquartier
+  raeume_gegenwart: Gedenkstätten Freiheitsbewegungen, Militärhistorisches Museum, Amtsgericht
+  erhaltung: beide Schlösser im Zweiten Weltkrieg nicht zerstört, im Original erhalten
+  sanierung_renovierung: umfangreiche Renovierungsarbeiten durchgeführt
+GUELTIG_AB: 1700
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/006
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Favorite
+FACETTE: LAGE | LANDSCHAFT
+ORTSTEIL_BEZUG: Rastatt-Förch
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Lustschloss
+  ort_stadtteil: Rastatt-Förch
+  bauzeit: 1710-1714
+  bauherrin: Markgräfin Sibylla Augusta
+  baumeister: Johann Michael Ludwig Rohrer
+GUELTIG_AB: 1710
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/007
+ENTITÄT: museum
+BEZEICHNUNG: Stadtmuseum Rastatt
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://www.rastatt.de/kultur-und-freizeit/museen-bibliotheken-und-archiv/stadtmuseum | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 1895
+  gruendung_name: Städtische Sammlungen
+  gruendung_typ: ehrenamtliche Archivkommission
+  gebäude: Vogelsches Haus (barockes Stadtpalais)
+  gebäude_ort_adresse: Herrenstraße 11
+  umzug_jahr: 1973
+  umzug_sanierung: umfassend saniert
+  modernisierung: 2003/04
+  ausstellung_dauerausstellung_1: Stadtgeschichte (barocke Stadtgründung bis Gegenwart)
+  ausstellung_dauerausstellung_2: Ur- und Frühgeschichte
+  ausstellung_besonderheit: Mammutzähne aus Röttererberg, Iffezheimer Reiter (römische Bronzestatuette)
+  bedeutung_fuer_ort: dokumentiert barocke Stadtgründung Rastatts
+GUELTIG_AB: 1895
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/008
+ENTITÄT: museum
+BEZEICHNUNG: Riedmuseum
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Ottersdorf
+QUELLE: https://www.rastatt.de/kultur-und-freizeit/museen-bibliotheken-und-archiv/riedmuseum/geschichte-des-hauses | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung_idee: 1963
+  gründung_idee_initiator: Josef Seitz (Baden-Badener Architekt)
+  grundstein_ankauf_land: 1986
+  eröffnung: 1994
+  schwerpunkt: Rheinkorrektion durch Johann Gottfried Tulla im 19. Jahrhundert
+  exposition_mittelpunkt: 6 x 2,5 Meter großes Rheinauenmodell Maßstab 1:2000
+  exposition_exponat: Einbaum aus merowingischer Zeit (Jahr 927), Schiffsbug
+  gebäude_besonderheit: historische Ölmühle, Scheune, Schweinestall, Wohnhaus
+  bauteile_eröffnung: Scheune 1994, Ölmühle 1994, Wohnhaus 2001
+GUELTIG_AB: 1994
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/009
+ENTITÄT: museum
+BEZEICHNUNG: Kantorenhaus (Dokumentationsraum jüdische Geschichte)
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://www.rastatt.de/kultur-und-freizeit/museen-bibliotheken-und-archiv/stadtmuseum/kantorenhaus | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbauung: 1906
+  erbauung_zusammenhang: zusammen mit benachbarter Synagoge
+  architekt: Ludwig Levi
+  nutzung_original: Wohnhaus des jüdischen Kantors und Lehrers
+  nutzung_gegenwart: Dokumentationsraum zur jüdischen Geschichte, Außenstelle Stadtmuseum
+  sanierung: 2010 aufwendig saniert
+  erhaltung_1938: im Gegensatz zur Synagoge 1938 von Zerstörungen verschont
+GUELTIG_AB: 1906
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/010
+ENTITÄT: gotteshaus
+BEZEICHNUNG: Synagoge Rastatt (erste)
+FACETTE: GESCHICHTE | IDENTITÄT
+ORTSTEIL_BEZUG: Ottersdorf
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/juedisches-leben-in-rastatt | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbauung: 1827-1829
+  lage: Ottersdorfer Straße
+  grund_zunahme: jüdische Gemeinde wuchs nach Festungsabbau
+  nachfolgerin: 1906 neue Synagoge errichtet
+  baufälligkeit: um 1906 baufällig und zu klein
+GUELTIG_AB: 1827
+GUELTIG_BIS: 1906
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/011
+ENTITÄT: gotteshaus
+BEZEICHNUNG: Synagoge Rastatt (zweite)
+FACETTE: GESCHICHTE | IDENTITÄT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/juedisches-leben-in-rastatt | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbauung: 1906
+  grundsteinlegung: 14. September 1905
+  architekt: Ludwig Levy (Karlsruhe, auch Synagogen in Baden-Baden, Kaiserslautern, Straßburg)
+  lage: Ottersdorfer Tor
+  stadt_unterstützung: Stadt stellte Grundstück zur Verfügung
+  zerstörung_datum: 10. November 1938
+  zerstörung_ereignis: Novemberpogrome
+  zerstörung_detail: von SS- und SA-Männern verwüstet und in Brand gesetzt
+GUELTIG_AB: 1906
+GUELTIG_BIS: 1938
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/012
+ENTITÄT: friedhof
+BEZEICHNUNG: Jüdischer Friedhof Rastatt
+FACETTE: GESCHICHTE | IDENTITÄT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/juedisches-leben-in-rastatt | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  anlage: 1881
+  lage_modern: Karlsruher Straße/Ecke Gerwigstraße
+  letzte_beisetzung: August 1939
+  existenz_gegenwart: noch heute erhalten
+GUELTIG_AB: 1881
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/013
+ENTITÄT: gemeinde
+BEZEICHNUNG: Jüdische Gemeinde Rastatt
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/juedisches-leben-in-rastatt | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  maessige_besiedlung: Mittelalter bis frühe Neuzeit
+  neuzeit_gruendung_welle: 16./17. Jahrhundert
+  wachstum_18jhd_grund: nach Kriegen durften sich jüdische Familien in entvölkerter Markgrafschaft niederlassen
+  wachstum_18jhd_grund_weiterer: Steuern für Landesherren
+  aktivität_18jhd_initiative: Initiative Markgräfin Sibylla Augusta
+  aktivität_18jhd_aufgabe: Finanzierung der Straßenpflasterung der Residenzstadt
+  einwohner_1829: über 60
+  einwohner_1890: ca. 250 (nach Festungsabbau)
+  mitgliedschaft_1877: Josef Altschul erstmals Bürgerausschuss
+  gremientätigkeit: bis 1933 als Bürgerausschussmitglieder und Vereinsmitglieder tätig
+  vereine: Israelitischer Kranken- und Unterstützungsverein, Jüdischer Jugendbund, jüdischer Kegelverein
+  unternehmer_1920: Kartonagenfabrik Dreyfuss & Roos, Badische Polierscheiben- und Putzwollenfabrik Groener & Bloch, Krepp- und Buntpapierfabrik Werola
+  integration: bis Ende 1920er Jahre gutes Zusammenleben
+  antisemitismus_beginn: zu Beginn 1930er Jahre Übergriffe und Hetzkampagnen
+  emigration_1930er: Emigration nach Frankreich, USA, Palästina
+  rückkehr_1940: 30 noch in Rastatt lebende Juden
+  deportation_datum: 22. Oktober 1940
+  deportation_ziel: Konzentrationslager Gurs (Südfrankreich)
+  überlebende: nur 3 von 30
+  ende: Ende der jüdischen Gemeinde 1940
+GUELTIG_AB: 1200
+GUELTIG_BIS: 1940
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/014
+ENTITÄT: ereignis
+BEZEICHNUNG: Rastatter Frieden
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  datum: 6. März 1714
+  verhandlungsdauer_monat: 4
+  krieg_beendigung: Spanischer Erbfolgekrieg
+  krieg_beteiligung: alle europäischen Großmächte seit 1701 involviert
+  ort_unterzeichnung: Rastatter Residenzschloss
+  unterzeichner_1: Prinz Eugen von Savoyen (für Kaiser)
+  unterzeichner_2: Marschall Villars (für Ludwig XIV.)
+  bedeutung_geschichte: europäische Geschichte geschrieben
+  folgefrieden_verbindung: zusammen mit Friedensverträgen von Utrecht 1713 und Baden 1714
+GUELTIG_AB: 1714
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/015
+ENTITÄT: ereignis
+BEZEICHNUNG: Rastatter Kongress
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zeitraum: 1797-1799
+  verhandlungszweck: Ausführung der Beschlüsse des Friedens von Campo Formio
+  beteiligung_hauptpersonen: Napoléon Bonaparte (Frankreich), Kaiser Franz II. (Österreich)
+  verhandlungsort: Rastatter Schloss
+  tagungen_anzahl: 97
+  beteiligung: Frankreich, Preußen unter Beteiligung von Österreich
+  endegrund: Rastatter Gesandtenmord 29. April 1799
+GUELTIG_AB: 1797
+GUELTIG_BIS: 1799
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/016
+ENTITÄT: ereignis
+BEZEICHNUNG: Rastatter Gesandtenmord
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://de.wikipedia.org/wiki/Rastatt | Wikipedia
+EIGENSCHAFTEN:
+  datum: 29. April 1799 (Nachtstunden)
+  folge: Beendigung der Friedensbemühungen zwischen Frankreich und Österreich
+  beteiligung: Frankreich, Österreich
+GUELTIG_AB: 1799
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/017
+ENTITÄT: ereignis
+BEZEICHNUNG: Pfälzischer Erbfolgekrieg
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  datum: 24. August 1689
+  ereignis: Rastatt niedergebrannt von französischen Truppen
+  auswirkung: fast vollständige Zerstörung
+  folge: Wiederaufbau ab 1697
+  folge_stadtwandel: Rastatt zur Modellstadt und Residenz von Markgraf Ludwig Wilhelm von Baden-Baden
+GUELTIG_AB: 1689
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/018
+ENTITÄT: ereignis
+BEZEICHNUNG: Badische Revolution
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  datum: 1849
+  jahr_monat: 1. bis 23. Juli 1849
+  ort_schauplatz: Bundesfestung Rastatt (zentraler Schauplatz)
+  revolutionäre_anzahl: 5.500 Mann
+  revolutionäre_einschluss: 1. bis 23. Juli
+  gegner: preußische Belagerer
+  endeweise: Kapitulation der Revolutionäre
+  bedeutung: dritten Aufstand der Badischen Revolution
+  bedeutung_symbolisierung: Bundesfestung Rastatt besonderes Symbol (für Preußen Triumpf, für badische Demokraten Ort der Niederschlagung)
+  maertyrer: 19 standrechtlich erschossene Freiheitskämpfer
+GUELTIG_AB: 1849
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/019
+ENTITÄT: ereignis
+BEZEICHNUNG: Rastatter Prozesse
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zeitraum: 1946-1954
+  tribunal: Tribunal Général der französischen Militärverwaltung
+  grundlage: Kontrollratsgesetz Nr. 10
+  region_verfahren: Südwestdeutschland
+  verfahren_anzahl: etwa 20 große Strafverfahren
+  angeklagte_gesamt: zusammen mehr als 2000
+  grund: Verbrechen an Fremdarbeitern und Gefangenen in kleineren Lagern des NS-Lagersystems
+  prozesse_bis_1949: 235 Verfahren bis 1949
+  revisionsverfahren: 1949-1954 Revisionsverfahren vor Tribunal supérieur
+GUELTIG_AB: 1946
+GUELTIG_BIS: 1954
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/020
+ENTITÄT: festung
+BEZEICHNUNG: Bundesfestung Rastatt
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baubeginn: 1842
+  auswirkung_stadtentwicklung: tiefgreifender Einschnitt
+  auswirkung_stadtbild: grundlegend verändert
+  auswirkung_wirtschaft: stark eingeschränkt, abhängig vom Militär
+  behördenabzug: Behörden zogen weg
+  belagerungszustand_ereignis: 1849 Revolutionsheer
+  aufgabe_entfestigung: 1890
+  nachnutzung: Rastatt wieder offene Stadt
+  folge_entfestigung: neue Industrieunternehmen siedelten sich an
+GUELTIG_AB: 1842
+GUELTIG_BIS: 1890
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/021
+ENTITÄT: betrieb
+BEZEICHNUNG: Mercedes-Benz AG Werk Rastatt
+FACETTE: WIRTSCHAFT | ALLTAG
+ORTSTEIL_BEZUG: Rastatt
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/rastatt-im-portraet | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eröffnung: 1992
+  bedeutung_fuer_ort: bedeutender Wirtschaftsstandort, wichtigster Arbeitgeber
+  produktion_start: E-Klasse (1992-1996 Erstes Modell)
+  produktion_a_klasse: 1997 in Serie, 1,1 Mio. Fahrzeuge bis 2004
+  produktion_a_klasse_generation_2: über 1 Mio. Fahrzeuge produziert
+  produktion_b_klasse: 2005 hinzugekommen
+  produktion_modelle: 3 der 5 Modelle beider Klassen in Rastatt
+  meilenstein: 16. November 2012 dreimilliontes Kompaktfahrzeug
+  spezialisierung: Kompetenzzentrum für Kompaktfahrzeuge
+GUELTIG_AB: 1992
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/022
+ENTITÄT: betrieb
+BEZEICHNUNG: Siemens Building Technologies HVAC Products
+FACETTE: WIRTSCHAFT | ALLTAG
+ORTSTEIL_BEZUG: Rastatt
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/rastatt-im-portraet | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Entwicklungs- und Produktionsstandort
+  produkte: Heizungs-, Lüftungs- und Klimatechnik
+GUELTIG_AB: 2026
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 03-rastatt/023
+ENTITÄT: betrieb
+BEZEICHNUNG: Getinge Deutschland GmbH (ehemals Maquet)
+FACETTE: WIRTSCHAFT | ALLTAG
+ORTSTEIL_BEZUG: Rastatt
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/rastatt-im-portraet | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  unternehmen_zugehörigkeit: Tochter des schwedischen Konzerns Getinge AB
+  tätigkeitsfeld: Medizintechnik, weltweit führend
+  gründung_rastatt: Unternehmenssitz Maquet
+  status_integration: Maquet aufgelöst, vollständig in Getinge-Konzern eingegliedert
+  markenname: Maquet dient weiterhin als Produktmarke
+GUELTIG_AB: 2026
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 03-rastatt/024
+ENTITÄT: brauerei
+BEZEICHNUNG: Brauerei Franz
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://www.rastatt.de/mein-rastatt/wohnen/wohnungsmarkt/franz-areal | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung: 1842
+  gründung_zugehörigkeit: Pforzheimer Scheidtweiler-Gruppe
+  gebäude: historisch, unter Denkmalschutz
+  lage: an der Murg
+  bedeutung_fuer_ort: stadtbildprägend
+  nachnutzung_datum: 2025
+  nachnutzung_plan: Übergabe an REATIS Planen und Bauen GmbH & CO. KG
+GUELTIG_AB: 1842
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 03-rastatt/025
+ENTITÄT: theater
+BEZEICHNUNG: BadnerHalle
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://de.wikipedia.org/wiki/Rastatt | Wikipedia
+EIGENSCHAFTEN:
+  eröffnung: 1990
+  nutzung: Kulturveranstaltungszentrum, Theaterdarbietungen
+GUELTIG_AB: 1990
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 03-rastatt/026
+ENTITÄT: theater
+BEZEICHNUNG: Kellertheater
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://de.wikipedia.org/wiki/Rastatt | Wikipedia
+EIGENSCHAFTEN:
+  lage: Kulturforum
+GUELTIG_AB: 2026
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 03-rastatt/027
+ENTITÄT: theater
+BEZEICHNUNG: Theater in der Reithalle
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://de.wikipedia.org/wiki/Rastatt | Wikipedia
+EIGENSCHAFTEN:
+  nutzung: Theaterdarbietungen
+GUELTIG_AB: 2026
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 03-rastatt/028
+ENTITÄT: fest
+BEZEICHNUNG: tête-à-tête (Straßentheaterfestival)
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erstaufführung: 1993
+  anlass: Abschiedsgeschenk an abziehende französische Soldaten
+  rhythmus: alle zwei Jahre im Frühjahr
+  nebenformat_rhythmus: Rendezvous tête-à-tête in den dazwischenliegenden Jahren im Herbst
+  bedeutung_fuer_ort: Highlight im Kulturkalender der Stadt
+GUELTIG_AB: 1993
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 03-rastatt/029
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Rastatt
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://de.wikipedia.org/wiki/Rastatt | Wikipedia
+EIGENSCHAFTEN:
+  eröffnung: 1. Mai 1844
+  eröffnung_linie: Karlsruhe-Rastatt
+  nachfolgende_linie: 6. Mai 1844 Teilstrecke Rastatt-Oos
+  typ: Knotenbahnhof
+  bahnstrecken: Mannheim–Basel, Mannheim–Rastatt, Rastatt–Freudenstadt, Wintersdorf–Rastatt
+  bedeutung: Startpunkt Murgtalbahn nach Freudenstadt
+GUELTIG_AB: 1844
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/030
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Tunnel Rastatt
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://de.wikipedia.org/wiki/Rastatt | Wikipedia
+EIGENSCHAFTEN:
+  länge: 4270 Meter
+  röhren_anzahl: 2
+  zweck: Durchgangsverkehr Rheintalstrecke
+  anstich_baubeginn: 2016
+  ereignis_absackung: 12. August 2017 Gleisbett über fertiggestelltem östlichen Tunnel senkte sich
+  folge_absackung: mehrwöchige Streckensperrung
+  geplante_fertigstellung_original: 2022
+  geplante_fertigstellung_verzögert: voraussichtlich 2026
+GUELTIG_AB: 2016
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 03-rastatt/031
+ENTITÄT: ortsteil
+BEZEICHNUNG: Plittersdorf
+FACETTE: LAGE | LANDSCHAFT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eingemeindung: 1. April 1972
+  charakteristikum_lage: rheinnahe, Teil des Ried
+  rheinübergang: Rheinfähre Plittersdorf–Seltz
+  schiffsanlegestelle: am Rhein
+GUELTIG_AB: 1972
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 03-rastatt/032
+ENTITÄT: ortsteil
+BEZEICHNUNG: Ottersdorf
+FACETTE: LAGE | LANDSCHAFT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eingemeindung: 1. Dezember 1971
+  charakteristikum_lage: rheinnahe, Teil des Ried
+GUELTIG_AB: 1971
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 03-rastatt/033
+ENTITÄT: ortsteil
+BEZEICHNUNG: Wintersdorf
+FACETTE: LAGE | LANDSCHAFT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eingemeindung: 31. März 1974
+  charakteristikum_lage: rheinnahe, Teil des Ried
+GUELTIG_AB: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 03-rastatt/034
+ENTITÄT: ortsteil
+BEZEICHNUNG: Rauental
+FACETTE: LAGE | LANDSCHAFT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eingemeindung: 1. Mai 1972
+GUELTIG_AB: 1972
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 03-rastatt/035
+ENTITÄT: ortsteil
+BEZEICHNUNG: Niederbühl/Förch
+FACETTE: LAGE | LANDSCHAFT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eingemeindung: 1. Mai 1972
+  bestandteile: Dörfer Niederbühl und Förch, Schloss Favorite
+GUELTIG_AB: 1972
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 03-rastatt/036
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Orange (Frankreich)
+FACETTE: POLITIK
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung_partnerschaft: 1965
+GUELTIG_AB: 1965
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/037
+ENTITÄT: partnerstadt
+BEZEICHNUNG: New Britain (USA)
+FACETTE: POLITIK
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung_partnerschaft: 1984
+  grund: Verbindung zu Carl Schurz (Freiheitskämpfer 1848, Innenminister USA 1877-1881)
+GUELTIG_AB: 1984
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/038
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Fano (Italien)
+FACETTE: POLITIK
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung_partnerschaft: 1986
+GUELTIG_AB: 1986
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/039
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Ostrov (Tschechien, ehemals Schlackenwerth)
+FACETTE: POLITIK
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung_partnerschaft: 1991
+  gründung_patenschaft: 1969
+  grund: Markgräfin Sibylla Augusta stammte aus Schlackenwerth, heiratete 1690 Markgraf Ludwig Wilhelm
+GUELTIG_AB: 1991
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/040
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Woking (Großbritannien)
+FACETTE: POLITIK
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung_partnerschaft: 2001
+GUELTIG_AB: 2001
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/041
+ENTITÄT: patenschaft
+BEZEICHNUNG: Entre Rios (Brasilien)
+FACETTE: POLITIK
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung_patenschaft: 1988
+GUELTIG_AB: 1988
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/042
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Markgraf Ludwig Wilhelm von Baden (Türkenlouis)
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lebensjahre: 1655-1707
+  titel: Markgraf von Baden-Baden
+  herrschaft_jahre: 1677-1707
+  epitheton: Türkenlouis
+  epitheton_grund: Erfolge im Großen Türkenkrieg als kaiserlicher Feldherr
+  tätigkeit_rastatt: begründer Residenz Rastatt
+  grundsteinlegung_jagdschloss: 1698
+  umwandlung_jagdschloss_residenz: 1700 Entscheidung
+  todesjahr: Januar 1707
+  todesjahr_ort: Rastatt
+GUELTIG_AB: 1655
+GUELTIG_BIS: 1707
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/043
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Markgräfin Sibylla Augusta
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  herkunftsort: Schlackenwerth (Böhmen, heute Ostrov)
+  hochzeit: 1690 mit Markgraf Ludwig Wilhelm von Baden-Baden
+  regentschaft: 1707-1727 (20 Jahre als Regentin)
+  regentschaft_grund: für noch unmündigen Sohn Ludwig Georg
+  tätigkeit_schloss_vollendung: Inneneinrichtung Residenzschloss
+  tätigkeit_schloss_erweiterung: Ergänzung Residenz durch weitere Bauten
+  tätigkeit_kunstgeschmack: außergewöhnlicher Kunstgeschmack
+  bautätigkeit: Lustschloss Favorite 1710-1714
+  kapelle_errichtung: Nachbau Kapelle Einsiedeln 1715
+  bedeutung_kulturelle_prägung: kulturell entscheidend Barockstadt geprägt
+GUELTIG_AB: 1707
+GUELTIG_BIS: 1727
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/044
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Carl Schurz
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://de.wikipedia.org/wiki/Rastatt | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1829-1906
+  tätigkeit_1848: Freiheitskämpfer, führender Revolutionär bei Badisch-Pfälzischen Revolutionsarmee
+  festung_rastatt_belagerung: von Preußen belagert in Rastatt
+  festung_rastatt_flucht: Flucht aus Festung Rastatt gelang
+  emigration_ziel: Vereinigte Staaten
+  tätigkeit_usa: 1877-1881 Innenminister der USA
+GUELTIG_AB: 1829
+GUELTIG_BIS: 1906
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+

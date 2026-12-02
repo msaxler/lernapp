@@ -1,0 +1,408 @@
+ENTITÄT: ort
+FACETTE: LAGE | ALLTAG
+QUELLE: https://www.bergkirchen.de/gemeinde/geschichte-der-gemeinde/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  entfernung_muenchen: 20 km
+  region: oberbayern
+  landkreis: dachau
+  flaeche: ca. 60 km²
+  flaeche_rang: zweitgrößte Gemeinde im Landkreis Dachau
+  einwohner: 7800, genauigkeit: "ca."
+  ansiedlungen: 26
+  groessere_doerfer: 12
+GUELTIG_AB: 1978
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://www.bergkirchen.de/gemeinde/geschichte-der-gemeinde/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erste_urkundliche_erwaehnung: 814
+  gueltig_ab_urkundlich: 814
+GUELTIG_AB: 814
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Bergkirchen | Wikipedia
+EIGENSCHAFTEN:
+  grundung_gemeinde: 1818
+  grund_grundung: Bayerisches Gemeindeedikt
+  gebietsreform: 1978
+  beschreibung: "Am 1. Mai 1978 wurden die Gemeinden Eisolzried, Feldgeding, Lauterbach und Oberbachern aufgelöst und mit Gebietsteilen der aufgelösten Gemeinden Günding und Kreuzholzhausen der Gemeinde Bergkirchen zugewiesen"
+GUELTIG_AB: 1818
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: St. Johann Baptist
+FACETTE: GESCHICHTE | FREIZEIT
+QUELLE: https://www.bergkirchen.de/gemeinde/geschichte-der-gemeinde/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit: 1731-1734
+  baustil: Barocke Basilika, Rokokostil
+  architekt: Johann Michael Fischer
+  lage: über der Maisach, grüßt ins Dachauer Moos
+  besonderheit: "Auf Fundamenten zweier Vorgängerkirchen errichtet"
+  bedeutung_fuer_ort: "weit sichtbares Wahrzeichen der Gemeinde"
+  pfarrdorf_sitz: true
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Lauterbach (Schloss derer von Hundt)
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Lauterbach
+QUELLE: https://www.bergkirchen.de/gemeinde/geschichte-der-gemeinde/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Reicht weit ins Mittelalter zurück"
+  zeit_ursprung: Mittelalter
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: Hl. Kreuz
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Kreuzholzhausen
+QUELLE: https://www.bergkirchen.de/gemeinde/geschichte-der-gemeinde/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Ehemalige Pfarr- und Wallfahrtskirche"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: Dorfkirche Palsweis
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Palsweis
+QUELLE: https://www.bergkirchen.de/gemeinde/geschichte-der-gemeinde/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baustil: Bewahrt romanischen Kern
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: gewerbegebiet
+BEZEICHNUNG: GADA A8
+FACETTE: WIRTSCHAFT | INFRA
+QUELLE: https://www.bergkirchen.de/gemeinde/geschichte-der-gemeinde/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Großes Gewerbegebiet an der Autobahn"
+  bedeutung_fuer_ort: "Zahlreiche Arbeitsplätze, wichtiger Wirtschaftsstandort"
+  flaeche: 58 Hektar
+GUELTIG_AB: 1978
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: badesee
+BEZEICHNUNG: Bergkirchner See
+FACETTE: FREIZEIT
+QUELLE: https://www.bergkirchen.de/freizeit-kultur/badeseen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: am Sportgelände
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: badesee
+BEZEICHNUNG: Badesee Neuhimmelreich
+FACETTE: FREIZEIT
+QUELLE: https://www.bergkirchen.de/freizeit-kultur/badeseen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: "am Ortseingang von Günding her kommend"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: badesee
+BEZEICHNUNG: Eisolzrieder See
+FACETTE: FREIZEIT
+QUELLE: https://www.bergkirchen.de/freizeit-kultur/badeseen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: "2,5 km südwestlich von Bergkirchen, neben der Autobahnbrücke an der Gemeindeverbindungsstraße von Eisolzried in Richtung Bergkirchen-Lus"
+  flaeche_gesamt: 8.9 ha
+  flaeche_wasser: 3.25 ha
+  beschreibung: "Im Rahmen der Erschließungsmaßnahmen für das neue GADA-Gewerbegebiet erweitert; vorhandener Bereich verdoppelt"
+  ausstattung: "Kiosk, sanitäre Einrichtungen, ca. 320 Parkplätze geplant"
+  bedeutung_fuer_ort: "Erholungsgebiet für gesamte westliche Münchner Region"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: theater
+BEZEICHNUNG: Hoftheater Bergkirchen
+FACETTE: KULTUR | FREIZEIT
+QUELLE: https://www.bergkirchen.de/freizeit-kultur/hoftheater-bergkirchen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 2005
+  gruendung_monat_jahr: September 2005
+  beschreibung: "Professionelles Theater auf Bio-Bauernhof der Familie Weller"
+  spielstaette: "Ehemaligeriger Kuhstall des Bauernhofes"
+  kapazitaet: 53 Plätze
+  atmosphaere: "Intim, Bücherwand, Theaterbar, Kulissen, bequeme Theatersesssel"
+  spielstatte_fuer: "Neue Werkbühne München - Tourneetheater für Schulen"
+  palette: "Klassiker, Komödien, Musiktheater"
+  bedeutung_fuer_ort: "Charakteristisches Kulturangebot, wiedererkennbares Wahrzeichen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: bildungseinrichtung
+BEZEICHNUNG: vhs Bergkirchen
+FACETTE: KULTUR | FREIZEIT | INFRA
+QUELLE: https://www.bergkirchen.de/freizeit-kultur/vhs-bergkirchen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  buero_standort: "Römerstr. 3, Bruggerhaus"
+  buero_since: 2015
+  buero_monat: Juli
+  themenbereiche: "Gesellschaft, Sprachen, Berufliche Bildung, Gesundheit, Kultur und Musik"
+  audiowalk_projekt: "Hörpfade – die klingende Landkarte (Kooperation mit Bayerischem Rundfunk und Stiftung Zuhören)"
+  programme: "Halbjährlich, online buchbar"
+  schulmusik: "Breit aufgestellte Musikschule mit qualifizierten Lehrkräften"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: spielplatz
+BEZEICHNUNG: Skatepark
+FACETTE: FREIZEIT
+QUELLE: https://www.bergkirchen.de/freizeit-kultur/freizeitgestaltung/skatepark/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: "Direkter Nähe der S-Bahnstation Unterbachern"
+  ausstattung: "Rail, Wheelietable, Curbs, Banks"
+  anlass: "Anliegen der Jugendlichen seit langer Zeit"
+  bedeutung_fuer_ort: "Teil der sportlichen und kulturellen Vielfalt junger Menschen"
+  entwicklung: "Viele Stunden Arbeit durch Jugendliche mit Unterstützung der Gemeindejugendpfleger"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Fernwärmeversorgung
+FACETTE: INFRA
+QUELLE: https://www.bergkirchen.de/wirtschaft-bauen-energie/fernwaermeversorgung/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  versorgte_gebiete: "GADA A8, Feldgeding, Günding, Bergkirchen"
+  heizoel_einsparung: 4500000 Liter
+  co2_einsparung: 11700000 kg
+  primaerenergiefaktor: 0
+  beschreibung: "Keine zusätzliche CO2-Freisetzung bei Wärmeerzeugung im Gegensatz zur Ölheizung"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: windkraftanlage
+FACETTE: WIRTSCHAFT | INFRA
+QUELLE: https://www.bergkirchen.de/wirtschaft-bauen-energie/ausbau-der-windenergie/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  anzahl_geplant: 2
+  standort: Stuhlholz
+  status: "Planungen stehen am Anfang"
+  nabenhoehe: 175 m
+  rotordurchmesser: 175 m
+  gesamthoehe: 262.5 m
+  flaechen_eigentuemer: "Gräflich von Hundt'sche Forstverwaltung KG"
+  vorbescheid_status: "Für erste Windenergieanlage erteilt; für zweite noch ausstehend"
+  bedeutung_fuer_ort: "Nachhaltige Energieerzeugung, Dezentralisierung der Energieversorgung, finanzielle Beteiligung der Bürger geplant"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: sportstatte
+BEZEICHNUNG: Kart Palast Funpark
+FACETTE: FREIZEIT
+QUELLE: https://www.bergkirchen.de/freizeit-kultur/freizeitgestaltung/kart-palast-funpark/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Weltgrößtes Indoor Elektro Kartcenter"
+  kartbahnen: 3
+  ebenen: 4
+  zusatzangebote: "Bowling, Mini-Golf, Gastronomie"
+  bedeutung_fuer_ort: "Überregional bekanntes Freizeitangebot"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: golfplatz
+BEZEICHNUNG: Münchner Golfplatz Eschenried
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Eschenried
+QUELLE: https://www.bergkirchen.de/freizeit-kultur/freizeitgestaltung/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Golf im Gemeindegebiet"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Ammer-Amper-Radweg
+FACETTE: FREIZEIT | INFRA
+QUELLE: https://www.bergkirchen.de/freizeit-kultur/freizeitgestaltung/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Fernradweg"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Räuber Kneißl Radweg
+FACETTE: FREIZEIT | INFRA
+QUELLE: https://www.bergkirchen.de/freizeit-kultur/freizeitgestaltung/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Themenweg"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: buergermeister
+BEZEICHNUNG: Dagmar Wagner
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Bergkirchen | Wikipedia
+EIGENSCHAFTEN:
+  amtsanfang: 2026
+  fraktion: "WG Eisolzried-Kreuzholzhausen-Lauterbach"
+  geschlecht: weiblich
+  besonderheit: "Erste Frau im Amt des Ersten Bürgermeisters in Bergkirchen; erst zweite Frau in diesem Amt im Landkreis Dachau"
+  vorgaenger: Robert Axtner
+GUELTIG_AB: 2026
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: buergermeister
+BEZEICHNUNG: Robert Axtner
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Bergkirchen | Wikipedia
+EIGENSCHAFTEN:
+  amtszeit: 2014-2026
+  fraktion: CSU
+  dritter_buergermeister: 2014-2020
+  erster_buergermeister: 2020-2026
+  wahlbeteiligung_prozent: 94.11
+GUELTIG_BIS: 2026
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Johann Groß
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Bergkirchen | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1956
+  funktion: "Landtagsabgeordneter, Dritter Bürgermeister seit 2020"
+  fraktion: "Freie Wähler"
+  gemeindebezug: "Lebt in Bergkirchen-Eisolzried-Lauterbach-Kreuzholzhausen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Rose Kraus
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Günding
+QUELLE: https://de.wikipedia.org/wiki/Bergkirchen | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1935
+  todesjahr: 2020
+  funktion: "Flüchtlingshelferin"
+  auszeichnung: "Bundesverdienstkreuz am Bande"
+  auszeichnung_datum: 2004
+  auszeichnung_datum_genau: 1. November 2004
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: naturdenkmal
+BEZEICHNUNG: Schlosseiche Eisolzried
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Eisolzried
+QUELLE: https://de.wikipedia.org/wiki/Bergkirchen | Wikipedia
+EIGENSCHAFTEN:
+  alter: 600-700 Jahre
+  brusthöhenumfang: 9.6 m
+  messjahr: 2017
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: landschaft
+BEZEICHNUNG: Höchster Punkt Landkreis Dachau
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Bergkirchen | Wikipedia
+EIGENSCHAFTEN:
+  ort: "Biberecker Holz unweit Kreuzholzhausen"
+  hoehe: 557 m
+  hoehe_einheit: "ü. NHN"
+  superlativ: "Höchster Punkt des Landkreises Dachau"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: schützenverein
+BEZEICHNUNG: Hubertus Bergkirchen
+FACETTE: KULTUR | FREIZEIT
+QUELLE: https://www.bergkirchen.de/leben-in-bergkirchen/vereine/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  audioprojekte: "Audioprojekte über Szenen und Ereignisse in und um Bergkirchen in früheren Jahren"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: kooperationsverbund
+BEZEICHNUNG: Westallianz
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Bergkirchen | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 2011
+  gruendung_monat: Februar
+  mitgliedschaft: "Bergkirchen und fünf weitere Gemeinden"
+  beschreibung: "Kooperationsverbund von Gemeinden entlang der Autobahn A8 zwischen München und Augsburg"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Umspannwerk Oberbachern
+FACETTE: INFRA | WIRTSCHAFT
+ORTSTEIL_BEZUG: Oberbachern
+QUELLE: https://de.wikipedia.org/wiki/Bergkirchen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "Elektrotechnische Infrastruktur im Gemeindegebiet"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85

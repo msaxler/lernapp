@@ -1,290 +1,493 @@
 ID: 107-merklingen/001
 ENTITÄT: ort
-QUELLE: https://www.merklingen.de/gemeinde-merklingen/geschichte/allgemein | Gemeinde-Webseite
+BEZEICHNUNG: Merklingen
+FACETTE: LAGE | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
 EIGENSCHAFTEN:
-  ursprünglicher_name: Marchelingen
-  ersterwahnung_jahr: 861
-  ersterwahnung_kontext: Gründungsurkunde des Klosters Wiesensteig
-  gruendung_zeit: 6. Jahrhundert
-  gruendung_volk: Alemannen
-  gruendung_genauigkeit: vermutlich
-  verkauf_an: Reichsstadt Ulm
-  verkauf_datum: 1482
-  verwaltung_bis_1802: Reichsstadt Ulm
-  verwaltung_1802_1810: Bayern
-  verwaltung_1810_1938: Württemberg (Oberamt Blaubeuren)
-  verwaltung_ab_1938: Kreis Ulm
+  kreis: Alb-Donau-Kreis
+  region: Hochfläche der Schwäbischen Alb
+  entfernung_ulm: ca. 20 km nordwestlich
+  nachbargemeinden: Nellingen, Dornstadt, Laichingen, Hohenstadt, Drackenstein, Bad Ditzenbach
+  flaeche: 21,31 km²
+  ortsteilstruktur: Hauptort und Weiler Widderstall
+  klima: sonnige relativ trockene Sommer, kalte schneereiche Winter
+  klima_region: Mittlere Kuppenalb
+  erste_erwaehnung: 861
+  erwaehnung_als: Marchelingen
+  erwaehnung_in: Gründungsurkunde des Klosters Wiesensteig
 GUELTIG_AB: 861
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 107-merklingen/002
 ENTITÄT: ort
-QUELLE: https://www.merklingen.de/gemeinde-merklingen/zahlen-fakten | Gemeinde-Webseite
+FACETTE: GESCHICHTE | POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
 EIGENSCHAFTEN:
-  einwohner_gesamt: 2201
-  einwohner_weiblich: 1085
-  einwohner_maennlich: 1116
-  einwohner_auslaender: 262
-  breitengrad: 48° 31' N
-  laengengrad: 9° 45' O
-  hoehenlage: 699 [m ü. NN]
-  gemarkungsflaeche_gesamt: 2131 [ha]
-  gemarkungsflaeche_bebaut: 320 [ha]
-  gemarkungsflaeche_landwirtschaft: 1249 [ha]
-  gemarkungsflaeche_wald: 656 [ha]
-  bevoelkerungsdichte: 99 [Einwohner/km²]
-GUELTIG_AB: 2025
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.99
----
-ID: 107-merklingen/003
-ENTITÄT: kirche
-BEZEICHNUNG: Heiligen Drei Königen
-QUELLE: https://www.merklingen.de/gemeinde-merklingen/geschichte/allgemein | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  weihung: Heiligen Drei Königen
-  erbaut: 1452
-  chor_erweitert: 1490/91
-  hochaltar_aufgestellt: 1510
-  hochaltar_quelle: Ulmer Schule
-  turm_abgerissen: 1798
-  turm_abgerissen_grund: Baufaelligkeit
-  turm_wiederaufgebaut: 1799
-  turm_haube: zwiebelfoermig
-GUELTIG_AB: 1452
+  reichsstadt_ulm_ab: 1482
+  reichsstadt_ulm_bis: 1744
+  amtsort: bis 1744 Sitz eines Amtes
+  unterstellung_amt: Amt Nellingen ab 1744
+  bayern_ab: 1803
+  koenigreich_bayern_ab: 1806
+  zu_wuerttemberg_ab: 1810
+  grund_wechsel: Grenzvertrag von 1810
+  oberamt: Oberamt Blaubeuren
+  ns_zeit_1938: Landkreis Ulm
+  besatzungszone_post_1945: Amerikanische Besatzungszone
+  bundesland_1945_1952: Württemberg-Baden
+  bundesland_ab_1952: Baden-Württemberg
+  kreis_ab_1973: Alb-Donau-Kreis
+GUELTIG_AB: 1482
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 107-merklingen/003
+ENTITÄT: ortsteil
+BEZEICHNUNG: Widderstall
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG: Widderstall
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
+EIGENSCHAFTEN:
+  typ: Weiler
+  erste_erwaehnung: 6. Juli 1209
+  erwaehnung_in: Urkunde von Papst Innozenz III.
+  original_grund: Klosterhof des Prämonstratenserklosters Ursberg
+  kloster_aufgabe: im 13. Jahrhundert
+  verlassenheit_ab: 15. Jahrhundert
+  neubesiedlung_beginn: Anfang 19. Jahrhundert
+  beschreibung: Der Weiler war lange Zeit unbewohnt bis zur neuen Besiedlung im 19. Jahrhundert
+GUELTIG_AB: 1209
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 107-merklingen/004
 ENTITÄT: kirche
-BEZEICHNUNG: Heiligen Drei Königen
-QUELLE: https://www.merklingen.de/leben/kirchen/evangelische-kirche | Gemeinde-Webseite
+BEZEICHNUNG: Kirche zu den Heiligen Drei Königen
+FACETTE: GESCHICHTE | KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
 EIGENSCHAFTEN:
+  erste_erwaehnung: 1275
+  patrozinium: Heilige Drei Könige (Kaspar, Melchior, Balthasar)
+  patrozinium_ab: 1512
   konfession: evangelisch
-  kirchengemeinde: Evangelische Kirchengemeinde Merklingen
-  mitglieder_ungefaehr: 1150
-  pfarrer_1: Cornelius Küttner
-  pfarrer_2: Florian Rochau
-  pfarrer_seit: März 2020
-GUELTIG_AB: 2020
+  grund_reformation: frühere Zugehörigkeit zur Reichsstadt Ulm
+  kirchenbezirk: Blaubeuren
+  landeskirche: Württembergische Landeskirche
+  kirchengemeinde: evangelische Kirchengemeinde Merklingen
+GUELTIG_AB: 1275
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 107-merklingen/005
-ENTITÄT: kirchengemeinde
-BEZEICHNUNG: Evangelische Kirchengemeinde Merklingen
-QUELLE: https://www.merklingen.de/leben/kirchen/evangelische-kirche | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  kirche: Heiligen Drei Königen
-  mitglieder_ungefaehr: 1150
-  pfarrer_1: Cornelius Küttner
-  pfarrer_2: Florian Rochau
-  pfarrer_seit: März 2020
-GUELTIG_AB: 2020
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 107-merklingen/006
-ENTITÄT: kirchengemeinde
-BEZEICHNUNG: Maria Königin Laichingen
-QUELLE: https://www.merklingen.de/leben/kirchen/katholische-kirche | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  seelsorgeeinheit: Laichinger Alb
-  leitender_pfarrer: Karl Enderle
-  gemeindereferentin: Schwester M. Rita Fleck
-  merklingen_gehoert_zu: ja
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.80
----
-ID: 107-merklingen/007
-ENTITÄT: gebäude
-BEZEICHNUNG: Altes Pfarrhaus
-QUELLE: https://www.merklingen.de/gemeinde-merklingen/geschichte/allgemein | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  adresse: Hauptstraße 62
-  ursprüngliche_funktion: Amtshaus
-  ursprüngliche_nutzung_bis: 1745
-  spätere_funktion: Pfarrerswohnung
-GUELTIG_AB: 1482
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 107-merklingen/008
-ENTITÄT: gebäude
-BEZEICHNUNG: Heiligenhaus
-QUELLE: https://www.merklingen.de/gemeinde-merklingen/geschichte/allgemein | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erbaut: 1551
-  erbaut_durch: Heiligenpflege
-  funktion: Rathaus
-  rathaus_funktion_bis: 1971
-  abgerissen: 1972
-  abriss_grund: Neubau des Rathauses
-GUELTIG_AB: 1551
-GUELTIG_BIS: 1972
-IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.95
 ---
-ID: 107-merklingen/009
-ENTITÄT: gebäude
-BEZEICHNUNG: Geistlichenhaus
-QUELLE: https://www.merklingen.de/gemeinde-merklingen/geschichte/allgemein | Gemeinde-Webseite
+ID: 107-merklingen/005
+ENTITÄT: wappen
+FACETTE: ALLTAG | GESCHICHTE | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
 EIGENSCHAFTEN:
-  lage: neben der Kirche
-  ursprüngliche_funktion: Wohnung Frühmessenpriester
-  funktion_nach_reformation: Schulhaus
-  neugebaut: 1764
-  neubau_noch_vorhanden: ja
-GUELTIG_AB: vor 1490
-IST_VERMUTISCH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 107-merklingen/010
-ENTITÄT: gebäude
-BEZEICHNUNG: Altes Schulhaus
-QUELLE: https://www.merklingen.de/gemeinde-merklingen/geschichte/allgemein | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erbaut: 1839
-  funktion: Lehrerwohnungen
-GUELTIG_AB: 1839
+  beschreibung: Im grünen Schilde ein silbernes Häuschen, ziegelgedeckt mit einer Tür zwischen zwei Fenstern. Das Häuschen steht auf grün-silber gemauertem runden Berg im Schildfuß
+  wappenmotiv: Bleichhäuslein
+  bedeutung: altes Wahrzeichen von Merklingen
+  symbolik_berg: Rasen und darauf liegende Wäschestücke
+  symbol_gebaeude: Bleichhäusle als Wahrzeichen
+  heraldische_form: unter Verwendung der Farbkombination grün-silber
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.95
 ---
-ID: 107-merklingen/011
-ENTITÄT: gebäude
-BEZEICHNUNG: Neues Schulhaus
-QUELLE: https://www.merklingen.de/gemeinde-merklingen/geschichte/allgemein | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erbaut: 1912
-  ausstattung: zwei Lehrerwohnungen
-GUELTIG_AB: 1912
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 107-merklingen/012
-ENTITÄT: gebäude
-BEZEICHNUNG: Brechhaus
-QUELLE: https://www.merklingen.de/gemeinde-merklingen/geschichte/allgemein | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  lage_heute: Kindergarten
-  funktion: Aufbereitung von Flachs zu Leinen
-  betrieb_bis: 1930er Jahre
-GUELTIG_AB: vor 1930
-GUELTIG_BIS: 1930
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 107-merklingen/013
+ID: 107-merklingen/006
 ENTITÄT: bleiche
-BEZEICHNUNG: Merklinger Bleiche
+BEZEICHNUNG: Gemeinde-Bleiche von Merklingen
+FACETTE: GESCHICHTE | KULTUR | ALLTAG
+ORTSTEIL_BEZUG: Merklingen
 QUELLE: https://www.merklingen.de/gemeinde-merklingen/geschichte/wappen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: östlicher Hang "Lehr" gegen das Dorf
-  flaeche: magerer Rasen
-  funktion: Leinenbleiche
-  verwaltung: Gemeindeverwaltung
-  wasserfass: ja
-  wasserfass_funktion: Annetzen der ausgebreiteten Tücher
-  gebaude_auf_bleiche: Bleichhäusle
-  betrieb: historisch bis Anfang 20. Jahrhundert
-  im_gemeindewappen_dargestellt: ja
-GUELTIG_AB: vor 1800
+  typ: Lohnbleiche
+  verwaltung_durch: Gemeindeverwaltung
+  lage: östlicher Hang vom „Lehr" gegen das Dorf
+  betreuung: Tuchhirt wacht über die ausgebleichte Leinwand
+  betriebsweise: Frauen bringen ihre Tuchstücke, alle vierzehn Tage werden diese zum „Bauchen" geholt
+  bedeutung_fuer_ort: zentrale Rolle in der historischen Merklingers Wirtschafts- und Alltagsleben
+  beschreibung: Rasenplatz zum Bleichen von Leinwand unter Sonne und Licht
+GUELTIG_BIS: unbekannt
 IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 107-merklingen/007
+ENTITÄT: gebaeude
+BEZEICHNUNG: Bleichhäuslein
+FACETTE: GESCHICHTE | ALLTAG | KULTUR
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://www.merklingen.de/gemeinde-merklingen/geschichte/wappen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: silbernes Häuschen, ziegelgedeckt, mit einer Tür zwischen zwei Fenstern
+  standort: Mitte der Gemeinde-Bleiche
+  funktion: Unterkunft und Arbeitsraum des Tuchhirten
+  ausstattung: Bett, Tisch, Stuhl, kleiner Ofen
+  begleiter_des_hirten: scharfer wachsamer Hund
+  wasserfass: vor dem Häuschen zum Annetzen der ausgespraiteten Tücher
+  wappensymbol: ja
+  bedeutung_fuer_ort: altes Wahrzeichen von Merklingen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 107-merklingen/008
+ENTITÄT: handwerk
+BEZEICHNUNG: Leinenproduktion und Bleicherei
+FACETTE: GESCHICHTE | ALLTAG | WIRTSCHAFT
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://www.merklingen.de/gemeinde-merklingen/geschichte/wappen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  grundprinzip: Selbstgesponnen, selbstgemacht
+  rohstoffe: Flachs und Hanf
+  arbeitsprozess: Rupfen, Spraiten, Aufheben, Brechen, Schwingen, Reiben, Hecheln, Spinnen, Haspeln, Sieden, Weben in der „Dung", Bleichen, Bauchen, Ausbürsten
+  bauchen_lauge: aus Holzasche und Brennnesseln
+  weben_ort: eigenes Haus, in der „Dung"
+  waeschebleichung_erste_form: auf Grasplätzen neben dem eigenen Haus oder Gemeindegund
+  bedeutung_fuer_ort: zentrale historische Wirtschaftstätigkeit jeder Haushaltung in Merklingen
+  superlativ: keine Tuchbleiche mehr im ganzen Schwabenland
+GUELTIG_BIS: unbekannt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 107-merklingen/009
+ENTITÄT: naturschutzgebiet
+BEZEICHNUNG: Geißrucken
+FACETTE: LAGE | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
+EIGENSCHAFTEN:
+  schutzstatus: Naturschutzgebiet
+  bestandteil_von: FFH-Gebiet Kuppenalb bei Laichingen und Lonetal
+  festgesetzt_ab: 1992
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 107-merklingen/010
+ENTITÄT: naturschutzgebiet
+BEZEICHNUNG: Sandburr
+FACETTE: LAGE | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
+EIGENSCHAFTEN:
+  schutzstatus: Naturschutzgebiet
+  bestandteil_von: FFH-Gebiet Kuppenalb bei Laichingen und Lonetal
+  festgesetzt_ab: 1992
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 107-merklingen/011
+ENTITÄT: naturschutzgebiet
+BEZEICHNUNG: Bleich
+FACETTE: LAGE | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
+EIGENSCHAFTEN:
+  schutzstatus: Naturschutzgebiet
+  bestandteil_von: FFH-Gebiet Kuppenalb bei Laichingen und Lonetal
+  festgesetzt_ab: 1992
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 107-merklingen/012
+ENTITÄT: landschaftsschutzgebiet
+BEZEICHNUNG: Landschaftsschutzgebiet Merklingen
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
+EIGENSCHAFTEN:
+  umfang: Nordwest- und Südostteil der Gemarkung
+  ausweisung: ausgewiesen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 107-merklingen/013
+ENTITÄT: hoehle
+BEZEICHNUNG: Merklinger Klufthöhle
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
+EIGENSCHAFTEN:
+  typ: Klufthöhle
+  entdeckung: 2016
+GUELTIG_AB: 2016
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 107-merklingen/014
-ENTITÄT: gebäude
-BEZEICHNUNG: Bleichhäusle
-QUELLE: https://www.merklingen.de/gemeinde-merklingen/geschichte/wappen | Gemeinde-Webseite
+ENTITÄT: bahnhof
+BEZEICHNUNG: Merklingen – Schwäbische Alb
+FACETTE: INFRA | KULTUR
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
 EIGENSCHAFTEN:
-  lage: Mitte der Bleiche
-  ausstattung: Bett, Tisch, Stuhl, kleiner Ofen
-  funktion: Unterkunft und Lagerung Leinenstücke
-  bewacher: scharfer wachsamer Hund
-  betreuer_beruf: Tuchhirt
-  im_wappen_dargestellt: ja
-GUELTIG_AB: vor 1800
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  baujahre: ab 2017
+  eroeffnung: 11. Dezember 2022
+  verkehrsverbindung: stündlicher Regionalverkehr
+  verkehrsangebot: RE 200 nach Ulm bzw. Wendlingen
+  bedeutung: Wiederherstellung der Eisenbahnverbindung nach Schließung der WEG-Linie 1985
+  kontext: Teil der Schnellfahrstrecke Wendlingen–Ulm
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 107-merklingen/015
-ENTITÄT: beruf
-BEZEICHNUNG: Tuchhirt
-QUELLE: https://www.merklingen.de/gemeinde-merklingen/geschichte/wappen | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Schnellfahrstrecke Wendlingen–Ulm
+FACETTE: INFRA | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
 EIGENSCHAFTEN:
-  funktion: Wächter und Verwalter der Leinenstücke auf der Bleiche
-  taetigkeiten: Notierung der Tuchstücke, Tag- und Nachtwache
-  unterkunft: Bleichhäusle
-  zeitalter: historisch
-GUELTIG_AB: vor 1800
-GUELTIG_BIS: ca. 1930
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  eroeffnung: 11. Dezember 2022
+  verlauf: führt über das Gemeindegebiet Merklingen
+  tunnel: Tunnel Widderstall im Bereich des Weilers Widderstall
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 107-merklingen/016
-ENTITÄT: handwerk
-BEZEICHNUNG: Leinenweberei
-QUELLE: https://www.merklingen.de/gemeinde-merklingen/geschichte/allgemein | Gemeinde-Webseite
+ENTITÄT: radweg
+BEZEICHNUNG: Albtäler-Radweg
+FACETTE: FREIZEIT | INFRA
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
 EIGENSCHAFTEN:
-  zeitraum_haupterwerbszweig: bis 1930er Jahre
-  webstühle_anzahl: über 100
-  bedeutung: einer der bedeutsameren Orte für Leinenweberei
-  rohstoff: Flachs
-  produkt: Leinwand
-GUELTIG_BIS: 1930
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  typ: Landes-Fernradweg
+  form: Rundkurs
+  anfang: Römerstein
+  ende: Giengen an der Brenz
+  verlauf: von Laichingen über Machtolsheim nach Merklingen, weiter über Nellingen nach Amstetten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 107-merklingen/017
-ENTITÄT: kloster
-BEZEICHNUNG: Kloster Wiesensteig
-QUELLE: https://www.merklingen.de/gemeinde-merklingen/geschichte/allgemein | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesautobahn 8
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
 EIGENSCHAFTEN:
-  gruendung: 861
-  grund_erwahnung_merklingen: Gründungsurkunde des Klosters
-  merklingen_name_in_urkunde: Marchelingen
-  wohltaeter: Helfensteiner Graf Rudolf
-  recht_in_merklingen: Zehntenrecht
-  zehntenrecht_prozentsatz: 10% Steuern
-GUELTIG_AB: 861
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  anschluss: 61
+  strecke: von Karlsruhe nach München
+  bedeutung_fuer_ort: Anbindung an überregionales Straßennetz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 107-merklingen/018
-ENTITÄT: archaeologisches_fund
-BEZEICHNUNG: Gräberfeld
-QUELLE: https://www.merklingen.de/gemeinde-merklingen/geschichte/allgemein | Gemeinde-Webseite
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Johannes Lohrmann
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
 EIGENSCHAFTEN:
-  lage: beim Anlage des jetzigen Friedhofs entdeckt
-  kultur: alemannisch
-  bedeutung: belegt Gründung durch Alemannen im 6. Jahrhundert
-GUELTIG_AB: 600
-GUELTIG_BIS: 600
+  amtsbezeichnung: Bürgermeister
+  amtszeit: 1945-1977
+GUELTIG_AB: 1945
+GUELTIG_BIS: 1977
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 107-merklingen/019
-ENTITÄT: archaeologisches_fund
-BEZEICHNUNG: Römischer Gutshof
-QUELLE: https://www.merklingen.de/gemeinde-merklingen/geschichte/allgemein | Gemeinde-Webseite
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Peter Seyfried
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
 EIGENSCHAFTEN:
-  lage: Bannholz
-  kultur: römisch
-  bewohnung_bis: 260
-  bewohnung_enddatum_grund: Römer verließen das Gebiet der Alb
-  nachnutzung: nicht als Siedlungsplatz durch Alemannen gewählt
-GUELTIG_BIS: 260
+  amtsbezeichnung: Bürgermeister
+  amtszeit: 1977-1986
+GUELTIG_AB: 1977
+GUELTIG_BIS: 1986
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 107-merklingen/020
-ENTITÄT: speisespezialitaet
-BEZEICHNUNG: Merklinger Nudla
-QUELLE: https://www.merklingen.de/gemeinde-merklingen/geschichte/die-merklinger-spezialitaet | Gemeinde-Webseite
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Günter Stolz
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
 EIGENSCHAFTEN:
-  typ: Backspezialität
-  verbreitung_mahlzeit: Frühstück bis Abendessen
-  geschmacksrichtung: süß und deftig
+  amtsbezeichnung: Bürgermeister
+  amtszeit: 1986-2009
+GUELTIG_AB: 1986
+GUELTIG_BIS: 2009
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 107-merklingen/021
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Sven Kneipp
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
+EIGENSCHAFTEN:
+  amtsbezeichnung: Bürgermeister
+  amtszeit_ab: 2009
+GUELTIG_AB: 2009
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 107-merklingen/022
+ENTITÄT: gemeinderat
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
+EIGENSCHAFTEN:
+  mitgliederzahl: 10
+  struktur: gewählte ehrenamtliche Gemeinderäte und Bürgermeister als Vorsitzender
+  stimmberechtigung_buergermeister: ja
+  wählergruppen_ab_2024: Unabhängige Wähler Gemeinschaft (5 Mitglieder), Merklinger Stimme (5 Mitglieder)
+GUELTIG_AB: unbekannt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 107-merklingen/023
+ENTITÄT: schule
+BEZEICHNUNG: Grundschule Merklingen
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
+EIGENSCHAFTEN:
+  schulart: Grundschule
+  beschreibung: in Merklingen selbst ansässig
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 107-merklingen/024
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Solar-Testfeld Widderstall
+FACETTE: FREIZEIT | WIRTSCHAFT | INFRA
+ORTSTEIL_BEZUG: Widderstall
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
+EIGENSCHAFTEN:
+  betreiber: ZSW (Zentrum für Sonnenenergie- und Wasserstoff-Forschung Baden-Württemberg)
+  fokus: Sonnenenergie und Wasserstoffforschung
+  bedeutung_fuer_ort: Forschungsstandort für erneuerbare Energien
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 107-merklingen/025
+ENTITÄT: gebaeude
+BEZEICHNUNG: renovierte Gemeindehalle
+FACETTE: FREIZEIT | INFRA | KULTUR
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
+EIGENSCHAFTEN:
+  nutzung: Kultur- und Begegnungsmöglichkeiten
+  vermieter: Gemeindeverwaltung Merklingen
+  anmietbar: ja
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 107-merklingen/026
+ENTITÄT: gebaeude
+BEZEICHNUNG: Sport- und Mehrzweckhalle
+FACETTE: FREIZEIT | INFRA
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: neue Sport- und Mehrzweckhalle
+  besonderheit: zweiteilbar
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 107-merklingen/027
+ENTITÄT: gebaeude
+BEZEICHNUNG: Reithalle des Reit- und Fahrvereines Merklingen
+FACETTE: FREIZEIT | INFRA
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
+EIGENSCHAFTEN:
+  neubau_fertigstellung: 2005
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 107-merklingen/028
+ENTITÄT: attraktion
+BEZEICHNUNG: Modellbahnshow Merklingen
+FACETTE: FREIZEIT | KULTUR
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
+EIGENSCHAFTEN:
+  bestand_ab: Juni 2001
+  bestand_bis: November 2012
+  flaeche: ca. 400 m²
+  massstand_gleise: H0 (Maßstab 1:87)
+  gleis_gesamtlaenge: ca. 700 m
+GUELTIG_AB: 2001
+GUELTIG_BIS: 2012
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 107-merklingen/029
+ENTITÄT: verein
+BEZEICHNUNG: Arbeiter-Samariter-Bund
+FACETTE: ALLTAG | FREIZEIT | KULTUR
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: größter Verein in Merklingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 107-merklingen/030
+ENTITÄT: verein
+BEZEICHNUNG: Turnverein 1862 Merklingen e. V. (TVM)
+FACETTE: ALLTAG | FREIZEIT | KULTUR
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
+EIGENSCHAFTEN:
+  gruendungsjahr: 1862
+  beschreibung: beträchtliche Mitgliederzahl
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 107-merklingen/031
+ENTITÄT: verein
+BEZEICHNUNG: Musikverein Merklingen e. V.
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 107-merklingen/032
+ENTITÄT: verein
+BEZEICHNUNG: Reit- und Fahrverein Merklingen
+FACETTE: FREIZEIT | ALLTAG | KULTUR
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 107-merklingen/033
+ENTITÄT: verein
+BEZEICHNUNG: Kirchenmusik Merklingen
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 107-merklingen/034
+ENTITÄT: verein
+BEZEICHNUNG: Obst- und Gartenbauverein Merklingen
+FACETTE: ALLTAG | FREIZEIT | KULTUR
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 107-merklingen/035
+ENTITÄT: verein
+BEZEICHNUNG: Gesangverein Merklingen
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 107-merklingen/036
+ENTITÄT: spezialitaet
+BEZEICHNUNG: Merklinger Nudla
+FACETTE: ALLTAG | KULTUR
+ORTSTEIL_BEZUG: Merklingen
+QUELLE: https://de.wikipedia.org/wiki/Merklingen | Wikipedia
+EIGENSCHAFTEN:
+  kategorie: Backspezialität
+  verwendung: vom Frühstück bis zum Abendessen, zu Süßem und zu Deftigem
+  zutaten: Mehl, Schweineschmalz, Hefe, Ei, Milch, Salz, Zucker
+  bedeutung_fuer_ort: regionale kulinarische Spezialität
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9

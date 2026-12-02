@@ -1,378 +1,710 @@
 ID: 98-ludwigsburg/001
 ENTITÄT: ort
 BEZEICHNUNG: Ludwigsburg
-QUELLE: https://www.ludwigsburg.de/start/rathaus+und+service/stadtportraet+und+stadtgeschichte.html | Gemeinde-Webseite
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
 EIGENSCHAFTEN:
-  grundungszeit: anfang 18. jahrhundert
-  stadtrechte_erhalten: 1718
-  einwohnerzahl: 95000
-  lage_historisch: auf dem erlachhof
-  grunder: herzog eberhard ludwig
-  grundungsanlass: lustschloss zum jagd- und sommeraufenthalt
-GUELTIG_AB: 1718
-IST_VERMUTLICH_AKTUELL: false
+  einwohner: 93002
+  einwohner_stand: 31. Dezember 2025
+  flaeche_quadratkilometer: 43.34
+  bundesland: Baden-Württemberg
+  lage_zu_stuttgart_km: ca. 12-13
+  region: Region Stuttgart
+  metropolregion: europäische Metropolregion Stuttgart
+  status: Kreisstadt
+  status: größte Stadt Landkreis Ludwigsburg
+  rang_einwohnerzahl: 11. größte Stadt Baden-Württembergs
+  mittelzentrum: ja
+  mittelzentrum_partner: Kornwestheim
+  grosse_kreisstadt_seit: 1. April 1956
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 98-ludwigsburg/002
 ENTITÄT: ort
 BEZEICHNUNG: Ludwigsburg
-QUELLE: https://www.ludwigsburg.de/,(anker17986399)/start/wirtschaft+und+innovation/wirtschaftsstandort.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  entfernung_stuttgartstadt: 15 km
-  verkehrslage_bundesstrasse: ja
-  autobahnanschluesse: 2
-  autobahn: a81 stuttgart-heilbronn
-  sbahn_anschluesseanzahl: 2
-  sbahn_haltestellen: lb hbf, lb favoritepark
-  hat_glasfaserausbau: ja
-  hat_fernwaerme: ja
-  ist_wirtschaftsstandort: true
-  industriebranche_automobilzulieferer: true
-  industriebranche_maschinenbau: true
-  industriebranche_medizintechnik: true
-  industriebranche_film_kreativbranche: true
-  regionaler_kontext: inmitten einer der wirtschaftsstärksten regionen deutschlands
-GUELTIG_AB: 2025
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 98-ludwigsburg/003
-ENTITÄT: gebaeude
-BEZEICHNUNG: Residenzschloss
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
 QUELLE: https://www.ludwigsburg.de/start/rathaus+und+service/stadtportraet+und+stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: herz der stadt
-  baustil: barock
-  beschreibung: hauptgebäude ludwigsburgs, ursprünglich lustschloss geplant
+  gruendung: 1704
+  grundungsherr: Herzog Eberhard Ludwig
+  grundungsanlass: Jagd- und Sommeraufenthalt
+  stadtrechte_erhalten: 3. September 1718
+  charakteristikum_stadtgruendung: geplante Barockstadt nach Vorbild Versailles
+  baumeister_stadtplan: Donato Giuseppe Frisoni
+  geschichte_dauer_jahre: über 300
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
+ID: 98-ludwigsburg/003
+ENTITÄT: ort
+BEZEICHNUNG: Ludwigsburg
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
+EIGENSCHAFTEN:
+  residenzstadt_eberhard_ludwig: 1718-1733
+  residenzstadt_carl_alexander: 1733-1764 (unterbrochen)
+  residenzstadt_carl_eugen: 1764-1775
+  sommerresidenz_friedrich_i: ab 1797
+  hauptstadt_wechsel: mehrfach zwischen Stuttgart und Ludwigsburg
+  garnisonsstadt_seit: 1736
+  beiname_geschichte: Schwäbisches Potsdam
+  beiname_spottname: Lumpenburg
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1704
+GUELTIG_BIS: 1816
+VERTRAUEN_EXTRAKTION: 0.95
+---
 ID: 98-ludwigsburg/004
+ENTITÄT: schloss
+BEZEICHNUNG: Residenzschloss Ludwigsburg
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1704 ff.
+  bauherr: Herzog Eberhard Ludwig von Württemberg
+  baumeister: Donato Giuseppe Frisoni
+  urspungsfunktion: Jagdsitz
+  entwicklung: Residenzschloss
+  superlativ: größtes unzerstörtes Barockschloss Deutschlands
+  dauer_hauptregierungssitz: 26 Jahre
+  dauer_sommerresidenz: 19 Jahre (unter König Friedrich I.)
+  bedeutung_fuer_ort: Wahrzeichen und prägendes Merkmal Ludwigsburgs
+  jubilaeum: 300. Geburtstag 2004
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 98-ludwigsburg/005
 ENTITÄT: gartenschau
 BEZEICHNUNG: Blühendes Barock
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
 QUELLE: https://www.ludwigsburg.de/start/rathaus+und+service/stadtportraet+und+stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: ludwigsburg
+  beschreibung: vielbesuchte Parklandschaft um das Residenzschloss
+  bestandteil: Märchengarten überregional bekannt
+  einrichtung: Parkeisenbahn
+  bedeutung_fuer_ort: Markenzeichen Ludwigsburgs
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 98-ludwigsburg/005
-ENTITÄT: kulturveranstaltungsort
-BEZEICHNUNG: Forum am Schlosspark
-QUELLE: https://www.ludwigsburg.de/start/rathaus+und+service/stadtportraet+und+stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  typ: kultur- und kongresszentrum
-  beschreibung: einer der schönsten und technisch modernsten veranstaltungsorte
-  nutzer_schlossfestspiele: ja
-GUELTIG_AB: unbekannt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
 ID: 98-ludwigsburg/006
-ENTITÄT: kulturveranstaltung
-BEZEICHNUNG: Ludwigsburger Schlossfestspiele
-QUELLE: https://www.ludwigsburg.de/start/rathaus+und+service/stadtportraet+und+stadtgeschichte.html | Gemeinde-Webseite
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Favorite
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
 EIGENSCHAFTEN:
-  titel_alternativ: internationale festspiele baden-württemberg
-  veranstaltungsort: forum am schlosspark
-  renommee: international
+  bauzeit: 1713-1728
+  bauherr: Herzog Eberhard Ludwig
+  urspungsfunktion: Jagd- und Lustschloss
+  nutzung: Festlichkeiten und Jagden
+  parkanlage: Favoritepark 72 Hektar
+  parkanbindung: grenzt nördlich an Blühendes Barock
+  parkinhalte: Wildpark mit Damhirsche, Europäische Mufflons, Axiswild
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 98-ludwigsburg/007
-ENTITÄT: bildungseinrichtung
-BEZEICHNUNG: Filmakademie Baden-Württemberg
-QUELLE: https://www.ludwigsburg.de/start/rathaus+und+service/stadtportraet+und+stadtgeschichte.html | Gemeinde-Webseite
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Monrepos
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
 EIGENSCHAFTEN:
-  lage: ludwigsburg
-  bedeutung: verleiht ludwigsburg internationale bedeutung als film- und medienstandort
-GUELTIG_AB: unbekannt
+  bauzeit: 1764-1768
+  bauherr: Herzog Carl Eugen
+  urspungsfunktion: Seeschloss Lustschloss
+  besonderheit: Zugang per venezianische Gondeln
+  dauer_nutzung: 4 Jahre (Bauarbeiten eingestellt, Interesse verlagerte sich)
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 98-ludwigsburg/008
-ENTITÄT: bildungseinrichtung
-BEZEICHNUNG: Film- und Medienzentrum
-QUELLE: https://www.ludwigsburg.de/start/rathaus+und+service/stadtportraet+und+stadtgeschichte.html | Gemeinde-Webseite
+ENTITÄT: festival
+BEZEICHNUNG: Ludwigsburger Schlossfestspiele
+FACETTE: KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
 EIGENSCHAFTEN:
-  lage: ludwigsburg
-  enthaelt_gruenderzentrum: ja
-  zielgruppe_gruenderzentrum: junge medienschaffende
-  bedeutung: verleiht ludwigsburg internationale bedeutung als film- und medienstandort
+  gruendung: 1932
+  gruender: Wilhelm Krämer
+  beschreibung: Internationale Festspiele Baden-Württemberg
+  spielorte: mehrere Spielorte in Ludwigsburg und Baden-Württemberg
+  programm: Musik, Tanz, Theater, Literatur
+  ensembles: hochrangige Künstler aus ganz Europa
+  bedeutung_fuer_ort: renommierte internationale Festspiele
+  superlativ: bekannte kulturelle Veranstaltung
+  spielstaette: Forum am Schlosspark
+  intendanz_aktuell: Jochen Sandig seit Oktober 2019
+  fokus_aktuell: Fest der Künste, Demokratie und Nachhaltigkeit
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 98-ludwigsburg/009
-ENTITÄT: bildungseinrichtung
-BEZEICHNUNG: Deutsch-Französisches Institut
+ENTITÄT: hochschule
+BEZEICHNUNG: Filmakademie Baden-Württemberg
+FACETTE: BILDUNG
+ORTSTEIL_BEZUG:
 QUELLE: https://www.ludwigsburg.de/start/rathaus+und+service/stadtportraet+und+stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: ludwigsburg
-  hochschulanzahl_stadt: 5
+  bedeutung_fuer_ort: Film- und Medienstandort, internationale Bedeutung
+  bedeutung_fuer_ort: preisgekrönte Filme von Studenten und Produzenten
+  erwerbszweig: Spiele und Anwendungen Extended Reality VR AR
+  netzwerk: stark vernetzt mit Designern und Agenturen
+  gründung: vor 30 Jahren (von 2026 aus: 1996)
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 98-ludwigsburg/010
-ENTITÄT: sportstaette
-BEZEICHNUNG: MHPArena Ludwigsburg
+ENTITÄT: hochschule
+BEZEICHNUNG: Pädagogische Hochschule Ludwigsburg
+FACETTE: BILDUNG
+ORTSTEIL_BEZUG:
 QUELLE: https://www.ludwigsburg.de/start/rathaus+und+service/stadtportraet+und+stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  nutzer_basketball: mhp riesen
-  nutzer_handball: sgbbm bietigheim
-  besucherzahlen: regelmäßig viele tausend
+  typologisierung: Hochschule
+  beschreibung: Bildungsangebot für ca. 95000 Bürger
+  einrichtung: 1966
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 98-ludwigsburg/011
-ENTITÄT: kunstzentrum
-BEZEICHNUNG: Kunstzentrum Karlskaserne
+ENTITÄT: hochschule
+BEZEICHNUNG: Hochschule für öffentliche Verwaltung und Finanzen Ludwigsburg
+FACETTE: BILDUNG
+ORTSTEIL_BEZUG:
 QUELLE: https://www.ludwigsburg.de/start/rathaus+und+service/stadtportraet+und+stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bezeichnung_alternativ: alternative ideenschmiede
-  fokus: bildende kunst, theater, moderner tanz
-  typ: werkstätten
+  typologisierung: Hochschule spezialisiert
+  bedeutung_fuer_ort: Verwaltungsausbildung
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 98-ludwigsburg/012
-ENTITÄT: stadtteil
-BEZEICHNUNG: Eglosheim
-QUELLE: https://www.ludwigsburg.de/start/leben+in+ludwigsburg/leben+in+den+stadtteilen.html | Gemeinde-Webseite
+ENTITÄT: hochschule
+BEZEICHNUNG: Evangelische Hochschule Ludwigsburg
+FACETTE: BILDUNG
+ORTSTEIL_BEZUG:
+QUELLE: https://www.ludwigsburg.de/start/rathaus+und+service/stadtportraet+und+stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: nordwestlich der kernstadt
-  umgebung: viel natur
-  vielfalt: miteinander in vielfalt stark ausgepraegt
-  verkehrsanbindung: an wichtigen verkehrsachsen
-  stadtteilbuero: karma eglosheim
+  beschreibung: Hochschule für Soziale Arbeit, Religionspädagogik und Diakonie
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 98-ludwigsburg/013
-ENTITÄT: stadtteil
-BEZEICHNUNG: Grünbühl-Sonnenberg
-QUELLE: https://www.ludwigsburg.de/start/leben+in+ludwigsburg/leben+in+den+stadtteilen.html | Gemeinde-Webseite
+ENTITÄT: sportstadion
+BEZEICHNUNG: MHPArena Ludwigsburg
+FACETTE: SPORT
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
 EIGENSCHAFTEN:
-  größe: kleinster stadtteil ludwigsburgs
-  lage: am südlichen rand der stadt
-  umgebung: gruene umgebung
-  mehrgenerationenhaus: ja
-  mehrgenerationenhaus_name: mehrgenerationenhaus grünbühl-sonnenberg
-  mehrgenerationenhaus_adresse: weichselstraße 10-14
+  eroeffnung: 1. Oktober 2009
+  eroeffnungsevent: rock-sinfonisches Konzert der Scorpions
+  frueherer_name: Arena Ludwigsburg
+  nutzung: Basketball und Kulturveranstaltungen
+  bedeutung_fuer_ort: Heimspielstätte der MHP Riesen Ludwigsburg
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 98-ludwigsburg/014
-ENTITÄT: infrastrukturprojekt
-BEZEICHNUNG: Campusbad
-QUELLE: https://www.ludwigsburg.de/start/kultur+und+freizeit/sport.html | Gemeinde-Webseite
+ENTITÄT: sportverein
+BEZEICHNUNG: MHP Riesen Ludwigsburg
+FACETTE: SPORT
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
 EIGENSCHAFTEN:
-  typ: schul- und vereinsbad
-  location: innenstadt
-  inbetriebnahme: 2016
-GUELTIG_AB: 2016
+  sportart: Basketball
+  spielklasse: 1. Bundesliga (BBL)
+  spielklasse_seit: 2002 ununterbrochen
+  aktivitaet_seit: 1986 in höchsten deutschen Spielklassen
+  bedeutung_fuer_ort: regelmäßig viele Zuschauer, wirtschaftlicher Einfluss
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 98-ludwigsburg/015
-ENTITÄT: sportstaette
-BEZEICHNUNG: Stadionbad
-QUELLE: https://www.ludwigsburg.de/start/kultur+und+freizeit/sport.html | Gemeinde-Webseite
+ENTITÄT: sportverein
+BEZEICHNUNG: 1. Tanzclub Ludwigsburg
+FACETTE: SPORT
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
 EIGENSCHAFTEN:
-  typ: bad
-  ressourcentyp: wasserfläche
+  disziplin: Standard-Formation
+  disziplin: Latein-Formation
+  bundesligastatus: beide Formationen erfolgreich
+  weltmeister_titel: 11 Weltmeistertitel
+  weltmeister_jahre: 1985-1990, 1995-1996, 2007, 2009, 2015
+  superlativ: Weltrekord mit elf Weltmeistertiteln
+  bedeutung_fuer_ort: Metropole des Tanzsports, internationale Bekanntheit
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 98-ludwigsburg/016
-ENTITÄT: sportstaette
-BEZEICHNUNG: Heilbad
-QUELLE: https://www.ludwigsburg.de/start/kultur+und+freizeit/sport.html | Gemeinde-Webseite
+ENTITÄT: sportverein
+BEZEICHNUNG: Hockey-Club Ludwigsburg 1912 e.V.
+FACETTE: SPORT
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
 EIGENSCHAFTEN:
-  typ: bad
-  ressourcentyp: wasserfläche
+  sportart: Feldhockey und Hallenhockey
+  bundesliga_feld_seit: 2007
+  bundesliga_halle: 1. Bundesliga
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 98-ludwigsburg/017
-ENTITÄT: sportstaette
-BEZEICHNUNG: Ludwig-Jahn-Stadion
-QUELLE: https://www.ludwigsburg.de/start/kultur+und+freizeit/sport.html | Gemeinde-Webseite
+ENTITÄT: museum
+BEZEICHNUNG: Ludwigsburg Museum
+FACETTE: KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
 EIGENSCHAFTEN:
-  typ: stadion
-  beschreibung: alt-ehrwürdig
+  themen: Stadtgründung, kultureller Einfluss des Hofes
+  themen: Ludwigsburger Geschichte und Kulturgeschichte bis 20. Jahrhundert
+  themen: Handwerk und Gewerbe
+  sammlung: württembergische Grafik ca. 25000 Einzelstücke
+  standort: Barockbau der ehemaligen Landvogtei
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 98-ludwigsburg/018
-ENTITÄT: sportstaette
-BEZEICHNUNG: Stadion am Bildungszentrum West
-QUELLE: https://www.ludwigsburg.de/start/kultur+und+freizeit/sport.html | Gemeinde-Webseite
+ENTITÄT: museum
+BEZEICHNUNG: Keramikmuseum
+FACETTE: KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
 EIGENSCHAFTEN:
-  location: bildungszentrum west
-  typ: stadion
+  eroeffnung: 2004
+  sammlung: Porzellan-, Fayence- und Keramiksammlung Württembergisches Landesmuseum Stuttgart
+  standort: 2. Obergeschoss Neues Corps de Logis Residenzschloss
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 98-ludwigsburg/019
-ENTITÄT: sportverein
-BEZEICHNUNG: MHP RIESEN
-QUELLE: https://www.ludwigsburg.de/start/kultur+und+freizeit/sport.html | Gemeinde-Webseite
+ENTITÄT: museum
+BEZEICHNUNG: Modemuseum Ludwigsburg
+FACETTE: KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
 EIGENSCHAFTEN:
-  sportart: basketball
-  liga: bundesliga
-  heimspielstaette: mhp arena ludwigsburg
+  beschreibung: Kleidung des 18. bis 20. Jahrhunderts
+  beschreibung: Entwicklung der Mode in den letzten 300 Jahren
+  standort: Festinbau Residenzschloss
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 98-ludwigsburg/020
-ENTITÄT: schule
-BEZEICHNUNG: Otto-Hahn-Gymnasium
-QUELLE: https://www.ludwigsburg.de/start/kultur+und+freizeit/sport.html | Gemeinde-Webseite
+ENTITÄT: museum
+BEZEICHNUNG: Barockgalerie Ludwigsburg
+FACETTE: KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
 EIGENSCHAFTEN:
-  location: bildungszentrum west
-  status_sport: partnerschule des sports baden-württemberg
-  angebot_sportbegabtenklasse: ja
-  sportbegabtenklasse_seit: 2016
-  sportbegabtenklasse_beschreibung: schulzeitstreckung - ein jahr laenger zeit fuer schulabschluss
-  sportbegabtenklasse_klassen: 8 9 10 10-plus
+  eroeffnung: 2004
+  sammlung: über 120 ausgewählte Werke
+  zeitraum: deutsche und italienische Malerei 17. und 18. Jahrhundert
+  standort: Altes Corps de Logis Residenzschloss
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 98-ludwigsburg/021
-ENTITÄT: schule
-BEZEICHNUNG: Gottlieb-Daimler-Realschule
-QUELLE: https://www.ludwigsburg.de/start/kultur+und+freizeit/sport.html | Gemeinde-Webseite
+ENTITÄT: zentrum
+BEZEICHNUNG: Film- und Medienzentrum Ludwigsburg
+FACETTE: WIRTSCHAFT
+ORTSTEIL_BEZUG:
+QUELLE: https://www.ludwigsburg.de/start/rathaus+und+service/stadtportraet+und+stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  location: bildungszentrum west
-  status_sport: partnerschule des sports baden-württemberg
+  betriebsanzahl: über 50 Firmen
+  betriebsart: Film- und Medienbranchen ansässig
+  bestandteil: Gründerzentrum für junge Medienschaffende
+  bedeutung_fuer_ort: internationales Profil als Film- und Medienstandort
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 98-ludwigsburg/022
-ENTITÄT: sportinternat
-BEZEICHNUNG: Sportinternat Ludwigsburg gGmbH
-QUELLE: https://www.ludwigsburg.de/start/kultur+und+freizeit/sport.html | Gemeinde-Webseite
+ENTITÄT: zentrum
+BEZEICHNUNG: Forum am Schlosspark
+FACETTE: KULTUR
+ORTSTEIL_BEZUG:
+QUELLE: https://www.ludwigsburg.de/start/rathaus+und+service/stadtportraet+und+stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  location: bildungszentrum west
-  typ: vollzeitinternat
-  zielgruppe: athleten deren elternhaus zu weit entfernt ist
-  beschreibung: rund um die uhr versorgt, alles auf entwicklung der athleten ausgerichtet
+  beschreibung: Kultur- und Kongresszentrum
+  bewertung: einer der schönsten und technisch modernsten Veranstaltungsorte
+  spielstaette: Ludwigsburger Schlossfestspiele
+  nutzung: hochkarätige Ensembles und Kulturveranstaltungen
+  eroeffnung: 19. März 1988
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 98-ludwigsburg/023
-ENTITÄT: sportinternat
-BEZEICHNUNG: Sportinternat Ludwigsburg - Teilzeitinternat
-QUELLE: https://www.ludwigsburg.de/start/kultur+und+freizeit/sport.html | Gemeinde-Webseite
+ENTITÄT: industrie
+BEZEICHNUNG: Mann+Hummel
+FACETTE: WIRTSCHAFT
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
 EIGENSCHAFTEN:
-  parent_institution: sportinternat ludwigsburg ggmbh
-  typ: teilzeitinternat
-  angebot: flexible nachmittagsbetreuung individuell abgestimmt
-  services: hausaufgabenbetreuung, lernhilfen, lernen-lernen-workshops, mentaltraining
+  gruendung: 1941
+  standort_gruendung: Ludwigsburg
+  produkt: Filtrationslösungen
+  marktposition: weltweit führend
+  marktrolle: Entwicklungspartner und Serienlieferant Automobil- und Maschinenbauindustrie
+  bedeutung_fuer_ort: namhaftes Unternehmen mit Weltruf
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 98-ludwigsburg/024
-ENTITÄT: infrastrukturprojekt
-BEZEICHNUNG: Bildungszentrum West
-QUELLE: https://www.ludwigsburg.de/start.html | Gemeinde-Webseite
+ENTITÄT: industrie
+BEZEICHNUNG: Gleason-Pfauter
+FACETTE: WIRTSCHAFT
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
 EIGENSCHAFTEN:
-  typ: umgestaltung und neubau
-  gueltig_ab_jahr: 2024
-  gueltig_bis_jahr: 2032
-  beschreibung: rohbauarbeiten fuer die ersten beiden gebaeude weit fortgeschritten
+  beschreibung: Werkzeugmaschinenhersteller
+  herkunft: Nachfolger Chemnitzer Hermann Pfauter Maschinenfabrik KG
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 98-ludwigsburg/025
-ENTITÄT: wohnprojekt
-BEZEICHNUNG: Wohnpark Fuchshof
-QUELLE: https://www.ludwigsburg.de/start.html | Gemeinde-Webseite
+ENTITÄT: industrie
+BEZEICHNUNG: Getrag
+FACETTE: WIRTSCHAFT
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
 EIGENSCHAFTEN:
-  typ: neubaugebiet
-  status: groesstes neubaugebiet ludwigsburgs
-  entwicklungsstand: wohnbebauung gestartet
-  infrastruktur_gruenanlage: ja
-  infrastruktur_spielplatz: ja
-GUELTIG_AB: 2024
+  gruendung: 1935
+  spezialisierung: Pkw- und Motorrad-Getriebe
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 98-ludwigsburg/026
-ENTITÄT: infrastrukturprojekt
-BEZEICHNUNG: Radschnellweg RS 8
-QUELLE: https://www.ludwigsburg.de/start.html | Gemeinde-Webseite
+ENTITÄT: branchen_cluster
+BEZEICHNUNG: Automobilzulieferer und Maschinenbau Ludwigsburg
+FACETTE: WIRTSCHAFT
+ORTSTEIL_BEZUG:
+QUELLE: https://www.ludwigsburg.de/start/wirtschaft+und+innovation/wirtschaftsstandort.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  typ: radweg
-  gueltig_ab_jahr: 2026
-  status: baustart oktober 2026
-  erster_bauabschnitt: alleenstrasse
+  beschreibung: prägende Branche des Standorts
+  branchen: Automobilzulieferer, Maschinenbauer
+  bedeutung_fuer_ort: wirtschaftliche Stärke
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 98-ludwigsburg/027
-ENTITÄT: sanierungsgebiet
-BEZEICHNUNG: Zentrale Innenstadt Entwicklung (ZIEL)
-QUELLE: https://www.ludwigsburg.de/start/stadt+entwickeln.html | Gemeinde-Webseite
+ENTITÄT: marktplatz
+BEZEICHNUNG: Ludwigsburger Marktplatz
+FACETTE: LAGE
+ORTSTEIL_BEZUG:
+QUELLE: https://www.ludwigsburg.de/start/rathaus+und+service/stadtportraet+und+stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  location: innenstadt ludwigsburg
-  besonderheit: im herzen der barockstadt
-  handlungsschwerpunkte: campus-areal
-  grossprojekte: bahnhofsareal, oeffentliche raeume arsenal schiller zeughausplatz
+  beschreibung: barocker Marktplatz mit Arkaden
+  beschreibung: großzügig angelegt
+  bedeutung_fuer_ort: prägendes Merkmal barocker Planstadt
+  marktbrunnen: vorhanden
+  kirchen: Marktplatz wird von katholischer Dreieinigkeitskirche und evangelischer Stadtkirche flankiert
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 98-ludwigsburg/028
-ENTITÄT: sanierungsgebiet
-BEZEICHNUNG: Sanierungsgebiet Grünbühl-Sonnenberg / Karlshöhe
-QUELLE: https://www.ludwigsburg.de/start/stadt+entwickeln.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Ludwigsburger Bahnhof
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
 EIGENSCHAFTEN:
-  location: grünbühl, sonnenberg, karlshöhe
-  foerderprogramm: soziale stadt
-GUELTIG_AB: unbekannt
+  eroeffnung: 5. Oktober 1846
+  frueherer_status: nördliche Endstation Württembergische Zentralbahn 1846
+  fernnetzanbindung: Fernbahnstrecken Stuttgart–Heilbronn–Würzburg (Frankenbahn) und Stuttgart–Bruchsal (Westbahn)
+  sbahn_linien: S4 und S5 Stuttgart
+  weiterer_haltepunkt: Favoritepark S4-Haltepunkt
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 98-ludwigsburg/029
-ENTITÄT: sanierungsgebiet
-BEZEICHNUNG: Sanierungsgebiet Jägerhofkaserne
-QUELLE: https://www.ludwigsburg.de/start/stadt+entwickeln.html | Gemeinde-Webseite
+ENTITÄT: strasse
+BEZEICHNUNG: Solitude-Allee
+FACETTE: LAGE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
 EIGENSCHAFTEN:
-  location: jägerhofkaserne
-  aufnahme_stadtumbau_west: 2018
-  aufnahme_sozialer_zusammenhalt: 2019
-GUELTIG_AB: 2018
+  bauzeit: 1764-1768
+  verlauf: Südtor Ludwigsburger Schlossgarten bis Schloss Solitude
+  verlauf_laenge: 13 Kilometer
+  schnurgerade: ja
+  nutzung_geodaesie: 1820 trigonometrische Basis Württembergische Landesvermessung
+  denkmal: Gedenkstein an Endpunkt Köhlstraße
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 98-ludwigsburg/030
-ENTITÄT: sanierungsgebiet
-BEZEICHNUNG: Sanierungsgebiet Östliche Innenstadt
-QUELLE: https://www.ludwigsburg.de/start/stadt+entwickeln.html | Gemeinde-Webseite
+ENTITÄT: topographie
+BEZEICHNUNG: Lemberg
+FACETTE: LAGE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
 EIGENSCHAFTEN:
-  location: östliche innenstadt
-  status: juengstes sanierungsgebiet ludwigsburgs
-  beschluss: juni 2026
-  antrag_foerderung: in vorbereitung
-GUELTIG_AB: 2026
+  hoehe_meter: 365
+  hoehe_nhhn: 363.9
+  bedeutung: höchster Punkt Ludwigsburger Stadtgebiet
+  lage: ganz im Osten
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 98-ludwigsburg/031
-ENTITÄT: ort
+ENTITÄT: topographie
+BEZEICHNUNG: Neckartal
+FACETTE: LAGE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
+EIGENSCHAFTEN:
+  fluss: Neckar
+  flussaustritte_ludwigsburg: tiefster Punkt Ludwigsburger Stadtgebiet 196.2 m ü. NHN am Ausfluss
+  stadtteile_neckarufer: Hoheneck, Neckarweihingen, Poppenweiler
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 98-ludwigsburg/032
+ENTITÄT: ortsteil
 BEZEICHNUNG: Ludwigsburg
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Mitte, West, Nord, Ost, Süd
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
+EIGENSCHAFTEN:
+  kernstadt_unterteilung: 5 Stadtteile (Mitte, West, Nord, Ost, Süd)
+  weitere_stadtteile_anzahl: 7
+  weitere_stadtteile: Pflugfelden, Eglosheim, Hoheneck, Oßweil, Grünbühl-Sonnenberg, Neckarweihingen, Poppenweiler
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 98-ludwigsburg/033
+ENTITÄT: bad
+BEZEICHNUNG: Campusbad Ludwigsburg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
 QUELLE: https://www.ludwigsburg.de/start/kultur+und+freizeit/sport.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  sportstadtstatus: ja
-  sportvereins_mitglieder: 35000
-  bundesliga_mannschaften: ca. 20
-  bundesliga_sportarten: basketball, handball, feld- und hallenhockey, karate, kunstturnen, tanzsport latein modern dance standard, triathlon, luftpistole, volleyball
-  rasenplaetze_anzahl: 9
-  fussball_kunstrasenplaetze_anzahl: 12
-  hockey_kunstrasenplaetze_anzahl: 3
-  multifunktionsfelder_bolzplaetze_anzahl: 19
-  rollschuhbahn_anzahl: 1
-  lehrschwimmbaeder_anzahl: 4
-GUELTIG_AB: unbekannt
+  eroeffnung: 2016
+  bedeutung_fuer_ort: neues Schul- und Vereinsbad in der Innenstadt
+  bedeutung_fuer_ort: Hallenbach
+  beschreibung: moderne Sportinfrastruktur erhaltend statt Schließungen
 IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 98-ludwigsburg/034
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Bildungszentrum West Ludwigsburg
+FACETTE: BILDUNG
+ORTSTEIL_BEZUG:
+QUELLE: https://www.ludwigsburg.de/start/rathaus+und+service/haushalt+und+finanzen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  investitionsvolumen: 107.6 Millionen Euro
+  zeitraum_planung: 2027-2030
+  bedeutung_fuer_ort: große Bildungsinvestition
+  bestandteile: Schulen, Sporthalle, Stadion
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2027
 VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 98-ludwigsburg/035
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Zentraler Omnibusbahnhof Ludwigsburg
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
+QUELLE: https://www.ludwigsburg.de/start/rathaus+und+service/haushalt+und+finanzen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  investitionsvolumen: 26.3 Millionen Euro
+  zeitraum_planung: 2027-2030
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2027
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 98-ludwigsburg/036
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Umspannwerk Hoheneck
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Hoheneck
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
+EIGENSCHAFTEN:
+  baubeginn: 1926
+  funktion: zentraler Knotenpunkt Stromnetz Baden-Württemberg
+  architektur: Stahlfachwerkbau Richtfunkturm
+  bauwerk_besonderheit: bemerkenswert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 98-ludwigsburg/037
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Fernleitungsanlage Stuttgart–Rommerskirchen
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 1957
+  strecke: Umspannwerk Ludwigsburg-Hoheneck bis Rommerskirchen
+  spannungsebene: 380-kV
+  superlativ: erste 380-kV-Leitung in Deutschland
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 98-ludwigsburg/038
+ENTITÄT: industrie
+BEZEICHNUNG: Ludwigsburger Porzellan-Manufaktur
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1758
+  begruender: Carl Eugen mit Unterstützung Joseph Jakob Ringler
+  existenzdauer: bis Februar 2016
+  existenzdauer_jahre: seit 1758
+  grund_insolvenz: wirtschaftlich nicht rentabel
+  grund_schliessung: Kaolin-Transport teuer, kein Rohstoff lokal
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1758
+GUELTIG_BIS: 2016
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 98-ludwigsburg/039
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Joseph Süß Oppenheimer
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
+EIGENSCHAFTEN:
+  profession: jüdischer Finanzier
+  auftraggeber: Herzog Carl Alexander
+  niederlassung_ludwigsburg: 1735
+  wohnstätte: Mömpelgardstraße 18
+  ausstattung_wohnung: 7 Zimmer mit Frankfurter Tuchtapeten
+  handeln: empfahl Gründung Porzellan-Manufaktur
+  schicksal: Justizmord 4. Februar 1738 in Stuttgart
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1735
+GUELTIG_BIS: 1738
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 98-ludwigsburg/040
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Friedrich Schiller
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
+EIGENSCHAFTEN:
+  aufenthaltsort: Ludwigsburg 1766-1773
+  aktivitaet: Schüler der hiesigen Lateinschule
+  ereignis: Konfirmation 1772 in der Garnisonskirche
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1766
+GUELTIG_BIS: 1773
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 98-ludwigsburg/041
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Horst Köhler
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
+EIGENSCHAFTEN:
+  profession: ehemaliger Bundespräsident Bundesrepublik Deutschland
+  aufwuchs: in Ludwigsburg aufgewachsen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 98-ludwigsburg/042
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Karl Pfizer
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
+EIGENSCHAFTEN:
+  profession: Chemiker
+  geburt: in Ludwigsburg geboren
+  handeln: Gründung Pharmakonzern Pfizer mit Cousin Charles Erhart
+  emigration: in USA nach Märzrevolution 1848/49
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 98-ludwigsburg/043
+ENTITÄT: wanderweg
+BEZEICHNUNG: Neckartal-Radweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Hoheneck
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
+EIGENSCHAFTEN:
+  typologisierung: Landes-Radfernweg
+  verlauf: Villingen-Schwenningen bis Mannheim
+  ludwigsburg_passage: durch Stadtteil Hoheneck
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 98-ludwigsburg/044
+ENTITÄT: marktpflicht
+BEZEICHNUNG: Ludwigsburger Wochenmarkt
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG:
+QUELLE: https://www.ludwigsburg.de/start/kultur+und+freizeit/ludwigsburger+innenstadt.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: lokale und regionale Produkte
+  bedeutung_fuer_ort: rundet Innenstadtangebot ab
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 98-ludwigsburg/045
+ENTITÄT: stadtratsglied
+BEZEICHNUNG: Dr. Matthias Knecht
+FACETTE: POLITIK
+ORTSTEIL_BEZUG:
+QUELLE: https://www.ludwigsburg.de/start/rathaus+und+service/haushalt+und+finanzen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  amtstitel: Oberbürgermeister
+  amtsantritt: 2019
+  aufgaben: Stadtkämmerer Harald Kistler (Finanzhaushalt)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 98-ludwigsburg/046
+ENTITÄT: institusion
+BEZEICHNUNG: Deutsch-Französisches Institut
+FACETTE: BILDUNG
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/Ludwigsburg | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1948
+  standort: Ludwigsburg
+  bestandteil: Frankreich-Bibliothek seit 1990
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 98-ludwigsburg/047
+ENTITÄT: infrastruktur_wohnen
+BEZEICHNUNG: Ludwigsburg
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
+QUELLE: https://www.ludwigsburg.de/start/rathaus+und+service/haushalt+und+finanzen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  glasfaser_ausbau: im gesamten Stadtgebiet durch Stadtwerke Ludwigsburg
+  fernwaerme: in ausgewiesenen Gebieten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 98-ludwigsburg/048
+ENTITÄT: charakteristikum_stadtmarketing
+BEZEICHNUNG: Ludwigsburg
+FACETTE: LAGE
+ORTSTEIL_BEZUG:
+QUELLE: https://www.ludwigsburg.de/start/rathaus+und+service/stadtportraet+und+stadtgeschichte.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bild_stadtkern: barocke Schlösser
+  bild_stadtkern: Residenzschloss Herzen
+  bild_stadtkern: historische Alleen
+  bild_stadtkern: barocker Marktplatz mit Arkaden
+  bild_stadtkern: weitläufige Kasernenbauten
+  zeitraum_gruendung: Anfang 18. Jahrhundert
+  charakter: markant
+  gegenwart: moderne Stadt
+  verbindung: Geschichte, Gegenwart und Zukunft verbinden sich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95

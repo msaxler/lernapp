@@ -1,0 +1,51 @@
+{
+ "stufe": "stufe2-portraet",
+ "ort": "110-guenzburg",
+ "prompt": "prompt-stufe2-v0.1.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5",
+  "claude-haiku-4-5-20251001"
+ ],
+ "eingabe_zeichen": 7417,
+ "token_ein": 200950,
+ "token_aus": 4828,
+ "usage": {
+  "input_tokens": 14,
+  "cache_creation_input_tokens": 26717,
+  "cache_read_input_tokens": 174219,
+  "output_tokens": 4828,
+  "output_tokens_details": {
+   "thinking_tokens": 1470
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 26717,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2866,
+    "cache_read_input_tokens": 32887,
+    "cache_creation_input_tokens": 732,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 732
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 0.4774668000000001,
+ "sekunden": 56,
+ "fehler": false,
+ "zeit": "2026-12-02T13:26:11"
+}

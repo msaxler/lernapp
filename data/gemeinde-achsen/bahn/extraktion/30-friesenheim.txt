@@ -1,742 +1,817 @@
 ENTITÄT: ort
 BEZEICHNUNG: Friesenheim
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
+FACETTE: LAGE | GESCHICHTE | ALLTAG | FREIZEIT | INFRA | POLITIK
 EIGENSCHAFTEN:
-  gründung_zeit: vermutlich 8. Jahrhundert
-  gründer: Franken
-  gegründet_von_anderen_völker: Sessions Friesen aus Holland zogen Rhein aufwärts
-  geprägt_durch: Weinbau, Landwirtschaft, Wäldern
-  lage: am Rande der Schwarzwaldvorberge
-  sichtbare_landschaften: Straßburg, Rheintal, Vogesen, Schwarzwaldberge
-  bevölkerungswachstum_10_jahre: 1.411 Einwohner
-  namensherkunrien_theorie_1: Sesshafte Friesen aus Holland wegen Hochwassergefahr
-  namensherkunrien_theorie_2: Franke namens Frisco gründete Ortschaft
-  namensherkunrien_theorie_3: Mittelhochdeutsches friesen bedeutet Gräben anlegen
-  wasserbau_expertise: möglicherweise bekannt für Expertise
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ort
-BEZEICHNUNG: Friesenheim
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/gemeindeportrait.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 14590
-  gemarkungsfläche_ha: 4660
+  lage_schwarzwald_rheinebene: von Rheinebene (153 m) bis Schwarzwald (638 m)
+  einwohner: 14590 (Stand Januar 2026)
+  gemarkungsflaeche_ha: 4660
   wald_ha: 1639
-  wald_prozent: 35
-  landwirtschaftsfläche_ha: 2189
-  landwirtschaftsfläche_prozent: 47
-  siedlungsfläche_ha: 699
-  siedlungsfläche_prozent: 15
-  sonstige_fläche_ha: 133
-  sonstige_fläche_prozent: 3
-  tiefster_punkt_m: 153
-  höchster_punkt_m: 638
-  gemeindestraßen_km: 123
-  rad_fußwege_km: 17
-  feldwege_km: 124
-  waldwege_km: 78.2
-  gewerbebetriebe: über 1000
-  industrie_handwerk_prozent: 45
-  dienstleistung_prozent: 52
-  land_forstwirtschaft_prozent: 3
-  industrie_gewerbe_mischgebiete: 10
-  industrie_gewerbe_fläche_ha: 58
-  gewerbesteuer_planansatz_eur: 4500000
-  gewerbesteuerhebesatz_prozent: 370
-  grundsteuer_a_planansatz_eur: 68000
-  grundsteuerhebesatz_a_prozent: 490
-  grundsteuer_b_planansatz_eur: 1740000
-  grundsteuerhebesatz_b_prozent: 240
-  ergebnishaushalt_eur: 38674000
-  finanzhaushalt_eur: 13716000
-  kindertageseinrichtungen: 10
-  kindertagesplätze: 715
-  kleinkindbetreuungsplätze: 139
-  betreuungsplätze_ab_3_jahren: 576
-  großkindertagespflege_plätze: 8
-  aktive_tagesmütter: 4
-  tagesmütter_plätze: 20
-  schulen: Realschule, Werkrealschule, Grundschulen in allen Ortsteilen
-  volkshochschule: vorhanden
-  wasserversorgungsanlage_seit: 1889
-  wasserverbrauch_jahres_cbm: 680000
-  gemeindewald_ha: 1639
-  wald_radwege_km: 78
-GUELTIG_AB: 2026
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.98
-
----
-
-ENTITÄT: ortsteil
-BEZEICHNUNG: Friesenheim
+  landwirtschaftsflaeche_ha: 2189
+  siedlungsflaeche_ha: 699
+  bevoelkerungswachstum_10_jahre: 1411 Einwohner
+  ortsteil_anzahl: 5
+  ordnung: Gemeinde
+  land: Baden-Württemberg
+  kreis: Ortenaukreis
 QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/gemeindeportrait.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 5803
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ortsteil
-BEZEICHNUNG: Oberweier
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/gemeindeportrait.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 2354
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ortsteil
-BEZEICHNUNG: Heiligenzell
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/gemeindeportrait.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 1417
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ortsteil
-BEZEICHNUNG: Oberschopfheim
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/gemeindeportrait.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 3264
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ortsteil
-BEZEICHNUNG: Schuttern
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/gemeindeportrait.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 1752
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: siedlung
-BEZEICHNUNG: Siedlung Jungsteinzeit
-ORTSTEIL_BEZUG: Friesenheim, Oberweier, Oberschopfheim
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zeitraum: 1800-400 v.Chr.
-  beschreibung: Urgeschichtliche Scherben im Gewann Bannstude, Messerklinge aus Feuerstein in Oberweier, Mahlstein und Steinhammer in Hinterer Dorfstraße, Steinbeil in Oberschopfheim 1935
-  nachweis: Fundstücke
-GUELTIG_AB: -1800
-GUELTIG_BIS: -400
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: siedlung
-BEZEICHNUNG: Späthallstattliche Siedlung
-ORTSTEIL_BEZUG: Friesenheim
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zeitraum: 6./5. Jahrhundert v.Chr.
-  befunde: Brunnen, Pfostenlöcher
-GUELTIG_AB: -600
-GUELTIG_BIS: -400
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: grabfund
-BEZEICHNUNG: Grabfund Schlössleberg
-ORTSTEIL_BEZUG: Friesenheim
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  datierung: um 400 v.Chr.
-  bedeutung: weist auf Rodung und Besiedlung der Lössvorberge in der Laténezeit
-GUELTIG_AB: -400
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.80
-
----
-
-ENTITÄT: römische_infrastruktur
-BEZEICHNUNG: Heerstraße Augst-Mainz
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  baubeginn: um 100 n.Chr.
-  verlauf: von Augst bei Basel bis nach Mainz
-  durchquert: Gemarkung Friesenheim
-GUELTIG_AB: 100
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: römische_infrastruktur
-BEZEICHNUNG: Römische Straßenstation
-ORTSTEIL_BEZUG: Friesenheim
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  lage: Gewann Bannstude
-  befunde: Fundamente restauriert
-GUELTIG_AB: 100
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: römische_infrastruktur
-BEZEICHNUNG: Zweite römische Straße
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  lage: Vorgebirgszone zwischen Oberweier und Oberschopfheim
-GUELTIG_AB: 100
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.80
-
----
-
-ENTITÄT: römische_villa
-ORTSTEIL_BEZUG: Schuttern
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  lage: Klosterkirche Schuttern
-  befunde: römische Fundamente einer kleinen Villa
-GUELTIG_AB: 100
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: siedlung
-BEZEICHNUNG: Römische Siedlung Oberweier
-ORTSTEIL_BEZUG: Oberweier
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  nachweislich_besiedelt: ja
-GUELTIG_AB: 60
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: herrscher
-BEZEICHNUNG: Julius Caesar
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  aktion: erobert Gallien
-  jahr: 58 v.Chr.
-  folge: Elsass fällt Römern zu, Straßburg wird befestigt
-GUELTIG_AB: -58
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: herrscher
-BEZEICHNUNG: Allemannen
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  aktion: nehmen Oberrheingebiet in Besitz
-  jahr: um 260 n.Chr.
-GUELTIG_AB: 260
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: herrscher
-BEZEICHNUNG: Frankenkönig Pippin
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  aktion: beendet Vormachtsstellung der Allemannen
-  jahr: 748
-  folge: Franken führen neue Staatsverfassung ein, bilden Gau Mordenaugie (Ortenau)
-GUELTIG_AB: 748
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: kloster
-BEZEICHNUNG: Offoniswilare
-ORTSTEIL_BEZUG: Schuttern
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gründung: vermutlich früher 7. Jahrhundert
-  gründer: Schottenmönch aus königlichem Blute namens Otto
-  bedeutung: Christianisierung der Allemannen
-GUELTIG_AB: 600
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
 ENTITÄT: ort
-BEZEICHNUNG: Schopfheim
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
+FACETTE: GESCHICHTE
 EIGENSCHAFTEN:
-  erste_erwähnung: 763 n.Chr.
-  erste_bezeichnung: Scopfheim
-  kontext_ersterwähnung: Bischof Heddo I. von Straßburg schenkt Besitz dem Kloster Ettenheimmünster
-GUELTIG_AB: 763
+  namensherkunft_theorie_1: Sesshafte Friesen aus Holland zogen Rhein aufwärts und gründeten Siedlungen
+  namensherkunft_theorie_2: Franke namens Frisco gründete Ortschaft während Frankischer Landnahme
+  namensherkunft_theorie_3: Mittelhochdeutsch "friesen" (Gräben anlegen) weist auf Expertise im Wasserbau hin
+  gruendung_zeitraum: 8. Jahrhundert (vermutlich)
+  ersterwaehnungen_jaehrlich: Oberschopfheim 763, Friesenheim und Heiligenzell 1016, Oberweier 1063
+GUELTIG_AB: 800
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
+VERTRAUEN_EXTRAKTION: 0.7
 
 ---
 
-ENTITÄT: markgenossenschaft
-BEZEICHNUNG: Markgenossenschaft Schopfheim
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
+ENTITÄT: buergermeister
+BEZEICHNUNG: Erik Weide
+FACETTE: POLITIK
 EIGENSCHAFTEN:
-  umfasst: Nieder- und Oberschopfheim sowie Diersburg
-GUELTIG_AB: 763
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: herrscher
-BEZEICHNUNG: Kaiser Heinrich II.
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  aktion: schenkt Kloster Schuttern Ortschaften
-  jahr: 1016
-  ortschaften: Routgereswilre (Heiligenzell), Schopfheim, Friesenheim
-GUELTIG_AB: 1016
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: bistum
-BEZEICHNUNG: Bistum Bamberg
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  besitz: gesamte Ortenau als Lehen
-  ab_jahr: um 1016
-GUELTIG_AB: 1016
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: herrschergeschlecht
-BEZEICHNUNG: Herren von Geroldseck
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ortsteile_herrschaft: Friesenheim, Oberweier, Rutgerisweiler, Oberschopfheim
-  besonderheit: Gefälle, Nutzungen und Rechte stehen beiden Linien zu gleichen Hälften zu
-GUELTIG_AB: 1016
-GUELTIG_BIS: 1277
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: Teilung Geschlecht Geroldseck
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  veranlassung: Tod von Walter I. von Geroldseck
-  jahr: 1277
-  folge: Geschlecht teilt sich in obere Linie (Geroldseck, Schuttertal) und untere Linie (Mahlberg, Lahr)
-GUELTIG_AB: 1277
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: verwaltung
-BEZEICHNUNG: Verwaltungssitz Mahlberg
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zuständig_für: Raum Friesenheim
-GUELTIG_AB: 1277
-GUELTIG_BIS: 1481
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: Geroldsecker Krieg
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  grund: Herrschaftsbereich-Konflikte
-  zeitraum: 1424-1434
-GUELTIG_AB: 1424
-GUELTIG_BIS: 1434
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: herrscher
-BEZEICHNUNG: Diebold II.
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  aktion: verpfändet Dörfer und Weiler
-  jahr: 1481
-  ortschaften: Friesenheim, Ottenheim, Oberschopfheim, Oberweier, Heiligenzell
-  empfänger: Markgrafen von Baden
-GUELTIG_AB: 1481
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: Bauernkrieg
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1525
-  folge_vor_ort: Aufständische Bauern aus Lahr und Friesenheim verwüsten Kloster Schuttern
-GUELTIG_AB: 1525
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: Dreißigjähriger Krieg
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zeitraum: 1618-1648
-  auswirkung_vor_ort: Region zunächst weitgehend verschont, erst 1638 schwere Auseinandersetzungen
-GUELTIG_AB: 1618
-GUELTIG_BIS: 1648
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: Brand Friesenheim
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  datum: 7.8.1638
-  verursacher: kaiserliche Truppen und Bernhard von Weimar
-  ausmaß: Friesenheim vollständig zerstört
-  ausnahmen: evangelische Kirche und Fachwerkhaus Kautz überstand
-  grund: Auseinandersetzungen zwischen kaiserlichen Truppen und Bernhard von Weimar
-GUELTIG_AB: 1638
-GUELTIG_BIS: 1638
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: kriege
-BEZEICHNUNG: Französische Expansionskriege und Pfälzischer Erbfolgekrieg
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zeitraum: nach 1648
-  auswirkung: Schloss Geroldseck und Tiefburg Lahr 1689 von Franzosen zerstört
-GUELTIG_AB: 1648
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: herrscher
-BEZEICHNUNG: Markgraf Karl Friedrich von Baden-Durlach
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  aktion: tritt Erbe von Baden-Baden an
-  jahr: 1771
-  folge: Amt Mahlberg geht an protestantischen Markgrafen über, Konfessionen werden gleichgestellt
-GUELTIG_AB: 1771
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: Klosterschließung Schuttern
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  grund: Säkularisation im Rahmen Napoleonischer Kriege
-  jahr: 1806
-GUELTIG_AB: 1806
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: Eingemeindung Ortsteile
-QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zeitraum: 1972-1975
-  ortsteile: Oberweier, Heiligenzell, Oberschopfheim, Schuttern
-  folge: schließen sich der Gemeinde Friesenheim an
-GUELTIG_AB: 1972
-GUELTIG_BIS: 1975
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: gebäude
-BEZEICHNUNG: Rathaus Friesenheim
-QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/sehenswuerdigkeiten.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  bauzeit: 16. Jahrhundert
-  stockbrunnen_jahr: 1548
-  nutzung_vor_1853: Stubenwirtschaft Zum weißen Rössle von Matthias Moser (seit ca. 1670)
-  umwidmung_zu_rathaus: 1853
-  generalsanierung: 2005
-  stockbrunnen_versetzung: 1980
-  stockbrunnen_material: Sandsteintrog
-  stockbrunnen_quelle: Gewann Weiertsfeld
-GUELTIG_AB: 1400
+  amtsantritt: 2016-04-01
+  wahl_prozent_ersteamtszeit: 54.6
+  wahl_prozent_zweiteamtszeit_2024: 97.4
+  amtsdauer_bisherig_jahre: 10 (bis 2026)
+QUELLE: https://de.wikipedia.org/wiki/Friesenheim_(Baden) | Wikipedia
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: rathaus
+BEZEICHNUNG: Historisches Rathaus Friesenheim
+FACETTE: LAGE | GESCHICHTE | ALLTAG
+EIGENSCHAFTEN:
+  baujahr_urspruengliches_gebaeude: 16. Jahrhundert
+  umwidmung_zum_rathaus: 1853
+  vorgaenger_nutzung: Stubenwirtschaft "Zum weißen Rössle" (ab ca. 1670 unter Matthias Moser)
+  generalsanierung: 2005
+ORTSTEIL_BEZUG: Friesenheim
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/sehenswuerdigkeiten.html | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: stockbrunnen
+BEZEICHNUNG: Stockbrunnen Friesenheim
+FACETTE: LAGE | GESCHICHTE
+EIGENSCHAFTEN:
+  entstehung_jahr: 1548
+  material: Sandsteintrog (aus einem Block gehauen)
+  speisungsquelle: Quelle im Gewann Weiertsfeld
+  urspruenglicher_standort: unbekannt
+  versetzung_jahr: 1980
+  versetzung_grund_anlass: Neugestaltung Rathausplatz
+  standort_aktuell: vor dem Historischen Rathaus
+ORTSTEIL_BEZUG: Friesenheim
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/sehenswuerdigkeiten.html | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: kirche
 BEZEICHNUNG: Evangelische Kirche Friesenheim
-QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/sehenswuerdigkeiten.html | Gemeinde-Webseite
+FACETTE: GESCHICHTE | ALLTAG
 EIGENSCHAFTEN:
-  kirchturm_jahr: 1496
-  überstand_brand_1638: ja
-  südportal_inschrift: 1768
-  sakristei_jahreszahl: 1780
-  simultankirche_bis: 1913
+  kirchturm_baujahr: 1496
+  kirchturm_ereignis_brand_1638: ueberstand großen Brand
+  suedportal_inschrift_jahr: 1768
+  sakristei_eingang_jahreszahl: 1780
+  nutzung_bis_1913: Simultankirche (katholisch und evangelisch)
   innenrenovierung: 1990
-  superlativ: eines der ältesten Baudenkmäler in der Gemeinde
-GUELTIG_AB: 1496
+  superlativ: eines der ältesten Baudenkmäler der Gemeinde
+ORTSTEIL_BEZUG: Friesenheim
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/sehenswuerdigkeiten.html | Gemeinde-Webseite
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: kirche
-BEZEICHNUNG: St.-Laurentius-Kirche (Katholische Kirche Friesenheim)
-QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/sehenswuerdigkeiten.html | Gemeinde-Webseite
+BEZEICHNUNG: St.-Laurentius-Kirche Friesenheim
+FACETTE: GESCHICHTE | ALLTAG
 EIGENSCHAFTEN:
-  stil: Neubarock
-  baubeginn: 1910
-  kirchturm_fertigstellung: 1913
-  renovierung: 1979 (kostete 500.000 Euro), 2005/2006 Kirchturm
-  superlativ: bedeutendste Bauwerke des Neubarocks in der Region
-GUELTIG_AB: 1910
+  baustil: Neubarock
+  bauzeit: 1910-1913
+  kirchturm_vollendung: 1913
+  bedeutung_fuer_ort: bedeutendstes Bauerwerk des Neubarocks in der Region
+  renovierung_1979_kosten_euro: 500000
+  renovierung_kirchturm: 2005-2006
+ORTSTEIL_BEZUG: Friesenheim
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/sehenswuerdigkeiten.html | Gemeinde-Webseite
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: römersiedlung
+ENTITÄT: kloster
+BEZEICHNUNG: Kloster Schuttern (Benediktinerabtei)
+FACETTE: GESCHICHTE | ALLTAG | FREIZEIT
+EIGENSCHAFTEN:
+  gruendung_jahr: 603
+  gruendung_legende: iro-schottischer Adliger Offo
+  gruendung_genauigkeit: vermutlich
+  bluetezeit: frühes 9. Jahrhundert
+  beruecksichtigung_kriegsereignisse: Braende, Pluenderungen, Kriege, Dreißigjähriger Krieg
+  spaetrenaissancephase: barocke Spätblüte
+  saekularisierung: 1806
+  baudenkmaelder_erhalten: Kirche, Pfarrhaus
+  renovierung_klosterkirche_und_außenanlagen: 1982
+  unterkirche_ausgrabungen: Einblick in verschiedene Bauepochen
+  mosaik_besonderheit: ältestes nicht-römisches Fußbodenmosaik Deutschlands (Replik vorhanden)
+  evangeliar_schutterner: um 820, geschrieben von Diakon Liutharius im Auftrag von Abt Beretrich
+  besucher_bemerkenswert: Kaiser Heinrich II und Marie-Antoinette
+  bedeutung_fuer_ort: bedeutende historische Institution der Region
+ORTSTEIL_BEZUG: Schuttern
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/sehenswuerdigkeiten.html | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 1806
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Klostermuseum Schuttern
+FACETTE: FREIZEIT | GESCHICHTE | KULTUR
+EIGENSCHAFTEN:
+  standort: Ehemaliges Refektorium (Speisesaal) des Klosters Schuttern
+  eroeffnung_urspruengliche: 2010
+  konzeption_wissenschaftlich: Universitaet Heidelberg
+  neueroeffnung: Februar 2019
+  raumanzahl_thematisch: 6
+  exponat_besonderheit: Original-Gegenstände aus verschiedenen Epochen der Klostergeschichte
+  mosaik_replik: ältestes nicht-römisches Fußbodenmosaik Deutschlands
+  medienstation: rekonstruierte Vorgängerbauten, digitales Schutterner Evangeliar
+  oeffnungszeiten: jeden 2. Sonntag im Monat 14-18 Uhr
+  eintritt: Frei
+  ansprechpartner_verein: Historischer Verein Schuttern 603
+ORTSTEIL_BEZUG: Schuttern
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/museen.html | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Heimatmuseum Oberweier
+FACETTE: FREIZEIT | GESCHICHTE | KULTUR
+EIGENSCHAFTEN:
+  standort: Altes Rathaus Oberweier
+  gruendung: 1983
+  repraesentationsbereich: gesamte Gemeinde
+  ausstellung_fokus: Oberweier als Lebensraum (Wald, Landwirtschaft, doerfliches Leben)
+  bauernstube_ausstellung: mit Kachelofen, Trachten, Zigarrenheimarbeit
+  schlafkammer_ausstattung: Alkoven, Aussteuergegenstaende, Erinnerungsstuecke
+  kueche_ausstattung: Steinplattenboden, typisches Küchenkaesterle
+  kellerraum: landwirtschaftliche Geräte und Gebrauchsgegenstände
+  wechselausstellung: Kultur-, Orts- und Regionalgeschichte, bedeutende Persoenlichkeiten
+  oeffnungszeiten: jeden 1. Sonntag im Monat 14-18 Uhr (außer August, September, 2. Weihnachtsfeiertag)
+  eintritt: Frei
+  ansprechpartner_verein: Förderkreis der Oberweierer Heimatgeschichte (Ulrich Weschle)
+ORTSTEIL_BEZUG: Oberweier
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/museen.html | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum_naherholungsgebiet
+BEZEICHNUNG: Baggersee Campingplatz Schuttern
+FACETTE: FREIZEIT | LAGE
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: ueberregionale Bekanntheit, Anziehungspunkt für Gäste aus nah und fern
+  typ: Naherholungsgebiet
+  aktivitaeten: Erholung, Freizeit, Camping
+  idyllischer_charakter: idyllischer Campingplatz
+  gemeindlicher_betrieb: Eigenbetrieb Naherholungsgebiet Baggersee Schuttern
+ORTSTEIL_BEZUG: Schuttern
+QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/gemeindeportrait.html | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum_freilichtmuseum
 BEZEICHNUNG: Römersiedlung Friesenheim
-QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/sehenswuerdigkeiten.html | Gemeinde-Webseite
+FACETTE: GESCHICHTE | FREIZEIT
 EIGENSCHAFTEN:
-  lage: Gewann Bannstude
-  umgestaltung: zu Freilichtmuseum durch Gemeinde Friesenheim
-  sehenswürdigkeiten: Tempel der Göttin Diana, Fundamente römischer Straßenstation
-GUELTIG_AB: 100
+  lage_gewann: Bannstude
+  entdeckung_jahr: 1970
+  entdecker: Vorsitzender des Archäologischen Arbeitskreises des Historischen Vereins Mittelbaden
+  epochale_zuordnung: 1. Jahrhundert n. Chr.
+  kontext_römische_straße: zwischen Basel und Mainz
+  gebaeudegrundrisse_typ: mehrere Häusergrundrisse mit originalen Fundamenten
+  ausstattung_entdeckt: Brunnen, Feuerstelle
+  tempel_beschreibung: Tempel der Göttin Diana Abnoba
+  diana_darstellung: aus Fundfragmenten rekonstruierte Statue
+  diana_bedeutung_religios: Beschützerin der Frauen und Sklaven
+  funde_weitere: Scherben von Geschirr, Werkzeuge, Silberdenar
+  umwandlung_zu_museum: Gemeinde Friesenheim gestaltete zu Freilichtmuseum um
+  denkmalschutz: geschütztes Bodendenkmal ausgewiesen
+  beschriftung_vor_ort: Schautafeln mit Erklärungen
+  oeffnungszeiten: rund um die Uhr
+  eintritt: Frei
+  bedeutung_fuer_ort: bedeutende historische Stätte, zeigt römische Besiedlung
+ORTSTEIL_BEZUG: Schuttern
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/roemersiedlung.html | Gemeinde-Webseite
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: gebäude
-BEZEICHNUNG: Schlössle
+ENTITÄT: charakteristikum_schlössle
+BEZEICHNUNG: Schlössle Heiligenzell
+FACETTE: GESCHICHTE | FREIZEIT
+EIGENSCHAFTEN:
+  kapelle_gruendung: 1313 (gestiftet von Berthold von Uttenheim, Kellermeister des Klosters Schuttern)
+  kapelle_widmung: heiliger Georg
+  umgestaltung_zu_probstei: 1477 auf Grundmauern des heutigen Schlössles
+  funktion_kirchlich: Probstei (bis 1806)
+  funktion_architektonisch: Sommerresidenz der Äbte des Klosters Schuttern
+  sanierung_durchfuehrung: 1984 (dreijährig, gemeindlich)
+  nutzung_heute: historisches Wahrzeichen, Trauungsstätte
+  bedeutung_fuer_ort: Wahrzeichen, Ausflugsziel, einzigartiges Ambiente für Trauungen
 ORTSTEIL_BEZUG: Heiligenzell
 QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/sehenswuerdigkeiten.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  kapelle_gründung_jahr: 1313
-  kapelle_gründer: Berthold von Uttenheim (Kellermeister Kloster Schuttern)
-  kapelle_widmung: dem heiligen Georg geweihte Kapelle
-  umbau_jahr: 1477
-  umbau_aktion: auf Grundmauern umgebaut, zur Probstei erweitert
-  kirchlicher_besitz_bis: 1806
-  sanierung: 1984 (dreijährige Bauzeit)
-  nutzung_heute: historisches Wahrzeichen, Hochzeitsvenue
-GUELTIG_AB: 1313
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: kirche
-BEZEICHNUNG: Leutkirche
-ORTSTEIL_BEZUG: Oberschopfheim
-QUELLE: https://www.friezenheim.de/startseite/freizeit+kultur+tourismus/sehenswuerdigkeiten.html | Gemeinde-Webseite
+ENTITÄT: wanderweg
+BEZEICHNUNG: Breisgauer Weinweg
+FACETTE: FREIZEIT | LAGE
 EIGENSCHAFTEN:
-  ursprung: vermutlich Kapelle aus Gutshof entstanden
-  bauzeit: vermutlich 12. Jahrhundert
-  nutzung_1648_bis_1648: Siechenhaus (bis Ende Dreißigjähriger Krieg)
-  kirche_für_ortschaften: Oberschopfheim, Niederschopfheim, Diersburg (bis 1714)
-GUELTIG_AB: 1200
+  beschreibung: Wanderweg durch Weinberge
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/wanderwege.html | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Sagenrundweg Steinfirst
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  laenge_km: 19.6
+  bedeutung_fuer_ort: thematischer Wanderweg mit lokaler Besonderheit
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/wanderwege.html | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Sagenrundweg Kloster
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  laenge_km: 14.1
+  seit_jahr: 2021
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/wanderwege.html | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: charakteristikum_radweg
+BEZEICHNUNG: Oberrhein Römerradweg
+FACETTE: FREIZEIT | GESCHICHTE
+EIGENSCHAFTEN:
+  laenge_km: 200
+  streckenabschnitte_orte: 27 Ortschaften
+  startpunkt: Parkplatz Klostermuseum Schuttern oder Grenzach-Whylen (südlich)
+  endpunkt: Offenburg
+  kulturhistorischer_fokus: römische Überreste aus 1.-5. Jahrhundert nach Christus
+  sehenswuerdigkeiten_typ: Museen mit Originalfunden, sichtbare Ruinen, Gutshöfe, Siedlungen
+  bedeutung_region: südliches Oberrheingebiet als bedeutendes römisches Kulturland
+  landschaft_route: durch Weinberge, entlang des Rheins
+  highlight_rekonstruktion: nachgebauter Tempel der Göttin Diana Abnoba
+  bedeutung_fuer_ort: Ausgangspunkt für regionale Radtour
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/radwege.html | Gemeinde-Webseite
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: klosterkirche
-BEZEICHNUNG: Klosterkirche Schuttern
-ORTSTEIL_BEZUG: Schuttern
-QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/sehenswuerdigkeiten.html | Gemeinde-Webseite
+ENTITÄT: charakteristikum_fluss
+BEZEICHNUNG: Schutter
+FACETTE: LAGE | INFRA
 EIGENSCHAFTEN:
-  gebäude_der: Benediktinerabtei
-  renovierung_und_neugestaltung: 1982
-  unterkirche: Ausgrabungen zeigen verschiedene Bauepochen
-  mosaik: aus ottonischer Zeit, zeugt lange und reiche Geschichte
-GUELTIG_AB: 600
+  fluss_function: fließt durch Gemeindegebiet
+  fruehgeschichte_auswirkung: verursachte in der Jungsteinzeit Bildung eines größeren Sumpfgebietes, das Dauersiedlung unmöglich machte
+  wasserwirtschaftliche_bedeutung: dauerhafte Entwässerung und Wasserwirtschaft notwendig
+  umweltschutz: Ziel nachhaltige Gewässerschutz durch Abwasserzweckverband (seit 1975)
+QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
-ENTITÄT: wasserversorgungsanlage
-BEZEICHNUNG: Wasserversorgungsanlage Friesenheim
+ENTITÄT: ortsteil
+BEZEICHNUNG: Oberweier
+FACETTE: LAGE | ALLTAG
+EIGENSCHAFTEN:
+  einwohner: 2354
+  ersterwaehnter_urkundlich: 1063
+  eingemeindung_hauptgemeinde: 1972-01-01
+  fruehgeschichte_fund: Messerklinge aus Feuerstein am Schwarzen Grund (Jungsteinzeit)
+  museum: Heimatmuseum (seit 1983 im alten Rathaus)
+  partnergemeinde: Dorlisheim (Elsass, seit 2014-07-04)
 QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/gemeindeportrait.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  bestandteil_seit: 1889
-  wasserkuellen: Tiefbrunnenwasser aus Rheinebene und Quellen im Gemeindewald
-  wasserqualität: gutes Trinkwasser
-  jahresverbrauch_cbm: 680000
-GUELTIG_AB: 1889
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: abwasserzweckverband
-BEZEICHNUNG: Abwasserzweckverband Friesenheim Neuried Meißenheim
+ENTITÄT: ortsteil
+BEZEICHNUNG: Heiligenzell
+FACETTE: LAGE | ALLTAG
+EIGENSCHAFTEN:
+  einwohner: 1417
+  ersterwaehnter_urkundlich: 1016
+  urkundliche_bezeichnung_urspruengliche: Routgereswilre
+  eingemeindung_hauptgemeinde: 1972-01-01
+  sehenswuerdigkeit_hauptort: Schlössle Heiligenzell
 QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/gemeindeportrait.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gründung: 1975
-  gemeinden: Friesenheim, Neuried, Meißenheim
-  aufgabe: sichere Sammlung, Ableitung und Reinigung Abwasser
-  ziel: nachhaltiger Schutz der Gewässer, besonders der Schutter
-  kanalnetz_gesamt_km: 109
-  kanalnetz_friesenheim_km: 68
-GUELTIG_AB: 1975
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
-ENTITÄT: wald
-BEZEICHNUNG: Gemeindewald Friesenheim
+ENTITÄT: ortsteil
+BEZEICHNUNG: Oberschopfheim
+FACETTE: LAGE | ALLTAG
+EIGENSCHAFTEN:
+  einwohner: 3264
+  ersterwaehnter_urkundlich: 763
+  eingemeindung_hauptgemeinde: 1972-04-01
+  fruehgeschichte_fund: Steinbeil im Gewann Petersle (1935)
+  kirche: St. Leodegar (Ortskirche) sowie St. Maria Leutkirche (Feldkirche auf freiem Feld)
 QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/gemeindeportrait.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  fläche_ha: 1639
-  orkan_lothar_1999: starke Schäden, Kahlflächen
-  wiederaufforstung: Pflanzungen und natürliche Verjüngung in Folgejahren
-  funktionen: Holzproduktion, Erholungsraum, Wasserspeicher, Beitrag zum lokalen Klima
-  wald_radwege_km: 78
-GUELTIG_AB: 1999
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
-ENTITÄT: naherholungsgebiet
-BEZEICHNUNG: Baggersee Campingplatz Schuttern
-ORTSTEIL_BEZUG: Schuttern
+ENTITÄT: ortsteil
+BEZEICHNUNG: Schuttern
+FACETTE: LAGE | ALLTAG | GESCHICHTE
+EIGENSCHAFTEN:
+  einwohner: 1752
+  legend_gruendung: 603
+  eingemeindung_hauptgemeinde: 1975-01-01
+  jubileum_1400_jahre: 2003
+  kloster_geschichte: Benediktinerabtei mit umfangreicher Geschichte
+  museum: Klostermuseum (seit 2010)
+  naherholungsgebiet: Baggersee Campingplatz Schuttern
 QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/gemeindeportrait.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  überregionale_bekannheit: ja
-  besucher: Gäste aus nah und fern
-GUELTIG_AB: 1900
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: pfarramt
-BEZEICHNUNG: Evangelisches Pfarramt Friesenheim
-QUELLE: https://www.friesenheim.de/startseite/bildung+_+soziales/kirchen+_+soziale+einrichtungen.html | Gemeinde-Webseite
+ENTITÄT: charakteristikum_hallen
+BEZEICHNUNG: Sternenberghalle Friesenheim
+FACETTE: ALLTAG | INFRA
 EIGENSCHAFTEN:
-  pfarrer: vakant
-  zuständig_für: Friesenheim, Oberweier, Heiligenzell, Schuttern
-GUELTIG_AB: 1900
+  flaeche_gesamt_qm: ca. 512 (großer Saal)
+  nutzung: Veranstaltungsraum, Versammlungsort
+  ansprechpartner: Sebastian Göppert
+ORTSTEIL_BEZUG: Friesenheim
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/raeume.html | Gemeinde-Webseite
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
-ENTITÄT: pfarramt
-BEZEICHNUNG: Evangelische Kirchengemeinde Des Guten Hirten
+ENTITÄT: charakteristikum_hallen
+BEZEICHNUNG: Auberghalle Oberschopfheim
+FACETTE: ALLTAG | INFRA
+EIGENSCHAFTEN:
+  flaeche_hallenteil_qm: 420
+  nutzung: Veranstaltungsraum, Sportstätte
+  ansprechpartner: Ortsverwaltung Oberschopfheim
 ORTSTEIL_BEZUG: Oberschopfheim
-QUELLE: https://www.friesenheim.de/startseite/bildung+_+soziales/kirchen+_+soziale+einrichtungen.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  pfarrer: Kornelius Wieland-Goelz
-  zuständig_für: Oberschopfheim
-GUELTIG_AB: 1900
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/raeume.html | Gemeinde-Webseite
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
-ENTITÄT: pfarramt
-BEZEICHNUNG: Röm.-kath. Kirchengemeinde Südliche Ortenau
-QUELLE: https://www.friesenheim.de/startseite/bildung+_+soziales/kirchen+_+soziale+einrichtungen.html | Gemeinde-Webseite
+ENTITÄT: charakteristikum_hallen
+BEZEICHNUNG: Offohalle Schuttern
+FACETTE: ALLTAG | INFRA
 EIGENSCHAFTEN:
-  leitender_pfarrer: Nelson Ribeiro
-GUELTIG_AB: 1900
+  flaeche_gesamt_qm: 1200
+  nutzung: Veranstaltungsraum, Sportstätte
+  ansprechpartner: Ortsverwaltung Schuttern
+ORTSTEIL_BEZUG: Schuttern
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/raeume.html | Gemeinde-Webseite
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
-ENTITÄT: seniorenheim
-BEZEICHNUNG: Emmaus
-QUELLE: https://www.friesenheim.de/startseite/bildung+_+soziales/kirchen+_+soziale+einrichtungen.html | Gemeinde-Webseite
+ENTITÄT: wochenmarkt
+BESCHREIBUNG: Wochenmarkt Friesenheim
+FACETTE: ALLTAG | INFRA
 EIGENSCHAFTEN:
-  beschreibung: Seniorenheim
-GUELTIG_AB: 1900
+  tag: Freitag
+  zeit: 14:00-17:00
+  standort_start: Rathausplatz
+  standort_ab_maerz_2026: Neues Ortszentrum (NOZ, Platz vor Rossmann)
+  sortiment: regionale Lebensmittel, Spezialitäten, handwerkliche Produkte
+  afterwork_monatlich: Rathausplatz ab 17 Uhr
+ORTSTEIL_BEZUG: Friesenheim
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/maerkte.html | Gemeinde-Webseite
+GUELTIG_AB: 2026-03-13
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: soziale_einrichtung
-BEZEICHNUNG: Kursana Domizil Haus Ignatius
-QUELLE: https://www.friesenheim.de/startseite/bildung+_+soziales/kirchen+_+soziale+einrichtungen.html | Gemeinde-Webseite
+ENTITÄT: charakteristikum_kreativmarkt
+BESCHREIBUNG: Kreativmarkt Friesenheim
+FACETTE: FREIZEIT | ALLTAG
 EIGENSCHAFTEN:
-  beschreibung: Betreuungseinrichtung
-GUELTIG_AB: 1900
+  erstmalig_durchfuehrung: 2026
+  kooperation_partner: NOVA-Gewerbeschau
+  terminus_termin: 2026-09-20
+  zeit: 11:00-17:00
+  fokus: Kunsthandwerk, regionale und internationale Spezialitäten, Kinderprogramm
+  ausstelleranzahl_ca: 60
+  kategorie_kunsthandwerk: Keramik, Schmuck, Holzarbeiten, Upcycling
+  kategorie_kulinarik: Flammkuchen, Crepes, Waffeln, italienische Spezialitäten, vegane/vegetarische Angebote
+  kategorie_kinderwelt: Spielmobil, Hüpfburg, Kinderschminken, Alpaka-Wanderung
+ORTSTEIL_BEZUG: Friesenheim
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/maerkte.html | Gemeinde-Webseite
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
-ENTITÄT: social_einrichtung
-BEZEICHNUNG: DRK-Ortsverein Friesenheim
-QUELLE: https://www.friesenheim.de/startseite/bildung+_+soziales/kirchen+_+soziale+einrichtungen.html | Gemeinde-Webseite
+ENTITÄT: charakteristikum_weihnachtsmarkt
+BESCHREIBUNG: Weihnachtsmarktweihnacht
+FACETTE: FREIZEIT | ALLTAG
 EIGENSCHAFTEN:
-  organisation: Deutsches Rotes Kreuz
-GUELTIG_AB: 1900
+  standorte_ortsteile: Friesenheim, Oberschopfheim, Heiligenzell, Oberweier
+  termin_friesenheim: 2026-11-28, 13:00-20:00, Rathausplatz
+  termin_heiligenzell: 2026-11-29, 14:00-19:00
+  termin_oberschopfheim: 2026-11-29, 11:00-19:00, Rathausplatz und Kirchstraße
+  termin_oberweier: 2026-12-05, ab 16:00, Waldmattenhalle
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/maerkte.html | Gemeinde-Webseite
+GUELTIG_AB: 2026
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
-ENTITÄT: soziale_einrichtung
-BEZEICHNUNG: Nachbarschaftshilfe Friesenheim e.V.
-QUELLE: https://www.friesenheim.de/startseite/bildung+_+soziales/kirchen+_+soziale+einrichtungen.html | Gemeinde-Webseite
+ENTITÄT: kapelle
+BEZEICHNUNG: Brudertalkapelle
+FACETTE: GESCHICHTE | FREIZEIT
 EIGENSCHAFTEN:
-  beschreibung: Nachbarschaftshilfe
-GUELTIG_AB: 1900
+  typ: Wallfahrtskapelle
+  gruendung: von Mönchen des Klosters Schuttern errichtet
+  lage: im Friesenheimer Wald, nahe Grenze zu Lahr-Kuhbach
+  besonderheit: Quelle mit heilsamer Wirkung
+  betreuung: von Kirchengemeinde Lahr-Kuhbach (nicht Friesenheim)
+  eroeffnungsstation_wander_brudertal_tour: Ziel des Mountainbike-Rundwegs
+QUELLE: https://de.wikipedia.org/wiki/Friesenheim_(Baden) | Wikipedia
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
-ENTITÄT: soziale_einrichtung
-BEZEICHNUNG: Pflegewerk Ortenau
-QUELLE: https://www.friesenheim.de/startseite/bildung+_+soziales/kirchen+_+soziale+einrichtungen.html | Gemeinde-Webseite
+ENTITÄT: charakteristikum_berg
+BEZEICHNUNG: Rauhkasten
+FACETTE: LAGE | FREIZEIT
 EIGENSCHAFTEN:
-  beschreibung: Pflegewerk
-GUELTIG_AB: 1900
+  hoehe_m: 639
+  topografische_bedeutung: höchster Punkt der Gemeinde
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/wanderwege.html | Gemeinde-Webseite
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum_berg
+BEZEICHNUNG: Steinfirst
+FACETTE: LAGE | FREIZEIT
+EIGENSCHAFTEN:
+  hoehe_m: 600
+  sehenswuerdigkeit: Wanderweg mit Sagenbezug
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/wanderwege.html | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: charakteristikum_berg
+BEZEICHNUNG: Geigenköpfle
+FACETTE: LAGE | FREIZEIT
+EIGENSCHAFTEN:
+  hoehe_m: 600
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/wanderwege.html | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: charakteristikum_naturformation
+BEZEICHNUNG: Bildsteine
+FACETTE: LAGE | FREIZEIT
+EIGENSCHAFTEN:
+  beschreibung: natürliche Steinformationen
+  lage: im Friesenheimer Wald (Oberschopfheim-Bereich)
+  ausgangspunkt_himmelsliegen_tour: Bildsteine-Liege als Rastplatz
+  aussicht: herrlicher Panoramablick über umliegende Landschaft
+QUELLE: https://de.wikipedia.org/wiki/Friesenheim_(Baden) | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: personengruppe
+BEZEICHNUNG: Friesen (historisch)
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  herkunft: Holland
+  migrationgrund: Hochwassergefahr am Rhein
+  migrationrichtung: Rhein aufwärts
+  aktivitaeten: Gruendung von Siedlungs- und Handelsplaetzen
+  namensspuren: ähnliche Ortschaften in Rheinhessen, Ludwigshafen, Elsass
+QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: personengruppe
+BEZEICHNUNG: Alemannen
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  ereignis_eroberung: Um 260 nach Christus nahmen sie das Oberrheingebiet in Besitz
+  ereignis_ende_vormachtstellung: 748 unter Frankenkönig Pippin endgültig beendet
+  nachfolger: Franken
+QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: personengruppe
+BEZEICHNUNG: Römer
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  ereignis_eroberung_elsass: 58 v. Chr. Julius Cäsar erobert Gallien
+  ereignis_straße_bau: Um 100 n. Chr. Heerstraße von Augst bis Mainz
+  straße_lage: durchquert Gemarkung der heutigen Gemeinde
+  siedlung_typ_friesenheim: römische Straßenstation mit rekonstruierten Fundamenten
+  siedlung_besonderheit_oberweier: Römische Villa-Fundamente unter Klosterkirche Schuttern
+  besiedlung_jaehrlich: Nachweislich römische Besiedlung in Oberweier
+QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum_kriegsereignis
+BESCHREIBUNG: Brand von Friesenheim 1638
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  jahr_ereignis: 1638-08-07
+  beteiligte_konflikt: Auseinandersetzungen zwischen kaiserlichen Truppen und Bernhard von Weimar
+  kontext_krieg: Dreißigjähriger Krieg
+  umfang_zerstoerung: Vollständige Zerstörung durch Brand
+  ueberlebende_gebaeude: Evangelische Kirche, Fachwerkhaus Kautz
+  bedeutung_fuer_identitaet: prägende historisches Ereignis der Gemeinde
+QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/geschichte.html | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum_leutkirche
+BEZEICHNUNG: Leutkirche Oberschopfheim
+FACETTE: GESCHICHTE | ALLTAG
+EIGENSCHAFTEN:
+  ursprung_vermutung: vermutlich aus Gutshof entstanden
+  bauzeit_schaetzung: 12. Jahrhundert
+  funktion_fruehe: Kapelle
+  nutzung_siechenhaus: bis zum Ende des Dreißigjährigen Krieges (1648)
+  funktionsraum_kirche: bis 1714 als Kirche für Ortschaften Oberschopfheim, Niederschopfheim und Diersburg
+  besonderheit: auf freiem Feld gelegen, zu besonderen Anlässen genutzt
+  kategorie_lage: St. Maria Leutkirche (Feldkirche)
+ORTSTEIL_BEZUG: Oberschopfheim
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/sehenswuerdigkeiten.html | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: charakteristikum_kirche_heiligenzell
+BEZEICHNUNG: St. Georgs-Kapelle (Schlössle Heiligenzell)
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  stiftung_jahr: 1313
+  stifter: Berthold von Uttenheim (Kellermeister des Klosters Schutterns)
+  widmung_heiligte: heiliger Georg
+  umbau_erwerbung: 1477 zu Probstei erweitert
+ORTSTEIL_BEZUG: Heiligenzell
+QUELLE: https://www.friesenheim.de/startseite/freizeit+kultur+tourismus/preisliste.html | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: charakteristikum_bahnhof
+BESCHREIBUNG: Bahnhof Friesenheim (Baden)
+FACETTE: INFRA | LAGE
+EIGENSCHAFTEN:
+  strecke: Bahnstrecke Mannheim–Basel
+  lage_relativ: ca. 2 km westlich des Ortskerns
+  bedienung_frequenz_regional: stündlich Regionalbahnen (Freiburg–Offenburg)
+  bedienung_frequenz_express: zweistündlich Regionalexpresszüge (Basel–Offenburg)
+ORTSTEIL_BEZUG: Friesenheim
+QUELLE: https://de.wikipedia.org/wiki/Friesenheim_(Baden) | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: partnergemeinde
+BESCHREIBUNG: Tavaux
+FACETTE: POLITIK
+EIGENSCHAFTEN:
+  land_region: Bourgogne-Franche-Comté, Frankreich
+  partnerschaftsart: Gemeindepartnerschaft
+QUELLE: https://de.wikipedia.org/wiki/Friesenheim_(Baden) | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: partnergemeinde
+BESCHREIBUNG: Herbsheim
+FACETTE: POLITIK
+EIGENSCHAFTEN:
+  land_region: Elsass, Frankreich
+  partnerschaftsart: Gemeindepartnerschaft
+QUELLE: https://de.wikipedia.org/wiki/Friesenheim_(Baden) | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: partnergemeinde
+BESCHREIBUNG: Dorlisheim
+FACETTE: POLITIK
+EIGENSCHAFTEN:
+  land_region: Elsass, Frankreich
+  partnerschaftsart: Gemeindepartnerschaft mit Ortsteil Oberweier
+  gruendung_partnerschaft: 2014-07-04
+QUELLE: https://de.wikipedia.org/wiki/Friesenheim_(Baden) | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Sigmund Bosch
+FACETTE: GESCHICHTE | KULTUR
+EIGENSCHAFTEN:
+  lebensjahre_ca: 1490–1560
+  beruef_aktivitaet: Liederdichter der Täuferbewegung
+  bedeutung: religiöse Reformationsperson
+QUELLE: https://de.wikipedia.org/wiki/Friesenheim_(Baden) | Wikipedia
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Mathilde Otto
+FACETTE: GESCHICHTE | KULTUR | POLITIK
+EIGENSCHAFTEN:
+  lebensjahre: 1875–1933
+  aktivitaet: Abgeordnete in der Badischen Nationalversammlung, Frauenrechtlerin
+  herkunftsort: Ortsteil Oberweier
+QUELLE: https://de.wikipedia.org/wiki/Friesenheim_(Baden) | Wikipedia
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persoenlichkeit
+BESCHREIBUNG: Marie-Antoinette
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  lebensjahre: 1755–1793
+  ereignis_verbindung_friesenheim: verbrachte am 6. Mai 1770 ihre letzte Nacht auf österreichischem Boden im Kloster Schuttern
+  kontext_ereignis: Reise nach Frankreich zu ihrer Hochzeit
+QUELLE: https://de.wikipedia.org/wiki/Friesenheim_(Baden) | Wikipedia
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persoenlichkeit
+BESCHREIBUNG: Alanis Morissette
+FACETTE: GESCHICHTE | KULTUR
+EIGENSCHAFTEN:
+  lebensjahre: * 1974
+  herkunft: Kanada (Sängerin)
+  aufenthalt_ortsgebiet: Ortsteil Heiligenzell
+  aufenthalt_zeitraum: 1977–1981
+QUELLE: https://de.wikipedia.org/wiki/Friesenheim_(Baden) | Wikipedia
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum_see
+BESCHREIBUNG: Matschelsee
+FACETTE: LAGE | FREIZEIT
+EIGENSCHAFTEN:
+  lage_relativ: nordwestlich von Friesenheim
+QUELLE: https://de.wikipedia.org/wiki/Friesenheim_(Baden) | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: charakteristikum_betrieb_industrie
+BESCHREIBUNG: Wirtschaftsstandort Friesenheim
+FACETTE: ALLTAG | INFRA
+EIGENSCHAFTEN:
+  gewerbebetriebe_insgesamt_ca: 1000
+  sektor_industrie_handwerk_prozent: 45
+  sektor_dienstleistung_prozent: 52
+  sektor_land_forstwirtschaft_prozent: 3
+  industrie_gewerbe_mischgebiete_anzahl: 10
+  flaeche_insgesamt_ha: ca. 58
+  bedeutung_fuer_identitaet: Wirtschaftsstandort mit hoher Wohnqualität
+QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/gemeindeportrait.html | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum_waldflaeche
+BESCHREIBUNG: Gemeindewald Friesenheim
+FACETTE: LAGE | INFRA | FREIZEIT
+EIGENSCHAFTEN:
+  flaeche_ha: 1639
+  praegende_ereignis: Orkan Lothar (1999)
+  schaeden_orkan: große Kahlflächen
+  wiederaufforstung: Pflanzungen und natürliche Verjüngung
+  funktionen_heutig: Holzproduktion, Erholungsraum, Wasserspeicher, Klima-Beitrag
+  wege_waldwege_km: ca. 78
+  bedeutung_fuer_ort: wichtiger Bestandteil der Daseinsvorsorge
+QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/gemeindeportrait.html | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum_infrastruktur_wasser
+BESCHREIBUNG: Wasserversorgungsanlage Friesenheim
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  bestand_seit: 1889
+  wasserspeicherung: Hochbehälter
+  wassersourcen: Tiefbrunnenwasser aus Rheinebene und Quellen im Gemeindewald
+  qualitaet: gutes Trinkwasser
+  jahresverbrauch_cbm: ca. 680000
+  betreiber: Eigenbetrieb Wasserversorgung
+QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/gemeindeportrait.html | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum_infrastruktur_abwasser
+BESCHREIBUNG: Abwasserzweckverband Friesenheim-Neuried-Meißenheim
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  gruendung: 1975
+  gemeinden_verbund: Friesenheim, Neuried, Meißenheim
+  aufgaben: sichere Sammlung, Ableitung und Reinigung des Abwassers
+  zielsetzung: nachhaltiger Schutz der Gewässer, insbesondere der Schutter
+  kanalnetz_gesamt_km: ca. 109
+  kanalnetz_friesenheim_km: ca. 68
+QUELLE: https://www.friesenheim.de/startseite/unsere+gemeinde/gemeindeportrait.html | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9

@@ -1,471 +1,511 @@
 ID: 01-kenzingen/001
 ENTITÄT: ort
 BEZEICHNUNG: Kenzingen
-QUELLE: https://www.kenzingen.de/kenzingen/stadtgeschichte/ | Gemeinde-Webseite
+FACETTE: LAGE | GESCHICHTE | POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Kenzingen | Wikipedia
 EIGENSCHAFTEN:
-  gruendungsjahr: 1249
-  gruender: Rudolf II. von Üsenberg
-  gruendungsumstand: Stadt als neues Zentrum der Üsenberger Besitzungen auf freiem Feld neben dem Dorf Kenzingen gegründet
-GUELTIG_AB: 1249
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 1.0
+  gueltig_ab: 1249
+  status_als_stadt: wahr
+  gründung: 1249
+  gründer: Rudolf II. von Üsenberg
+  erste_urkundliche_erwähnung_als_dorf: 772
+  lage: Oberrheinebene am Westrand des Schwarzwaldes, nördlicher Breisgau, ca. 30 km nördlich von Freiburg im Breisgau
+  gewässer_in_nähe: Alte Elz
+  ortsteile: Bombach, Hecklingen, Nordweil
+  denkmalschutz: Altstadt gesamtensemble denkmalgeschützt
+  epitheton: Perle im Breisgau
+  zusatzbezeichnung: Breisgaustadt
+  gueltig_ab_zusatzbezeichnung: 2024
+  jubilaeum: 775 Jahre Stadt
+  jubilaeum_jahr: 2024
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 01-kenzingen/002
-ENTITÄT: ort
-BEZEICHNUNG: Kenzingen
-QUELLE: https://www.kenzingen.de/kenzingen/zahlen-fakten/ | Gemeinde-Webseite
+ENTITÄT: kirche
+BEZEICHNUNG: St. Laurentius
+FACETTE: GESCHICHTE | ALLTAG | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.kenzingen.de/gaeste/sehenswertes/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bundesland: Baden-Württemberg
-  regierungsbezirk: Freiburg
-  landkreis: Emmendingen
-  hoehe: 177 [m ü. NN]
-  flaeche: 36.93 [km²]
-  einwohner: 10805 [Stand 2025]
-  postleitzahl: 79341
-  telefonvorwahl: 07644
-  kfz_kennzeichen: EM
-  gesamtensemble_denkmalgeschuetzt: true
-  liegt_in: nördlicher Breisgau, am Rande der Vorbergzone des Schwarzwaldes
+  erstmalige_urkundliche_erwähnung: 1275
+  architektur: doppeltürmig, gotische Hallenkirche mit drei Schiffen
+  baubeginn: 1249
+  barocke_umgestaltung: 1730-1733
+  renovierung: 1904, 1982-1988
+  turmerhöhung: 1904
+  turmerhöhung_betrag: 17 m
+  besonderheit: ältestes erhaltenes Gebäude der Stadt, schadlos durch Wechselfälle der Geschichte
+  ausstattung: restauriertes Deckengemälde, Seitenaltäre, Grabkapelle
+  krypta: wahr
+  superlativ: ältestes erhaltenes Gebäude der Stadt
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 1.0
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 01-kenzingen/003
-ENTITÄT: ort
-BEZEICHNUNG: Kenzingen
-QUELLE: https://www.kenzingen.de/kenzingen/stadtgeschichte/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  herrschaft_ab: 1369 (Haus Österreich)
-  herrschaft_ab_jahr_2: 1352 (Markgraf Heinrich IV. von Hachberg)
-  status_reichsunmittelbare_stadt_ab: 1415
-  fall_an_baden: Dezember 1805
-GUELTIG_AB: 1249
-GUELTIG_BIS: 1805
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/004
-ENTITÄT: ort
-BEZEICHNUNG: Altenkenzingen
-QUELLE: https://www.kenzingen.de/kenzingen/stadtgeschichte/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ersturkundliche_erwaehnung: 772
-  erwaehnter_wirtschaftszweig: 773 (Weinbau)
-GUELTIG_AB: 772
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/005
-ENTITÄT: ortsteil
-BEZEICHNUNG: Bombach
-QUELLE: https://www.kenzingen.de/kenzingen/stadtportrait/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ist_ortsteil_von: Kenzingen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/006
-ENTITÄT: ortsteil
-BEZEICHNUNG: Hecklingen
-QUELLE: https://www.kenzingen.de/kenzingen/stadtportrait/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ist_ortsteil_von: Kenzingen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/007
-ENTITÄT: ortsteil
-BEZEICHNUNG: Nordweil
-QUELLE: https://www.kenzingen.de/kenzingen/stadtportrait/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ist_ortsteil_von: Kenzingen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/008
 ENTITÄT: brunnen
 BEZEICHNUNG: Üsenbergbrunnen
+FACETTE: LAGE | GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.kenzingen.de/gaeste/sehenswertes/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bauwerk_darstellt: Standbild des Stadtgründers Rudolf II. von Üsenberg
   erbaut: 1824
-  lage: Schnittpunkt des stadtbildprägenden Straßenkreuzes
-  ortsbezug: Kenzingen
+  standort: Schnittpunkt des stadtbildprägenden Straßenkreuzes
+  figur: Standbild des Stadtgründers Rudolf II. von Üsenberg
+  bedeutung_fuer_ort: zentrale Orientierungsmark, stadtbildprägend
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 1.0
+VERTRAUEN_EXTRAKTION: 0.95
 ---
-ID: 01-kenzingen/009
-ENTITÄT: rathaus
-BEZEICHNUNG: Rathaus Kenzingen
-QUELLE: https://www.kenzingen.de/gaeste/sehenswertes/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  architektur: Massivbau mit siebenstelligem gotischem Fensterband
-  erbaut: 1520
-  baugeschichte_wiederaufbau: Nach Kriegsbeschädigungen wiederaufgebaut
-  erweiterung: 1965-1967
-  lage: Hauptstraße
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/010
-ENTITÄT: kirche
-BEZEICHNUNG: St. Laurentius-Kirche
-ORTSTEIL_BEZUG: Kenzingen (Kirchplatz)
-QUELLE: https://www.kenzingen.de/gaeste/sehenswertes/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ersturkundliche_erwaehnung: 1275
-  bautyp: dreischiffige gotische Hallenkirche
-  charakteristika: doppeltürmig, streng nach Osten ausgerichtet
-  superlativ: ältestes erhaltenes Gebäude der Stadt
-  bestandteile_original: Östliches Langhaus, Chor und Turmanlage
-  besonderheit_krypta: unter südlichem Turm; Anfang 20. Jahrhundert als Läutestube genutzt
-  barocke_umgestaltung: 1730-1733
-  restaurierung_chor_bauhoehung_tuermen: 1904; Chor erhielt gotische Form zurück; Türme um 17 Meter erhöht
-  letzte_renovierung: 1982-1988
-  ausstattung: restauriertes Deckengemälde, Seitenaltäre, Grabkapelle
-  schaden_geschichte: hat als einziges alle Wechselfälle der Geschichte fast schadlos überstanden
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/011
+ID: 01-kenzingen/004
 ENTITÄT: tor
 BEZEICHNUNG: Schwabentor
-ORTSTEIL_BEZUG: Kenzingen (Brotstraße)
+FACETTE: LAGE | GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.kenzingen.de/gaeste/sehenswertes/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ursprung: Erweiterung eines seit alters bestehenden kleinen Durchlasses
-  entstehung_19_jhdt: 19. Jahrhundert
-  erweiterung_fachwerkhaus: 1958 (südlich angrenzendes Fachwerkhaus)
+  entstehung: 19. Jahrhundert
+  anlage_eines_vorgängers: seit alters bestehendes kleiner Durchlass
+  umgestaltung_zu_tordurchfahrt: 1958
+  nebengebäude: Fachwerkhaus südlich angrenzend seit 1958
   nutzung_ab_1968: Zunftstube der Narrenzunft Welle-Bengel e.V.
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 1.0
+VERTRAUEN_EXTRAKTION: 0.95
 ---
-ID: 01-kenzingen/012
+ID: 01-kenzingen/005
+ENTITÄT: rathaus
+BEZEICHNUNG: Rathaus Kenzingen
+FACETTE: LAGE | GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.kenzingen.de/gaeste/sehenswertes/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbaut: 1520
+  architektur: Massivbau mit siebenstelligem gotischem Fensterband
+  standort: Hauptstraße
+  kriegsbeschädigungen: erhebliche Schäden
+  wiederaufbau: nach 1945
+  erweiterung: 1965-1967
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 01-kenzingen/006
 ENTITÄT: kloster
 BEZEICHNUNG: Kloster Wonnental
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.kenzingen.de/gaeste/sehenswertes/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gruendungsjahr: 1220
-  gruender: Rudolf von Üsenberg
-  klostertyp: Frauenkloster
-  ordensgeschichte: ab 1253 Zisterzienserorden
-  zerstoerungen: Bauernkrieg, Dreißigjähriger Krieg, 1676 von Franzosen
-  rolle_bei_uebersiedlung_1249: Hauskloster und Familiengrablage der oberen Herrschaft Üsenberg
-  nachnutzung_nach_saekularisation_1806: Rüben- und Zichorienfabrik
-  geschichtliche_bedeutung: Beginn der Industrialisierung Kenzingens
-GUELTIG_AB: 1220
+  gründung: 1220
+  gründer: Rudolf von Üsenberg
+  orden_ab_1253: Zisterzienserorden
+  status: Frauenkloster
+  beschreibung: Hauskloster und Familiengrablege der oberen Herrschaft Üsenberg
+  pluenderungen_und_zerstoerungen: Bauernkrieg, Dreißigjähriger Krieg, 1676 durch Franzosen
+  industrialisierung: Nach Säkularisation 1806 Rüben- und Zichorienfabrik
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 1.0
+VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 01-kenzingen/013
+ID: 01-kenzingen/007
 ENTITÄT: kloster
 BEZEICHNUNG: Franziskanerkloster
-ORTSTEIL_BEZUG: Kenzingen (Eisenbahnstraße)
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.kenzingen.de/gaeste/sehenswertes/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ordnung: Franziskaner
-  nachgewiesen_seit: Spätmittelalter
   erbaut: 1659-1662
-  eigentumsverhaeltnisse_nach_saekularisation: 1832 in städtischen Besitz
-  nutzung_als_krankenhaus: 1889-1982 (städtisches Krankenhaus)
-  nutzung_ab_1985: AWO Altenpflegeheim
-  klosterkirche_errichtet: 17. Jahrhundert
-  klosterkirche_ausstattung: Kruzifix aus 16. Jahrhundert
-  klosterkirche_nutzung_ab_1891: Gotteshaus der evangelischen Kirchengemeinde
+  gründung_orden_nachweis: Spätmittelalter
+  nutzung_1889_bis_1982: Städtisches Krankenhaus
+  nutzung_ab_1985: Altenpflegeheim der AWO
+  klosterkirche_erbaut: 17. Jahrhundert
+  klosterkirche_kreuzifex: aus dem 16. Jahrhundert
+  klosterkirche_nutzung_ab_1891: evangelische Kirche
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 1.0
+VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 01-kenzingen/014
-ENTITÄT: kloster
-BEZEICHNUNG: Johanniterkloster
-ORTSTEIL_BEZUG: Kenzingen (Metzgerstraße)
-QUELLE: https://www.kenzingen.de/gaeste/sehenswertes/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  bestand: Anfang 15. Jahrhundert bis 1806
-  nachnutzung: Gelände wurde zum Gefängnis umgebaut
-GUELTIG_AB: 1400
-GUELTIG_BIS: 1806
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/015
-ENTITÄT: kloster
-BEZEICHNUNG: Paulinerkloster
-ORTSTEIL_BEZUG: Kirnhalden
-QUELLE: https://www.kenzingen.de/gaeste/sehenswertes/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  kirchenname: Zum Heiligen Kreuz
-  lage: Straße Bleichheim - Freiamt
-  nachgewiesen_seit: 1360
-  saekularisiert: 1806
-  heutige_nutzung: bruderhausDIAKONIE Seniorenzentrum Kirnhalde
-GUELTIG_AB: 1360
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/016
+ID: 01-kenzingen/008
 ENTITÄT: burg
 BEZEICHNUNG: Kirnburg
+FACETTE: GESCHICHTE | KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.kenzingen.de/gaeste/sehenswertes/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  funktion_urspruenglich: Residenz der Üsenberger
-  ersturkundliche_erwaehnung: 16. November 1219 (als "castro nostro Kvrinberc")
-  zerstoerung: 1638 von Soldaten Herzog Bernhards von Weimar
-  nachnutzung_nach_zerstoerung: Steinbruch
-  restaurierung: seit 1978 vorbildliche Restaurierung
-  eigentum_heute: Land Baden-Württemberg
+  ersterwähnung: 16. November 1219
+  ersterwähnung_als: castro nostro Kvrinberc
+  nutzung: Residenz der Üsenberger
+  zerstörung: 1638 durch Soldaten Herzog Bernhards von Weimar
+  nachnutzung: Steinbruch
+  restaurierung_ab_1978: vorbildliche Restauration
+  eigentum: Land Baden-Württemberg
+  beschreibung: Ruine
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 1.0
+VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 01-kenzingen/017
+ID: 01-kenzingen/009
 ENTITÄT: burg
-BEZEICHNUNG: Veste Kirnburg
-QUELLE: https://www.kenzingen.de/kenzingen/stadtgeschichte/ | Gemeinde-Webseite
+BEZEICHNUNG: Burg Lichteneck
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: Hecklingen
+QUELLE: https://de.wikipedia.org/wiki/Kenzingen | Wikipedia
 EIGENSCHAFTEN:
-  verkauf: 1352 von Friedrich von Üsenberg an Markgraf Heinrich IV. von Hachberg
-  kaufpreis: 2440 Mark Silber
-  verkauft_zusammen_mit: Stadt Kenzingen
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/018
-ENTITÄT: handwerksstaette
-BEZEICHNUNG: Hammerschmiede
-ORTSTEIL_BEZUG: Muckental
-QUELLE: https://www.kenzingen.de/rathaus/buergernachrichten/hinweistafel-fuer-die-historische-hammerschmiede-id_3597/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  funktion: funktionstüchtige Hammerschmiede
-  status_regional: eine der wenigen funktionstüchtigen Hammerschmieden im Schwarzwald
-  nutzer_heute: Schmiedezunft Emmendingen (Pflege des traditionellen Schmiedehandwerks)
-  denkmalstatus: Kulturdenkmal
-  beschilderung: Touristische Tafel seit 2023
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/019
-ENTITÄT: kirche
-BEZEICHNUNG: St. Barbara Kirche
-ORTSTEIL_BEZUG: Nordweil
-QUELLE: https://www.kenzingen.de/gaeste/sehenswertes/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  funktion: Pfarrkirche mit zugehörigem Pfarrhaus
-  bauteile_ursprung: Teile aus 15. Jahrhundert
-  umbau_1760: größere Umbauten und Erweiterungen
-  umbau_1914: Umbauten und Erweiterungen
-  lage: oberhalb des Ortes Nordweil
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/020
-ENTITÄT: adelsgeschlecht
-BEZEICHNUNG: Üsenberger
-QUELLE: https://www.kenzingen.de/gaeste/sehenswertes/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ersturkundliche_erwaehnung_als_grundherr_kirchenstifter: 11. Jahrhundert
-  wirkungsgebiet: nördlicher Breisgau
-  gruendung_stadt_kenzingen: 1249 durch Rudolf II. von Üsenberg
-  gruendung_kloster_wonnental: 1220 durch Rudolf von Üsenberg als Hauskloster und Familiengrablage
-GUELTIG_AB: 1100
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/021
-ENTITÄT: person
-BEZEICHNUNG: Rudolf II. von Üsenberg
-QUELLE: https://www.kenzingen.de/gaeste/sehenswertes/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  funktion: Stadtgründer
-  gruendung: gründete 1249 Stadt Kenzingen auf freiem Feld neben dem Dorf Kenzingen
-  standbild: Standbild im Üsenbergbrunnen (1824 errichtet)
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/022
-ENTITÄT: person
-BEZEICHNUNG: Rudolf von Üsenberg
-QUELLE: https://www.kenzingen.de/gaeste/sehenswertes/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  funktion: Gründer des Klosters Wonnental
-  gruendung: 1220 Frauenkloster Wonnental
-GUELTIG_AB: 1220
+  erbaut: 13. Jahrhundert
+  beschreibung: oberhalb Hecklingens gelegene Burg
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.8
 ---
-ID: 01-kenzingen/023
-ENTITÄT: person
-BEZEICHNUNG: Friedrich von Üsenberg
-QUELLE: https://www.kenzingen.de/kenzingen/stadtgeschichte/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  handlung: verkaufte 1352 Stadt Kenzingen und Veste Kirnburg für 2440 Mark Silber an Markgraf Heinrich IV. von Hachberg
-GUELTIG_AB: 1352
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/024
-ENTITÄT: person
-BEZEICHNUNG: Heinrich IV. von Hachberg
-QUELLE: https://www.kenzingen.de/kenzingen/stadtgeschichte/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  titel: Markgraf
-  erwerbung: erwarb 1352 Stadt Kenzingen und Veste Kirnburg für 2440 Mark Silber
-GUELTIG_AB: 1352
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/025
-ENTITÄT: person
-BEZEICHNUNG: Matthias Guderjan
-QUELLE: https://www.kenzingen.de/rathaus/buergernachrichten/neue-broschuere-kenzinger-geschichtswege-id_1181/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  amt: Bürgermeister
-  amtszeit: 2009-2024 (zumindest)
-GUELTIG_AB: 2009
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/026
-ENTITÄT: person
-BEZEICHNUNG: Dirk Schwier
-QUELLE: https://www.kenzingen.de/rathaus/buergernachrichten/zweite-winterwanderung-verbindet-bewegung-geschichte-und-genuss-id_4181/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  amt: Bürgermeister
-  amtszeit: ab 2026
-GUELTIG_AB: 2026
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/027
-ENTITÄT: person
-BEZEICHNUNG: Ute Kary
-QUELLE: https://www.kenzingen.de/rathaus/buergernachrichten/neue-broschuere-kenzinger-geschichtswege-id_1181/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  funktion: Vorsitzende des Heimat- und Verkehrsvereins Kenzingen
-  amtszeit_ab: 2009-2013 (zumindest)
-GUELTIG_AB: 2009
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/028
-ENTITÄT: person
-BEZEICHNUNG: Willi Enters
-QUELLE: https://www.kenzingen.de/rathaus/buergernachrichten/neue-broschuere-kenzinger-geschichtswege-id_1181/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  engagementform: langjähriges ehrenamtliches Engagement
-  autorenschaft: Autor der Broschüre "Kenzinger Geschichtswege"
-  leitung: Federführung bei inhaltlicher Überarbeitung des Geschichtsweges
-  publikation_broschuere: 2013
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/029
-ENTITÄT: person
-BEZEICHNUNG: Uwe Feißt
-QUELLE: https://www.kenzingen.de/rathaus/buergernachrichten/hinweistafel-fuer-die-historische-hammerschmiede-id_3597/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  errungenschaft: 2022 Kenzinger Ehrenplakette für Verdienste zum Erhalt der Hammerschmiede
-GUELTIG_AB: 2022
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/030
-ENTITÄT: person
-BEZEICHNUNG: Franz Sales Meyer
-QUELLE: https://www.kenzingen.de/rathaus/buergernachrichten/grossartiger-beitrag-zur-775jaehrigen-stadtgeschichte-id_3773/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beschreibung: Ausstellung zu Ehren von Franz Sales Meyer anlässlich des Stadtjubiläums 2024
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.5
----
-ID: 01-kenzingen/031
-ENTITÄT: person
-BEZEICHNUNG: Johannes Kaesler
-QUELLE: https://www.kenzingen.de/rathaus/buergernachrichten/zweite-winterwanderung-verbindet-bewegung-geschichte-und-genuss-id_4181/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  amt: Forstrevierleiter
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/032
-ENTITÄT: verein
-BEZEICHNUNG: Heimat- und Verkehrsverein Kenzingen
-QUELLE: https://www.kenzingen.de/rathaus/buergernachrichten/geschichtsweg-der-buergerschaft-uebergeben-id_833/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  aktivitaeten: Konzipierung und Neugestaltung des Kenzinger Geschichtsweges
-  aktion_1989: Vorheriger Geschichtsweg aus 1989
-  aktion_2009: Neugestaltung mit reduzierter Tafelanzahl und graphischer Neugestaltung
-  vorsitzende_2009: Ute Kary
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/033
-ENTITÄT: verein
-BEZEICHNUNG: Arbeitsgemeinschaft für Geschichte und Landeskunde Kenzingen e.V.
-QUELLE: https://www.kenzingen.de/rathaus/buergernachrichten/grossartiger-beitrag-zur-775jaehrigen-stadtgeschichte_id_3773/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  publikation: Jubiläumsband der Buchreihe "Pforte" (2024)
-  seitenumfang: 400 Seiten
-  autorenanzahl: 31 Autoren
-  praesentationsdatum: 16. März 2024
-  praesentation_ort: Aula des Gymnasiums
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/034
-ENTITÄT: verein
-BEZEICHNUNG: Schmiedezunft Emmendingen
-QUELLE: https://www.kenzingen.de/rathaus/buergernachrichten/hinweistafel-fuer-die-historische-hammerschmiede-id_3597/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  funktion: Pflege des traditionellen Schmiedehandwerks
-  nutzung: betreibt die funktionstüchtige Hammerschmiede im Muckental
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 1.0
----
-ID: 01-kenzingen/035
-ENTITÄT: verein
-BEZEICHNUNG: Narrenzunft Welle-Bengel e.V.
+ID: 01-kenzingen/010
+ENTITÄT: museum
+BEZEICHNUNG: Oberrheinische Narrenschau / Fastnachtsmuseum
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.kenzingen.de/gaeste/sehenswertes/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  sitz: Schwabentor (Brotstraße) seit 1968
-  raumnutzung: Zunftstube
+  träger: Verband Oberrheinischer Narrenzünfte
+  standort: Alten Schulstraße 20
+  gebäude: historisches Gebäude der Üsenbergervorstadt
+  etagen: 3
+  thema: Brauchtum um alemannische Fasnet
+  sammlung_masken: über 600 Masken, Larven und Schemen
+  sammlung_narrenfiguren: über 300 Narrenfiguren
+  geografischer_umfang: von Oberkirch im Norden bis zum Hochrhein im Süden
+  bedeutung_fuer_ort: bedeutendes Fastnachtsmuseum der Region
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 1.0
+VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 01-kenzingen/036
-ENTITÄT: ereignis
-BEZEICHNUNG: Geschichtsweg Kenzingen
-QUELLE: https://www.kenzingen.de/rathaus/buergernachrichten/geschichtsweg-der-buergerschaft-uebergeben-id_833/ | Gemeinde-Webseite
+ID: 01-kenzingen/011
+ENTITÄT: fest
+BEZEICHNUNG: Historisches Altstadtfest
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.kenzingen.de/gaeste/altstadtfest/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erstellung_original: 1989
-  neugestaltung: 2009 vom Heimat- und Verkehrsverein
-  uebergabe: 10. Mai 2009
-  inhaltliche_arbeit: Federführung Willi Enters
-  aenderungen_bei_neugestaltung: Tafeln reduziert, graphisch neu gestaltet, inhaltlich überarbeitet
+  auflage: 13
+  kontext_2024: Höhepunkt des 775-jährigen Stadtjubiläums
+  traditionelle_elemente: Festauftakt mit Umzug und Fassanstich
+  charakteristikum: Mittelalterspektakel
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 1.0
+VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 01-kenzingen/037
-ENTITÄT: publikation
+ID: 01-kenzingen/012
+ENTITÄT: fest_brauch
+BEZEICHNUNG: Fasnet (alemannische Tradition)
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.kenzingen.de/gaeste/fasnet/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  tradition: alemannische Fasnachtstradition
+  bedeutung_in_jahresrhythmus: fester Bestandteil
+  hauptinitiator: Narrenzunft Welle-Bengel Kenzingen e.V.
+  nebenvereine: Kohler Hexen, Galgenbuck Teufel, Bachdatscher (Nordweil), Räwehupfer (Bombach)
+  jährliche_veranstaltungen: Preismaskenball, Zunftkappenabend
+  hauptveranstaltung: großer Umzug am Fasnetssundig
+  schneider_tradition: Schnurren/Schneigen/Strählen in Lokalen
+  bedeutung_fuer_ort: bedeutende überörtliche Fasnachtstradition
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 01-kenzingen/013
+ENTITÄT: verein
+BEZEICHNUNG: Narrenzunft Welle-Bengel
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.kenzingen.de/gaeste/fasnet/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung: 1824
+  status: historische Narrenzunft
+  fokus: Initiator der Kenzinger Fasnet
+  verwendung_schwabentor_ab_1968: Zunftstube im Schwabentor
+  bedeutung_fuer_ort: Hauptinitiator der Fasnet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 01-kenzingen/014
+ENTITÄT: verein
+BEZEICHNUNG: Arbeitsgemeinschaft für Geschichte und Landeskunde in Kenzingen
+FACETTE: KULTUR | GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.kenzingen.de/gaeste/vereine/arbeitsgemeinschaft-fuer-geschichte-und-landeskunde-in-kenzingen-e-v-id_130/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  fokus: Erforschung und Darstellung der Stadt- und Ortsteils-Geschichte
+  aktivitäten: Buchreihe Pforte, Jubiläumsband 2024
+  bedeutung_fuer_ort: bedeutende Geschichtsforschung und Dokumentation
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 01-kenzingen/015
+ENTITÄT: wanderweg_themenweg
 BEZEICHNUNG: Kenzinger Geschichtswege
-QUELLE: https://www.kenzinger.de/rathaus/buergernachrichten/neue-broschuere-kenzinger-geschichtswege-id_1181/ | Gemeinde-Webseite
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.kenzingen.de/gaeste/geschichtswege/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  autor: Willi Enters
-  typ: Broschüre
-  veroeffentlichung: 2013
-  inhalt: eingehende Behandlung der Geschichtswegtafeln-Themen
-  erhaeltlichkeit: Bürgerbüro des Rathauses und örtlicher Buchhandel
-  preis: 10 Euro
+  anzahl_wege: 4
+  stationen_gesamt: 64 historische Stationen
+  digitale_verfügbarkeit: interaktive Karten auf Homepage des Heimat- und Verkehrsvereins
+  gps_navigation: Standortanzeige und Navigation via Smartphone
+  wege_bezeichnungen: Stadtgeschichte, An der Stadtmauer, Haus und Geschichte, Blickpunkte in der Altstadt
+  tafeln_ersetzung_ab_2027: neue dreisprachige Tafeln mit QR-Codes (Deutsch, Englisch, Französisch)
+  gründung_vorgänger: 1989
+  neugestaltung: 2009
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 1.0
+VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 01-kenzingen/038
-ENTITÄT: publikation
-BEZEICHNUNG: Pforte (Jubiläumsband)
-QUELLE: https://www.kenzingen.de/rathaus/buergernachrichten/grossartiger-beitrag-zur-775jaehrigen-stadtgeschichte_id_3773/ | Gemeinde-Webseite
+ID: 01-kenzingen/016
+ENTITÄT: wanderweg_themenweg
+BEZEICHNUNG: Weinlehrpfad
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.kenzingen.de/gaeste/weinlehrpfad/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  herausgeber: Arbeitsgemeinschaft für Geschichte und Landeskunde Kenzingen e.V.
-  anlass: 775jähriges Stadtjubiläum 2024
-  seitenumfang: 400
-  autorenanzahl: 31
-  thema: Stadtgeschichte aus verschiedenen Blickwinkeln
-  praesentationsdatum: 16. März 2024
+  länge: ca. 4 km / 3,5 km
+  gehzeit: ca. 1 Stunde
+  aufstieg: 95 hm
+  abstieg: 57 hm
+  ausgangspunkt: Ortsausgang Kenzingen Richtung Bombach
+  thema: Reben, Wein, Landschaft, Geschichte, Geologie, Winzer
+  merkmale: Hummelbergdenkmal mit Aussichtspunkt und Aussichtsrose
+  bedeutung_fuer_ort: Themenweg über lokale Weinkultur und -geschichte
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 1.0
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 01-kenzingen/017
+ENTITÄT: denkmal
+BEZEICHNUNG: Hammerschmiede (Muckental)
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.kenzingen.de/rathaus/buergernachrichten/hinweistafel-fuer-die-historische-hammerschmiede-id_3597/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: eine der wenigen funktionstüchtigen Hammerschmieden im Schwarzwald
+  status: Kulturdenkmal
+  nutzung: Schmiedezunft Emmendingen nutzt sie zur Pflege des traditionellen Schmiedehandwerks
+  nebennutzung: Gaststätte mit regionaler Küche
+  hinweistafel: seit Juni 2023
+  superlativ: eine der wenigen funktionstüchtigen Schmieden im Schwarzwald
+  bedeutung_fuer_ort: bedeutendes Handwerksdenkmal mit Tradition
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 01-kenzingen/018
+ENTITÄT: ortschaft
+BEZEICHNUNG: Bombach
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: Bombach
+QUELLE: https://de.wikipedia.org/wiki/Kenzingen | Wikipedia
+EIGENSCHAFTEN:
+  erstmalige_urkundliche_erwähnung: 1144
+  ursprüngliche_zugehörigkeit: Kloster St. Trudbert im Münstertal
+  spätere_zugehörigkeit_13_jahrhundert: Herren auf der Kirnburg
+  neueste_zugehörigkeit: Haus Habsburg bis 1805
+  eingemeindung: 1. Dezember 1971
+  einwohnerzahl: ca. 650
+  status_in_kenzingen: kleinster Ortsteil
+  weinfest_hummelberg_seit: 1978
+  weinfest_hummelberg_zeitpunkt: 1. Augustwochenende
+  weinfest_bedeutung: über die Region hinaus bekannt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 01-kenzingen/019
+ENTITÄT: ortschaft
+BEZEICHNUNG: Hecklingen
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: Hecklingen
+QUELLE: https://de.wikipedia.org/wiki/Kenzingen | Wikipedia
+EIGENSCHAFTEN:
+  frühe_siedlung: vermutlich keltische Stämme
+  alemannische_siedlung: 6. Jahrhundert
+  namensherkunft: Leute des Haggilo oder Heggilo
+  erste_urkundliche_erwähnung: 27. Januar 1147 durch Papst Eugen III.
+  quellentext_ersterwähnung: Güterverzeichnis Kloster St. Peter, 1112, Bertold von Hakkelingen
+  herrschaften: Zähringer (12. Jahrhundert), Grafen von Freiburg, Herren von Üsenberg, Pfalzgrafen von Tübingen (durch Heirat), Graf Rudolf von Hennin (ab 1774)
+  schloss: errichtet durch Familie von Graf Rudolf von Hennin unterhalb der Burg
+  integration_baden: 1805
+  eingemeindung: 1. Januar 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 01-kenzingen/020
+ENTITÄT: ortschaft
+BEZEICHNUNG: Nordweil
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: Nordweil
+QUELLE: https://de.wikipedia.org/wiki/Kenzingen | Wikipedia
+EIGENSCHAFTEN:
+  erstmalige_urkundliche_erwähnung: 1095
+  ursprüngliche_zugehörigkeit: Kloster Alpirsbach
+  lokale_herrschaft: Herren von Üsenberg
+  reformation: Besitz fiel an Herzogtum Württemberg nach Auflösung des Klosters
+  integration_baden: 1805
+  eingemeindung: 1. Dezember 1971
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 01-kenzingen/021
+ENTITÄT: kirche
+BEZEICHNUNG: St. Barbara Kirche
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: Nordweil
+QUELLE: https://www.kenzingen.de/gaeste/sehenswertes/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  status: Pfarrkirche
+  lage: oberhalb des Ortes Nordweil
+  bauteile_15_jahrhundert: Teile
+  umbauten_und_erweiterungen: 1760, 1914
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 01-kenzingen/022
+ENTITÄT: kloster
+BEZEICHNUNG: Johanniterkloster
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.kenzingen.de/gaeste/sehenswertes/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bestand: Anfang des 15. Jahrhunderts bis 1806
+  standort: Metzgerstraße
+  nachnutzung: Gefängnis
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 01-kenzingen/023
+ENTITÄT: kloster
+BEZEICHNUNG: Paulinerkloster (Zum Heiligen Kreuz)
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.kenzingen.de/gaeste/sehenswertes/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erstnachweis: seit 1360
+  standort: Kirnhalden an der Straße Bleichheim - Freiamt
+  säkularisation: 1806
+  nachnutzung_wechselhaft: verschiedene Verwendungen
+  nutzung_heute: bruderhausDIAKONIE Seniorenzentrum Kirnhalde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 01-kenzingen/024
+ENTITÄT: infrastruktur_bahnhof
+BEZEICHNUNG: Bahnhof Kenzingen
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.kenzingen.de/wirtschaft/standort/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  strecke: Rheintalbahn, Abschnitt Basel-Offenburg
+  takt: halbstündlich
+  linien: Regional-Expresse RE7, Regionalbahnen
+  nächste_ice_halte: Freiburg (25 Minuten mit RE südlich), Offenburg (35 Minuten mit RE nördlich)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 01-kenzingen/025
+ENTITÄT: infrastruktur_fahrradverleiher
+BEZEICHNUNG: Frelo
+FACETTE: INFRA | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Kenzingen | Wikipedia
+EIGENSCHAFTEN:
+  gründung: Februar 2026
+  stationen_anzahl: 4
+  stationen_orte: Bahnhof Kenzingen, Nordweil, Bombach, Hecklingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 01-kenzingen/026
+ENTITÄT: radweg
+BEZEICHNUNG: Breisgau-Radweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Kenzingen | Wikipedia
+EIGENSCHAFTEN:
+  route: Herbolzheim über Kenzingen und Freiburg nach Breisach
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 01-kenzingen/027
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Franz Sales Meyer
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Kenzingen | Wikipedia
+EIGENSCHAFTEN:
+  geburt: 9. Dezember 1849
+  tod: 6. November 1927 in Karlsruhe
+  beruf: Aquarellmaler, Professor an der Karlsruher Kunstgewerbeschule
+  status_ehrenburger: wahr
+  verbindung_kenzingen: Sohn der Stadt, Ehrenbürger
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 01-kenzingen/028
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Nikolaus von Frauenfeld (Nikolaus von Kenzingen)
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Kenzingen | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: vor 1288 - 1344
+  amt: Bischof von Konstanz
+  verbindung_kenzingen: 1301 Kirchherr in Kenzingen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 01-kenzingen/029
+ENTITÄT: bürgermeister
+BEZEICHNUNG: Dirk Schwier
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Kenzingen | Wikipedia
+EIGENSCHAFTEN:
+  amtszeit_ab: 1. Juni 2024
+  wahl: Stichwahl am 3. März 2024
+  stimmenanteil: 55,5 Prozent
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 01-kenzingen/030
+ENTITÄT: bürgermeister_vorgänger
+BEZEICHNUNG: Matthias Guderjan
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.kenzingen.de/rathaus/buergernachrichten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  amtszeit: 2000-2024
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 01-kenzingen/031
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Vinkovci (Kroatien)
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Kenzingen | Wikipedia
+EIGENSCHAFTEN:
+  gründung_partnerschaft: 8. Juli 2007
+  land: Kroatien
+  austausch: regelmäßige gemeinsame Veranstaltungen und Austausche
+  präsenz_auf_stadtfest: Gäste aus Vinkovci anwesend
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 01-kenzingen/032
+ENTITÄT: infrastruktur_betrieb
+BEZEICHNUNG: Netze BW Regionalzentrum Rheinhausen
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: OpenStreetMap (ZEUGEN)
+EIGENSCHAFTEN:
+  gründung: seit 1921
+  aufgabe: Betrieb und Instandhaltung der Straßenbeleuchtung seit 1. Januar 2020
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 01-kenzingen/033
+ENTITÄT: charakteristikum_aussichtspunkt
+BEZEICHNUNG: Hummelbergdenkmal / Aussichtspunkt Hummelberg
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.kenzingen.de/gaeste/weinlehrpfad/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: am Weinlehrpfad
+  ausstattung: Aussichtsrose
+  bedeutung_fuer_ort: markanter Punkt des Weinlehrpfads mit Aussicht
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85

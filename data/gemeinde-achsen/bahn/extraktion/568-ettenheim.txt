@@ -1,0 +1,1470 @@
+ENTITÄT: ort
+BEZEICHNUNG: Ettenheim
+FACETTE: LAGE | GESCHICHTE | ALLTAG | FREIZEIT | INFRA | POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Stadt im Süden des Ortenaukreises in Baden-Württemberg im Regierungsbezirk Freiburg
+  lage: Übergang von Rheinebene zum Schwarzwald, südlichste Stadt des Ortenaukreises in der Rheinebene
+  entfernung_freiburg_km: 35
+  entfernung_offenburg_km: 30
+  entfernung_strassburg_km: 45
+  namenszusatz: Barockstadt
+  namenszusatz_seit: 2022
+  gewässer: Ettenbach
+  bedeutung_fuer_ort: rechtsrheinischer Mittelpunkt des Bistums Straßburg für viele Jahrhunderte; später "Rohanstadt" durch Kardinal Rohan
+  ortstyp: Barockstadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Ettenheim
+FACETTE: GESCHICHTE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründer_1: Herzog Ettiko II.
+  gründer_1_todesjahr: 712
+  gründer_2: Eddo (auch Etto oder Heddo)
+  gründer_2_beschreibung: bedeutender Straßburger Bischof, errichtete Kloster Ettenheimmünster
+  gründer_2_amtszeit: 734-775
+  erste_urkundliche_erwähnung: zwischen 810 und 900 im Verbrüderungsbuch des Klosters St. Gallen
+  marktrecht_erhalt: 12. Jahrhundert
+  stadtrecht_jahr: 1302 bis 1304
+  stadtrech_bischöfe: Friedrich I. von Straßburg und König Albrecht I.
+  spital_gegründet: 1452
+  spital_funktion: Pfründnerheim, Krankenhaus, Unterstützung Armer und Obdachlosen, Schulkinder
+  spital_abbruch: 1781
+  spital_neubau: 1786
+  bauernkrieg_beteiligung: 1525 Bauern um die Stadt empört sich
+  bauernkrieg_haltung: Ettenheimer halten sich von offener Parteinahme unter Einfluss Straßburger Vogt zurück
+  hugenottenkriege_rolle: 1569 Musterungsplatz des Prinzen von Oranien
+  reformation_einfluss: 1592 bis 1604
+  reformation_folge: Stadt wird zeitweilig evangelisch
+  brand_datum: 25. August 1637
+  brand_verursacher: Bernhard von Weimar
+  brand_folge: Nur wenige Gebäude überstehen den Brand; lange Zeit liegt die Stadt öd und leer
+  zunftordnung_neue: 1716
+  rathaus_fertigstellung: 1757
+  barockkirche_baubeginn: 1768
+  barockkirche_erster_gottesdienst: 1771
+  barockkirche_konsekration: 1782
+  schulhaus_neubau: 1776
+  schulhaus_grund_abriss: 1766 Alte Schule wegen des Kirchenbaues abgebrochen
+  krisenphase_grund: Alte Schule musste 1766 wegen des Kirchenbaues abgebrochen werden
+  bewohner_1695: genauigkeit: ca., wert: 720
+  bürger_1695: 184
+  bezirksamt_sitz_bis: 1924, beginn: 1809
+  badische_revolution_rolle: 1848 bis 1849 wichtiger Stützpunkt
+  badische_revolution_folge: Nach dem Aufstand besetzen preußische Truppen zwei Jahre die Stadt
+  bahnverbindung_nebenbahn: 1893 "Bähnle" (Nebenbahn Kappel-Ettenheimmünster) in Betrieb genommen
+  elektrizität_installation: 1905 bis 1914 elektrisches Licht in Stadt und Ettenheimweiler installiert
+  französische_besetzung_datum: 19. April 1945
+  krankenhaus_bau: 1950 bis 1951
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.98
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Ettenheim
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  bürgermeister_seit_1995: Bruno Metz
+  bürgermeister_amtszeit_metz: 32 Jahre
+  bürgermeister_neu_gewählt: Alexander Ruchti
+  bürgermeister_wahl_ruchti_datum: 25. Oktober 2026
+  stadtrat_mitgliederzahl: 24 Mitglieder plus Bürgermeister
+  bürgermeister_stimmrecht: ja
+GUELTIG_AB: 2026
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Ettenheim
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  städtepartnerschaft_1: Benfeld, Elsass, Frankreich
+  städtepartnerschaft_1_seit: 1970
+  städtepartnerschaft_2: Avelgem, Flandern, Belgien
+  städtepartnerschaft_2_seit: 1976
+  städtepartnerschaft_3: Castelló d'Empúries, Katalonien, Spanien
+  städtepartnerschaft_3_seit: 2000
+  städtepartnerschaft_4: Vilkhovetska, Ukraine
+  städtepartnerschaft_4_typ: Solidaritätspartnerschaft
+  städtepartnerschaft_4_seit: 2023
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Altdorf
+FACETTE: GESCHICHTE | ALLTAG | FREIZEIT
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eingemeindungsdatum: 01.01.1975
+  beschreibung: älteste Ansiedlung, die Römer zu schätzen wussten
+GUELTIG_AB: 1975
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Wallburg
+FACETTE: GESCHICHTE | ALLTAG | FREIZEIT
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eingemeindungsdatum: 01.07.1971
+GUELTIG_AB: 1971
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Münchweier
+FACETTE: GESCHICHTE | ALLTAG | FREIZEIT
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eingemeindungsdatum: 01.12.1971
+GUELTIG_AB: 1971
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Ettenheimmünster
+FACETTE: GESCHICHTE | ALLTAG | FREIZEIT
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eingemeindungsdatum: 01.12.1971
+GUELTIG_AB: 1971
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Ettenheimweiler
+FACETTE: LAGE | ALLTAG | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Dorf, gehört zur Stadt Ettenheim in den Grenzen von 1970
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Kardinal Louis René Édouard de Rohan-Guéméné
+FACETTE: GESCHICHTE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte/kardinal-rohan | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburtsdatum: 25. September 1734
+  todesjahr: 1803
+  sterbedatum: 16. Februar 1803
+  sterbort: Ettenheim
+  sterbort_details: Ettenheimer Amtshaus, 2. Stock, Krankenzimmer
+  beisetzung: Chor der Ettenheimer Stadtpfarrkirche
+  titel: Prince de Rohan-Guéméné
+  titel_2: Kardinal
+  titel_3: Fürstbischof von Straßburg
+  titel_4: Grand-Aumônier de France
+  amtsperiode_bischof_straßburg: ab 11. März 1779
+  abtei_chaise_dieu_jahr: 1756
+  koadjutor_jahr: 22. November 1759
+  bischof_canopolis_weihe: 1759
+  abtei_mont_majour_jahr: 1761
+  akademie_frankreich_aufnahme: 11. Juni (Jahr nicht genannt, vermutlich 1770)
+  botschafter_wien_amtszeit: 6. Januar 1772 bis Abberufung
+  kardinalshut_erhalt: 1. Juli 1778
+  halsbandaffäre_Jahr: 1785
+  halsbandaffäre_folge: Verlust des größten Teils seiner Titel
+  flucht_frankreich_datum: 13. Juli 1790
+  residenz_ettenheim_beginn: Juli 1790
+  residenz_ettenheim_grund: Französische Revolution, Besitzungen im rechtsrheinischen Teil
+  residenz_ettenheim_umbau: Ettenheimer Amtshaus wurde zum provisorischen bischöflichen Palais umgebaut
+  priester_emigranten_juli_1791: 17 Geistliche in der Nacht 29. Juli 1791
+  priester_september_1791: 50 Priester Anfang September
+  priester_oktober_1791: 117 Priester
+  priester_messen_täglich: 30 bis 40 Messen täglich gelesen an Altären der Stadt
+  truppenunterbringung_märz_1791: Wirte des Oberamtes und Kloster Ettenheimmünster konsultiert
+  truppen_märz_1791: 500 stationierte Männer am 26. März
+  truppen_juli_1791: über 1800 Soldaten im Oberamt
+  truppen_abzug: März 1792 auf Druck Anliegerstaaten
+  französische_kriegserklärung: 20. April 1792
+  flucht_rhein_überquerung: 20. Juni 1796
+  flucht_aufenthaltsorte: Baden (Schweiz), 1799 Regensburg, 1801 St. Pölten
+  rückkehr_nach_lunéville: 9. Februar 1801
+  alter_bei_rückkehr: 67 Jahre
+  bischofswürde_änderung_1802: behielt als Bischof lediglich die Ortenau
+  fürstliche_macht_änderung_1802: als Fürst nur noch Oberämter Oberkirch und Ettenheim
+  oberamt_besetzung_datum: 27. November 1802
+  oberamt_besetzung_grund: Reichsdeputationshauptschluss, Markgraf Baden besetzt Besitzungen
+  krankheit: Influenzaepidemie Herbst 1802
+  bedeutung_fuer_ort: prägt Bild und Selbstverständnis als "Rohanstadt"
+  nachlass_stadtteile: Büste im Bürgersaal, Gobelin für Festtage in der Kirche
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1734
+GUELTIG_BIS: 1803
+VERTRAUEN_EXTRAKTION: 0.98
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Herzog Louis Antoine Henri de Bourbon-Condé, duc d'Enghien
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: letzte Hoffnung der Anhänger der Monarchie in Frankreich, Bourbonen-Nachfahre
+  aufenthaltsort: Ettenheim
+  ereignis_datum: Nacht zum 15. März 1804
+  ereignis_typ: Entführung auf Befehl Napoleons
+  ereignis_transport_ziel: Paris
+  ereignis_folge: Schauprozess und Erschießung
+  völkerrechtsbruch: ja
+  bedeutung: löste europaweite Empörung aus, verewigt Ettenheim in der Weltgeschichte
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 1804
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: St. Bartholomäus
+FACETTE: GESCHICHTE | KULTUR | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  typ: Pfarrkirche
+  stil: Barock
+  baubeginn: 1768
+  erster_gottesdienst: 1771
+  konsekration: 1782
+  architekt: Franz Joseph Salzmann
+  orgel: historisches Gehäuse von Johann Ferdinand Balthasar Stieffell
+  bemerkenswert: Pfarrkirche St. Bartholomäus in Ettenheim
+  bedeutung_fuer_ort: Christlicher Mittelpunkt der barocken Stadt
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1768
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: St. Landelin
+FACETTE: GESCHICHTE | KULTUR | FREIZEIT
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte/kloster-ettenheimmuenster | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Wallfahrtskirche
+  ortsteil: Ettenheimmünster
+  baubeginn: 1687
+  baubeginn_grund: Stiftung unter Abt Maurus Geiger
+  wallfahrt_erste_erwähnung: 1183 in Straßburger Urkunde
+  wallfahrt_grund: Mönche des hl. Benedikt gewährten Pilgern Gastfreundschaft
+  quellen: entspringen am Platz, wo die Hütte des hl. Landelin stand und wo er getötet wurde
+  quellen_heilkraft: aus Martyrium des hl. Landelin
+  bedeutung_fuer_ort: Wallfahrtsziel seit Mittelalter
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1687
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: St. Marien
+FACETTE: GESCHICHTE | KULTUR | FREIZEIT
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/strassennamen-erklaert/bei-der-kirche-ortsteil-ettenheimweiler | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Filialkirche
+  ortsteil: Ettenheimweiler
+  baujahr: 1824 bis 1826
+  vorgänger_kapelle_erste_erwähnung: 1509
+  vorgänger_kapelle_abriss: 1806 wegen Baufälligkeit
+  vorgänger_kapelle_ausstattung: spätgotische Madonna "zur Weyden"
+  baustoff_quelle: Steine und Eisen aus Orangeriegebäude des Klosters Ettenheimmünster
+  portal_ursprung: prächtige Portal der Orangerie 1772 von Klosterbruder Aegidius Butsch geschaffen
+  portal_motiv: Orangenbäumchen aus umwundenen Kübeln, Büste des hl. Landelin, Wappen Abt Augustin Dornbluet (1740-1774)
+  innenraum_umbau_1979: bronzene Altarwand mit Tabernakel
+  innenraum_umbau_2008: Gemälde von Rudolf Vogt (1903-1964) aus München 1926, Kopie nach José Antolínez (1635-1675)
+  marienstatue: barocke Marienstatue circa 1750
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1824
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: Heiligen Kreuz
+FACETTE: GESCHICHTE | KULTUR | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  typ: Pfarrkirche
+  ortsteil: Münchweier
+  baujahr: 1828 bis 1829
+  stil: Klassizismus
+  architekt: Hans Voß
+  architekt_lehrer: Friedrich Weinbrenner
+  architektur: typisch für Klassizismus in Baden, bildhaft schmuckarm, Fassaden auf monumentale Wirkung berechnet
+  kontext: Kontrast zu umgebenden Fachwerkbauten
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1828
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: kloster
+BEZEICHNUNG: Ettenheimmünster
+FACETTE: GESCHICHTE | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  gründer: Bischof Eddo (Etto) von Straßburg
+  gründungsjahr: 734
+  kloster_name: Ethenheim
+  beschreibung: errichtet auf Eigengut
+  architekten_kirche: Peter Thumb (Klosterkirche)
+  klosterkirche_status: seit 19. Jahrhundert abgebrochen und nicht mehr existent
+  bedeutung_fuer_ort: Urkloster und Gründung Ettenheims
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 19. Jahrhundert
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Ettenheimer Museum
+FACETTE: KULTUR | FREIZEIT
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/museum+_+weinmuseum | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Gewölbekeller des "Haus der Vereine"
+  adresse: Westliche Ringstraße 31, 77955 Ettenheim
+  thema: wichtigste Stationen in der Geschichte der Stadt
+  träger: Förderkreis Museum e.V.
+  träger_kontakt: Thomas Dees, Freiburger Straße 7, Tel 07822 3984
+  stadt_träger: Stadt Ettenheim
+  ausstattung: zahlreiche Exponate, Fundstücke und Dokumente
+  vorgänger_gebäude: bis 1927 Amtsgefängnis und herrschaftlicher Fruchtspeicher
+  vorgänger_gebäude_jahr_fruchtspeicher: erbaut 1812
+  vorgänger_gebäude_gefängnis: um 1841 bis 1927 als Gefängnis genutzt
+  vereine: örtliche Vereine heute untergebracht
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Weinmuseum Jäger
+FACETTE: KULTUR | FREIZEIT | ALLTAG
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/museum+_+weinmuseum | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Weinmuseum
+  betreiber: Weingut Jäger
+  betreiber_adresse: Tutschfelder Straße 8, 77955 Ettenheim
+  betreiber_telefon: 07822 5143
+  betreiber_email: info@weingut-jaeger.de
+  betreiber_web: https://www.weingut-jaeger.de
+  lage: ehemaliger Holzfasskeller
+  lage_früher: Weinfasskeller von Hans-Peter Jäger ab 1970
+  thema: Wein und Handwerk des Winzers
+  gründer_sammlung: Winzer Joachim Jäger
+  exponate_quelle: Küfermeister Berthold Jäger (Onkel) stellte Großteil zur Verfügung
+  einrichtung: Schwiegersohn Alexander, Tisch aus alten Weinfässern
+  ausstattung: funktionstüchtige Hausbrennerei mit über 100 Jahre alten Teilen
+  brennerei_besonderheit: "Nur noch zwei Brennereien in Baden-Württemberg" mit diesem alten Brennsystem
+  betriebsgründung: Uropa vor 145 Jahren (ca. 1881)
+  betriebsursprung: Streuobstwiesen, Tierhaltung, Tabakanbau, Weinbau
+  betriebsmarketing: traditionelle Vermarktung
+  dokumente: unterzeichnete Dokumente aus 1938
+  moderne_ausrichtung: Streuobstwiese weitgehend der Natur überlassen
+  öffnung: ganzjährig mit vorheriger Anmeldung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: bad
+BEZEICHNUNG: Freibad Ettenheim
+FACETTE: FREIZEIT
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/aktiv-in-ettenheim/schwimmen/foerderverein-schwimmbad-ettenheim | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Freibad
+  förderverein: Förderverein Schwimmbad Ettenheim
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: aussichtsturm
+BEZEICHNUNG: Heubergturm
+FACETTE: FREIZEIT | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  höhe_turm: 12,5 m
+  höhe_berg: 282 m
+  standort_berg: Heuberg
+  standort_region: südwestlich des Ortes in den Weinbergen
+  erbaut: 1969 vom Schwarzwaldverein
+  renovierung: 1997
+  sicherheitsanpassung: 2010 und 2011
+  aussichtsplattform_einrichtung: seit Ende September 2011 Panoramatafeln
+  panorama: 360-Grad-Panoramablick auf Vogesen, Kaiserstuhl, Schwarzwald und Vorbergzone
+  fuße_des_turmes: Ausflugslokal
+  bedeutung_fuer_ort: bekannter Ausflugspunkt und Wahrzeichen der Weinlandschaft
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1969
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: windpark
+BEZEICHNUNG: Regio-Windpark Ettenheim
+FACETTE: INFRA | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  standort_berg: Schindlenbühl
+  standort_höhe: 486 m
+  standort_region: östlich des Ortes
+  aussichtsturm: Windkraft Aussichtsturm
+  aussichtsturm_höhe: 29 m
+  erschließung: Windpark-Rundweg
+  rundweg_start: Wandererparkplatz "Brudergartenhütte" zwischen Münchweier und Wallburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: garten
+BEZEICHNUNG: Prinzengarten
+FACETTE: KULTUR | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  lage: gegenüber dem Ringsheimer Tor im Westen des historischen Stadtkerns
+  grenzen_ost: Straße "Im Pfaffenbach"
+  grenzen_nord: "Thomasstraße"
+  nutzung: Veranstaltungen das ganze Jahr über
+  denkmal: Enghien-Gartenpavillon (Kulturdenkmal)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Sagenrundweg Klosterdorf Rundweg
+FACETTE: FREIZEIT | LAGE
+ORTSTEIL_BEZUG: Münchweier
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/aktiv-in-ettenheim/wandern/sagenrundwege | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  nummer: 31
+  länge: 11 km
+  start: Rathaus Münchweier
+  charakter: Themenrundwanderweg mit Sagen und Mythen
+  projekt: Ortenauer Sagenrundwege
+  projekt_träger: Tourismusabteilung Ortenaukreis
+  kooperation: Kommunen und Naturpark Schwarzwald Mitte/Nord
+  tafeln: Gespenstertafeln an Sagenschauplätzen mit Geschichten
+  highlights: Aussichtspunkte und Plätze
+  weg_typ: teilweise auf Qualitätsweg "Naturerlebnis​weg"
+  routen_plattformen: Outdooractive, Komoot
+  einführung: seit 2019
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2019
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Sagenrundweg St. Landelin
+FACETTE: FREIZEIT | LAGE
+ORTSTEIL_BEZUG: Ettenheimmünster
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/aktiv-in-ettenheim/wandern/sagenrundwege | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  nummer: 30
+  charakter: lange, waldreiche Wanderung durch idyllischen Dörlinbacher Grund
+  route: über Totenruhenstein hinauf zum Streitberg, vorbei an ehemaligen Gisenburg zur Pyramide
+  pfade: teilweise schmale Pfade
+  projekt: Ortenauer Sagenrundwege
+  routen_plattformen: Outdooractive, Komoot
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Breisgauer Weinweg
+FACETTE: FREIZEIT | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Fernwanderweg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Badischer Jakobusweg (südlicher Teil)
+FACETTE: FREIZEIT | LAGE | KULTUR
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: religiöser Pilgerpfad
+  bedeutung_fuer_ort: Ettenheim liegt auf dieser Route
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Badischer Weinradweg
+FACETTE: FREIZEIT | LAGE | INFRA
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  typ: Landes-Radfernweg
+  status: Alltagsroute aus dem Radnetz Baden-Württemberg
+  startpunkt: Grenzach-Wyhlen am Hochrhein
+  reiseroute: über Freiburg, Karlsruhe und Heidelberg
+  zielpunkt: Laudenbach im Norden Baden-Württembergs
+  verbindungen: sieben der neun badischen Weinanbaugebiete untereinander verbunden
+  route_ettenheim: von Kenzingen über Tutschfelden kommend ins Stadtgebiet, über Ettenheimweiler, am Osten der Kernstadt und Münchweier vorbei, über Wallburg Richtung Kippenheim und Lahr
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Oberrhein Römerradweg
+FACETTE: FREIZEIT | LAGE | KULTUR
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/aktiv-in-ettenheim/radfahren/roemer+radweg | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  länge: 200 km
+  einrichtung: seit 2018
+  strecke_start: Grenzach-Wyhlen
+  strecke_ende: Offenburg
+  befahrbar: beide Richtungen
+  thema: bedeutendste Plätze römischer Vergangenheit
+  zeit_bezug: Römerzeit 1. bis 5. Jahrhundert n. Chr.
+  region_zugehörigkeit: Oberrhein-Gebiet gehörte zum römischen Weltreich
+  attraktionen: Museen mit Originalfunden, sichtbare Ruinen aus römischer Vergangenheit
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2018
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Niederwald-Route
+FACETTE: FREIZEIT | LAGE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Radwanderweg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Kaiserbergtour
+FACETTE: FREIZEIT | LAGE | ALLTAG
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/aktiv-in-ettenheim/wandern/weinwanderwege | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  länge: fast 20 km
+  form: liegend Acht
+  route: wunderschöne Reblandschaft und Streuobstwiesen rund um den Heubergturm
+  gemeinden: Ettenheim, Ringsheim, Herbolzheim
+  aussicht: traumhafte Fernsichten in Rheinebene und Schwarzwald, bis zu Vogesen und Straßburger Münster bei klarer Sicht
+  aktivitäten: Handwerk Winzer beobachten, Tier- und Vogelwelt bewundern, Wanderung durch Hohlgasse
+  möglichkeiten: als Tagestour oder in Teilen wandern
+  jubiläum_wandertag: seit 2021 am 3. Oktober
+  wandertag_charakter: gemeindeübergreifend, autofreie Wege, Stationen, Verkostungen
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2021
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: weinlehrpfad
+BEZEICHNUNG: Weinlehrpfad Kaiserberg
+FACETTE: FREIZEIT | LAGE | ALLTAG | KULTUR
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/aktiv-in-ettenheim/wandern/weinwanderwege | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: rund um Heubergturm
+  beschreibung: spannende Entdeckungstour zu Weinbau, Winzerarbeiten und Rebsorten
+  infotafeln: ja
+  highlight: Rebsortengarten mit circa 85 verschiedenen Traubensorten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: landschaft
+BEZEICHNUNG: Kaiserberg
+FACETTE: LAGE | FREIZEIT | ALLTAG
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/aktiv-in-ettenheim/wandern/weinwanderwege | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Reblandschaft mit Terrassen
+  verbindung: Gemeinden Ettenheim, Ringsheim und Herbolzheim
+  erschließung: idyllische Hohlwege, Panoramawege, landschaftliche Terrassen und Gassen
+  charakter: Weinbauregion mit Streuobstwiesen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: burg
+BEZEICHNUNG: Gisenburg
+FACETTE: GESCHICHTE | FREIZEIT | KULTUR
+ORTSTEIL_BEZUG: Ettenheimmünster
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/strassennamen-erklaert/gisenburgweg-ortsteil-ettenheimmuenster | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: sagenumwobene Burg
+  legend_erste_erwähnung: Klosterannalen Ettenheimmünster im Zusammenhang mit Landelinslegende
+  legende_protagonist: heidnischer Adliger Giseko
+  legende_ereignis: Giseko befahl seinem Jäger die Ermordung des hl. Landelin
+  legende_darstellung_künstler: Maler Anton Morath (1718-1783) in Deckengemälden
+  legende_darstellung_quelle: Deckenfresko im Chorraum der St. Landelinkirche
+  legende_darstellung_anzahl_gemälde: 3 großen zentralen Hauptgemälde plus 7 der 14 kleineren Nebenbilder
+  legende_darstellung_bemerkung: künstlerische Fantasie, nicht realistische Darstellung
+  steine_verwendung: später Steine der Burg für Klosterbau verwendet
+  gelände_spuren: terrassenartiges Plateau und Steinblöcke in Steilhang
+  befestigungen: zwei Halsgräben mit dahinterliegende Wälle
+  mauerreste: keine auffindbar
+  geschichte_ungewiss: im Dunkeln
+  vermutungen: vorchristliche keltische Anlage, befestigter Römerturm, Fliehburg der frühen Alemannen
+  frühgeschichte: kleine Schutzanlagen aus Holz-Lehm-Mauern, daher heutiges Fehlen Mauerreste nicht verwunderlich
+  entstehung_möglichkeit: alter Höhenweg, der Rheintal mit Gutachtal verbunden
+  gisenhof: 1 km von Gisenburg entfernt
+  gisenhof_zugehörigkeit: Mittelalter Abtei, nach 1803 Badisches Großherzogtum
+  gisenhof_verpachtung: mehrmals verpachtet nach Säkularisation
+  gisenhof_abbruch: 1864 Gebäude abgebrochen und aufgeforstet
+  münzfunde_1723: goldene und silberne römische Münze von Andreas Bilhartz, Schmied und Bürger
+  münzfunde_1811: frühmittelalterliche Silberbrakteaten am 1. April 1811
+  volkssagen_dundersplatz: Stelle auf dem Höhenrücken hinter Gisenburg
+  volkssagen_dundersplatz_deutung: Donnersplatz, dumpfer Ton beim Stampfen
+  volkssagen_unterirdisch: vermutete Höhle und unterirdische Gemächer
+  volkssagen_kloster_gang: unterirdischer Gang vom Kloster hergeleitet
+  volkssagen_funktion: Versteck in Kriegszeiten, heimliche Wohnung von Äbten und Mönchen
+  bedeutung_fuer_ort: mythologischer und archäologischer Ort
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Bischof Eddo
+FACETTE: GESCHICHTE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  auch_genannt: Etto oder Heddo
+  titel: bedeutender Straßburger Bischof
+  amtszeit: 734 bis 775
+  handlung: errichtete das Kloster Ettenheimmünster wieder
+  bedeutung_fuer_ort: gilt als Mitgründer Ettenheims
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 734
+GUELTIG_BIS: 775
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: persönlichkeit
+BESCHREIBUNG: Herzog Ettiko II.
+FACETTE: GESCHICHTE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  nationalität: Elsässisch
+  titel: Herzog
+  todesjahr: 712
+  bedeutung_fuer_ort: gilt als Gründer Ettenheims
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 712
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: verein
+BEZEICHNUNG: FSV Altdorf
+FACETTE: FREIZEIT | ALLTAG
+ORTSTEIL_BEZUG: Altdorf
+QUELLE: https://www.ettenheim.de/nachrichten/fsv-altdorf-blickt-auf-ein-jahrhundert-vereinsgeschichte-zurueck | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Fußballverein
+  gegründet_erste_mal: circa 1926 (100 Jahre vor 2026)
+  gründungen_1930er: 3x gegründet und aufgelöst wegen politischer Zwänge oder Spielermangel
+  neugründung_nach_krieg: 1948
+  sportplatz_suche: langwierig
+  sportplatz_bau: 1974 bis 1975
+  clubheim_bau: 1974 bis 1975
+  spielgemeinschaft: mit SV Ettenheimweiler seit unbekannt
+  bedeutung_fuer_ort: "wichtige Visitenkarte der Stadt", "gesellschaftliches Leben", "Gemeinschaftssinn und Zusammenhalt", "Integrationleistung" (Dancing Company erwähnt)
+  jubiläum_feste: 100-jähriges Bestehen Jubiläum gefeiert
+  bestandteile: historische Fotoausstellung, 60-Seiten-Broschüre Vereinsgeschichte
+  umrahmt_musikalisch: Formation der Musikkapelle Altdorf unter Wolfgang Spengler
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1926
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: narrenzunft
+BEZEICHNUNG: Wilde Christen
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Wallburg
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/strassennamen-erklaert/herrenhalde-ortsteil-wallburg | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  spitzname_ursprung: 1744 Lehensstreit zwischen Wallburg und Kloster Ettenheimmünster um Heuzehnt in Riedmatten
+  spitzname_ursprung_detail: Wallburger sollen tätlich gegen Mönche vorgegangen sein, die im Brudergarten ihr Brevier beteten
+  spitzname_stolz: tragen Namen offensichtlich mit Stolz
+  bedeutung_fuer_ort: Identität und Fastnachtstraditione Wallburgs
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: betrieb
+BEZEICHNUNG: Klostermühle Ettenheimmünster
+FACETTE: ALLTAG | INFRA
+ORTSTEIL_BEZUG: Ettenheimmünster
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Mühle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: betrieb
+BEZEICHNUNG: Sägemühle Weisbach
+FACETTE: ALLTAG | INFRA
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Sägemühle
+  seit: vor Mittelalter
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.70
+
+---
+
+ENTITÄT: betrieb
+BEZEICHNUNG: Brennerei Burger
+FACETTE: ALLTAG | FREIZEIT
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Brennerei
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: brauerei
+BEZEICHNUNG: Brauerei Weber
+FACETTE: ALLTAG
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Brauerei
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: weingut
+BEZEICHNUNG: Weingut Jäger
+FACETTE: ALLTAG | KULTUR | FREIZEIT
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/museum+_+weinmuseum | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  betreiber_winzer: Joachim Jäger
+  betreiber_adresse: Tutschfelder Straße 8, 77955 Ettenheim
+  betreiber_telefon: 07822 5143
+  betreiber_email: info@weingut-jaeger.de
+  betreiber_web: https://www.weingut-jaeger.de
+  betriebsgründung_uropa: vor 145 Jahren (ca. 1881)
+  betriebsursprung: Streuobstwiesen, Tierhaltung, Tabakanbau, Weinbau
+  betriebsmarketing: traditionelle Vermarktung
+  museum: Weinmuseum mit Sammlung antiker Exponate
+  museum_geschichte_sammler: Winzer Joachim Jäger
+  museum_geschichte_sammlung_grund: Andenken an vergangene Zeiten
+  museum_geschichte_kunsthandwerk: Küfermeister Berthold Jäger (Onkel) stellte Großteil zur Verfügung
+  museum_lage: ehemaliger Holzfasskeller
+  museum_tisch: Tisch aus alten Weinfässern
+  museum_attraktion: funktionstüchtige Hausbrennerei mit über 100 Jahre alten Teilen
+  museum_sonderheit: "Nur noch zwei Brennereien in Baden-Württemberg" mit diesem alten Brennsystem
+  museum_dokumente: unterzeichnete Dokumente aus 1938
+  moderne_ausrichtung: Streuobstwiese weitgehend der Natur überlassen
+  bedeutung_fuer_ort: Produktbetrieb mit überörtlicher Bekanntheit der Marke
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: weingut
+BEZEICHNUNG: Weingut Weber
+FACETTE: ALLTAG
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Weingut
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: seilerei
+BEZEICHNUNG: Seilerei Frey
+FACETTE: ALLTAG | INFRA
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  gegründet: 1780
+  status: noch heute bestehend
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1780
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Flugplatz Altdorf-Wallburg
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Altdorf / Wallburg
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Verkehrslandeplatz
+  bedeutung_fuer_ort: Verkehr
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesautobahn 5
+FACETTE: INFRA | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  anschlussstelle: 57a bei Ettenheim
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesstraße 3
+FACETTE: INFRA | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  strecke: Buxtehude bis Weil am Rhein
+  verlauf: durch Gemarkung von Ettenheim
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Lokalbahn Rhein-Ettenheimmünster
+FACETTE: INFRA | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  betrieb: 1893 bis 1966
+  betrieb_name_lokal: "Bähnle" (Nebenbahn)
+  netz_verbindung: Schienennetz Ortenaukreis
+  folge_einstellung: heute Zuganbindung im Nachbarort Orschweier gegeben
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1893
+GUELTIG_BIS: 1966
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Amtsgericht Ettenheim
+FACETTE: INFRA | POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  zugehörigkeit_landgericht: Freiburg
+  zugehörigkeit_oberlandesgericht: Karlsruhe
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur
+BESCHREIBUNG: Rathaus Ettenheim
+FACETTE: INFRA | POLITIK
+QUELLE: https://www.ettenheim.de | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  adresse: Rohanstraße 16, 77955 Ettenheim
+  fertigstellung: 1757
+  telefon: +49 7822 432-0
+  fax: +49 7822 432-999
+  email: stadtverwaltung@ettenheim.de
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1757
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: spital
+BEZEICHNUNG: Spital Ettenheim
+FACETTE: GESCHICHTE | INFRA
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gegründet: 1452 durch eine Stiftung
+  funktion: Pfründnerheim und Krankenhaus
+  funktion_zusatz: unterstützte Arme, Obdachlose (durch eine "Suppenanstalt") und Schulkinder
+  alt_gebäude_abbruch: 1781
+  neues_gebäude_einweihung: 1786
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1452
+GUELTIG_BIS: unbekannt
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Krankenhaus Ettenheim
+FACETTE: INFRA
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baubeginn: 1950
+  bauende: 1951
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1951
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Wasserversorgung Wallburg
+FACETTE: INFRA | GESCHICHTE
+ORTSTEIL_BEZUG: Wallburg
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/strassennamen-erklaert/brunnenstrasse-ortsteil-wallburg | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  dorfbrunnen_1: alter Brunnen in Brunnenstraße
+  dorfbrunnen_2: Brunnen in Dorfmitte wenige Meter von Kirche St. Arbogast entfernt
+  wasserleitungen_verlegt: 2. Hälfte des 19. Jahrhunderts
+  wasserreservoir: großes am Ortsrand von Wallburg, am Ende der Brunnenstraße
+  wasserreservoir_funktion: deckt Wasserbedarf des Dorfes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: berg
+BEZEICHNUNG: Heuberg
+FACETTE: LAGE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/aktiv-in-ettenheim/wandern/weinwanderwege | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  höhe: 282 m
+  region: südwestlich von Ettenheim in den Weinbergen
+  besonderheit: Aussichtsturm und Weinlehrpfad
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: berg
+BEZEICHNUNG: Gierifuß
+FACETTE: LAGE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  höhe: 517 m
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: berg
+BEZEICHNUNG: Schindlenbühl
+FACETTE: LAGE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  höhe: 488 m
+  besonderheit: Windpark mit Aussichtsturm
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: berg
+BEZEICHNUNG: Brosmerhöhe
+FACETTE: LAGE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Aussichtspunkt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: gewässer
+BEZEICHNUNG: Sulzbach
+FACETTE: LAGE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Bach durch Ettenheim
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: gewässer
+BEZEICHNUNG: Litschentalbach
+FACETTE: LAGE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Bach durch Ettenheim
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: gewässer
+BEZEICHNUNG: Ettenbach
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Fließgewässer
+  verlauf: fließt durch Ettenheim
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Naturpark Schwarzwald Mitte/Nord
+FACETTE: LAGE | KULTUR
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: umgibt Ettenheim und trägt Natur- und Tourismusprojekte wie Sagenrundwege
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Saure Matten
+FACETTE: LAGE | KULTUR
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Naturschutzgebiet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Dörlinbacher Grund - Münstergraben
+FACETTE: LAGE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Naturschutzgebiet
+  schutzgebiet_since: 2006
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2006
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: landschaft
+BEZEICHNUNG: Rheinebene
+FACETTE: LAGE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Landschaftsform, in die Ettenheim eingebettet ist
+  aussicht: Fernsicht von Aussichtsturmen über die Rheinebene
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: landschaft
+BEZEICHNUNG: Schwarzwald
+FACETTE: LAGE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Osten von Ettenheim
+  beschreibung: Vorgebirgslandschaft des Schwarzwalds, gibt Ettenheim mit Ortsteilen Geborgenheit
+  aussicht: Fernsicht von Aussichtsturmen auf den Schwarzwald
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: denkmal
+BEZEICHNUNG: Helgenstöckle
+FACETTE: KULTUR
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Denkmal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: denkmal
+BEZEICHNUNG: Kriegerdenkmal
+FACETTE: KULTUR | GESCHICHTE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Denkmal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: denkmal
+BEZEICHNUNG: Kreuzstein
+FACETTE: KULTUR
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Denkmal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: denkmal
+BEZEICHNUNG: Pyramide
+FACETTE: KULTUR
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Denkmal
+  bedeutung: Sagenschauplatz auf Sagenrundweg St. Landelin
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: springquelle
+BEZEICHNUNG: Kocherhofbrunnle
+FACETTE: LAGE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Quelle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: springquelle
+BEZEICHNUNG: Brudergartenbrünnle
+FACETTE: LAGE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Quelle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: springquelle
+BEZEICHNUNG: Bruderdobel-Brunnen
+FACETTE: LAGE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Quelle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: springquelle
+BEZEICHNUNG: Landelinsquellen
+FACETTE: LAGE | KULTUR | GESCHICHTE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte/kloster-ettenheimmuenster | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: heilige Quellen
+  lage: entspringen am Platz, wo die Hütte des hl. Landelin stand und wo er getötet wurde
+  heilkraft: fortwirkende Heilkraft aus Martyrium des hl. Landelin
+  bedeutung_fuer_ort: Wallfahrtsziel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: freizeitanlage
+BEZEICHNUNG: KulturKeller Ettenheim
+FACETTE: KULTUR | FREIZEIT
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Kulturveranstaltungsstätte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.70
+
+---
+
+ENTITÄT: freizeitanlage
+BEZEICHNUNG: Sportstätte Herbert-König-Sporthalle
+FACETTE: FREIZEIT | INFRA
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Sporthalle Multi
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.70
+
+---
+
+ENTITÄT: freizeitanlage
+BEZEICHNUNG: Münchgrundhalle
+FACETTE: FREIZEIT | INFRA
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Multi-Sporthalle
+  ereignis: Jubiläumsveranstaltung FSV Altdorf 100 Jahre Feier
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: freizeitanlage
+BEZEICHNUNG: Sportplatz am Mühlenweg
+FACETTE: FREIZEIT | INFRA
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Multi-Sportplatz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.70
+
+---
+
+ENTITÄT: freizeitanlage
+BEZEICHNUNG: Natur Fit
+FACETTE: FREIZEIT | INFRA
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Sportanlage
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: freizeitanlage
+BEZEICHNUNG: Kellermuseum
+FACETTE: KULTUR | FREIZEIT
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Museum in Gewölbekeller
+  anderer_name: Ettenheimer Museum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: ereignis
+BEZEICHNUNG: Brand Ettenheim 1637
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  datum: 5. September 1637
+  verursacher: Herzog Bernhard von Sachsen-Weimar
+  kontext: Dreißigjähriger Krieg, Kampf auf schwedischer Seite gegen kaiserliche Truppen
+  gegner_kaiser: General Johann von Werth
+  folge: vollständige Zerstörung der mittelalterlichen Stadt
+  folge_ausnahme: nur wenige Häuser überstehen
+  grund: Kriegshandlung im Dreißigjährigen Krieg
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 1637
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ereignis
+BEZEICHNUNG: Bauernkrieg Ettenheim 1525
+FACETTE: GESCHICHTE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  jahr: 1525
+  ereignis: Bauern rings um die Stadt empören sich
+  haltung_ettenheim: Ettenheimer halten sich von offener Parteinahme unter Einfluss Straßburger Vogt zurück
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 1525
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: ereignis
+BEZEICHNUNG: Hugenottenkriege Ettenheim 1569
+FACETTE: GESCHICHTE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  jahr: 1569
+  ereignis: Stadt ist Musterungsplatz des Prinzen von Oranien
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 1569
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: ereignis
+BEZEICHNUNG: Reformation Ettenheim 1592-1604
+FACETTE: GESCHICHTE | RELIGION
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zeitraum: 1592 bis 1604
+  ereignis: Reformation gewinnt Einfluss in Ettenheim
+  folge: Stadt wird zeitweilig evangelisch
+  rückgang: Gegenreformation setzt sich später durch
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1592
+GUELTIG_BIS: 1604
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: ereignis
+BEZEICHNUNG: Badische Revolution 1848-1849 Ettenheim
+FACETTE: GESCHICHTE | POLITIK
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zeitraum: 1848 bis 1849
+  ereignis: Stadt ist wichtiger Stützpunkt der badischen Revolution
+  folge_besetzung: Nach dem Aufstand besetzen preußische Truppen zwei Jahre die Stadt
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1848
+GUELTIG_BIS: 1851
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: ereignis
+BEZEICHNUNG: Besetzung Ettenheim 1945
+FACETTE: GESCHICHTE | POLITIK
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  datum: 19. April 1945
+  ereignis: französische Truppen rücken in die Stadt ein
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 1945
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ereignis
+BEZEICHNUNG: Synagogenbrand Ettenheim 1938
+FACETTE: GESCHICHTE | RELIGION
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  datum: 9. November 1938
+  ereignis: Synagoge beim Novemberpogrom zerstört
+  beschreibung: Reichspogromnacht, Aufwiegelung durch nationalsozialistischen Bürgermeister Eduard Seitz
+  folge_ettenheim: am nächsten Morgen Ettenheimer Bürger verwüsten Synagoge und Geschäfte sowie Wohnungen jüdischer Mitbürger
+  memorial: seit 1969 Gedenktafel im Bürgersaal des Rathauses
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 1938
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ereignis
+BEZEICHNUNG: Städtejubiläum 700 Jahre Ettenheim 2005
+FACETTE: GESCHICHTE | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  datum: Juli 2005
+  ereignis: Feier 700. Geburtstag als Stadt der Stadtrechte
+  folge: mehrtägiges Stadtfest im historischen Stadtkern
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 2005
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: ereignis
+BEZEICHNUNG: Namenszusatz Barockstadt 2022
+FACETTE: GESCHICHTE | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  datum: 1. Oktober 2022
+  ereignis: Stadt erhält Namenszusatz "Barockstadt"
+  bedeutung: offizielle Anerkennung des barocken Charakters
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2022
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: personengruppe
+BEZEICHNUNG: Jüdische Gemeinde Ettenheim
+FACETTE: GESCHICHTE | RELIGION | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Ettenheim | Wikipedia
+EIGENSCHAFTEN:
+  gründung_grundlage: Fürstbischof Eddo erlaubte Niederlassung
+  bedingung_niederlassung: Schutzjuden, zahlten Schutzgeld
+  reglementierung: Zuzug von Juden streng reglementiert
+  größe_straßburger_zeit: nie mehr als 5 Familien
+  lebensunterhalt: Handel, in Ettenheim vorwiegend kleine Kurzwaren- und Stoffgeschäfte
+  zunftzugehörigkeit: nicht aufgenommen in Handwerkszünfte
+  blüte_grund: Badisches Judenedikt 1831 brachte Niederlassungsfreiheit
+  gleichstellung: 1862 formale Gleichstellung auf politischer Ebene
+  synagoge_bau: 1881 Synagoge in der Alleestraße errichtet
+  nationalsozialismus_folge: 1938 Synagoge zerstört, 1939 fast alle Familien verlassen
+  auswanderung: viele ausgewandert, vier Seniorinnen zogen zu jüdischem Altersheim Gailingen
+  deportation: 20. Oktober 1940 nach Gurs deportiert und dort gestorben
+  memoria_projekte: 2008 Projekt "Mahnmal Neckarzimmern", 2020 sechs Stolpersteine verlegt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: personengruppe
+BEZEICHNUNG: Priester-Emigranten 1791
+FACETTE: GESCHICHTE | RELIGION
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte/kardinal-rohan | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  grund: Zivilkonstitution des Klerus, eidverweigernde Priester verließen Elsass
+  ereignis_juli_1791: 17 Geistliche in der Nacht 29. Juli 1791
+  ereignis_september_1791: 50 Priester Anfang September
+  ereignis_oktober_1791: 117 Priester in Ettenheim, täglich 30-40 Messen gelesen
+  messen_täglich: zwischen 30 und 40 Messen täglich an Altären der Stadt
+  verteilung: auf verschiedene Ortschaften des Oberamts verteilt
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1791
+GUELTIG_BIS: 1792
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: personengruppe
+BEZEICHNUNG: Konterrevolutionäre Truppen Rohans 1791-1792
+FACETTE: GESCHICHTE | POLITIK
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte/kardinal-rohan | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründer: Kardinal Rohan
+  grund: Unterstützung für Wiederherstellung alter Zustände in Frankreich
+  truppenunterbringung_märz_1791: Wirte des Oberamtes und Kloster Ettenheimmünster konsultiert
+  truppenbestand_märz_1791: 500 stationierte Männer am 26. März
+  truppenbestand_juli_1791: über 1800 Soldaten im Oberamt
+  wildereien: überhand nehmend
+  duelle: prägen den Alltag
+  zivilbevölkerung: unsicher, Diebstähle in Bauernhöfen und Wirtshäusern, Freveltaten und Vergewaltigungen
+  opfer: 12- und 13-jährige Mädchen betroffen
+  abzug: März 1792 auf Druck Anliegerstaaten
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1791
+GUELTIG_BIS: 1792
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: kunstwerk
+BEZEICHNUNG: Gobelin Kardinal Rohan
+FACETTE: KULTUR | GESCHICHTE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte/kardinal-rohan | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Gobelin von Kardinal Rohans Nachlass
+  verwendung_früher: schmückte an hohen Festtagen Rückwand des Baldachins in der Kirche
+  aufbewahrung_heute: wenig von Rohans Nachlass verblieben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: kunstwerk
+BEZEICHNUNG: Büste Kardinal Rohan
+FACETTE: KULTUR | GESCHICHTE
+QUELLE: https://www.ettenheim.de/tourismus-und-kultur/sehen-hoeren-erleben/geschichte/kardinal-rohan | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Bürgersaal des Rathauses
+  beschreibung: Büste von Kardinal Rohans Nachlass
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85

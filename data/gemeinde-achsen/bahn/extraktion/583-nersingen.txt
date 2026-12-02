@@ -1,0 +1,788 @@
+ENTITÄT: ort
+BEZEICHNUNG: Nersingen
+FACETTE: LAGE
+EIGENSCHAFTEN:
+  bundesland: Bayern
+  landkreis: Neu-Ulm
+  region: Mittelschwaben
+  entfernung_zu_kreisstadt_neu_ulm: "ca. 10 km ostnordöstlich"
+  nachbargemeinden: "Elchingen, Leipheim, Bibertal, Pfaffenhofen an der Roth, Neu-Ulm"
+  ortsteile: "Leibi, Nersingen, Oberfahlheim, Straß, Unterfahlheim, Glassenhart"
+  gewässer: "Donau (nördliche Grenze), Roth, Leibi, Biber"
+  hoechste_erhaebung: "wenig über 490 m (Buchberg, Bergholz)"
+  niedrigste_erhaebung: "ca. 452 m (Donau-Ausfluss)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://www.nersingen.de/rathaus/zahlen-fakten/zahlen-fakten.html | Gemeinde-Webseite
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Leibi
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  typ: Kirchdorf
+  einwohner: 1998
+  namensherkunft: "Mittelhochdeutsch 'lihe'"
+  eingemeindung: 1971
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+QUELLE: https://www.nersingen.de/rathaus/zahlen-fakten/zahlen-fakten.html | Gemeinde-Webseite
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Nersingen
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  typ: Pfarrdorf
+  einwohner: 3290
+  erste_erwaehnung: 1143
+  erste_erwaehnung_quelle: "Urkunde des Bischofs Walther von Augsburg"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+QUELLE: https://www.nersingen.de/rathaus/zahlen-fakten/zahlen-fakten.html | Gemeinde-Webseite
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Oberfahlheim
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  typ: Pfarrdorf
+  einwohner: 822
+  erste_erwaehnung: "23.09.1150"
+  erste_erwaehnung_form: "Ober-Fahlheim"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://www.nersingen.de/rathaus/zahlen-fakten/zahlen-fakten.html | Gemeinde-Webseite
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Straß
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  typ: Pfarrdorf
+  einwohner: 2675
+  kelto_roemische_siedlung: true
+  namensherkunft: "Lateinisch strata (Römerstraße Donausüdstraße)"
+  roemischer_tempel: true
+  roemischer_friedhof: true
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://www.nersingen.de/rathaus/zahlen-fakten/zahlen-fakten.html | Gemeinde-Webseite
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Unterfahlheim
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  typ: Kirchdorf
+  einwohner: 911
+  charakteristikum: "jünger als andere Ortsteile"
+  roemischer_friedhof: true
+  friedhof_charakteristika: "deutet durch Größe, Grabmonumente und Grabbeigaben auf rätische Oberschicht hin"
+  roemische_funde: "vier silberne Schreibstifte (stili)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://www.nersingen.de/rathaus/zahlen-fakten/zahlen-fakten.html | Gemeinde-Webseite
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Glassenhart
+FACETTE: LAGE
+EIGENSCHAFTEN:
+  typ: Weiler
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Nersingen
+FACETTE: ALLTAG
+EIGENSCHAFTEN:
+  einwohner_1961: 5016
+  einwohner_1970: 6068
+  einwohner_1987: 7910
+  einwohner_1991: 8437
+  einwohner_1995: 8609
+  einwohner_2001: 9070
+  einwohner_2005: 9233
+  einwohner_2010: 9162
+  einwohner_2015: 9288
+  einwohner_2019: 9512
+  wachstum_1988_bis_2019: "18,5%"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 1.0
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Nersingen
+FACETTE: POLITIK
+EIGENSCHAFTEN:
+  gemeinderat_sitze: 20
+  gemeinderat_plus_buergermeister: true
+  gebietsreform_1: "1. Januar 1971 Eingemeidung Leibi"
+  gebietsreform_2: "1. Mai 1978 Eingemeindung Straß, Oberfahlheim, Unterfahlheim"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: bürgermeister
+BEZEICHNUNG: Fabian Sniatecki
+FACETTE: POLITIK
+EIGENSCHAFTEN:
+  partei: CSU
+  amtsantritt: 1
+  amtsantritt_jahr: 2026
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: bürgermeister
+BEZEICHNUNG: Erich Winkler
+FACETTE: POLITIK
+EIGENSCHAFTEN:
+  partei: CSU
+  amtsantritt_jahr: 2004
+  amtsantritt_monat: "Juli"
+  amtsaustritt_jahr: 2026
+  amtsaustritt_monat: "April"
+GUELTIG_AB: 2004
+GUELTIG_BIS: 2026
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 1.0
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: partnergemeinde
+BEZEICHNUNG: Reichenau
+FACETTE: POLITIK
+EIGENSCHAFTEN:
+  land: Österreich
+  bundesland: Kärnten
+  partnerschaft_seit: 2009
+  partnerschaftsfest: "Sommer 2009"
+  initiator: "Bürgermeister Winkler"
+GUELTIG_AB: 2009
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: wappen
+BEZEICHNUNG: Gemeindewappen Nersingen
+FACETTE: POLITIK
+EIGENSCHAFTEN:
+  blasonierung: "Unter silbernem Wellenschildhaupt durch einen gestürzten goldenen Flachsparren geteilt; oben in Blau ein von fünf goldenen Scheiben beseitetes schwarzes Mühlrad; unten durch einen goldenen Pfahl gespalten von Schwarz und Rot, vorne ein schräger goldener Rautenkranz, hinten zwei silberne Schräglinksbalken"
+  genehmigung_datum: "20. Mai 1983"
+  bedeutung_muehlenrad: "Zusammenschluss der fünf Ortsteile zu blühender Gemeinde; Mühlen an Roth und Leibi"
+  bedeutung_rautenkranz: "Historische Beziehungen zur Reichsabtei Elchingen"
+  bedeutung_pfahl_balken: "Oberherrschaft der Markgrafschaft Burgau"
+  bedeutung_pfahl_als_symbol: "Römerstraße durch Gemeindegebiet"
+  bedeutung_wellenbalken: "Geographische Lage an Donau, Roth, Leibi und Biber"
+  flagge: "blau-gelb-schwarz mit Wappen in oberer Hälfte"
+GUELTIG_AB: 1983
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: denkmal
+BEZEICHNUNG: Nersinger Büttel-Denkmal
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  standort: "Rathausplatz"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+QUELLE: https://www.nersingen.de/rathaus/zahlen-fakten/zahlen-fakten.html | Gemeinde-Webseite
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Museum für bildende Kunst
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  standort_ortsteil: Oberfahlheim
+  typ: Kunstmuseum
+  bedeutung_fuer_ort: "Besuchermagnet, wichtige Kultureinrichtung"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://www.nersingen.de/leben-in-der-gemeinde/freizeit-kultur-sport/freizeit-kultur-sport.html | Gemeinde-Webseite
+
+---
+
+ENTITÄT: musikschule
+BEZEICHNUNG: Musikschule Nersingen
+FACETTE: ALLTAG
+EIGENSCHAFTEN:
+  typ: "Bildungseinrichtung der Gemeinde"
+  traeger: Gemeinde Nersingen
+  angebot: "Instrument-Unterricht und gemeinsames Musizieren"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://www.nersingen.de/leben-in-der-gemeinde/freizeit-kultur-sport/freizeit-kultur-sport.html | Gemeinde-Webseite
+
+---
+
+ENTITÄT: ferienbetreuung
+BEZEICHNUNG: Ferienabenteuer Nersingen (FAN)
+FACETTE: ALLTAG
+EIGENSCHAFTEN:
+  bedeutung_abkuerzung: "FAN = Ferienabenteuer Nersingen"
+  zielgruppe_alter: "6-12 Jahre"
+  zeitraum: "erste zwei Sommerferienwochen der Bayerischen Schulferien"
+  typ: "Tagesbetreuung"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+QUELLE: https://www.nersingen.de/leben-in-der-gemeinde/freizeit-kultur-sport/freizeit-kultur-sport.html | Gemeinde-Webseite
+
+---
+
+ENTITÄT: kneippanlage
+BEZEICHNUNG: Kneippanlage Straß
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  standort_ortsteil: Straß
+  standort_detail: "an der Roth, zwischen Silheimer Straße und Schmiedgasse, auf Rothinsel"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+QUELLE: https://www.nersingen.de/leben-in-der-gemeinde/freizeit-kultur-sport/freizeit-kultur-sport.html | Gemeinde-Webseite
+
+---
+
+ENTITÄT: spielplatz
+BEZEICHNUNG: Auwald-Spielplatz Nersingen
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  standort_ortsteil: Nersingen
+  standort_detail: "im Auwald"
+  ausstattung: "Karussell, Spielturm, Schaukeln (Baby- und Nestschaukel), Trampolin, Wipptiere, Bolzplatz, überdachte Feuerstelle"
+  schatten_plaetze: true
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://www.nersingen.de/leben-in-der-gemeinde/freizeit-kultur-sport/freizeit-kultur-sport.html | Gemeinde-Webseite
+
+---
+
+ENTITÄT: kreuzweg
+BEZEICHNUNG: Kreuzweg Oberfahlheim
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Oberfahlheim
+EIGENSCHAFTEN:
+  standort_detail: "Kapellenberg"
+  stationen: 14
+  ersterstellung: "Ölbergdarstellung"
+  superlativ: "einer der letzten im ganzen Landkreis"
+  bewertung: "schönster seiner Art im ganzen Landkreis"
+  renovierung: 2010
+  renovierung_durchfuehrer: Gemeinde
+  bedeutung_fuer_ort: "Kulturdenkmal von regionaler Bedeutung, Kleinod der Gemeinde"
+  bedeutung: "von fast allen Dörfern früher vorhanden, heute noch selten"
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+QUELLE: https://www.nersingen.de/leben-in-der-gemeinde/freizeit-kultur-sport/freizeit-kultur-sport.html | Gemeinde-Webseite
+
+---
+
+ENTITÄT: wegenetze
+BEZEICHNUNG: Wander- und Radwege Nersingen
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  typ: "Wander- und Radwege"
+  aktivitaeten: "Radfahren, Walken, Joggen, Spazieren"
+  charakteristikum: "weitreichendes Wegenetz"
+  bedeutung_fuer_ort: "Freizeitangebot für Naturbegeisterte"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+QUELLE: https://www.nersingen.de/leben-in-der-gemeinde/freizeit-kultur-sport/freizeit-kultur-sport.html | Gemeinde-Webseite
+
+---
+
+ENTITÄT: roemischer_befestigungsbau
+BEZEICHNUNG: Kleinkastell Nersingen
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  zeitraum: "ca. 40-80 n.Chr."
+  zeitraum_bau: "ca. 40 n.Chr."
+  zeitraum_aufgabe: "ca. 80 n.Chr."
+  erbauer: Römer
+  anlass_bau: "Tiberisch-claudische Donaugrenzsicherung"
+  standort_beschreibung: "westlich von Nersingen an alter Donaufurt"
+  anlass_aufgabe: "Vorverlegen der römischen Reichsgrenze über Donau nach Norden"
+  bedeutung_fuer_ort: "Römische Militärpräsenz und Grenzschutz"
+GUELTIG_AB: 40
+GUELTIG_BIS: 80
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: roemische_strasse
+BEZEICHNUNG: Donausüdstraße
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  zeitraum: "ca. 40 n.Chr."
+  erbauer: Römer
+  verlauf: "entlang der Donau bis zum Donaudurchbruch Weltenburger Enge"
+  charakteristikum: "wetterfest, weiträumig"
+  namensgeber: "Ortsteil Straß (von lateinisch strata)"
+  bedeutung_fuer_ort: "Römerstraße als Namensgeber für Ortsteil Straß"
+GUELTIG_AB: 40
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: roemischer_tempel
+BEZEICHNUNG: Gallo-römischer Umgangstempel Straß
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Straß
+EIGENSCHAFTEN:
+  standort_ortsteil: Straß
+  zeitperiode: "Römische Kaiserzeit"
+  bautyp: Umgangstempel
+  kulturelle_mischung: "gallo-römisch"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: roemischer_friedhof
+BEZEICHNUNG: Römischer Friedhof Unterfahlheim
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Unterfahlheim
+EIGENSCHAFTEN:
+  standort_ortsteil: Unterfahlheim
+  zeitperiode: "Römische Kaiserzeit"
+  charakteristikum: "deutet durch Größe, Grabmonumente und Grabbeigaben auf rätische Oberschicht hin"
+  funde: "vier silberne Schreibstifte (stili)"
+  graebeilage: "ausgestellt in Neu-Ulm bei Archäologiefreunden Neu-Ulm"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: roemischer_friedhof
+BEZEICHNUNG: Römischer Friedhof Straß
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Straß
+EIGENSCHAFTEN:
+  standort_ortsteil: Straß
+  zeitperiode: "Römische Kaiserzeit"
+  graebeilage: "ausgestellt in Neu-Ulm bei Archäologiefreunden Neu-Ulm"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: archaeologischer_fund
+BEZEICHNUNG: Spätbronzezeitliches Vollgriffschwert Typ Rixheim
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  fundort: "Nersingen-Leibi"
+  zeitperiode: Spätbronzezeit
+  fundtyp: "Vollgriffschwert Typ Rixheim"
+  auffindungskontext: "verlandete Altarme der Donau"
+  bedeutung: "Funde aus verschiedenen Zeitperioden in Flussaltarmen"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: archaeologischer_fund
+BEZEICHNUNG: Griffzungenschwerter der Urnenfelderzeit
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  fundort: "Nersingen (Fundregion)"
+  zeitperiode: Urnenfelderzeit
+  fundtyp: Griffzungenschwerter
+  auffindungskontext: "verlandete Altarme der Donau"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: archaeologischer_fund
+BEZEICHNUNG: Hügelgräber und Wagengrab der Hallstattzeit
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  zeitperiode: Hallstattzeit
+  fundtypen: "Hügelgräber, Wagengrab mit zwei Pferden"
+  bedeutung: "belegen Besiedlung und Existenz einer Oberschicht"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: historisches_ereignis
+BEZEICHNUNG: Schlacht bei Leipheim
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  jahr: 1525
+  standort: "Biberhacken (Mündung Biber in Donau, Grenze zwischen Unterfahlheim und Leipheim)"
+  beteiligte_partei_1: "Heer des Schwäbischen Bundes"
+  beteiligte_partei_1_anführer: "Georg von Waldburg-Zeil"
+  beteiligte_partei_2: "ca. 5000 aufständische Bauern des Leipheimer Haufens"
+  nersinger_beteiligung: "aufständische Bauern der Nersinger Gemeinden"
+  ergebnis: "Bauern vernichtend geschlagen"
+  bedeutung_fuer_ort: "Kriegsereignis mit direkter Beteiligung von Nersinger Bauern"
+GUELTIG_AB: 1525
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: historisches_ereignis
+BEZEICHNUNG: Auswirkungen des Dreißigjährigen Krieges auf Nersingen
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  zeitraum: "1618-1648"
+  auswirkungen: "Einquartierungen, Requirierungen, Plünderungen, Brandschatzungen, Gewalttaten durch Landsknechte, Pest"
+  grund_besondere_belastung: "Nähe zu protestantischem Ulm mit schwedischer Garnison, die wiederholt von kaiserlichen katholischen Truppen belagert wurde"
+  demografische_katastrophe_1635: "In vier Dörfern (Oberfahlheim, Unterfahlheim, Nersingen, Straß) nur noch 10 Einwohner"
+  fluchtfolgen: "Andere waren nach Österreich geflohen, verschleppt worden oder umgekommen"
+  weiterefolgen: "Fluren verödet"
+  bedeutung_fuer_ort: "Katastrophale demographische Folgen, fast völlige Entvölkerung"
+GUELTIG_AB: 1618
+GUELTIG_BIS: 1648
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: historisches_ereignis
+BEZEICHNUNG: Schlacht bei Elchingen
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  jahr: 1805
+  beteiligung_nersingen: "Reparatur der beschädigten Donaubrücke von Nersingen nach Elchingen durch napoleonische Truppen als Auftakt der Schlacht"
+  ergebnis: "Napoleonische Truppen siegten gegen österreichisches Korps unter General Johann Siegmund von Riesch"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: historisches_ereignis
+BEZEICHNUNG: KZ-Außenlager Fischereischule Unterfahlheim
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  zeitraum: "1943-1945"
+  standort_ortsteil: Unterfahlheim
+  typ: "Konzentrationslager Außenlager"
+  hauptlager: "KZ Dachau"
+  unterbringungsort: "Fischzuchtbetrieb des SS-Funktionärs Karl Rühmer"
+  bedeutung_fuer_ort: "Dunkle Periode der NS-Zeit"
+GUELTIG_AB: 1943
+GUELTIG_BIS: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: brauerei
+BEZEICHNUNG: Bräuhaus Seybold
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Nersingen
+EIGENSCHAFTEN:
+  standort_ortsteil: Nersingen
+  architektur: Backsteinstil
+  status_denkmalschutz: true
+  bedeutung_fuer_ort: "Kulturdenkmal mit Brautradition"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: St. Johann Baptist
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Straß
+EIGENSCHAFTEN:
+  standort_ortsteil: Straß
+  baustil: Rokokokirche
+  baujahr: 1748
+  besonderheit: Ölbergkapelle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: St. Dionysius
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Oberfahlheim
+EIGENSCHAFTEN:
+  standort_ortsteil: Oberfahlheim
+  baustil: gotische Kirche
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: Filialkirche zur Heiligen Dreifaltigkeit
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Unterfahlheim
+EIGENSCHAFTEN:
+  standort_ortsteil: Unterfahlheim
+  typ: Kapelle
+  baujahr: 1754
+GUELTIG_AB: 1754
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: St. Nikolaus
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Nersingen
+EIGENSCHAFTEN:
+  standort_ortsteil: Nersingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: St. Leonhard
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Leibi
+EIGENSCHAFTEN:
+  standort_ortsteil: Leibi
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: verkehrsinfrastruktur
+BEZEICHNUNG: Bundesautobahn 7
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  typ: "Bundesautobahn"
+  verlauf_gemeindegebiet: true
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: verkehrsinfrastruktur
+BEZEICHNUNG: Bundesstraße 10
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  typ: "Bundesstraße"
+  verlauf_ortsteile: "Unterfahlheim, Oberfahlheim, Nersingen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: bahnstrecke
+BEZEICHNUNG: Bahnstrecke Augsburg–Ulm
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  verlauf_gemeindegebiet: true
+  historische_bahnhoefe: 2
+  bahnhof_nersingen_gleianzahl: 3
+  bahnhof_nersingen_bedienung: "stündlich"
+  bedienung_linie_re9: "Regional-Express-Linie 9 Ulm - Augsburg - München"
+  bedienung_agilis: "Züge zwischen Ulm, Donauwörth und Ingolstadt"
+  bahnhof_unterfahlheim_bedienung: "wird nicht mehr von Personenzügen bedient"
+  bedeutung_fuer_ort: "Wichtige Verkehrsanbindung"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Nersingen
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  gleianzahl: 3
+  bedienung_re9: "stündlich Regional-Express-Linie 9"
+  bedienung_linie_re9_ziele: "Ulm - Augsburg - München"
+  bedienung_agilis: "Züge zwischen Ulm, Donauwörth und Ingolstadt"
+  bedeutung_fuer_ort: "Regionale Verkehrsdrehscheibe mit guter Anbindung"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: buslinien
+BEZEICHNUNG: Buslinien Nersingen
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  verbindungen: "Ulm, Neu-Ulm, Günzburg, Ichenhausen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: bildungseinrichtung
+BEZEICHNUNG: Grundschulen Nersingen
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  typ: Grundschule
+  standorte: "Nersingen, Straß, Oberfahlheim"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: bildungseinrichtung
+BEZEICHNUNG: Mittelschule Straß
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  typ: Mittelschule
+  standort_ortsteil: Straß
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: unternehmen
+BEZEICHNUNG: Hilti Kunststoff GmbH
+FACETTE: ALLTAG
+EIGENSCHAFTEN:
+  standort_ortsteil: Straß
+  branche: Kunststoffverarbeitung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: unternehmen
+BEZEICHNUNG: Maka Systems
+FACETTE: ALLTAG
+EIGENSCHAFTEN:
+  branche: unbekannt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Ludwig Baumgartner
+FACETTE: ALLTAG
+EIGENSCHAFTEN:
+  lebensdaten: "1909–1953 für tot erklärt"
+  position: "SS-Obersturmführer"
+  bemerkung: "NS-Funktionär, dunkle Vergangenheit"
+GUELTIG_AB: 1909
+GUELTIG_BIS: 1953
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Ulrich-Arthur Birk
+FACETTE: ALLTAG
+EIGENSCHAFTEN:
+  geboren: 1949
+  spezialisierung: "Arbeits- und Sozialrechtler"
+  beruf: Jurist
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Manfred Enderle
+FACETTE: ALLTAG
+EIGENSCHAFTEN:
+  geboren: 1947
+  hobby: "Amateur-Mykologe"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Fritz Fink
+FACETTE: ALLTAG
+EIGENSCHAFTEN:
+  lebensdaten: "1897–1988"
+  berufe: "Lehrer, Stadtschulrat"
+  bemerkung: "Autor im NSDAP-Organ Der Stürmer"
+GUELTIG_AB: 1897
+GUELTIG_BIS: 1988
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Georg Graf
+FACETTE: ALLTAG
+EIGENSCHAFTEN:
+  lebensdaten: "1906–1977"
+  beruf: "Jurist und Richter am Bundesgerichtshof"
+  bedeutung_fuer_ort: "Juristischer Funktionär von Bundesebene"
+GUELTIG_AB: 1906
+GUELTIG_BIS: 1977
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+QUELLE: https://de.wikipedia.org/wiki/Nersingen | Wikipedia
+
+---
+
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Biberhacken
+FACETTE: LAGE
+EIGENSCHAFTEN:
+  typ: Schutzgebiet
+  schutzstatus_seit: 1997
+  standort_beschreibung: "Mündung der Biber in die Donau, Grenze zwischen Unterfahlheim und Leipheim"
+  bedeutung_fuer_ort: "Naturschutzgebiet"
+GUELTIG_AB: 1997
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+QUELLE: OpenStreetMap (Zeugen)

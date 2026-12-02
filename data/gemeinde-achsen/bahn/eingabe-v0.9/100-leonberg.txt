@@ -1,0 +1,992 @@
+ZIELORT: Leonberg (Stadt)
+LAGE: 12 km westlich von Stuttgart (Luftlinie, Ortsmitte zu Stadtmitte)
+ARTIKEL: Leonberg
+
+GRUNDDATEN:
+  landkreis: Böblingen  [dewiki Infobox]
+  bundesland: Baden-Württemberg  [dewiki Infobox]
+  einwohner: 49.514  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 48,73  [Wikidata P2046; Altbestand staedte.json]
+  dichte_ew_km2: 1016  [berechnet aus Einwohner und Fläche]
+  kfz: VAI (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 386 | 382  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json]
+  naechste_grossstadt: Stuttgart, 12 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  km_landeshauptstadt: Stuttgart, 12 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json)]
+  bahnhof: Bahnhof Höfingen, Bahnhof Leonberg, Bahnhof Rutesheim  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  plz: 71229  [Wikidata P281]
+  vorwahl: 07152  [Wikidata P473]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: CDU 32,7 %, GRÜNE 15,5 %, AfD 15,3 %, SPD 15 %, FDP 8,1 %, Die Linke 5,8 %; Wahlbeteiligung 83,6 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 83,4 % im Bundesland (Ort 83,6 %, Abstand 0,2 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+  buergermeister: Tobias Degode (parteilos) — AKTUALITÄT NICHT GEPRÜFT  [dewiki Infobox, Stand 2026-10-08]
+  partnerstaedte: Neukölln, Belfort, Rovinj, Bad Lobenstein  [Wikidata P190]
+
+ZEUGEN (OpenStreetMap, Gemeindegrenze; belegt nur, dass es die Sache gibt):
+  Gipfel: Eltinger Kopf (519 m)
+  Gipfel: Engelberg (481 m)
+  Gipfel: Studentenbäumle (504 m)
+  Gipfel: Längenbühl (480 m)
+  Aussicht: Eltinger Blick (533 m)
+  Bahnhof: Leonberg
+  Bahnhof: Rutesheim
+  Bahnhof: Höfingen
+  Museum: Stadtmuseum Leonberg
+  Museum: Christian-Wagner-Haus
+  Museum: Der KunstClub
+  Museum: Bauernhausmuseum Gebersheim
+  Museum: Galerieverein Leonberg e.V.
+  Museum: Atelier Michael Lange
+  Burg/Denkmal: F.W.J. von Schelling
+  Burg/Denkmal: Wagner-Gedenkstätte
+  Burg/Denkmal: Geburtshaus Friedrich Schelling (1775)
+  Burg/Denkmal: Eltinger Esel
+  Burg/Denkmal: Katharina Kepler
+  Burg/Denkmal: KZ-Gedenkstätte Leonberg
+  Burg/Denkmal: Friedensmahnmal
+  Burg/Denkmal: Maria Kepler (seit 2022)
+  Sportstätte: Bodystreet (fitness)
+  Sportstätte: Sportzentrum Leonberg (multi)
+  Sportstätte: Sporthalle Marie-Curie-Schule (multi)
+  Sportstätte: Georgii-Halle (multi)
+  Sportstätte: Sporthalle Kreisberufsschule Alt (G) (multi)
+  Sportstätte: Sporthalle Kreisberufsschule Neu (G) (multi)
+  Brauerei/Winzer: Arda's Grand Cru
+  Brauerei/Winzer: BROW. modern brewery
+  Kultur: Traumpalast
+  Kultur: KreativWerk Höfingen
+  Kultur: Stadthalle
+  Kultur: Traumpalast IMAX
+  Freizeit: Spielstadt Leonberg
+  Freizeit: Pomeranzengarten
+  Freizeit: Reitstadion (equestrian)
+  Freizeit: Engelbergturm (seit 8.4.)
+  Freizeit: Sternwarte Höfingen (seit 1970)
+  Natur: Lettenberg-Quelle
+  Bad: Bädle
+  Bad: Leobad (beachvolleyball;diving;swimming)
+  Bad: Hallenbad Leonberg (swimming)
+  Bad: Schwimmerbecken (swimming)
+  Bad: Sprungbecken (diving)
+  Bad: Babybecken
+  Bad: Warmbecken
+  Bad: Erlebnisbecken
+  Klinik: Krankenhaus Leonberg
+  Klinik: rocc Praxis für Strahlentherapie
+  Gewässer: Wasserbach
+  Gewässer: Fockenbach
+  Betrieb: Werkstatt für Menschen mit Behinderung
+  Betrieb: Umspannwerk Leonberg
+  Betrieb: Kläranlage Höfingen
+  Betrieb: GEZE
+  Betrieb: Vergärungsanlage Leonberg
+  Betrieb: Bauhof Leonberg
+  Betrieb: DMG MORI
+  Betrieb: LEWA
+  Schutzgebiet: Gerlinger Heide
+  Wanderweg: Trim-dich-Pfad
+  Wanderweg: Christian-Wagner-Dichterpfad
+  Radweg: Glemsmühlenweg (34 km)
+  Radweg: Kult.Tour.Radweg
+  Radweg: Nah.Tour.Radweg (47 km)
+
+PLAN:
+  Karte 1: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 2
+  Karte 2: FACETTE FREIZEIT (Ersatz: ALLTAG), Geschichte, D, wahre Option an Stelle 3
+  Karte 3: FACETTE LAGE (Ersatz: GESCHICHTE), Geschichte, A, wahre Option an Stelle 4
+  Karte 4: FACETTE ALLTAG (Ersatz: FREIZEIT), Geschichte, D, wahre Option an Stelle 1
+  Karte 5: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 2
+  Karte 6: FACETTE INFRA (Ersatz: LAGE), Geschichte, B, Lüge an Stelle 2
+  Karte 7: FACETTE LAGE, Klassiker, EIGENSCHAFT flaeche_km2: Fläche der Gemarkung (Ersatz: Höhe des Orts), C, wahre Spanne an Stelle 4
+  Zusatzkarten 8 bis 10 (nur wenn FAKTEN es hergeben): je ein weiteres Charakteristikum, Facette frei, Familie A, B oder D, auf einem bisher ungenutzten Fakt; Stelle der Lösung frei, aber anders als bei der Karte davor
+
+LETZTER_PIN: Rutesheim (Stadt)
+  landkreis: Böblingen  [dewiki Infobox]
+  einwohner: 11.047  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 16,22  [Wikidata P2046; Altbestand staedte.json]
+  kfz: BB (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 447 | 440  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json; Altbestand geo.sqlite (GeoNames 2842824)]
+  naechste_grossstadt: Stuttgart, 17 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: CDU 36,6 %, SPD 15,8 %, AfD 15,2 %, GRÜNE 14,1 %, FDP 7 %; Wahlbeteiligung 88,6 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 83,4 % im Bundesland (Ort 88,6 %, Abstand 5,2 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+
+FAHRT: Wiehre, Waldsee, Altstadt, Stühlinger, Neuburg, Herdern, Zähringen, Brühl, Oberau, Haslach, Sankt Georgen, Vauban, Weingarten, Betzenhausen, Mooswald, Landwasser, Lehen, Rieselfeld, Dietenbach, Opfingen, Tiengen, Munzingen, Waltershofen, Ebnet, Littenweiler, Kappel, Merzhausen, Au, Horben, Günterstal, Ebringen, Schallstadt, Bad Krozingen, Staufen, Heitersheim, Müllheim, Waldkirch, Hochdorf, Gundelfingen, Denzlingen, Glottertal, March, Umkirch, Gottenheim, Merdingen, Bötzingen, Eichstetten, Vörstetten, Reute, Teningen, Bahlingen, Riegel, Endingen, Ihringen, Vogtsburg, Oberrotweil, Achkarren, Burkheim, Bischoffingen, Bickensohl, Oberbergen, Schelingen, Sasbach, Leiselheim, Wyhl, Forchheim, Breisach, Gündlingen, Niederrimsingen, Oberrimsingen, Kirchzarten, Stegen, St. Peter, St. Märgen, Oberried, Buchenbach, Höllental, Hinterzarten, Breitnau, Titisee, Titisee-Neustadt, Feldberg, Schluchsee, Lenzkirch, Eisenbach, Friedenweiler, Löffingen, Bräunlingen, Hüfingen, Donaueschingen, Bad Dürrheim, Villingen-Schwenningen, Tuningen, Rottweil, Oberndorf am Neckar, Sulz am Neckar, Empfingen, Horb am Neckar, Eutingen im Gäu, Bondorf, Gäufelden, Herrenberg, Kayh, Altingen, Breitenholz, Entringen, Pfäffingen, Poltringen, Reusten, Ammerbuch, Tübingen, Unterjesingen, Hagelloch, Weststadt, Waldhäuser Ost, Bebenhausen, Lustnau, Pfrondorf, Südstadt, Derendingen, Weilheim, Kilchberg, Bühl, Hirschau, Dettenhausen, Kirchentellinsfurt, Kusterdingen, Gomaringen, Dußlingen, Wurmlingen, Rottenburg am Neckar, Starzach, Emmendingen, Kenzingen, Herbolzheim, Ringsheim, Rust, Ettenheim, Mahlberg, Kippenheim, Lahr, Friesenheim, Hohberg, Offenburg, Appenweier, Renchen, Achern, Ottersweier, Bühl, Sinzheim, Baden-Baden, Rastatt, Muggensturm, Durmersheim, Ettlingen, Karlsruhe, Weingarten, Stutensee, Graben-Neudorf, Waghäusel, Hockenheim, Schwetzingen, Mannheim, Ladenburg, Weinheim, Laudenbach, Heppenheim, Bensheim, Zwingenberg, Seeheim-Jugenheim, Darmstadt, Langen, Neu-Isenburg, Frankfurt am Main, Rüsselsheim, Weiterstadt, Groß-Gerau, Bischofsheim, Mainz, Wiesbaden, Walluf, Eltville am Rhein, Oestrich-Winkel, Geisenheim, Rüdesheim am Rhein, Lorch, Kaub, St. Goarshausen, Kestert, Kamp-Bornhofen, Osterspai, Braubach, Lahnstein, Vallendar, Andernach, Weißenthurm, Koblenz, Rhens, Spay, Boppard, St. Goar, Oberwesel, Bacharach, Niederheimbach, Trechtingshausen, Bingen, Ingelheim, Alzey, Bodenheim, Nackenheim, Nierstein, Oppenheim, Guntersblum, Osthofen, Worms, Frankenthal, Ludwigshafen, Speyer, Landau, Bruchsal, Knittlingen, Maulbronn, Illingen, Vaihingen an der Enz, Ludwigsburg, Karlsbad, Remchingen, Pforzheim, Niefern-Öschelbronn, Wurmberg, Heimsheim, Rutesheim, Leonberg, Sindelfingen, Leinfelden-Echterdingen, Stuttgart, Esslingen am Neckar, Ostfildern, Denkendorf, Wendlingen am Neckar, Plochingen, Kirchheim unter Teck, Weilheim an der Teck, Aichelberg, Ebersbach an der Fils, Uhingen, Göppingen, Eislingen/Fils, Süßen, Gingen an der Fils, Kuchen, Gruibingen, Mühlhausen im Täle, Drackenstein, Geislingen an der Steige, Merklingen, Nellingen, Amstetten, Dornstadt, Ulm, Neu-Ulm, Elchingen, Nersingen, Leipheim, Günzburg, Offingen, Burgau, Jettingen-Scheppach, Zusmarshausen, Horgau, Dinkelscherben, Adelsried, Gessertshausen, Diedorf, Neusäß, Gersthofen, Augsburg, Friedberg, Kissing, Mering, Dasing, Adelzhausen, Odelzhausen, Althegnenberg, Mammendorf, Mammendorf, Maisach, Sulzemoos, Bergkirchen, Olching, Gröbenzell, Dachau, Karlsfeld, Pasing, München, Geisingen, Immendingen, Engen, Singen, Radolfzell am Bodensee, Stockach, Bodman-Ludwigshafen, Überlingen, Uhldingen-Mühlhofen, Meersburg, Friedrichshafen, Eriskirch, Langenargen, Kressbronn am Bodensee, Nonnenhorn, Wasserburg (Bodensee), Lindau, Sigmarszell, Hergatz, Wangen im Allgäu, Leutkirch im Allgäu, Aitrach, Memmingen, Mindelheim, Türkheim, Bad Wörishofen, Buchloe, Igling, Landsberg am Lech, Greifenberg, Inning am Ammersee, Wörthsee, Gilching, Germering, Eching, Neufahrn bei Freising, Hallbergmoos, Freising, Moosburg an der Isar, Allershausen, Kranzberg, Würzburg, Veitshöchheim, Thüngersheim, Zellingen, Himmelstadt, Karlstadt, Gemünden am Main, Lohr am Main, Partenstein, Heigenbrücken, Laufach, Hösbach, Goldbach, Aschaffenburg, Kahl am Main, Großkrotzenburg, Hanau, Maintal, Offenbach am Main, Kist, Helmstadt, Marktheidenfeld, Wertheim, Weibersbrunn, Stockstadt am Main, Seligenstadt, Obertshausen, Kelsterbach, Raunheim, Niedernhausen, Idstein, Hünfelden, Limburg an der Lahn, Elz, Diez, Montabaur, Heiligenroth, Ransbach-Baumbach, Höhr-Grenzhausen, Bad Breisig, Sinzig, Remagen, Bonn, Bornheim, Brühl, Hürth, Köln, Leverkusen, Langenfeld, Düsseldorf, Ratingen, Duisburg, Mülheim an der Ruhr, Essen, Gelsenkirchen, Bochum, Dortmund, Kamen, Hamm, Ahlen, Oelde, Rheda-Wiedenbrück, Gütersloh, Bielefeld, Herford, Löhne, Bad Oeynhausen, Porta Westfalica, Minden, Bückeburg, Stadthagen, Haste, Wunstorf, Seelze, Hannover, Lehrte, Uetze, Meinersen, Leiferde, Gifhorn, Calberlah, Wolfsburg, Oebisfelde-Weferlingen, Miesterhorst, Mieste, Solpke, Gardelegen, Jävenitz, Uchtspringe, Vinzelberg, Stendal, Staffelde, Tangermünde, Hämerten, Schönhausen, Großwudicke, Rathenow, Nennhausen, Wustermark, Dallgow-Döberitz, Falkensee, Berlin, Spandau, Moabit, Mitte, Friedrichshain, Runkel, Weilburg, Löhnberg, Leun, Solms, Wetzlar, Lahnau, Gießen, Reiskirchen, Grünberg, Homberg (Ohm), Alsfeld, Kirchheim, Niederaula, Bad Hersfeld, Friedewald, Wildeck, Gerstungen, Herleshausen, Eisenach, Waltershausen, Gotha, Nesse-Apfelstädt, Weimar, Jena, Stadtroda, Hermsdorf, Eisenberg, Weißenfels, Bad Dürrenberg, Schkeuditz, Landsberg, Dessau-Roßlau, Coswig (Anhalt), Niemegk, Beelitz, Michendorf, Potsdam, Werder (Havel), Groß Kreutz, Brandenburg an der Havel, Kirchmöser, Wusterwitz, Genthin, Güsen, Burg, Möser, Biederitz, Magdeburg, Niederndodeleben, Eilsleben, Marienborn, Helmstedt, Süpplingen, Königslutter am Elm, Braunschweig, Vechelde, Peine, Rheinbrohl, Leubsdorf, Unkel, Erpel, Bad Honnef, Königswinter, Troisdorf, Neustadt (Wied), Windhagen, Vettelschoß, Asbach, Hennef, Sankt Augustin, Siegburg, Lohmar, Rösrath, Leichlingen, Solingen, Hilden, Haan, Erkrath, Mettmann, Wülfrath, Wuppertal, Velbert, Heiligenhaus, Hattingen, Heisingen, Neuwied, Altwied, Rengsdorf, Niederbieber, Segendorf, Datzeroth, Niederbreitbach, Oberbieber, Melsbach, Hardert, Ehlscheid, Kurtscheid, Roßbach, Hausen (Wied), Bonefeld, Straßenhaus, Oberhonnefeld-Gierend, Willroth, Horhausen, Hümmerich, Krunkel, Breitscheid, Kloster Marienhaus, Wolfenacker, Kupferdreh, Überruhr, Bergerhausen, Rellinghausen, Stadtwald, Fischlaken, Werden, Burgaltendorf, Steele, Byfang, Rüttenscheid, Bredeney, Huttrop, Kettwig, Schuir, Heidhausen, Haarzopf, Margarethenhöhe, Südostviertel, Freisenbruch, Langenhagen, Isernhagen, Burgwedel, Adelheidsdorf, Celle, Hambühren, Winsen (Aller), Wietze, Nienhagen, Wathlingen, Wienhausen, Lachendorf, Eschede, Bergen, Südheide, Faßberg
+
+FAKTEN (Zielort Leonberg):
+ID: 100-leonberg/001
+ENTITÄT: ort
+BEZEICHNUNG: Leonberg
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Leonberg | Wikipedia
+EIGENSCHAFTEN:
+  einwohnerzahl: 49514
+  einwohnerzahl_datum: 2025-12-31
+  lage_entfernung_stuttgart: 13 km
+  lage_richtung: westlich
+  flaeche_km2: genauigkeit: "ca."
+  wert: 76
+  ist_kreisstadt: true
+  ist_grosse_kreisstadt: true
+  ist_mittelzentrum: true
+  rang_kreis_boeblingen: 3
+GUELTIG_AB: 1963
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 100-leonberg/002
+ENTITÄT: ort
+BEZEICHNUNG: Leonberg
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Entwicklung-Leonbergs/Geschichte-Leonbergs/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 1248-1249
+  gruender: Graf Ulrich I. von Württemberg
+  gruendungsort_name: Levinberch
+  gruendungsgrund: "strategisch günstig auf Bergsporn angelegt, sollte Grafschaft gegen Westen schützen"
+  erste_erwaehnung_buerger: 1273
+  erster_stadtbrand: 1498
+  erster_stadtbrand_haeuser_zerstoert: 46
+  zweiter_stadtbrand: 1895
+  zweiter_stadtbrand_gebaeude_zerstoert: 54
+GUELTIG_AB: 1248
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 100-leonberg/003
+ENTITÄT: administrativer_status
+BEZEICHNUNG: Große Kreisstadt Leonberg
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Leonberg | Wikipedia
+EIGENSCHAFTEN:
+  statusaenderung_datum: 1963-10-01
+  statusaenderung_typ: "Erhebung zur Großen Kreisstadt"
+  war_landkreissitz: true
+  landkreissitz_bis: 1973
+GUELTIG_AB: 1963
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 100-leonberg/004
+ENTITÄT: charakteristikum_fest
+BEZEICHNUNG: Leonberger Pferdemarkt
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Tourismus/Sehenswertes/Leonberger-Pferdemarkt/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erstmals_abgehalten: 1684
+  erstmals_genehmigt_von: Herzog Friedrich Carl
+  genehmigungsdatum: 1684-01-15
+  dauer_tage: 5
+  traditionell_monat: Februar
+  traditionell_wochentag: "zweiter Dienstag"
+  durchfuehrungen_insgesamt: 334
+  bedeutung_fuer_ort: "überregionale Attraktivität, Höhepunkt ist Festzug"
+  beschreibung: "moderne und historische Inhalte, Pferdehandel, Pferdeprämierung, Gespannwettbewerb, Festzug"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 100-leonberg/005
+ENTITÄT: charakteristikum_park
+BEZEICHNUNG: Pomeranzengarten
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Leonberg | Wikipedia
+EIGENSCHAFTEN:
+  angelegt: 1609
+  angelegt_von: Baumeister Heinrich Schickhardt
+  angelegt_fuer: Herzogin Sibylla von Württemberg
+  anlagetyp: "Terrassengarten der Hochrenaissance"
+  superlativ: "einziger in Deutschland erhaltener Terrassengarten aus der Zeit der Hochrenaissance"
+  rekonstruktion_jahr: 1980
+  rekonstruktion_basis: "Originalpläne Heinrich Schickhardts"
+  bedeutung_fuer_ort: "zeigt höfische Eleganz, wichtiges Zeichen von Wohlstand und Kultur"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 100-leonberg/006
+ENTITÄT: charakteristikum_bad
+BEZEICHNUNG: Leobad
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Leonberg | Wikipedia
+EIGENSCHAFTEN:
+  umgebaut_von: Eltinger Freibad
+  umgebau_jahr: 1990
+  typ: "großes Freizeit- und Sportbad"
+  besucher_bis_2010: 4000000
+  genauigkeit: "ueber"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/007
+ENTITÄT: charakteristikum_kino
+BEZEICHNUNG: Traumpalast
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Leonberg | Wikipedia
+EIGENSCHAFTEN:
+  eroennung: 2016-07
+  betreiber: Lochmann Filmtheaterbetriebe
+  lage: "Industriegebiet Riedwiesen"
+  saele: 10
+  ausstattung: "durchgehend Dolby Atmos"
+  erweiterung_2021: "IMAX-Kino mit 600 Plätzen, Bettenkino, Bowlingzentrum"
+  imax_leinwand_groesse_m: "38 × 21"
+  imax_leinwand_superlativ: "größte Leinwand der Welt"
+  restaurants: 3
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 100-leonberg/008
+ENTITÄT: charakteristikum_betrieb_prägend
+BEZEICHNUNG: GEZE
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Leonberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: "Familienunternehmen für Türtechnik, Sicherheits- und Lüftungssysteme"
+  stammsitz: Leonberg
+  mitarbeiter_leonberg: 1100
+  mitarbeiter_weltweit: 3000
+  mitarbeiter_datum: 2025
+  bedeutung_fuer_ort: "wichtiger Arbeitgeber"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/009
+ENTITÄT: charakteristikum_betrieb_prägend
+BEZEICHNUNG: LEWA
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Leonberg | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1952
+  typ: "Hersteller von Dosierpumpen, Prozess-Membranpumpen und Dosier- und Mischanlagen"
+  mitarbeiter_leonberg: 560
+  mitarbeiter_weltweit: 3500
+  mitarbeiter_datum: 2024
+  bedeutung_fuer_ort: "etablierter Arbeitgeber seit Jahrzehnten"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/010
+ENTITÄT: charakteristikum_betrieb_prägend
+BEZEICHNUNG: Robert Bosch GmbH Entwicklungszentrum
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Leonberg | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: "1990er Jahre durch Übernahme Motometer"
+  mitarbeiter: 2500
+  geschaeftsbereiche: "Automotive Electronics, Chassis Systems Control, Car Multimedia"
+  bedeutung_fuer_ort: "bedeutender moderner Arbeitgeber"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/011
+ENTITÄT: charakteristikum_hunderasse
+BEZEICHNUNG: Leonberger Hund
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Leonberg | Wikipedia
+EIGENSCHAFTEN:
+  gezuechtet_von: Heinrich Essig
+  zuechter_geburt: 1808
+  zuechter_tod: 1887
+  zuechter_bemerkung: "Züchter der Hunderasse, umtriebiger Unternehmer, Stadtrat"
+  zunchtung_jahr: 1846
+  rasse_komponenten: "Bernhardiner, Neufundländer, Pyrenäenberghund"
+  verbreitung: "international große Verbreitung"
+  bedeutung_fuer_ort: "Exportschlager des 19. Jahrhunderts, Namensgeber der Hunderasse"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 100-leonberg/012
+ENTITÄT: charakteristikum_tunnel_autobahn
+BEZEICHNUNG: Engelbergtunnel
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Leonberg | Wikipedia
+EIGENSCHAFTEN:
+  bau: 1935-1938
+  erstellung: "Reichsautobahn-Tunnel"
+  bedeutung_historisch: "erster Autobahntunnel in Deutschland"
+  nutzung_weltkrieg: "1944-45 Produktion von Flugzeugteilen unter Zwang"
+  kz_haeftlinge_anzahl: "bis zu 3500"
+  kz_haeftlinge_produktion: "Tragflächen und Fahrwerk für Düsenjäger ME 262"
+  kz_haeftlinge_todesopfer: 374
+  gedenkstaette: "am Südende KZ-Gedenkstätte seit 2005"
+  bedeutung_fuer_ort: "sowohl technisches Wahrzeichen als auch Ort der Erinnerung"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 100-leonberg/013
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Johannes Kepler
+FACETTE: GESCHICHTE
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Persönlichkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburt: 1571
+  geburt_ort: "Weil der Stadt"
+  tod: 1630
+  profession: "Mathematiker und Astronom, Nachfolger von Tycho Brahe"
+  verbindung_leonberg: "seit Alter 5 mit Eltern in Leonberg, Besuch Lateinschule bis 1583, Zugang zu württembergischem Bildungssystem als Leonberger Bürgersohn"
+  bedeutende_werke: "Mysterium Cosmographicum (1596), Planetengesetze"
+  mutter: "Katharina Kepler aus Eltingen"
+  bedeutung_fuer_ort: "weltberühmter Sohn Leonbergs, wichtiger Name der Stadtgeschichte"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 100-leonberg/014
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Katharina Kepler
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Eltingen
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Persönlichkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburt: 1547
+  geburt_ort: "Eltingen"
+  tod: 1622
+  eltern_beschreibung: "Mutter von Johannes Kepler, Hexenprozess 1615-1621"
+  hexenprozess_grund: "1615 als Hexe verdächtigt und angeklagt"
+  hexenprozess_dauer_monate: 14
+  hexenprozess_haft_monate: 14
+  hexenprozess_ausgang: "1621 unter Hilfe ihres Sohnes Johannes freigesprochen"
+  tod_grund: "Todesursache nach Hexenprozess"
+  bedeutung_fuer_ort: "berühmter Hexenprozess der Württemberg-Geschichte, Beispiel für Verfolgung"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 100-leonberg/015
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Christian Wagner
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Warmbronn
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Persönlichkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburt: 1835-08-05
+  geburt_ort: Warmbronn
+  tod: 1918-02-15
+  profession: "Dichter und Bauer"
+  eltern_beschreibung: "Sohn eines Schreiners und Nebenerwerbslandwirts"
+  taetigkeiten: "Taglöhner, Waldarbeiter"
+  veroeffentlichungen: "zunächst in lokaler Presse, später überregionale Bekanntheit"
+  sammelband: "Gedichte (1913 München, Vorwort von Hermann Hesse)"
+  popularitaet: "Schriftsteller wie Kurt Tucholsky schätzten ihn"
+  bekannteste_werk: "Eigenbrötler - Kleine Geschichten aus meiner Jugendzeit (1915)"
+  zentraler_gedanke: "möglichste Schonung alles Lebendigen"
+  ehrenbuerger_seit: 1915-08-05
+  bedeutung_fuer_ort: "wichtiger Kulturträger und Namensgeber von Plätzen/Wegen"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 100-leonberg/016
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Friedrich Wilhelm Joseph Schelling
+FACETTE: GESCHICHTE
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Persönlichkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburt: 1775-01-27
+  geburt_ort: "Leonberg als Pfarrerssohn"
+  tod: 1854
+  eltern_beschreibung: "Familie blieb nur bis zu seinem 2. Lebensjahr in Leonberg"
+  profession: "Philosoph"
+  positionen: "Professor in Jena, Würzburg, Erlangen, München, Berlin"
+  bedeutende_werke: "Naturphilosophie (beschreibt Welt als fortwährenden Schöpfungsprozess)"
+  zentrale_begriffe: "Freiheit, Geschichte"
+  konflikt: "mit Heinrich Eberhard Paulus (ebenfalls in Leonberg geboren)"
+  bedeutung_fuer_ort: "weltbekannter Philosoph, trotz frühem Weggang Namensgeber"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 100-leonberg/017
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Heinrich Essig
+FACETTE: GESCHICHTE
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Persönlichkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburt: 1808
+  tod: 1887
+  profession: "Züchter der Hunderasse Leonberger, Unternehmer, Stadtrat"
+  hundedarasse_entwicklung: 1846
+  hundedarasse_komponenten: "Neufundländer, Bernhardiner, Pyrenäen-Wolfshund"
+  bedeutung_fuer_ort: "Schöpfer einer international bekannten Hunderasse, wirtschaftliche Bedeutung"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/018
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Jeremias Schwartz
+FACETTE: GESCHICHTE
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Persönlichkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburt: 1550
+  tod: 1621
+  profession: "Bildhauer"
+  arbeitsperiode_leonberg: 1570-1621
+  erste_werke: "Bauskulpturen am Turm der Stadtkirche (1574)"
+  nebenposition: "ab ca. 1582 Hofbildhauer am kurpfälzischen Hof Heidelberg"
+  hauptwerk_leonberg: "Grabdenkmäler in der Stadtkirche"
+  bedeutung: "künstlerisch bedeutendste Grabdenkmäler Leonbergs, Begründer eigener Bildform"
+  superlativ: "wichtiger Bildhauer der Spätrenaissance im mittleren Neckarraum"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 100-leonberg/019
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Eduard Mörike
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Eltingen
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Persönlichkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburt: 1804
+  tod: 1875
+  profession: "Dichter"
+  leonberg_verbindung: "Vikar in Eltingen (Pfarramtsverweser)"
+  leonberg_zeitraum: 1831-01 bis 1832-01
+  leonberg_dauer_monate: 6
+  leonberg_gemeinde_groesse: "1600 Seelen Dorf"
+  leonberg_werke: "korrigierte Druckbogen von Maler Nolten hier, verfasste Gedichte Agnes und Hochzeitlied"
+  bedeutung_fuer_ort: "literarische Verbindung, schöne Orte inspiriert"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/020
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Berta Haffner
+FACETTE: GESCHICHTE
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Persönlichkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburt: 1888
+  tod: 1973
+  profession: "Kontoristin, erste Frau im Gemeinderat Leonberg"
+  erreichte_ziel: "nach Einführung Frauenwahlrecht 1919 sofort kandidiert und gewählt"
+  dauer_gemeinderatsmitgliedschaft_jahre: 3
+  fraktion: SPD
+  bedeutung_fuer_ort: "Pionierin der Frauenrechte, erstes weibliches Gemeinderatsmitglied"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/021
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: G.W. Hoffmann
+FACETTE: GESCHICHTE
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Persönlichkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburt: 1771
+  tod: 1846
+  profession: "Leonberger Bürgermeister"
+  gruendung_korntal_jahr: 1819
+  gruendung_korntal_beschreibung: "68 Familien pietistischer Glaubensauffassung erwarben als Güterkaufgesellschaft das ehemalige Rittergut Korntal"
+  gruendung_grund: "Erwartung der nahen Wiederkunft Christi, Gemeinschaft wie Urchristenheit"
+  ideologische_grundlage: "inspiriert durch Christianopolis von Johann Valentin Andreä"
+  bedeutung_fuer_ort: "wichtige religiöse und soziale Bewegung"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 100-leonberg/022
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Christian Röckle
+FACETTE: GESCHICHTE
+ORTSTITEL_BEZUG: Eltingen
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Persönlichkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburt: 1883
+  tod: 1966
+  herkunft: "aus Eltingen stammender Missionar"
+  gruendung_bausparkasse: 1929
+  gruendung_name: "Creditgenossenschaft des Christlichen Notbundes zur gegenseitigen Hilfe (CCN)"
+  gruendung_grund: "Wohnungsnot bekämpfen"
+  umbenennungen: "ab 1934 Leonberger Bausparkasse"
+  bedeutung_fuer_ort: "machte die Stadt durch Bausparkasse überall in Deutschland bekannt"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 100-leonberg/023
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Margarete Stingele
+FACETTE: GESCHICHTE
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Persönlichkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburt: 1907
+  tod: 2000
+  person_beschreibung: "Zusammen mit Mann Karl Stingele"
+  aktivitaet: "im Zweiten Weltkrieg Zwangsarbeitern und KZ-Häftlingen geholfen"
+  hilfe_arten: "Essen, Kleidung, Informationen, Versteckung von 5 Häftlingen"
+  bekanntheit: "1979 als Engel des KZ Leonberg bekannt gemacht"
+  ehrung: "1980 mit Bundesverdienstkreuz geehrt"
+  bedeutung_fuer_ort: "Beispiel der praktischen Mitmenschlichkeit und Mut unter Verfolgung"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/024
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Sybilla von Anhalt
+FACETTE: GESCHICHTE
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Persönlichkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburt: 1564
+  tod: 1614
+  titel: "Gräfin von Mömpelgard und Herzogin von Württemberg"
+  leonberg_zeitraum: 1609-1614
+  leonberg_grund: "Witwensitz nach Tod von Herzog Friedrich I."
+  leonberg_einfluss: "brachte höfische Eleganz nach Leonberg"
+  leonberg_bauprojekte: "Lustgarten (Pomeranzengarten) angelegt von Hofbaumeister Heinrich Schickhardt, Heilkräuter-Nutzung"
+  leonberg_gesellschaftlicher_einfluss: "Pfarrer wurde Hofprediger, Hofapotheke entstand, Bäcker wurde Hofbäcker"
+  bedeutung_fuer_ort: "geprägt das Stadtbild und die Gesellschaft nachhaltig"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/025
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Elisabeth Dorothea Schiller
+FACETTE: GESCHICHTE
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Persönlichkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburt: 1732
+  tod: 1802
+  person_beschreibung: "Mutter von Dichter Friedrich Schiller"
+  leonberg_zeitraum: 1796-1802
+  leonberg_grund: "Lebensabend im Leonberger Schloss"
+  leonberg_grund_detail: "nach Umzug von der Solitude im November 1796"
+  tochter: "Louise (Pfarrer Frankh)"
+  tod_ort: "Cleversulzbach (zur Tochter)"
+  leonberg_eintrag: "Zitat: Ich bin sehr schön logiert"
+  bedeutung_fuer_ort: "literarische Verbindung, Teil der Kulturgeschichte"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 100-leonberg/026
+ENTITÄT: charakteristikum_kirche
+BEZEICHNUNG: Evangelische Stadtkirche Leonberg
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Persönlichkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bau_zeitraum: "mittelalterlich"
+  ausstattung: "zahlreiche bürgerliche Grabdenkmäler"
+  grabdenkmäler_quelle: "Werkstatt des Jeremias Schwartz"
+  bedeutung: "künstlerisch bedeutendste Grabdenkmäler Leonbergs"
+  zeitraum_grabdenkmäler: 1570-1621
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/027
+ENTITÄT: charakteristikum_museum
+BEZEICHNUNG: Stadtmuseum Leonberg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Persönlichkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: "ehemalige Lateinschule"
+  ausstellung_schwerpunkte: "Schelling-Gedenkraum, Johannes Kepler Ausstellung, Leonberger Geschichte"
+  bedeutung: "zeigt bedeutende Persönlichkeiten"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 100-leonberg/028
+ENTITÄT: charakteristikum_museum
+BEZEICHNUNG: Christian-Wagner-Haus
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Warmbronn
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: "Museum"
+  beschreibung: "ehemaliges Wohnhaus des Dichters Christian Wagner"
+  nutzung: "heute Museum und Veranstaltungsort von Christian-Wagner-Gesellschaft"
+  dichterpfad: "Christian-Wagner-Dichterpfad mit 11 Lesestationen führt um das Haus"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/029
+ENTITÄT: charakteristikum_museum
+BEZEICHNUNG: Bauernhausmuseum Gebersheim
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Gebersheim
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eroeffnung: 1995
+  beschreibung: "zeigt traditionelle bäuerliche Kultur"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 100-leonberg/030
+ENTITÄT: charakteristikum_wanderweg
+BEZEICHNUNG: Christian-Wagner-Dichterpfad
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Warmbronn
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Tourismus/Sehenswertes/Geschichtliche-Rundgänge/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lesestatione: 11
+  beschreibung: "Weg durch Wiese und Wald mit Gedichten, Einführung in Werk des Dichters"
+  startpunkt: "Christian-Wagner-Haus"
+  dauer_gesamt: "ca. 2 Stunden"
+  dauer_suedteil: "ca. 45 Minuten"
+  dauer_nordteil: "ca. 1 Stunde 15 Minuten"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 100-leonberg/031
+ENTITÄT: charakteristikum_gedenkstaette
+BEZEICHNUNG: KZ-Gedenkstätte Leonberg
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Tourismus/Sehenswertes/Geschichtliche-Rundgänge/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  kz_betrieb: 1944-1945
+  kz_zeitraum: "Frühjahr 1944 bis April 1945"
+  kz_haeftlinge_anzahl: "ca. 3000"
+  kz_haeftlinge_herkunft: "ganz Europa"
+  kz_arbeit_ort: "Engelbergtunnel"
+  kz_arbeit_beschreibung: "Montage von Tragflächen und Fahrwerk für Düsenjäger ME 262"
+  kz_tote_begraben: "337 Todesopfer umgebettet auf Friedhof Seestraße"
+  gedenkpfad_name: "Weg der Erinnerung"
+  gedenkpfad_stationen: 6
+  gedenkpfad_start: "Friedhof Seestraße"
+  bedeutung: "Gedächtnis der Verfolgung und des Leids"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 100-leonberg/032
+ENTITÄT: charakteristikum_stadtplatz
+BEZEICHNUNG: Marktplatz Leonberg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Entwicklung-Leonbergs/Geschichte-Leonbergs/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "historischer Marktplatz in Altstadt"
+  architektur: "zahlreiche Fachwerkhäuser"
+  brunnen: "Marktbrunnen (1566) mit Wappnerfigur von Leonhard Baumhauer"
+  wahrzeichen: "zusammen mit Wasserturm auf Engelberg Wahrzeichen der Stadt"
+  nutzung_pferdemarkt: "traditionell Pferdehandel auf Marktplatz"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/033
+ENTITÄT: charakteristikum_gebaeude_denkmal
+BEZEICHNUNG: Altes Rathaus Leonberg
+FACETTE: GESCHICHTE
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Tourismus/Sehenswertes/Geschichtliche-Rundgänge/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bau: "um 1480"
+  urspruenglicher_name: "Bürgerhaus"
+  beschreibung: "mittelalterliches Gebäude"
+  ausstattung: "Bronzerelief von Otto Baum: Ruhendes Paar (1939)"
+  bedeutung: "Wahrzeichen der Stadt"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/034
+ENTITÄT: charakteristikum_gebaeude_schloss
+BEZEICHNUNG: Schloss Leonberg
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Leonberg | Wikipedia
+EIGENSCHAFTEN:
+  bau: 1560-1565
+  bau_auftraggeber: "Herzog Christoph"
+  bau_ersatz_fuer: "ehemalige Burg an der Stelle"
+  nutzung: "ab 1609 Witwensitz württembergischer Herzoginnen"
+  bewohnerinnen: "u.a. Elisabeth Dorothea Schiller (Mutter Schillers)"
+  bedeutung: "wichtiger historischer und architektonischer Ort"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/035
+ENTITÄT: charakteristikum_betrieb_bausparkasse
+BEZEICHNUNG: Leonberger Bausparkasse
+FACETTE: ALLTAG
+ORTSTITEL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Leonberg | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1924
+  gruender: "Christian Röckle (Missionar)"
+  gruendungsname: "Christlicher Notbund zur gegenseitigen Hilfe"
+  gruendungsgrund: "Wohnungsnot bekämpfen"
+  umbenennungen: "ab 1934 Leonberger Bausparkasse"
+  uebernahme: 2001
+  uebernahme_durch: "Wüstenrot AG"
+  ende_existenz: "seit Übernahme 2001 nicht mehr selbständig"
+  gebaeude_sprengung: 2009-05-30
+  bedeutung_fuer_ort: "machte die Stadt überall in Deutschland bekannt"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 100-leonberg/036
+ENTITÄT: charakteristikum_stadtteil
+BEZEICHNUNG: Eltingen
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Eltingen
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Entwicklung-Leonbergs/Geschichte-Eltingens/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erstmalige_erwaehnung: 1100
+  urspruengliche_besiedlung: "5.-7. Jahrhundert (Alamanen)"
+  eingemeindung: 1938-10-01
+  pfarrkirche_name: "Michaelskirche"
+  pfarrkirche_bau: 1487
+  pfarrkirche_baumeister: "Peter von Koblenz"
+  architektur_stil: "einschiffiges Langhaus mit Netzrippengewölbe"
+  architektische_merkmale: "spätgotische Schallfenster, Zeltdach"
+  freibad_errichtung: 1938
+  freibad_umgestaltung_zu: "Leobad (1990)"
+  gipsgewinnung_geschichte: "Haupterwerbszweig neben Landwirtschaft (3 Steinbrüche, 14 Gipsmühlen)"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/037
+ENTITÄT: charakteristikum_stadtteil
+BEZEICHNUNG: Höfingen
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Höfingen
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Entwicklung-Leonbergs/Geschichte-Höfingens/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erstmalige_erwaehnung: 1100
+  urspruengliche_besiedlung: "5.-7. Jahrhundert (Alamanen)"
+  eingemeindung: 1975-01-01
+  adelsgeschlecht: "in Höfingen ansässiges Adelsgeschlecht mit Truchsessenwürde"
+  adelsgeschlecht_erwaehnung: "ca. 1290 (erste Erwähnung)"
+  dorf_befestigung: "um 1290 mit Toren und Graben versehen"
+  burg_zerstoerung: 1395
+  burg_zerstoerung_grund: "Schleglerkrieg unter Graf Eberhard III."
+  schloss_bau: "1500/50 auf Burgruinen mit Fachwerkoberbau"
+  kirche_name: "Pfarrkirche St. Laurentius"
+  kirche_architektur: "Teile romanisch/gotisch, Chor 1407"
+  kirche_westturm: "45 m hoch, 18. Jahrhundert, Zeltdach"
+  kirche_umbau: "1931 Schiff abgerissen und neu erbaut"
+  maehle: "Fleischmühle (Getreidemühle mit traditioneller Mahlung)"
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/038
+ENTITÄT: charakteristikum_stadtteil
+BEZEICHNUNG: Warmbronn
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Warmbronn
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Entwicklung-Leonbergs/Geschichte-Warmbronns/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  urspruengliche_besiedlung: "10. Jahrhundert (Rodungssiedlung, vermutlich von Renningen)"
+  erstmalige_erwaehnung: 1100
+  eingemeindung: 1975-01-01
+  christian_wagner_geburt: 1835-08-05
+  christian_wagner_tod: 1918-02-15
+  christian_wagner_beschreibung: "ländlicher Dichter Schwabens"
+  christian_wagner_denkmal: "auf Friedhof"
+  christian_wagner_geburtshaus: "heute Museum, Veranstaltungsort"
+  kirche_bau: 1784
+  kirche_architektur: "klassizistischer Stil"
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/039
+ENTITÄT: charakteristikum_stadtteil
+BEZEICHNUNG: Gebersheim
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Gebersheim
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Entwicklung-Leonbergs/Geschichte-Gebersheims/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  urspruengliche_besiedlung: "5.-7. Jahrhundert (Alamanen)"
+  erstmalige_erwaehnung: 1100
+  eingemeindung: 1975-01-01
+  pfarrkirche_bau: 1588
+  pfarrkirche_name: "Evangelische Auferstehungskirche"
+  pfarrkirche_umbau: 1968
+  fresken: "vorreformatorische Fresken im Turm erhalten"
+  museum_eroeffnung: 1995
+  museum_name: "Bauernhausmuseum"
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/040
+ENTITÄT: charakteristikum_partnergemeinde
+BEZEICHNUNG: Städtepartnerschaft Berlin-Neukölln
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Leonberg | Wikipedia
+EIGENSCHAFTEN:
+  partnergemeinde: "Berlin-Neukölln, Deutschland"
+  seit_jahr: 1970
+  besonderheit: "Segment der Berliner Mauer seit 1990 im Stadtpark Leonberg"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/041
+ENTITÄT: charakteristikum_partnergemeinde
+BEZEICHNUNG: Städtepartnerschaft Belfort
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Leonberg | Wikipedia
+EIGENSCHAFTEN:
+  partnergemeinde: "Belfort, Frankreich"
+  seit_jahr: 1977
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/042
+ENTITÄT: charakteristikum_partnergemeinde
+BEZEICHNUNG: Städtepartnerschaft Rovinj
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Leonberg | Wikipedia
+EIGENSCHAFTEN:
+  partnergemeinde: "Rovinj, Kroatien"
+  seit_jahr: 1990
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/043
+ENTITÄT: charakteristikum_partnergemeinde
+BEZEICHNUNG: Städtepartnerschaft Bad Lobenstein
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Leonberg | Wikipedia
+EIGENSCHAFTEN:
+  partnergemeinde: "Bad Lobenstein, Thüringen, Deutschland"
+  seit_jahr: 1991
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/044
+ENTITÄT: charakteristikum_berg
+BEZEICHNUNG: Engelberg
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Leonberg | Wikipedia
+EIGENSCHAFTEN:
+  hoehe_m: 481
+  beschreibung: "Teil des Glemswaldes, Ausläufer zum Glemsknie"
+  nutzung: "Versammlungsort bei Aufstand Armer Konrad"
+  bauwerk: "Wasserturm und Aussichtsturm (1928)"
+  tunnel: "Engelbergtunnel (erster Autobahntunnel Deutschlands)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/045
+ENTITÄT: charakteristikum_berg
+BEZEICHNUNG: Eltinger Kopf
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Leonberg | Wikipedia
+EIGENSCHAFTEN:
+  hoehe_m: 519
+  topographie: "Höchste Erhebung der Gegend"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 100-leonberg/046
+ENTITÄT: charakteristikum_aussichtspunkt
+BEZEICHNUNG: Eltinger Blick
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  hoehe_m: 533
+  nutzung: "Aussichtspunkt"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 100-leonberg/047
+ENTITÄT: charakteristikum_radweg
+BEZEICHNUNG: Nah.Tour.Radweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  laenge_km: 47
+  beschreibung: "Fahrradweg durch die Region"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 100-leonberg/048
+ENTITÄT: charakteristikum_schutzgebiet
+BEZEICHNUNG: Gerlinger Heide
+FACETTE: LAGE
+ORTSTITEL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Leonberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: "Naturschutzgebiet"
+  leonberg_anteil: "gering"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 100-leonberg/049
+ENTITÄT: charakteristikum_ehrenbuerger
+BEZEICHNUNG: Helmut Lachenmann
+FACETTE: POLITIK
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Ehrenbürger/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  profession: "Komponist von Weltrang"
+  ehrenbuerger_seit: 2026-07-09
+  grund: "außergewöhnliches Wirken und Engagement in der Musik"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/050
+ENTITÄT: charakteristikum_ehrenbuerger
+BEZEICHNUNG: Prof. Dr. Helmuth Rilling
+FACETTE: POLITIK
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Ehrenbürger/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  profession: "Dirigent, Kirchenmusiker, Musikpädagoge"
+  ehrenbuerger_seit: 2019-09-24
+  grund: "außergewöhnliches Wirken hat den Namen der Stadt Leonberg in aller Welt bekannt gemacht"
+  geburtsdatum: 1941-05-29
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/051
+ENTITÄT: charakteristikum_ehrenbuerger
+BEZEICHNUNG: Brigitte Vöster-Alber
+FACETTE: POLITIK
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Ehrenbürger/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  profession: "geschäftsführende Gesellschafterin von GEZE"
+  ehrenbuerger_seit: 2013-07-17
+  grund: "herausragende Verdienste als Unternehmerin, Engagement für Stadt"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 100-leonberg/052
+ENTITÄT: charakteristikum_ehrenbuerger
+BEZEICHNUNG: Prof. Dr. Frei Otto
+FACETTE: POLITIK
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/Ehrenbürger/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburt: 1925
+  tod: 2015
+  profession: "einer der bedeutendsten lebenden Architekten der Welt"
+  ehrenbuerger_seit: 2000-07-03
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 100-leonberg/053
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Pomeranzengarten
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.leonberg.de/Kultur-Sport-Tourismus/Stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  angelegt: 1609
+  angelegt_von: "Baumeister Heinrich Schickhardt im Auftrag von Herzogin Sibylla"
+  typ: "Terrassengarten"
+  architektur_periode: "Hochrenaissance"
+  superlativ: "einziger in Deutschland erhaltener Terrassengarten aus dieser Zeit"
+  rekonstruktion: 1980
+  bedeutung: "symbolisiert höfische Eleganz und Wohlstand"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+

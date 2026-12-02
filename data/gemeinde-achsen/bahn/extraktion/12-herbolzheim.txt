@@ -1,415 +1,1433 @@
 ENTITÄT: ort
-BEZEICHNUNG: Herbolzheim
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadt-herbolzheim/geschichte-wappen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: am Rande der oberrheinischen Tiefebene
-  einwohner: 11000, genauigkeit: "mehr als"
-  stadtteile_anzahl: 4
-  stadteile: Wagenstadt, Bleichheim, Broggingen, Tutschfelden
+  lage: Rand der Oberrheinischen Tiefebene
+  landkreis: Emmendingen
+  region: Breisgau
+  entfernung_freiburg_km: 30
+  entfernung_offenburg_richtung: nord
+  einwohner: 11000
+  einwohner_gueltig_ab: 2019
+GUELTIG_AB: 
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: stadtwappen
-BEZEICHNUNG: Wappen Herbolzheim
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
+EIGENSCHAFTEN:
+  erstmals_erwaehnt: 1108
+  namensersteintrag: Heribothsheim
+  namensherkunft: Fränkische Landnahme, belegt durch Ortsendung "-heim"
+  stadt_seit: 1810
+  grund_stadterhebung: ansehnliche Bevölkerung, Gewerbefleiß und Betriebsamkeit
+GUELTIG_AB: 1810
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Bevölkerung um Mitte 16. Jahrhundert etwa 800; nach Dreißigjährigem Krieg 1648 nur 50 Einwohner; 1692 wieder 480 Einwohner
+  grund: Dreißigjähriger Krieg
+GUELTIG_AB: 1648
+GUELTIG_BIS: 1692
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: wappen
+BEZEICHNUNG: Stadtwappen Herbolzheim
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadt-herbolzheim/geschichte-wappen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  verleihung_jahr: 1606
-  elemente: Reichsadler, österreichische Farben rot-weiß-rot, Üsenbergflügel, halbe Pflugschar
-  bedeutung_pflugschar: symbolisiert Bedeutung des Ackerbaus
+  verliehen: 1606
+  vergeben_von: Kaiser Rudolf II. (via kaiserlicher Rat Johannes Pistorius d.J.)
+  beschreibung: Reichsadler, österreichische Farben rot-weiß-rot, Üsenbergflügel, halbe Pflugschar als Symbol für Ackerbau-Bedeutung
 GUELTIG_AB: 1606
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.98
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
 ENTITÄT: persoenlichkeit
 BEZEICHNUNG: Emil Dörle
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadt-herbolzheim/geschichte-wappen | Gemeinde-Webseite
 EIGENSCHAFTEN:
   beruf: Musiker und Komponist
-  geburt_datum: 29. September 1886
-  tod_datum: 1964
-  geburtsort: Herbolzheim
+  geburt: 1886-09-29
+  tod: 1964
+  bekanntes_werk: Marsch "Hoch Badnerland" (Badnerlied)
   status: Ehrenbürger
-  beruehmte_komposition: Marsch "Hoch Badnerland" (Badnerlied)
-  vater: Karl Dörle, Schmiedemeister und Musikdirektor der Herbolzheimer Kapelle
-  vater_amtszeit: 1884-1918
-  ausbildung: Gymnasium, Militärzeit
-  karriere: Staatliche Finanzverwaltung, ab 1929 Leiter Betriebsprüfungsstelle Freiburg
+  titel: bekanntester Ehrenbürger der Stadt
 GUELTIG_AB: 1886
 GUELTIG_BIS: 1964
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.97
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
 ENTITÄT: persoenlichkeit
 BEZEICHNUNG: Bernard Galura
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadt-herbolzheim/geschichte-wappen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  geburtsdatum: 21. August 1764
-  geburtsort: Herbolzheim (Breisgau)
-  geburtsname: Bernhard Katzenschwanz
-  vater: Johann Martin Katzenschwanz (Gast- und Landwirt)
-  ausbildung: Benediktiner-Gymnasium Villingen, Studium bei Breisachern Franziskanern ab 1783, Generalseminar Freiburg, praktisches Studienjahr am Generalseminar Wien
-  priesterweihe: 27. Juli 1788
-  priesterweihe_ort: Wien
+  geburt: 1764-08-21
+  geburt_name: Bernhard Katzenschwanz
+  tod: 1856
+  beruf: Fürstbischof
+  bistum: Brixen
+  ordination_priester: 1788-07-27
 GUELTIG_AB: 1764
+GUELTIG_BIS: 1856
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.96
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: gebaeude
-BEZEICHNUNG: Torhaus
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/torhaus | Gemeinde-Webseite
+ENTITÄT: kirchenbau
+BEZEICHNUNG: Pfarrkirche St. Alexius
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
 EIGENSCHAFTEN:
-  ursprung: ehemaliges Wohn- und Verwaltungsgebäude der Leinenweberei Carl Kuenzer
-  gruendung_weberei: 1834
-  struktur_stammhaus: rechtes Gebäudeteil
-  neubauten_hauptstrasse: 1874
-  verbindungsbau_zwerchgiebel: 1899
-  baustil: Historismus
-  nutzung_bundeswehr: Gerätedepot, gueltig_ab: 1957, gueltig_bis: 1992
-  abbruch_fabrikgebaeude: 2000
-  aktuelle_nutzung: städtisches Kulturhaus mit Tourismusbüro, Trauzimmer, Stadtbücherei
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.94
-
----
-
-ENTITÄT: ort
-BEZEICHNUNG: Herbolzheim
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/lage-anfahrt/anfahrt | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  lage_geopolitik: Dreiländereck, direkter Nähe zu Frankreich und Schweiz
-  autobahn: A5 mit eigener Anschlussstelle
-  bundesstrassen: B3, 294
-  bahn: Rheintalbahn mit Bahnhof Herbolzheim
-  ice_bahnhof_naehe: Ringsheim, 2 km entfernt
-  flughafen_naehe: EuroAirport Basel-Mulhouse-Freiburg, Strasbourg/Entzheim, Baden Airpark Karlsruhe/Baden, Stuttgart, Frankfurt
+  baustil: Barock
+  bauzeit: 1752-1754
+  architekt: Franz Rudhard
+  ausstattung: barocke Originalausstattung mit Werken von Johann Pfunner und Johann Michael Winterhalder
+  konfession: katholisch
+GUELTIG_AB: 1754
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: stadtteil
-BEZEICHNUNG: Wagenstadt
-ORTSTEIL_BEZUG: Wagenstadt
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadtteile/wagenstadt | Gemeinde-Webseite
+ENTITÄT: kirchenbau
+BEZEICHNUNG: Margarethenkapelle
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
 EIGENSCHAFTEN:
-  status: groesster von vier Ortsteilen
-  entstehung: 6.-8. Jahrhundert
-  charakter: dörflich (nach Eingemeindung erhalten)
-  lage_besonderheit: Nähe zur Kernstadt und zu Kenzingen
-  infrastruktur: Metzgerei, Partyservice, Gasthaus, mehrere Weingüter, Gewerbegebiet, zahlreiche Übernachtungsmöglichkeiten, direkte Bahn- und Autobahnanbindung
-  besonderheit: reges Vereinsleben, aktive Dorfgemeinschaft, neues Dorfzentrum, ökumenischer Bibelgarten
-GUELTIG_AB: 600
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.93
-
----
-
-ENTITÄT: stadtteil_wappen
-BEZEICHNUNG: Wappen Wagenstadt
-ORTSTEIL_BEZUG: Wagenstadt
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadtteile/wagenstadt | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ueberlieferung_seit: 1811
-  elemente: Wagenrad, Sense, Pflugeisen, Rebmesser
-  bedeutung: Ortsnamen (Wagenrad) und Art der früher betriebenen Landwirtschaft
-GUELTIG_AB: 1811
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.97
-
----
-
-ENTITÄT: stadtteil
-BEZEICHNUNG: Bleichheim
-ORTSTEIL_BEZUG: Bleichheim
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadtteile/bleichheim | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 700
-  lage: zwischen Reben und Wald, Tor zum Nationalpark Südschwarzwald
-  gewaesser: Bleiche (durchfließt das Dorf)
-  charakter: landschaftlich reizvoll, lebendige Dorfgemeinschaft
-  engagement: sozial, sportlich und kulturell geprägt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.94
-
----
-
-ENTITÄT: burg_ruine
-BEZEICHNUNG: Kirnburg
-ORTSTEIL_BEZUG: Bleichheim
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadtteile/bleichheim | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  lage: südlich, oberhalb des Dorfes im Wald
-  bedeutung: Wanderziel, Wahrzeichen
-  urkundliche_ersterwahnung_jubilaeum: 800 Jahre im Jahr 2019
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: schlossgut
-BEZEICHNUNG: Schlossgut Bleichheim
-ORTSTEIL_BEZUG: Bleichheim
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadtteile/bleichheim | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  komponenten: Herrenhaus mit Nebengebäuden
-  nebengebaeude_alter: bis ins 16. Jahrhundert zurückreichend
-  schaugarten_groesse: ca. 3000 qm
-  schaugarten_zugaenglichkeit: für Besucher zugänglich
-  schaugarten_ruf: überregionales Renommee
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.91
-
----
-
-ENTITÄT: stadtteil_wappen
-BEZEICHNUNG: Wappen Bleichheim
-ORTSTEIL_BEZUG: Bleichheim
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadtteile/bleichheim | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ueberlieferung: alte Siegel
-  form: gespaltenes Schild
-  elemente: österreichische Binde, Pflugschar, Senseneisen (Ortszeichen)
-  bedeutung: über 400-jährige Zugehörigkeit zu Vorderösterreich
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.94
-
----
-
-ENTITÄT: kunstinstallation
-BEZEICHNUNG: Himmelsliegen Bleichheim
-ORTSTEIL_BEZUG: Bleichheim
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadtteile/bleichheim | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  anzahl: zwei
-  eigenschaft: einzigartig
-  kontext: Solidarprojekt während Coronawelle 3 (Lockdown)
-  beteiligte: 26 Menschen (größtenteils Familien) bei Mitgestaltung
-  standort_1: Wolfersberg (Nähe Funkturm)
-  standort_2: Traufweg am Waldrand südlich oberhalb des Dorfes
-GUELTIG_AB: 2021
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: stadtteil
-BEZEICHNUNG: Broggingen
-ORTSTEIL_BEZUG: Broggingen
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadtteile/broggingen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  lage: Lösshügellandschaft zwischen Bleichbach und Ettenbach, an Gemarkungsgrenze Landkreis Emmendingen/Ortenaukreis
-  einwohner: 800
-  besonderheit: einige stattliche Fachwerkbauten und Gehöftanlagen aus dem 18. Jahrhundert
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.93
-
----
-
-ENTITÄT: brunnen
-BEZEICHNUNG: Dragonerbrunnen
-ORTSTEIL_BEZUG: Broggingen
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadtteile/broggingen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  lage: Oberdorf
-  brunnenstock_jahr: 1826
-  wahrzeichen: ja
-  namensherkunft: benannt nach der Uniform des Dragoners, der über ihn wacht
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: stadtteil_wappen
-BEZEICHNUNG: Wappen Broggingen
-ORTSTEIL_BEZUG: Broggingen
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadtteile/broggingen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  form: gespaltenes Schild
-  element_1: Gold mit rotem Schrägbalken
-  bedeutung_element_1: Zugehörigkeit zu Baden-Hachberg
-  element_2: Silber mit schwarzem Dorfzeichen
+  beschreibung: Ältestes Baudenkmal der Stadt
+  architektur: romanisches Gebäude, gotisch erweitert
+  dachstuhl_dendrochronologie: 1521
+  17_jh_umbau: Neuausmalung, Dachreiter mit Zwiebelhaube
+  nutzung_19_jh: Polizeiwachlokal, Feuerwehrstation, Arrestzelle
+  restaurierung: 1955-1993
+  nutzung_heute: Museum
+GUELTIG_AB: 1321
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: stadtteil
-BEZEICHNUNG: Tutschfelden
-ORTSTEIL_BEZUG: Tutschfelden
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadtteile/tutschfelden | Gemeinde-Webseite
+ENTITÄT: kirchenbau
+BEZEICHNUNG: Maria-Sand-Kapelle
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
 EIGENSCHAFTEN:
-  charakteristik: kleinster der vier Bleichtalgemeinden
-  gemarkungsflaeche: kleinste
-  urkundliche_ersterwahnung: 972
-  alter: über 1000 Jahre
-  einwohner: 730
-  lage: exponierte Lage auf Loßhügel-Rücken
-  besonderheit: Golfplatz (außergewöhnlich schön gelegen)
+  typ: Wallfahrtskirche
+  gruendung: Um 1680 (an Stelle älterer Kapelle)
+  oertliche_lage: Südwestlich der Stadt am Ufer des Bleichbachs
+  erwerbung: 1747
+  deckengemalde: 1921 von Josef Mariano Kitschker, Neobarock-Stil
+  bedeutung_fuer_ort: Wallfahrtsziel
+GUELTIG_AB: 1680
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: kirche
-BEZEICHNUNG: Weinbrenner-Kirche
-ORTSTEIL_BEZUG: Tutschfelden
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadtteile/tutschfelden | Gemeinde-Webseite
+ENTITÄT: kirchenbau
+BEZEICHNUNG: St. Hilarius-Kirche
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Bleichheim
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
 EIGENSCHAFTEN:
-  lage: auf Hügel exponiert
-  bedeutung: Blickfang im Bleichtal
+  baustil: Weinbrenner-Stil
+  bauzeit: ab 1825
+  architekt: Christoph Arnold
+  baugrund: An Stelle abgerissener Chorturmkirche aus romanischer Zeit
+  konfession: katholisch
+GUELTIG_AB: 1825
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kirchenbau
+BEZEICHNUNG: Evangelische Kirche Tutschfelden
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Tutschfelden
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
+EIGENSCHAFTEN:
+  baustil: Wahrscheinlich nach Entwurf Friedrich Weinbrenners
+  bauzeit: 1806
+  konfession: evangelisch-lutherisch
+GUELTIG_AB: 1806
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: stadtteil_wappen
-BEZEICHNUNG: Wappen Tutschfelden
-ORTSTEIL_BEZUG: Tutschfelden
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadtteile/tutschfelden | Gemeinde-Webseite
+ENTITÄT: kirchenbau
+BEZEICHNUNG: St. Mauritius
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Wagenstadt
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
 EIGENSCHAFTEN:
-  form: Schild mit Rose
-  element: rote Rose mit grünen Kelchblättern
-  entstehung: um 1900
-  ursprung: altes Dorfzeichen unter Weglassung des badischen Schrägbalkens
+  erstmals_erwaehnt: 1371
+  baustil: 1741 unter Integrierung gotischer Teile neu erbaut
+  simultannutzung: 1669-1972 gemeinsame Nutzung durch Katholiken und Protestanten
+  konfession: ursprünglich gemischt, seit 1972 römisch-katholisch
+  evangelische_kirche_neubau: 1972 mit Gemeindezentrum
+GUELTIG_AB: 1371
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kirchenbau
+BEZEICHNUNG: St. Johannes Täufer Kapelle
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Tutschfelden
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Frühromanische Kapelle, baufällig
+  ersatz: 1806 neue Kirche an der Stelle erbaut
+GUELTIG_AB: 1806
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: gebaeude
+BEZEICHNUNG: Torhaus
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/torhaus | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ursprung: Ehemaliges Wohn- und Verwaltungsgebäude der Leinenweberei Carl Kuenzer
+  begruendung_weberei: 1834
+  stammhaus: Rechtes Gebäudeteil
+  neubauten: 1874 an der Hauptstraße, 1899 Verbindung mit Zwerchgiebeln im Stil des Historismus
+  bundeswehr_nutzung: 1957-1992 als Gerätedepot
+  abriss: 2000 übrige Fabrikgebäude abgebrochen
+  heutige_nutzung: Städtisches Kulturhaus mit Tourismusbüro, Stadtbücherei, Trauzimmer, HEIMATKULT-Shop, Veranstaltungsort
+GUELTIG_AB: 1834
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: bad
+BEZEICHNUNG: Terrassenfreibad Herbolzheim
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.stadt-herbolzheim.de/gaeste-bereich/erleben-entdecken/erleben/wasserspass/herbolzheimer-freibad | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Freibad mit mehreren Becken (Nichtschwimmer, Schwimmer beheizt, Sprungbecken unbeheizt, Baby)
+  sprunghoehen: 1m, 3m, 5m
+  schwimmbahnen: 4x50m und 2x25m beheizt
+  wasserrutsche: Im Nichtschwimmerbecken und Babybecken
+  sanitaer_renovierung: 2021 umfassend saniert und modernisiert
+  nebenflaechen: Grünfläche, Beach-Volleyballfeld
+  bedeutung_fuer_ort: Erfrischender Wasserspaß für Familie und Kinder
+  hundeschwimmen: Jährlich Ende September (z.B. 2026-09-27)
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: weihnachtsmarkt
+BEZEICHNUNG: Herbolzheimer Weihnachtsmarkt
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.stadt-herbolzheim.de/verwaltung-buergerservice/neuigkeiten/1335/weihnachtsmarkt-in-herbolzheim | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erstmals_neuer_standort: 2026
+  alter_standort: Torhaus
+  neuer_standort: Breisgauhalle und Mensa Emil-Dörle-Schule
+  gruende_umzug: Kostenersparnis, bessere Infrastruktur, Freigabe Parkplätze für Einzelhandel
+  kostenersparnis: ca. 8000 Euro
+  beschickerzahl: über 30 Beschicker
+  angebot: Regionale Handwerksprodukte, Weihnachtsfloristik, Spielwaren, Kerzen, Geschenke, Speisen und Spezialitäten aus aller Welt
+  baum_aktion: Sechste Edition "Schmücke deinen Baum für alle"
+  baum_dezember_ab: 27.11.2026 Präsentation von Baumgruppen zu dritt
+GUELTIG_AB: 2026
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: repair_cafe
+BEZEICHNUNG: Repair Café Herbolzheim
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.stadt-herbolzheim.de/engagement-beteiligung/hilfsverein/repair-cafe | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ort: Emil-Dörle-Schule (EDS) Technikfachräume
+  oeffnungszeiten: Ein Samstag im Monat, 14:00-16:00 Uhr
+  kosten: kostenlos
+  barrierefreiheit: Zugang barrierefrei im Erdgeschoss
+  angebot: Gemeinsame Reparatur defekter Gegenstände, fachkundige Beratung und Anleitung, Kaffee Tee Kuchen
+  fokus_fruehling: Fahrradreparaturen ab Frühjahr
+  bedeutung_fuer_ort: Beitrag zur Nachhaltigkeit und Abfallreduzierung
+GUELTIG_AB: 2026
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Breisgauer Weinweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.stadt-herbolzheim.de/gaeste-bereich/bewegung-natur/wandern/wanderwege | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Wanderweg zwischen Weinreben hindurch an unterschiedlichen Rebsorten vorbei
+  region: Breisgau Weingebiet
+  bedeutung_breisgau: Bei Kennern als schönste Region am Westrand des Schwarzwaldes
+  rebsorten: Spätburgunder, Müller-Thurgau, Ruländer/Grauer Burgunder, weißer Burgunder
+  boden: Lösboden als hervorragender Nährboden für vielfältige Pflanzenarten
+  charakter: Mediterraner Flair
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Felsenpfad
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.stadt-herbolzheim.de/gaeste-bereich/bewegung-natur/wandern/wanderwege | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Wanderweg im Gebiet von Herbolzheim
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Rundweg Bürgerwald
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.stadt-herbolzheim.de/gaeste-bereich/bewegung-natur/wandern/wanderwege | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Rundweg durch Bürgerwald
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Breisgau-Radweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.stadt-herbolzheim.de/gaeste-bereich/bewegung-natur/wandern/wanderwege | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge_km: 64
+  verlauf: Von Herbolzheim über Freiburg nach Breisach
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Breisgau-Radwanderweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  laenge_km: 64
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Heuweg-Route
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: Radweg-Route im Gebiet Herbolzheim
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Oberrhein Römerradweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  laenge_km: 200
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Badischer Weinradweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
+EIGENSCHAFTEN:
+  typ: Landes-Radfernweg
+  verlauf: Von Malterdingen über Osten Kenzingens in Herbolzheimer Ortsteile Wagenstadt und Tutschfelden, weiter über Ettenheimweiler und Kippenheim nach Lahr
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: burg_ruine
+BEZEICHNUNG: Kirnburg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Bleichheim
+QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadtteile/bleichheim | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erstmals_erwaehnt: 1203
+  oertliche_lage: Südlich oberhalb des Dorfes Bleichheim im Wald
+  hoehe_m: 380
+  geschichte_üsenberger: Residenz der Üsenberger Vögte der Bischöfe von Straßburg
+  jubilaeum: 2019 800-jähriges Jubiläum zur urkundlichen Ersterwähnung
+  bedeutung_fuer_ort: Besonderes Ziel für Wanderer
+  superlativ: urkundlich belegt seit 1203, 800 Jahre urkundliche Geschichte
+GUELTIG_AB: 1203
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: schloss
+BEZEICHNUNG: Schlossgut Bleichheim
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Bleichheim
+QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadtteile/bleichheim | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Nordseite des Dorfes Bleichheim
+  herrenhaus_jahr: 1728 (Jahreszahl über Hauptportal)
+  nebengebaeude: Bis ins 16. Jahrhundert zurückreichend
+  schaugarten: Schaugarten mit fast 3000 qm am Fuße des Herrenhauses
+  schaugarten_zugang: Für Besucher zugänglich
+  schaugarten_ruf: Überregionales Renommee
+  herkunft: Von Kageneckern
+  aussage_alternative: Auch "Kagenecksches Schloss" genannt
+GUELTIG_AB: 1728
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: garten
+BEZEICHNUNG: Garten Hohenstein
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: Garten im Gebiet Herbolzheim
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.3
+
+---
+
+ENTITÄT: garten
+BEZEICHNUNG: Bibelgarten Wagenstadt
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Wagenstadt
+QUELLE: https://www.stadt-herbolzheim.de/gaeste-bereich/erleben-entdecken/erleben/vereine-sportstaetten/vereine/seite-1/suche-none | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Ökumenischer Bibelgarten
+  buergerschaftliches_engagement: Neu angelegter Dorfzentrum-Beitrag durch aktive Dorfgemeinschaft
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: ortschaft
+BEZEICHNUNG: Wagenstadt
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadtteile/wagenstadt | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  groesse: Größter der vier Ortsteile
+  begruendung: Zwischen 6. und 8. Jahrhundert entstanden
+  charakter_erhalten: Dörflicher Charakter nach Eingemeindung bewahrt
+  infrastruktur: Gute Einkaufsmöglichkeiten, direkte Bahn- und Autobahnanbindung
+  ladengeschaefte: Metzgerei, Partyservice, Gasthaus, mehrere Weingüter, kleines Gewerbegebiet, zahlreiche Übernachtungsmöglichkeiten
+  vereine_engagement: Reges Vereinsleben und aktive Dorfgemeinschaft
+  bedeutung_fuer_ort: Lebendiger Ort, zeigt sich durch großes Engagement für neues Dorfzentrum und ökumenischen Bibelgarten
+GUELTIG_AB: 600
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ortschaft
+BEZEICHNUNG: Bleichheim
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadtteile/bleichheim | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: Derzeit etwa 700
+  gewaesser: Von der Bleiche durchflossen
+  landschaft: Landschaftlich reizvoll eingebettet zwischen Reben und Wald
+  regional_position: Tor zum Nationalpark Südschwarzwald
+  dorf_charakter: Lebendige Dorfgemeinschaft mit sozial, sportlich und kulturell getragenem Engagement
+  geschichtsmarker: 2019 800-jähriges Jubiläum zur urkundlichen Ersterwähnung
+GUELTIG_AB: 1203
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ortschaft
+BEZEICHNUNG: Broggingen
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
+EIGENSCHAFTEN:
+  erstmals_erwaehnt_1: 1129 als Besitz Straßburger Domkapitels
+  erstmals_erwaehnt_2: 1225 Pfarrkirche genannt
+  geschichte_13_jh: Gehörte Herren von Geroldseck
+  geschichte_ab_1415: An badische Stammlinie Markgrafschaft Baden
+  reformation: 1557 durch Karl II. von Baden-Durlach eingeführt
+  konfession: Evangelisch-lutherisch
+GUELTIG_AB: 1129
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ortschaft
+BEZEICHNUNG: Tutschfelden
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
+EIGENSCHAFTEN:
+  erstmals_erwaehnt: 972 als Tuttesvelda in Kloster Einsiedeln Urkunde
+  superlativ: Früheste bezeugte Ursprungsort der Stadt
+  geschichte_1225_1482: Herren von Geroldseck und Üsenberger hatten Rechte
+  geschichte_1482_1493: Markgraf Christoph I. von Baden kaufte den Ort
+  geschichte_1535: Bei Markgrafschaft-Teilung an Markgraf Ernst von Baden-Durlach
+  reformation: 1557 wie in Broggingen durch Karl II. eingeführt
+  konfession: Evangelisch-lutherisch
+  pfarrei_selbstaendig_seit: 1777
+  jubilaeum: 1972 Tausendjähriges Jubiläum als noch selbständige Gemeinde
+GUELTIG_AB: 972
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_transport
+BEZEICHNUNG: Bahnhof Herbolzheim
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
+EIGENSCHAFTEN:
+  bahn_linie: Rheintalbahn, Abschnitt Basel – Offenburg
+  verkeehrsfrequenz: Zwei bis dreimal pro Stunde Regionalbahnen und Regional-Express-Züge
+  richtungen: Karlsruhe und Basel
+  anbindung_ice: 20–30 Minuten Fahrtzeit zum nächsten ICE-Halt (Freiburg südlich oder Offenburg nördlich)
+  bedeutung_fuer_ort: Eigener zentraler Bahnhof mit öffentlichem Nahverkehr
+GUELTIG_AB: 1845
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_autobahn
+BEZEICHNUNG: Autobahn A5 Anschlussstelle Herbolzheim
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/lage-anfahrt/anfahrt | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  strecke: A5 Karlsruhe-Basel
+  anbindung_seit: 1990
+  bedeutung: Verbindung zu überregionalem Straßennetz sowie Schweiz und Frankreich
+  standort: Unmittelbar bei der Stadt
+GUELTIG_AB: 1990
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Städtisches Museum Margarethen Kapelle
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  ort: Margarethenkapelle
+  nutzung: Museum
+GUELTIG_AB: 1955
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Die kleine Galerie
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: Kleine Galerie in Herbolzheim
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.3
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Heimatstube und Museumsdorfschiire
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  typ: Heimatstube und Museumsdorf
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.3
+
+---
+
+ENTITÄT: handel
+BEZEICHNUNG: HEIMATKULT Herbolzheim
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/torhaus | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  idee: "Aus unserer Heimat für die Heimat"
+  standort: Torhaus
+  fokus: Lokale Produkte und regionale Handwerksprodukte von Kleinunternehmern
+  angebot: Geschenkideen, Souvenirs, kleine Freuden; Bioseifen und Naturkosmetik, Mitbringseln, Genähtes und Gehäkeltes, Spirituosen
+  herstellung: Von Hand individuell hergestellt
+  ziel_ort: Stärkt Bezug zu lokalen Produkten, Zusammenhalt und Identifikation mit Herbolzheim
+  oeffnungszeiten: Zu den gewohnten Öffnungszeiten des Tourismusbüros
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_wasser
+BEZEICHNUNG: Bleiche
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
+EIGENSCHAFTEN:
+  typ: Oberflächengewässer
+  name_alternativ: Bleichbach
+  verlauf: Durchfließt die gesamte Gemarkung Herbolzheim von Osten nach Westen, durch Ortsteil Bleichheim, zwischen Tutschfelden und Wagenstadt hindurch, südlich am bebauten Gebiet Herbolzheim vorbei, mündet an Westgrenze in die Elz
+  bedeutung: Bedeutendstes Oberflächengewässer Herbolzheims
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_wasser
+BEZEICHNUNG: Annahäuslebach
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  typ: Gewässer
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.3
+
+---
+
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: Leinenweberei
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
+EIGENSCHAFTEN:
+  entwicklung_aus: Hanfverarbeitung
+  begruendung: 1834 mechanische Weberei gegründet
+  wertschaepfung_19_jh: Neben 500 Textilarbeitern 100 Beschäftigte 1895
+  bedeutung_fuer_ort: Wichtiger Arbeitgeber bis nach Zweiten Weltkrieg
+  status_heute: Verschwunden nach Zweiten Weltkrieg
+GUELTIG_AB: 1834
+GUELTIG_BIS: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: Tabakindustrie
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
+EIGENSCHAFTEN:
+  begruendung_erste_fabrik: 1854
+  fabriken_anzahl: Drei Zigarrenfabriken
+  verdraengung: Tabakanbau verdrängte Hanfanbau
+  wertschaepfung_19_jh: 500 von 2500 Arbeitern 1895
+  bedeutung_fuer_ort: Wichtiger Arbeitgeber bis nach Zweiten Weltkrieg
+  status_heute: Verschwunden nach Zweiten Weltkrieg
+GUELTIG_AB: 1854
+GUELTIG_BIS: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: Maschinenfabrik
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
+EIGENSCHAFTEN:
+  begruendung: Anfang 20. Jahrhundert
+  kontext: Ergänzung zu bestehender Textil- und Tabakindustrie
 GUELTIG_AB: 1900
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.93
+VERTRAUEN_EXTRAKTION: 0.7
 
 ---
 
-ENTITÄT: stadtteil_gebaeude
-BEZEICHNUNG: Bürgerhaus Tutschfelden
-ORTSTEIL_BEZUG: Tutschfelden
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadtteile/tutschfelden | Gemeinde-Webseite
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: Stahl-Hochbau- und Brückenbau-Firma
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
 EIGENSCHAFTEN:
-  status: bereichernde Location
-  nutzung: unterschiedlichste Veranstaltungen
+  begruendung: Anfang 20. Jahrhundert
+  kontext: Ergänzung zur bestehender Textil- und Tabakindustrie
+GUELTIG_AB: 1900
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.86
+VERTRAUEN_EXTRAKTION: 0.7
 
 ---
 
-ENTITÄT: staedtische_figur
-BEZEICHNUNG: Herbo
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadt-herbolzheim/unsere-stadtfiguren | Gemeinde-Webseite
+ENTITÄT: bergbau
+BEZEICHNUNG: Doggererz-Abbau
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
 EIGENSCHAFTEN:
-  illustrator: Thorsten Trantow
-  status: offizielle Stadtfigur
-  anlass_schaffung: Jahresthema "Saubere Stadt"
-  namensherkunft: Ausmalaktion in Grundschulen (ca. 300 Ausmalbilder mit Namensvorschlägen)
-  begleitung: Herbolzheim und Ortsteile
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+  zeitraum: 1937-1968
+  ort: Hänge östlich und nordöstlich der Stadt bis ins Gebiet von Ringsheim
+  spuren: Stolleneingänge, Einbruchskrater, "Bergwerkstraße"
+GUELTIG_AB: 1937
+GUELTIG_BIS: 1968
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: staedtische_figur
-BEZEICHNUNG: Liz
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadt-herbolzheim/unsere-stadtfiguren | Gemeinde-Webseite
+ENTITÄT: infrastruktur_versorgung
+BEZEICHNUNG: Zentrale Wasserversorgung
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
 EIGENSCHAFTEN:
-  illustrator: Thorsten Trantow
-  status: offizielle Stadtfigur
-  anlass_schaffung: Jahresthema "Saubere Stadt"
-  namensherkunft: Ausmalaktion in Grundschulen (ca. 300 Ausmalbilder mit Namensvorschlägen)
-  begleitung: Herbolzheim und Ortsteile
+  begruendung: 1895-1896
+  versorgung: Für Bleichheim, Broggingen, Tutschfelden und Herbolzheim
+  ausstattung: Leitungen in jedes Haus
+GUELTIG_AB: 1895
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: buergermeister
-BEZEICHNUNG: Thomas Gedemer
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/buergermeister-thomas-gedemer/grusswort | Gemeinde-Webseite
+ENTITÄT: infrastruktur_versorgung
+BEZEICHNUNG: Elektrische Straßenbeleuchtung
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
 EIGENSCHAFTEN:
-  position: Bürgermeister
-  fokus: Infrastruktur, Naherholung, Bildung, Klimaschutz, Lebensqualität
-  partnerstadte_anzahl: 5
+  begruendung: 1900
+GUELTIG_AB: 1900
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_gruen
+BEZEICHNUNG: Stadtgarten
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
+EIGENSCHAFTEN:
+  lage: Rheinhausenstraße
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: infrastruktur_gruen
+BEZEICHNUNG: Himmelsliegen Bleichheim
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Bleichheim
+QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/stadtteile/bleichheim | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Benches mit Himmelsblick
+  standorte: Zwei Standorte - Wolfersberg in Nähe Funkturm und entlang Traufweg am Waldrand südlich oberhalb Dorfes
+  begruendung: Solidarprojekt mit Bürgerbeteiligung
+  mitgestaltung: 26 Personen, meist Familien
+  herstellung: Partizipativ gemalt von Einwohnern
+  bedeutung_fuer_ort: Zeugt von Kreativität der Gemeinschaft und Freude für lange Zeit
+GUELTIG_AB: 2021
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: universitaet_schule
+BEZEICHNUNG: Emil-Dörle-Schule
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.stadt-herbolzheim.de/engagement-beteiligung/hilfsverein/repair-cafe | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Schule mit Erweiterungsbau
+  einrichtungen: Mensa, Technikfachräume
+  nutzung_gemeinschaft: Repair Café, Weihnachtsmarkt
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: infrastruktur_mobilitaet
+BEZEICHNUNG: Bürgerbus Herbolzheim
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.stadt-herbolzheim.de/engagement-beteiligung/hilfsverein/buergerbus | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Ehrenamtlich betriebener Bus für Bürger
+  kapazitaet: 8 Fahrgäste
+  sponsor: Autohaus Enz in Wagenstadt
+  wartungsservice: Volker Chaloupka, Herbolzheimer Vermögensberater
+  motto: "Bürger fahren für Bürger"
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: nachbarschaftshilfe
+BEZEICHNUNG: Nachbarschaftshilfe Herbolzheim
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.stadt-herbolzheim.de/engagement-beteiligung/hilfsverein/nachbarschaftshilfe-herbolzheim | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  motto: "Von den Menschen vor Ort für die Menschen vor Ort"
+  services: Alltagsbegleitung, Repair Café, Bürgerbus, Dorfkümmerer
+  fokus: Unterstützung in verschiedensten Lebenslagen
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
 ENTITÄT: partnerstadt
 BEZEICHNUNG: Sisteron
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/staedtepartnerschaft/staedtepartnerschaft | Gemeinde-Webseite
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
 EIGENSCHAFTEN:
   land: Frankreich
-  lage: Süden Frankreich, 135 km von Marseille entfernt
-  partnerschaftsgruendung: 1975
-  partnerschaftsurkunde_unterzeichnung: 1975
-  jubilaeum_50_jahre: 1.-4. Mai (2025)
+  region: Département Alpes-de-Haute-Provence
+  region_name: Südfrankreich
+  partnerschaft_seit: 1975
+  jubilaeum: 2025 50 Jahre Partnerschaft
 GUELTIG_AB: 1975
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.96
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: partnerstadt
-BEZEICHNUNG: Kremnica
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/staedtepartnerschaft/staedtepartnerschaft | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  land: Slowakei
-  lage: Mitte der Kremnicer Berge
-  freundschaftsurkunde_unterzeichnung: 13. April 2004
-  besonderheit_1: internationale Skilanglaufrouten
-  besonderheit_2: Münzprägung (Gedenkmünzen und Bürgermedaillen der Stadt Herbolzheim werden in der Staatlichen Münze Kremnica geprägt)
-  besonderheit_3: einstiger Goldabbau
-  gemeinsame_eigenschaft_mit_herbolzheim: einstiger Abbau von Bodenschätzen
-GUELTIG_AB: 2004
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.94
-
----
-
-ENTITÄT: partnerstadt
+ENTITÄT: freundschaftsstadt
 BEZEICHNUNG: Oliva
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/staedtepartnerschaft/staedtepartnerschaft | Gemeinde-Webseite
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
 EIGENSCHAFTEN:
   land: Spanien
-  lage: Ostküste Spanien, direkt am Meer, ca. 10 km Sandstrand
-  staedtefreundschaft_seit: 2000
-  status: Freundschaft (nicht formale Partnerschaft)
-  gemeinsame_eigenschaft: heiße Quellen (beide Städte)
+  region_location: Valencia
+  beziehung_typ: Städtefreundschaft
+  beziehung_seit: 2000
 GUELTIG_AB: 2000
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: partnerstadt
+ENTITÄT: freundschaftsstadt
+BEZEICHNUNG: Kremnica
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
+EIGENSCHAFTEN:
+  land: Slowakei
+  beziehung_typ: Freundschaftsurkunde unterzeichnet
+  beziehung_seit: 2004-04-13
+GUELTIG_AB: 2004
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: freundschaftsstadt
 BEZEICHNUNG: Morawica
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/staedtepartnerschaft/staedtepartnerschaft | Gemeinde-Webseite
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
 EIGENSCHAFTEN:
   land: Polen
-  lage: ca. 190 km südlich von Warschau
-  freundschaftsurkunde_unterzeichnung: 28. Mai 2007
-  besonderheit: Mittnachtsfest, Verleihung Stadtrechte
-  gemeinsame_eigenschaft: einstiger Abbau von Bodenschätzen (Herbolzheim-Stollen in 70er Jahren mit Erz)
+  region_location: Bei Kielce
+  beziehung_typ: Freundschaftsurkunde unterzeichnet
+  beziehung_seit: 2007-05-28
 GUELTIG_AB: 2007
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.91
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: partnerstadt
 BEZEICHNUNG: Brilon
-QUELLE: https://www.stadt-herbolzheim.de/stadt-stadtteile/staedtepartnerschaft/staedtepartnerschaft | Gemeinde-Webseite
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
 EIGENSCHAFTEN:
-  land: Deutschland (Hochsauerland, Nordrhein-Westfalen)
-  region: Hochsauerlandkreis, Osten Nordrhein-Westfalen
-  einwohner: 25624
-  status: Mittelstadt
-  besonderheit_1: staatlich anerkanntes Kneipp-Heilbad
-  waldbesitz: 77,5 km² Stadtwald
-  superlativ: zu den größten kommunalen Waldbeständen in Deutschland
-GUELTIG_AB: unbekannt
+  land: Deutschland
+  beziehung_typ: Partnerschaft
+  beziehung_seit: 2017-08
+  vorgeschichte: Schon in vergangenen Jahren freundschaftlich verbunden
+GUELTIG_AB: 2017
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.91
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: freundschaftsstadt
+BEZEICHNUNG: Herbolzheim an der Jagst
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Gleichnamige Orte in Deutschland mit freundschaftlichen Verbindungen
+  beziehung_typ: Freundschaftliche Verbindung seit vielen Jahren
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: freundschaftsstadt
+BEZEICHNUNG: Herbolzheim in Mittelfranken
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Gleichnamiger Ort in Deutschland mit freundschaftlichen Verbindungen
+  beziehung_typ: Freundschaftliche Verbindung seit vielen Jahren
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: sportstätte
+BEZEICHNUNG: King Pin
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  typ: 10pin Bowling
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.3
+
+---
+
+ENTITÄT: sportstätte
+BEZEICHNUNG: Himmelsleiter
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  typ: Kletterhalle
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.3
+
+---
+
+ENTITÄT: sportstätte
+BEZEICHNUNG: Breisgauhalle
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  typ: Mehrzweckhalle
+  nutzung_modern: Neuer Standort für Weihnachtsmarkt (seit 2026), Mensa bei Emil-Dörle-Schule
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: freizeitpark
+BEZEICHNUNG: Falknerei Natur-Erlebnis-Park
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  typ: Naturpark mit Falknerei
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.3
+
+---
+
+ENTITÄT: freizeitgebaeude
+BEZEICHNUNG: Felsenhaus
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: Freizeitgebäude
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.3
+
+---
+
+ENTITÄT: golfanlage
+BEZEICHNUNG: Golfclub Breisgau
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: Golfanlage
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.3
+
+---
+
+ENTITÄT: golfanlage
+BEZEICHNUNG: Europa-Park Golfclub Breisgau
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  typ: Golfanlage mit Europa-Park Verbindung
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.3
+
+---
+
+ENTITÄT: klinik
+BEZEICHNUNG: Reha Klinik St. Landelin
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  typ: Reha-Klinik
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.3
+
+---
+
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Steinbruch Ehrleshalden
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  typ: Schutzgebiet
+  schutzstatus_seit: 1990
+GUELTIG_AB: 1990
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Magerrasen ehem. Erzgrube Kahlenberg
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: Ehemaliger Bergbauort, jetzt Magerrasen-Schutzgebiet
+  herkunft: Ehemalige Erzgrube
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Naturpark Südschwarzwald
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  regional_position: Bleichheim als Tor zum Naturpark
+  schutzstatus_seit: 1999
+GUELTIG_AB: 1999
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: berg_hoehe
+BEZEICHNUNG: Hoher First
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  hoehe_m: 468
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: berg_hoehe
+BEZEICHNUNG: Fohrenbühl
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  hoehe_m: 435
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: berg_hoehe
+BEZEICHNUNG: Fohreneck
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  hoehe_m: 326
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: berg_hoehe
+BEZEICHNUNG: Kahlenberg
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
+EIGENSCHAFTEN:
+  hoehe_m: 309.1
+  beschreibung: Höchster Punkt des Herbolzheimer Stadtgebiets
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_erdreich
+BEZEICHNUNG: Oberrheinische Tiefebene
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
+EIGENSCHAFTEN:
+  flaeche_prozent: Ca. 70 Prozent der Gemarkung
+  tiefster_punkt_m: 165 ü. NN
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_erdreich
+BEZEICHNUNG: Lössbedeckte Vorbergzone Schwarzwald
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Herbolzheim | Wikipedia
+EIGENSCHAFTEN:
+  flaeche_prozent: Ca. 30 Prozent der Gemarkung
+  hoechster_punkt: Kahlenberg
+  boden_eigenschaft: Lösboden als hervorragender Nährboden für vielfältige Pflanzenarten
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: elektrizitaetsbetrieb
+BEZEICHNUNG: Fallerwiess-Quelle
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: Naturquelle
+  gewissheit: Fraglich (mit Fragezeichen in den Zeugen)
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.1
+
+---
+
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Bleichtal-Münstertal Aussicht
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: Aussichtspunkt über zwei Täler
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.3
+
+---
+
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Schwarzwaldblick
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: Aussichtspunkt zum Schwarzwald
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.3
+
+---
+
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: THOMA Feuerwehrfahrzeuge
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: Betrieb mit Spezialisierung auf Feuerwehrfahrzeuge
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.3
+
+---
+
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: WOLF Heiztechnik
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: Betrieb Heizungstechnik
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.3
+
+---
+
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: Wagner
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: Betrieb
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.1
+
+---
+
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: Höldin
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: Betrieb
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.1
+
+---
+
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: BLECH & TECH GmbH
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: Blechbearbeitungs- und Technik-Betrieb
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.3
+
+---
+
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: ebm-papst
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: Lüftungstechnik-Betrieb
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.3
+
+---
+
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: Frema
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: Betrieb
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.1
+
+---
+
+ENTITÄT: kleinbrennerei
+BEZEICHNUNG: Kleinbrennerei Fitzke
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: Kleine Brennerei
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.3
+
+---
+
+ENTITÄT: infrastruktur_wasser_quelle
+BEZEICHNUNG: Fallerwies-Quelle
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: Naturquelle im Herbolzheimer Gebiet
+  gewissheit: Unsicher (mit Fragezeichen gekennzeichnet)
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.1

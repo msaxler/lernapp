@@ -1,651 +1,789 @@
 ID: 300-mering/001
 ENTITÄT: ort
 BEZEICHNUNG: Mering
+FACETTE: LAGE | LANDSCHAFT
 ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
 EIGENSCHAFTEN:
-  verwaltungsform: Marktgemeinde
-  landkreis: Aichach-Friedberg
-  regierungsbezirk: Schwaben
-  bundesland: Bayern
-  einwohner: 15000
-  gemarkungsflaeche: 2649 [ha]
-  ortsteile: Baierberg, Meringerzell, Reifersbrunn, St. Afra
-  schulen_grundschule: 2
-  schulen_realschule: 1
-  schulen_gymnasium: 1
-  vereine: über 100
-GUELTIG_AB: 
-GUELTIG_BIS: 
+  lage_zu_augsburg: etwa 15 km südöstlich
+  koordinaten_breite: 48°15'45" nördlich
+  koordinaten_laenge: 10°59'04" östlich
+  hoehenlage_minimum: 505 m
+  hoehenlage_maximum: 560 m
+  naturraum: Ostrand des Lechfelds, Lech-Wertach-Ebene
+  dialekt: Lechrainer Dialekt (schwäbisch mit bairischen Einschlägen)
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 300-mering/002
 ENTITÄT: ort
 BEZEICHNUNG: Mering
+FACETTE: ALLTAG | INFRA
 ORTSTEIL_BEZUG: 
 QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erste_schriftliche_erwaehnung: 1021
-  erwaehnung_datum: 14. November 1021
-  erwaehnt_durch: Kaiser Heinrich II.
-GUELTIG_AB: 1021
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: false
+  einwohner: 15000 (gerundete Angabe)
+  gemarkungsflaeche: 2649 ha
+  ortsteile: Baierberg, Meringerzell, Reifersbrunn, St. Afra
+  landkreis: Aichach-Friedberg
+  regierungsbezirk: Schwaben
+  bundesland: Bayern
+  grundschulen: 2
+  realschule: 1
+  gymnasium: 1
+  kindergaerten_und_kindertagesstaetten: mehrere
+  vereine: ueber 100
+  maerkte: Wochenmarkt freitags auf Marktplatz
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 300-mering/003
 ENTITÄT: ort
 BEZEICHNUNG: Mering
+FACETTE: GESCHICHTE
 ORTSTEIL_BEZUG: 
 QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ereignis: Vollständige Niederbrennung
-  grund: Spanischer Erbfolgekrieg
-  verursacher: England und Holland
-GUELTIG_AB: 1704
-GUELTIG_BIS: 1704
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 300-mering/004
-ENTITÄT: ort
-BEZEICHNUNG: Mering
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  regierungsbezirk_bis_1941: Oberbayern (Altbayern)
-  regierungsbezirk_ab_1941: Schwaben
-  verwaltungszuteilung: Augsburg (ab 1941)
-GUELTIG_AB: 1941
-GUELTIG_BIS: 
+  erste_urkundliche_erwaehnung: 1021
+  erstmalige_erwaehnung_dokument: Urkunde Kaiser Heinrichs II., 14. November 1021
+  marktrecht_verleihung: 1492
+  marktrecht_verleihung_grund: Vieh- und Wochenmarkt mit Schrann
+  marktrecht_verleihung_ausloeser: Pfleger Erasmus Diepperskircher
+  erhaebung_maerkte_mit_staedtischer_verfassung: 1911
+  erhaebung_maerkte_datum: 18. November 1911
+  wappenverleihung: 1838
+  wappenverleihung_durch: Koenig Ludwig I. von Bayern
+  niederbrennungen: 1704 (durch England u. Holland im Spanischen Erbfolgekrieg); 1634 (Schweden im Dreißigjährigen Krieg, nach örtl. Überlieferung)
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 300-mering/005
+ID: 300-mering/004
 ENTITÄT: wappen
-BEZEICHNUNG: Wappen von Mering
+BEZEICHNUNG: Meringer Wappen
+FACETTE: GESCHICHTE | ALLTAG
 ORTSTEIL_BEZUG: 
 QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  verleihung_datum: 29. März 1838
-  verleihung_durch: König Ludwig I. von Bayern
-  beschreibung: silberne Zinnenmauer mit schwarzer Spitze, in der ein gestürztes Hunnenschwert
-  heraldische_symbole: Zinnenmauer der Welfenburg, gestürztes Hunnenschwert
-  schwert_fund: 1808 in Mering gefunden
+  verleihung: 1838
+  verleihung_durch: Koenig Ludwig I. von Bayern (Allerhöchstes Signat vom 29. März 1838)
+  beschreibung: silberne Zinnenmauer mit schwarzer Spitze, darin gestürztes Hunnenschwert
+  bedeutung_zinnenmauer: Bezug zur Welfenburg
+  bedeutung_hunnenschwert: Bezug zu 1808 im Ort Mering gefundenem Hunnenschwert
+  schwertausrichtung_original: gestürzt (Spitze nach unten)
+  schwertausrichtung_fehler: 1838er Abbildung zeigte Spitze nach oben, wurde als fehlerhaft erkannt
 GUELTIG_AB: 1838
-GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 300-mering/005
+ENTITÄT: kirche
+BEZEICHNUNG: St. Michael (Pfarrkirche Mering)
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Mering (Hauptort)
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit_vorgaenger_gotisch: 14./15. Jahrhundert (Chor u. Turmuntergeschoss)
+  bauzeit_barock: 1739-1743
+  baumeister: Johann Baptist Gunetzrhainer, Joseph Effner (Hofbaumeister)
+  baubeschreibung: tonnengewölbter Saalbau mit eingezogenem Chor unter Pendentifkuppel
+  dachfreskomaeler: Ignaz Baldauf (1779)
+  hochaltar_entstehung: um 1745/50
+  seitenaltargestalter: Franz Xaver Schmädl (1755)
+  altarweihe: 1783
+  patronatsrecht_geschichte: 1341-1743 beim Kloster Ettal, ab 1743 beim Bischof von Augsburg
+  grabtafeln: Grabplatte des Pflegers Erasmus Diepperskircher und seiner Ehefrau (Rotmarmor, Nordeingang)
+  superlativ: bedeutendstes gotisches Bildwerk des Ortes (Grabplatte Diepperskircher)
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 300-mering/006
-ENTITÄT: marktrecht
-BEZEICHNUNG: Marktrecht Mering
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
+ENTITÄT: kirchliche_gemeinschaft
+BEZEICHNUNG: Altkatholische Gemeinde Mering
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: Mering (Hauptort)
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
 EIGENSCHAFTEN:
-  verleihung_jahr: 1492
-  verliehen_durch: Erasmus Diepperskircher (Pfleger)
-  markttypen: Viehmarkt und Wochenmarkt mit Schrann
-  markort_urspruenglich: St. Franziskus
-  markort_spaeter: Innerort
-  unterbrechung_perioden: 1528-1530 (Missernten), 1532-1570 (Verbot)
-GUELTIG_AB: 1492
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: true
+  gruendung: 1870
+  gruendungsanlass: Kirchenstreit um Pfarrer Joseph Renftle
+  gruendungsdetail: erste altkatholische Gemeinde Bayerns
+  ausloesendes_ereignis: Renftle lehnte Hirtenbrief zum Ersten Vatikanischen Konzil und Dogma der päpstlichen Unfehlbarkeit ab (9. Oktober 1870)
+  konsequenzen_fuer_pfarrer: Suspendierung und Exkommunikation
+  reaktion_gemeinde: Solidaritätserklaerungen
+  reaktion_regierung: Regierung Oberbayern verweigerte Amtshilfe zur Entfernung Renftles
+  eskalation: Tätlichkeiten, Brandstiftungen, Bedrohungen von Schulkindern
+  praezedenfall: Meringer Fall wurde zu Präzedenzfall des bayerischen Kulturkampfs (1872)
+  bedeutung_fuer_ort: erste selbstorganisierte altkatholische Gemeinde (laut Kongresspräsident 1871)
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1870
+GUELTIG_BIS: (fortlaufend, aber primäre Phase bis 1870er Jahre)
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 300-mering/007
-ENTITÄT: eisenbahnlinie
-BEZEICHNUNG: Eisenbahnlinie München-Augsburg
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Mering
+FACETTE: FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: Mering (Westrand)
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
 EIGENSCHAFTEN:
-  baubeginn: 1840
-  strecke: München-Augsburg
-  einwohner_bei_bau: 1609
-GUELTIG_AB: 1840
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  lage: westlicher Ortsrand an der Paar
+  bauzeit: ab 1612
+  bautyp: Vierflügelanlage mit Walmdach und polygonalen Ecktürmen
+  urspruengliche_nutzung: Sitz des kurfürstlichen Pflegers
+  bauzustand_1701: Kupferstich Michael Wenings zeigt Schloss im Rentamt-Band der Historico-Topographica
+  zerstoerung_1704: völlige Niederbrennung durch englische und holländische Truppen (Spanischer Erbfolgekrieg); bis auf Außenmauern zerstört
+  wiederaufbau: folgende Jahrzehnte
+  schlossbrauerei: seit frühem 17. Jahrhundert zum Schloss gehörig
+  neuzeitliche_geschichte: 1843 erworben von Freiherr Edmund von Boutteville, Familie blieb Schlossherrschaft bis 1945
+IST_VERMUTLICH_AKTUELL: false (nicht mehr Herrschaftssitz, Teile erhalten)
+GUELTIG_AB: 1612
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 300-mering/008
-ENTITÄT: eisenbahnlinie
-BEZEICHNUNG: Ammerseebahn (Augsburg-Mering-Weilheim)
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
+ENTITÄT: museum
+BEZEICHNUNG: Heimatmuseum Mering
+FACETTE: FREIZEIT | ALLTAG
+ORTSTEIL_BEZUG: Mering (Hauptort)
+QUELLE: https://mering.de/unsere-marktgemeinde/einrichtungen/i297-heimatmuseum | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  eroeffnung: 23. Dezember 1898
-  strecke: Augsburg-Mering-Weilheim
-GUELTIG_AB: 1898
-GUELTIG_BIS: 
+  eroeffnung_original: 1997
+  traeger: Marktgemeinde Mering (Sachaufwandstraeger), Heimatverein Mering e.V. (Sachwalter)
+  umzug_grund: Flächenerweiterung und Neugestaltung (2001-2003)
+  neuer_standort_ab_2022: Ludwig Park (ehemaliger Showroom Ludwig Leuchten)
+  standortadresse: Frühlingstr. 15
+  einrichtung_vorführraum: 3D-Filmprojektion
+  ausstellungsthemen: Vor- und Frühgeschichte, Ortsgeschichte, Keramik- und Tonwarenherstellung, Uhrenbau 19. Jh., Kunstschmiede, Handwerke, Landwirtschaft, Bildhauerfamilie Luidl, Schule der Großeltern, Kriegsende 1945
+  bedeutende_objekte: jungsteinzeitliche Funde, Luidl-Familie (Barock-Bildhauer), Lipp-Keramik
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 300-mering/009
-ENTITÄT: rathaus
-BEZEICHNUNG: Rathaus Mering
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  baubeginn: 1926
-  standort: Kirchplatz
-GUELTIG_AB: 1926
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 300-mering/010
-ENTITÄT: kirche
-BEZEICHNUNG: St. Michael
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  funktion: Pfarrkirche
-  grabplatte_nordeingang: Erasmus Diepperskircher und Anna Schütz
-GUELTIG_AB: 
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 300-mering/011
-ENTITÄT: person
+ENTITÄT: persoenlichkeit
 BEZEICHNUNG: Erasmus Diepperskircher
-ORTSTEIL_BEZUG: 
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Mering
 QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
 EIGENSCHAFTEN:
   funktion: Pfleger
-  errungenschaft: Durchsetzung des Marktrechts für Mering 1492
-  grabstelle: Pfarrkirche St. Michael (Nordeingang, Rotmarmor)
-  ehefrau: Anna Schütz
-  ehefrau_herkunft: Nürnberg
-GUELTIG_AB: 
-GUELTIG_BIS: 
+  zeitraum: 15./16. Jahrhundert (vermutlich)
+  leistung: Verleihung des Marktrechts 1492
+  marktrecht_detail: Vieh- und Wochenmarkt mit Schrann
+  ehefrau: Anna Schütz (aus Nürnberg stammend)
+  grabtafel: kunstvoll in Rotmarmor gearbeitete Grabplatte am Nordeingang der Pfarrkirche St. Michael
+  superlativ: bedeutendstes gotisches Bildwerk des Ortes (die Grabplatte)
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 300-mering/012
-ENTITÄT: person
+ID: 300-mering/010
+ENTITÄT: persoenlichkeit
 BEZEICHNUNG: Rupert Dischl
-ORTSTEIL_BEZUG: 
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Mering
 QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
 EIGENSCHAFTEN:
   lebensjahre: 1878-1960
-  geburtsort: Lindenberg im Allgäu
-  titel: Dekan und Bischöflich Geistlicher Rat
-  auszeichnung: Ehrenbürger
-  pfarrer_amtsantritt: 20. Oktober 1926
-  pfarrer_vorgaenger_dienst: Schiltberg
-  pfarrer_arbeitsgebiet: Mering
-  ehrenbuergerschaft_verleihung: 1952
-  ehrenbuergerschaft_anlass: 50-jähriges Priesterjubiläum
+  berufe: Dekan, Bischöflich Geistlicher Rat, Ehrenbürger
+  geburt: Lindenberg im Allgäu
+  amtsantritt_mering: 20. Oktober 1926
+  amtszeit: bis Pensionierung
+  wirkungen: Pfarrhofneubau (1934), Pfarr-Nandl-Legende (Messingkäfer), Kindergartenerweiterung
+  ehrenbuergerschaft: 1952 anlässlich 50-jähriges Priesterjubiläum
+IST_VERMUTLICH_AKTUELL: false
 GUELTIG_AB: 1926
 GUELTIG_BIS: 1960
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 300-mering/013
-ENTITÄT: person
+ID: 300-mering/011
+ENTITÄT: persoenlichkeit
 BEZEICHNUNG: Kurt Engelhard
-ORTSTEIL_BEZUG: 
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Mering
 QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
 EIGENSCHAFTEN:
   lebensjahre: 1925-2010
-  titel: Dekan und Bischöflich Geistlicher Rat
-  auszeichnung: Ehrenbürger
-  kriegsgefangenschaft_rückkehr: 1948
-  priesterweihe_jahr: 1955
-  priesterweihe_ort: München
-  erste_messe: Heimatgemeinde Senden
-  kaplan_stationen: Lindau, Sonthofen
-  kurat_position: 1960-1965, Kath. Jugendfürsorgeverein Augsburg
-  pfarrer_mering_ab: 1. Oktober 1965
-  pfarrer_mering_bis: 1996
-  pfarrer_vorgaenger: Ignaz Steinhardt
-  auszeichnung_goldener_ehrenring: 1980
-  auszeichnung_bundesverdienstkreuz: 1988 (Bundespräsident Richard von Weizsäcker)
-  auszeichnung_ehrenburger: 1990
-  leistungen: Kirchenrenovierung mit eigenem Altar, Kindergartenerweiterung, Verein für Ambulante Kranken- und Altenpflege (1975), Pfarrzentrum, Jugendheim, traditioneller Bunter Abend
+  berufe: Dekan, Bischöflich Geistlicher Rat, Ehrenbürger
+  priesterweihe: 1955 in München
+  frueheres_wirkungsfeld: Kaplan in Lindau und Sonthofen, Kurat beim Kath. Jugendfürsorgeverein Augsburg (1960-1965)
+  pfarrer_ab: 1. Oktober 1965 (Nachfolger von Ignaz Steinhardt)
+  amtszeit: bis 1996
+  wirkungen: Kirchenrenovierung mit neuem Altar, Kindergartenerweiterung, Verein für Ambulante Kranken- und Altenpflege (1975), Pfarrzentrum mit Bücherei, Jugendheim, Bunter Abend
+  spitzname: Meringer Curd Jürgens
+  auszeichnungen: Goldener Ehrenring (1980), Bundesverdienstkreuz (1988), Ehrenbürger (1990)
+IST_VERMUTLICH_AKTUELL: false
 GUELTIG_AB: 1965
-GUELTIG_BIS: 2010
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 300-mering/014
-ENTITÄT: person
-BEZEICHNUNG: Franz Grundner
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  lebensjahre: 1857-1927
-  geburtsort: Schlossberg bei Rosenheim
-  funktion: Hauptlehrer und Oberlehrer
-  auszeichnung: Ehrenbürger
-  ausbildung: Rosenheim und Freising
-  lehrstaetten_vorher: Gars am Inn, Augsburg-Lechhausen, St. Leonhard bei Laufen, Bachern, Bad Aibling
-  lehrer_mering_von: 1891
-  lehrer_mering_bis: 1923
-  hauptlehrer_ernennung: 2. Januar 1908
-  jubilaeum: 25 Jahre Schuldienst (1917)
-GUELTIG_AB: 1891
-GUELTIG_BIS: 1927
-IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 1996
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 300-mering/015
-ENTITÄT: person
+ID: 300-mering/012
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Joseph Renftle
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Mering
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1823-1881
+  funktion: Pfarrer
+  pfarrei_seit: 1860
+  bekanntheit: erste altkatholische Gemeinde Bayerns
+  ausloesendes_ereignis_datum: 9. Oktober 1870
+  ausloesendes_ereignis_detail: lehnte Hirtenbrief zum Ersten Vatikanischen Konzil und Dogma der päpstlichen Unfehlbarkeit ab
+  folgen_persoenlich: Suspendierung und Exkommunikation
+  bedeutung: Meringer Fall zu Präzedenzfall des bayerischen Kulturkampfs
+  firmung_altkatholisch: 10. Juli 1872 durch Utrechter Erzbischof Henricus Loos (183 Kinder)
+  beerdigung_staatsanwalt_hurth: Oktober 1871 in Kempten (von röm.-kath. Kirche verweigert, führte zu erster nachkonziliarer altkatholischer Gemeinde)
+  amtsaufgabe: Mai 1878
+  wechsel: nach Sauldorf in Baden
+  verabschiedung: Gemeindeverwaltung, Feuerwehr, Schützenverein und mehrere hundert Pfarrangehörige begleiteten ihn zum Bahnhof
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1860
+GUELTIG_BIS: 1878
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 300-mering/013
+ENTITÄT: persoenlichkeit
 BEZEICHNUNG: Josef Heinrich
-ORTSTEIL_BEZUG: 
+FACETTE: GESCHICHTE | POLITIK
+ORTSTEIL_BEZUG: Mering
 QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
 EIGENSCHAFTEN:
   lebensjahre: 1910-1991
-  herkunft: Heirat nach Mering 1943 (Felizitas Mussinan)
-  parteiaffiliation: SPD
-  gewerkschaftsmitglied: ja
-  beruf_initial: Tischler
-  beruf_spaeter: Betriebsprüfer bei Regierung von Schwaben
-  parteisekretaer: 1946-1948 (SPD Augsburg Mitbegründer)
-  buergermeister_zweiter: seit 1952
-  buergermeister_erster: seit 1960
-  buergermeister_dauer: 3 Legislaturperioden bis 1978
-  auszeichnung: Ehrenbürger
-GUELTIG_AB: 1952
-GUELTIG_BIS: 1991
+  karriere_start: Tischler
+  karriere_entwicklung: Betriebsprüfer bei der Regierung von Schwaben, später Wirtschaftsabteilung
+  politische_aktivitaeten: SPD-Mitglied, Parteisekretär SPD Augsburg 1946-1948, Gemeinderat
+  berufe: Zweiter Bürgermeister (1952), Erster Bürgermeister (1960)
+  amtszeit_bürgermeister: 1960-1978 (drei Legislaturperioden)
+  ehrenbuerger: ja
 IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1960
+GUELTIG_BIS: 1978
 VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 300-mering/014
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bahnhof Mering
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Mering (Hauptort)
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 4. Oktober 1840
+  strecke_hauptbahn: München-Augsburg
+  betreiber_initial: private München-Augsburger Eisenbahn-Gesellschaft
+  betreiber_ab_1844: Königreich Bayern
+  betreiber_ab_1846: Königlich Bayerische Staatseisenbahnen (formal ab 1. Juni 1846)
+  ausbau_zweigleisig: 1862
+  ammerseebahn_anschluss: 30. Juni 1898 (Mering wird Trennungsbahnhof)
+  elektrifizierung_hauptbahn: 15. Mai 1931 (Abschnitt Nannhofen–Augsburg)
+  stellwerk_drucktaste: 1958
+  ausbau_viergleisig: 2003-2007
+  modernisierung_bahnsteige: barrierefrei, 76 cm hoch, mit Aufzügen
+  stellwerk_elektronisch: 29. August 1993 (Alcatel SEL)
+  hochgeschwindigkeit: seit Dezember 2011 (230 km/h möglich)
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1840
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 300-mering/015
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Haltepunkt Mering-St. Afra
+FACETTE: INFRA
+ORTSTEIL_BEZUG: St. Afra
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 10. Dezember 2008
+  bahnsteig_typ: Mittelbahnsteig
+  bahnsteig_laenge: 300 m
+  bahnsteig_hoehe: 76 cm
+  barrierefrei: ja
+  tägliche_zuege: ca. 125 Regionalzüge
+  park_and_ride_anlagen: über 270 Autos, ca. 100 Fahrräder
+  baukosten: ca. 4 Millionen Euro
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2008
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 300-mering/016
-ENTITÄT: heimatmuseum
-BEZEICHNUNG: Heimatmuseum Mering
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/einrichtungen/i297-heimatmuseum | Gemeinde-Webseite
+ENTITÄT: eisenbahnstrecke
+BEZEICHNUNG: Ammerseebahn
+FACETTE: INFRA | GESCHICHTE
+ORTSTEIL_BEZUG: Mering (Ausgangspunkt)
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
 EIGENSCHAFTEN:
-  eroeffnung: 4. Januar 1997
-  traegerschaft: Marktgemeinde mit Heimatverein Mering e.V.
-  renovation_von: Anfang 2001
-  renovation_bis: April 2003
-  urspruenglicher_standort: Bürgerzentrum Schlossmühle
-  aktueller_standort: Ludwig Park, Frühlingstr. 15
-  aktueller_standort_ursprung: ehemaliger Showroom Firma Ludwig Leuchten
-  oeffnungszeiten: jeden Sonntag 14-17 Uhr
-  eintritt: kostenlos
-  leiter_1_vorsitzender: Joachim Pagel
-  leiter_2_vorsitzender: Toni Schlickenrieder
-  website: www.heimatverein-mering.de
-GUELTIG_AB: 1997
-GUELTIG_BIS: 
+  eroeffnung_teilstrecke: 30. Juni 1898 (Mering–Geltendorf–Schondorf)
+  eroeffnung_gesamtstrecke: 23. Dezember 1898 (Lückenschluss Schondorf–Dießen)
+  laenge: 29,77 km (Mering–Geltendorf–Schondorf)
+  zielort: Weilheim in Oberbayern
+  elektrifizierung_bis: Geltendorf
+  hauptbahnbetrieb_ab: Winterfahrplan 1912/13
+  elektrifizierung_mering_geltendorf: 7. September 1970
+  bedeutung: Umleitungsstrecke bei Störungen auf Magistrale München–Augsburg
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+GUELTIG_AB: 1898
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 300-mering/017
-ENTITÄT: ausstellung
-BEZEICHNUNG: 1000 Jahre in 10 Objekten
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/einrichtungen/i297-heimatmuseum | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesstraße 2
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Mering
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
 EIGENSCHAFTEN:
-  ort: Ludwig Park, Heimatmuseum Mering
-  anlass: Jubiläumsjahr 2021 (1000 Jahre Mering)
-  eroeffnung: 2022 (coronaverschoben)
-  stationen: 10 Stationen mit 10 Objekten aus Museumsfundus
-  thema: 1000-jährige Geschichte Merings
-GUELTIG_AB: 2022
-GUELTIG_BIS: 2022
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  beschreibung: wichtigste Straßenverbindung, verläuft als Umgehungsstraße am Ort vorbei
+  strecke: zwischen Augsburg und München
+  renovierung_2020: 27. Juli - 14. August 2020 (Abschnitt zw. St 2380 u. St 2052)
+  renovierung_2025: Sommer 2025 (Ortsdurchfahrt Kissing bis Mering-Sankt Afra)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 300-mering/018
-ENTITÄT: ausstellung
-BEZEICHNUNG: 125 Jahre Ammerseebahn
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/einrichtungen/i297-heimatmuseum | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Staatsstraße 2380
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Mering
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
 EIGENSCHAFTEN:
-  ort: Ludwig Park, Heimatmuseum Mering
-  thema: Eisenbahngeschichte Bahnstrecke Mering-Weilheim
-  bahnstrecke_eroeffnung: 23. Dezember 1898
-  bahnstrecke_name: Ammerseebahn
-  inhalte: Fahrkarten, historische Waggons, Formsignale, zeitgenössische Photos, Bilder, Zeichnungen, Plakate, historische Gegenstände, bedienbare Installationen, Überraschungen für Kinder
-  oeffnungszeiten: jeden Sonntag 14-17 Uhr
-  verlaengerung_termine: 07.04., 14.04.
-  verlaengerung_grund: große Resonanz
-  produzent: Modellbahnfreunde Mering
-GUELTIG_AB: 
-GUELTIG_BIS: 
+  beschreibung: Verbindung Mering - Königsbrunn mit Lechbrücke
+  laenge: 5 km
+  breite_fahrbahn: 6,50 m
+  errichtung_als_gemeindeverbindungsstrasse: 1977/78
+  aufstufung_staatsstrasse: ca. 20 Jahre später
+  radweg: Geh- und Radweg auf Südseite
+  nutzung: stark von Pendlern frequentiert
+  erneuerung_2016: im Sommer, 6 Wochen Dauer, 40.000 m² Asphalt
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 300-mering/019
-ENTITÄT: publikation
-BEZEICHNUNG: Meringer Ortschronik
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/info-service/aktuelles/n6831-die-meringer-ortschronik | Gemeinde-Webseite
+ENTITÄT: verwaltungsgemeinschaft
+BEZEICHNUNG: Verwaltungsgemeinschaft Mering
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Mering (Sitz)
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
 EIGENSCHAFTEN:
-  veroeffentlichung: 18. November 2022
-  umfang: 732 Seiten
-  autorinnen_autoren: 37
-  inhalt: Geschichte des Marktes Mering der letzten 1000 Jahre
-  verfuegbar_buchhandlung_platzbecker: ab 19. November 2022, Marktplatz 4, 86415 Mering
-  verfuegbar_rathaus: ab 21. November 2022, Kirchplatz 4, 86415 Mering
-GUELTIG_AB: 2022
-GUELTIG_BIS: 
+  gruendung: 1. Mai 1978
+  sitz: Markt Mering
+  mitgliedsgemeinden: Mering, Schmiechen, Steindorf
+  gemeinschaftsversammlung_mitglieder: 21
+  vertreter_mering: 16 Mitglieder (Mehrheit)
+  vertreter_schmiechen: 3 Mitglieder
+  vertreter_steindorf: 2 Mitglieder
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+GUELTIG_AB: 1978
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 300-mering/020
-ENTITÄT: verein
-BEZEICHNUNG: Heimatverein Mering e.V.
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/einrichtungen/i297-heimatmuseum | Gemeinde-Webseite
+ENTITÄT: gemeindepartnerschaft
+BEZEICHNUNG: Städtepartnerschaft Mering – Ambérieu-en-Bugey
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Mering
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
 EIGENSCHAFTEN:
-  funktion: Sachwalter und organisatorischer Träger des Heimatmuseums
-  vorsitzender_1: Joachim Pagel
-  vorsitzender_2: Toni Schlickenrieder
-  website: www.heimatverein-mering.de
-GUELTIG_AB: 1997
-GUELTIG_BIS: 
+  partnerstadt_name: Ambérieu-en-Bugey
+  partnerstadt_land: Frankreich
+  partnerstadt_region: Région Auvergne-Rhône-Alpes, Département Ain, Bugey zw. Lyon u. Genf
+  partnerstadt_einwohner: 15.934 (Stand 1. Januar 2023)
+  partnerstadt_flaeche: 24,6 km²
+  besiegelung_partnerschaft: 10. Juni 1973 in Ambérieu, 9. September 1973 in Mering
+  anlass: private Schülerbegegnung 1969 (40 Schülerinnen Gymnasium Sainte-Marie)
+  rechtsgrundlage: deutsch-französischer Freundschaftsvertrag 1963
+  traeger: Partnerschaftskomitee
+  kulturaustausch: Chöre, Realschule, Jugendvertretung (seit 2024)
+  ortsbild: Amberieustraße (benannt nach Partnerstadt)
+  jubilaeumpflege: 25-jähriges Jubiläum Juni 1998 (Delegation im Europäischen Parlament Straßburg); 50-jähriges 2023
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1973
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 300-mering/021
+ENTITÄT: gemeindepartnerschaft
+BEZEICHNUNG: Städtefreundschaft Mering – Karmi'el
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Mering
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
+EIGENSCHAFTEN:
+  partnerstadt_name: Karmi'el
+  partnerstadt_land: Israel
+  partnerstadt_region: Galiläa, Nordbezirk, halbweg zw. Mittelmeer u. See Genezareth
+  partnerstadt_einwohner: ca. 47.900 (2024)
+  partnerstadt_gruendung: 1964
+  initiator: Günter Wurm (aus Schmiechen)
+  initiator_role: Jugendbeauftragter und Gemeinderat
+  status_zustimmung: Oktober 2014 (Marktgemeinderat mit großer Mehrheit)
+  arbeitsgruppe: ARGE Städtefreundschaft Mering–Karmi'el (über 50 Mitglieder)
+  aktivitaeten: Israeltage Mering (jährlich), gegenseitige Besuche, Jugendbegegnungen
+  besuche_chronologie: 2015 Meringer Delegation mit Bürgermeister Kandler; 2016 Karmieler Tanzfestival; 2017 3. Israeltag; 2018 Ella Ensemble, 40er Frauenchor; 2019 Gegenbesuch Bürgermeister Eldar
+  bedeutung: landesweit bemerkenswert (nur ca. 8 bayerische Gemeinden mit israelischer Partnerstadt 2014)
+  mering_hain: vom Jüdischen Nationalfonds bepflanztes Waldstück in Galiläa (Baumpaten)
+  auszeichnung_wurm: Bundesverdienstkreuz 2021
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2014
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 300-mering/022
+ENTITÄT: bürgermeister
+BEZEICHNUNG: Florian Alexander Mayer
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Mering
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
+EIGENSCHAFTEN:
+  amtsantritt: 1. Mai 2020
+  partei: CSU
+  wahl_2020_stichwahl: 29. März 2020 (50,5% der Stimmen)
+  wahl_2026_hauptwahl: 8. März 2026 (50,0%, verfehlte absolute Mehrheit um 3 Stimmen)
+  wahl_2026_stichwahl: 22. März 2026 (52,5% gg. Stößlein 47,5%, 3.576 Stimmen, Wahlbeteiligung 59,7%)
+  amtsantritt_zweite_periode: 1. Mai 2026
+  gegner_2026_stichwahl: Mathias Stößlein (UWG)
+  gegner_2026_stichwahl_alternative: Laura Matthes (Grüne)
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2020
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 300-mering/023
+ENTITÄT: bürgermeister
+BEZEICHNUNG: Hans-Dieter Kandler
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Mering
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
+EIGENSCHAFTEN:
+  partei: SPD
+  amtszeit_start: Mai 1996
+  amtszeit_ende: April 2020
+  amtszeit_dauer: 24 Amtsjahre
+  amtszeit_rekord: längste Amtszeit der Nachkriegszeit
+  ehrung_2020: Altbürgermeister-Titel und Ehrenring in Platin
+  ambitioniert_ziele: Haushaltskonsolidierung, Erweiterung Einnahmebasis, städtische Strukturen (Kinderbetreuung, Gymnasium-Bau)
+  weitere_aktivitaeten: Kreisrat nach Ausscheiden aus Bürgermeisteramt
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1996
+GUELTIG_BIS: 2020
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 300-mering/024
+ENTITÄT: markt
+BEZEICHNUNG: Wochenmarkt Mering
+FACETTE: ALLTAG | INFRA
+ORTSTEIL_BEZUG: Mering (Marktplatz)
+QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  haeufigkeit: freitags
+  ort: großzügiger Marktplatz
+  ausstattung: kostenloses W-LAN (Hotspot) seit einiger Zeit
+  rechtsgrund_verleihung: 1492 (Marktrecht)
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 300-mering/021
-ENTITÄT: verein
-BEZEICHNUNG: Modellbahnfreunde Mering
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/einrichtungen/i297-heimatmuseum | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  aktivitaet: Produktion von Ausstellungen zu Eisenbahngeschichte
-  ausstellung: 125 Jahre Ammerseebahn
-GUELTIG_AB: 
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 300-mering/022
-ENTITÄT: verein
-BEZEICHNUNG: Mering ist bunt
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ziele: gegen Intoleranz und für Gleichberechtigung einsetzend
-GUELTIG_AB: 
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 300-mering/023
-ENTITÄT: freizeitanlage
-BEZEICHNUNG: Freizeitgelände am Badanger
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/kultur-und-freizeit/sehenswuerdigkeiten-lieblingsorte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beschreibung: Freizeitgelände und Lieblingsort
-GUELTIG_AB: 
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
----
-ID: 300-mering/024
-ENTITÄT: brunnen
-BEZEICHNUNG: Sperlingsbrunnen
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/kultur-und-freizeit/sehenswuerdigkeiten-lieblingsorte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  status: Sehenswürdigkeit und Lieblingsort
-GUELTIG_AB: 
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.7
----
 ID: 300-mering/025
-ENTITÄT: platz
-BEZEICHNUNG: Marktplatz
-ORTSTEIL_BEZUG: 
+ENTITÄT: bad
+BEZEICHNUNG: Freibad Mering
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Mering
 QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beschreibung: großzügiger Marktplatz
-  wochenmarkt: jeden Freitag
-  infrastruktur: kostenloses WLAN-Hotspot
-GUELTIG_AB: 
-GUELTIG_BIS: 
+  ausstattung: ausgedehnte Liege- und Spielwiesen, Sonnensegel für kleine Besucher
+  bedeutung_fuer_ort: Freizeitangebot für Gemeinde
+GUELTIG_AB: 1957
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 300-mering/026
-ENTITÄT: freizeiteinrichtung
-BEZEICHNUNG: Freibad
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
+ENTITÄT: kirchliche_gebaeude
+BEZEICHNUNG: St. Johannes Baptist (Filialkirche Meringerzell)
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Meringerzell
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
 EIGENSCHAFTEN:
-  ausstattung: ausgedehnte Liege- und Spielwiesen, Sonnensegel
-  zielgruppe: kleine Besucher
-GUELTIG_AB: 
-GUELTIG_BIS: 
+  bautyp: flachgedeckter Saalbau mit eingezogenem Chor und nördlichem Spitzhelmturm
+  kern_datierung: um 950/1050 (Denkmalpflege)
+  alternativer_tradiiert_gruendung: um 1000 als Taufkirche
+  tradiiert_jahrttausendfeier: 1988 (Pfarrei), deutet auf Gründung um 988
+  umgestaltung: 14./15. Jahrhundert (Chor u. Turmunterbau)
+  fruehes_18_jhdt_umgestaltung: ja
+  fresko_entdeckung: bei Restaurierung 1982-1985 Fresko von ca. 1400 entdeckt
+  superlativ: ältestes noch aufgehendes Bauwerk des Gemeindegebiets (möglicherweise älter als erste Nennung Merings 1021)
+  ursprung_kirchlicher_mittelpunkt: ursprünglich nicht in Mering, sondern in Meringerzell
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 300-mering/027
-ENTITÄT: bibliothek
-BEZEICHNUNG: Bücherei Mering
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
+ENTITÄT: kirchliche_gebaeude
+BEZEICHNUNG: Mariä Himmelfahrt (Filialkirche St. Afra)
+FACETTE: FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: St. Afra
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
 EIGENSCHAFTEN:
-  beschreibung: moderne Bücherei
-GUELTIG_AB: 
-GUELTIG_BIS: 
+  bauzeit: 1952-1954
+  architekt: Michael Kurz
+  bautyp: Saalbau mit dreiseitig geschlossenem Chor
+  denkmalschutz: ja
+  weihe: 1954
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+GUELTIG_AB: 1954
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 300-mering/028
-ENTITÄT: infrastruktur
-BEZEICHNUNG: Wander- und Radwege
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
+ENTITÄT: ortsteil
+BEZEICHNUNG: St. Afra
+FACETTE: LAGE | ALLTAG
+ORTSTEIL_BEZUG: St. Afra
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
 EIGENSCHAFTEN:
-  beschreibung: gut ausgebaute Wander- und Radwege
-GUELTIG_AB: 
-GUELTIG_BIS: 
+  siedlungstyp: Siedlung (amtliche Bezeichnung)
+  grundung_ersteigenschlag: 1948 (erster Spatenstich)
+  anlass_errichtung: Aufnahme von Heimatvertriebenen und Flüchtlingen
+  entwicklung: zu zweitem Ortsschwerpunkt
+  kirche: Mariä Himmelfahrt (errichtet 1952, geweiht 1954)
+  pfarrkindergarten: seit 1958
+  bedeutung_zuwachs: erste zweite Pfarrkirche seit Mittelalter
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+GUELTIG_AB: 1948
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 300-mering/029
-ENTITÄT: soziale_einrichtung
-BEZEICHNUNG: Kleiderkammer
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
+ENTITÄT: ortsteil
+BEZEICHNUNG: Baierberg
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Baierberg
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
 EIGENSCHAFTEN:
-  status: soziale Einrichtung
-GUELTIG_AB: 
-GUELTIG_BIS: 
+  vorige_gemeinde: bis 1. Juli 1972 eigenständige Gemeinde (Landkreis Fürstenfeldbruck, Oberbayern)
+  vorige_partnerschaft: bildete mit Oberdorf eine Gemeinde
+  eingemeindung_datum: 1. Juli 1972
+  nachbar_oberdorf_jetzt: fiel zu Mittelstetten
+  lage: Osten des jetzigen Gemeindegebiets auf Höhen
+  kirche_filiale: St. Kastulus (1681 neu errichtet, Saalbau mit Zwiebelturm)
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
+GUELTIG_AB: 1972 (Eingemeindung)
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 300-mering/030
-ENTITÄT: soziale_einrichtung
-BEZEICHNUNG: Bürgernetz
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
+ENTITÄT: kirchliche_gemeinschaft
+BEZEICHNUNG: Theresienschwestern vom Katholischen Apostolat
+FACETTE: ALLTAG | INFRA
+ORTSTEIL_BEZUG: Mering
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
 EIGENSCHAFTEN:
-  status: soziale Einrichtung
-GUELTIG_AB: 
-GUELTIG_BIS: 
+  gruendung: 1928 (von Pater Josef Frank in Bruchsal)
+  zugehoerigkeit: pallottinische Familie
+  frueherer_sitz: 1933 Stuttgart-Hohenheim, 1951 Apostolatshaus Gleusdorf
+  mutterhaus_mering_seit: 1968 (eingeweiht 21. November 1968 an Leonhardstraße)
+  aktivitaeten: Gemeindehelferinnen, Kindergärten, Niederlassungen der Pallottiner
+  alten_und_pflegeheim: St. Theresia (1988 eröffnet, 1989 eingeweiht, Betrieb ab 2011 an Caritas übergeben)
+  bedeutung_ort: fest im Ortsleben verankert
+  gemeinschaft_staerke_chronologisch: früher 34 Ordensfrauen, später 8 Schwestern
+  umbauten: Mutterhaus zu Appartements umgebaut (ca. 1,9 Mio. Euro), Pallottiner übernahmen Verwaltung
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
+GUELTIG_AB: 1968
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 300-mering/031
-ENTITÄT: soziale_einrichtung
-BEZEICHNUNG: Tafel
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
+ENTITÄT: schule
+BEZEICHNUNG: Gymnasium Mering
+FACETTE: ALLTAG | INFRA
+ORTSTEIL_BEZUG: Mering
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
 EIGENSCHAFTEN:
-  status: soziale Einrichtung
-GUELTIG_AB: 
-GUELTIG_BIS: 
+  gruendung: Schuljahr 2013/14 als Außenstelle Deutschherren-Gymnasium Aichach
+  selbstaendigkeit_geplant: Mitte 2015
+  neubau_bezug_geplant: 2016
+  neubau_tatsaechlich: September 2016
+  architekt: Wolfgang Obel
+  baukosten_initial_schaetzung: ca. 24 Millionen Euro
+  baukosten_endgueltiger_angabe: 30,7 Millionen Euro
+  finanzierung: Freistaat Bayern und Landkreis Aichach-Friedberg (zusammen über 30 Mio. Euro)
+  kapazitaet: ausgelegt für 800 Schüler
+  bedeutung: größtes Bildungsprojekt Wittelsbacher Land
+  einweihung: Herbst 2016 mit Festakt und Tag der offenen Tür
+  schulleiter: Josef Maisch (bei Einweihung)
+  angebot: Ganztagsangebot, musische und sportliche Projekte
+  beschreibung: Lern- und Lebensraum zugleich
+  beschreibung_lernkonzept: innovativ
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
+GUELTIG_AB: 2016
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 300-mering/032
-ENTITÄT: kindergarten
-BEZEICHNUNG: Integrativer Kindergarten
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
+ENTITÄT: schule
+BEZEICHNUNG: Realschule Mering
+FACETTE: ALLTAG | INFRA
+ORTSTEIL_BEZUG: Mering
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
 EIGENSCHAFTEN:
-  superlativ: erste integrative Kindergartengruppe des Landkreises Aichach-Friedberg
-  ausstattung: behindertengerechte Kinderbetreuung
-GUELTIG_AB: 
-GUELTIG_BIS: 
+  gruendung: 1974
+  standort: Tratteilstraße 38
+  jubilaeumneulich: 50 Jahre 2024 (17. September 2024)
+  lehrkraefte: 47 voll- oder überhälftig teilzeitbeschäftigte
+  schueler: 591 (nach Kultusministerium)
+  wahlpflichtfaechergruppen: I, II, IIIa, IIIb
+  jahrgangsstufen: 5-10
+  form: offene Ganztagsschule
+  angebot_besonderheit: bilinguales Angebot
+  sachfachunterricht_bilingual: Kunstunterricht Jgst. 7-8
+  programme: MINT21
+  talentklasse: Werken
+  abschlusspruefung: Informatik
+  schulleiter: Andreas Pimpl (Realschuldirektor)
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+GUELTIG_AB: 1974
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 300-mering/033
-ENTITÄT: ortschaft
-BEZEICHNUNG: Baierberg
-ORTSTEIL_BEZUG: ja
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
+ENTITÄT: persoenlichkeit
+BESCHREIBUNG: Adam Luidl
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Mering
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
 EIGENSCHAFTEN:
-  status: Ortsteil von Mering
-GUELTIG_AB: 
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  lebensjahre: vor 1645–1681
+  beruf: Bildhauer
+  geburtsort: Mering
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 300-mering/034
-ENTITÄT: ortschaft
-BEZEICHNUNG: Meringerzell
-ORTSTEIL_BEZUG: ja
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Gabriel Luidl
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Mering
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
 EIGENSCHAFTEN:
-  status: Ortsteil von Mering
-GUELTIG_AB: 
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  lebensjahre: 1688–1748
+  beruf: Barockbildhauer, Hofbildhauer am Hof des bayerischen Kurfürsten Max Emanuel
+  geburtsort: Mering
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 300-mering/035
-ENTITÄT: ortschaft
-BEZEICHNUNG: Reifersbrunn
-ORTSTEIL_BEZUG: ja
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Lorenz Luidl
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Mering
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
 EIGENSCHAFTEN:
-  status: Ortsteil von Mering
-GUELTIG_AB: 
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  lebensjahre: um 1645–1719
+  beruf: Barockbildhauer
+  geburtsort: Mering
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 300-mering/036
-ENTITÄT: ortschaft
-BEZEICHNUNG: St. Afra
-ORTSTEIL_BEZUG: ja
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Eusebius (Maximilian) Lohmeier
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Mering
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
 EIGENSCHAFTEN:
-  status: Ortsteil von Mering
-GUELTIG_AB: 
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: true
+  lebensjahre: 1897–1951 (starb im Gefängnis)
+  geburt_mering: 12. Februar 1897
+  vater_beruf: Goldarbeiter
+  orden: Missionsbenediktiner
+  kloster: St. Ottilien
+  wirkungsfeld: Korea
+  aufgaben: Zimmermannsarbeiten beim Bau der Abteien Tokwon und Yenki sowie der Kathedrale von Pjöngjang
+  tod: 1. September 1951 im nordkoreanischen Gefängnis Oksadok
+  bedeutung: Märtyrer von Tokwon
+  seligsprechungsverfahren: ja
+  gedenktatfel: 1. Mai 2010 (enthüllt nach Festgottesdienst in Pfarrei St. Michael)
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1897
+GUELTIG_BIS: 1951
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 300-mering/037
-ENTITÄT: befestigung
-BEZEICHNUNG: Welfenburg
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
+ENTITÄT: freiwillige_feuerwehr
+BEZEICHNUNG: Freiwillige Feuerwehr Mering
+FACETTE: INFRA | ALLTAG
+ORTSTEIL_BEZUG: Mering
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
 EIGENSCHAFTEN:
-  beschreibung: alte Welfenburg, ehemals in Mering
-  status: ehemals vorhanden
-  wappenverwendung: Zinnenmauer der Welfenburg im Meringer Wappen
-GUELTIG_AB: 
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.75
+  gruendung: 6. Juni 1869
+  gruendungsort: Versammlung in Meringer Schlossschänke
+  gruendungsgruppe: Mitglieder des Arbeitervereins Mering
+  initial_staerke: 66 aktive und etliche fördernde Mitglieder
+  initial_ausstattung: Handdruckspritze
+  standort_seit_2004: Friedenaustraße 16
+  mitglieder_2021: ca. 100 Frauen und Männer (ehrenamtlich)
+  loeschgruppe_baierberg: seit 2007 eigenes Gerätehaus
+  chronologie_fahrzeuge: Handdruckspritze (1869), Spritze Boutteville (1879), Saug-Druckspritze (1885), fahrbare Leiter (1892), Motor-Spritze Magirus (1927), LF 15 (1943/44), Motorisierung
+  chronologie_moderne: Tanklöschfahrzeug TLF 16/25 (1964), LF 8 (1967), Drehleiter (1981), LF 16 (1985), Tanklöschfahrzeug (1988), Drehleiter DLK 23-12 (1990), LF 20 (2016)
+  bemarkentete_einsaetze: Hochwasser 1999 (21.-25. Mai, längster Einsatz der Geschichte), Hochwasser 2024 (Juni, ca. 400 Einsätze)
+  vereinsfahnen: 1871 Weihe erste Fahne, 1894 zweite Fahne, 1925 dritte Fahne, 1999 vierte Fahne
+  kapelle: Feuerwehrkapelle seit 1949 (50 Jahre 1999)
+  patenschaft: seit 1898 enge Freundschaft mit Feuerwehr Althegnenberg
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1869
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 300-mering/038
-ENTITÄT: fund
-BEZEICHNUNG: Hunnenschwert
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
+ENTITÄT: landwirtschaft
+BEZEICHNUNG: Landwirtschaft Mering
+FACETTE: WIRTSCHAFT | ALLTAG
+ORTSTEIL_BEZUG: Mering
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
 EIGENSCHAFTEN:
-  fundjahr: 1808
-  fundort: Mering
-  bezeichnung_alternativ: Krummsäbel
-  wappenverwendung: gestürztes Hunnenschwert im Meringer Wappen
-GUELTIG_AB: 1808
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  betriebe_2007: 45
+  betriebe_2010: 39
+  betriebe_2020: 29
+  konzentrationsprozess: deutlich
+  rinderhaltung_2007: 23 Betriebe, 1.536 Rinder (durchschnittlich 67 je Halter)
+  rinderhaltung_2020: 9 Halter, 1.220 Rinder (durchschnittlich 136 je Betrieb)
+  hauptkulturen: Getreide (Weizen), Silomais
+  hauptnutzung: Ackerland
+  reduktion_halter_halbierung: ja
+  verdopplung_herdengröße: ja
+IST_VERMUTLICH_AKTUELL: true (Stand 2020)
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 300-mering/039
-ENTITÄT: filmproduktion
-BEZEICHNUNG: 3D-Film über Mering
-ORTSTEIL_BEZUG: 
+ENTITÄT: personengruppe
+BEZEICHNUNG: Luidl-Familie (Barock-Bildhauer)
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: Mering
 QUELLE: https://mering.de/unsere-marktgemeinde/einrichtungen/i297-heimatmuseum | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  produzenten: Günter und Verena Peschke
-  kooperation: Heimatverein Mering
-  projektion_ort: Vorführraum Ludwig Park
-  ausstattung: zwei Beamer, Spezial-Leinwand, Konstruktionselemente (von Peschkes gestiftet)
-GUELTIG_AB: 
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 300-mering/040
-ENTITÄT: bildhauerfamilie
-BEZEICHNUNG: Luidl
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/einrichtungen/i297-heimatmuseum | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  epoche: Barock
-  kunstform: Bildhauerei
-  herkunft: Mering
-  museum_ausstellung: ja, mit großerer Breite im Heimatmuseum
-  bedeutung: kunsthandwerklich besonders bedeutsam für die Geschichte Merings
-GUELTIG_AB: 
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 300-mering/041
-ENTITÄT: keramik_handwerk
-BEZEICHNUNG: Lipp-Keramik
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/einrichtungen/i297-heimatmuseum | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  kunstform: Keramik
-  herkunft: Mering
-  kunsthandwerkliche_bedeutung: ja
-  museum_ausstellung: ja, mit großerer Breite im Heimatmuseum
-GUELTIG_AB: 
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 300-mering/042
-ENTITÄT: verwaltungsform
-BEZEICHNUNG: Märkte mit städtischer Verfassung
-ORTSTEIL_BEZUG: 
-QUELLE: https://mering.de/unsere-marktgemeinde/mering-stellt-sich-vor | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  mering_ernennung: 1. Januar 1912
-  antrag_von: 52 Gemeindebürger
-  antrag_datum: 1. Oktober 1911
-  gemeindeversammlung_abstimmung: 8. Oktober 1911
-  abstimmung_ergebnis: 197 von 205 Stimmen (ja)
-  behoerde_entscheid: Königliches Staatsministerium des Innern
-  entscheid_datum: 18. November 1911
-GUELTIG_AB: 1912
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: true
+  bedeutung_kulturhistorisch: kunsthandwerklich bedeutsam
+  museum_darstellung: wichtiges Ausstellungsthema im Heimatmuseum
+  bekannte_mitglieder: Adam Luidl, Gabriel Luidl, Lorenz Luidl
+IST_VERMUTLICH_AKTUELL: true (historisch, aber Museumsfokus aktuell)
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 300-mering/043
-ENTITÄT: partnergemeinde_oder_kooperation
-BEZEICHNUNG: Schützenverein Ambérieu
-ORTSTEIL_BEZUG: 
+ID: 300-mering/040
+ENTITÄT: keramik
+BEZEICHNUNG: Lipp-Keramik
+FACETTE: WIRTSCHAFT | KULTUR
+ORTSTEIL_BEZUG: Mering
+QUELLE: https://mering.de/unsere-marktgemeinde/einrichtungen/i297-heimatmuseum | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung: kunsthandwerklich bedeutsam
+  museum_darstellung: wichtiges Ausstellungsthema im Heimatmuseum
+IST_VERMUTLICH_AKTUELL: false (historisch)
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 300-mering/041
+ENTITÄT: kreis
+BEZEICHNUNG: Landkreis Aichach-Friedberg
+FACETTE: LAGE | POLITIK
+ORTSTEIL_BEZUG: Mering
+QUELLE: https://de.wikipedia.org/wiki/Mering | Wikipedia
+EIGENSCHAFTEN:
+  mering_zugehoerigkeit: seit 1. Mai 1973
+  vorgaenger: Landkreis Friedberg (bis 1. Juli 1972 für Mering)
+  frueherer_landkreis_zugehoerigkeit: Landkreis Fürstenfeldbruck (Baierberg bis 1972)
+  regierungsbezirk: Schwaben (seit 1944; vorher Oberbayern)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 300-mering/042
+ENTITÄT: ortschronik
+BEZEICHNUNG: Meringer Ortschronik
+FACETTE: KULTUR | ALLTAG
+ORTSTEIL_BEZUG: Mering
 QUELLE: https://mering.de/info-service/aktuelles/n6831-die-meringer-ortschronik | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  herkunft: Ambérieu
-  kooperation: Zusammenarbeit mit Meringer Schützenvereinen geplant
-  kooperation_anmeldung_datum: 5. Oktober 2026
-  beschreibung: knüpfen neue Bande zwischen Ambérieu und Mering
-GUELTIG_AB: 2026
-GUELTIG_BIS: 
+  umfang: 732 Seiten
+  autoren: 37 Autorinnen und Autoren
+  zeitraum_geschichte: 1000 Jahre
+  publikationstermin: 18. November 2022
+  publikationsort_initial: Buchhandlung Platzbecker (ab 19. November 2022)
+  publikationsort_weitere: Rathaus (ab 21. November 2022)
+  veroeffentlichung_anlass: Präsentation beim Gasthaus Andechser
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
+GUELTIG_AB: 2022
+VERTRAUEN_EXTRAKTION: 0.95

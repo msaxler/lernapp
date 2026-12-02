@@ -1,28 +1,63 @@
 ENTITÄT: ort
 BEZEICHNUNG: Esslingen am Neckar
-QUELLE: https://www.esslingen.de/stadt-und-politik/stadtportraet | Gemeinde-Webseite
+FACETTE: LAGE | GESCHICHTE | ALLTAG | POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
 EIGENSCHAFTEN:
-  geschichte_dauer: über 1200 Jahre
-  charakteristika: Mittelalterliche Fachwerkhäuser, besondere Bauwerke, moderne Architektur
-  status_historisch: freie Reichsstadt
-  wappentier: Adler
+  einwohner: 95419
+  bundesland: Baden-Württemberg
+  landkreis: Esslingen
+  status: große_kreisstadt
+  rang_bw: 10
+  neckenname: Zwieblinger
+  hoehenlage_min: 230
+  hoehenlage_max: 498
+  einheit_hoehe: meter
+  gemarkungsflaeche: 4643
+  gemarkungsflaeche_einheit: hektar
+  wald: 1193
+  gewaesser: 112
+  bebaute_flaeche: 1662
+  weinbauflaeche: 93
+  nachbargemeinden: Kernen im Remstal, Aichwald, Baltmannsweiler, Plochingen, Altbach, Deizisau, Denkendorf, Ostfildern, Stuttgart
+GUELTIG_AB: 2025
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  erstmals_urkundlich_erwaehnt: 777
+  grund_erwähnung: Abt Fulrad von Saint-Denis vermaechte die Vitalis-Cella
+  freie_reichsstadt_seit: 1181
+  grund_reichsstadt: Friedrich I. Barbarossa uebertrug 1181 politische und rechtliche Aufgaben
+  verlust_unabhaengigkeit: 1803
+  grund_verlust_unabhaengigkeit: Reichsdeputationshauptschluss, Eingliederung in Herzogtum Württemberg
+GUELTIG_AB: 777
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
 ENTITÄT: gebaeude
 BEZEICHNUNG: Altes Rathaus
+FACETTE: FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: Innenstadt
 QUELLE: https://www.esslingen.de/stadt-und-politik/stadtportraet | Gemeinde-Webseite
 EIGENSCHAFTEN:
   baujahr: 1422
-  urspruengliche_funktion: Kauf- und Steuerhaus
-  fassade_sued: allemannische Fachwerkfassade
-  fassade_nord: zweistöckiges Uhrentürmchen, Renaissance-modernisiert
-  besonderheit_design: Kontrast zwischen zwei unterschiedlichen Fassaden
-  uhr_astronomisch_baujahr: 1591
-  uhr_superlativ: zu den ältesten Deutschlands
-  uhr_mechanik: Adlerflügelschlag zeigt die Stunde an
+  grund_bau: Kauf- und Steuerhaus
+  beschreibung: Mit beiden unterschiedlichen Fassaden Schmuckstück; Südseite allemannische Fachwerkfassade; Nordseite Renaissance modernisiert mit zweistöckigem Uhrentürmchen
+  uhr_baujahr: 1591
+  uhr_beschreibung: Urspruengliche astronomische Uhr, zählt zu ältesten Deutschlands; Flügelschlag des Adlers zeigt Stunde
+  wappentier: Adler (ehemalige Freie Reichsstadt)
+  bedeutung_fuer_ort: Markantes Wahrzeichen und besonderes Schmuckstück der Stadt
+GUELTIG_AB: 1422
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
@@ -30,207 +65,1580 @@ VERTRAUEN_EXTRAKTION: 0.95
 
 ENTITÄT: burg
 BEZEICHNUNG: Esslinger Burg
+FACETTE: FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: Innenstadt
 QUELLE: https://www.esslingen.de/stadt-und-politik/stadtportraet | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bestand_seit_jahren: ca. 700
-  rolle: markantestes Wahrzeichen der Stadt
-  zugaenglichkeit: offen für Besucher
-GUELTIG_AB: 1326
+  beschreibung: Seit fast 700 Jahren markantestes Wahrzeichen der Stadt
+  dauer_seit: 700
+  oeffnung: Besuchern offen; Dicke Turm kann im Rahmen von Führungen besichtigt werden
+  dicke_turm_stufen: 300
+  dicke_turm_beschreibung: Aufstieg belohnt mit einmaligem Blick über die Stadt
+  bedeutung_fuer_ort: Markantestes Wahrzeichen
+GUELTIG_AB:
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: befestigungsanlage
-BEZEICHNUNG: Schelztorturm
-ORTSTEIL_BEZUG: Altstadt
-QUELLE: https://www.esslingen.de/stadt-und-politik/stadtportraet | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  typ: Turm
-  teil_von: Stadtmauer
-  erhaltungszustand: erhalten
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: befestigungsanlage
-BEZEICHNUNG: Pliensauturm
-ORTSTEIL_BEZUG: Altstadt
-QUELLE: https://www.esslingen.de/stadt-und-politik/stadtportraet | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  typ: Turm
-  teil_von: Stadtmauer
-  erhaltungszustand: erhalten
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: befestigungsanlage
-BEZEICHNUNG: Wolfstor
-ORTSTEIL_BEZUG: Altstadt
-QUELLE: https://www.esslingen.de/stadt-und-politik/stadtportraet | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  typ: Tor
-  teil_von: Stadtmauer
-  erhaltungszustand: erhalten
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: befestigungsanlage
+ENTITÄT: turm
 BEZEICHNUNG: Dicker Turm
+FACETTE: FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: Innenstadt
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  bestandteil: Esslinger Burg
+  erwaehnung_seit: 1527
+GUELTIG_AB: 1527
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: turm
+BEZEICHNUNG: Schelztorturm
+FACETTE: FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: Innenstadt
 QUELLE: https://www.esslingen.de/stadt-und-politik/stadtportraet | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  typ: Turm
-  teil_von: Burg
-  zugaenglichkeit: in Führungen besichtigbar, neulich geöffnet
-  stufen_anzahl: über 300
-  sehenswuerdigkeit: Blick über die Stadt
+  beschreibung: Reste von Stadtmauer
+  bestandteil_stadtbefestigung: Esslingen
+  erhaltung: heute noch erhalten in der Altstadt
+GUELTIG_AB:
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: wirtschaftszweig
-BEZEICHNUNG: Weinbau
+ENTITÄT: turm
+BEZEICHNUNG: Pliensauturm
+FACETTE: FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: Innenstadt
 QUELLE: https://www.esslingen.de/stadt-und-politik/stadtportraet | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  terrain: Steillagen mit alten Trockenmauern
-  herausforderung_bewirtschaftung: besondere Herausforderung
-  historischer_ruf: bereits im Mittelalter berühmt
-  historisches_massstab: Esslinger Eimer
-  esslinger_eimer_fassungsvermoegen: ca. 300 Liter
-  esslinger_eimer_funktion: anerkanntes Maß im Weinhandel des süddeutschen Raums
+  beschreibung: Reste von Stadtmauer
+  bestandteil_stadtbefestigung: Esslingen
+  erhaltung: heute noch erhalten in der Altstadt
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: tor
+BEZEICHNUNG: Wolfstor
+FACETTE: FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: Innenstadt
+QUELLE: https://www.esslingen.de/stadt-und-politik/stadtportraet | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Reste von Stadtmauer
+  bestandteil_stadtbefestigung: Esslingen
+  erhaltung: heute noch erhalten in der Altstadt
+GUELTIG_AB:
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
 ENTITÄT: gebaeude
-BEZEICHNUNG: Fachwerkhäuser Esslingens (Sammlung)
-ORTSTEIL_BEZUG: Altstadt
-QUELLE: https://www.esslingen.de/stadt-und-politik/stadtportraet | Gemeinde-Webseite
+BEZEICHNUNG: Heugasse 3
+FACETTE: FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: Innenstadt
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
 EIGENSCHAFTEN:
-  anzahl: über 200
-  erhaltungszustand: gut erhalten
-  kriegszerstoerung: Fassaden vom Krieg verschont
-  teil_von: Deutsche Fachwerkstraße
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: gebaeude
-BEZEICHNUNG: Fachwerkhaus Heugasse 3
-ORTSTEIL_BEZUG: Altstadt
-QUELLE: https://www.esslingen.de/stadt-und-politik/stadtportraet | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  baujahr: 1261
-  superlativ: ältestes Deutschlands
+  baujahr: 1262
+  baujahr_genauigkeit: 1262-1263 dendrochronologisch datiert
+  gebaeudetype: Fachwerkhaus
+  superlativ: Ältestes erhaltenes Fachwerkhaus Deutschlands
   beschreibung: Glanzstück der ältesten Fachwerkzeile der Bundesrepublik
+GUELTIG_AB: 1262
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: pfleghof
-BESCHREIBUNG: Pfleghöfe Esslingens
-QUELLE: https://www.esslingen.de/stadt-und-politik/stadtportraet | Gemeinde-Webseite
+ENTITÄT: gebaeude
+BEZEICHNUNG: Webergasse 8
+FACETTE: FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: Innenstadt
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
 EIGENSCHAFTEN:
-  historischer_kontext: im Mittelalter von auswärtigen Klöstern errichtet
-  funktion_hauptsaechlich: Verwaltungssitze und Lagehäuser
-  weitere_funktion: Geschäftsabwicklung, Weinausbau und -lagerung
-  anzahl_erhalten: neun
+  baujahr: 1266
+  baujahr_genauigkeit: 1266-1267 dendrochronologisch datiert
+  gebaeudetype: Fachwerkhaus
+  superlativ: Älteste erhaltene Fachwerkhäuser Deutschlands
+  beschreibung: Fachwerk nicht komplett verputzt; zählt zu den bislang ältesten dendrochronologisch datierten
+GUELTIG_AB: 1266
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: gebaeude
+BEZEICHNUNG: Webergasse 7
+FACETTE: FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: Innenstadt
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1267
+  gebaeudetype: Fachwerkhaus
+  superlativ: Älteste erhaltene Fachwerkhäuser Deutschlands
+  beschreibung: Zählt zu den bislang ältesten dendrochronologisch datierten
+GUELTIG_AB: 1267
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Mittelalterliche Fachwerkhäuser
+FACETTE: FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: Innenstadt
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Esslingen ist eine Stadt mit ältesten Fachwerkhäusern Deutschlands; mittelalterlicher Wohnbau in großem Zusammenhang studierbar
+  anzahl_erhalten: ueber_200
+  entwicklungsstufen: Saemtliche Entwicklungsstufen des alemannischen Fachwerks durch Esslinger Beispiele belegbar
+  zeitraum: 13. und 14. Jahrhundert
+  bedeutung_fuer_ort: Teil der Deutschen Fachwerkstraße; Wahrzeichen und Erkennungsmerkmal der Stadt
 GUELTIG_AB: 1200
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: markt
+BEZEICHNUNG: Wochenmarkt
+FACETTE: ALLTAG | FREIZEIT
+ORTSTEIL_BEZUG: Innenstadt
+QUELLE: https://www.esslingen.de/freizeit-und-engagement/maerkte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  haeufigkeit: Mittwoch und Samstag
+  oeffnungszeiten: 7:00 bis 12:30 Uhr
+  temporaerer_standort: Bahnhofstraße (ab 2. April 2026, während Marktplatzumbau)
+  bedeutung: Beliebter Treffpunkt
+  beschreibung: Regelmäßig stattfindender Wochenmarkt mit vielfältigem Warenangebot
+GUELTIG_AB: 2026
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: gebaeude
-BEZEICHNUNG: Speyrer Pfleghof
-ORTSTEIL_BEZUG: Altstadt
-QUELLE: https://www.esslingen.de/stadt-und-politik/stadtportraet | Gemeinde-Webseite
+ENTITÄT: markt
+BEZEICHNUNG: Mittelalter- und Weihnachtsmarkt
+FACETTE: FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: Innenstadt
+QUELLE: https://www.esslingen.de/freizeit-und-engagement/maerkte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: in der Nähe des Marktplatzes
-  art: Pfleghof
-  beherbergt: Kessler Sektkellerei
-  kessler_sektkellerei_superlativ: älteste Sektkellerei Deutschlands
+  jaehrlichkeit: November-Dezember
+  standplaetze: Ueber 200 Stände
+  attraktionen: Fackelzug zur Burg, mittelalterliche Musik im Münster, abwechslungsreiches Kulturprogramm
+  erstmals: 1997 (neben Neuem Rathaus)
+  superlativ: Einer der größten und attraktivsten in der Region
+  anfang_2026: 24. November 2026, 17 Uhr
+  bedeutung_fuer_ort: Winterliches Aushängeschild der Stadt
+GUELTIG_AB: 1997
+GUELTIG_BIS:
+IST_VERMUTUUM_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: event
+BEZEICHNUNG: Schwörfest
+FACETTE: FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: Innenstadt
+QUELLE: https://www.esslingen.de/freizeit-und-engagement/esslingen-feiert | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  haeufigkeit: Jährlich am ersten Wochenende im Juli
+  beschreibung: Mit Flohmarkt, Schwörzeremonie und von Esslinger Vereinen ausgerichtetem Festprogramm
+  flohmarkt: Größter Flohmarkt Esslingens mit über 200 Ständen meist aus privater Hand
+  kinderflohmarkt: Rund um das Alte Rathaus
+  historischer_hintergrund: 1392 bis 1801 zentrales Ereignis in Esslingen; feierlicher Rechtsakt mit Schwur zwischen Gemeinde und Magistrat
+  bedeutung_fuer_ort: Zentrale Veranstaltung der Stadt; zieht Menschen aus ganz Schwaben an
+GUELTIG_AB: 1392
+GUELTIG_BIS: 1801 (historisch), dann ab 1972 (modern)
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: event
+BEZEICHNUNG: ESTiVAL
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Innenstadt
+QUELLE: https://www.esslingen.de/freizeit-und-engagement/esslingen-feiert | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Kulinarisches Festival
+  zeitraum: Sommerzeit
+  bedeutung_fuer_ort: Eines der großen jährlichen Festlichkeiten
+GUELTIG_AB: 2022
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: event
+BEZEICHNUNG: Stadt im Fluss
+FACETTE: FREIZEIT | KULTUR
+QUELLE: https://www.esslingen.de/freizeit-und-engagement/esslingen-feiert | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Kulturfestival
+  bedeutung_fuer_ort: Eines der Festivals mit Kunstcharakter
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.70
 
 ---
 
 ENTITÄT: kirche
-BEZEICHNUNG: Stadtkirche St. Dionys
-ORTSTEIL_BEZUG: Altstadt
+BEZEICHNUNG: St. Dionys
+FACETTE: FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: Innenstadt
 QUELLE: https://www.esslingen.de/stadt-und-politik/stadtportraet | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  baustil: gotisch
-  merkmal_architektur: Doppeltürme
-  historische_bedeutung: Ursprungsort Esslingens
-  zubehoer_museum: Ausgrabungsmuseum unter der Kirche
-  museum_inhalt: Fundamente ältester Vorgängerbauten
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: marktplatz
-QUELLE: https://www.esslingen.de/stadt-und-politik/stadtportraet | Gemeinde-Webseite
-ORTSTEIL_BEZUG: Altstadt
-EIGENSCHAFTEN:
-  lage: zentral mit Kirchentürmen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: gewaesser
-BEZEICHNUNG: Kanäle Esslingens
-QUELLE: https://www.esslingen.de/stadt-und-politik/stadtportraet | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  funktion: prägen das Stadtbild
-  charakteristika: laden zum Verweilen und Entspannen ein
-  nutzung: Kanufahrten möglich
+  beschreibung: Gotische Stadtkirche mit Doppeltürmen
+  architektur: Gotik
+  turmtyp: Doppeltürme
+  standort: An dem Ort, an dem Esslingen seinen Ursprung fand
+  marktplatz_bezug: Ragen von Marktplatz heraus
+  ausgrabungsmuseum: Darunter befindet sich Ausgrabungsmuseum mit Fundamenten der ältesten Vorgängerbauten
+  bedeutung_fuer_ort: Wahrzeichen am Marktplatz
+GUELTIG_AB:
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: ort
-BEZEICHNUNG: Esslingen am Neckar
-QUELLE: https://www.esslingen.de/wohnen-und-bauen/denkmalschutz | Gemeinde-Webseite
+ENTITÄT: museum
+BEZEICHNUNG: Stadtmuseum im Gelben Haus
+FACETTE: FREIZEIT | KULTUR
+ORTSTEIL_BEZUG: Innenstadt
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
 EIGENSCHAFTEN:
-  schutzstatus_gesamtanlage: geschützte Gesamtanlage (§ 19 DSchG BW)
-  gesamtanlage_historische_bedeutung: Gebiet der mittelalterlichen Reichsstadt als Dokument der vorindustriellen Stadtentwicklung
-  gesamtanlage_erweiterung: Überlagerung mit frühen planmäßigen Stadterweiterungen 19. Jahrhundert sowie westliche/östliche Erweiterungsgebiete als Zeugnisse württembergischer Industrieentwicklung
-  schutzgegenstande_aussenansicht: äußeres Bild von umgebenden Hängen (Neckarhalde, Burgberg/Schönenberg, Ebershalde, Eisberg, Champagne)
-  schutzgegenstande_innenansicht: inneres Bild durch historische Bebauung an Straßen/Plätzen sowie Grün-, Frei- und Wasserflächen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: freifläche
-BEZEICHNUNG: Maille
-QUELLE: https://www.esslingen.de/wohnen-und-bauen/denkmalschutz | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  schutzstatus: unter Denkmalschutz
-  art: Garten/Grünfläche
+  beschreibung: Zeigt die Stadtgeschichte vom frühen Mittelalter bis in die Gegenwart
+  zeitraum_abdeckung: Frühes Mittelalter bis Gegenwart
+  standort: Gelbes Haus
+GUELTIG_AB:
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: gewaesser
-BEZEICHNUNG: Neckarkanäle
-QUELLE: https://www.esslingen.de/wohnen-und-bauen/denkmalschutz | Gemeinde-Webseite
+ENTITÄT: museum
+BEZEICHNUNG: Archäologisches Museum St. Dionys
+FACETTE: FREIZEIT | KULTUR | GESCHICHTE
+ORTSTEIL_BEZUG: Innenstadt
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
 EIGENSCHAFTEN:
-  schutzstatus: unter Denkmalschutz
-  typ: Wasserfläche/Kanal
+  beschreibung: Widmet sich mittelalterlichen Ausgrabungen der Stadt
+  standort: Unter der Stadtkirche St. Dionys
+  artefakte: Fundamente der ältesten Vorgängerbauten
+GUELTIG_AB:
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: J.-F.-Schreiber-Museum
+FACETTE: FREIZEIT | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Zeigt die Geschichte des Verlages sowie dessen Produkte
+  verlagsfokus: Bilderbücher, historisch Märchenbücher
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: kunstgalerie
+BEZEICHNUNG: Villa Merkel
+FACETTE: FREIZEIT | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Städtische Galerie mit wechselnden Ausstellungen
+  gebaeudetype: Ehemalige Unternehmervilla
+  ausstellungstyp: Wechselnde Ausstellungen
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: theater
+BEZEICHNUNG: Schauspielhaus
+FACETTE: FREIZEIT | KULTUR
+ORTSTEIL_BEZUG: Innenstadt
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  grundung_erste_buehne: 1804
+  standort_erste_buehne: Ottilienplatz in ehemalige Aegidienkapelle
+  neubau_jahr: 1982
+  neubau_standort: Strohstraße (als Ersatz für 1864 eröffnete Spielstätte)
+  spielrepertoire: Zeitgenössische Stücke, Klassiker, Musicals, Stücke für Jugendliche und Kinder
+  grue_1804: erste feste Bühne
+GUELTIG_AB: 1804
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: theater
+BEZEICHNUNG: LIMA-Theater
+FACETTE: FREIZEIT | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Kulturinstitution des literarischen Puppenspiels (speziell Marionettentheater)
+  gruender: Wilhelm Preetorius
+  spielkunst: Marionettentheater
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: theater
+BEZEICHNUNG: Kabarett der Galgenstricke
+FACETTE: FREIZEIT | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Spielort für freies Theater in Esslingen
+  spieltyp: Kabarett
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: theater
+BEZEICHNUNG: Central-Theater
+FACETTE: FREIZEIT | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  grundung: 1913
+  beschreibung: Ältestes erhaltenes Kino Baden-Württembergs; auch Spielort für freies Theater seit 2018
+  superlativ_kino: Ältestes erhaltenes Kino Baden-Württembergs
+GUELTIG_AB: 1913
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: kino
+BEZEICHNUNG: Kommunales Kino Esslingen
+FACETTE: FREIZEIT | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  grundung: 1981
+GUELTIG_AB: 1981
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: kino
+BEZEICHNUNG: Traumpalast Esslingen
+FACETTE: FREIZEIT | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  grundung: 2002
+GUELTIG_AB: 2002
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Weinbau Esslingen
+FACETTE: ALLTAG | FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: Verschiedene Steillagen
+QUELLE: https://www.esslingen.de/stadt-und-politik/stadtportraet | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Esslinger Steillagen mit alten Trockenmauern charakteristisch für Esslingen; in der Bewirtschaftung besondere Herausforderung
+  ruf_mittelalter: Im Mittelalter für Wein berühmt
+  esslinger_eimer: Fassungsvermoegen 300 Liter; war im süddeutschen Raum anerkanntes Maß im Weinhandel
+  flaeche: 80
+  flaeche_einheit: hektar
+  rebsorten: ueber_20
+  terrassen_suedlich: ca. 30
+  terrassen_suedlich_einheit: hektar
+  rotwein_anteil: ca. 70%
+  kleinste_einzellage: Esslinger Neckarhalde mit 1 Hektar bei Mettingen
+  bedeutung_fuer_ort: Charakteristisch für Esslingen; Wappentier (Reichsadler) bis 2002 auf Flaschen
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Kanäle Esslingen
+FACETTE: FREIZEIT | ALLTAG
+ORTSTEIL_BEZUG: Innenstadt, Neckarkanäle
+QUELLE: https://www.esslingen.de/stadt-und-politik/stadtportraet | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Kanäle prägen das Bild der Stadt; laden zum Verweilen und Entspannen ein
+  aktivitaet: Kanufahrten auf den Kanälen (angeboten von Esslinger Stadtmarketing und Tourismus GmbH)
+  denkmalschutz: Neckarkanäle stehen unter Denkmalschutz als Wasserflächen
+  bedeutung_fuer_ort: Prägende Elemente des Stadtbildes
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: bad
+BEZEICHNUNG: Merkel'sches Schwimmbad
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Innenstadt
+QUELLE: https://www.esslingen.de/freizeit-und-engagement/sport-und-spiel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  badtyp: Hallenbad mit Saunawelt
+  saunawelt: Ja
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: bad
+BEZEICHNUNG: Neckarfreibad
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Innenstadt
+QUELLE: https://www.esslingen.de/freizeit-und-engagement/sport-und-spiel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  badtyp: Freibad
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: bad
+BEZEICHNUNG: Hallen-Freibad Berkheim
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Berkheim
+QUELLE: https://www.esslingen.de/freizeit-und-engagement/sport-und-spiel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  badtyp: Hallen- und Freibad
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Pfleghöfe Esslingen
+FACETTE: FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: Innenstadt
+QUELLE: https://www.esslingen.de/stadt-und-politik/stadtportraet | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Im Mittelalter war Esslingen im Besitz auswärtiger Klöster; diese errichteten Pfleghöfe als Verwaltungssitze und Lagehäuser; repräsentative Gebäude zur Abwicklung von Geschäften; riesige Keller zum Ausbau und Lagerung von Wein
+  anzahl_erhalten: 9
+  anzahl_erhalten_beschreibung: noch Teil des Stadtbildes
+  bedeutung: Speyer Pfleghof hat älteste Sektkellerei Deutschlands, Kessler Sektkellerei
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: brauerei
+BEZEICHNUNG: Kessler Sekt GmbH & Co. KG
+FACETTE: ALLTAG | WIRTSCHAFT | GESCHICHTE
+ORTSTEIL_BEZUG: Innenstadt (Speyer Pfleghof)
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  grundung: 1. Juli 1826
+  beschreibung: Erste deutsche Sektkellerei
+  standort: Speyer Pfleghof in der Nähe des Marktplatzes
+  superlativ: Älteste Sektkellerei Deutschlands
+  bedeutung_fuer_ort: Wichtiger Betrieb, Wahrzeichen der Wirtschaftsgeschichte
+GUELTIG_AB: 1826
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: betrieb
+BEZEICHNUNG: Maschinenfabrik Esslingen
+FACETTE: WIRTSCHAFT | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Entstanden im Zuge des Eisenbahnbaus in Württemberg
+  gruendung: 1846
+  zeitraum_bedeutung: Bis etwa 1860 Metallindustrie führend in Esslingen
+  bedeutung_fuer_ort: Prägender Betrieb; führte zur Industrialisierung
+GUELTIG_AB: 1846
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: betrieb
+BEZEICHNUNG: Daimler AG Mettingen
+FACETTE: WIRTSCHAFT
+ORTSTEIL_BEZUG: Mettingen
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  grundung_werkstatt: 1912
+  grundung_grund: Von Kaiser Wilhelm II. eingeweiht
+  produktion: Graugießerei; Achsteile, Getriebewellen, Pleuel, Bremsscheiben (8,7 Millionen pro Jahr)
+  material_bis_2003: 1,75 Millionen Tonnen Rohmaterial vergossen
+  modernisierung: Zwischenzeitlich immer wieder modernisiert
+GUELTIG_AB: 1912
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: betrieb
+BEZEICHNUNG: Hengstenberg
+FACETTE: WIRTSCHAFT
+ORTSTEIL_BEZUG: Pliensauvorstadt (ehemaliger Sitz)
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Nahrungsmittelhersteller
+  spezialitaeten: Eingelegte Produkte (saure Gurken, Gemüse, Rotkohl), Sauerkraut, Tafelessig
+  standort_ehemalig: Pliensauvorstadt (ehemalige Fabrik später Wohn- und Gewerbegebiet Neue Weststadt)
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: false (Fabrik aufgelöst)
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: betrieb
+BEZEICHNUNG: Festo
+FACETTE: WIRTSCHAFT
+ORTSTEIL_BEZUG: Esslingen (Hauptsitz)
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Hersteller von Produkten und Lösungen im Bereich der Automatisierung
+  standort: Hauptsitz Esslingen
+  bedeutung_fuer_ort: Bedeutender Arbeitgeber
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: betrieb
+BEZEICHNUNG: Eberspächer
+FACETTE: WIRTSCHAFT
+ORTSTEIL_BEZUG: Esslingen
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Tätig im Bereich Abgastechnik, Fahrzeugheizungen, Glasbau
+  stammsitz: Esslingen
+  anmerkung: Produktionsstätte Esslingen bis Ende 2022 geschlossen; Produktion von Standheizungen nach Polen verlagert; Konzernzentrale mit Verwaltung verbleibt in Esslingen
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true (Zentrale)
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: betrieb
+BEZEICHNUNG: INDEX-Werke
+FACETTE: WIRTSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Stellen Drehautomaten her
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: betrieb
+BEZEICHNUNG: Friedr. Dick GmbH & Co. KG
+FACETTE: WIRTSCHAFT
+ORTSTEIL_BEZUG: Deizisau (seit 1997)
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Hersteller von Messern, Wetzstählen und Werkzeugen für Köche und Fleischer
+  sitz_seit_1997: Deizisau (Nachbarort)
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: verlag
+BEZEICHNUNG: J. F. Schreiber Verlag
+FACETTE: KULTUR | WIRTSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  grundung: 1831
+  beschreibung: Produziert hochwertige Bilderbücher; bekannt für Märchenbücher im gesamten deutschen Sprachraum
+  fame: Im gesamten deutschen Sprachraum für Märchenbücher bekannt
+GUELTIG_AB: 1831
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bahnhof Esslingen (Neckar)
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Innenstadt
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Bahnhof mit Nahverkehrsanbindung (S-Bahn S1, Regionalverkehr, Nahverkehrsbuslinien)
+  stationen_s_bahn: Mettingen, Esslingen (Neckar), Oberesslingen, Zell
+  bahnverbindung: Filstalbahn Stuttgart-Ulm
+  besonderheit: 2009 wurde ein Intercity-Express auf Namen Esslingen am Neckar getauft
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Nahverkehrsbahn Filstalbahn
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Bahnstrecke Stuttgart nach Ulm, verbindet Stadt mit Netz der Deutschen Bahn AG
+  verbindung: Von Stuttgart nach Ulm
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Esslinger Höhenweg
+FACETTE: FREIZEIT | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  laenge: 27.4
+  laenge_einheit: km
+  beschreibung: Ausgeschilderte Rundtour um Esslingen für Wanderer
+  bedeutung_fuer_ort: Charakteristischer Wanderweg mit Höhenerlebnis
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Tour de Zwiebel
+FACETTE: FREIZEIT | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  laenge: 33.2
+  laenge_einheit: km
+  beschreibung: Ausgeschilderte Rundtour um Esslingen für Radfahrer
+  benannt_nach: Neckenname Esslingens (Zwieblinger)
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Hohenzollern-Radweg
+FACETTE: FREIZEIT | LAGE | INFRA
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  laenge: 188
+  laenge_einheit: km
+  anfang: Esslingen
+  endziel: Bodensee
+  route: Vom Bodensee über hohenzollerische Städte Sigmaringen und Hechingen über Rottenburg am Neckar, Denkendorf und Esslingen nach Weinstadt im Rems-Murr-Kreis
+  bedeutung_fuer_ort: Wichtiger Radweg mit Esslingen als Ausgangspunkt
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Neckartal-Radweg
+FACETTE: FREIZEIT | LAGE | INFRA
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  laenge: 410
+  laenge_einheit: km
+  anfang: Villingen-Schwenningen
+  endziel: Mannheim
+  route: Entlang des Neckars durch Esslingen
+  typo: Landes-Radfernweg
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Württemberger Weinradweg
+FACETTE: FREIZEIT | LAGE | INFRA
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  anfang: Rottenburg am Neckar
+  endziel: Niederstetten
+  route: In Esslingen großteils mit Neckartal-Radweg identisch; zweigt aber in Mettingen ab und führt über Rüdern nach Stuttgart-Uhlbach
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Marktplatz Esslingen
+FACETTE: ALLTAG | FREIZEIT
+ORTSTEIL_BEZUG: Innenstadt
+QUELLE: https://www.esslingen.de/stadt-und-politik/stadtportraet | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Zentraler Platz mit Stadtkirche St. Dionys und Marktgeschehen
+  bezeichnung_stadtverwaltung: Wohnzimmer der Stadt
+  neugestaltung_ab: 2026-04-02 (Marktplatz wird neugestaltet)
+  bedeutung_fuer_ort: Zentraler Treffpunkt und kultureller Mittelpunkt
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Busverkehrsnetz Esslingen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  buslinien_gesamt: 25
+  buslinien_express: 1
+  buslinien_nacht: 3
+  obus_linien: 3 (Batterie-Hybridoberleitungsbusse)
+  betreiber: SVE, Rexer, Schlienz-Tours, GR Omnibus, Fischle & Schlienz
+  obus_besonderheit: Esslingen gehört neben Solingen und Eberswalde zu deutschen Städten mit noch verkehrenden Oberleitungsbussen
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Industrialisierung Esslingens
+FACETTE: GESCHICHTE | WIRTSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  zeitraum: 19. Jahrhundert
+  beschreibung: Die ältesten Fabriken gehörten überwiegend Textil- und Lederindustrie; dann Nahrungsmittelgewerbe (1826 Kessler Sektkellerei), Metallindustrie mit Maschinenfabriken
+  bestaende_1842: 18 Fabriken mit ca. 1500 Arbeitern
+  auswirkung: 1830er Jahre: Esslingen führte Württemberg nach Arbeiterzahl und Betriebsgröße an
+  bedeutung_fuer_ort: Prägend für die Stadtentwicklung; führte zu wirtschaftlichem Aufschwung und Bevölkerungswachstum
+GUELTIG_AB: 1800
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: personengruppe
+BEZEICHNUNG: Zieblinger
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Neckenname der Einwohner Esslingens
+  bedeutung_fuer_ort: Teil der Stadtidentität
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Ortsname Esslingen Namensherkunft
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  namensherkunft: Endung „-ingen" deutet auf Personenverband; grundherr oder Familienoberhaupt war Mann namens Azzilo, Hezzilo oder Hetsilo; Name bedeutet „bei den Leuten des Azzilo"
+  erste_urkundlich_belegung: 856 n. Chr. als Ezelinga, 866 als Hetsilinga
+  entwicklung_bis_gegenwart: Diese Namen blieben schließlich in der heutigen Form erhalten
+GUELTIG_AB: 856
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Erstmalige urkundliche Erwähnung Esslingens
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 777
+  kontext: Abt Fulrad von Saint-Denis vermaechte die Cella über dem Neckar, die er zuvor von einem alemannischen Adeligen mit dem Namen Hafti bekommen hatte, zusammen mit den Gebeinen des Märtyrers Vitalis für den Fall seines Todes dem merowingischen Reichskloster Saint-Denis bei Paris
+  nachfolge: Das Kloster ließ nach dem Tod des Abtes (784) die Überreste von Vitalis aus Italien in die Cella überführen
+  entwicklung: Danach entwickelte sich der Ort zu einem stark besuchten Pilgerort
+  bedeutung_fuer_ort: Grundungsstory mit Vitalis-Reliquien führte zu Wallfahrtsort und wirtschaftlicher Entwicklung
+GUELTIG_AB: 777
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: false (historisch)
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Marktrecht Esslingen Mittelalter
+FACETTE: GESCHICHTE | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  erstmals_bestaetigt: 866 (Urkunde Ludwigs des Deutschen)
+  vermutlicher_verleihungszeitpunkt: Um das Jahr 800
+  grund_marktrecht: War verliehen, um die Einnahmen des Klosters und die Versorgung der Pilger zu sichern
+  standortgruende: Günstige Lage an einer alten Fernstraße von Flandern nach Oberitalien, die bei Esslingen den Neckar querte
+  bedeutung_fuer_ort: Wirtschaftliche Grundlage und Entwicklung zum Handelsplatz
+GUELTIG_AB: 800
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: false (historisch)
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Muenzpragestätte Esslingen
+FACETTE: GESCHICHTE | WIRTSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  zeitraum: Etwa 950 bis 1050
+  aufzeichnungen: Aus dieser Zeit existieren nur wenige Aufzeichnungen
+  bedeutung_fuer_ort: Zeigte wirtschaftliche Bedeutung als Münzprägestätte
+GUELTIG_AB: 950
+GUELTIG_BIS: 1050
+IST_VERMUTLICH_AKTUELL: false (historisch)
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Dreißigjähriger Krieg in Esslingen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Im Dreißigjährigen Krieg von 1618 bis 1648 hatte die Stadt sehr zu leiden
+  fluechtlinge_nach_schlacht_noerdlingen: Nach der Schlacht bei Nördlingen 1634 strömten ca. 12.000 Flüchtlinge in die Stadt
+  pest_ausbruch: Im Folgejahr Ausbruch der Pest
+  todesfaelle: Etwa die Hälfte der Bevölkerung kam durch Hunger und Seuchen um
+  friedensschluss: Finanziell war die Stadt am Ende des Krieges ausgeblutet, behielt aber im Westfälischen Frieden ihre Selbständigkeit
+GUELTIG_AB: 1618
+GUELTIG_BIS: 1648
+IST_VERMUTLICH_AKTUELL: false (historisch)
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Pädagogische Hochschule Esslingen
+FACETTE: BILDUNG | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  grundung: 1811 als erstes württembergisches "Schullehrerseminar"
+  schließung: 31. März 1984
+  grund_schließung: Gesetzesänderung des Landtags von Baden-Württemberg
+GUELTIG_AB: 1811
+GUELTIG_BIS: 1984
+IST_VERMUTLICH_AKTUELL: false (geschlossen)
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Hochschule Esslingen
+FACETTE: BILDUNG
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  grundung: 2006
+  entstehung: Fusion der Hochschule für Technik und der Hochschule für Sozialwesen
+  bedeutung_fuer_ort: Wichtige Bildungseinrichtung für Region
+GUELTIG_AB: 2006
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Eisenbahnunfall Esslingen 1961
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  datum: 13. Juni 1961
+  beschreibung: Zwischen Bahnhöfen Esslingen und Mettingen zwei Züge frontal zusammengeprallt
+  todesfaelle: 35
+  auswirkung: Rückte Stadt in Mittelpunkt öffentlicher Aufmerksamkeit
+GUELTIG_AB: 1961
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: false (historisch)
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Jubiläum 1250 Jahre Esslingen
+FACETTE: GESCHICHTE | FREIZEIT
+QUELLE: https://www.esslingen.de/stadt-und-politik/stadtportraet | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  jahr_feier: 2027
+  anlass: 777-2027 ergibt 1250 Jahre Esslingen seit urkundlicher Ersterwähnung
+  publikation: Jubiläumsmagazin "Esslingen erzählt - Besonders seit 777"
+  bedeutung_fuer_ort: Zentrale Feierlichkeit mit Rückbesinnung auf Geschichte
+GUELTIG_AB: 2027
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: oberbuergermeister
+BEZEICHNUNG: Matthias Klopfer
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  amtsantritt: 1. November 2021
+  partei: SPD
+  amtsdauer: 8 Jahre
+GUELTIG_AB: 2021
+GUELTIG_BIS: 2029
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum
+BEGRIFF: Partnerstaette
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  anzahl: 11
+  staedte: Coimbatore (Indien, seit 2016), Eger (Ungarn, seit 1991), Molodetschno (Belarus, seit 1987), Neath (UK, seit 1958), Norrköping (Schweden, seit 1964), Piotrków Trybunalski (Polen, seit 1992), Schiedam (Niederlande, seit 1964), Sheboygan (USA, seit 1967), Udine (Italien, seit 1959), Velenje (Slowenien, seit 1970), Vienne (Frankreich, seit 1958)
+  bedeutung_fuer_ort: Internationale Verflechtung und kulturelle Vernetzung
+GUELTIG_AB: 1958
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Ehrentitel des Europarates
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  ehrenfahne: 1971 erhalten
+  ehrenplakette: 7. Januar 2004
+  grund_plakette: Herausragende Leistungen zur Förderung des europäischen Gedankens im Zusammenhang mit zehn Städtepartnerschaften
+  empfaenger: Oberbürgermeister Jürgen Zieger (stellvertretend für gesamte Esslinger Bürgerschaft)
+GUELTIG_AB: 1971
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Flughafen Stuttgart
+FACETTE: INFRA | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  entfernung_esslingen: Etwa zehn Kilometer südwestlich
+  standort: Gemarkung Leinfelden-Echterdingen
+  status: Größter Flughafen des Landes Baden-Württemberg
+  busverbindung: Direktbus FilderExpress (Linie 122) ab Bahnhof Esslingen über Scharnhausen
+  bedeutung_fuer_ort: Verkehrliche Anbindung an internationale Netzwerke
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesstraße B10
+FACETTE: INFRA | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Esslingen liegt direkt an B 10; vierspurig ausgebaut von Stuttgart bis Süßen (Landkreis Göppingen); weiter nach Ulm
+  bedeutung_fuer_ort: Wichtige Verkehrsanbindung
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Autobahn A8
+FACETTE: INFRA | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  route: Karlsruhe nach München
+  anschlussstelle: Esslingen
+  bedeutung_fuer_ort: Autobahnanbindung für Fernverkehr
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Landschaftsschutzgebiete Esslingen
+FACETTE: LAGE | NATUR
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  anzahl: 4
+  gebiete: Esslingen, Butzenwiesen-Klebwald-Kühhalde-Letten, Unteres Körschtal, Schurwaldrand Altbach-Plochingen-Reichenbach (seit 1987)
+  bedeutung_fuer_ort: Natur- und Landschaftsschutz als Charakteristikum
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Naturschutzgebiete Esslingen
+FACETTE: LAGE | NATUR
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  anzahl: 3
+  gebiete: Krähenhäule (seit 1993), Stettener Bach (Schonwald), Alter Neckar
+  verbotene_gebiete: Bannwald Weilerhalde (südlich Weil), Schonwald Stiftungswald Sirnau (südlich Sirnau)
+  ferner: FFH-Gebiete Filder und Schurwald (Esslingen hat Anteile)
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Gesamtanlage Esslingen am Neckar Denkmalschutz
+FACETTE: GESCHICHTE | FREIZEIT
+QUELLE: https://www.esslingen.de/wohnen-und-bauen/denkmalschutz | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Geschützte Gesamtanlage gemäß § 19 DSchG BW
+  umfang: Mittelalterliche Reichsstadt Esslingen als Dokument der vorindustriellen Stadtentwicklung und Überlagerung mit frühen, planmäßigen Stadterweiterungen des 19. Jahrhunderts
+  schutzgegenstaende: Äußeres Bild von umgebenden Hängen (Neckarhalde, Schöner- oder Burgberg, Ebershalde, Eisberg, Champagne); inneres Bild durch historische Bebauung und Grün-, Frei-, Wasserflächen
+  bedeutung_fuer_ort: Erhalt des Stadtbildes als prägender Charakter
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Maille Esslingen Denkmalschutz
+FACETTE: LAGE | GESCHICHTE
+QUELLE: https://www.esslingen.de/wohnen-und-bauen/denkmalschutz | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Freifläche unter Denkmalschutz als Kulturdenkmal
+  bedeutung_fuer_ort: Grüne Fläche mit historischer Bedeutung
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Neckarkanäle Denkmalschutz
+FACETTE: LAGE | GESCHICHTE | ALLTAG
+QUELLE: https://www.esslingen.de/wohnen-und-bauen/denkmalschutz | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Wasserflächen unter Denkmalschutz als Kulturdenkmale
+  bedeutung_fuer_ort: Prägende Wasserwirtschaft und Stadtbild
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Wirtschaftsstandort Esslingen
+FACETTE: WIRTSCHAFT | ALLTAG
+QUELLE: https://www.esslingen.de/stadt-und-politik/wirtschaft | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  unternehmen_anzahl: Knapp 4000
+  branchen: Unterschiedlichste Größen und Branchen
+  arbeitsplaetze: Etwa 56000
+  bedeutung_fuer_ort: Wirtschaftliches Zentrum mit Vielfalt und Arbeitsplätzen
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Reformationsgeschichte Esslingen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  erstes_evangelisches_predigen: 1522
+  erste_evangelische_pfarrer: 1526
+  taufergemeinde_bildung: Ab 1527
+  taufer_todesurteile_1529: 6 Todesurteile
+  freie_predigt_ab: 1531
+  reformator_ambrosius_blarer: 1531 eingestellt
+  pfarrer_jakob_otter: 1532
+  bilderstrurm_bildersturm: 1532 (Zerstörung Innenausstattung der Kirchen)
+  schmalkaldischer_bund: 1531
+  lutherische_konkordienformel: 1579 unterzeichnet durch Bürgermeister Matthias II. Herwart von Bittenfeld
+GUELTIG_AB: 1522
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: false (historisch)
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Eisenbahngeschichte Esslingen
+FACETTE: GESCHICHTE | INFRA
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  ersterbahnverbindung: Zentralbahn Ludwigsburg–Stuttgart–Esslingen
+  erster_zug: 20. November 1845 (von Cannstatt)
+  baustrecke_esslingen_plochingen: 14. Dezember 1846 eingeweiht
+  bedeutung_fuer_ort: Auslöser für Industrialisierung; Maschinenfabrik Esslingen gegründet
+GUELTIG_AB: 1845
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Arbeiter- und Gewerkschaftsbewegung Esslingen
+FACETTE: GESCHICHTE | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  erster_arbeiterverein: 1848 während Märzrevolution, gegründet von August Hochberger
+  dauer_erster_verein: 4 Jahre
+  neugründung: 1862 als Arbeiterbildungsverein mit 250 Mitgliedern (zweitgrößter in Württemberg)
+  konsumverein_gruendung: 1865 von Hochstetter
+  gewerkschaft_textilarbeiter: 1869 (erste gewerkschaftliche Verband in Württemberg)
+  bedeutung: Stadt wurde bis zum Ersten Weltkrieg Hochburg der württembergischen Arbeiterbewegung
+GUELTIG_AB: 1848
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: false (historisch, aber Erbe in Gegenwart)
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Ereignisse 1918/1919 Esslingen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  nov_1918: 9. November Demonstrationen der Arbeiter, Wahl Arbeiter- und Soldatenrat
+  jahr_1919: Kommunistische Arbeiter übernahmen die Stadt
+  militäreinsatz: Militäreinsatz der Stuttgarter Regierung zur Rückkehr der Ruhe
+  todesfaelle: 16
+GUELTIG_AB: 1918
+GUELTIG_BIS: 1919
+IST_VERMUTLICH_AKTUELL: false (historisch)
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Kulturamt Esslingen
+FACETTE: KULTUR | POLITIK
+QUELLE: https://www.esslingen.de/freizeit-und-engagement/kultur | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  leiterin: Katrin Radtke (Stellv. Amtsleitung, Abteilungsleitung)
+  standort: Rathausplatz 3
+  aufgabe: Organisation Kulturförderung, Kulturpass, kulturelle Angebote
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Sportverein TTC Esslingen
+FACETTE: SPORT | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Tischtennisverein
+  bundesliga_teilnahmen: 1981-1982, 1982-1983, 1992-1993 (1. Bundesliga Herrenmannschaft)
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Sportverein KSV Esslingen
+FACETTE: SPORT | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Judoverein
+  bundesliga: 1. Judo-Bundesliga mit Damen- und Herrenmannschaft
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Sportverein SSV Esslingen
+FACETTE: SPORT | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Wasserballverein
+  bundesliga: Deutsche Wasserball-Liga mit Damen- und Herrenmannschaft
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Eiskunstlauf ESG Esslingen
+FACETTE: SPORT | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Fraueneishockey und Eiskunstlauf
+  erfolge_fraueneishockey: 1990er Jahre vier Mal deutscher Meister im Fraueneishockey
+  erfolge_eiskunstlauf: Mehrere Vizemeister im Eiskunstlauf
+GUELTIG_AB: 1990
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Flächennutzung Esslingen
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  gemarkung_flaeche: 4643
+  gemarkung_flaeche_einheit: hektar
+  wald_flaeche: 1193
+  wald_einheit: hektar
+  wasser_flaeche: 112
+  wasser_einheit: hektar
+  weinanbau_flaeche: 93
+  weinanbau_einheit: hektar
+  bebaute_flaeche: 1662
+  bebaute_einheit: hektar
+  einwohner_zahl: 96000 (ca., zum Referenzpunkt 2014)
+GUELTIG_AB:
+GUELTIG_BIS: 2014
+IST_VERMUTLICH_AKTUELL: false (älter als 10 Jahre)
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Stadtteile Esslingen
+FACETTE: LAGE | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  anzahl: 24
+  auflistung: Berkheim, Brühl, Hegensberg, Hohenkreuz, Innenstadt, Kennenburg, Kimmichsweiler/Oberhof, Krummenacker, Liebersbronn, Mettingen, Neckarhalde, Oberesslingen, Obertal, Pliensauvorstadt, Rüdern, Serach, Sankt Bernhardt, Sirnau, Sulzgries, Wäldenbronn, Weil, Wiflingshausen, Zell, Zollberg
+  exklave: Stadtwald Esslingen am Neckar Stiftswald Katzenbacher Hof im Stadtgebiet Stuttgart
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Eingemeindungen Esslingen 20. Jahrhundert
+FACETTE: LAGE | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Viele der heutigen 24 Stadtteile gehörten schon seit dem 14. Jahrhundert, lediglich folgende wurden im 20. Jahrhundert eingemeindet
+  eingemeindungen: 1913 Oberesslingen und Oberhof; 1914 Hegensberg und Kimmichsweiler; 1923 Brühl von Stuttgart-Obertürkheim; 1929 Sirnau von Gemeinde Deizisau; 1935 Weil; 1. Mai 1974 Berkheim; 1. Juli 1974 Zell am Neckar
+GUELTIG_AB: 1913
+GUELTIG_BIS: 1974
+IST_VERMUTLICH_AKTUELL: false (historisch, aber aktuelles Ergebnis)
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Konfessionalstatistik Esslingen 2023
+FACETTE: ALLTAG | POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  evangelisch_prozent: 22.8
+  katholisch_prozent: 17.6
+  konfessionslos_oder_andere: 59.6
+  jahr_zensus: 31. Dezember 2023
+  entwicklung: Rückgang evangelische und katholische seit 2011
+GUELTIG_AB: 2023
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Theodor-Haecker-Preis
+FACETTE: KULTUR | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  stifter: Stadt Esslingen
+  gruendung_jahr: 1995
+  beschreibung: Preis für politischen Mut und Aufrichtigkeit
+  bedeutung_fuer_ort: Auszeichnung für Zivilcourage und ethische Leistungen
+GUELTIG_AB: 1995
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Eisenbahnunfall Eisenbahn U577 Patenschaft
+FACETTE: GESCHICHTE | INFRA
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  jahr: Zweiter Weltkrieg
+  beschreibung: Stadt Esslingen übernahm Patenschaft für U 577, deutsches Unterseeboot Klasse VII C
+  grund_patenschaft: Engagement des Leitenden Ingenieurs des Bootes, Albrecht Mauz, aus Esslingen stammend
+GUELTIG_AB:
+GUELTIG_BIS: 1945
+IST_VERMUTLICH_AKTUELL: false (historisch)
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Kriegsschäden Esslingen Zweiter Weltkrieg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  fluechtlinge_bis_1947: Ca. 47000 (überwiegend aus östlichen Gebieten)
+  zerstoerte_haeuser: 60
+  schwer_beschädigte: 75
+  mittelgradig_beschädigte: 260
+  leicht_beschädigte: 1236
+  wohnraumverlust_prozent: 2.1
+  todesfaelle: 74
+GUELTIG_AB: 1939
+GUELTIG_BIS: 1945
+IST_VERMUTLICH_AKTUELL: false (historisch)
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Weststadt Esslingen Entwicklung
+FACETTE: LAGE | WIRTSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Größtes Stadtentwicklungsprojekt seit Jahrtausendwende
+  ausgangslage: Ehemaliger Güterbahnhof und ehemaliger Sitz Hengstenberg (Nahrungsmittelhersteller)
+  umwandlung: Zu Wohn- und Gewerbegebiet
+  flaeche: Etwa zehn Hektar
+  projektstart: 2009 mit Straßenbauarbeiten und Planungswettbewerb
+  investitionsvolumen_2009: Etwa 400 Millionen Euro geschätzt
+  siegerentwurf: Neun Gebäudeblöcke 3-6 Geschosse, Stadtteilplatz, zwei Fußgängerbrücken, neuer Park am Ufer
+  realisiert: Studentenwohnheim und kleinere Umnutzungen
+GUELTIG_AB: 2009
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true (im Bau)
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Einwohnerentwicklung Esslingen
+FACETTE: ALLTAG | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  einwohner_1803: 7000
+  einwohner_1900: 27000
+  einwohner_okt_1946: 65000 (nach Flüchtlingen und Vertriebenen; +15000 Anstieg in einem Jahr)
+  einwohner_1974_hoechststand: 97029 (durch Eingemeindung Berkheim und Zell)
+  einwohner_30_juni_2013: 88584 (Amtliche Zahl, nur Hauptwohnsitze)
+  einwohner_31_dezember_2025: 95419
+  rang_bw: 10. größte Stadt
+GUELTIG_AB: 1803
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Straßenbahn Esslingen am Neckar
+FACETTE: INFRA | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  einweihung: 24. Mai 1912
+  betriebsende: 7. Juli 1944 (nach 32 Jahren)
+  grund_einstellung: Umstellung auf Oberleitungsbus
+  betreiber_initial: Esslinger Städtische Straßenbahn (ESS)
+  betreiber_nachfolger: 1944 umbenannt in Städtischer Verkehrsbetrieb Esslingen am Neckar (SVE)
+GUELTIG_AB: 1912
+GUELTIG_BIS: 1944
+IST_VERMUTLICH_AKTUELL: false (stillgelegt)
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Straßenbahn Esslingen–Nellingen–Denkendorf
+FACETTE: INFRA | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  inbetriebnahme: 18. Dezember 1926
+  beschreibung: Letzte Straßenbahn in Deutschland, die vor der großen Stilllegungswelle Betriebsgenehmigung erhielt
+  strecke: Fünf Kilometer lange Steilstrecke vom Neckartal zu Orten auf östlicher Filderebene
+  fahrgaeste: 153 Millionen insgesamt
+  modernisierung_1958: Zwei moderne Großraumzüge
+  stilllegung: Februar 1978
+GUELTIG_AB: 1926
+GUELTIG_BIS: 1978
+IST_VERMUTLICH_AKTUELL: false (stillgelegt)
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Oberleitungsbus Esslingen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Esslingen gehört neben Solingen und Eberswalde zu deutschen Städten mit noch verkehrenden Oberleitungsbussen
+  linien: 101, 113, 118
+  fahrzeuge: Zehn niederflurige Batterie-Hybridoberleitungsbusse von Solaris (Polen)
+  batteriebetrieb_linien: 113 und 118 teilweise mit Batterieantrieb
+  bedeutung_fuer_ort: Nachhaltige Verkehrslösung; seltenes Verkehrsmittel in Deutschland
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Teilen von Kraftfahrzeugen in Esslingen
+FACETTE: INFRA | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Carsharing-Programm
+  start: 1994
+  beschreibung_bedeutung: Frühe Implementierung von Mobilitätskonzepten
+GUELTIG_AB: 1994
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Arbeitsamt Esslingen 1894
+FACETTE: INFRA | GESCHICHTE | WIRTSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Erstes Arbeitsamt Deutschlands
+  jahr_gruendung: 1894
+  grund: Folge der Industrialisierung und Entwicklung der Arbeiterbewegung
+GUELTIG_AB: 1894
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true (Institution existiert)
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Verlag Bechtle
+FACETTE: KULTUR | WIRTSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Verlags- und Druckereibetrieb mit Sitz in Oberesslingen
+  publikationen: Eßlinger Zeitung (seit 1973 auf Grundlage Gemeinderatsbeschluss offizielle öffentliche Bekanntmachungen), Cannstatter Zeitung, Untertürkheimer Zeitung, Stuttgarter Ausgabe Bild, Druck gesamte Auflage Bild und Bild am Sonntag Baden-Württemberg
+GUELTIG_AB: 1973
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Musikschule Esslingen
+FACETTE: BILDUNG | KULTUR
+QUELLE: https://www.esslingen.de/freizeit-und-engagement/kultur | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Städtische Musikschule mit Angeboten in Musikbildung
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Waldorfschule Esslingen
+FACETTE: BILDUNG
+QUELLE: https://de.wikipedia.org/wiki/Esslingen_am_Neckar | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Freie Waldorfschule als alternatives Schulangebot
+GUELTIG_AB:
+GUELTIG_BIS:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75

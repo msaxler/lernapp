@@ -1,21 +1,21 @@
 {
  "stufe": "extraktion",
  "ort": "302-adelzhausen",
- "prompt": "prompt-stufe1-v0.6.txt",
+ "prompt": "prompt-stufe1-v0.7.txt",
  "modell_wunsch": "haiku",
  "modelle": [
   "claude-haiku-4-5-20251001"
  ],
- "eingabe_zeichen": 18648,
- "token_ein": 21370,
- "token_aus": 10251,
+ "eingabe_zeichen": 41548,
+ "token_ein": 30537,
+ "token_aus": 23018,
  "usage": {
   "input_tokens": 9,
-  "cache_creation_input_tokens": 14233,
+  "cache_creation_input_tokens": 23400,
   "cache_read_input_tokens": 7128,
-  "output_tokens": 10251,
+  "output_tokens": 23018,
   "output_tokens_details": {
-   "thinking_tokens": 3569
+   "thinking_tokens": 15419
   },
   "server_tool_use": {
    "web_search_requests": 0,
@@ -23,19 +23,19 @@
   },
   "service_tier": "standard",
   "cache_creation": {
-   "ephemeral_1h_input_tokens": 14233,
+   "ephemeral_1h_input_tokens": 23400,
    "ephemeral_5m_input_tokens": 0
   },
   "inference_geo": "not_available",
   "iterations": [
    {
     "input_tokens": 9,
-    "output_tokens": 10251,
+    "output_tokens": 23018,
     "cache_read_input_tokens": 7128,
-    "cache_creation_input_tokens": 14233,
+    "cache_creation_input_tokens": 23400,
     "cache_creation": {
      "ephemeral_5m_input_tokens": 0,
-     "ephemeral_1h_input_tokens": 14233
+     "ephemeral_1h_input_tokens": 23400
     },
     "type": "message"
    }
@@ -43,8 +43,8 @@
   "speed": "standard",
   "fallback_credit": null
  },
- "kosten_usd": 0.0804428,
- "sekunden": 77,
+ "kosten_usd": 0.1626118,
+ "sekunden": 172,
  "fehler": false,
- "zeit": "2026-10-13T23:50:58"
+ "zeit": "2026-12-02T09:39:13"
 }

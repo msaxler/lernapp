@@ -1,457 +1,697 @@
 ENTITÄT: ort
 BEZEICHNUNG: Dasing
-QUELLE: https://www.dasing.de/unsere-gemeinde/kennenlernen/geschichte-wappen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  urkundliche_ersterwahnung: 828
-  urkundliche_ersterwahnung_quelle: Schenkung von Priester Ellanrih, Engilhard und Diakon Anno an Maria zu Freising
-  fruhere_namen: Tegesingen, Täsingen, Tesingen, Däsing
-  benannt_nach: Siedlung der Leute des Tagiso
-  status_mittelalter: Hofmark
-  hofmark_seit: Mittelalter
-GUELTIG_AB: 828
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ort
-BEZEICHNUNG: Dasing
+FACETTE: LAGE
 QUELLE: https://www.dasing.de/unsere-gemeinde/kennenlernen/zahlen-daten-fakten | Gemeinde-Webseite
 EIGENSCHAFTEN:
   bundesland: Bayern
   regierungsbezirk: Schwaben
   landkreis: Aichach-Friedberg
-  koordinaten: 48° 22" N, 11° 3"
   hoehe: 483 [m ü. NHN]
-  flaeche: 40.91 [km²]
-  einwohner: 5949
-  einwohner_erfassungsdatum: 2023-09-30
-  bevoelkerungsdichte: 142 [Einwohner/km²]
+  flaeche: 40,91 [km²]
+  koordinaten: 48° 22" N, 11° 3"
   postleitzahl: 86453
   vorwahl: 08205
   kfz_kennzeichen: AIC, FDB
-  gemeindeschluessel: 09771122
-  superlativ: groesste_gemeinden_des_landkreises_aichach_friedberg
+  gemeindeschluessel: 09 7 71 122
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Dasing
+FACETTE: ALLTAG
+QUELLE: https://www.dasing.de/unsere-gemeinde/kennenlernen/zahlen-daten-fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 5949 [Stand 30.09.2023]
+  bewoelkerungsdichte: 142 [Einwohner je km²]
+  gemeindeteile: 19
 GUELTIG_AB: 2023
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.98
+VERTRAUEN_EXTRAKTION: 1.0
 
 ---
 
 ENTITÄT: ort
 BEZEICHNUNG: Dasing
-QUELLE: https://www.dasing.de/unsere-gemeinde/kennenlernen/integriertes-staedtebauliches-entwicklungskonzept-mit-vorbereitender-untersuchung | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  lage: im Herzen des Wittelsbacher Landes
-  zielgruppen: Arbeiter, Angestellte, Beamte
-  staedtebaufoerderungsprogramm_aufnahme: 2019
-  groessere_siedlungen: Kirchdörfer, Weiler, Einöden
-GUELTIG_AB: 2019
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: ort
-BEZEICHNUNG: Dasing
+FACETTE: GESCHICHTE
 QUELLE: https://www.dasing.de/unsere-gemeinde/kennenlernen/geschichte-wappen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  wappen_beschreibung: Unter silbernem Schildhaupt mit fünf senkrechten blauen Rauten, in Blau eine schräge goldene Parte, am Stiel beseitet von je einem sechsstrahligen silbernen Stern
-  wappen_herkunft_partie: Herren von Massenhausen (14. Jahrhundert)
-  wappen_herkunft_sterne: Herren von Massenhausen (14. Jahrhundert)
-  wappen_herkunft_rauten: Wittelsbacher
-  wappen_rauten_symbolik: repraesentieren die fünf Ortsteile Dasing, Wessiszell, Taiting, Rieden und Laimering
-  status_1803: zur Hofmark erhoben, Zuordnung zu Bayern
-  status_1803_verwaltung: Landgericht Friedberg
-GUELTIG_AB: 14
-GUELTIG_BIS: 1803
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: gebietsreform
-BEZEICHNUNG: Eingliederung von Taiting, Rieden, Laimering und Wessiszell
-QUELLE: https://www.dasing.de/unsere-gemeinde/kennenlernen/geschichte-wappen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zeitraum: Nachkriegsjahren
-  eingegliederter_ortsteil: Taiting
-  eingegliederter_ortsteil: Rieden
-  eingegliederter_ortsteil: Laimering
-  eingegliederter_ortsteil: Wessiszell
-  auswirkung_einwohner: Bevölkerung vervielfachte sich, heute ca. 5.000 Einwohner
-GUELTIG_AB: 1950
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: schloss
-BEZEICHNUNG: Schloss Dasing
-QUELLE: https://www.dasing.de/unsere-gemeinde/kennenlernen/geschichte-wappen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  lage: auf Höhen von St. Franziskus
-  beschreibung: prächtig, beherrschte das Paartal mit dem Bauerndörfchen Dasing
-  zerstoerung_jahr: 1632
-  zerstoerung_ursache: Ansturm der Schweden
-  zerstoerung_form: in Flammen aufgegangen
-GUELTIG_BIS: 1632
+  ersterwachnung: 828
+  ersterwachnung_kontext: "Schenkung von Priester Ellanrih und Engilhard und Diakon Anno ihrer Verwandten zu Tegisinga an Maria zu Freising"
+  namensherkunft: "Personenname Tagiso (auch Tegiso) mit -ing-Suffix; Entwicklung über Täsingen, Tesingen, Däsing zum heutigen Dasing"
+  hofmark_status: seit Mittelalter
+  schloesser_zerstoerung: 1632
+  grund_schloesser_zerstoerung: "unter dem Ansturm der Schweden in Flammen"
+  franzoesische_besetzung: 1799-1800
+  franzoesische_besetzung_kontext: "von durchziehenden französischen Soldatenhorden heimgesucht, mehrmals geplündert und ausgeraubt"
+  bauerische_integration: 1803
+  bauerische_integration_kontext: "Hofmark kam an Bayern, wurde dem Landgericht Friedberg zugewiesen"
+  gemeindeedikt: 1818
+  gebietsreform_bayern: 1972-1978
+  eingemeindete_orte: "Rieden (1972), Wessiszell (1972), Laimering (1972), Taiting (1972), Malzhausen (1974), Teile von Burgadelzhausen (1976), Teile von Stätzling und Obergriesbach (1978)"
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 1.0
 
 ---
 
-ENTITÄT: pfarrkirche
-BEZEICHNUNG: St. Martin
+ENTITÄT: ort
+BEZEICHNUNG: Dasing
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Dasing | Wikipedia
+EIGENSCHAFTEN:
+  bewoelkerungswachstum_1988_2019: "von 4265 auf 5812 (+36,3%)"
+  bewoelkerungsentwicklung_1961: 2650
+  bewoelkerungsentwicklung_1970: 3036
+  bewoelkerungsentwicklung_1987: 4173
+  bewoelkerungsentwicklung_1991: 4497
+  bewoelkerungsentwicklung_1995: 4904
+  bewoelkerungsentwicklung_2000: 5054
+  bewoelkerungsentwicklung_2005: 5299
+  bewoelkerungsentwicklung_2010: 5359
+  bewoelkerungsentwicklung_2015: 5603
+  bewoelkerungsentwicklung_2018: 5687
+  bewoelkerungsentwicklung_2019: 5812
+  bewoelkerungsentwicklung_2024: 5838
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+
+---
+
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen Dasing
+FACETTE: GESCHICHTE
 QUELLE: https://www.dasing.de/unsere-gemeinde/kennenlernen/geschichte-wappen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: auf Hang, um den sich grossraeumige Bauernhoefe ausbreiteten
-  siedlungsgeschichte: Bauern siedelten sich schutzsuchend um die Kirche an
-GUELTIG_AB: (unbekannt)
+  beschreibung: "Unter silbernem Schildhaupt, darin nebeneinander fünf senkrechte blaue Rauten, in Blau eine schräge goldene Parte, am Stiel beseitet von je einem sechsstrahligen silbernen Stern"
+  herkunft_goldene_parte: "Wappen der Herren von Massenhausen, ein Zweig ließ sich 14. Jahrhundert in Dasing nieder"
+  herkunft_sterne: "zwei sechsstrahlige Sterne des Massenhausen-Zweigs erinnern an diese Familie"
+  herkunft_rauten: "blaue Rauten weisen auf die Wittelsbacher hin, die in Taiting, Rieden und Laimering früh Grundbesitz und Territorialhoheit hatten"
+  symbolik_fuenf_rauten: "stellen die fünf Orte Dasing, Wessiszell, Taiting, Rieden und Laimering dar"
+  gueltig_seit: 1987
+GUELTIG_AB: 1987
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 1.0
 
 ---
 
-ENTITÄT: pfarramt
-BEZEICHNUNG: Katholisches Pfarramt Dasing (St. Martin)
-QUELLE: https://www.dasing.de/leben-erleben/kirchen-soziales/kirchen | Gemeinde-Webseite
+ENTITÄT: brauchtum
+BEZEICHNUNG: Barbaratag-Brauchtum
+FACETTE: KULTUR
+QUELLE: https://www.dasing.de/unsere-gemeinde/kennenlernen/geschichte-wappen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  adresse: Unterzeller Straße 10 a, 86453 Dasing
-  telefon: 08205 963210
-  email: st.martin.dasing@bistum-augsburg.de
-  web: bistum-augsburg.de/Pfarreiengemeinschaften/Dasing
-GUELTIG_AB: (unbekannt)
+  beschreibung: "Frau hält einen Barbarazweig in der Hand, dieser symbolisiert den Barbaratag am 04. Dezember"
+  bedeutung: "Der notarielle Kaufvertrag für Grundstück in der Ortsmitte Dasing wurde an einem Barbaratag beurkundet"
+  historisches_erkennungszeichen: "Ohrenzupfen (per aures trakti) als Zeichen zur Begrüßung und Vertragsbestätigung in alter Zeit"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.93
+VERTRAUEN_EXTRAKTION: 0.7
 
 ---
 
-ENTITÄT: pfarrei
-BEZEICHNUNG: Pfarrei Rieden
-ORTSTEIL_BEZUG: Rieden
-QUELLE: https://www.dasing.de/leben-erleben/kirchen-soziales/kirchen | Gemeinde-Webseite
+ENTITÄT: markt
+BEZEICHNUNG: Bauernmarkt Dasing
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Dasing
+QUELLE: https://www.dasing.de/leben-erleben/freizeit-kultur/feste-maerkte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  verwaltungsadresse: Unterzeller Straße 10 a, 86453 Dasing
-  telefon: 08205 963210
-  email: st.martin.dasing@bistum-augsburg.de
-  web: bistum-augsburg.de/Pfarreiengemeinschaften/Dasing
-GUELTIG_AB: (unbekannt)
+  superlativ: "größte bäuerliche Selbstvermarktungsprojekt in Bayern"
+  markthalle_flaeche: 1200 [m²]
+  gesellschafter_anzahl: 11
+  regionalprinzip_mindestsatz: 50 [%]
+  rapsoel_tankstelle: true
+  backstube: hauseigen
+  gastronomie_angebot: "bayerische und schwäbische Spezialitäten"
+  oeffnungszeiten: "täglich, auch sonntags"
+  warensortiment: "Saisonartikel, erntefrisches Obst und Gemüse, Milchprodukte, ofenfrische Backwaren"
+  bedeutung_fuer_ort: "größter bäuerlicher Selbstvermarktungsbetrieb der Region, Anziehungspunkt für Besucher"
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: pfarrei
-BEZEICHNUNG: St. Georg
-ORTSTEIL_BEZUG: Laimering
-QUELLE: https://www.dasing.de/leben-erleben/kirchen-soziales/kirchen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  verwaltungsadresse: Unterzeller Straße 10 a, 86453 Dasing
-  telefon: 08205 963210
-  email: st.martin.dasing@bistum-augsburg.de
-  web: bistum-augsburg.de/Pfarreiengemeinschaften/Dasing
-GUELTIG_AB: (unbekannt)
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: pfarrgemeinderat
-BEZEICHNUNG: Pfarrgemeinderat Dasing
-QUELLE: https://www.dasing.de/leben-erleben/kirchen-soziales/kirchen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  vorsitzender: Franz Weigert
-  stellv_vorsitzende: Doris Pröll
-  schriftfuehrerin: Rita Bachmeir
-  weitere_mitglieder: Heiko Ecker, Elisabeth Hartweg, Manuela Hartweg, Nina Ketterl, Hildegard Morhart, Hubert Meinert
-GUELTIG_AB: (unbekannt)
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
 ENTITÄT: museum
 BEZEICHNUNG: Heimatkundliches Museum Dasing
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Dasing
 QUELLE: https://www.dasing.de/leben-erleben/freizeit-kultur/heimatkundliches-museum | Gemeinde-Webseite
 EIGENSCHAFTEN:
   eroeffnung: 2015
-  gebaeude: ehemaliges Raiffeisen-Lagerhaus
-  adresse: Bahnhofstraße 4, 86453 Dasing
-  exponate_beschreibung: Dörfliche Exponate wie alte landwirtschaftliche Maschinen und Geräte, bäuerliche Trachten, alte Küche, Schlafzimmer, Schulzimmer, Dokumente und Fotos aus dem dörflichen Leben
-  besonderheit_tracht: Dasinger Gwand
-  besichtigungsmodus: Kostenlos mit Führung nach Voranmeldung
-  oeffnungszeiten_regelmaessig: 1. eines Monats (außer 1. Januar, 1. Mai, 1. November)
-  kontaktperson: Christa Gaier
-  telefon: 08205 60 19 26
-GUELTIG_AB: 2015
+  standort_gebaeude: "ehemaliges Raiffeisen-Lagerhaus"
+  standort_adresse: "Bahnhofstraße 4"
+  exponate: "landwirtschaftliche Maschinen und Geräte, bäuerliche Trachten, alte Küche, Schlafzimmer, Schulzimmer, Dokumente, Fotos"
+  besonderheit: "Dasinger Gwand (Tracht)"
+  thematische_ausstellungen: "an verkaufsoffenen Sonntagen"
+  kooperation: "Paarkunst"
+  kostenloser_eintritt: true
+  fuehrungen: "nach Voranmeldung bei Frau Gaier"
+  oeffnungstage: "1. eines Monats (Ausnahmen: Neujahrstag, 1. Mai, 1. November/Allerheiligen)"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 1.0
 
 ---
 
-ENTITÄT: heimatkundlicher_kreis
-BEZEICHNUNG: Heimatkundlicher Kreis Dasing
+ENTITÄT: kirche
+BEZEICHNUNG: St. Martin
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Dasing
 QUELLE: https://www.dasing.de/unsere-gemeinde/kennenlernen/geschichte-wappen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  adresse: Bachstraße 13, 86453 Dasing
-  ansprechperson: Christa Gaier
-  telefon: 08205 60 19 26
-GUELTIG_AB: (unbekannt)
+  typ: Pfarrkirche
+  lage_beschreibung: "auf dem Hang im Ortszentrum"
+  lage_bedeutung: "ortsprägend, Bauernhöfe breiteten sich wie schutzsuchend um sie aus"
+  hauptsehenswuerdigkeit: true
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 1.0
 
 ---
 
-ENTITÄT: ortsteil
-BEZEICHNUNG: Taiting
-ORTSTEIL_BEZUG: Taiting
-QUELLE: https://www.dasing.de/unsere-gemeinde/kennenlernen/geschichte-wappen | Gemeinde-Webseite
+ENTITÄT: kirche
+BEZEICHNUNG: St. Franziskus
+FACETTE: LAGE
+ORTSTEIL_BEZUG: St. Franziskus
+QUELLE: https://de.wikipedia.org/wiki/Dasing | Wikipedia
 EIGENSCHAFTEN:
-  wittelsbacher_grundbesitz: sehr frueh vorhanden
-  wittelsbacher_territorialhoheit: vorhanden
-  integration_dasing: Gebietsreform Nachkriegsjahre
-GUELTIG_AB: (unbekannt)
+  beschreibung: "Kirche im Gemeindeteil Sankt Franziskus, in der Nähe befinden sich Reste des Burgstalls Dasing"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 1.0
 
 ---
 
-ENTITÄT: ortsteil
-BEZEICHNUNG: Rieden
-ORTSTEIL_BEZUG: Rieden
-QUELLE: https://www.dasing.de/unsere-gemeinde/kennenlernen/geschichte-wappen | Gemeinde-Webseite
+ENTITÄT: bad
+BEZEICHNUNG: Freibad Dasing
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Dasing
+QUELLE: https://www.dasing.de/leben-erleben/freizeit/sport-und-schiessanlagen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  wittelsbacher_grundbesitz: sehr frueh vorhanden
-  wittelsbacher_territorialhoheit: vorhanden
-  integration_dasing: Gebietsreform Nachkriegsjahre
-  pfarrei: Pfarrei Rieden
-GUELTIG_AB: (unbekannt)
+  lage: "An der Brandleiten 8"
+  einrichtungen_freizeitanlage: "Kegelbahnen (2), Gaststätte"
+  bezeichnung_anlage: "Willi-Guggenmos-Anlage Dasing / Freizeitanlage"
+  charakteristikum: Badebetrieb mit Zusatzangeboten
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 1.0
 
 ---
 
-ENTITÄT: ortsteil
-BEZEICHNUNG: Laimering
+ENTITÄT: freizeitpark
+BEZEICHNUNG: Hofis Erlebnispark
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Dasing
+QUELLE: Zeugen (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: "Freizeitpark (Nachbau römischer Straßenwachstation); seit 2026 erwähnt"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.3
+
+---
+
+ENTITÄT: wassermühle
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Dasing | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 696
+  superlativ: "älteste germanische Wassermühle nördlich der Alpen"
+  entdeckung_jahr: 1993
+  standort: "Paartal bei Dasing"
+  bedeutung_fuer_ort: "archäologischer Fund von europäischer Bedeutung"
+GUELTIG_AB: 696
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 1.0
+
+---
+
+ENTITÄT: ziegelei
+FACETTE: GESCHICHTE
 ORTSTEIL_BEZUG: Laimering
-QUELLE: https://www.dasing.de/unsere-gemeinde/kennenlernen/geschichte-wappen | Gemeinde-Webseite
+QUELLE: https://de.wikipedia.org/wiki/Dasing | Wikipedia
 EIGENSCHAFTEN:
-  wittelsbacher_grundbesitz: sehr frueh vorhanden
-  wittelsbacher_territorialhoheit: vorhanden
-  integration_dasing: Gebietsreform Nachkriegsjahre
-  pfarrei: St. Georg
-GUELTIG_AB: (unbekannt)
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: ortsteil
-BEZEICHNUNG: Wessiszell
-ORTSTEIL_BEZUG: Wessiszell
-QUELLE: https://www.dasing.de/unsere-gemeinde/kennenlernen/geschichte-wappen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  integration_dasing: Gebietsreform Nachkriegsjahre
-GUELTIG_AB: (unbekannt)
-IST_VERMUTLICH_AKTUELL: true
+  periode: Römerzeit
+  typ: zivile Ziegelei
+  befund: "Archäologische Befunde"
+  bedeutung: "Handwerk und Wirtschaft der Antike im Gemeindeteil"
+IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
-ENTITÄT: adelsgeschlecht
-BEZEICHNUNG: Herren von Massenhausen
-QUELLE: https://www.dasing.de/unsere-gemeinde/kennenlernen/geschichte-wappen | Gemeinde-Webseite
+ENTITÄT: burgstall
+BEZEICHNUNG: Burgstall Dasing
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: St. Franziskus
+QUELLE: https://de.wikipedia.org/wiki/Dasing | Wikipedia
 EIGENSCHAFTEN:
-  zweig_ansiedlung_ort: Dasing
-  zweig_ansiedlung_zeit: 14. Jahrhundert
-  stammwappen_beschreibung: goldene Parte und zwei sechsstrahlige Sterne auf blauem Untergrund
-  historisches_ereignis: Mit Aussterben dieser Familie gelangte Dasing an verschiedene Adelsgeschlechter
-  wappenerbe: Partie und Sterne im Gemeindewappen Dasing erinnern an diese Familie
-GUELTIG_AB: 1300
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: adeliger
-BEZEICHNUNG: Degenhart von Seefeld
-QUELLE: https://www.dasing.de/unsere-gemeinde/kennenlernen/geschichte-wappen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  besitz_ort: Tegesingen (Dasing)
-  besitz_gegenstand: Güter
-  zeit: um 12. Jahrhundert
-GUELTIG_AB: 1150
-GUELTIG_BIS: 1200
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.75
-
----
-
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Zerstoerung des Schlosses Dasing
-QUELLE: https://www.dasing.de/unsere-gemeinde/kennenlernen/geschichte-wappen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1632
-  akteur: Schweden
-  beschreibung: praechtiges Schloss auf den Höhen von St. Franziskus ging unter dem Ansturm der Schweden in Flammen auf
-GUELTIG_AB: 1632
+  zerstoerung: 1632
+  grund_zerstoerung: "Dreißigjähriger Krieg, unter dem Ansturm der Schweden in Flammen"
+  erhalten: "Gewölbekeller größtenteils erhalten"
+  bedeutung: "Befestigung und Machtdemonstration des Mittelalters"
+GUELTIG_AB: Mittelalter
 GUELTIG_BIS: 1632
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 1.0
 
 ---
 
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Plünderung und Raub durch französische Soldaten
-QUELLE: https://www.dasing.de/unsere-gemeinde/kennenlernen/geschichte-wappen | Gemeinde-Webseite
+ENTITÄT: bodendenkmal
+BEZEICHNUNG: Ringwall im Kirchholz
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Unterzell
+QUELLE: https://de.wikipedia.org/wiki/Dasing | Wikipedia
 EIGENSCHAFTEN:
-  zeitraum: 1799-1800
-  akteur: französische Soldatenhorden
-  beschreibung: Das Dorf wurde von durchziehenden französischen Soldatenhorden heimgesucht und mehrmals geplündert und ausgeraubt
-GUELTIG_AB: 1799
-GUELTIG_BIS: 1800
+  beschreibung: "möglicherweise Überrest eines befestigten Hofs oder einer frühmittelalterlichen Schutzburg"
+  funktion_vermutlich: Verteidigungsbau
+  zeitraum_vermutlich: Frühmittelalter
+  auch_bekannt_als: "Haberskirch"
+  genauigkeit: vermutlich
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.6
 
 ---
 
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Schenkung an Maria zu Freising
+ENTITÄT: schloss
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: St. Franziskus
 QUELLE: https://www.dasing.de/unsere-gemeinde/kennenlernen/geschichte-wappen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  jahr: 828
-  schenker: Priester Ellanrih, Engilhard und Diakon Anno
-  beschreibung: Schenkung von Priester Ellanrih, Engilhard und Diakon Anno ihrer Verwandten zu "Tegisinga" (Dasing) an Maria zu Freising
-  bestaetigung_form: per aures trakti (Ohrenzupfen), früher auch Zeichen zur Begrüßung
-GUELTIG_AB: 828
-GUELTIG_BIS: 828
+  beschreibung: "prächtiges Schloss"
+  lage: "auf den Höhen von St. Franziskus"
+  beherrschte: "Paartal und Dasing"
+  zerstoerung: 1632
+  grund_zerstoerung: "Dreißigjähriger Krieg, Ansturm der Schweden"
+  bedeutung: "Machtzentrum und Ortsbild der Frühen Neuzeit"
+GUELTIG_AB: Mittelalter
+GUELTIG_BIS: 1632
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 1.0
 
 ---
 
-ENTITÄT: historisches_brauchtum
-BEZEICHNUNG: Barbaratag und Barbarazweig
-QUELLE: https://www.dasing.de/unsere-gemeinde/kennenlernen/geschichte-wappen | Gemeinde-Webseite
+ENTITÄT: bahnhof
+BEZEICHNUNG: Dasing
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Dasing | Wikipedia
 EIGENSCHAFTEN:
-  datum: 04. Dezember
-  beschreibung: Barbarazweig symbolisiert den Barbaratag, wird von Frau gehalten
-  ortsbezug_kaufvertrag: Notarielle Kaufvertrag für Grundstück in Ortsmitte Dasing wurde an Barbaratag beurkundet
-GUELTIG_AB: (unbekannt)
+  bahnlinie: "Paartalbahn Augsburg–Ingolstadt"
+  regional_bahn_linie: RB13
+  verbindung_augsburg_friedberg_aichach: "halbstündlich"
+  verbindung_ingolstadt: "stündlich"
+  bedeutung: "ÖPNV-Anbindung nach Augsburg, Friedberg, Aichach und Ingolstadt"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
+VERTRAUEN_EXTRAKTION: 1.0
+
+---
+
+ENTITÄT: busverbindung
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Dasing | Wikipedia
+EIGENSCHAFTEN:
+  linie: X732
+  ziel: "München-Pasing"
+  takt: "stündlich"
+  verbundzugehoerigkeit: "AVV (Zone 40) und MVV (Zone 5/6)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Altbaierischer Oxenweg
+FACETTE: FREIZEIT
+QUELLE: Zeugen (OpenStreetMap)
+EIGENSCHAFTEN:
+  typ: Fernwanderweg
+  charakteristikum: kulturhistorischer Wanderweg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Deutschherrenweg
+FACETTE: FREIZEIT
+QUELLE: Zeugen (OpenStreetMap)
+EIGENSCHAFTEN:
+  laenge: 30 [km]
+  typ: Themenweg
+  charakteristikum: Kulturweg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: fluss
+BEZEICHNUNG: Paar
+FACETTE: LAGE
+QUELLE: https://www.dasing.de/leben-erleben/freizeit-kultur/natur-umgebung | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  naturschutzstatus: "Teil des europaweiten Schutzgebietsnetzes Natura 2000"
+  biotopverbund_partner: Ecknachtal
+  bedeutung: "Biotopverbundachse mit Ecknachtal"
+  beschreibung: "Fluss mit ökologischer Vielfalt"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+
+---
+
+ENTITÄT: naturschutzgebiet
+BEZEICHNUNG: Ecknachtal
+FACETTE: LAGE
+QUELLE: https://www.dasing.de/leben-erleben/freizeit-kultur/natur-umgebung | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: "östlicher Landkreis Aichach-Friedberg"
+  biotopverbund_status: "wichtigste Biotopverbundachse"
+  natura_2000: true
+  bayernnetz_natur_projekt_start: 1999
+  beteiligte_gemeinden: "Adelzhausen, Sielenbach, Stadt Aichach"
+  entwicklungskonzept_fertigstellung: 2002
+  schutzziele: "Erhaltung Nass- und Feuchtwiesen, Moore, Sumpfwälder, naturnahe Bachentwicklung"
+  arteninventar: "seltene Tier- und Pflanzenarten"
+  nutzung_konzept: "Landwirtschaft und Naturschutz zusammen, extensive Wiesenmahd"
+  naherholungsgebiet: true
+  bedeutung_fuer_ort: "wichtiges Erholungsgebiet für Region"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+
+---
+
+ENTITÄT: solarpark
+BEZEICHNUNG: Solarpark Taiting
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Taiting
+QUELLE: Zeugen (OpenStreetMap)
+EIGENSCHAFTEN:
+  inbetriebnahme: 2022
+  beschreibung: "Erneuerbare Energieerzeugung"
+GUELTIG_AB: 2022
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: betrieb
+BEZEICHNUNG: CLAAS Schwaben
+FACETTE: ALLTAG
+QUELLE: Zeugen (OpenStreetMap)
+EIGENSCHAFTEN:
+  branche: Landmaschinen
+  beschreibung: "Betrieb der Landwirtschaftstechnik"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: betrieb
+BEZEICHNUNG: Kunzmann Weinkellerei - Mineralbrunnen - Fruchtsaft
+FACETTE: ALLTAG
+QUELLE: https://www.dasing.de/unsere-gemeinde/wirtschaft/branchenverzeichnis | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  sparten: "Weinkellerei, Mineralbrunnen, Fruchtsaft"
+  standort: "Taitinger Straße 64"
+  charakteristikum: "Traditioneller Betrieb mit regionaler Bedeutung"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+
+---
+
+ENTITÄT: buecherei
+BEZEICHNUNG: Bücherei Dasing
+FACETTE: FREIZEIT
+QUELLE: https://www.dasing.de/leben-erleben/freizeit/buecherei-dasing | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  adresse: "Kirchstraße 7"
+  traeger: "Gemeinde Dasing zusammen mit Pfarrei"
+  fachliche_unterstuetzung: "St. Michaelsbund"
+  oeffnungszeiten: "nach Webopac-Angaben"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
 
 ---
 
 ENTITÄT: buergermeister
 BEZEICHNUNG: Andreas Wiesner
-QUELLE: https://www.dasing.de/unsere-gemeinde/kennenlernen/integriertes-staedtebauliches-entwicklungskonzept-mit-vorbereitender-untersuchung | Gemeinde-Webseite
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Dasing | Wikipedia
 EIGENSCHAFTEN:
-  titel: 1. Bürgermeister der Gemeinde Dasing
-  periode: (unbekannt)
-GUELTIG_AB: (unbekannt)
+  amtsantritt: "1. Mai 2020"
+  partei: "Freie Wähler Dasing e. V."
+  wahl_typ: Stichwahl
+  wahl_datum: "29. März 2020"
+  wahl_ergebnis: 58.1 [%]
+GUELTIG_AB: 2020
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 1.0
 
 ---
 
 ENTITÄT: buergermeister
 BEZEICHNUNG: Erich Nagl
-QUELLE: https://www.dasing.de/leben-erleben/kirchen-soziales/senioren-pflege-menschen-mit-behinderung | Gemeinde-Webseite
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Dasing | Wikipedia
 EIGENSCHAFTEN:
-  titel: Bürgermeister
-  zeitlicher_bezug: 2018
-GUELTIG_AB: 2018
-GUELTIG_BIS: (unbekannt)
+  amtsdauer: "Mai 2008 bis April 2020"
+  partei: "Freie Wähler"
+GUELTIG_AB: 2008
+GUELTIG_BIS: 2020
 IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 1.0
+
+---
+
+ENTITÄT: gemeinderat
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Dasing | Wikipedia
+EIGENSCHAFTEN:
+  zusammensetzung: "Erster Bürgermeister + 20 Gemeinderäte (insgesamt 21 Personen)"
+  wahlperiode_2020_csu_sitze: 7
+  wahlperiode_2020_csu_prozent: 36.9
+  wahlperiode_2020_fwd_sitze: 7
+  wahlperiode_2020_fwd_prozent: 36.3
+  wahlperiode_2020_aktive_sitze: 4
+  wahlperiode_2020_aktive_prozent: 17.7
+  wahlperiode_2020_ju_sitze: 2
+  wahlperiode_2020_ju_prozent: 9.1
+GUELTIG_AB: 2020
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+
+---
+
+ENTITÄT: gemeindepartnerschaft
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Dasing | Wikipedia
+EIGENSCHAFTEN:
+  partner_land_1: Polen
+  partner_ort_1: Siedlce
+  partner_land_2: Österreich
+  partner_ort_2: "Kammern im Liesingtal"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Beda Mayr
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Taiting
+QUELLE: https://de.wikipedia.org/wiki/Dasing | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1742-1794
+  profession: christlicher Gelehrter
+  status: "Sohn der Gemeinde (geboren in Taiting)"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 1.0
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Fred Rai
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Dasing | Wikipedia
+EIGENSCHAFTEN:
+  bürgerlicher_name: Manfred Raible
+  lebensjahre: 1941-2015
+  profession: "Reiter, Reitlehrer, Pferdepsychologe, Autor, Country-Sänger"
+  verbindung_dasing: "gründete Western City in Dasing"
+  weitere_initiativen: "rief Süddeutschen Karl-May-Festspiele ins Leben"
+  bedeutung_fuer_ort: "Schaffung von Freizeitangeboten und Tourismusanziehpunkt"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 1.0
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Denis Kudla
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Dasing | Wikipedia
+EIGENSCHAFTEN:
+  geburt: 1994
+  profession: Ringer
+  verbindung_dasing: "wuchs in Dasing auf"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+
+---
+
+ENTITÄT: kriegerdenk mal
+BEZEICHNUNG: Kriegerdenkmal
+FACETTE: GESCHICHTE
+QUELLE: Zeugen (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: "Denkmal zur Erinnerung an Kriegsgefallene"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: schiesssport_verein
+BEZEICHNUNG: Schützenverein Tell Dasing
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Dasing
+QUELLE: https://www.dasing.de/leben-erleben/freizeit/sport-und-schiessanlagen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  schiesanlage_adresse: "Friedberger Straße 10"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+
+---
+
+ENTITÄT: schiesssport_verein
+BEZEICHNUNG: Schützenverein Edelweiß Rieden
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Rieden
+QUELLE: https://www.dasing.de/leben-erleben/freizeit/sport-und-schiessanlagen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  schiesanlage_adresse: "Dorfstraße 17"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+
+---
+
+ENTITÄT: schiesssport_verein
+BEZEICHNUNG: Schützenverein Jägerblut Laimering
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Laimering
+QUELLE: https://www.dasing.de/leben-erleben/freizeit/sport-und-schiessanlagen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  schiesanlage_adresse: "Riedener Straße 27"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+
+---
+
+ENTITÄT: schiesssport_verein
+BEZEICHNUNG: Schützenverein Wildschütz Taiting
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Taiting
+QUELLE: https://www.dasing.de/leben-erleben/freizeit/sport-und-schiessanlagen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  schiesanlage_adresse: "Haberskircher Straße 13"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+
+---
+
+ENTITÄT: sportplatz
+BEZEICHNUNG: Sportplatz TSV Dasing (alt)
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Dasing
+QUELLE: https://www.dasing.de/leben-erleben/freizeit/sport-und-schiessanlagen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  adresse: "Am Bitzenhofer Weg"
+  klub: "TSV Dasing"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+
+---
+
+ENTITÄT: freizeitanlage
+BEZEICHNUNG: Freizeitanlage Dasing
+FACETTE: FREIZEIT
+QUELLE: Zeugen (OpenStreetMap)
+EIGENSCHAFTEN:
+  ausstattung: "multifunktional (kegeln, baden, gaststätte)"
+  lage: "An der Brandleiten"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: stadtraum_konzept
+BEZEICHNUNG: Dasing mittendrin
+FACETTE: POLITIK
+QUELLE: https://www.dasing.de/unsere-gemeinde/kennenlernen/integriertes-staedtebauliches-entwicklungskonzept-mit-vorbereitender-untersuchung | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Integriertes Städtebauliches Entwicklungskonzept mit Vorbereitenden Untersuchungen"
+  programmaufnahme: 2019
+  programmaufnahme_quelle: "Bayerisches Staatsministerium für Wohnen, Bau und Verkehr"
+  förderung: "Städtebauförderungsprogramm"
+  planungsbüro: "Büro für Städtebau und Freiraumplanung München"
+  massnahmen: "Feinuntersuchungen zu Dasing mittendrin, Neubau Verwaltungsgemeinschaft, Sanierung B300 alt"
+  bedeutung_fuer_ort: "Strategische Ortsentwicklung und Strukturwandelmanagement"
+GUELTIG_AB: 2019
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Breitbandausbau
+FACETTE: INFRA
+QUELLE: https://www.dasing.de/unsere-gemeinde/wirtschaft/schnelles-internet | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  programm: "Bayerische Gigabitrichtlinie (BayGibitR)"
+  status: "Markterkundung"
+  prozess_schritt: 2
+  bedeutung: "Zukunftsfähige digitale Infrastruktur"
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
-ENTITÄT: seniorenbeirat
-BEZEICHNUNG: Seniorenbeirat Dasing
-QUELLE: https://www.dasing.de/leben-erleben/kirchen-soziales/senioren-pflege-menschen-mit-behinderung | Gemeinde-Webseite
+ENTITÄT: ortschaft
+BEZEICHNUNG: Lindl
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Lindl
+QUELLE: https://www.dasing.de/unsere-gemeinde/wirtschaft/gewerbeflaechen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gruendung: 2017
-  erste_wahl: 2018
-  mindestmitglieder: 8
-  amtszeit: 3 Jahre
-  charakter: überparteilich, überkonfessionell, unabhängig, ehrenamtlich
-  waehlergruppe: Personen ab 60 Jahren
-  ziel: Sprachrohr der älteren Generation in Planungen und Maßnahmen, die Seniorinnen und Senioren betreffen
-  vorsitzender_2025: Dieter Reif
-  stellv_vorsitzender_2025: Siegfried Ohnheiser
-  schriftfuehrerin_2025: Gabriele Stürminger-Magony
-  mitglieder_2025: Wolfgang Hittinger, Monika Hittinger, Margit Ohnheiser, Viktoria Speckner, Stefan Kanzler, Susanne Kanzler
-GUELTIG_AB: 2017
+  lage_beschreibung: "gut 1 km nordöstlich des Hauptortes rechts der Paar"
+  gewerbegebiet: true
+  autobahn_anbindung: "unmittelbar"
+  gewerbegebiet_besatzt: true
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 1.0
 
 ---
 
-ENTITÄT: fahrdienst
-BEZEICHNUNG: Kostenloser begleiteter Fahrdienst der Gemeinde Dasing
-QUELLE: https://www.dasing.de/leben-erleben/kirchen-soziales/senioren-pflege-menschen-mit-behinderung | Gemeinde-Webseite
+ENTITÄT: straße
+BEZEICHNUNG: Bundesautobahn 8
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Dasing | Wikipedia
 EIGENSCHAFTEN:
-  initiator: Seniorenbeirat Dasing
-  zielgruppe: sozial benachteiligte oder mobilitätseingeschränkte Menschen
-  leistungen: Einkaufsfahrten, Behördengänge, Arztbesuche
-  buchung_telefon: 0157 38439740
-  buerozeiten: Montag und Donnerstag 13:00-15:00 Uhr
-  fahrdienstzeiten: Montag und Donnerstag 08:30-16:30 Uhr oder nach Vereinbarung
-  voranmeldung: mindestens 2 Tage im Voraus erforderlich
-GUELTIG_AB: (unbekannt)
+  lage_zu_dasing: "unmittelbar"
+  bedeutung: "Verkehrsanbindung überregional"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 1.0
 
 ---
 
-ENTITÄT: aktivitaet_senioren
-BEZEICHNUNG: Wanderung
-QUELLE: https://www.dasing.de/leben-erleben/kirchen-soziales/senioren-pflege-menschen-mit-behinderung | Gemeinde-Webseite
+ENTITÄT: straße
+BEZEICHNUNG: Bundesstraße 300
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Dasing | Wikipedia
 EIGENSCHAFTEN:
-  veranstalter: Gemeinde Dasing
-  rhythmus: jeden ersten Dienstag des Monats
-  treffpunkt: Gemeindehof Dasing, Kirchstraße 7
-GUELTIG_AB: (unbekannt)
+  lage_zu_dasing: "unmittelbar"
+  massnahme_geplant: "Sanierung B300 alt (Feinuntersuchung läuft)"
+  bedeutung: "regionale Verkehrswegverbindung"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 1.0
 
 ---
 
-ENTITÄT: aktivitaet_senioren
-BEZEICHNUNG: Boccia
-QUELLE: https://www.dasing.de/leben-erleben/kirchen-soziales/senioren-pflege-menschen-mit-behinderung | Gemeinde-Webseite
+ENTITÄT: verwaltungsgemeinschaft
+BEZEICHNUNG: Verwaltungsgemeinschaft Dasing
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Dasing | Wikipedia
 EIGENSCHAFTEN:
-  zeitplan: Montag 14:00-16:00 Uhr (außer Winterpause)
-  ort: Bitzenhofer Weg 31
-  zielgruppe: Senioren
-GUELTIG_AB: (unbekannt)
+  sitz: Dasing
+  bedeutung_fuer_ort: "Dasing ist Sitz der Verwaltungsgemeinschaft"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: aktivitaet_senioren
-BEZEICHNUNG: Seniorentreffen
-QUELLE: https://www.dasing.de/leben-erleben/kirchen-soziales/senioren-pflege-menschen-mit-behinderung | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  veranstalter: Katholisches Pfarramt Dasing
-  rhythmus: regelmäßig
-  kontakt: Pfarrbüro, Unterzeller Straße 10 a, 86453 Dasing, Telefon 08205 963210
-GUELTIG_AB: (unbekannt)
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: seniorenbeauftragte
-BEZEICHNUNG: Susanne Kanzler
-QUELLE: https://www.dasing.de/leben-erleben/kirchen-soziales/senioren-pflege-menschen-mit-behinderung | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  titel: Seniorenbeauftragte der Gemeinde Dasing
-  taetigkeit: Mitverantwortung für Seniorenbeirat
-GUELTIG_AB: (unbekannt)
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 1.0

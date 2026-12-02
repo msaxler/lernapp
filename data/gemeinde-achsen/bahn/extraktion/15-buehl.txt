@@ -1,838 +1,728 @@
-ENTITÄT: ortsteil
-BEZEICHNUNG: Moos
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Moos/Geschichte | Gemeinde-Webseite
+ENTITÄT: ort
+BEZEICHNUNG: Bühl
+FACETTE: LAGE | GESCHICHTE | POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Bühl | Wikipedia
 EIGENSCHAFTEN:
-  ersterwähnung: 1325
-  ersterwähnungsform: "in banno Mose"
-  namensbedeutung: "Lage im sumpfigen Gebiet der Niederterrasse"
-  herkunft: "hochmittelalterliche Siedlung"
-  herkunft_genauigkeit: "sehr wahrscheinlich"
-  kapelle_seit: 1358
-  kirchlich_gehörig_zu: "Kloster Schwarzach"
-  zugehörigkeit_amt: "Amt Bühl"
-  zugehörigkeit_oberamt: "Oberamt Yburg"
-  vertreten_durch_bürgermeister_ab: 1600
-  hauptwirtschaft: "Hanfanbau, Viehzucht, Pferdezucht"
-  gemeindlicher_waldbesitz: "Teilhabe am Scherzheimer Wald"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
+  ersterwähnung_urkundlich: 1149
+  ersterwähnung_gesichert: 1283
+  gründung_burg_windeck: um 1200
+  gueltig_ab_ersterwähnung_urkundlich: 1149
+  gueltig_ab_ersterwähnung_gesichert: 1283
+  marktrecht_verleihung: 1403
+  gueltig_ab_marktrecht: 1403
+  stadtrecht_verleihung: 1835
+  gueltig_ab_stadtrecht: 1835
+  verleihung_stadtrecht_durch: Großherzog Leopold von Baden
+  status_große_kreisstadt: seit 1973
+  gueltig_ab_große_kreisstadt: 1973
+  bedeutung_fuer_ort: Mittelzentrum für Umlandgemeinden
+  einwohner: 29000
+  genauigkeit_einwohner: ca.
+  einwohner_jahr: 2025
+  einwohner_quelle: IHK
+  ist_vermutlich_aktuell: true
+  höhe_min: 123
+  höhe_max: 1038
+  einheit_höhe: m
+  lage_beschreibung: 10 km südwestlich von Baden-Baden
+  lage_bundesland: Baden-Württemberg
+  lage_region: Westen Baden-Württembergs
+  landkreis: Rastatt
+  landrank: drittgrößte Stadt des Landkreises Rastatt
+  landschaft_dreistufig: Rheinebene - Vorbergzone - Schwarzwald
+  nationalpark: ja
+  flüsse: Bühlot, Sandbach
+  vertrauen_extraktion: 0.95
 
 ---
 
-ENTITÄT: kirche
-BEZEICHNUNG: (nicht benannt, Hauptkirche Moos)
-ORTSTEIL_BEZUG: Moos
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Moos/Geschichte | Gemeinde-Webseite
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bauzeit: 1784-1788
-  vorgänger_kapelle_seit: 1358
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  beschreibung: Funde aus Stein- und Bronzezeit belegen wesentlich ältere Besiedlung
+  zeit_funde: Altertum
+  krieg_dreißigjähriger_1622: kroatische Truppen zerstören Marktflecken, schwedische Besetzung 1632-34 und 1643
+  krieg_pfälzischer_erbfolgekrieg_1689: fast völlig zerstört
+  krieg_spanischer_erbfolgekrieg_1703_1707: Kriegsschauplatz, Bühl-Stollhofener-Linie verteidigt unter Markgraf Ludwig Wilhelm Baden (Türkenlouis)
+  gueltig_ab: 1200
+  gueltig_bis: 1707
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.9
+
+---
+
+ENTITÄT: ort
+FACETTE: WIRTSCHAFT | ALLTAG
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Global Player wie Bosch, Schaeffler, UHU sind Motoren der Wirtschaft
+  beschreibung: Gegensätze zwischen modernster Industrie und ländlich-charmanter Kulturlandschaft
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
+
+---
+
+ENTITÄT: ort
+FACETTE: INFRASTRUKTUR
+QUELLE: https://de.wikipedia.org/wiki/Bühl | Wikipedia
+EIGENSCHAFTEN:
+  bahn_strecke: Mannheim-Basel
+  bahn_linie_re_2: Karlsruhe-Konstanz
+  bahn_linie_s_7: Karlsruhe Tullastraße/Alter Schlachthof - Achern
+  straße_bundesauto: A5
+  straße_bundesstraße: B3
+  busbahnhof_seit: 2005
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
 ENTITÄT: ortsteil
 BEZEICHNUNG: Neusatz
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG: Neusatz
 QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Neusatz/Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
   ersterwähnung: 1248
-  eingemeindung_in_bühl: 1971
-  wirtschaft_historisch: "landwirtschaftlich orientiert mit Handwerk und Handel"
-  charakterisierung_heute: "traditionsreiche, blühende und zukunftsorientierte Gemeinde"
-GUELTIG_BIS: 1971
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  waldmatt_eingemeindet: 1936
+  neusatz_eingemeind_bühl: 1971
+  gueltig_ab_ersterwähnung: 1248
+  beschreibung: bis Mitte 19. Jahrhundert landwirtschaftlich geprägt, dann vielseitige Wirtschaftsstruktur
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.9
 
 ---
 
 ENTITÄT: ortsteil
-BEZEICHNUNG: Waldmatt
-ORTSTEIL_BEZUG: (ehemals selbständig, später Neusatz)
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Neusatz/Geschichte | Gemeinde-Webseite
+BEZEICHNUNG: Moos
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: Moos
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Moos/Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ersterwähnung: 1396
-  eingemeindung_neusatz: 1936
-GUELTIG_AB: 1396
-GUELTIG_BIS: 1936
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  ersterwähnung_urkundlich: 1325
+  erwähnung_als: in banno Mose
+  namensherkunft: Lage im sumpfigen Gebiet der Niederterrasse
+  kloster_zugehörigkeit: Schwarzach
+  kapelle_seit: 1358
+  kirche_bauzeit: 1784-1788
+  wirtschaft_hanfanbau: ja
+  wirtschaft_viehzucht: ja
+  wohlstandsbeleg: beachtlicher Pferdebestand
+  eingemeindung_bühl: 1973
+  gueltig_ab: 1325
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
 
 ---
 
 ENTITÄT: ortsteil
 BEZEICHNUNG: Vimbuch
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG: Vimbuch
 QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Vimbuch/Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ersterwähnung: 1154
-  ersterwähnungsformen: "Vindtbuoch, Fintbuch"
-  gehört_zu: "Abtei Schwarzach (Hauptbesitztümer)"
-  namensetymologie: "Zusammensetzung aus Heiligenname St. Fint(an) und 'buch' für Buchenwald"
-  namensetymologie_genauigkeit: "vermutlich"
-  gemeindewappen_basiert_auf: "1723 gestochenes Siegel"
-  wappenfarben_festgelegt: 1899
-  eingemeindung_nach_bühl: 1973
-GUELTIG_BIS: 1973
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  ersterwähnung_urkundlich: 1154
+  bedeutung_ersterwähnung: einer der Hauptbesitztümer der Abtei Schwarzach
+  namensherkunft: vermutlich Zusammensetzung aus Heiligenname St. Fintan + Buchenwald
+  gemeindewappen_siegel_basis: 1723
+  gemeindewappen_farben_festgelegt: 1899
+  eingemeindung_bühl: 1973
+  gueltig_ab: 1154
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
 
 ---
 
 ENTITÄT: ortsteil
 BEZEICHNUNG: Eisental
+FACETTE: GESCHICHTE | LAGE
 ORTSTEIL_BEZUG: Eisental
 QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Eisental/Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beschreibung: "Weinort"
-  zusammenschluss_vogtei_müllenbach_bis: 1824
-  kommunales_zentrum_eingerichtet: "früher 19. Jahrhundert"
-  zugehörigkeit_steinbacher_stab: "Amt Steinbach"
-  zugehörigkeit_amtsbezirk_bühl_ab: "1819-11-11"
-  bevölkerungsanteil_anfang_19_jh: "Hälfte der Bevölkerung der Vogtei"
-  aktenkundlich_belegt_seit: "Mitte 16. Jahrhundert"
-  kapelle_vorhanden_seit: "spätes 17. Jahrhundert (Vermutung)"
-  kapelle_genauigkeit: "vermutlich"
-  kapelle_neubau: 1787
-  kapelle_architekt: "Franz Ignatz Krohmer (Rastatter Hofarchitekt)"
-  kirche_erbaut: 1828
-  kirche_architekt: "Johann Ludwig Weinbrenner"
-  kirche_anlass: "Großzügige Stiftung Rastatter Bilderhändler Nikolaus Pauli"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: ortsteil
-BEZEICHNUNG: Müllenbach
-ORTSTEIL_BEZUG: Eisental-Komplex
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Eisental/Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ersterwähnung: "1070-1092"
-  charakterisierung: "ältester der drei Ortsteile (Eisental, Affental, Müllenbach)"
-  hofgut_zeitraum: "Mittelalter bis 18. Jahrhundert"
-  hofgut_namen: "Hubhof, auch Müllenhof genannt"
-  hofgut_gehört_zu: "Stift Seltz"
-  hofgut_privatisierung: "Anfang 19. Jahrhundert"
-  kapelle: "Rokokokapelle 1752"
-  schulunterricht: "Privathäuser (früher 19. Jahrhundert)"
-  vorherrschaft_verloren: 1824
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: ortsteil
-BEZEICHNUNG: Affental
-ORTSTEIL_BEZUG: Eisental-Komplex
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Eisental/Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ersterwähnung: "früher 14. Jahrhundert"
-  rebhöfe_anzahl: 3
-  rebhöfe_besitzer: "zwei Kloster Lichtental, einer markgräfliche Herrschaft"
-  rebhöfe_privatisierung: "1809-1810"
-  kapelle: 1754
-  gasthaus_zum_auerhahn_erbaut: 1715
-  gasthaus_zum_auerhahn_beschreibung: "ältestes Gasthaus im Ort"
-  gasthaus_zum_auerhahn_nutzung: "Familien- und Vereinsfeste, Theateraufführungen, überregional bekannt"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  beschreibung: drei Orte bis 1824 zur Vogtei Müllenbach vereinigt (Eisental, Affental, Müllenbach)
+  müllenbach_ersterwähnung: 1070-1092
+  müllenbach_hofgut_zugehörigkeit: Stift Seltz
+  affental_ersterwähnung: früh 14. Jahrhundert
+  affental_gasthaus_zum_auerhahn: 1715, bis heute überregional bekannt
+  eisental_ersterwähnung: Mitte 16. Jahrhundert
+  eisental_kapelle_seit: spätes 17. Jahrhundert
+  eisental_kapelle_neubau: 1787, Architekt Franz Ignatz Krohmer (Rastatter Hofarchitekt)
+  eisental_kirche_errichtung: 1828
+  eisental_kirche_architekt: Johann Ludwig Weinbrenner
+  eisental_kirche_grund: großzügige Stiftung Nikolaus Pauli (Rastatter Bilderhändler)
+  eingemeindung_bühl: 1972
+  gueltig_ab: 1070
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
 
 ---
 
 ENTITÄT: ortsteil
 BEZEICHNUNG: Balzhofen
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG: Balzhofen
 QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Balzhofen/Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  herkunft: "Einzelhofsiedlung des frühen Mittelalters"
-  herkunft_genauigkeit: "vermutlich"
-  ersterwähnung: 1325
-  ersterwähnungsform: "Baldeltzhofen"
-  namensetymologie: "Ortsname mit Bestimmungswort auf Personennamen zurückgehend"
-  zugehörigkeit: "Immunitätsbezirk des Klosters Schwarzach"
-  kirchlich_zugehörig: "Pfarrei Vimbuch"
-  adel_vorhanden: false
-  einwohnerzahl_um_1540: "50 bis 70 Personen"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  herkunft: vermutlich Einzelhofsiedlung frühen Mittelalters
+  ersterwähnung_urkundlich: 1325
+  ersterwähnung_als: Baldeltzhofen
+  namensherkunft: Bestimmungswort geht auf Personennamen zurück
+  kloster_zugehörigkeit: Schwarzach
+  bevölkerung_um_1540: 50-70
+  eingemeindung_bühl: 1972
+  gueltig_ab: 1325
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
 
 ---
 
 ENTITÄT: ortsteil
 BEZEICHNUNG: Oberbruch
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG: Oberbruch
 QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Oberbruch/Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  weiler: "Kinzhurst"
-  lage: "entlang Laufbach im Feuchtgebiet der Kinzig-Murg-Rinne"
-  ersterwähnung: 1333
-  ersterwähnungskontext: "beim Kloster Schwarzach"
-  namenbedeutung: "Lage der Siedlung an einem Sumpf (Bruch)"
-  erster_hof: 1307
-  häuser_anfang_17_jh: "etwa 20"
-  zugehörigkeit_kloster: "Kloster Schwarzach"
-  zugehörigkeit_gerichtsstab: "Vimbucher Gerichtsstab"
-  landeshoheit: "Markgrafen von Baden"
-  gemeinde_erwähnung_ab: 1420
-  bürgermeister_ab: 1800
-  gemeindlicher_besitz: "Weiderechte, Hirten- und Schulhaus, Hanfpleuel"
-  kirchlich_zugehörig: "Pfarrei Vimbuch"
+  lage: entlang Laufbach in Feuchtgebiet Kinzig-Murg-Rinne
+  archäologie: steinzeitliche Absplisse und vorrömische Scherben gefunden
+  ersterwähnung_urkundlich: 1333
+  ersterwähnung_quelle: Kloster Schwarzach
+  namebedeutung: beschreibt Lage an Sumpf (Bruch)
+  erstes_haus: 1307
+  häuser_früh_17_jhd: ca. 20
   kapelle_seit: 1661
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
+  kloster_zugehörigkeit: Schwarzach
+  gemeinderat_seit: 1420er-Jahre
+  bürgemeister_ab: 18. Jahrhundert
+  kommunale_einrichtung_hanfpleuel: ja
+  eingemeindung_bühl: 1972
+  gueltig_ab: 1333
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
 
 ---
 
 ENTITÄT: ortsteil
 BEZEICHNUNG: Oberweier
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG: Oberweier
 QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Oberweier/Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gemarkung_größe: "besonders klein"
-  dorfform_ausgang_18_jh: "hufeisenfürmig"
-  lage: "am Sandbach zwischen Hägenich und Vimbuch"
-  ersterwähnung: "Mitte 14. Jahrhundert"
-  ersterwähnungsform: "Oberwilre"
-  namenbedeutung_wilre: "'Weiler'"
-  namenbedeutung_ober: "wahrscheinlich Bezug auf südlich gelegenes Vimbuch"
-  namenbedeutung_ober_genauigkeit: "wahrscheinlich"
-  dreißigjähriger_krieg: "fast vollständig zerstört"
-  spanischer_erbfolgekrieg_1703: "niedergebrannt"
-  zugehörigkeit_kloster: "Schwarzacher Kloster"
-  markgrafen_baden_anspruch_ab: 1500
-  kirchspiel: "Vimbuch"
-  kapelle: 1717-1718
-  bevölkerung_ende_18_jh: "rund 160 Personen"
-  haupterwerbsquelle: "Viehzucht"
-  waldbesitz: "Waldhagenich, Stöckig, Windecker Waldungen"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  gemarkung_größe: besonders klein
+  dorfform: hufeisenförmig seit ausgehendem 18. Jahrhundert
+  lage: am Sandbach zwischen Hägenich und Vimbuch
+  ersterwähnung_als: Oberwilre
+  ersterwähnung_wann: Mitte 14. Jahrhundert
+  namebedeutung: Wilre bedeutet Weiler, ober bezieht sich auf südlich gelegenes Vimbuch
+  dreißigjähriger_krieg: fast völlig zerstört
+  spanischer_erbfolgekrieg: 1703 niedergebrannt
+  kloster_zugehörigkeit: Schwarzach
+  stab_zugehörigkeit: Vimbucher Stab bis Säkularisation
+  markgrafen_landeshoheit_ab: 15. Jahrhundert
+  kapelle_gebaut: 1717-1718
+  kapelle_umbau: 1896
+  bevölkerung_ende_18_jhd: ca. 160
+  wirtschaft: Viehzucht hauptsächlich
+  eingemeindung_bühl: 1971
+  gueltig_ab: 1350
+  gueltig_bis: 1703
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
 
 ---
 
 ENTITÄT: ortsteil
 BEZEICHNUNG: Weitenung
+FACETTE: GESCHICHTE | KULTUR | LAGE
+ORTSTEIL_BEZUG: Weitenung
 QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Weitenung/Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  urname: "Widendonc"
-  ersterwähnung: 884
-  charakterisierung: "geschichts- und traditionsbewusster Ort"
-  wappen_beschreibung: "schwarzer Hintergrund, abnehmender silberner Halbmond"
+  ersterwähnung_urkundlich: 884
+  ersterwähnung_als: Widendonc
+  wappen_beschreibung: schwarzer Hintergrund, silberner abnehmender Halbmond
+  charakteristika_beschreibung: geschichts- und traditionsbewusster Ort
+  bundeswettbewerb_dorf_hat_zukunft_1975: Silber
+  bundeswettbewerb_dorf_hat_zukunft_1977: Gold
+  bundeswettbewerb_dorf_hat_zukunft_2017: Sonderpreis
+  projekt_einsegnungshalle: 1969-1970
+  projekt_jubiläumskapelle_witstung: 1990-1991
+  bevölkerung: knapp 2500
   eingemeindung_bühl: 1973
-  ortsteil_witstung: "westlich der Autobahn"
-  einwohnerzahl: "knapp 2.500"
-  siedlungsgeschichte: "Siedlung auf ehemals sumpfigem Gelände"
-  umbruch_wohngemeinde: "1960er und 1970er Jahre"
-  umbruch_bürgermeister: "Gerhard Fritz (später 1. Beigeordneter Stadt Bühl)"
-  dorfverschönerungswettbewerbe: "bundesweit erfolgreich"
-  bundeswettbewerb_dorf_zukunft_1975: "Silber"
-  bundeswettbewerb_dorf_zukunft_1977: "Gold"
-  bundeswettbewerb_dorf_zukunft_2017: "Sonderpreis"
-  einsegnungshalle: 1969-1970
-  jubiläumskapelle_witstung: 1990-1991
-  gemeinsinn: "ausgeprägtes bürgerschaftliches Engagement"
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  dorfverschönerungswettbewerbe: bundesweit erfolgreich
+  gueltig_ab: 884
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
 
 ---
 
 ENTITÄT: ortsteil
 BEZEICHNUNG: Altschweier
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG: Altschweier
 QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Altschweier/Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ältester_ortsname_beleg: "Algeswilre"
-  ältester_ortsname_beleg_zeit: "um 1265"
-  namensetymologie: "Zusammensetzung aus Personennamen Alger und lateinisch villare (Alt-/Mittelhochdeutsch wiler, wilre)"
-  namensgeber: "Mann namens Alger"
-  grundwort_bedeutung: "'Gehöft, Weiler'"
-  grundwort_entwicklung: "-wiler zu -weier"
-  grundwort_herkunft: "Frühmittelalter"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  ersterwähnung_urkundlich: um 1265
+  ersterwähnung_als: Algeswilre
+  namensherkunft: Zusammensetzung Personenname Alger + lateinisch villare
+  grundwort_geschichte: -wiler (Gehöft, Weiler) schon im Frühmittelalter verwendet
+  eingemeindung_bühl: 1973
+  gueltig_ab: 1265
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
 
 ---
 
 ENTITÄT: ortsteil
 BEZEICHNUNG: Kappelwindeck
+FACETTE: GESCHICHTE | KULTUR | WIRTSCHAFT | LAGE
+ORTSTEIL_BEZUG: Kappelwindeck
 QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Kappelwindeck/Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ersterwähnung: 1291
-  ersterwähnungsform: "in via Cappell"
-  siedlungstyp: "Streusiedlung von Höfen um Kapellenkirche"
+  ersterwähnung_urkundlich: 1291
+  ersterwähnung_als: in via Cappell
+  siedlungstyp: Streusiedlung von Höfen um Kapellenkirche
   schloss_bach_erbaut: 1311
-  schloss_bach_charakterisierung: "Niederadelssitz des späten Mittelalters, von Graben umgeben"
-  schloss_bach_geschichte: "wechselte Hand, kam in markgräflichen Besitz (1727), Ende 18. Jh. verkauft und abgebrochen"
-  orts_gerichtsbarkeit_1302: "Herren von Windeck"
-  markgrafen_baden_übernahme: "später, schließlich ganz"
-  herren_von_bach_rolle: "Schlossbesitzer, nicht an Herrschaft beteiligt"
-  herren_von_bach_herkunft: "im Umkreis Grafen von Eberstein"
-  herren_von_bach_verwandtschaft: "mit prominentesten Geschlechtern ritterschaftlichen Adels Ober-/Mittelrhein"
-  herren_von_bach_erlöschen: 1600
-  gemeinde_organ_1445: "Heimbürge"
-  bürgermeister_ab: 1765
-  waldbesitz: "Hägenichwald, Windeckische Genossenschaftswaldungen"
-  pfarrei_gründung: "vermutlich Wende 12./13. Jahrhundert"
-  pfarrei_gründung_genauigkeit: "vermutlich"
-  kirchspiel_umfang: "ganzes Gebiet südlich der Bühlot"
-  kirchspiel_änderung_1498: "dem Kollegiatstift Baden annektiert"
-  kirche_bauzeit: 1762-1767
-  bevölkerung_ende_16_jh: "um die 300 Personen"
-  bevölkerung_charakterisierung: "vorrangig markgräfliche Leibeigene"
-  bevölkerung_wachstum: "rapide"
+  schloss_bach_beschreibung: Niederadelssitz des späten Mittelalters, von Graben umgeben
+  schloss_bach_besitzverlauf: wechselnd, 1727 markgräflich, Ende 18. Jhd. verkauft und abgebrochen
+  herren_von_windeck_zugehörigkeit: Orts- und Gerichtsbarkeit 1302
+  herren_von_bach_herkunft: vermutlich Umkreis Grafen Eberstein
+  gemeinde_organ_heimbürge: 1445 erste Erwähnung
+  bürgemeister_ab: 1765
+  pfarrei_gegründet: vermutlich Wende 12./13. Jahrhundert
+  pfarrei_kirchspiel_umbau: 1498 dem Kollegiatstift Baden anektiert
+  kirche_gebaut: 1762-1767
+  bevölkerung_ende_16_jhd: ca. 300
   bevölkerung_um_1800: 832
-  haupterwerbsquelle: "Weinbau"
-  jahrmarkt_ersterwähnung: "um 1576"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  wirtschaft_hauptquelle: Weinbau
+  jahrmarkt_erste_erwähnung: um 1576
+  bedeutung_fuer_ort: Heimatfleck der Bühler Frühzwetschge (um 1840)
+  eingemeindung_bühl: 1934
+  gueltig_ab: 1291
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: ort
-BEZEICHNUNG: Bühl
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  geschichte_zurückverfolgt: "bis ins 13. Jahrhundert"
-  ersterwähnung: 1283
-  marktrecht_verliehen: 1403
-  stadtrecht_erlangt: 1835
-  größe_status_erlangt: "Große Kreisstadt 1973"
-  charakterisierung: "dynamischer Wirtschaftsstandort und Mittelzentrum"
-  archäologische_funde: "Stein- und Bronzezeit"
-  stadtmuseum: "Schwanenstraße"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: frucht_sorte
+ENTITÄT: charakteristikum_frucht
 BEZEICHNUNG: Bühler Frühzwetschge
+FACETTE: WIRTSCHAFT | FREIZEIT | GESCHICHTE
 QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Buehler_Fruehzwetschge | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  entdeckung_ort: "Kappelwindeck"
-  entdeckung_zeit: "um 1840"
-  entdeckung_genauigkeit: "um 1840"
-  beschreibung: "kleine blaue Frucht, widerstandsfähig, frühe Reife"
-  geschmack: "säuerlich-aromatisch"
-  anbau_bedingung: "mildes Klima"
-  marktpräsenz_verstärkung: "nach hartem Winter 1879/80"
-  marktpräsenz_dauer: "Fast hundert Jahre"
-  verbreitete_märkte: "Ruhrgebiet, Rheinland, Hamburg, Berlin, Ausland"
-  wirtschaftliche_bedeutung: "eine der Haupteinnahmequellen (erste Hälfte 20. Jh.)"
-  wirtschaftliche_bedeutung_heute: "stark zurückgegangen"
-  verwendungsformen: "Zwetschgenkuchen, Zwetschgenmus, Zwetschgenknödeln, Marmelade, Zwetschgenwasser"
-  fest_bühler_zwetschgenfest: "traditionell, alljährlich Innenstadt"
-  zwetschgenkönigin_ab: 1927
-  slow_food_aufnahme: 2018
-  slow_food_projekt: "Arche des Geschmacks"
-  patenschaftsprogramm_ab: 2018
-  patenschaftspreis_ganzer_baum: "50 Euro/Jahr"
-  patenschaftspreis_halber_baum: "25 Euro/Jahr"
-  patenschaftsdauer: "3 Jahre"
-  patenschaftsleistung_ganzer_baum: "5 kg Zwetschgen/Jahr"
-  patenschaftsleistung_halber_baum: "2,5 kg Zwetschgen/Jahr"
-  wissenschaftlicher_name: "Prunus domestica"
-  botanische_klassifizierung: "Unterart der Pflanze, Steinobst"
-  unterschied_zur_pflaume: "weniger rundlich, spitzere Enden, ohne Fruchtnaht, löst sich leichter vom Stein"
-  herkunft_ursprung: "Vorderasien"
-  herkunft_wildform_zeit: "seit 2000 Jahren"
-  historische_verbreitung: "Römer brachten aus Kleinasien mit, kultivierten Mittelmeerraum, Anpflanzung Europa"
-  heutige_produktion_europa: "Deutschland größter Zwetschgenproduzent Europas"
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  erstentdeckung_ort: Kappelwindeck
+  erstentdeckung_wann: um 1840
+  wissenschaftlicher_name: Prunus domestica
+  klassifizierung: Unterart der Pflaume, Steinobst
+  charakteristika: weniger rundlich, spitzere Enden, ohne Fruchtnaht, lässt sich leicht vom Stein lösen
+  geschmack: säuerlich-aromatisch
+  widerstandsfähigkeit: ja
+  reife: früh
+  verbreitung_märkte: Ruhrgebiet, Rheinland, Hamburg, Berlin, Ausland
+  wirtschaftliche_bedeutung: eine der Haupteinnahmequellen vor Wirtschaftswandel
+  herkunft_ursprung: Vorderasien (wild schon vor 2000 Jahren), von Römern mitgebracht, Mittelmeerraum kultiviert
+  deutschland_produktion_rang: größter Zwetschgenproduzent Europas
+  sort_sorten_lokal: Lützelsachser, Ortenauer, Hanita, President
+  fest_traditionsfeier: alljährlich, Markenzeichen der Stadt
+  fest_erste_auflage: 6-8 August 1927
+  fest_repräsentationsfigur_seit_1927: Zwetschgenkönigin (Blaue Königin)
+  slow_food_aufnahme: 2018, Arche des Geschmacks
+  patenschaftsprogramm_seit: 2018
+  patenschaftsprogramm_kosten_ganzer_baum: 50 Euro pro Jahr
+  patenschaftsprogramm_kosten_halber_baum: 25 Euro pro Jahr
+  patenschaftsprogramm_dauer: 3 Jahre
+  patenschaftsprogramm_ertrag_ganzer_baum: 5 kg pro Jahr
+  patenschaftsprogramm_ertrag_halber_baum: 2.5 kg pro Jahr
+  bedeutung_fuer_ort: Namensgeber "Zwetschgenstadt" seit 2023, Markenzeichen, Wahrzeichen
+  kulinarische_verarbeitung: Zwetschgenkuchen, Zwetschgenmus, Zwetschgenknödel, Marmelade, Zwetschgenwasser
+  gueltig_ab: 1840
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.95
+
+---
+
+ENTITÄT: veranstaltung_fest
+BEZEICHNUNG: Bühler Zwetschgenfest
+FACETTE: FREIZEIT | KULTUR
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Buehler_Fruehzwetschge | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  häufigkeit: alljährlich
+  zeitraum_monat: September
+  zeitraum_wochentag_modul: zweites Septemberwochenende
+  erste_auflage_datum: 6-8 August 1927
+  erste_auflage_dauer_tage: 3
+  beschreibung_tradition: Ehre des Markenzeichens, Zwetschge
+  überregionale_bekanntheit: ja
+  repräsentationsfigur: Bühler Zwetschgenkönigin (Blaue Königin)
+  königin_seit: 1927
+  bedeutung_fuer_ort: große Besucheranzahl, überregionale Bekanntheit
+  gueltig_ab: 1927
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.95
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Stadtmuseum Bühl
+FACETTE: KULTUR | FREIZEIT
+QUELLE: https://www.buehl.de/de/Kultur-Freizeit/Kulturelle-Einrichtungen/Stadtmuseum | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort_straße: Schwanenstraße 11
+  gebäude_baujahr: 1668-1669
+  gebäude_rang: zweitältestes Wohnhaus Bühls
+  odyssee_beginn: 1910
+  endgültiges_domizil_seit: Schwanenstraße 11
+  sanierungsstatus: vorbildlich saniert
+  gebäude_ehemaliger_zweck: Bäckerei
+  themengebiete: Stadtgeschichte, Wirtschaftsgeschichte, Lithografie/Fotografie, Religionsgeschichte
+  exponate_range: Steinzeitwerkzeuge, Pfeilspitzen bis Kettenhemd
+  konzept_besonderheit: grüne Hand (Mitmachstationen)
+  anbau_modern: ja
+  anbau_zweck: Wechselausstellungen und Veranstaltungen
+  ausstellung_aktuell: Mehr als Kuckuck - Die Vielfalt der Schwarzwälder Uhrmacherkunst
+  ausstellung_aktuell_dauer_start: 30. April 2026
+  ausstellung_aktuell_dauer_ende: 31. Januar 2027
+  führungen_angebot: ja
+  museum_pädagogische_angebote: ja
+  kosten_führung: 50 Euro (Gruppentarif, inklusive Materialkosten)
+  kosten_schulen_stadtraumgebiet: kostenlos
+  virtueller_rundgang_angebot: ja
+  virtuelle_rundgang_ausstellung: Zum Wohl - Der Ochsen und andere Traditionsgasthäuser
+  bedeutung_fuer_ort: anschauliche Vermittlung facettenreiche Vergangenheit
+  gueltig_ab: 1910
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
+
+---
+
+ENTITÄT: institution
+BEZEICHNUNG: Stadtgeschichtliches Institut Bühl
+FACETTE: KULTUR | INFRA
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Stadtgeschichtliches-Institut-Buehl | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  träger: Stadt Bühl
+  funktion_archiv: ja
+  funktion_museum: ja
+  sitz_seit: 1998
+  sitz_gebäude: Schloss Waldsteg
+  ortsteil_bezug: Neusatz
+  sanierungsarbeiten_vor_sitz: umfangreich
+  archiv_sammlungen: historische Bestände, Sonderbestände, Nachlässe, archivische Sammlungen
+  archiv_adelsarchive: Rittersbach, Windeck
+  archiv_wappenbücher: ja
+  archivmagazin_beschreibung: umfangreich, gut aufbereitet
+  lesesaal_beratung: ja
+  archivbibliothek_bände: ca. 10000
+  archivbibliothek_schwerpunkt: Lokal- und Regionalgeschichte
+  archivbibliothek_ausleihe: möglich
+  veranstaltungen_kulturell: Ausstellungen, Vorträge, Lesungen
+  veranstaltungsort: Zwinger des Schlosses Waldsteg
+  benutzung: allen Interessierten offen
+  aufgaben: Verwaltungsunterlagen erhalten, ordnen, erschließen; Privatsammlungen dokumentieren
+  publikationen_reihe: Bühler Heimatgeschichte
+  publikationen_formate: Sonderveröffentlichungen, Chroniken, Ausstellungen, Führungen, Tagungen
+  bedeutung_fuer_ort: Kommunales Gedächtnis, architektonische Meisterleistung
+  gueltig_ab: 1998
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
+
+---
+
+ENTITÄT: verein_spitzensport
+BEZEICHNUNG: TV Bühl
+FACETTE: FREIZEIT | KULTUR
+QUELLE: https://www.buehl.de/de/Kultur-Freizeit/Freizeit-Sport/Spitzensport | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  sparte_volleyball: ja
+  sparte_turnen: ja, Kunstturner
+  sparte_schwimmen: ja
+  sparte_baseball: ja, neueste Abteilung
+  volleyball_bundesliga_dauer_jahre: 12
+  volleyball_bundesliga_dauer_bis: 2020-2021
+  volleyball_bundesliga_erste_saison_rang: 7. Platz
+  volleyball_bundesliga_playoff_teilnahme: ja
+  turnen_kunstturner_ansehen: überregional
+  schwimmen_ansehen: überregional
+  bedeutung_fuer_ort: Spitzensport direkt vor der Haustür erlebbar
+  größe_stadt: besonders für Stadt dieser Größe
+  gueltig_ab: Gründung TV Bühl 1847
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
+
+---
+
+ENTITÄT: verein_kultur
+BEZEICHNUNG: SG Kappelwindeck/Steinbach
+FACETTE: FREIZEIT | KULTUR
+QUELLE: https://www.buehl.de/de/Kultur-Freizeit/Freizeit-Sport/Spitzensport | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  sport: Handball
+  sparte: Handballerinnen
+  ansehen: überregional, Bundesliga-Niveau
+  bedeutung_fuer_ort: Spitzensport direkt vor der Haustür
+  gueltig_ab: unbekannt
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: St. Peter und Paul
+FACETTE: GESCHICHTE | KULTUR
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit_alte_kirche: 1514-1524
+  bauzeit_neue_kirche: 1873-1876
+  baumeister_neue_kirche: Karl Dernfeld (Baden-Badener Bezirksbauinspekt)
+  funktionswechsel_alte_kirche: seit 1879-1880 Rathaus
+  konfession: katholisch
+  pfarrei: St. Peter und Paul (Kernstadt)
+  standort: Marktplatz
+  bedeutung_fuer_ort: Wahrzeichen der Stadt (Rathaus mit Turm der alten Kirche)
+  gueltig_ab: 1514
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: St. Maria
+FACETTE: GESCHICHTE | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Bühl | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Barockkirche
+  konfession: katholisch
+  pfarrei: St. Maria (Kernstadt)
+  bedeutung_fuer_ort: Sehenswürdigkeit
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.8
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: Johanneskirche
+FACETTE: GESCHICHTE | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Bühl | Wikipedia
+EIGENSCHAFTEN:
+  gründung_evangelische_gemeinde_gottesdienste: ab 1850
+  gründung_eigener_pfarrer: ab 1854
+  bethaus_gebaut: 1856
+  kirche_gebaut: 1892
+  kirche_erweitert: 1929
+  kirche_neubau: 1967
+  beschreibung_gebäude: samt Gemeindezentrum mit Gemeinderäumen, Kindergarten, Pfarrhaus
+  konfession: evangelisch
+  gemeindebezirk: Johannesgemeinde Bühl (Oberweier, Vimbuch, Oberbruch, Moos, Balzhofen, Unzhurst)
+  gueltig_ab: 1850
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
+
+---
+
+ENTITÄT: synagoge
+BEZEICHNUNG: Bühler Synagoge
+FACETTE: GESCHICHTE | RELIGION
+QUELLE: https://de.wikipedia.org/wiki/Bühl | Wikipedia
+EIGENSCHAFTEN:
+  erstnachweis_juden_bühl: 1582
+  synagoge_bau_beginn: 1821
+  synagoge_bau_ende: 1823
+  synagoge_standort: Johannesplatz (seit 1898, vorher Synagogenplatz)
+  synagoge_architekt: J. Wagner (Baden-Baden)
+  synagoge_beschreibung: repräsentatives Gebäude, klassizistische Fassade
+  synagoge_besonderheit: weiträumig, im Winter zu kalt für Gottesdienste
+  synagoge_renovierung: 1858
+  synagoge_inventar_menora_stiftung: 1858 von Ehepaar Joseph und Henriette Bielefeld
+  synagoge_inventar_leuchter: goldener großer Leuchter, Stiftung Bielefeld
+  synagoge_inventar_harmonium: um 1850er Jahre
+  synagoge_chor_gegründet: 1858
+  synagoge_chor_jubiläum_40_jahre: 1. August 1898
+  synagoge_kantor: David Brandeis
+  synagoge_zerstörung_datum: 10. November 1938 (Reichspogromnacht)
+  synagoge_zerstörung_besonderheit: nicht am 9. November wie anderswo, sondern am 10. November
+  synagoge_zerstörung_durchführung: Kreisleitung NSDAP
+  synagoge_zerstörung_feuerwehr_weisung: nur Nachbargebäude schützen
+  synagoge_inventar_zerstörung: Großteil zerstört
+  synagoge_inventar_abtransport: sakrale Gegenstände und Parochet nach Brand abtransportiert
+  synagoge_ruine_beseitigung_kosten: 1400 Mark, Gemeinde musste zahlen
+  synagoge_grundstück_verkauf: Gemeinde zwang zum Verkauf für Ruinenbeseitigung
+  synagoge_film: Super-8-Film der Zerstörung vorhanden, Urheber unbekannt
+  synagoge_prozess_beteiliger: Mitarbeiter Kreisleitung zu 4 Monaten Gefängnis
+  synagoge_prozess_anzünder: 5 Jahre Zuchthaus
+  synagoge_gedenkstein: 10. November 1983 enthüllt (Johannesplatz 10)
+  synagoge_grundstück_neubebauung: 1983 (heute Eiscafé)
+  gemeinde_zahl_1933: 72 jüdische Einwohner
+  gemeinde_opfer_ns_zeit: mindestens 24 ums Leben
+  gemeinde_opfer_deportation_1940: 26 jüdische Bürger am 22. Oktober in Lager Gurs
+  gemeinde_opfer_deportation_überlebende: wenige
+  gueltig_ab: 1823
+  gueltig_bis: 1938
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.95
 
 ---
 
 ENTITÄT: burg
 BEZEICHNUNG: Burg Windeck
+FACETTE: GESCHICHTE | LAGE
 QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erbauung: "um 1200"
-GUELTIG_AB: 1200
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
+  erbauung: um 1200
+  alt_windeck_ruine_seit: 1561
+  alt_windeck_beschreibung: spätestens seit 1561 verfallen
+  herren_von_windeck_wohnung_ab: 1561 im Schlosshof in Bühl
+  schlosshof_standort_heute: Gasthaus Badischer Hof
+  herren_windeck_aussterben: 1592 (Tod Junker Jakob von Windeck)
+  herren_windeck_rang: Rittergeschlecht, verwandt mit prominentesten Geschlechtern Rheinlands
+  geschäfte_windeck_1403: Marktrecht von König Ruprecht der Pfalz
+  gueltig_ab: 1200
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: ereignis
-BEZEICHNUNG: "Erste urkundliche Erwähnung Bühl"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
+ENTITÄT: charakteristikum_aussichtspunkt
+BEZEICHNUNG: Carl-Netter-Turm
+FACETTE: FREIZEIT | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Bühl | Wikipedia
 EIGENSCHAFTEN:
-  jahr: 1283
-  charakter: "älteste gesicherte Nennung des Ortsnamens"
-  urkunde_kontext: "Edelknecht Burkhard von Crutenbach übergibt Güter 'in banno Buhel' Abt und Konvent Kloster Schwarzach"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  höhe_turm: 173
+  einheit_höhe: m
+  erbauung: 1902
+  grund_erbauung: 50-jähriges Regierungsjubiläum Großherzog Friedrich
+  stifter_brüder: Adolph und Carl Leopold Netter
+  standort_beschreibung: zwischen Ortsteilen Altschweier und Eisental
+  alternativname: Großherzog-Friedrich-Jubiläumsturm
+  bedeutung_fuer_ort: Aussichtspunkt
+  gueltig_ab: 1902
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: ereignis
-BEZEICHNUNG: "Fehde Reinhard von Windeck mit Stadt Straßburg"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
+ENTITÄT: charakteristikum_denkmal
+BEZEICHNUNG: Friedenskreuz Bühl
+FACETTE: LAGE | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Bühl | Wikipedia
 EIGENSCHAFTEN:
-  jahr: "1370-1371"
-  akteur: "Reinhard von Windeck"
-  gegner: "Stadt Straßburg"
-  auswirkung: "Bühl und umliegende Dörfer schwer betroffen"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  erbauung: 1952
+  standort_lage: auf Hügel zwischen Bühl und Ottersweier
+  symbolik: Zeichen der Versöhnung zwischen Frankreich und Deutschland und darüber hinaus
+  gueltig_ab: 1952
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: ereignis
-BEZEICHNUNG: "Marktrecht verliehen"
+ENTITÄT: infrastruktur_wasser
+BEZEICHNUNG: Zentrale Wasserversorgung Bühl
+FACETTE: INFRA | GESCHICHTE
 QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  jahr: 1403
-  verliehen_durch: "König Ruprecht von der Pfalz"
-  verliehen_an: "Ritter Reinhard von Windeck"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  bau_beginn: 1902
+  gueltig_ab: 1902
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: kirche
-BEZEICHNUNG: "St. Peter und Paul (alte Pfarrkirche)"
-ORTSTEIL_BEZUG: Bühl
+ENTITÄT: infrastruktur_elektrizität
+BEZEICHNUNG: Elektrisches Licht Bühl
+FACETTE: INFRA | GESCHICHTE
 QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bauzeit: 1514-1524
-  nutzung_später: "seit 1880 Rathaus"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  einführung: 1920
+  gueltig_ab: 1920
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: ereignis
-BEZEICHNUNG: "Ansiedlung Juden in Bühl urkundlich nachgewiesen"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1582
-  charakter: "ältester schriftlicher Nachweis"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: burg
-BEZEICHNUNG: "Burg Alt-Windeck"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zustand_1561: "bereits zur Ruine verfallen"
-  zustand_genauigkeit: "soll"
-GUELTIG_BIS: 1561
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.6
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: "Herren von Windeck ziehen nach Bühl-Stadt"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr_spätestens: 1561
-  charakterisierung: "Wohnen im Schlosshof in Bühl"
-  schlosshof_nachfolger: "heute Gasthaus 'Badischer Hof' an Stelle"
-GUELTIG_AB: 1561
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: "Aussterben Rittergeschlecht Windeck"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1592
-  akteur: "Junker Jakob von Windeck"
-  charakterisierung: "stirbt das Rittergeschlecht von Windeck im Mannesstamm aus"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: "Dreißigjähriger Krieg in Bühl"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1622
-  truppen: "kroatische"
-  auswirkung: "Marktflecken in Schutt und Asche gelegt"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: "Schwedische Besatzung Bühl"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahre: "1632-1634 und 1643"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: "Pfälzischer Erbfolgekrieg in Bühl"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1689
-  charakterisierung: "fast völlig zerstört"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: "Spanischer Erbfolgekrieg Bühl-Stollhofen-Linie"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahre: 1703-1707
-  charakter: "Kriegsschauplatz"
-  oberbefehl: "Markgraf Ludwig Wilhelm von Baden ('Türkenlouis')"
-  ergebnis: "'Bühl-Stollhofen-Linie' konnte verteidigt werden"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: "Amtssitz von Steinbach nach Bühl verlegt"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1788
-  amt_alt: "Amt Steinbach (vormals Yberg)"
-  ort_alt: "Steinbach"
-  ort_neu: "Bühl"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: synagoge
-BEZEICHNUNG: "Bühler Synagoge"
-ORTSTEIL_BEZUG: Bühl
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  bau: 1822-1823
-  bezeichnung_alt: "neue Judenschule"
-  zerstörung: 1938-11-10
-  zerstörung_kontext: "Reichspogromnacht"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: "Stadtrecht verliehen an Bühl"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1835
-  verliehen_durch: "Großherzog Leopold von Baden"
-  adressat: "Flecken Bühl"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: "Bühler Frühzwetschge entdeckt"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zeit: "um 1840"
-  ort: "Kappelwindeck"
-  charakterisierung: "ungewöhnlich frühreifende und widerstandsfähige Zwetschgensorte"
-  signifikanz_verstärkung: "nach hartem Winter 1879/80"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: "Eisenbahn Anschluss Bühl"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1846
-  linie: "Oos-Offenburg"
-  charakterisierung: "neueröffnet"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: "Revolutionäre Unruhen Bühl"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahre: 1848-1849
-  obervogt: "Josef Häfelin"
-  obervogt_aktion: "flieht nach Baden-Baden"
-  ausschreitungen: "gegen jüdische Einwohner"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: "Evangelische Kirche (erste eigene)"
-ORTSTEIL_BEZUG: Bühl
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erbaut: 1856
-  lage: "ehemaliges Brauhaus zwischen Krempengasse und Büllot"
-  charakter: "erste eigene Kirche evangelischer Gemeinde"
-  abriss: 1969
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: "St. Peter und Paul (neue katholische Pfarrkirche)"
-ORTSTEIL_BEZUG: Bühl
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  bauzeit: 1873-1876
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: "Umbau alte Pfarrkirche zum Rathaus"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1879-1880
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: infrastruktur
-BEZEICHNUNG: "Zentrale Wasserversorgung"
-ORTSTEIL_BEZUG: Bühl
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  bau: 1902
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: organisation
-BEZEICHNUNG: "Obstabsatzgenossenschaft (OAG)"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gründung: 1919
-GUELTIG_AB: 1919
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: "Einführung elektrisches Licht Bühl"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1920
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: infrastruktur
-BEZEICHNUNG: "Kanalisation Bühl"
+ENTITÄT: infrastruktur_abwasser
+BEZEICHNUNG: Kanalisation Bühl
+FACETTE: INFRA | GESCHICHTE
 QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
   bauzeit: 1926-1934
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  grund_bau: Amtsbezirkvergrößerung 1924
+  gueltig_ab: 1926
+  gueltig_bis: 1934
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: ereignis
-BEZEICHNUNG: "Erstes Bühler Zwetschgenfest"
+ENTITÄT: institution_wirtschaft
+BEZEICHNUNG: Obstabsatzgenossenschaft Bühl
+FACETTE: WIRTSCHAFT | GESCHICHTE
 QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  jahr: 1927
-  daten: "6. bis 8. August"
-  ort: "Bühl"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  gründung: 1919
+  grund_gründung: Vermarktung Zwetschgen
+  beschreibung_früh: Obstmarkt Hauptstraße, später Friedrichstraße, später Eisenbahnstraße
+  markhalle_bau: 1935
+  entwicklung: Obstabsatzgenossenschaft Erzeuger-Obstgroßmarkt eG
+  standort_sitz: Draisstraße
+  produkte_sortiment: Zwetschgen und viele andere Obstsorten
+  fusion: 1996 mit Obstabsatzgenossenschaften Achern, Ortenberg (Baden), Oberkirch (Renchtal)
+  fusion_neue_name: OGM Obstgroßmarkt Mittelbaden e.G.
+  fusion_neuer_sitz: Konrad-Adenauer-Straße Oberkirch
+  produkte_nach_fusion: Kernobstsorten (Äpfel, Birnen), Beerenobstsorten (Erdbeeren, Himbeeren, Stachelbeeren), Steinobstsorten (Zwetschgen, Pflaumen, Aprikosen, Pfirsiche)
+  bedeutung_fuer_ort: Wirtschaftliches Zentrum des Obstbaus, später regional
+  gueltig_ab: 1919
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: ereignis
-BEZEICHNUNG: "Erstes Bühler Lichtspielhaus"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
+ENTITÄT: institution_wirtschaft
+BEZEICHNUNG: Affentaler Winzer eG
+FACETTE: WIRTSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Bühl | Wikipedia
 EIGENSCHAFTEN:
-  jahr: 1928
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  beschreibung: Winzergenossenschaft
+  region_weinbau: um Bühl
+  umfang_region: Neuweier bis Ottersweier
+  mitglieder_zahl: ca. 980
+  gründung_fusion: 2012
+  fusion_genossen: Winzergenossenschaften Neuweier-Bühlertal und Varnhalt
+  standort_sitz: Affental (heute Stadtteil Eisental)
+  standort_sitz_vorher: eigenständige Gemeinde
+  rebsorten: Spätburgunder (Pinot Noir), Riesling, Müller-Thurgau, Traminer
+  verkauf_kanal: Baden-Badener Weinhaus am Mauerberg
+  gueltig_ab: 2012
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: ereignis
-BEZEICHNUNG: "Nationalsozialistische Gleichschaltung Gemeinderat Bühl"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
+ENTITÄT: persönlichkeit_unternehmer
+BEZEICHNUNG: Carl Leopold Netter
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Bühl | Wikipedia
 EIGENSCHAFTEN:
-  jahr: 1933
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  geburtsjahr: 1864
+  beruf: Fabrikant, Mäzen
+  stiftung_turm: Carl Leopold Netter-Turm 1902
+  stiftung_bruder: Adolph Netter
+  ehrenbürger_bühl: 1906
+  tod_datum: 14. Juli 1922
+  tod_ort: Baden-Baden
+  gueltig_ab: 1864
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: ereignis
-BEZEICHNUNG: "Eingemeindung Kappelwindeck nach Bühl"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
+ENTITÄT: charakteristikum_bad
+BEZEICHNUNG: Schwarzwaldbad Bühl
+FACETTE: FREIZEIT | INFRA
+QUELLE: https://de.wikipedia.org/wiki/Bühl | Wikipedia
 EIGENSCHAFTEN:
-  jahr: 1934
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: "Reichspogromnacht Bühl"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  datum: 1938-11-10
-  aktion: "Synagoge zerstört"
-  ausschreitungen: "gegen jüdische Bürger"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: "Deportation jüdischer Bürger Bühl"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  datum: 1940-10-22
-  personen_anzahl: 26
-  zielort: "Lager Gurs (französische Pyrenäen)"
-  überlebensrate: "nur wenige"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: "Französische Besatzung Bühl"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  datum: 1945-04-14
-  charakter: "Einmarsch französischer Truppen"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: "Erste freie Gemeinderatswahlen seit 1933"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  datum: 1946-09-15
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: "Eingemeindung Neusatz und Oberweier nach Bühl"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1971
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: "Eingemeindung Balzhofen, Eisental und Oberbruch nach Bühl"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1972
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: "Eingemeindung Altschweier, Moos, Vimbuch und Weitenung nach Bühl"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1973
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: "Bühl wird Große Kreisstadt"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1973
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: institution
-BEZEICHNUNG: "Stadtgeschichtliches Institut Bühl"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Stadtgeschichtliches-Institut-Buehl | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  sitz_seit: 1998
-  sitz_adresse: "Schloss Waldsteg, Ortsteil Neusatz"
-  gebäude_zustand: "nach umfangreichen Sanierungsarbeiten"
-  betreuung: "Stadtarchiv, Stadtmuseum"
-  betrieb_träger: "Stadt Bühl"
-  lesesaal: true
-  archivbibliothek_bände: "rund 10.000"
-  archivbibliothek_schwerpunkt: "Lokal- und Regionalgeschichte"
-  archivbibliothek_ausleihe: true
-  sammlungen: "historische Bestände, Sonderbestände, Nachlässe, archivische Sammlungen, Adelsarchive Rittersbach und Windeck, Wappenbücher"
-  veranstaltungen_orte: "Zwinger des Schlosses Waldsteg"
-  veranstaltungen_arten: "Ausstellungen, Vorträge, Lesungen"
-  archivzugang: "allen Interessierten offen"
-  archivberatung_lesesaal: true
-  archivalien_vorlegung: true
-  archivaufgaben: "Ordnung, EDV-Erfassung, archivgerechte Lagerung, Sammlung von Schriftgut/Fotos/Plakaten, Dokumentation Alltagsleben, lokale Tageszeitungen"
-  sammlungen_quellen: "Privatpersonen, Firmen, Vereine, Institutionen"
-  publikationen: "Reihe 'Bühler Heimatgeschichte', Sonderveröffentlichungen, Stadt- und Ortsteilchroniken"
-  weitereaufgaben: "Historische Ausstellungen, Vorträge, Führungen, Tagungen, Kooperation mit kulturellen Vereinen und Institutionen"
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: museum
-BEZEICHNUNG: "Stadtmuseum Bühl"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Stadtgeschichtliches-Institut-Buehl | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  betreuung_durch: "Stadtgeschichtliches Institut Bühl"
-  träger: "Stadt Bühl"
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: archiv
-BEZEICHNUNG: "Stadtarchiv Bühl"
-QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Stadtgeschichtliches-Institut-Buehl | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  betreuung_durch: "Stadtgeschichtliches Institut Bühl"
-  träger: "Stadt Bühl"
-  funktion: "Aufbewahrung von rechtlich oder historisch bedeutsamen Verwaltungsunterlagen"
-  funktion_erweitert: "Ordnung, EDV-Erfassung, archivgerechte Lagerung"
-  sammlungsauftrag: "Schriftgut, Fotos, Plakate von Privatpersonen, Firmen, Vereinen, Institutionen zur Dokumentation Alltagsleben und lokaler Tageszeitungen"
-  aufgaben_lesesaal_beratung: true
-  aufgaben_archivalienvorlegung: true
-  aufgaben_rechtssicherheit: true
-  aufgaben_wissenschaftliche_forschung: true
-  aufgaben_historische_perspektive: "Beachtung bei kommunaler Entwicklung und Ortsgestaltung"
-  aufgaben_übernahme: "archivwürdiger Informationsträger aus Verwaltung"
-  aufgaben_öffentlichkeitsarbeit: true
-  publikationen: "Reihe 'Bühler Heimatgeschichte'"
-  publikationen_sonderveröffentlichungen: true
-  veröffentlichungen_chroniken: "Stadt- und Ortsteilchroniken"
-  veranstaltungen: "Historische Ausstellungen, Vorträge, Führungen, Tagungen"
-  kooperationen: "kulturelle Vereine und Institutionen"
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  beschreibung: Freibad und Hallenbad
+  becken_schwimmerbecken: ja
+  becken_nichtschwimmerbecken: ja
+  becken_sprungturmbecken: ja
+  becken_beheiztes_becken: ja
+  becken_kinderbecken: ja
+  bedeutung_fuer_ort: Freizeitmöglichkeit
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.8

@@ -1,567 +1,434 @@
 ENTITÄT: ort
 BEZEICHNUNG: Friedberg
+FACETTE: LAGE
 QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: Westrand des Tertiärhügellandes, am Ostufer des Lech
-  ort_gründung: aus Punenhöfen hervorgegangen
-  besiedlung_seit: Vor- und Frühgeschichte (Funde aus fast allen Epochen)
-  römische_kastelle: 2 römische Kastelle südwestlich von St. Afra
-  superlativ_römer: älteste Bauspuren des römischen Heeres nördlich der Alpen
-  erste_zerstörung: 1296
-  status_minderstadt: Grenzstadt, später Minderstadt
-  wendepunkt: 1392 (Teilung Altbayerns, Zufall an Bayern-Ingolstadt)
-  stadtrecht: verliehen nach 1400
-  befestigung_mauer: Mauer um 1400
-  herrschername_1400: Herzog Ludwig VII., der Gebartete
-  zeit_niederbayern: 1447-1506 (Eingliederung in Bayern-Ingolstadt, dann Niederbayern)
-  herrschername_ab_1514: Herzog Wilhelm IV.
-  wirtschaftlicher_aufschwung_ab: 1514
-  postlinie_taxis: um 1526 (Augsburg-Prag)
-  witwensitz: 1568-1575
-  witwensitz_herzogin: Herzogin Christine von Lothringen
-  pest_jahr: 1599
-  pest_todesfälle_geschätzt: ca. 300-1000
-  dreißigjähriger_krieg_zerstörungen: 2 Zerstörungen
-  schlimmste_zerstörung_datum: 16. Juli 1632
-  rathaus_neubau_ab: ca. 1670
-  uhrmacher_etablierung_ab: ca. 1670
-  bekannte_uhrmacher_namen: ca. 350
-  superlativ_uhren: Tischuhren, Stockuhren, Telleruhren, Karossenuhren, Sackuhren in europäischen Museen
-  herrschername_1806: Napoleon
-  königreich_bayern_ab: 1806
-  landkreis_1808: Lechkreis
-  landkreis_1810: Isarkreis
-  landkreis_1817: Oberdonaukreis
-  landkreis_1838: Oberbayern
-  haupteisenbahnlinie_augsburg_münchen: 1840 nicht über Friedberg geleitet
-  paartalbahn_eröffnung: 1875
-  kirchturm_einsturz: 2. März 1868
-  kirchturm_neubaustil: neuromanisch (italienische Vorbilder)
-  ns_zeit_gau: Gau und Reichsverteidigungskommissariat Schwaben
-  ns_zeit_ab: seit Beginn NS-Zeit
-  landkreis_ab_1944: Schwaben (mit Wirkung vom 1. Januar 1944)
-  volksabstimmung_schwaben: 1950 (60% für Verbleib bei Schwaben)
-  gebietsveränderung_1864: Friedberger Au am Lech ausgegliedert
-  gebietsveränderung_1913: großer Teil diesseits des Lechs verloren (heutiges Hochzoll)
-  stadtteile_vorstadt_friedberg_west: nahezu 3000 Einwohner
-  gebietsreform_1972: Verlust Landkreissitz, Bildung Landkreis Aichach-Friedberg
-  gebietsreform_1978: 13 Stadtteile hinzugefügt (Bachern, Derching, Haberskirch, Harthausen, Hügelshart, Ottmaring, Paar, Rederzhausen, Rinnenthal, Rohrbach, Stätzling, Wiffertshausen, Wulfertshausen)
-  einwohnerzahl_nach_1978: ca. 30.000
-  fläche_stadtgebiet: 8120.87 Hektar
-  höhe_ü_nn: 514 m
-  anzahl_stadtteile: 13
-  einwohner_gesamt_31_12_2025: 32441
-  einwohner_ausländer_31_12_2025: 3435
-  einwohner_hauptort: 18581
-GUELTIG_AB: 1392
+  lage_geografisch: Westrand Tertiärhügellandes am Lechrain
+  flusstal_bildner: Lech als Gletscherschmelzwasserstrom in Risseiszeit
+  hoehe_ueber_nn: 514 m
+  flaeche: 8120.87 ha
+  einwohner: 32441
+  einwohner_gueltig_ab: 2025
+  einwohner_hauptwohnung: 31063
+  einwohner_auslaender: 3435
+  rang_schwaben: sechstgrößte Stadt Bayerisch-Schwabens
+  administrativ_region: Landkreis Aichach-Friedberg
+  status_gemeinde: eine von 13 leistungsfähigen kreisangehörigen Gemeinden Bayern
+  ortsteile_anzahl: 13
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: burg
-BEZEICHNUNG: Burg Friedberg
+ENTITÄT: geschichte
+FACETTE: GESCHICHTE
 QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  brand: 1541
-  wiederaufbau_ab: 1541
-  wiederaufbau_bis: 1559
-  wiederaufbau_bauform: Vierflügelanlage
-  wiederaufbau_architekt: Jörg Stern
-  witwensitz_bewohnerin: Herzogin Christine von Lothringen
-  witwensitz_zeitraum: 1568-1575
-  hof_besucher: Herzog Albrecht V., Herzogin Renata, Thronfolger Wilhelm V.
-  veranstaltungen: Feste, Turniere, Scheibenschießen
-  fayencemanufaktur_betreiber: Bayerischer Kurfürst Max III. Joseph
-  fayencemanufaktur_zeitraum: 1754-1768
-  fayencemanufaktur_status: Antiquitäten, teuer bezahlt
-  aktuelle_nutzung: Heimatmuseum
-GUELTIG_AB: 1541
+  roemer_kasteelle: zwei Kastelle südwestlich St. Afra, älteste Bauspuren römischen Heeres nördlich Alpen
+  fruehgeschichte_fund: Funde aus fast allen vor- und frühgeschichtlichen Epochen
+  gruendung_erste_urkundliche_erwaehnung: 1264
+  gruendung_grund: Burg als Grenz- und Zollsicherung Bayern gegen Schwaben und Reichsstadt Augsburg
+  benannt_nach: vermutlich vom Geschlecht der Friedberger oder von Fluss
+  grenzkonflikt_1296: Augsburger niederbrannten die Stadt erstmals
+  ludwig_vii_massnahmen_start: nach 1400
+  ludwig_vii_massnahmen: Burg ausgebaut, Stadt ummauert, neues Stadtrecht, Landgerichtsbezirk schuf
+  christine_lothringen_phase: 1568-1575
+  christine_lothringen_rolle: Witwensitz, verwandelte Stadt zu Mittelpunkt des bayerischen Hoflebens
+  christine_lothringen_aktivitaeten: Feste, Turniere, Scheibenschießen, gegenseitige Besuche Augsburger Patriziern
+  pest_wutung: 1599
+  pest_mahnmal: Mariensäule mit Brunnen erinnert an Gelübde
+  dreissigjähriger_krieg: zweimal völlig zerstört, am schlimmsten 16. Juli 1632
+  dreissigjähriger_krieg_folgen: Bei Kriegsende Steinwüste, Wiederaufbau ab ca. 1670
+  paartalbahn_eroeffnung: 1875
+  paartalbahn_ziel: Ingolstadt
+  kirchturm_sturz: 2. März 1868, Neubau neuromanischen Stil
+  gemeinde_reform_1978: eingemeindete Ortsteile Bachern, Derching, Haberskirch, Harthausen u.a., rund 30.000 Einwohner
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.98
+
+---
+
+ENTITÄT: bad
+BEZEICHNUNG: Friedberger Baggersee
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Friedberg_(Bayern) | Wikipedia
+EIGENSCHAFTEN:
+  groesse: ca. 450 × 430 m, ca. 18 ha Wasserfläche
+  wasserskilift: vorhanden
+  ausstattung: Parkplätze, Liegewiesen, Beach-Volleyball, Kinderstrand, Restaurant, Kiosk
+  bekanntheit: überregional bekannt
+  bedeutung_fuer_ort: Ausflugsziel und Freizeitanlage
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: kirche_wallfahrt
+BEZEICHNUNG: Wallfahrtskirche Herrgottsruh
+FACETTE: LAGE
+QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit: 1731-1753
+  stil: bayerisches Rokoko
+  baugrund: auf Gelöbnis eines Friedberger Jerusalem-Pilgers nach 1300
+  architektur_besonderheit: sieben Kuppeln
+  kuenstler: Cosmas Damian Asam, Matthäus Günther, Franz Xaver Feichtmayr
+  bedeutung_fuer_ort: zu den schönsten Rokokobauten Bayern, Wallfahrtsort
+  superlativ: eine der schönsten und herausragendsten Schöpfungen des bayerischen Rokoko
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+
+---
+
+ENTITÄT: schloss_burg
+BEZEICHNUNG: Wittelsbacher Schloss
+FACETTE: LAGE
+QUELLE: https://www.friedberg.de/kultur-tourismus/wittelsbacher-schloss-friedberg/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung_ursprung_jahr: um 1257 hochmittelalterliche Burg
+  gruendung_herzog: Ludwig II. der Strenge
+  brand_zerstoerung: 1541 fast vollständig zerstört
+  neubau_jahr: 1559
+  neubau_stil: Jagd- und Lustschloss Renaissance
+  neubau_planungsdetails: nach Plänen Jörg Sterns
+  christine_lothringen: 1567 Witwensitz
+  fayencemanufaktur_jahr: 1754-1768 unter Kurfürst Max III. Joseph
+  museum_seit: 1886
+  sanierung: 2015-2018 komplett saniert
+  nutzung_seit: Oktober 2018 Kultur- und Veranstaltungszentrum
+  raeume: Rittersaal, Remise, Großer Saal, zwei Stuckzimmer
+  bedeutung_fuer_ort: Kulturzentrum, Veranstaltungsort, gesellschaftlicher Mittelpunkt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Museum im Wittelsbacher Schloss
+FACETTE: FREIZEIT
+QUELLE: https://www.friedberg.de/kultur-tourismus/wittelsbacher-schloss-friedberg/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  neueroeffnung: Mai 2019
+  geschichte: über 130-jährige Geschichte seit 1886
+  hauptkollektionen: Friedberger Uhren, Friedberger Fayencen, Archäologie, sakrale Kunst
+  sakrale_art_grund: drei Wallfahrtsorte in Friedberg
+  friedberger_kunst: Münzen von Reinhart Heinsdorff (Gestalter deutschen Eurocent)
+  audioguide: kostenlos in Deutsch, Englisch, Französisch, Italienisch
+  angebote: Mitmachstationen, Medienangebote, Museumscafé mit Schlossgarten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+
+---
+
+ENTITÄT: handwerk
+BEZEICHNUNG: Friedberger Uhrmacher
+FACETTE: ALLTAG
+QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  etablierung: fast unbemerkt etabliert, 150 Jahre Friedberg bestimmend
+  ruhm: bis heute Stadt in ganz Europa bekannt
+  meister_anzahl: ca. 350 Namen bekannt
+  arbeiter_modell: ganze Familien im Arbeitsprozess eingespannt
+  produkte: Spindeln, Kloben, Zeiger, Tischuhren, Stockuhren, Telleruhren, Karossenuhren, Sackuhren
+  werke_location: alle bedeutenden Museen Europas
+  auktionsergebnisse: erzielen Höchstpreise
+  konkurrenz_18_jh_reaktion: Meister mit entstelltem Namen und falscher Ortsangabe, Auswanderung
+  bedeutung_fuer_ort: Friedberg vielen Uhrliebhabern Begriff, Stadt in ganz Europa bekannt
+  superlativ: ca. 350 Namen Friedberger Uhrmacher bekannt
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1670
+GUELTIG_BIS: 1850
+VERTRAUEN_EXTRAKTION: 0.98
+
+---
+
+ENTITÄT: handwerk
+BEZEICHNUNG: Friedberger Fayencemanufaktur
+FACETTE: ALLTAG
+QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  betrieb_jahre: 1754-1768
+  betreiber: Kurfürst Max III. Joseph
+  standort: Friedberger Schloss
+  qualitaet: teuer bezahlte Antiquitäten wegen Seltenheit
+  bedeutung_fuer_ort: Friedberg berühmt gemacht, Produkt in ganz Europa bekannt
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1754
+GUELTIG_BIS: 1768
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: fest
+BEZEICHNUNG: Friedberger Zeit
+FACETTE: FREIZEIT
+QUELLE: https://www.friedberg.de/kultur-tourismus/kultur/altstadtfest-friedberger-zeit/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  auch_bekannt_als: Altstadtfest Friedberger Zeit, Historisches Altstadtfest
+  rhythmus: alle drei Jahre
+  aktivitaeten: Handwerk, Theater, Tanz, Musik, historisches Gewand
+  besonderheit: Trauungen im historischen Gewand im Standesamt während Fest möglich
+  naechstes_fest: 7. Juli - 16. Juli 2028
+  rang: traditionelle Veranstaltung begeistert Bürger und Gäste
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: fest
+BEZEICHNUNG: Friedberger Volks- und Heimatfest
+FACETTE: FREIZEIT
+QUELLE: https://www.friedberg.de/kultur-tourismus/kultur/friedberger-volksfest/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lange_tradition: erste Veranstaltung 1828
+  rang: eines der beliebtesten Volksfeste in Schwaben
+  rhythmus: jährlich Anfang bis Mitte August
+  aktivitaeten: Fahrgeschäfte, Bierzelt mit Biergarten, gutbürgerliche Köstlichkeiten
+  initiator: Friedberger Verkehrsverein
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: kunstwerk_denkmal
+BEZEICHNUNG: Pilgerbrunnen
+FACETTE: FREIZEIT
+QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/kunstwerke-brunnen-und-denkmaeler-in-friedberg/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ort: Ludwigstraße
+  kuenstler: Max Faller (1927-2012), Münchner Künstler
+  anlass: 100-jähriges Firmenjubiläum Goetze Werke
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: denkmal
+BEZEICHNUNG: Mariensäule mit Marienbrunnen und Pestsäule
+FACETTE: LAGE
+QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ort: Marienplatz
+  baujahr: um 1600
+  grund: erinnert an in schwerer Zeit abgelegtes Gelübde bei Pest 1599
+  beschreibung: Brunnen später beigefügt
+  bedeutung_fuer_ort: Mahnmal an Pest
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Zafi
+FACETTE: POLITIK
+QUELLE: https://www.friedberg.de/kultur-tourismus/partnerstaedte/zafi/entstehungsgeschichte-der-staedtepartnerschaft-stand-10-26.pdf?cid=1spm | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  land: Togo
+  region: Kommune Yoto 2
+  partnerschaft_seit: 19. April 2023
+  partnerschaft_rank: 6. Partnerstadt Friedbergs
+  anbahnungsgeschichte: 2021 vorgeschlagen, 2023 Vertragsunterzeichnung
+  themenschwerpunkte: Wasser, Bildung, Land- und Forstwirtschaft
+  projekte: Zisternenbau, nachhaltige Verbesserung Wasser- und Trinkwassersituation
+  delegationsbesuche: regelmäßig seit 2022
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Völs am Schlern
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Friedberg_(Bayern) | Wikipedia
+EIGENSCHAFTEN:
+  land: Italien
+  region: Südtirol
+  seit: 1964
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Friedberg, Steiermark
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Friedberg_(Bayern) | Wikipedia
+EIGENSCHAFTEN:
+  land: Österreich
+  seit: 1966
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Bressuire
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Friedberg_(Bayern) | Wikipedia
+EIGENSCHAFTEN:
+  land: Frankreich
+  seit: 1992
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Chippenham
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Friedberg_(Bayern) | Wikipedia
+EIGENSCHAFTEN:
+  land: Vereinigtes Königreich
+  region: England
+  seit: 1992
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: partnerstadt
+BEZEICHNUNG: La Crosse
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Friedberg_(Bayern) | Wikipedia
+EIGENSCHAFTEN:
+  land: Vereinigte Staaten
+  seit: 2002
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
 ENTITÄT: kirche
-BEZEICHNUNG: Herrgottsruhkirche
-ORTSTEIL_BEZUG: Friedberg
-QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
+BEZEICHNUNG: St. Jakob
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Friedberg_(Bayern) | Wikipedia
 EIGENSCHAFTEN:
-  ursprung: Gelöbnis eines Friedberger Jerusalem-Pilgers nach 1300
-  umgestaltung_ab: 1731
-  umgestaltung_bis: 1753
-  status: Wallfahrtskirche
-  architekturstil: Bayerisches Rokoko
-  kuppeln: 7
-  künstler_cosmas_damian_asam: ja
-  künstler_matthäus_günther: ja
-  künstler_franz_xaver_feichtmayr: ja
-  bewertung: zu den schönsten und herausragendsten Schöpfungen des bayerischen Rokoko
-GUELTIG_AB: 1731
+  baujahr: 1871-1872
+  stil: neuromanisch
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.93
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: kirche
-BEZEICHNUNG: alte gotische Hallenkirche (St. Marien)
-ORTSTEIL_BEZUG: Friedberg
-QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
+BEZEICHNUNG: St. Afra im Felde
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Friedberg_(Bayern) | Wikipedia
 EIGENSCHAFTEN:
-  bauweise: gotische Hallenkirche
-  kirchturm_einsturz: 2. März 1868
-  neubau_architekturstil: neuromanisch
-  neubau_vorbild: italienische Vorbilder
-  wahrnehmung: wirkt auf viele Besucher wie ein Fremdkörper
-GUELTIG_AB: 1868
+  baujahr: 1710
+  schauplatz_heilige: An dieser Stelle soll die Heilige Afra Märtyrertod gestorben sein
+  bedeutung_fuer_ort: Wallfahrtsort
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: denkmal
-BEZEICHNUNG: Mariensäule mit Brunnen
-ORTSTEIL_BEZUG: Friedberg
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Balthasar Hubmaier
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Friedberg_(Bayern) | Wikipedia
+EIGENSCHAFTEN:
+  geburt_jahr: 1485
+  geburt_ort: Friedberg
+  tod_jahr: 1528
+  berufe: katholischer Priester, Waldshuter Reformator
+  bedeutung: führende Täuferpersönlichkeit der Reformationszeit
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur_bahn
+BEZEICHNUNG: Paartalbahn
+FACETTE: INFRA
 QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  grund: Pest 1599
-  grund_erläuterung: in schwerer Zeit abgelegtes Gelübde
-  komponenten: Mariensäule mit später beigefügtem Brunnen
-GUELTIG_AB: 1599
+  eroeffnung: 1875
+  strecke: Friedberg-Ingolstadt
+  bedeutung: Anschluss an Bahnnetz nach langem lokalen Widerstand
+  grund_frueherer_widerstand: Friedberger Fuhr- und Kaufleute fürchteten Existenzbedrohung
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: denkmal
-BEZEICHNUNG: Römische Kastelle
-ORTSTEIL_BEZUG: südwestlich von St. Afra
-QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
+ENTITÄT: wappen
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Friedberg_(Bayern) | Wikipedia
 EIGENSCHAFTEN:
-  anzahl: 2
-  standort: südwestlich von St. Afra im Felde
-  standort_bezug: nahe römische Fernstraße Brenner-Augsburg
-  superlativ: älteste Bauspuren des römischen Heeres nördlich der Alpen
-  zeit: ab 15 vor Christus (römische Eroberung)
-GUELTIG_AB: -15
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: order
-BEZEICHNUNG: Jesuiten
-ORTSTEIL_BEZUG: Friedberg
-QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  niederlassung_gründung: 1587
-  grund: Wirtschaftsaufschwung durch Hofhaltung Herzogin Christine
-  aufgabe_zeitraum: ab ca. 1670
-GUELTIG_AB: 1587
-GUELTIG_BIS: 1670
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  siegel_erstellung: 1264 mit Stadtgründung
+  urkundliche_erwaehnung: 1297
+  bedeutung: eines der ältesten Wappenbilder Bayerns
+  blasonierung: In Blau auf grünem Sechsberg ein rotes Kreuz zwischen zwei aus dem mittleren Berg aufwachsenden silbernen Lilienstängeln
+  symbolik_sechsberg: Ansiedlung im Hügelland
+  symbolik_blau: Verbindung zum Herzogtum Bayern und Haus Wittelsbach
+  symbolik_kreuz: Marktfrieden und Stadtnamen
+  symbolik_lilien: Gerichtsbarkeit und Rechtsprechung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
 ENTITÄT: ortsteil
 BEZEICHNUNG: Rinnenthal
+FACETTE: LAGE
 QUELLE: https://www.friedberg.de/ortsteile/rinnenthal/geschichte/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  namenserklärung_theorie_1: Siedlung in der Geländerinne
-  namenserklärung_theorie_1_lage: im Tal des Eisbach, kurz vor Einmündung in die Paar
-  namenserklärung_theorie_2: nach Geschlecht de Rinnenthale
-  namenserklärung_theorie_2_nachweis: um 1180 in Klosterurkunden von St. Ulrich Augsburg
-  hofmark: wittelsbachige Güter zu Lehen
-  anwesen_15_Jahrhundert: 14 Anwesen, steuerpflichtig zum Gericht Friedberg
-  besitzer_ende_15_Jahrhundert: Herzog Georg der Reiche von Niederbayern-Landshut
-  besitzer_1_hälfte_16_Jahrhundert: Universität Ingolstadt
-  besitzer_später: Dr. Leonhart von Eck zu Randeck, dann Wolfgang von Weichs (Pfleger Dachau)
-  verwüstung_dreißigjähriger_krieg: 1632 durch Schweden
-  besitzer_1835: Frh. von Aretin
-  besitzer_später: Frh. von Paris
-  besitzer_schließlich: Frh. Benedikt von Paris (verkaufte an Staat)
-  bombenangriff: 16. März 1944 während Fliegerangriff auf Augsburg
-  bombenangriff_entfernung: Bomben detonierten wenige hundert Meter neben dem Ort
-  bombenangriff_schaden: Stallungen beim Hofwirt zerstört, Ort größtenteils verschont
-  flüchtlinge_nach_1945: viele aus Osteuropa
-  einwohner_vor_flüchtlinge: 280
-  einwohner_nach_flüchtlinge: 435
-  infrastruktur_1960er: Straßenbeleuchtung, Kanalisation, Asphaltierung
-  eingemeindung_1972: nach Ottmaring
-  eingemeindung_1978: nach Friedberg
-GUELTIG_AB: 1180
+  lage: im Tal des Eisbach vor Einmündung in Paar
+  namensherkunft_theorie_1: Siedlung in der Geländerinne
+  namensherkunft_theorie_2: von Geschlecht de Rinnenthale um 1180 in Klosterurkunden St. Ulrich Augsburg
+  gutschreibung: wittelsbachige Güter zu Lehen, Hofmark Rinnenthal bildete sich
+  dreissigjähriger_krieg: 1632 durch Schweden stark verwüstet
+  schloss_rinnenthal: 1688 erbaut, 1835 abgebrochen
+  ww2_bombardierung: 16. März 1944 während Fliegerangriff auf Augsburg, Stallungen beim Hofwirt beschädigt
+  nachkriegszeit_fluechtlinge: Viele Flüchtlinge Osteuropa, Einwohnerzahl von 280 auf 435
+  gebietsreform_1972: 1. Januar 1972 zu Ottmaring
+  gebietsreform_1978: 1. Mai 1978 zu Friedberg
+  modernisierung: 60er Jahre Straßenbeleuchtung, Kanalisationsarbeiten, Straßenasphalt
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: burg
-BEZEICHNUNG: Schloss Rinnenthal
-ORTSTEIL_BEZUG: Rinnenthal
-QUELLE: https://www.friedberg.de/ortsteile/rinnenthal/geschichte/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erbaut: 1688
-  abgetragen: 1835
-GUELTIG_AB: 1688
-GUELTIG_BIS: 1835
-IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: nebengebäude
-BEZEICHNUNG: Ehemaliges Nebengebäude des Schlosses Rinnenthal
-ORTSTEIL_BEZUG: Rinnenthal
-QUELLE: https://www.friedberg.de/ortsteile/rinnenthal/geschichte/historische-gebaeude/ | Gemeinde-Webseite
+ENTITÄT: bürgermeister
+BEZEICHNUNG: Roland Eichmann
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Friedberg_(Bayern) | Wikipedia
 EIGENSCHAFTEN:
-  adresse: Am Schloßberg 1
-  erbaut: 1815-1820
-  aktuell_nutzung: Bauernhaus
-  denkmalschutz: ja
-GUELTIG_AB: 1815
+  amtsantrittsjahr: 2014
+  amtsantrittsstichwahl: 30. März 2014
+  partei: SPD
+  vorgänger: Peter Bergmair (2002-2014)
+  wiederwahlbasis_2020: 52,08% im ersten Wahlgang
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: kirche
-BEZEICHNUNG: Kirche Rinnenthal
-ORTSTEIL_BEZUG: Rinnenthal
-QUELLE: https://www.friedberg.de/ortsteile/rinnenthal/geschichte/historische-gebaeude/ | Gemeinde-Webseite
+ENTITÄT: wirtschaft
+BEZEICHNUNG: Möbelhaus Segmüller
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Friedberg_(Bayern) | Wikipedia
 EIGENSCHAFTEN:
-  ursprung_architekturstil: romanisch
-  ursprung_zeit: 12. Jahrhundert (kleine Kirche)
-  chor_und_turm: 2. Hälfte 15. Jahrhundert
-  neubau: um 1725
-  neubau_charakteristik: blieben nur einige Grundmauern der ursprünglichen Kirche übrig
-  erweiterung_mit_ausstattung: 1934
-  innenraum_stil: Juwel des Rokoko
-  aktueller_zustand: vorbildlich
-GUELTIG_AB: 1200
+  bekanntheit: überregional bekannt
+  standort_hauptfiliale: Friedberg
+  produktion: Polstermöbelproduktion
+  bedeutung_fuer_ort: Wirtschaftsfaktor, Arbeitgeber
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: schulgebäude
-BEZEICHNUNG: Schulgebäude Rinnenthal 1835
-ORTSTEIL_BEZUG: Rinnenthal
-QUELLE: https://www.friedberg.de/ortsteile/rinnenthal/geschichte/historische-gebaeude/ | Gemeinde-Webseite
+ENTITÄT: sport_verein
+BEZEICHNUNG: TSV Friedberg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Friedberg_(Bayern) | Wikipedia
 EIGENSCHAFTEN:
-  adresse: Aretinstraße 25
-  erbaut: 1835
-  betrieb_als_dorfschule: 1835-1888
-  struktur: einstöckig (ursprünglich)
-  schulraum_standort: Erdgeschoß Ostseite
-  lehrerwohnung_standort: westlicher Teil und Dachgeschoß
-  verkauf: 1889 an Metzger Johann Sigl
-  späterzeinkauf: 1905 Andreas Brehm
-  remisen_stallneubau: 1921
-  aufstockung: 1942
-  heirat_inhaberin: 1948 Matthias Stegmeir sen.
-  nutzung_1905_1978: Metzgerei mit Viehhandel und Landwirtschaft
-  umbau_zu_wohnzwecken: 1985
-  aktualbewohner: Matthias Stegmeir (stellvertretender Landrat) und Ehefrau Helene
-GUELTIG_AB: 1835
+  sparte_volleyball_maenner: Männermannschaft 3. Deutsche Volleyball-Bundesliga
+  sparte_handball_maenner: Männermannschaft Bayernliga
+  sparte_sportakrobatik: seit 2009, deutsche Vizemeister
+  sparte_fussball: Fußballmannschaft
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
-
-ENTITÄT: schulgebäude
-BEZEICHNUNG: Schulgebäude Rinnenthal 1888
-ORTSTEIL_BEZUG: Rinnenthal
-QUELLE: https://www.friedberg.de/ortsteile/rinnenthal/geschichte/historische-gebaeude/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  adresse: Aretinstraße 29
-  erbaut: 1888
-  baustil: Backsteinbau
-  betrieb_als_schule: 1888-1990
-  struktur_schulraum: Obergeschoß (Klassenzimmer mit Nebenraum)
-  struktur_lehrerwohnung: Erdgeschoß
-  aktuelle_nutzung: Mutter-Kind-Spielraum, Jugendräume, Gymnastikraum, Kirchenchor-Übungsraum, Vereinsräume, Wahllokal
-  aktueller_zustand: alte Bausubstanz gut erhalten, Fassade sanierungsbedürftig
-  nebengebäude_feuerwehrhaus: Anbau mit abgesetztem Dach (1960)
-GUELTIG_AB: 1888
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: schulgebäude
-BEZEICHNUNG: Schulhausneubau Rinnenthal
-ORTSTEIL_BEZUG: Rinnenthal
-QUELLE: https://www.friedberg.de/ortsteile/rinnenthal/geschichte/historische-gebaeude/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erbaut: 1960
-  betrieb_als_schule: 1960-1990
-  aktuelle_nutzung_erdgeschoß: Katholischer Kindergarten Sankt Laurentius (seit 1991)
-  aktuelle_nutzung_kellergeschoß: Schulungsraum Freiwillige Feuerwehr
-  aktueller_zustand: gut
-GUELTIG_AB: 1960
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: gastwirtschaft
-BEZEICHNUNG: Hofwirt
-ORTSTEIL_BEZUG: Rinnenthal
-QUELLE: https://www.friedberg.de/ortsteile/rinnenthal/geschichte/historische-gebaeude/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  adresse: Aretinstraße 27
-  erwähnung_hauschronik: um 1615
-  art: Land- und Gastwirtschaft
-  brand: 1938 (weitgehend zerstört)
-  wiederaufbau: 1938
-  betrieb_als_gaststätte: bis 2011
-  stallung_schaden_1944: bombardiert 16. März 1944
-  aktuelle_nutzung_erdgeschoß: Dorfladen, Metzgerei (regionale Produkte)
-  aktuelle_nutzung_obergeschoß: Wohnraum (Benedikt Habersetzer und Familie)
-  aktuelle_nutzung_kellergeschoß: Eisbachtaler Schützen
-  aktuelle_nutzung_nebengebäude: Nudel-Produktion (Lärchenhofnudeln Familie Habersetzer), Fliesengeschäft (Rainer Treffler)
-  aktueller_zustand: gut
-GUELTIG_AB: 1615
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: gastwirtschaft
-BEZEICHNUNG: Bäckerwirt
-ORTSTEIL_BEZUG: Rinnenthal
-QUELLE: https://www.friedberg.de/ortsteile/rinnenthal/geschichte/historische-gebaeude/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  adresse: Aretinstraße 19
-  erwähnung_hauschronik: um 1661
-  art: Tafernwirtschaft, Bäckerstatt und Landwirtschaft
-  erbaut: 1888
-  betrieb_status: wird immer noch gerne besucht
-  bewohner: Josef und Helene Holzmüller (Land- und Gastwirtsehepaar, Obergeschoß)
-  aktueller_zustand: brauchbare Bausubstanz im Kern
-GUELTIG_AB: 1661
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: brunnen
-BEZEICHNUNG: Pilgerbrunnen
-ORTSTEIL_BEZUG: Friedberg
-QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/kunstwerke-brunnen-und-denkmaeler-in-friedberg/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  standort: Ludwigstraße
-  künstler: Max Faller
-  künstler_lebensdaten: 1927-2012
-  künstler_herkunft: München
-  anlass: 100-jähriges Firmenjubiläum der Goetze Werke
-GUELTIG_AB: 1927
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Max Faller
-QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/kunstwerke-brunnen-und-denkmaeler-in-friedberg/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beruf: Bildhauer
-  herkunft: München
-  geboren: 1927
-  gestorben: 2012
-  werk_pilgerbrunn: Schöpfer des Pilgerbrunnen in Ludwigstraße
-GUELTIG_AB: 1927
-GUELTIG_BIS: 2012
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Herzogin Christine von Lothringen
-QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  rolle: Witwensitz-Bewohnerin der Burg Friedberg
-  zeitraum_friedberg: 1568-1575
-  charakterisierung: Prunk- und genusssüchtig
-  wirkung: verwandelte Friedberg in einen Mittelpunkt des Hoflebens in Bayern
-  aktivitäten: Feste, Turniere, Scheibenschießen, gegenseitige Besuche mit Augsburger Patriziern, Schlittenfahrten
-  tochter: Herzogin Renata
-  schwiegersohn: Thronfolger Wilhelm V.
-  schwiegervater: Herzog Albrecht V.
-GUELTIG_AB: 1568
-GUELTIG_BIS: 1575
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Herzog Ludwig VII., der Gebartete
-QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  rolle: Landesherr von Bayern-Ingolstadt
-  zeitraum: ab 1392
-  maßnahmen_für_friedberg: Burgausbau nach 1400, Stadtmauer, neues Stadtrecht, neuer Landgerichtsbezirk
-GUELTIG_AB: 1392
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Herzog Wilhelm IV.
-QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  rolle: Landesherr und Herrscher über Friedberg
-  zeitraum: ab 1514
-  wirkung_friedberg: wirtschaftlicher Aufschwung
-GUELTIG_AB: 1514
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Herzog Max III. Joseph
-QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  rolle: Bayerischer Kurfürst
-  betrieb: Fayencemanufaktur im Friedberger Schloss
-  betriebszeitraum: 1754-1768
-GUELTIG_AB: 1754
-GUELTIG_BIS: 1768
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Jörg Stern
-QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beruf: Architekt
-  werk: Wiederaufbau der Burg Friedberg als Vierflügelanlage (1541-1559)
-  baustil: den gewandelten Zeitgeschmack angepasst
-GUELTIG_AB: 1541
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: kunstwerk
-BEZEICHNUNG: Cosmas Damian Asam
-QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beruf: Künstler
-  werk_kirche: Innenraumgestaltung der Herrgottsruhkirche
-  werk_zeit: 1731-1753
-GUELTIG_AB: 1731
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: kunstwerk
-BEZEICHNUNG: Matthäus Günther
-QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beruf: Künstler
-  werk_kirche: Innenraumgestaltung der Herrgottsruhkirche
-  werk_zeit: 1731-1753
-GUELTIG_AB: 1731
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: kunstwerk
-BEZEICHNUNG: Franz Xaver Feichtmayr
-QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beruf: Künstler
-  werk_kirche: Innenraumgestaltung der Herrgottsruhkirche
-  werk_zeit: 1731-1753
-GUELTIG_AB: 1731
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: stadt
-BEZEICHNUNG: Augsburg
-QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  rolle_friedberg: Reichsstadt, Nachbarstadt
-  einfluss_friedberg: Maschinen- und Baumwollfabriken (ab Mitte 19. Jahrhundert)
-  postlinie_taxis: Augsburg-Prag (um 1526)
-GUELTIG_AB: 1296
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.80
-
----
-
-ENTITÄT: handwerk
-BEZEICHNUNG: Uhrmacher
-ORTSTEIL_BEZUG: Friedberg
-QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  etablierung_ab: ca. 1670
-  etablierung_nach: Dreißigjähriger Krieg
-  bekannte_meister_namen: ca. 350
-  produkte: Tischuhren, Stockuhren, Telleruhren, Karossenuhren, Sackuhren
-  verbreitung: in allen bedeutenden Museen Europas
-  marktpreis: erzielen bei Auktionen Höchstpreise
-  familienarbeit: ganze Familien in Arbeitsprozess eingespannt
-  spezialisierung: Spindeln, Kloben, Zeiger
-  konkurrenzdruck: ab 2. Hälfte 18. Jahrhundert ausländische Konkurrenz zu groß
-  konkurrenzmethoden: Friedberger Meister firmierten mit entstelltem Namen und falscher Ortsangabe
-  emigration: manche zog es ins Ausland
-  bedeutung_stadt: bestimmte Friedberg für die nächsten 150 Jahre, macht Stadt bis heute in Europa bekannt
-GUELTIG_AB: 1670
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: manufaktur
-BEZEICHNUNG: Fayencemanufaktur Friedberg
-QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  standort: Friedberger Schloss
-  betreiber: Bayerischer Kurfürst Max III. Joseph
-  betriebszeit: 1754-1768
-  seltensheitsstatus: wegen ihrer Seltenheit heute teuer bezahlte Antiquitäten
-  ausstellung: Heimatmuseum im Schloss
-GUELTIG_AB: 1754
-GUELTIG_BIS: 1768
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: museum
-BEZEICHNUNG: Heimatmuseum Friedberg
-QUELLE: https://www.friedberg.de/politik-verwaltung/stadtportrait/geschichte-friedberg/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  untergebracht_in: Wittelsbacher Schloss Friedberg
-  exponate: Friedberger Uhren, Friedberger Fayencen, weitere Exponate zur Geschichte des Friedberger Raumes
-GUELTIG_AB: 1670
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: verein
-BEZEICHNUNG: Historisches Tanzen
-ORTSTEIL_BEZUG: Friedberg
-QUELLE: https://www.friedberg.de/strukturierte-daten/vereine/historisches-tanzen/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  adresse: Bahnhofstraße 6, 86316 Friedberg
-  ansprechpartner: Petra Bauer
-  telefon: 015111195959
-  email: petra-bauer@outlook.com
-GUELTIG_AB: 1900
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.70

@@ -1,0 +1,51 @@
+{
+ "stufe": "stufe2-portraet",
+ "ort": "100-leonberg",
+ "prompt": "prompt-stufe2-v0.1.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5",
+  "claude-haiku-4-5-20251001"
+ ],
+ "eingabe_zeichen": 16423,
+ "token_ein": 278278,
+ "token_aus": 8257,
+ "usage": {
+  "input_tokens": 14,
+  "cache_creation_input_tokens": 43229,
+  "cache_read_input_tokens": 235035,
+  "output_tokens": 8257,
+  "output_tokens_details": {
+   "thinking_tokens": 4236
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 43229,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3547,
+    "cache_read_input_tokens": 48582,
+    "cache_creation_input_tokens": 1549,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1549
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 0.8244740000000002,
+ "sekunden": 93,
+ "fehler": false,
+ "zeit": "2026-12-02T06:45:03"
+}

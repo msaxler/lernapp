@@ -1,0 +1,736 @@
+ENTITÄT: ort
+FACETTE: LAGE | GESCHICHTE | ALLTAG
+QUELLE: https://www.mammendorf.de/zahlen-und-daten-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bundesland: Bayern
+  regierungsbezirk: Oberbayern
+  landkreis: Fürstenfeldbruck
+  hoehe: 536 m ü. NHN
+  flaeche: 21,21 km²
+  einwohner: 4985
+  einwohner_datum: 30.06.2024
+  bevoelkerungsdichte: 231 Einwohner je km²
+  postleitzahl: 82291
+  vorwahl: 08145
+  kfz_kennzeichen: FFB
+  gemeindeschluessel: 09 1 79 136
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://www.mammendorf.de/chronik-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  alter_einordnung: eine der ältesten Ortschaften Bayerns
+  erstbesiedlung_vor_jahren: 4000
+  genauigkeit_erstbesiedlung: ca.
+  jubilaeum_1250_jahre: 2008
+  superlativ: einer der ältesten Orte in der Region
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mammendorf | Wikipedia
+EIGENSCHAFTEN:
+  lage_zu_fuerstenfeldbruck_km: 8
+  lage_zu_muenchen_km: 35
+  lage_himmelsrichtung: westlich
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://www.mammendorf.de/chronik-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  archaeologische_funde: Gräber aus der Jungsteinzeit
+  archaeologische_funde_zeit: ca. 2000 Jahre vor Christi
+  archaeologische_funde_ort: Baugebiet Hartfeldstraße
+  keltische_hugelgraeber: vorhanden
+  keltische_hugelgraeber_zeit: ca. 500 v. Chr.
+  keltische_hugelgraeber_ort: Wälder nördlich von Nannhofen
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://www.mammendorf.de/chronik-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ersterwuehnung_urkundlich: 758–763
+  ersterwuehnung_jahr_vermutlich: 759
+  ersterwuehnung_quelle: Urkundensammlung des Bistums Freising
+  ersterwuehnung_beteiligt: Edler David von Mammindorf, Herzog Tassilo
+  pfarrkirche_mit_zehentrecht: 782
+  markt_erwuehnung: 1327
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://www.mammendorf.de/chronik-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Im Landstreit 1421 mehrere Dörfer niedergebrannt; Burg Nannhofen zerstört. Dreißigjähriger Krieg: Schweden 1632 durchziehend, Ort angezündet, 48 Mammendorfer getötet. Pest 1650. 1651 von 171 Häusern nur 37 bewohnt, Einwohnerzahl von 600 auf 80 gesunken.
+  gueltig_ab: 1327
+  gueltig_bis: 1651
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://www.mammendorf.de/chronik-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  fluechtlinge_nach_wk2: 654
+  fluechtlinge_jahr: 1948
+  st_martins_siedlung_fuer_familien: 70
+  anlass_siedlung: Aufbau nach Kriegszerstörung
+  gueltig_ab: 1945
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://www.mammendorf.de/chronik-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  entwicklung_zu_zentrum: westlicher Landkreis
+  gruende_zentrum: S-Bahn-Anschluss, gewerbliche Arbeitsplätze, Verwaltungsgemeinschaftssitz
+  bevoelkerung_einwohner_frueh: 600
+  bevoelkerung_einwohner_jahr_frueh: 1730
+  bevoelkerung_einwohner_aktuell: mehr als 4500
+  bevoelkerung_charakter: dörfliche Eigenheit bewahrt trotz Wachstum
+
+---
+
+ENTITÄT: kirchengebaeude
+FACETTE: GESCHICHTE | FREIZEIT
+BEZEICHNUNG: St. Jakob
+QUELLE: https://www.mammendorf.de/sehenswuerdigkeiten-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baustil_kern: romanischer Saalbau
+  chor: dreiseitig geschlossen
+  turm: nördlicher Flankenturm
+  umbau_spaetgotik: um 1418
+  turmobergeschoss: 1688
+  barockisierung: 1796/97
+  langhaus_verlaengerung: 1903
+  lage: Kirchenweg 8
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kirchengebaeude
+FACETTE: GESCHICHTE | FREIZEIT
+BEZEICHNUNG: St. Nikolaus und Sylvester
+QUELLE: https://www.mammendorf.de/sehenswuerdigkeiten-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baustil: barocker Saalbau
+  apsis: stark eingezogen
+  turm: Ostturm mit Spitzhelm
+  architekt: Lorenz Sappel
+  bauzeit: 1763
+  turm_umbau: neuromanisch
+  turm_umbau_jahr: 1856
+  lage: Nikolausstraße 1
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kirchengebaeude
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Nannhofen
+BEZEICHNUNG: St. Peter und Paul
+QUELLE: https://www.mammendorf.de/sehenswuerdigkeiten-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baustil: barocker Saalbau
+  chor: dreiseitig geschlossen
+  turm: Westturm mit Zwiebelhaube
+  bauzeit: 1670
+  lage: Schloßbergstraße 9
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kirchengebaeude
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Peretshofen
+BEZEICHNUNG: St. Michael
+QUELLE: https://www.mammendorf.de/sehenswuerdigkeiten-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baustil: spätgotischer Saalbau
+  chor: Polygonalchor stark eingezogen
+  turm: Westturm mit Haubendach
+  bauzeit_original: 15. Jahrhundert
+  barock_veraendert: ja
+  erneuerung: 1801
+  lage: Peretshofen 10
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kirchengebaeude
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Egg
+BEZEICHNUNG: St. Maria
+QUELLE: https://www.mammendorf.de/sehenswuerdigkeiten-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baustil: Massivbau
+  chor: dreiseitiger Chorschluss
+  ausstattung: Ecklisenen, Dachreiter
+  bauzeit: wohl um 1876
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: kirchengebaeude
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Eitelsried
+BEZEICHNUNG: Pestkapelle
+QUELLE: https://www.mammendorf.de/sehenswuerdigkeiten-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baustil: Kapelle, sog. Pestkapelle
+  bauzeit_kern: 17./18. Jahrhundert
+  lage: Kapellenfeld
+  beschreibung: benannt nach Pest 1650 im Gebiet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: schloss
+FACETTE: LAGE | GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Nannhofen
+BEZEICHNUNG: Schloss Nannhofen
+QUELLE: https://www.mammendorf.de/sehenswuerdigkeiten-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baustil: barocker dreigeschossiger Walmdachbau
+  bauzeit: 1752
+  ausbau_klassizistisch: 1840/48
+  ausbau_klassizistisch_architekt: Jean Baptiste Métivier
+  park: Englischer Park, 19. Jahrhundert
+  schloßherren_frueh: Elsenheimer, Ruffini
+  schloßherren_seit: 1826 bis heute Familie von Lotzbeck
+  lage: Karl-von-Lotzbeck-Straße 2
+  bedeutung_fuer_ort: repräsentiert in Wappenlöwe
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: burg
+FACETTE: GESCHICHTE | LAGE
+BEZEICHNUNG: Burg Haldenberg
+QUELLE: https://www.mammendorf.de/wappen-und-fahne-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  herrengeschlecht: Herren von Haldenberg
+  nachweisbar_ab: 1165
+  lage_original: Oberdorf (Westteil des heutigen Mammendorf)
+  besitzuebergabe: 1357 an Kloster Fürstenfeld
+  bedeutung_fuer_ort: repräsentiert in Wappenschafschere
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: burg
+FACETTE: GESCHICHTE
+BEZEICHNUNG: Burg Nannhofen
+QUELLE: https://www.mammendorf.de/chronik-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: im Landstreit 1421 zerstört
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: wappen
+FACETTE: LAGE | GESCHICHTE
+QUELLE: https://www.mammendorf.de/wappen-und-fahne-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  blasonierung: Schräglinks geteilt durch einen von Rot und Silber geschachten Balken; oben in Schwarz ein links gewendeter, wachsender goldener Löwe, unten in Gold eine schräglinks gelegte schwarze Schafschere
+  wappenführung_seit: 1980
+  rechtsgrundlage: Beschluss des Gemeinderats und Zustimmung der Regierung von Oberbayern
+  beleg_datum: 20.11.1980
+  element_balken_bedeutung: Zisterzienser-Kennzeichen, historische Bedeutung Kloster Fürstenfeld als Grundherrschaft
+  element_loewe_herkunft: Wappen Freiherren von Lotzbeck
+  element_loewe_bedeutung: repräsentiert bis 1978 selbstständige Gemeinde Nannhofen
+  element_schafschere_herkunft: Familienwappen Herren von Haldenberg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: kloster
+FACETTE: GESCHICHTE | LAGE
+BEZEICHNUNG: Kloster Fürstenfeld
+QUELLE: https://www.mammendorf.de/chronik-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruender: bayrischer Herzog Ludwig II. der „Strenge"
+  gruendung_jahr: 1263
+  bedeutung_fuer_mammendorf: wichtige Impulse für Mammendorf
+  hofstätten_uebergabe: 1319 zwölf Hofstätten von Kaiser Ludwig dem Bayer an Fürstenfeld
+  besitz_uebergabe_burgvon_haldenberg: 1357
+  grundherrschaft: historische Bedeutung als Grundherrschaft im Gemeindegebiet
+  saekularis: 1803 säkularisiert
+  bedeutung_fuer_wappen: Zisterzienser-Kennzeichen im Wappenschach
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: ortschaft
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Nannhofen
+BEZEICHNUNG: Nannhofen
+QUELLE: https://www.mammendorf.de/ortsteile-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Kirchdorf
+  lage_zu_hauptort: direkt nördlich anschließend
+  herkunft_adel: freisingische Ministerialität
+  ersterwuehnung_urkundlich: 1305
+  ereignis_1305: Verkauf Sedlhof + zwei weitere Höfe + Dorfgericht an Ritter Ott den Eisenhofer
+  marschaelle_seit: Mitte 14. Jahrhundert Marschälle von Bergkirchen-Nannhofen
+  herztog_erwerb: um 1403/05 Herzog Ludwig der Gebartete erwirbt von Münchner Patrizier Sendlinger
+  eingemeindung: 1. Mai 1978
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: ortschaft
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Egg
+BEZEICHNUNG: Egg
+QUELLE: https://www.mammendorf.de/ortsteile-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Weiler
+  lage_zu_hauptort: circa 2 km südlich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ortschaft
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Eitelsried
+BEZEICHNUNG: Eitelsried
+QUELLE: https://www.mammendorf.de/ortsteile-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Einöde
+  lage_zu_hauptort: circa 2 km südlich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ortschaft
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Peretshofen
+BEZEICHNUNG: Peretshofen
+QUELLE: https://www.mammendorf.de/ortsteile-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Weiler
+  lage_zu_hauptort: circa 1 km westlich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: bahnhof
+FACETTE: INFRA | LAGE
+BEZEICHNUNG: Mammendorf
+QUELLE: https://de.wikipedia.org/wiki/Mammendorf | Wikipedia
+EIGENSCHAFTEN:
+  bahnstrecke: München–Augsburg
+  s_bahn_linie: S 3 (Endstation)
+  regionalzuege_linie: RB 86, RB 87
+  regionalzuege_ziele: München, Augsburg, Donauwörth, Dinkelscherben
+  umbenennung: 11. Dezember 2005 von Nannhofen zu Mammendorf
+  umbenennung_grund: Vereinheitlichung (seit Dezember 2004 als "Nannhofen (Mammendorf)" auf MVV-Netzplänen)
+  bedeutung_fuer_ort: Grund für Entwicklung zum Zentrum des westlichen Landkreises
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+
+---
+
+ENTITÄT: gewaesser
+FACETTE: LAGE
+BEZEICHNUNG: Maisach
+QUELLE: https://de.wikipedia.org/wiki/Mammendorf | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: fließt durch Mammendorf
+
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: radweg
+FACETTE: FREIZEIT | LAGE
+BEZEICHNUNG: Amper-Lech-Radweg
+QUELLE: https://www.mammendorf.de/rad-und-wanderwege-mmamendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: überörtlicher Radweg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: radweg
+FACETTE: FREIZEIT | LAGE
+BEZEICHNUNG: München Augsburg Radweg
+QUELLE: https://www.mammendorf.de/rad-und-wanderwege-mmamendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge_km: 83
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: themenwanderweg
+FACETTE: FREIZEIT | LAGE
+BEZEICHNUNG: nahTourBand
+QUELLE: https://www.mammendorf.de/rad-und-wanderwege-mmamendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Verbundenheit mit engerer Heimat fördern, Region zu Fuß oder mit Fahrrad erkunden
+  initiator: Bürgerstiftung für den Landkreis Fürstenfeldbruck
+  streckenanzahl: fünf Strecken quer durch Landkreis
+  ausdehnung: Germering (Südosten) bis Egenhofen (Norden)
+  fokus: Natur-, Bau- und Bodendenkmäler, Biotope, Kunstwerke, naturnahe Freizeiteinrichtungen
+  info_tafeln: vorhanden
+  s_bahn_naeche: bei Routenplanung beruecksichtigt
+  ringe_digitalisiert: 4 Ringe als digitale Streckenführung + Ring West hinzugefügt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: themenwanderweg
+FACETTE: FREIZEIT | LAGE
+BEZEICHNUNG: Vom Ofen zum Kloster
+QUELLE: https://www.mammendorf.de/rad-und-wanderwege-mmamendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge_km: 15
+  startpunkt: Römerofen Germering
+  endpunkt: Kloster Fürstenfeld Fürstenfeldbruck
+  route: über Holzkirchen, Alling, Germannsberg, Biburg, Pfaffing, Gelbenholzen, Kreuth
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: themenwanderweg
+FACETTE: FREIZEIT | LAGE
+BEZEICHNUNG: Vom Kloster zum Schloss
+QUELLE: https://www.mammendorf.de/rad-und-wanderwege-mmamendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge_km: 25
+  startpunkt: Kloster Fürstenfeld
+  endpunkt: Türkenfeld
+  route: über Schöngeising, Grafrath, Kottgeisering
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: themenwanderweg
+FACETTE: FREIZEIT | LAGE
+BEZEICHNUNG: Vom Kloster zum Ring
+QUELLE: https://www.mammendorf.de/rad-und-wanderwege-mmamendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge_km: 30
+  startpunkt: Kloster Fürstenfeld
+  endpunkt: Althegnenberg
+  route: über Landsberied, Jesenwang, Adelshofen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: themenwanderweg
+FACETTE: FREIZEIT | LAGE
+BEZEICHNUNG: Von Bruck nach Nord
+QUELLE: https://www.mammendorf.de/rad-und-wanderwege-mmamendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge_km: 40
+  startpunkt: Kloster Fürstenfeld
+  endpunkt: Furthmühle Egenhofen
+  route: durch prähistorisches Siedlungsland, fruchtbare Felder, Wälder und Ortschaften
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: freizeitanlage
+FACETTE: FREIZEIT
+BEZEICHNUNG: Freizeitpark Mammendorf
+QUELLE: https://www.mammendorf.de/vereine-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  foerderverein: Förderverein Freizeitpark Mammendorf e.V. vorhanden
+  gueltig_ab: Präsenz belegt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: betrieb
+FACETTE: ALLTAG | INFRA
+BEZEICHNUNG: Biogasanlage Mammendorf
+QUELLE: https://www.mammendorf.de/chronik-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: in OpenStreetMap belegt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: infrastruktur
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Mammendorf | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Lage an der Bundesstraße 2
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: busverkehr
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Mammendorf | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Mehrere Regionalbuslinien des MVV erschließen Mammendorf
+  linien: 810, 822, 829, 838, 839, 889, 8800
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: buergermeister
+FACETTE: POLITIK
+BEZEICHNUNG: Josef Heckl
+QUELLE: https://www.mammendorf.de/zahlen-und-daten-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  rang: 1. Bürgermeister
+  partei: Bürgergemeinschaft Mammendorf
+  seit: Mai 2014
+  gueltig_ab: 2014
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: buergermeister
+FACETTE: POLITIK
+BEZEICHNUNG: Peter Muck
+QUELLE: https://www.mammendorf.de/zahlen-und-daten-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  rang: 2. Bürgermeister
+  partei: Christlich-Soziale Union
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: buergermeister
+FACETTE: POLITIK
+BEZEICHNUNG: Manfred Heimerl
+QUELLE: https://www.mammendorf.de/zahlen-und-daten-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  rang: 3. Bürgermeister
+  partei: Freie Wähler Mammendorf
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: personengruppe
+FACETTE: GESCHICHTE
+BEZEICHNUNG: Kriegsgefallene Erster Weltkrieg
+QUELLE: https://www.mammendorf.de/chronik-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  anzahl: 50
+  zeitraum: 1914–1918
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: personengruppe
+FACETTE: GESCHICHTE
+BEZEICHNUNG: Kriegsgefallene und Vermisste Zweiter Weltkrieg
+QUELLE: https://www.mammendorf.de/chronik-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gefallene: 65
+  vermisste: über 30
+  zeitraum: 1939–1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktureinrichtung
+FACETTE: ALLTAG | INFRA
+QUELLE: https://www.mammendorf.de/chronik-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Erstes Elektrizitätswerk
+  bauherr: Franz Alberstötter
+  jahr: 1911
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: infrastruktureinrichtung
+FACETTE: ALLTAG | INFRA
+QUELLE: https://www.mammendorf.de/chronik-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Erstes Gemeindehaus
+  standort: gegenüber Gasthaus Giggenbach
+  baukosten: 57400 Reichsmark
+  bauzeit: 1921
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: siedlung
+FACETTE: ALLTAG | INFRA
+BEZEICHNUNG: St.-Martins-Siedlung
+QUELLE: https://www.mammendorf.de/chronik-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  familien: 70
+  grund: Neuansiedlung von Flüchtlingen nach Kriegsende
+  grund_ermoeglicher: Pfarrer Bauer
+  grundgebaer: Kirchengrund
+  bauzeit: 1948
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: persoenlichkeit
+FACETTE: ALLTAG
+BEZEICHNUNG: Dr. Johann Röhlinger
+QUELLE: https://www.mammendorf.de/chronik-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Erster Arzt in Mammendorf
+  jahr: 1903
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: persoenlichkeit
+FACETTE: ALLTAG
+BEZEICHNUNG: Gärtnermeister Schmid
+QUELLE: https://www.mammendorf.de/chronik-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  tat: weiße Fahne am Turm der St.-Nikolaus-Kirche gehißt
+  kontext: Kriegsende April 1945, Amerikanische Truppen, rettete Mammendorf vor weiterer Zerstörung
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: persoenlichkeit
+FACETTE: ALLTAG
+BEZEICHNUNG: Pfarrer Bauer
+QUELLE: https://www.mammendorf.de/chronik-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  tat: ermöglichte St.-Martins-Siedlung für 70 Flüchtlingsfamilien auf Kirchengrund
+  zeitraum: nach 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: persoenlichkeit
+FACETTE: KULTUR
+BEZEICHNUNG: Gerhard Merz
+QUELLE: https://de.wikipedia.org/wiki/Mammendorf | Wikipedia
+EIGENSCHAFTEN:
+  geboren: 1947
+  beruf: Künstler
+  herkunftsort: Mammendorf
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: persoenlichkeit
+FACETTE: KULTUR | POLITIK
+BEZEICHNUNG: Benjamin Miskowitsch
+QUELLE: https://de.wikipedia.org/wiki/Mammendorf | Wikipedia
+EIGENSCHAFTEN:
+  geboren: 1984
+  position: Mitglied des Bayerischen Landtags
+  herkunftsort: Mammendorf
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: persoenlichkeit
+FACETTE: KULTUR
+BEZEICHNUNG: Margit Quell
+QUELLE: https://de.wikipedia.org/wiki/Mammendorf | Wikipedia
+EIGENSCHAFTEN:
+  leistung: Olympiasiegerin bei den Paralympics im Rollstuhltanz
+  herkunftsort: Mammendorf
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: persoenlichkeit
+FACETTE: KULTUR
+BEZEICHNUNG: Noah Hegge
+QUELLE: https://de.wikipedia.org/wiki/Mammendorf | Wikipedia
+EIGENSCHAFTEN:
+  geboren: 1999
+  sport: Kanute
+  herkunftsort: Mammendorf
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: persoenlichkeit
+FACETTE: KULTUR
+BEZEICHNUNG: Chieloka Jairus
+QUELLE: https://de.wikipedia.org/wiki/Mammendorf | Wikipedia
+EIGENSCHAFTEN:
+  geboren: 2002
+  profession: österreichischer Schauspieler
+  herkunftsort: Mammendorf
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: vereinswesen
+FACETTE: ALLTAG | KULTUR
+QUELLE: https://www.mammendorf.de/vereine-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  anzahl_vereine: 47
+  charakterisierung: sehr aktives Vereinsleben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: gemeindegebietsreform
+FACETTE: GESCHICHTE
+QUELLE: https://www.mammendorf.de/ortsteile-mammendorf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ereignis_1: Eingliederung Teil der aufgelösten Gemeinde Aich
+  ereignis_1_datum: 1. Januar 1978
+  ereignis_2: Eingliederung Gemeinde Nannhofen
+  ereignis_2_datum: 1. Mai 1978
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9

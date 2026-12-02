@@ -174,6 +174,9 @@ def infobox(titel):
     d = hole('https://de.wikipedia.org/w/api.php?' + urllib.parse.urlencode({
         'action': 'parse', 'format': 'json', 'page': titel, 'prop': 'wikitext', 'section': 0, 'redirects': 1}))
     m = re.search(r'\{\{Infobox[^\n]*\n(.*?)\n\}\}', d['parse']['wikitext']['*'], flags=re.S)
+    if not m:
+        # Infobox schließt mit „}}“ am Ende der letzten Feldzeile (Ottersweier, 2026-12-02)
+        m = re.search(r'\{\{Infobox[^\n]*\n((?:[ \t]*\|[^\n]*\n)*?[ \t]*\|[^\n]*?)\}\}[ \t]*\n', d['parse']['wikitext']['*'])
     felder = {}
     for zeile in (m.group(1) if m else '').split('\n'):
         t = re.match(r'\s*\|\s*([^=]+?)\s*=\s*(.*)$', zeile)

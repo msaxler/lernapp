@@ -1,0 +1,797 @@
+ENTITÄT: ort
+FACETTE: LAGE | GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Rust_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  erstmalige_urkundliche_erwaehnung: 762
+  urkundliche_erwaehnung_art: Eddo-Testament
+  lage_bundesland: Baden-Württemberg
+  lage_landkreis: Ortenaukreis
+  lage_region: Rheintal
+  lage_relative_position: nordwestlich von Freiburg im Breisgau, südwestlich von Offenburg
+  nachbargemeinde_nord: Kappel-Grafenhausen
+  nachbargemeinde_ost: Ringsheim
+  nachbargemeinde_sued: Rheinhausen im Breisgau
+  nachbargemeinde_west: Rheinau (gemeindefreies Gebiet), Rhinau (Frankreich)
+  fluss_durch_ort: Elz
+  naturschutzgebiet_nachbar: Taubergießen
+  klima_typ: warm-feuchtes Klima, eine der wärmsten Regionen Deutschlands
+  klima_durchschnittstemp_sommer_juli_august_celsius: ca. 22
+GUELTIG_AB: 762
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+FACETTE: ALLTAG | INFRA | POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.rust.de/leben-in-rust/die-gemeinde/zahlen+und+daten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohnerzahl: 5072
+  einwohnerzahl_stand: Januar 2026
+  einwohnerzahl_milestone_5000_erreicht: Sommer 2022
+  durchschnittliche_geburten_pro_jahr: 30
+  gemeindeflaeche_hektar: 1370
+  gemeindeflaeche_nummer: 4905
+  postleitzahl: 77977
+  telefon_vorwahl: +49 (0) 7822
+  kfz_kennzeichen: OG, LR, WOL oder KEL
+  status_erholungsort: staatlich anerkannt
+  status_erholungsort_seit: 2005
+  nachtsheim_gesamtzahl_2024: ca. 1600000
+  durchschn_aufenthaltsdauer_tage: 2.8
+  klima_durchschnitt_hoechsttemp_januar_bis_maerz: 6.3
+  klima_durchschnitt_tiefsttemp_januar_bis_maerz: 0 bis 4 (nicht konkret angegeben)
+  klima_durchschnitt_sonnenstunden_januar_bis_maerz: 2.3
+GUELTIG_AB: 2026
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: Pfarrkirche Petri in Ketten
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.rust.de/3292547 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  patron: Petrus
+  patron_grund: Fischerpatron
+  erste_kirche_erwaehnung: 762
+  langhaus_erbaut: 1728
+  langhaus_eingeweiht: 30. August 1728
+  turm_chor_gebaut: 1731
+  turm_chor_eingeweiht: 1. September 1737
+  fluegelanlage_erweiterung_seitenschiffe: 1906-1907
+  verlaengerung_langhaus: 1888
+  sakristei_anbau: 1888
+  umbau_grundlegend_beginn_1950er: Kirche wurde um 180 Grad gedreht, Haupteingang in Turm verlegt
+  deckengemalte_gemalt_1980: drei Gemälde von Reinhard Daßler
+  deckengemalte_gemalt_1985: ein Gemälde, zeigt Allegorie zwischen Gut und Böse mit modernen Stilmitteln
+  bedeutung_fuer_ort: bildet die Mitte der Gemeinde
+GUELTIG_AB: 762
+GUELTIG_BIS: 
+IST_VERMUTICUM_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+
+---
+
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Balthasar
+FACETTE: LAGE | GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Ortskern
+QUELLE: https://www.rust.de/3292547 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbaut: 1442
+  namensherkunft: benannt nach um 1454 geborenem Stammherr Balthasar
+  grund_namensgebung: vermutlich
+  beschaedigung_bauernkrieg_16jh: stark beschädigt
+  beschaedigung_zweiter_weltkrieg: mehrfach von Geschossteilen getroffen
+  letzte_stammherr: Ruprecht
+  letzte_stammherr_todesjahr: 1955
+  veraeusserung_1955: ging an Grafen von Metternich
+  veraeusserung_1965: erworben von Dr. Fuchs (Schloss und Teile des Parks)
+  veraeusserung_1977: verkauft an Familie Mack aus Waldkirch
+  heutige_nutzung: Europa-Park, Restaurant im Schloss
+  bedeutung_fuer_ort: ehemaliger Wohnsitz der Ortsherren Böcklin, später Freizeitpark-Standort
+GUELTIG_AB: 1442
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: schloss
+BEZEICHNUNG: Balzarenschlösschen
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Ritterstraße
+QUELLE: https://www.rust.de/3292547 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbaut: 1598
+  erbaut_genauigkeit: vermutlich
+  architekt: Philipp Dietrich von Böcklin
+  architekturstil: aufwendig verziertes Fachwerkhaus, Mischung aus Stein- und Holzbau, frühe Renaissance
+  bauherr_ehefamilie: Anna Maria Freiin von Zuckmantel (ältestes elsässisches Adelsgeschlecht)
+  bauherr_verbindung: Philipp Dietrich von Böcklin war Angehöriger eines Nebenzweigs der Boecklinschen Familie
+  bauherr_zeitgleich_werk: errichtete 1598 auch Böcklin'sches Palais an Place St.-Étienne in Strasbourg
+  wappen: Doppelwappen beider Familienschilde über Kellereingang
+  heutige_nutzung: Privatwohnung, nur von außen einsehbar
+GUELTIG_AB: 1598
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: rathaus
+BEZEICHNUNG: Altes Rathaus
+FACETTE: LAGE | GESCHICHTE | INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.rust.de/3292547 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbaut_original: 1844-1845
+  tuermchen_anbau: 1892
+  abriss_grund: Alter
+  abriss_jahr: 1989
+  wiederaufbau: 1989, in bisherigen Maßen
+  sanierung: 2025-2026, aufwendig
+  erhaltener_turm: auf neues Gebäude aufgesetzt
+  nutzung_erdgeschoss: Räume der Volksbank
+  nutzung_obergeschoss_dach: Sachgebiet Tourismus, Marketing, Kultur der Gemeinde
+  nutzung_1_obergeschoss: Bürgersaal für Gemeinderatssitzungen, Trauungen, kulturelle Veranstaltungen
+  bedeutung_fuer_ort: Dienstleistungsgebäude der Gemeinde
+GUELTIG_AB: 1844
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: zunft
+BEZEICHNUNG: Fischerzunft
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.rust.de/leben-in-rust/die-gemeinde/geschichte/im+zeichen+von+fisch+und+pflugschar | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  urlaubliche_erwaehnung_urkundliche_nachweis: erste urkundliche Erwähnung des Ortes weist Rust als Fischerdorf aus
+  gruendung_jahr_dokumentiert: 1583
+  zunftlade_jahreszahl_eingetragen: 1583
+  begruendung_400_jahre_feier: 1983
+  aelteste_zunftordnung_datum: 22. August 1588
+  aelteste_zunftordnung_charakter: Erneuerung einer älteren, nicht mehr aufffindbaren Ordnung
+  vererbung_zunftrecht: an Fischerwitwen und deren Söhne
+  mitgliedschaftsbedingung_alter: 25. Lebensjahr erreicht
+  mitgliedschaftsbedingung_pruefung: Fischerprüfung abgelegt
+  jährliches_ereignis_oktober_name: Fischertag
+  jaehrliches_ereignis_oktober_eroeeffnung: mit Messfeier zu Ehren verstorbener Zunftgenossen
+  zunftvorstand_positionen: Zunftmeister, Zunftrechner, Zunftschreiber, zwei Beisitzer
+  zunftlade_oeffnungsmechanismus: zwei Schlüssel erforderlich (Zunftmeister, Rechner)
+  zunftlade_archiv_aeltester_eintrag: 1425
+  geschichte_konflikte_ab_ende_15jh: Grenzstreitigkeiten mit benachbarten Zünften
+  grenzstreitigkeiten_beschreibung: sehr bewegt
+GUELTIG_AB: 1583
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: fabrik
+BEZEICHNUNG: Zigarrenfabrik Sattler
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.rust.de/3292547 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung_zeitraum: um die Jahrhundertwende (19./20. Jh.)
+  verkauf_jahr: 1905
+  verkauf_kaeufer: Bremer Firma Biermann und Schörling
+  betriebsgruendung_grund: Tabakanbau und -verarbeitung etabliert sich als Haupterwerbsquelle
+  fabrik_anzahl_1934: 1934 gab es sechs Tabakfabriken im Ort
+  bedeutung_fuer_ort: bedeutender Arbeitgeber in Industriephase
+GUELTIG_AB: 1898
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: schule
+FACETTE: LAGE | GESCHICHTE | INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.rust.de/3292547 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  neubau_errichtet: 1910
+  neubau_grund: ursprüngliches Schulhaus zu klein geworden
+  erster_lehrer_urkundlich_erwaehnt: 1651
+  aeltestes_schulhaus_erbaut: 1770
+  aeltestes_schulhaus_grund_aenderung: 100 Jahre später (ca. 1870) zu klein
+  raumbestand_1908: vier Lehrer, drei Klassenzimmer, ein Raum im Rathaus unterrichteten 360 Schüler
+  neubau_1910_erweiterung: Nebengebäude und Turnhalle errichtet, beide Gebäude mit Aula verbunden
+  bedeutung_fuer_ort: Kultureinrichtung für Gemeinde
+GUELTIG_AB: 1651
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: kapelle
+BEZEICHNUNG: St. Josefskapelle
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.rust.de/3292547 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  pfarrer_amtszeit_von_bis: 1886-1917
+  pfarrer_name: Andreas Jerger
+  pfarrer_popularitaet: sehr beliebt
+  pfarrer_kompetenz: verstand viel vom Obstbau, Landwirtschaft und Imkerei
+  pfarrer_gruendungen: zahlreiche Vereine und Einrichtungen, z.B. Kleinkinderbewahranstalt in Rust
+  bauzeit_der_kapelle: 1896-1897
+  baubeschreibung: auf Kosten des Pfarrers gebaut
+  nutzung: Bestattungsort des Pfarrers nach überraschendem Tod
+  gleichzeitige_kirchenaenderungen_pfarrerzeit: Pfarrkirche vergrößert, Turmuhr angebracht, Seitenschiffe angebaut
+GUELTIG_AB: 1896
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: synagoge
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Klarastraße 14
+QUELLE: https://www.rust.de/3292547 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  juden_erste_ansiedlung_zeitraum: vermutlich nach dem Dreißigjährigen Krieg
+  juedische_gemeinde_mitglieder_1852: 245
+  synagoge_errichtet_nach: 1852
+  synagoge_eingeweiht: 1857
+  grund_neubau_1857: Platzmangel der alten Synagoge
+  mitgliederzahl_entwicklung: 1852-1933 stetig sinkend, da Zuzugserlaubnis in Städte bestand
+  reichspogromnacht_datum: 8. November 1938
+  reichspogromnacht_ereignis: Inneneinrichtung von SA-Männern geschändet, aber Gebäude nicht zerstört
+  abriss_jahr: 1964
+  abriss_grund: heftige öffentliche Debatten
+  abriss_falsche_darstellung: Gedenktafel behauptet Zerstörung durch Kriegseinwirkungen
+  rituelles_frauenbad_mikwe: vermutlich vorhanden gewesen, uferseitig auf Rückseite wegen Feindschießen
+GUELTIG_AB: 1852
+GUELTIG_BIS: 1964
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: gedenkstaette
+BEZEICHNUNG: Synagogen-Gedenkstätte
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Ritterstraße
+QUELLE: https://de.wikipedia.org/wiki/Rust_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  errichtet_seit: 1999
+  standort_ehemaliges_gebaeude: ehemaliger Synagogen-Standort
+  bestandteile: drei ehemalige Torbögen der Portale
+  beschriftung: Hüte deinen Fuß wenn du in das Haus Gottes gehst. Er ist nahe zu hören.
+GUELTIG_AB: 1999
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: gasthaus
+BEZEICHNUNG: ehemaliges Gasthaus Sonne
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Kirchgasse
+QUELLE: https://www.rust.de/3292547 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  konzession_nachweisbar_seit: 1835
+  verkauf_an_staat: 1920
+  nutzung_nach_1920: Wohnungen für Grenzbeamte
+  nebennutzung: zeitweise Postagentur
+  heutige_eigentumsform: Privatbesitz
+  namenspatin: dem davor liegenden Platz ihren Namen gegeben
+GUELTIG_AB: 1835
+GUELTIG_BIS: 1920
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: handlung
+BEZEICHNUNG: Eisenwarenhandlung Sigmund Hauser (ehemalig)
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.rust.de/3292547 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  betreiber_original: Sigmund Hauser
+  verkauf_jahr: 1897
+  verkauf_kaeufer: Carl Widenhorn
+  nebennutzung_reichspost: 1871-1917 Reichspost untergebracht
+  nutzung_1984_ab: Gasthaus Alte Schmiede
+GUELTIG_AB: 1897
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: gasthaus
+BEZEICHNUNG: ehemaliges Gasthaus Krone
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Marktplatz (original)
+QUELLE: https://www.rust.de/3292547 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbaut: 1587
+  architektur_beschreibung: prachtvolles Haus
+  urspuengliche_lage: Marktplatz
+  fruehe_nutzung: Gemeindestube vor Erbauung des Alten Rathauses
+  fruehe_nutzung_beschreibung: Schultheiß (Bürgermeister) meist gleichzeitig Wirt
+  nachfolgende_nutzung_bis_1956: Böcklinsche Gutsverwaltung
+  kunstwerk_heiligenfigur: Statue des Heiligen Nepomuk an Hausecke
+  heiligensymbolik: Nepomuk als Brückenheiliger weist auf Lage am Feindschießen hin
+  feindschießen_fluss_bis_mitte_19jh: floss zwischen Gasthaus Ochsen und Verwaltungsgebäude
+GUELTIG_AB: 1587
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: gasthaus
+BEZEICHNUNG: Café Lang (ehemaliges Gasthaus Zur Blume)
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.rust.de/3292547 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruender_jude: Gustav Johl
+  eroeeffnung_erlaubnis: 1872
+  gasthaus_name: Zur Blume
+  betriebsjahe: bis 1938
+  reichspogromnacht_datum: 8. November 1938
+  reichspogromnacht_ereignis: drei einzige noch in Rust lebende erwachsene jüdische Männer nach Dachau deportiert für sechs Wochen
+  konzessionsentzug_folge: danach Konzession entzogen
+  folge_fuer_betreiber: Bernhard Johl (damaliger Blumenwirt) musste aufgeben
+GUELTIG_AB: 1872
+GUELTIG_BIS: 1938
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: flurname
+BEZEICHNUNG: Amerika
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: nördlicher Rand der Gemarkung, grenzend an Kappel
+QUELLE: https://www.rust.de/leben-in-rust/die-gemeinde/geschichte/vom+ruster+amerika | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erstmalige_erwaehnung_dokumentiert: 1828 auf Rheinlaufkarte als Nord-Amerika
+  anlass_benennung_zeitraum: 1816-1817
+  grund_namensgebung_ereignis: Auswanderung nach Amerika infolge Vulkanausbruch Tambora
+  klimakatasrophe_grund: Vulkan Tambora auf Bali April 1815 ausgebrochen
+  schneesommer_jahr: 1816 Jahr ohne Sommer
+  schneesommer_beschreibung: nass-kalter Sommer, Dauerregen 95 Tage Mai-September, Frost August, Rhein über Ufer
+  missernten_folgen: Hunger, Elend, Armut
+  auswandererzahl_rust_geschaetzt: 50-60 Ruster (ca. 3,5 Prozent der damals 1600 Einwohner)
+  auswandererzahl_baden_gesamt: 16-20 000 Badener
+  auswanderer_zielland: Nordamerika
+  auswanderer_zeitraum: 1816-1817, danach Auswanderungsverbot Mai 1817
+  ruerkkehrergruppe_anzahl: zahlreiche
+  rueckkehrer_grund_misserfolg: Betrug durch Schwindler und verbrecherische Agenten, Verlust von Geld in Amsterdam
+  gemeinde_massnahme_rückkeherer: verteilte Landstück am Rande der Gemarkung zur Urbarmachung und Bebauung
+  symbol_christus_kreuz: schlichtes Holzkreuz seit 1828 auf Karte verzeichnet, vermutlich Auswanderung bezogen
+  nachfolge_status_rückkeherer: wurdden Schutzgenossen, nicht vollständige Bürger, viele lebten als arme Leute Jahrzehnte
+GUELTIG_AB: 1816
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: naturschutzgebiet
+BEZEICHNUNG: Taubergießen
+FACETTE: LAGE | GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Rust_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  status: Naturschutzgebiet
+  errichtung_jahr: 1979
+  flussauenlandschaft: eine der wenigen noch erhaltenen Fluss-Auenlandschaften Deutschlands
+  bedeutung_fuer_ort: Ausflugsziel und Freizeitanlage
+GUELTIG_AB: 1979
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: naturschutzgebiet
+BEZEICHNUNG: Elzwiesen
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: (OpenStreetMap-Zeuge genannt, aber im Text nicht erweitert)
+EIGENSCHAFTEN:
+  status: Naturschutzgebiet
+  errichtung_jahr: 1990
+GUELTIG_AB: 1990
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: freizeitpark
+BEZEICHNUNG: Europa-Park
+FACETTE: FREIZEIT | WIRTSCHAFT | INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.rust.de/leben-in-rust/die-gemeinde/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  rang_europa: dritter großer Freizeitpark Europas
+  rang_deutschsprachig: größter Freizeitpark deutschsprachiger Raum
+  rang_saisonal: größter saisonaler Freizeitpark der Welt
+  attraktion_anzahl: über 100 Attraktionen und Shows
+  besucher_jaehrlich: ca. 6 Millionen
+  beschaeftigte_hochsaison_anzahl: über 3000
+  beschaeftigte_hochsaison_herkunft: aus In- und Ausland
+  beschaeftigte_direkt: ca. 3600
+  arbeitsplaetze_indirekt: bis zu 8500 (vor allem in der Region)
+  bedeutung_fuer_ort: einer der größten Arbeitgeber der Region, Haupttourismusziel
+  grundlagen_erwerbung: 1977 erworben von Familie Mack aus Waldkirch
+  grundlagen_vorgaenger: Schloss Balthasar und ehemaliger Besitz
+  angebot_hotels_camping: Hotels, Camping & Caravaning, Tipi-Dorf im Resort
+  kapelle_impark: Norwegische Stabkirche und weitere Kapellen als Ruhestätten
+  restaurant_im_schloss: im Schloss Balthasar
+GUELTIG_AB: 1977
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: bad
+BEZEICHNUNG: Rulantica
+FACETTE: FREIZEIT | INFRA
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.rust.de/leben-in-rust/die-gemeinde/zahlen+und+daten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Erlebnisbad (Wasserpark)
+  eroeffnung_jahr: 2019
+  standort: vor den Toren der Gemeinde
+  bedeutung_fuer_ort: Attraktivität und Tourismusziel
+  bedeutung_tourismus_prognose: mit Europa-Park sichert weitere Aufwärtstrends bei Übernachtungen
+GUELTIG_AB: 2019
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: buergermeister
+BEZEICHNUNG: Dr. Kai-Achim Klare
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.rust.de/leben-in-rust/die-gemeinde/zahlen+und+daten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  amtsantritt: April 2014
+  partei: SPD
+  amtsantritt_vorgaenger: Günter Gorecky (SPD) seit 1990
+  wiederwahl_jahr_2022: 16. Januar 2022
+  wiederwahl_ergebnis_prozent: 96.7
+  wiederwahl_wahlgang: erster Wahlgang
+  amtsauflösung_vorgaenger: Ende 1989
+GUELTIG_AB: 2014
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: wappen
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.rust.de/3292547 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: in gespaltenem Schild vorne in Blau ein pfahlgestellter, linksgewendeter silberner Fisch, hinten in Rot eine goldene Pflugschar
+  symbolik_fisch: Fischerei als Haupterwerbsquelle
+  symbolik_pflugschar: Landwirtschaft als Haupterwerbsquelle
+  symbolik_quelle: Fischerzunft mit Siegel von zwei pfahlweis nach unten schwimmenden Fischen mit Anker
+  herkunft_fischersiegel: Ruster Fischer waren in Zunft organisiert
+  aelteste_wappensiegel_nachweis: 1703
+  wappen_besitzverhaltnis_boecklin: von 1442 bis Anfall an Baden 1806 im Besitz der Familie Böcklin von Böcklinsau
+  wappensymbol_bis_ende_19jh: Pflugschar gestürzt dargestellt, Schild mit Oberwappen (Spangenhelm, Helmdecken, Krone)
+  heutige_fassung_vorschlag: 1898 Generallandesarchiv
+  bedeutung_fuer_ort: erinnert an von Landwirtschaft geprägte Zeit und die beiden Berufsstände (Fischerei und Ackerbau)
+GUELTIG_AB: 1703
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: gemeindepartnerschaft
+BEZEICHNUNG: Marlenheim
+FACETTE: LAGE | POLITIK
+ORTSTITEL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Rust_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  partnerstadt_name: Marlenheim
+  partnerstadt_region: Elsass
+  partnerstadt_land: Frankreich
+  beziehung_typ: Gemeindepartnerschaft
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: fluss
+BEZEICHNUNG: Elz
+FACETTE: LAGE
+ORTSTITEL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Rust_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  flusscharakteristik: fließt durch Rust
+  bedeutung_fuer_ort: naturräumliche Prägung, historische Fischgründe
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: fluss
+BEZEICHNUNG: Rhein
+FACETTE: LAGE | GESCHICHTE | INFRA
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.rust.de/leben-in-rust/die-gemeinde/geschichte/vater+rhein | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_grenze: bildet Grenze zu Frankreich
+  charakter_ursprung: Wildfluss, breites mäandrierendes Band
+  charakter_ursprung_zeitraum: seit Menschengedenken
+  charakter_ursprung_inseln_anzahl: zwischen Hüningen und hessischer Grenze zahlreiche Gießen und Seitenarme bildeten 2.218 Rheininseln
+  wildfluss_probleme: Überschwemmungen bei Hochwasser und Schneeschmelze, Feldverwüstungen, Dorfvernichtungen, Hauptrinnenverlagerung
+  wildfluss_verschlammung: Geröllablagerungen, Flusssohlenerhöhung, Versumpfung
+  regulierung_initiator: Johann Gottfried Tulla (1770-1828), badischer Wasserbauingenieur
+  regulierung_beginn: 1817
+  regulierung_abschluss: 1876, rund 60 Jahre später
+  regulierung_ergebnis_laengenreduktion: Rheinlauf von Basel bis Mannheim um 81 Kilometer gekürzt
+  regulierung_massnahme: durchgehende Hochwasserdämme, Durchstiche von Rheinmäandern
+  rektifikation_taubergiessengebiet_zeitraum: ca. 1850 bis ca. 1872
+  rheinwaeter_amt_gruendung: ab 1877 neu geschaffenes Amt
+  rheinwaeter_aufgaben: Überwachung aller Dämme, Brücken und Schleusen, Morseeinrichtung ab 1920 Telefon
+  wasserwehr_massnahme: für Hochwasserschutz Wasserwehr geschaffen
+  wasserwehr_aufbau: jede Rheingemeinde mehrere Wasserwehrrotten mit je 20 Mann
+  wasserwehr_zustaendigkeit_laenge: 1.7 Kilometer pro Rotte
+  regulierung_folgen_oekonomisch: Fischer verloren Fischgründe, konnten zu Flussbau wechseln, Mannheim Hafen 1840 größter Binnenhafen Deutschlands
+  regulierung_folgen_oekologisch: erhöhte Fließgeschwindigkeit → Eintiefung, südlich Breisach über 10 Meter tiefer Kanal, Austrocknung Flussaue, Grundwassersenkung
+  talwegsregulierung_1907_1930: Niedrigwasserregulierung Straßburg-Sondernheim
+  talwegsregulierung_1931_1956: Regulierung Istein-Straßburg für Großschifffahrt ganzjährig, Einbau Buhnen (75 m Fahrrinne)
+  oberrheinausbau_grand_kanal_alsace: Grand Kanal d'Alsace ab 1928, Versailler Vertrag 1919 Rechtsgrundlage
+  oberrheinausbau_folgen: Basel-Breisach altes Rheimbett umgangen, normale Wasserzufuhr ganz abgeschnitten
+  staustefen_anzahl_1928_1977: zehn Staustufen entstanden
+  restrhein_massnahme: seit 1963 drei feste Schwellen als Hilfswehre gegen Grundwasserspiegelabsenkung
+  altrheinverbund_massnahme: Altrheinzüge Kleiner Rhein und Innerer Rhein angelegt
+  altrheinverbund_problem_schlammschichten: dicke Schlammschichten erschwern Wassereindringung ins Grundwasser
+GUELTIG_AB: 762
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: landwirtschaftliche_nutzung
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.rust.de/leben-in-rust/die-gemeinde/geschichte/im+zeichen+von+fisch+und+pflugschar | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  grundlagen_erwaerung: bedingt durch naturräumliche Voraussetzungen
+  fruehe_feldfruechte: Hanf und Flachs (früheste Handelsgewächse)
+  verdrängung_hanf_flachs_ab: Mitte letztes Jahrhundert (19. Jh.)
+  nachfolgende_feldfruechte: Zuckerrüben und Tabak
+  feldwirtschaft_system_bis_18jh: Dreifelderwirtschaft (Sommerfrucht, Winterfrucht, Brache in steter Regelmäßigkeit)
+  intensivierung_ab: etwa 1760-1780 mit Klee- und Kartoffelanbau
+  viehbewirtschaftung: das ganze Jahr auf die Weide getrieben
+  anbauflaeche_problem: gering wegen vielverzweigtem Rhein und Nebenarmen, Gießen, Bächen
+  rodungen_nachweis_flurnamen: Reuthe, Unter der Reuthe, Münzreuthe, Neugländ, Stockfeld
+GUELTIG_AB: 762
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: pflanze
+BEZEICHNUNG: Hanf
+FACETTE: ALLTAG | GESCHICHTE
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.rust.de/leben-in-rust/die-gemeinde/geschichte/im+zeichen+von+fisch+und+pflugschar | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  nutzung: Fasern und ölhaltige Früchte
+  herkunft: nördliches Zentralasien
+  systematik: Familie der Brennnesselgewächse
+  kraut: einjährig, bildet einen Stängel
+  wuchshoehe: bis zu 3,5 Meter je nach Sorte
+  geschlecht: zweihäusig (männlich Fimmel/Femmel, weiblich Mastel)
+  anbau_zeitpunkt: Mai
+  wachstum_charakter: sehr schnell bei Sommerwärme (Redensart: wächst wie Hanf)
+  reife_zeitpunkt_durchschnitt: zweite Augusthälfte
+  reife_maennlich_vortag: etwa 100 Tage nach Aussaat
+  reife_weiblich_maennlich_verzoegerung: 2-3 Wochen später
+  ernte_hanf_fasernutzung: nach Abblühen männliche Pflanze, nach Abwerfen vergilbter Blätter
+  ernte_maennlich_femmel_zuerst_reif: werden zuerst reif
+  ernte_weiblich_gauz_gruen: noch völlig grün bei Ernte des Fimmels, teilweise erst Oktober geerntet
+  ernte_methode: Herausziehen (liechen)
+  ernte_arbeitsteilung_frauen: gingen voraus, rissen dünnere Stängel heraus (Spinnhanf)
+  ernte_arbeitsteilung_maenner: Stärkere Exemplare (mit Fingerschutz)
+  verarbeitung_erste_schritte: Fäulnis- bzw. Gärprozess (Rötze) in Teichen oder gestauten Wasserläufen
+  verarbeitung_bemaentelung: unter Bohlen (Erlenholz) mit Rötzsteinen beschwert, völlig untergetaucht
+  verarbeitung_rauenzeitpunkt: nach einer Woche Oberflächen-Grünschicht abstrippbar, sonst verrötzt
+  verarbeitung_trocknung: Schauben aufgebunden auf Acker
+  verarbeitung_darren_methode: Hanfdarren - rechteckige Gruben mit grünen Pfählen (Rost), Feuer darunter
+  verarbeitung_danach_schleifen: Stängel gebrochen, mit Däumling groben Fasern abgeschlenzt
+  verarbeitung_grob_hanf_nutzen: zu Bündeln gedreht, nach Gewicht verkauft für Seile und Säcke
+  verarbeitung_hanfbreche: zwei Längshölzer
+  verarbeitung_knitsche: drei Längshölzer
+  verarbeitung_hechel_erste: Grobbrechhanf mit Hanfbreche und Knitsche (Frauen)
+  verarbeitung_hechel_zweite: Hechel - Brett mit Nägeln (Grob- und Feinhechel), Faserbündel Riste
+  verarbeitung_haendel_weiteres: erste Riste lang, beim nochmaligen Auskämmen kurze Riste, Rest-Faserreste Kuder (Werg)
+  verarbeitung_maschinelle_plauel: Wasserradantrieb, Zapfwelle mit Holzzapfen, heben und senken Eichenbalken
+  verarbeitung_maschinelle_hanfreibe: Wasserradantrieb, glockenförmiger schwerer Stein läuft auf Hanfbett
+  verarbeitung_gemeindlich: Gemeinde Rust besaß Plauel und Hanfreibe (ab 1434)
+  verarbeitung_boecklin_einrichtungen: Ortsherren Böcklins besaßen ebenfalls Plauel und Hanfreibe
+  verarbeitung_boecklin_1759_verpachtung: herrschaftliche Hanfreibe an Matthäus Metzger verliehen (40 Gulden Zins/Jahr)
+  verarbeitung_boecklin_1783_deklaration: Franz Friedrich Sigmund Böcklin nennt Plauelmatte
+  verarbeitung_flurname_blaumatte: von Hanfplauel-Standort stammend (nicht von Farbe blau)
+  verarbeitung_lagerung: Gemeindliche Einrichtungen bei der Mühle, herrschaftliche im Bereich heutige Blaumatte
+  verarbeitung_abschluss: letzte Feinhechel zum Ordnen der Fasern
+  nutzung_produktion: lange Fasern → feines Leinengewebe, kurze Fasern → Zwillich
+  nutzung_vermarktung: Gewebe auf Markt Ettenheim, unbearbeiteter Faserstoff und fertig gesponnenes Garn verkauft
+  verbreitung_19jh_anzahl_hanfreezen_1874: 70 Hanfreezen allein im Gewann Allmend auf Flurkarte 1874
+  bedeutung_fuer_ort: früheste Handelsgewächs bis Mitte 19. Jahrhundert, großer wirtschaftlicher Stellenwert
+GUELTIG_AB: Mittelalter
+GUELTIG_BIS: Mitte 19. Jahrhundert
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: pflanze
+BEZEICHNUNG: Tabak
+FACETTE: ALLTAG | GESCHICHTE
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.rust.de/3292547 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  anbau_beginn: erste Orte Mittelbaden (Rust unter ersten)
+  anbau_motivation: Hanf- und Rübenanbau verdrängt (Verarbeitung langwierig, wenig kostendeckend)
+  anbau_anreiz: kostenlose Tabaksamen, Verkaufsprämien für Landwirte
+  anbau_durchbruch_1779: fast die Hälfte aller Erwachsenen in Tabakindustrie beschäftigt
+  anbau_arbeitskraefte: meist Frauen und Mädchen
+  verarbeitung_fabrik_beginnn: Anfang 19. Jahrhundert mehrere Fabriken siedelten sich an
+  verarbeitung_fabrik_ende_kaiserreich: um Jahrhundertwende u.a. Zigarrenfabrik Sattler
+  verarbeitung_fabrik_max_1934: 1934 sechs Tabakfabriken im Ort
+  bedeutung_fuer_ort: neue Haupterwerbsquelle nach Hanf
+GUELTIG_AB: Ende 18. Jahrhundert
+GUELTIG_BIS: Mitte 20. Jahrhundert
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: personengruppe
+BEZEICHNUNG: Klosner (Einsiedler)
+FACETTE: LAGE | GESCHICHTE
+ORTSTITEL_BEZUG: Klosgarten
+QUELLE: https://www.rust.de/3292547 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: besondere Einsiedler, die sich lange Zeit oder lebenslänglich in eine Zelle (Klose) einschließen und teilweise einmauern ließen
+  standort_zellen: immer unmittelbar Nähe kirchlichem Gebäude
+  partizipation_gottesdienst_maeuerdurchbruch: kleiner Mauerdurchbruch erlaubte Teilnahme am Gottesdienst
+  versorgung_maeuerdurchbruch: mit Lebensnotwendigem versorgt durch Mauerdurchbruch
+  geschlecht_rust: vermutlich nur Frauen
+  betrieb_zeitspanne: bis 1494 in Rust
+  heutige_location_nutzung: Platz dient als Veranstaltungsstätte, Konzerte und Aufführungen
+GUELTIG_AB: Mittelalter
+GUELTIG_BIS: 1494
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: ortsname
+FACETTE: LAGE | GESCHICHTE
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.rust.de/leben-in-rust/die-gemeinde/geschichte/ortsname | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Rust - ein gar seltener Ortsname
+  deutung_1_roman_ansiedlung: von romana villa rustica (römische Militärstationen, Veteranensiedlung)
+  deutung_1_quelle: Baron Ruprecht Freiherr von Böcklinsau
+  deutung_2_lateinisch: rusticus (ländlich, bäuerlich) von Emil Sattler
+  deutung_2_quelle: Emil Sattler
+  deutung_3_tree_grenzbaum: Rüster (Ulme) als Grenzbaum, historische Grenzlage gegen Breisgau
+  deutung_3_quelle: Fritz Langenbeck
+  deutung_4_mittelhochdeutsch: rust - mittelhochdeutsch rust, niederdeutsch rest (Rast)
+  deutung_4_quelle: Ernst Förstemann (Altdeutsches Namenbuch)
+  deutung_wahrscheinlich: von Rüster (Ulme) am wahrscheinlichsten
+  deutung_sprachwissenschaftlich: althochdeutsch ruzboum → mittelhochdeutsch ruost → Rüster (dialektale Länge und Diphtongierung erhalten)
+  deutung_eddo_testament: bereits im Eddo-Testament 762 Ruostein und Ruostien geschrieben
+  deutung_alternative_moeglichkeit: Wortstamm ruz (fließen) bezogen auf Fließen von Wasser, Flussniederung, Lage an Wasserläufen
+  deutung_alternative_begruendung: Landschaft noch beträchtlich mehr von Wasserläufen durchzogen in geschichtlicher Zeit
+  deutung_alternative_beispiele: norwegischer Weiler Rust auch am Wasser, österreichisches Rust am Neusiedler See mit Schilfverarbeitung
+  deutung_alternative_quelle: Hans Bahlows Deutsches Namenslexikon: Rust = Flurname Röhricht Schilficht, Schilf nur in wasserreichen Gegenden
+GUELTIG_AB: 762
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Autobahn Ausfahrt
+FACETTE: INFRA
+ORTSTITEL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Rust_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  ausffahrt_nummer: 57b
+  autobahn: Bundesautobahn 5 (Hattenbacher Dreieck–Weil am Rhein)
+  seit_jahr: 2002
+  bedeutung_fuer_ort: Zufahrtsverbindung zu Europa-Park
+GUELTIG_AB: 2002
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Fernbahn-Haltestelle Ringsheim
+FACETTE: INFRA
+ORTSTITEL_BEZUG: Ringsheim (ca. 2 km entfernt)
+QUELLE: https://de.wikipedia.org/wiki/Rust_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  nächster_bahnhalt: Ringsheim
+  entfernung_rust_bahnhalt: ca. 2 Kilometer
+  verbindung_zug: EuroCity-Express mit Fernverkehr
+  zweck_verbindung: Anbindung des Europa-Parks
+  bedeutung_fuer_ort: Zuganbindung für Tourismus
+GUELTIG_AB: unbekannt
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BESCHNUNG: Fernbusverbindung FlixBus
+FACETTE: INFRA
+ORTSTITEL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Rust_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  unternehmen: FlixBus
+  strecke: Freiburg–Straßburg–Karlsruhe
+  haltestelle_rust: ja
+  bedeutung_fuer_ort: Fernverkehrsanbindung
+GUELTIG_AB: unbekannt
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Fähre Kappel-Grafenhausen nach Rhinau
+FACETTE: INFRA
+ORTSTITEL_BEZUG: Nachbargemeinde Kappel
+QUELLE: https://de.wikipedia.org/wiki/Rust_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  nächster_rheinuebergang: Fähre
+  entfernung_von_rust: ca. 5 Kilometer
+  zieldestination: Rhinau (Frankreich)
+  betrieb: gratis
+  bedeutung_fuer_ort: Rhein-Querung
+GUELTIG_AB: unbekannt
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85

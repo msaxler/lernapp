@@ -1,0 +1,888 @@
+ZIELORT: Neu-Ulm (Stadt)
+LAGE: 2 km südlich von Ulm (Luftlinie, Ortsmitte zu Stadtmitte)
+ARTIKEL: Neu-Ulm
+
+GRUNDDATEN:
+  landkreis: Neu-Ulm  [dewiki Infobox]
+  bundesland: Bayern  [dewiki Infobox]
+  einwohner: 62.843  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 80,99 | 80,95  [Wikidata P2046; Altbestand staedte.json]
+  dichte_ew_km2: 776  [berechnet aus Einwohner und Fläche]
+  kfz: NU (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 474 | 471  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json; Altbestand geo.sqlite (GeoNames 2863941)]
+  naechste_grossstadt: Ulm, 2 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  km_landeshauptstadt: München, 120 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json)]
+  bahnhof: Bahnhof Burlafingen, Finningerstraße, Neu-Ulm  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  plz: 89231, 89233  [Wikidata P281]
+  vorwahl: 07307, 07308, 0731  [Wikidata P473]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: CSU 32,1 %, AfD 18,8 %, GRÜNE 14 %, SPD 13,5 %, Die Linke 7,3 %; Wahlbeteiligung 82 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 84,3 % im Bundesland (Ort 82 %, Abstand 2,3 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+  buergermeister: Katrin Albsteiger (CSU) — AKTUALITÄT NICHT GEPRÜFT  [dewiki Infobox, Stand 2026-10-08]
+  partnerstaedte: Bois-Colombes, Meiningen, Trissino, New Ulm  [Wikidata P190]
+
+ZEUGEN (OpenStreetMap, Gemeindegrenze; belegt nur, dass es die Sache gibt):
+  Aussicht: Donau KKH
+  Aussicht: Maxplatz
+  Aussicht: Aussichtspunkt Holzschwang
+  Bahnhof: Neu-Ulm
+  Bahnhof: Finningerstraße
+  Bahnhof: Gerlenhofen
+  Kultur: Theater Neu-Ulm
+  Kultur: Dietrich Theater
+  Kultur: Florian Zimmer Theater (seit 2022)
+  Burg/Denkmal: Gefallenendenkmal (seit 1932)
+  Burg/Denkmal: Caponniere 8
+  Burg/Denkmal: Kriegsopfer-Gedenkstätte
+  Burg/Denkmal: Kriegsopfer-Denkmal
+  Burg/Denkmal: Kriegerdenkmal Reutti
+  Burg/Denkmal: Daniel Bissinger (seit 2015)
+  Burg/Denkmal: Alfred Neuburger (seit 2015)
+  Burg/Denkmal: Siegmund Liebermann (seit 2015)
+  Museum: Heimatmuseum Pfuhl
+  Museum: Galerie im Venet-Haus
+  Museum: Kunstzone
+  Museum: Edwin-Scharff-Museum
+  Museum: Walther Collection
+  Sportstätte: Snooker Club (billiards)
+  Sportstätte: Fitgroup
+  Sportstätte: BodyNumber1 (gymnastics)
+  Sportstätte: Personaltraining Jürgen Grabosch (gymnastics)
+  Sportstätte: Taekwondo - Varol (taekwondo)
+  Sportstätte: Einstein Boulderhalle Neu-Ulm (seit 2023, climbing)
+  Gipfel: Kapellenberg (491 m)
+  Gipfel: Hahnenberg (525 m)
+  Gipfel: Mittelberg (544 m)
+  Gipfel: Buchberg (494 m)
+  Gipfel: Rosenberg (503 m)
+  Gipfel: Kugelberg (505 m)
+  Freizeit: Fiat G.91 (seit 1976)
+  Freizeit: Blacklight Arena (miniature golf)
+  Freizeit: TSV Pfuhl (soccer)
+  Freizeit: Proviantmagazin III
+  Freizeit: Eispiste (seit 1975, ice skating)
+  Freizeit: Eishalle (seit 1990, ice skating)
+  Freizeit: Wasserturm / ehem. Kriegspulvermagazin II
+  Freizeit: Caponniere 4
+  Klinik: Arthros Klinik
+  Klinik: Donauklinik
+  Betrieb: Welte Rohrbiegetechnik GmbH
+  Betrieb: Liebherr-Betonpumpen GmbH
+  Betrieb: Digitaldruck leibi.de
+  Betrieb: Transformatorenwerkstätte
+  Betrieb: JS Zerspanungstechnik
+  Betrieb: Akten- und Datenvernichtung Ulm GmbH
+  Betrieb: Weyhmüller
+  Betrieb: Pfersich Alfred GmbH & Co. KG
+  Bildung: Hochschule Neu-Ulm - Gebäude E
+  Bildung: Hochschule Neu-Ulm - Gebäude I
+  Bildung: Hochschule Neu-Ulm
+  Bad: Donaubad Freibad
+  Bad: Donaubad (seit 1999, swimming)
+  Bad: Schwimmerbecken (swimming)
+  Bad: Sprungbecken (swimming)
+  Bad: Kleinkinderbecken (swimming)
+  Bad: Thermal-Außenbecken (swimming)
+  Bad: Pfuhler Badesee (swimming)
+  Bad: Erlebnisbecken (swimming)
+  Gewässer: Donau
+  Gewässer: Iller
+  Schutzgebiet: Biotop am Polstermähder
+  Schutzgebiet: Pfingstengrieß
+  Schutzgebiet: Fischerhausen
+  Radweg: Iller-Radweg
+  Radweg: Oberschwaben-Allgäu-Radweg (365 km)
+
+PLAN:
+  Karte 1: FACETTE ALLTAG (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 2
+  Karte 2: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 3
+  Karte 3: FACETTE FREIZEIT (Ersatz: ALLTAG), Geschichte, A, wahre Option an Stelle 4
+  Karte 4: FACETTE INFRA (Ersatz: LAGE), Geschichte, D, wahre Option an Stelle 1
+  Karte 5: FACETTE LAGE (Ersatz: GESCHICHTE), Geschichte, A, wahre Option an Stelle 2
+  Karte 6: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, B, Lüge an Stelle 3
+  Karte 7: FACETTE INFRA, Klassiker, EIGENSCHAFT einwohner: Einwohnerzahl (Ersatz: Fläche der Gemarkung), C, wahre Spanne an Stelle 4
+  Zusatzkarten 8 bis 10 (nur wenn FAKTEN es hergeben): je ein weiteres Charakteristikum, Facette frei, Familie A, B oder D, auf einem bisher ungenutzten Fakt; Stelle der Lösung frei, aber anders als bei der Karte davor
+
+LETZTER_PIN: Ulm (Stadt)
+  einwohner: 130.288  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 118,68  [Wikidata P2046; Altbestand staedte.json]
+  kfz: UL (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 481 | 478 | 480  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json; Altbestand geo.sqlite (GeoNames 2820256)]
+  naechste_grossstadt: Ulm, 0 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  ersterwaehnung: 854  [Wikidata P1249; Altbestand geschichte.json]
+  bahnhof: Bahnhof Ulm-Söflingen, Friedrich-Ebert-Straße, Ulm Ost, Ulm Rangierbahnhof, Ulm Umschlagbahnhof, Ulm-Donautal  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: CDU 27 %, GRÜNE 20 %, SPD 16,5 %, AfD 14 %, Die Linke 9,5 %, FDP 5,2 %; Wahlbeteiligung 83,5 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 83,4 % im Bundesland (Ort 83,5 %, Abstand 0,1 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+
+FAHRT: Wiehre, Waldsee, Altstadt, Stühlinger, Neuburg, Herdern, Zähringen, Brühl, Oberau, Haslach, Sankt Georgen, Vauban, Weingarten, Betzenhausen, Mooswald, Landwasser, Lehen, Rieselfeld, Dietenbach, Opfingen, Tiengen, Munzingen, Waltershofen, Ebnet, Littenweiler, Kappel, Merzhausen, Au, Horben, Günterstal, Ebringen, Schallstadt, Bad Krozingen, Staufen, Heitersheim, Müllheim, Waldkirch, Hochdorf, Gundelfingen, Denzlingen, Glottertal, March, Umkirch, Gottenheim, Merdingen, Bötzingen, Eichstetten, Vörstetten, Reute, Teningen, Bahlingen, Riegel, Endingen, Ihringen, Vogtsburg, Oberrotweil, Achkarren, Burkheim, Bischoffingen, Bickensohl, Oberbergen, Schelingen, Sasbach, Leiselheim, Wyhl, Forchheim, Breisach, Gündlingen, Niederrimsingen, Oberrimsingen, Kirchzarten, Stegen, St. Peter, St. Märgen, Oberried, Buchenbach, Höllental, Hinterzarten, Breitnau, Titisee, Titisee-Neustadt, Feldberg, Schluchsee, Lenzkirch, Eisenbach, Friedenweiler, Löffingen, Bräunlingen, Hüfingen, Donaueschingen, Bad Dürrheim, Villingen-Schwenningen, Tuningen, Rottweil, Oberndorf am Neckar, Sulz am Neckar, Empfingen, Horb am Neckar, Eutingen im Gäu, Bondorf, Gäufelden, Herrenberg, Kayh, Altingen, Breitenholz, Entringen, Pfäffingen, Poltringen, Reusten, Ammerbuch, Tübingen, Unterjesingen, Hagelloch, Weststadt, Waldhäuser Ost, Bebenhausen, Lustnau, Pfrondorf, Südstadt, Derendingen, Weilheim, Kilchberg, Bühl, Hirschau, Dettenhausen, Kirchentellinsfurt, Kusterdingen, Gomaringen, Dußlingen, Wurmlingen, Rottenburg am Neckar, Starzach, Emmendingen, Kenzingen, Herbolzheim, Ringsheim, Rust, Ettenheim, Mahlberg, Kippenheim, Lahr, Friesenheim, Hohberg, Offenburg, Appenweier, Renchen, Achern, Ottersweier, Bühl, Sinzheim, Baden-Baden, Rastatt, Muggensturm, Durmersheim, Ettlingen, Karlsruhe, Weingarten, Stutensee, Graben-Neudorf, Waghäusel, Hockenheim, Schwetzingen, Mannheim, Ladenburg, Weinheim, Laudenbach, Heppenheim, Bensheim, Zwingenberg, Seeheim-Jugenheim, Darmstadt, Langen, Neu-Isenburg, Frankfurt am Main, Rüsselsheim, Weiterstadt, Groß-Gerau, Bischofsheim, Mainz, Wiesbaden, Walluf, Eltville am Rhein, Oestrich-Winkel, Geisenheim, Rüdesheim am Rhein, Lorch, Kaub, St. Goarshausen, Kestert, Kamp-Bornhofen, Osterspai, Braubach, Lahnstein, Vallendar, Andernach, Weißenthurm, Koblenz, Rhens, Spay, Boppard, St. Goar, Oberwesel, Bacharach, Niederheimbach, Trechtingshausen, Bingen, Ingelheim, Alzey, Bodenheim, Nackenheim, Nierstein, Oppenheim, Guntersblum, Osthofen, Worms, Frankenthal, Ludwigshafen, Speyer, Landau, Bruchsal, Knittlingen, Maulbronn, Illingen, Vaihingen an der Enz, Ludwigsburg, Karlsbad, Remchingen, Pforzheim, Niefern-Öschelbronn, Wurmberg, Heimsheim, Rutesheim, Leonberg, Sindelfingen, Leinfelden-Echterdingen, Stuttgart, Esslingen am Neckar, Ostfildern, Denkendorf, Wendlingen am Neckar, Plochingen, Kirchheim unter Teck, Weilheim an der Teck, Aichelberg, Ebersbach an der Fils, Uhingen, Göppingen, Eislingen/Fils, Süßen, Gingen an der Fils, Kuchen, Gruibingen, Mühlhausen im Täle, Drackenstein, Geislingen an der Steige, Merklingen, Nellingen, Amstetten, Dornstadt, Ulm, Neu-Ulm, Elchingen, Nersingen, Leipheim, Günzburg, Offingen, Burgau, Jettingen-Scheppach, Zusmarshausen, Horgau, Dinkelscherben, Adelsried, Gessertshausen, Diedorf, Neusäß, Gersthofen, Augsburg, Friedberg, Kissing, Mering, Dasing, Adelzhausen, Odelzhausen, Althegnenberg, Mammendorf, Mammendorf, Maisach, Sulzemoos, Bergkirchen, Olching, Gröbenzell, Dachau, Karlsfeld, Pasing, München, Geisingen, Immendingen, Engen, Singen, Radolfzell am Bodensee, Stockach, Bodman-Ludwigshafen, Überlingen, Uhldingen-Mühlhofen, Meersburg, Friedrichshafen, Eriskirch, Langenargen, Kressbronn am Bodensee, Nonnenhorn, Wasserburg (Bodensee), Lindau, Sigmarszell, Hergatz, Wangen im Allgäu, Leutkirch im Allgäu, Aitrach, Memmingen, Mindelheim, Türkheim, Bad Wörishofen, Buchloe, Igling, Landsberg am Lech, Greifenberg, Inning am Ammersee, Wörthsee, Gilching, Germering, Eching, Neufahrn bei Freising, Hallbergmoos, Freising, Moosburg an der Isar, Allershausen, Kranzberg, Würzburg, Veitshöchheim, Thüngersheim, Zellingen, Himmelstadt, Karlstadt, Gemünden am Main, Lohr am Main, Partenstein, Heigenbrücken, Laufach, Hösbach, Goldbach, Aschaffenburg, Kahl am Main, Großkrotzenburg, Hanau, Maintal, Offenbach am Main, Kist, Helmstadt, Marktheidenfeld, Wertheim, Weibersbrunn, Stockstadt am Main, Seligenstadt, Obertshausen, Kelsterbach, Raunheim, Niedernhausen, Idstein, Hünfelden, Limburg an der Lahn, Elz, Diez, Montabaur, Heiligenroth, Ransbach-Baumbach, Höhr-Grenzhausen, Bad Breisig, Sinzig, Remagen, Bonn, Bornheim, Brühl, Hürth, Köln, Leverkusen, Langenfeld, Düsseldorf, Ratingen, Duisburg, Mülheim an der Ruhr, Essen, Gelsenkirchen, Bochum, Dortmund, Kamen, Hamm, Ahlen, Oelde, Rheda-Wiedenbrück, Gütersloh, Bielefeld, Herford, Löhne, Bad Oeynhausen, Porta Westfalica, Minden, Bückeburg, Stadthagen, Haste, Wunstorf, Seelze, Hannover, Lehrte, Uetze, Meinersen, Leiferde, Gifhorn, Calberlah, Wolfsburg, Oebisfelde-Weferlingen, Miesterhorst, Mieste, Solpke, Gardelegen, Jävenitz, Uchtspringe, Vinzelberg, Stendal, Staffelde, Tangermünde, Hämerten, Schönhausen, Großwudicke, Rathenow, Nennhausen, Wustermark, Dallgow-Döberitz, Falkensee, Berlin, Spandau, Moabit, Mitte, Friedrichshain, Runkel, Weilburg, Löhnberg, Leun, Solms, Wetzlar, Lahnau, Gießen, Reiskirchen, Grünberg, Homberg (Ohm), Alsfeld, Kirchheim, Niederaula, Bad Hersfeld, Friedewald, Wildeck, Gerstungen, Herleshausen, Eisenach, Waltershausen, Gotha, Nesse-Apfelstädt, Weimar, Jena, Stadtroda, Hermsdorf, Eisenberg, Weißenfels, Bad Dürrenberg, Schkeuditz, Landsberg, Dessau-Roßlau, Coswig (Anhalt), Niemegk, Beelitz, Michendorf, Potsdam, Werder (Havel), Groß Kreutz, Brandenburg an der Havel, Kirchmöser, Wusterwitz, Genthin, Güsen, Burg, Möser, Biederitz, Magdeburg, Niederndodeleben, Eilsleben, Marienborn, Helmstedt, Süpplingen, Königslutter am Elm, Braunschweig, Vechelde, Peine, Rheinbrohl, Leubsdorf, Unkel, Erpel, Bad Honnef, Königswinter, Troisdorf, Neustadt (Wied), Windhagen, Vettelschoß, Asbach, Hennef, Sankt Augustin, Siegburg, Lohmar, Rösrath, Leichlingen, Solingen, Hilden, Haan, Erkrath, Mettmann, Wülfrath, Wuppertal, Velbert, Heiligenhaus, Hattingen, Heisingen, Neuwied, Altwied, Rengsdorf, Niederbieber, Segendorf, Datzeroth, Niederbreitbach, Oberbieber, Melsbach, Hardert, Ehlscheid, Kurtscheid, Roßbach, Hausen (Wied), Bonefeld, Straßenhaus, Oberhonnefeld-Gierend, Willroth, Horhausen, Hümmerich, Krunkel, Breitscheid, Kloster Marienhaus, Wolfenacker, Kupferdreh, Überruhr, Bergerhausen, Rellinghausen, Stadtwald, Fischlaken, Werden, Burgaltendorf, Steele, Byfang, Rüttenscheid, Bredeney, Huttrop, Kettwig, Schuir, Heidhausen, Haarzopf, Margarethenhöhe, Südostviertel, Freisenbruch, Langenhagen, Isernhagen, Burgwedel, Adelheidsdorf, Celle, Hambühren, Winsen (Aller), Wietze, Nienhagen, Wathlingen, Wienhausen, Lachendorf, Eschede, Bergen, Südheide, Faßberg
+
+FAKTEN (Zielort Neu-Ulm):
+ID: 109-neu-ulm/001
+ENTITÄT: ort
+FACETTE: LAGE
+ORTSTEIL_BEZUG: (keiner)
+QUELLE: https://de.wikipedia.org/wiki/Neu-Ulm | Wikipedia
+EIGENSCHAFTEN:
+  lage: Bayern, Westgrenze, rechtes Donauufer gegenüber Ulm (Baden-Württemberg)
+  region: Regierungsbezirk Schwaben
+  nachbarstadt: Ulm
+  doppelstadt_mit: Ulm
+  einwohner: 62843
+  flaeche: 8099
+  flaeche_einheit: ha
+  bestandteile: 14 Stadtteile
+  seit_wann: 1811
+  status: Große Kreisstadt, Verwaltungssitz Landkreis Neu-Ulm
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 109-neu-ulm/002
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: (keiner)
+QUELLE: https://nu.neu-ulm.de/stadt-politik/stadtinfo/historie | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung_datum: 1811-04-22
+  grund_gruendung: strategisch wichtige Lage vor Herdbrücke nach Ulm, Grenzziehung Donaumitte nach Vertrag 1810
+  gruender: Karl Ernst von Gravenreuth
+  erstname_in_akten: 1814
+  stadterhebung_datum: 1869-09-29
+  stadterhebung_durch: König Ludwig II.
+GUELTIG_AB: 1811
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 109-neu-ulm/003
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: (keiner)
+QUELLE: https://nu.neu-ulm.de/stadt-politik/stadtinfo/historie | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Zwischen 1934 und 1945 hatte die Stadt wieder eine Garnison. Im Dezember 1944 und März 1945 erfolgten schwere Bombenangriffen, die 80 Prozent aller Gebäude zerstörten. Alle Brücken über die Donau wurden gesprengt. 169 Männer und 125 Frauen aus Neu-Ulm verloren ihr Leben.
+  zerstoerung_prozent: 80
+  bombenangriffe: Dezember 1944, März 1945
+  todesopfer_zivilisten: 294
+  todesopfer_soldaten: 757 (gefallen oder vermisst)
+  endbestand_einwohner_1945: 9590
+  bestand_vor_krieg: 14571
+GUELTIG_AB: 1944
+GUELTIG_BIS: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.94
+---
+ID: 109-neu-ulm/004
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: (keiner)
+QUELLE: https://de.wikipedia.org/wiki/Neu-Ulm | Wikipedia
+EIGENSCHAFTEN:
+  us_garnison_start: 1951
+  us_garnison_ende: 1991
+  anmerkung_us_zeit: Von 1983 bis 1991 waren Pershing-II-Raketen mit Atomsprengköpfen stationiert
+GUELTIG_AB: 1951
+GUELTIG_BIS: 1991
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 109-neu-ulm/005
+ENTITÄT: ort
+FACETTE: INFRASTRUKTUR
+ORTSTEIL_BEZUG: (keiner)
+QUELLE: https://nu.neu-ulm.de/stadt-politik/stadtinfo/historie | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eisenbahnverbindung_augsburg: 1853
+  eisenbahnverbindung_stuttgart: 1854
+  straßenbahnlinie_ulm_neu_ulm: 1897
+  bahnhof_umbau_projekt: Neu-Ulm 21
+  bahnhof_tieferlegung: 2007-11-24
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 109-neu-ulm/006
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Wasserturm
+FACETTE: INFRASTRUKTUR
+ORTSTEIL_BEZUG: (keiner - Stadtmitte, Kollmannspark)
+QUELLE: https://nu.neu-ulm.de/stadt-politik/stadtinfo/historie | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1900
+  hoehe: 47
+  hoehe_einheit: m
+  bedeutung_fuer_ort: Wahrzeichen der Stadt Neu-Ulm
+  zweck: Sicherung der städtischen Wasserversorgung
+  umgebung: Kollmannspark (seit 1910), Veranstaltungsort des alljährlichen Familienfestes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 109-neu-ulm/007
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Bundesfestung Ulm (Neu-Ulm-Teil)
+FACETTE: LAGE
+ORTSTEIL_BEZUG: (keiner)
+QUELLE: https://de.wikipedia.org/wiki/Neu-Ulm | Wikipedia
+EIGENSCHAFTEN:
+  beschluss: 1841 (Frankfurter Bundesversammlung)
+  baubeginn: 1844
+  bauende: 1859
+  anmerkung: 12,5 km lange Anlage, zentrale süddeutsche Verteidigungs-, Nachschub- und Rückzugsanlage des Deutschen Bundes, Brückenkopf auf bayerischer Seite
+  erhaltungsgrad: etwa die Hälfte in Neu-Ulm erhalten
+  festungsweg: seit 2009 errichtet mit 10 Stationen auf Neu-Ulmer Seite
+GUELTIG_AB: 1842
+GUELTIG_BIS: 1859
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.93
+---
+ID: 109-neu-ulm/008
+ENTITÄT: charakteristikum
+BEZEICHNUNG: St. Johann Baptist
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: (keiner - Stadtmitte)
+QUELLE: https://nu.neu-ulm.de/neu-ulm-erleben/tourismus/sehenswert | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr_original: 1860
+  stil_original: neoromanisch
+  architekt_original: Georg Freiherr v. Stengel
+  umbau_baujahr: 1922-1927
+  umbau_architekt: Dominikus Böhm
+  stil_nach_umbau: expressionistischer Sakralbau
+  bedeutung: erstes Gotteshaus in Neu-Ulm, einer der wichtigsten expressionistischen Sakralbauten in Deutschland, Kriegsgedächtniskirche
+  material_nach_umbau: Ziegel und Kalksteine von abgebrochenen Festungsteilen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.94
+---
+ID: 109-neu-ulm/009
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Donaubad
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Weststadt
+QUELLE: https://nu.neu-ulm.de/stadt-politik/stadtinfo/stadtteile | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Erlebnisbad mit Sauna und Thermalbereich, Freibad, Eislaufanlage
+  bedeutung_fuer_ort: große Auswahl an Freizeitmöglichkeit für die Stadt
+  standort_stadtteil: Weststadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 109-neu-ulm/010
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Edwin-Scharff-Haus
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: (keiner - an der Donau)
+QUELLE: https://nu.neu-ulm.de/stadt-politik/stadtinfo/historie | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1977
+  typ: Kultur- und Tagungszentrum
+  architekten: Bernhard von Busse, U. Kraus (München)
+  lage: direkt an der Donau
+  ausstattung: Säle für Veranstaltungen, Hotel, Restaurant
+  preis: 1979 vom Bund Deutscher Architekten prämiert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 109-neu-ulm/011
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Edwin Scharff Museum
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: (keiner - Stadtmitte, Petrusplatz)
+QUELLE: https://de.wikipedia.org/wiki/Neu-Ulm | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 1999
+  schwerpunkt: Werk des Bildhauers Edwin Scharff (1887-1955)
+  sammlung: Gemälde, Zeichnungen, Aquarelle, Plastiken
+  zusammenhang: Kindermuseum Bayerns in kommunaler Trägerschaft seit 2009
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 109-neu-ulm/012
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Theater Neu-Ulm
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: (keiner - Stadtmitte)
+QUELLE: https://de.wikipedia.org/wiki/Neu-Ulm | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1994
+  status_seit: 1997
+  typ: professionelle Bühne
+  verband_mitgliedschaft: Verband Freie Darstellende Künste Bayern e.V.
+  spielstätte_standort: Hermann-Köhl-Straße 3 (Theaterplatz)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 109-neu-ulm/013
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Hochschule Neu-Ulm (HNU)
+FACETTE: INFRASTRUKTUR
+ORTSTEIL_BEZUG: Ludwigsfeld (Wiley-Areal)
+QUELLE: https://de.wikipedia.org/wiki/Neu-Ulm | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1994
+  status_1998: eigenständige Fachhochschule
+  status_seit_2008: Hochschule für angewandte Wissenschaften
+  ausrichtung: betriebswirtschaftlich und international
+  neubau_spatenstich: 2006
+  standort_vorher: Außenstelle der Hochschule Kempten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 109-neu-ulm/014
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Landesgartenschau
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: (keiner - Glacis-Park)
+QUELLE: https://nu.neu-ulm.de/stadt-politik/stadtinfo/historie | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ereignis_1980: erste Landesgartenschau (Glacis-Park)
+  ereignis_2008: zweite Landesgartenschau (Glacis-Park, Wiley-Gelände)
+  bedeutung_2008: Verknüpfung von städtebaulichen Großprojekten mit Grünanlagen zu großem grünem Netz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.91
+---
+ID: 109-neu-ulm/015
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Hermann Köhl
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: (keiner)
+QUELLE: https://nu.neu-ulm.de/stadt-politik/stadtinfo/ehrenbuerger | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geboren: 1888-04-15
+  gestorben: 1938-10-07
+  profession: Flugpionier, Dr. Ing. e.h.
+  bekanntheit: erste Überquerung des Atlantik von Ost nach West (1928)
+  flugzeug: Junkers W 33 Bremen
+  begleiter: Günther Freiherr von Hünefeld, James C. Fitzmaurice
+  flug_dauer: 36,5 Stunden
+  landung_ort: Greenly Island (Labrador)
+  ehrenbuerger_seit: 1928-08-25
+  straße_benannt_nach: Hermann-Köhl-Straße (ehemals Friedrichstraße, 1928 umbenannt)
+  superlativ: Pionier der Luftfahrt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 109-neu-ulm/016
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Edwin Scharff
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: (keiner - Ludwigstraße 4)
+QUELLE: https://nu.neu-ulm.de/stadt-politik/stadtinfo/ehrenbuerger | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geboren: 1887-03-21
+  gestorben: 1955
+  profession: Bildhauer
+  bedeutung: einer der bedeutendsten deutschen Bildhauer der ersten Hälfte des 20. Jahrhunderts
+  professor_seit: 1923 (Berlin)
+  akademie_mitglied: Preußische Akademie der Künste (1931)
+  auszeichnung: 1926 Auftrag für Büste des Reichspräsidenten Paul von Hindenburg
+  superlativ: bedeutender Künstler mit figürlicher Kunstauffassung
+  motiv_werke: Pferde, menschliche Figur, Porträt, Denkmalsentwürfe
+  ehrenmal_schwal: 1932 geschaffenes Ehrenmal auf dem Schwal (Silhouette der Stadt)
+  kunstbund: stellvertretender Vorsitzender des Deutschen Künstlerbundes
+  signet: 1929 Signet der Drei Männer im Boot
+  museum: Edwin-Scharff-Haus (1978), Edwin Scharff Museum (1999)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.94
+---
+ID: 109-neu-ulm/017
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Josef Kollmann
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: (keiner)
+QUELLE: https://nu.neu-ulm.de/stadt-politik/stadtinfo/ehrenbuerger | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geboren: 1855-03-25
+  gestorben: 1932-03-21
+  profession: Rechtskundiger Bürgermeister, Königlicher Hofrat
+  buergermeister: 1885-1919
+  bedeutung_fuer_ort: trieb die Entwicklung der Stadt entscheidend voran, setzte Weichen für Aufbruch ins Industriezeitalter
+  wassertum: 1900 fertiggestellt (unter seiner Ägide)
+  ehrenbuerger_seit: 1919-06-20
+  entwicklung_staerke: kontinuierliche Aufwärtsentwicklung nach 1919
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.93
+---
+ID: 109-neu-ulm/018
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Richard Liebermann
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: (keiner)
+QUELLE: https://nu.neu-ulm.de/stadt-politik/stadtinfo/ehrenbuerger | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geboren: 1900-10-21
+  gestorben: 1966-12-10
+  behinderung: von Geburt an gehörlos
+  schulbildung: Königliche Taubstummenanstalt München
+  ausbildung: Münchner Akademie (Kunstfach Malerei) ab ca. 21 Jahren
+  schwerpunkt: Porträt- und Landschaftsmalerei
+  konversion: 1923 vom Judentum zum Christentum
+  ns_zeit_verfolgung: Diskriminierungen und Verfolgungen trotz Konvertierung, KZ Dachau November-Dezember 1938
+  deportation_1940: Familie nach französisches Konzentrationslager Gurs deportiert
+  verbleib_ns_zeit: Mutter und Bruder fielen Euthanasieprogramm zum Opfer; Vater gestorben 1942 in Gurs
+  nachkrieg_aufenthalt: Saint-Rambert (Frankreich) in Nonnenheim bis Kriegsende
+  gesamtwerk: 300 Ölbilder, 180 Aquarelle, 530 Zeichnungen, zahlreiche Collagen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 109-neu-ulm/019
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Alfred Neuburger
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: (keiner - Schützenstraße 38, später Hindenburgstraße 34)
+QUELLE: https://nu.neu-ulm.de/stadt-politik/stadtinfo/stolpersteine/verlegungsorte-und-biografien/neuburger | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geboren: 1883-09-04
+  gestorben: 1944 (Auschwitz-Birkenau, unmittelbar nach Ankunft ermordet)
+  herkunftsort: Ulm
+  profession: Rechtsanwalt, später Gartenarbeiter
+  ns_verfolgung: "Schutzhaft" 1938 (KZ Dachau bis 28.01.1939), Praxis Ende 1936 aufgegeben
+  synagogenrolle: Synagogenverwalter der jüdischen Gemeinde Ulm bis Pogromnacht 09.11.1938
+  umzug_neu_ulm: 02.06.1937
+  deportation_1_versuch: 23.06.1943 (nicht abgeholt)
+  deportation_2_erfolg: 11.01.1944 verhaftet bei Arbeit in Gärtnerei Vietzen
+  durchgangsstation: Theresienstadt ab 13.01.1944
+  letzte_lebenszeichen: Postkarte 13.10.1944 aus Theresienstadt
+  enddeportation: 28.10.1944 nach Auschwitz-Birkenau
+  stolperstein: seit 2015
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 109-neu-ulm/020
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Glacis-Park
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: (keiner - Stadtmitte)
+QUELLE: https://de.wikipedia.org/wiki/Neu-Ulm | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Park auf ehemaligen Anlagen der Bundesfestung Ulm, rechts der Donau
+  festungsrelikt: Wallanlage außerhalb, positive Relikt der Landesgartenschau 1980
+  erhaltung_festungsfronten: zwei der ursprünglich vier Neu-Ulmer Festungsfronten fast vollständig erhalten
+  nutzung: Veranstaltungsinsel mit Amphitheater-ähnlichen Zuschauerrängen vor Caponniere 6, regelmäßig bespielt (Rockkonzert bis Chorgesang), bis zu 2500 Besucher
+  landesgartenschau_2008: Erweiterung um Park auf ehemaliger Möbelfabrik (Caponniere 4) und ehemals Wiley Barracks (Ludwigsvorfeste)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 109-neu-ulm/021
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Maxplatz
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: (keiner - Stadtmitte)
+QUELLE: https://nu.neu-ulm.de/neu-ulm-erleben/tourismus/sehenswert | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eroeffnung: 2008-04-13
+  gestalter: Jozef Legrand (flämischer Künstler aus Berlin)
+  besonderheit: erster Platz in der Region als Gesamtkunstwerk von nur einem Künstler konzipiert
+  ausstattung: lindgrünes Spruchband, orangefarbene Bänke auf rotem Asphalt mit Metalllampen im Design einer Wohnzimmerstehlampe
+  spruechebeitrag: von Neu-Ulmer Bürgerinnen und Bürgern eingereicht
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 109-neu-ulm/022
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Rathausplatz
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: (keiner - Stadtmitte)
+QUELLE: https://nu.neu-ulm.de/neu-ulm-erleben/tourismus/sehenswert | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  neubau_jahr: 1953-1954
+  architekt_rathaus: Josef Joraschky
+  skulptur_aufstellung: 1969 (Bronzeskulptur Drei Männer im Boot von Edwin Scharff)
+  bildhauer_statuenkern: Hans Bühler (Neu-Ulm)
+  umgestaltung_jahr: 2001
+  umgestalter: Gottfried Böhm (Sohn von Dominikus Böhm)
+  nutzung_neu: vorrangig für Veranstaltungen, nur noch mit Ausnahmegenehmigung kurzzeitig Parkplatz
+  veranstaltungsbühne: 1994 errichtet, Segel als Regenschutz bei Hochzeiten und Open-Air-Veranstaltungen
+  belag_referenz: Anlehnung an Fassade der St. Johann Baptist
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 109-neu-ulm/023
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Petrusplatz
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: (keiner - Stadtmitte)
+QUELLE: https://nu.neu-ulm.de/neu-ulm-erleben/tourismus/sehenswert | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  umgestaltung_jahre: 1991-1994
+  vergroesserung: durch Einbeziehung von Straßenabschnitten der Marien- und Schützenstraße
+  neubau_1994: Pfarramt/Dekanat und Museen
+  belag_besonderheit: Meridian des 10. Längengrades mit Metallschiene gekennzeichnet (Nordost-Ecke)
+  nutzung: Wochenmarkt, Markt für Kunsthandwerk, Töpfermarkt, Stadtfest, Rock am Petrus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.91
+---
+ID: 109-neu-ulm/024
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Petruskirche
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: (keiner - Stadtmitte, Petrusplatz)
+QUELLE: https://nu.neu-ulm.de/neu-ulm-erleben/tourismus/sehenswert | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1863-1867
+  stil: neugotisch
+  architekt: Georg Freiherr von Stengel
+  weihe: 1867
+  bestandteile: hauptbestandteil Ziegel
+  umgestaltung_architekt: Theodor Steinhauser
+  umgestaltung_ergebnis: Raum für verlorene Gemeinderäume im Untergeschoss, neuer Eingangsbereich
+  umgestaltung_weihe: 1971
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 109-neu-ulm/025
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Venet-Haus
+FACETTE: INFRASTRUKTUR
+ORTSTEIL_BEZUG: (keiner - Stadtmitte, Schützenstraße 32)
+QUELLE: https://nu.neu-ulm.de/neu-ulm-erleben/tourismus/sehenswert | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Bürogebäude
+  betreiber: Schneider und Geiwitz GmbH Wirtschaftprüfungs- und Steuerberatungsgesellschaft
+  architekt: Nething Generalplaner (Ulm)
+  besonderheit: jedes der sieben Geschosse besitzt eine andere Fassade
+  skulptur: vom französischen Bildhauer und Maler Bernar Venet
+  galerie: im noch erhaltenen Gebäude der Bundesfestung Ulm, verbunden mit Glasanbau
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 109-neu-ulm/026
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Römervilla
+FACETTE: INFRASTRUKTUR
+ORTSTEIL_BEZUG: (keiner - Stadtmitte, Schützenstraße)
+QUELLE: https://nu.neu-ulm.de/neu-ulm-erleben/tourismus/sehenswert | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1915-1919
+  bauherr: Johannes (Hans) Römer (einflussreicher Fabrikant)
+  architekt: Hugo Häring (Biberach an der Riß)
+  bedeutung: Frühwerk von Häring, bedeutendster früher Bau
+  stil: vereinigt alle Stile der Baugeschichte
+  portal_stil: expressionistisch
+  fundament: Blockhaus-Fundament zur Verteidigung der Caponniere 8 (Bundesfestung)
+  einzigartigkeit: einziger erhaltener Teil eines solchen Blockhauses
+  moderne_nutzung: 21. Jahrhundert als Hotel betrieben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.91
+---
+ID: 109-neu-ulm/027
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Schlössle in Offenhausen
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Offenhausen
+QUELLE: https://nu.neu-ulm.de/neu-ulm-erleben/tourismus/sehenswert/sehenswert-in-den-stadtteilen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erstmalige_erwaehnung: 1495
+  beschreibung: eines der ältesten Gebäude Offenhausens
+  architektur: Elemente von Gotik bis Gegenwart
+  baujahr_umbau: 1555
+  umbauter: Patrizier Ehinger von Balzheim
+  stil_nach_umbau: hohes Satteldach und charakteristische Erker
+  zweck_ursprung: Sommerlandsitz
+  verkauf_1673: Reichsstadt Ulm
+  nutzung_1673: erstes verpachtetes Gasthaus
+  bedeutung_1673: soziales Zentrum Offenhausens seitdem
+  braurecht: 1690 erhalten, bis heute zu den ältesten Privatbrauereien Schwabens gehörend
+  bedeutung_brauerei: Biergarten mit mächtigen Kastanien (gepflanzt 1879)
+  napoleon: 1805-10-14 nachweislich kurz im Schlössle
+  besitzer_seit_1879: Georg Zoller und dessen Nachfahren (bis heute)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.93
+---
+ID: 109-neu-ulm/028
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Caponniere 4
+FACETTE: LAGE
+ORTSTEIL_BEZUG: (keiner - Glacis-Park)
+QUELLE: https://de.wikipedia.org/wiki/Neu-Ulm | Wikipedia
+EIGENSCHAFTEN:
+  typ: Verteidigungsbauwerk der Bundesfestung Ulm
+  ausgrabung: 1994
+  restaurierung: Landesgartenschau 2008
+  nutzung_heute: Veranstaltungen (Jazzkonzerte, Ausstellungen)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 109-neu-ulm/029
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Marienkapelle in Pfuhl
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Pfuhl
+QUELLE: https://nu.neu-ulm.de/neu-ulm-erleben/tourismus/sehenswert/sehenswert-in-den-stadtteilen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1478
+  stil: spätgotisch
+  standort: außerhalb des Ortes, direkt an der Landstraße nach Augsburg
+  weihe: Maria (Patronin Ulms)
+  stifter: wohlhabendes Bürgertum
+  wallfahrt: rege Wallfahrtsaktivität um wundertätiges Bild
+  reformation: 1531 profanisiert (entweihter), Langhaus durch Wohnhaus ersetzt
+  funktion_spaeter: Armenhaus bis 1969
+  verkehrsproblem: Engstelle bei Kreuzung Kirchstraße
+  abriss: 1969
+  nachnutzung: Chor 1971 maßstabsgetreu nachgebaut auf Kapellenberg (Kriegsgedächtniskirche)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 109-neu-ulm/030
+ENTITÄT: charakteristikum
+BEZEICHNUNG: St. Mammas in Finningen
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Finningen
+QUELLE: https://nu.neu-ulm.de/neu-ulm-erleben/tourismus/sehenswert/sehenswert-in-den-stadtteilen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ursprung_zeit: Karolingerzeit (Mitte 9. Jahrhundert)
+  fundament: römischer Wachturm
+  original_konstruktion: Kalksteinquader mit quadratischem Chor und rechteckigem Saal
+  brand_12_jahrhundert: Wiederaufbau mit verlängertem Chor, mächtigem Turm, Chorbogen
+  gotik_bauten: Chorpolygon und Chorgewölbe (spätgotisch, um 1480)
+  ausstattung: Figuren der Bistumspatrone Ulrich und Afra (Heimertinger Bildhauer Ignaz Waibl, geb. 1661)
+  barockisierung: 1725 komplett
+  verlaengerung_klassizismus: 1781 Kirchenschiff verlängert, Kanzel klassizistisch
+  kreuzwegstationen: um 1800 klassizistisch
+  superlativ: bekannt weit über Ortsgrenzen hinaus (Finninger Kirchberg)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.91
+---
+ID: 109-neu-ulm/031
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Kriegsgräberstätte Reutti
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Reutti
+QUELLE: https://nu.neu-ulm.de/neu-ulm-erleben/tourismus/sehenswert/sehenswert-in-den-stadtteilen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: einzige Kriegsgräberstätte im Landkreis Neu-Ulm
+  requirierung_datum: Wenige Tage nach 25.04.1945 (Besetzung Reuttis)
+  zweck: Friedhof für gefallene alliierte Soldaten
+  ab_mai: deutsche Gefallene und zivile Kriegsopfer hinzugekommen
+  herbst_1945: sterbliche Überreste von Amerikanern und Franzosen nach Frankreich verbracht
+  exhumierung_1950: 449 deutsche Gefallene aus 54 Orten umbettet
+  kapazitaet: ursprünglich vorgesehen für bis zu 1300 Tote
+  obhut_seit: 1949 im Volksbund Deutsche Kriegsgräberstätte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 109-neu-ulm/032
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Fairtrade-Stadt Neu-Ulm
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: (keiner)
+QUELLE: https://nu.neu-ulm.de/stadt-politik/stadtinfo/fairtrade | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zertifikat_datum: 2017-12-08
+  aussteller: Transfair Deutschland
+  status: Mitglied der Gemeinschaft der fairen Städte Deutschlands und weltweit
+  steuerungsgruppe_gruendung: 2016 Herbst (auf Auftrag Juni 2016)
+  zusammensetzung_steuerungsgruppe: Vertreter Verwaltung, Wirtschaft, Kirche, Schulen, Hochschule, Politik
+  kooperationspartner: 28 Einzelhändler, Gastronomen, Kirchengemeinden, Schulen, Vereine
+  hochschule_neu_ulm: auf dem Weg zur Fairtrade University
+  fairtrade_schulen: Lessing Gymnasium (bereits ausgezeichnet)
+  stadtkaffee: Fairtrade- und Bio-zertifizierte Rohware, schonende Röstung in Neuulmer Rösterei
+  stadtkaffee_preis: 11,30 Euro (250g Bohnen, Stand aktuell)
+  kaffeequelle: Asociación Café del Futuro (Region Jaén, Peru), 348 Kaffeebauern, gegründet 2007
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.93
+---
+ID: 109-neu-ulm/033
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Wochenmarkt
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: (keiner - Petrusplatz)
+QUELLE: https://de.wikipedia.org/wiki/Neu-Ulm | Wikipedia
+EIGENSCHAFTEN:
+  tage: Mittwoch, Samstag
+  zeit: 07:00-12:00 Uhr
+  ort: Petrusplatz
+  anbieter_herkunft: Bodensee, Allgäu, Oberstdorf
+  produkte: Obst, Fleisch, Käse, Molkereiprodukte, Fisch, Kartoffeln
+  betonung: Produktqualität und Überschaubarkeit durch Kleinstbetriebe
+  besonderheit: beliebter Treffpunkt, auch bei Ulmern beliebt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 109-neu-ulm/034
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Internationales Donaufest
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: (keiner - Donauufer)
+QUELLE: https://de.wikipedia.org/wiki/Neu-Ulm | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Festival der Donauländer
+  inhalte: kulturelle, musikalische, kulinarische Veranstaltungen
+  ort: Ulmer und Neu-Ulmer Donauufer
+  erstmals: 1998
+  rhythmus: seitdem alle zwei Jahre
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 109-neu-ulm/035
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Hallenbad Offenhausen
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Offenhausen
+QUELLE: https://nu.neu-ulm.de/stadt-politik/stadtinfo/stadtteile | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Hallenbad der Stadt
+  standort: Offenhauser Gries
+  umgebung: Jugendtreff im Grünen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 109-neu-ulm/036
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Ludwigsfelder Baggersee
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Ludwigsfeld
+QUELLE: https://nu.neu-ulm.de/stadt-politik/stadtinfo/stadtteile | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: beliebter Badesee
+  anlage_jahre: 1970er Jahre
+  standort: Naherholungsgebiet der Stadt Neu-Ulm
+  ausstattung: großzügige Liegewiesen, Spielplatz, Kioskbetrieb
+  besonderheit: angelegt in den 70ern als Naherholungsgebiet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.88
+---
+ID: 109-neu-ulm/037
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Pfuhler Badesee
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Pfuhl
+QUELLE: https://nu.neu-ulm.de/stadt-politik/stadtinfo/stadtteile | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: schöner Badesee
+  anlage: Naherholungsgebiet der Stadt
+  lage: schön im Wald gelegen
+  zielgruppe: Wasserratten und Sonnenanbeter
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.87
+---
+ID: 109-neu-ulm/038
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Bois-Colombes
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: (keiner)
+QUELLE: https://de.wikipedia.org/wiki/Neu-Ulm | Wikipedia
+EIGENSCHAFTEN:
+  land: Frankreich
+  region: Département Hauts-de-Seine
+  seit: 1966
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 109-neu-ulm/039
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Meiningen
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: (keiner)
+QUELLE: https://de.wikipedia.org/wiki/Neu-Ulm | Wikipedia
+EIGENSCHAFTEN:
+  land: Deutschland
+  region: Thüringen
+  seit: 1988
+  anmerkung: damals noch DDR, vermittelt von Franz Josef Strauß
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.93
+---
+ID: 109-neu-ulm/040
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Trissino
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Pfuhl
+QUELLE: https://de.wikipedia.org/wiki/Neu-Ulm | Wikipedia
+EIGENSCHAFTEN:
+  land: Italien
+  region: Provinz Vicenza, Region Venetien
+  seit: 1990
+  vorgeschichte: jahrelang freundschaftliche Beziehungen durch Pfuhler Bürger und Vereine
+  jubilaeum_25_jahre: 2015 gefeiert (Festakt)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 109-neu-ulm/041
+ENTITÄT: partnerstadt
+BEZEICHNUNG: New Ulm
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: (keiner)
+QUELLE: https://de.wikipedia.org/wiki/Neu-Ulm | Wikipedia
+EIGENSCHAFTEN:
+  land: USA
+  region: Minnesota
+  seit: 1954
+  besonderheit: gemeinsam mit Ulm (nicht nur Neu-Ulm)
+  bezeichnung: Schwesterstadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.93
+---
+ID: 109-neu-ulm/042
+ENTITÄT: schwesterstadt
+BEZEICHNUNG: Bilhorod-Dnistrovskyi
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: (keiner)
+QUELLE: https://nu.neu-ulm.de/stadt-politik/stadtinfo/leitsaetze | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  land: Ukraine
+  verbindung: Solidarisch vereint
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 109-neu-ulm/043
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bahnhof Neu-Ulm
+FACETTE: INFRASTRUKTUR
+ORTSTEIL_BEZUG: (keiner - Stadtmitte)
+QUELLE: https://de.wikipedia.org/wiki/Neu-Ulm | Wikipedia
+EIGENSCHAFTEN:
+  bahnstrecken: Augsburg–Ulm, Kempten (Allgäu)–Neu-Ulm (über Memmingen), Filstalbahn (seit 2007 aus Stuttgart)
+  weiterer_bahnhof: Haltepunkt Finninger Straße, Bahnhof Gerlenhofen
+  umgestaltung_projekt: Neu-Ulm 21 (2003-2007)
+  umgestaltung_ergebnis: Tiefbahnhof mit zentralem Umsteigepunkt (ZUP)
+  gleise_zahl: reduziert auf vier, in Trog neuverlegt
+  fertigstellung: 2007-11-24
+  bedeutung_fernverkehr: Zugang zu ICE/IC über Nachbarstadt Ulm
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 109-neu-ulm/044
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Umweltzone Neu-Ulm
+FACETTE: INFRASTRUKTUR
+ORTSTEIL_BEZUG: (keiner)
+QUELLE: https://de.wikipedia.org/wiki/Neu-Ulm | Wikipedia
+EIGENSCHAFTEN:
+  einrichtung_jahr: 2009
+  grund: Luftreinhaltungs- und Aktionsplan gegen Feinstaubbelastung
+  verursacher_problem: Messstation Gabelsbergerstraße überschritt 2006 Grenzwert 39-mal
+  grenzwert: 50 µg/m³ PM10 (24-h-Wert), max. 35 Überschreitungen pro Jahr zulässig
+  bereich: Neu-Ulmer Stadtzentrum
+  grenzen: Ringstraße, Bundesstraßen 10 und 28 bis Landesgrenze (Donau), Donau bis Höhe Kantstraße, entlang Bahnstrecke bis Europastraße, Reuttierstraße, Ringstraße über Allgäuer Ring
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 109-neu-ulm/045
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Kreisspitalstiftung Weißenhorn - Donauklinik
+FACETTE: INFRASTRUKTUR
+ORTSTEIL_BEZUG: (keiner - Krankenhausstraße 11, Stadtmitte)
+QUELLE: https://de.wikipedia.org/wiki/Neu-Ulm | Wikipedia
+EIGENSCHAFTEN:
+  behoerde: Kreisspitalstiftung Weißenhorn (seit 01.01.2005)
+  standort: Krankenhausstraße 11, Stadtmitte
+  bettenangebot: 170 stationäre Betten
+  verbundsystem: zusammen mit Kliniken Illertissen und Weißenhorn
+  fachrichtungen: Chirurgie, Frauenheilkunde und Geburtshilfe, Innere Medizin, Anästhesie, Radiologie, Hals-Nasen-Ohrenheilkunde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 109-neu-ulm/046
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Zweckverbands Klärwerk Steinhäule
+FACETTE: INFRASTRUKTUR
+ORTSTEIL_BEZUG: Steinheim
+QUELLE: https://de.wikipedia.org/wiki/Neu-Ulm | Wikipedia
+EIGENSCHAFTEN:
+  lage: Nordosten der Stadt
+  einzugsgebiet: Abwasser aus Neu-Ulm, Ulm bis Merklingen, nach Süden bis Schnürpflingen
+  flaeche: 25 ha
+  kapazitaet: 444000 Einwohnerwerte
+  durchsatz: 40000000 m³ Wasser pro Jahr
+  innovationen: 2003 Pilotstudien zur gezielten Spurenstoff-Elimination (Ulmer Verfahren)
+  vierte_reinigungsstufe: Ulmer Verfahren mittlerweile im Einsatz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+

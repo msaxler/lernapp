@@ -1,494 +1,732 @@
 ENTITÄT: ort
-BEZEICHNUNG: Lahr
-QUELLE: https://www.lahr.de/wirtschaftsgeschichte.11677.htm | Gemeinde-Webseite
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Lahr/Schwarzwald | Wikipedia
 EIGENSCHAFTEN:
-  gemeindereform_jahr: 1972
-  anzahl_stadtteile: 7
-  strukturwandel_handelsstadt_zu_industriestadt: true
+  vollname: Lahr/Schwarzwald
+  status: Große Kreisstadt
+  landkreis: Ortenaukreis
+  bundesland: Baden-Württemberg
+  lage_beschreibung: Westrand des Schwarzwaldes, östliche Seite der Rheinebene, Ausläufer des Schuttertals
+  entfernung_zu_freiburg: 38 km nördlich
+  entfernung_zu_karlsruhe: 100 km südlich
+  entfernung_zu_strassburg: 40 km nordwestlich
+  ist_kreisstadt: false
+  ist_mittelzentrum: true
+  rang_im_ortenaukreis: zweitgrößte Stadt
+  aufgewertet_zu_großer_kreisstadt: 1956
+GUELTIG_AB: 1956
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Lahr/Schwarzwald | Wikipedia
+EIGENSCHAFTEN:
+  gründung_ursprung: Tiefburg der Geroldsecker Storchenturm
+  jahr_erste_erwaehnung_als_stadt: 1278
+  stadt_privileg_erneuerung: 1377
+  jahr_brand_hollaendischer_krieg: 1677
+  grund_brand: französische Truppen unter Marschall Créquy
+  prozesse_gegen_landesherrschaft: 1726 und 1778
+  prozess_ausgang: zu Gunsten der Bürger
+  bedeutung_prozesse: verhinderte absolutistisches System
+  anschluss_an_baden: 1803
+  rolle_19_jahrhundert: bedeutende Druckerstadt
+  burda_verlag_ursprung: Teils in Lahr
+  status_1939: Kreisstadt des Landkreises Lahr
+  kfz_kennzeichen_alter_landkreis: LR
+  verlust_kreissitz: 1973 bei Kreisreform
+GUELTIG_AB: 1220
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Lahr/Schwarzwald | Wikipedia
+EIGENSCHAFTEN:
+  status_1898_bis_1919: Garnisonsstadt
+  status_1936_bis_1945: Garnisonsstadt
+  status_post_1945: Stützpunkt französischer Streitkräfte
+  status_1969_bis_1995: Hauptquartier kanadische NATO-Streitkräfte in Europa
+  zuzug_russlanddeutsche_spaetaussiedler: 9000 Menschen
+  zuzug_andere_nationalitaeten: ca. 4000 Menschen
+  anteil_buerger_mit_sowjet_ursprung: etwa 1 von 4 Bürgern
+  kanadische_bewohner_post_abzug: ca. 200 Personen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: ort
+FACETTE: INFRASTRUKTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Lahr/Schwarzwald | Wikipedia
+EIGENSCHAFTEN:
+  hauptgewässer: Schutter (von Schwarzwald kommend, durchfließt Stadt)
+  verlauf_schutter: Südosten über Reichenbach, Kuhbach, Kernstadt, Dinglingen, dann Hugsweier
+  fluss_umlagerung: rechtes Ufer Altstadt
+  nebengewässer: Schutterentlastungskanal (bei Dinglingen)
+  bahnhof: Lahr/Schwarzwald (Rheintalbahn)
+  hochgeschwindigkeitsbahn: TGV SNCF (seit 2018)
+  bahnverbindung_paris: 2 Stunden 40 Minuten über Strasbourg
+  flughafen: Blackforest Airport
+  flughafen_ursprung: ehemalige NATO-Airbase
+  landebahnlaenge: 3 km
+  landebahnbreite: 45 m
+  rang_landebahnlaenge: zu den längeren in Deutschland
+  autobahn: A 5 (Karlsruhe–Basel)
+  bundesstraßen: B 3 und B 415
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: ort
-BEZEICHNUNG: Lahr
-QUELLE: https://www.lahr.de/stadtwappen.1768.htm | Gemeinde-Webseite
+FACETTE: LAGE | INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Lahr/Schwarzwald | Wikipedia
 EIGENSCHAFTEN:
-  geschichte: "750 Jahre Lahr"
+  stadtteile: Kernstadt, Hugsweier, Kippenheimweiler, Kuhbach, Langenwinkel, Mietersheim, Reichenbach, Sulz
+  eingemeindungen_1899: Burgheim
+  eingemeindungen_1933: Dinglingen
+  eingemeindungen_1972: Hugsweier, Kippenheimweiler, Kuhbach, Langenwinkel, Mietersheim, Reichenbach, Sulz
+  nachbarorte: Friesenheim, Seelbach, Kippenheim, Mahlberg, Schwanau, Meißenheim
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.7
-
----
-
-ENTITÄT: fabrik
-BEZEICHNUNG: Schnupftabak-Fabrik
-QUELLE: https://www.lahr.de/wirtschaftsgeschichte.11677.htm | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  produkt: Schnupftabak
-  gründungsjahrhundert: 18. Jahrhundert
-  bedeutung: "erste Fabrik, Beginn der modernen Wirtschaftsgeschichte Lahrs"
-GUELTIG_AB: 1700
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: fabrik
-BEZEICHNUNG: Kartonagefabrik Dreyspring
-QUELLE: https://www.lahr.de/wirtschaftsgeschichte.11677.htm | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gründer: "C.F. Dreyspring"
-  gründungsjahr: 1816
-  produkt: Kartonage
-  bedeutung: "Grundstein für bedeutenden Wirtschaftszweig in Lahr"
-GUELTIG_AB: 1816
-IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: wirtschaftszweig
-QUELLE: https://www.lahr.de/wirtschaftsgeschichte.11677.htm | Gemeinde-Webseite
+ENTITÄT: charakteristikum
+FACETTE: KULTUR | FREIZEIT
+BEZEICHNUNG: Storchenturm
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://de.wikipedia.org/wiki/Lahr/Schwarzwald | Wikipedia
 EIGENSCHAFTEN:
-  führende_branchen_21_jahrhundert: "Werkzeug- und Maschinenbau, Automobilzulieferung, Druck- und Verpackungsindustrie, Sanitärausstattung, Gesundheit, Logistik"
-  lage_unternehmensansiedlung: "Industrie- und Gewerbegebiete im Lahrer Westen"
-  merkmal: "zahlreiche international agierende Unternehmen"
-GUELTIG_AB: 2000
+  beschreibung: bekanntestes Wahrzeichen der Stadt
+  typus: Rest einer Tiefburg
+  bauherr: Geroldsecker
+  jahr_erbauung: 1220
+  erhaltungszustand: Reste noch vorhanden
+  bedeutung_fuer_ort: Wahrzeichen
+  auch_erhalten: Reste der alten Stadtmauer
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum
+FACETTE: LAGE | FREIZEIT
+BEZEICHNUNG: Stadtpark Lahr
+ORTSTEIL_BEZUG: Kernstadt (Westen)
+QUELLE: https://www.lahr.de/geschichte-des-stadtparks.7302.htm | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründer: Christian Wilhelm Jamm
+  entstehung_ursprung: Lindengarten zum Verkauf
+  absicht_gruenung: Absicht, Amélie de Cantillon nach Lahr zu locken
+  architekten: französische
+  gestaltung: liebevoll angelegte Wege und Gärten
+  features: seltene Pflanzen, zauberhafter Rosengarten, bemerkenswerte Bäume
+  museum_ansaessig: Villa Jamm
+  bauwerk_kirche: Christuskirche (evangelisch, neben dem Park)
+  bedeutung_fuer_stadt: Vermächtnis des Stifters für die Stadt
+  stiftung_datum: 7. Mai 1875 (Jamms Tod)
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: beiname
-QUELLE: https://www.lahr.de/wirtschaftsgeschichte.11677.htm | Gemeinde-Webseite
+ENTITÄT: museum
+FACETTE: KULTUR
+BEZEICHNUNG: Villa Jamm
+ORTSTEIL_BEZUG: Kernstadt (Stadtpark)
+QUELLE: https://www.lahr.de/geschichte-des-stadtparks.7302.htm | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  name: "Schächtele-Stadt"
-  grund: "Zentrum der badischen Verpackungsindustrie"
-  zeitraum: "Anfang 20. Jahrhundert"
-GUELTIG_AB: 1900
-GUELTIG_BIS: 1950
-IST_VERMUTLICH_AKTUELL: false
+  typus: Herrensitz
+  architektur_stil: fast fürstlich
+  gründer_architekten: französische
+  gründer: Christian Wilhelm Jamm
+  beschreibung_prachtvoller_park: mit liebevoll angelegten Wegen und Gärten
+  standort: Stadtpark, Westen der Heimatstadt
+  erhaltungszustand: Originalcharakter trotz natürlicher Veränderungen gewahrt
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: kirche
+ENTITÄT: persoenlichkeit
+FACETTE: GESCHICHTE | KULTUR
+BEZEICHNUNG: Christian Wilhelm Jamm
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.lahr.de/geschichte-des-stadtparks.7302.htm | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburtsdatum: 30. Juni 1809
+  geburtsort: Lahr
+  herkunft: bescheidene Verhältnisse
+  vater_beruf: Schlosserei in Lahr
+  ausbildung: Kaufmannslehre
+  auswanderung: ins Ausland, Südafrika und Mittelamerika
+  aktivitaet_mittelalter: 25 Jahre alt bei Lyoner Seidenhandelsunternehmen
+  gruendung_havanna: um 1835
+  profession_havanna: Importeur und Großhändler, Seiden- und Baumwollstoffe
+  aufenthalt_kuba: 20 Jahre
+  rueckkehr: nach Europa
+  sterbedatum: 7. Mai 1875 in Lahr
+  stiftungen: Stadtpark, Villa Jamm, Christuskirche, Stadtbibliothek
+  vermaechtnisse: Besitz der Heimatstadt vermacht
+  grabstaette: Christuskirche (auf testamentarischen Wunsch)
+  liebesgeschichte: verborgene Liebe zu Amélie de Cantillon, die nie nach Lahr kam
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1809
+GUELTIG_BIS: 1875
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kirchenbau
+FACETTE: KULTUR | GESCHICHTE
+BEZEICHNUNG: Christuskirche Lahr
+ORTSTEIL_BEZUG: Kernstadt (östlich Stadtpark)
+QUELLE: https://de.wikipedia.org/wiki/Lahr/Schwarzwald | Wikipedia
+EIGENSCHAFTEN:
+  rang_unter_kirchen: zweite evangelische Kirche der Stadt
+  architektur_stil: Kuppelbau im Stil der italienischen Renaissance
+  bauzeit: 1877-1880
+  stifter: Christian Wilhelm Jamm
+  ausbau: Kupferkuppel weithin sichtbar
+  standort_beschreibung: östlich Stadtpark
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kirchenbau
+FACETTE: KULTUR | GESCHICHTE
 BEZEICHNUNG: Burgheimer Kirche
+ORTSTEIL_BEZUG: Kernstadt
 QUELLE: https://www.lahr.de/kirchen.1308.htm | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  baustil: romanisch
-  form: rechteckular
-  bauzeit: "12. Jahrhundert"
-  merkmal: "romanische Schall-Öffnungen des Chorturms, Turm vorhanden"
-  superlativ: "bekannteste Kirche Lahrs und eines der ältesten Gebäude der Stadt"
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: park
-BEZEICHNUNG: Stadtpark
-QUELLE: https://www.lahr.de/geschichte-des-stadtparks.7302.htm | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  stifter: "Christian Wilhelm Jamm"
-  stiftungsjahr: 1875
-  ursprüngliche_form: Lindengarten
-  merkmal: "Villa Jamm im Park, angelegt mit französischem Architekten und Baumeistern"
-GUELTIG_AB: 1875
+  rang_gebaeude: bekannteste Kirche Lahrs
+  rang_jahr: gleichzeitig ältestes Gebäude der Stadt
+  architektur_typ: Chorturmkirche
+  architektur_stil: romanisch
+  zeitliche_einordnung: wohl älteste Kirche rechts des Oberrheins
+  bauform: rechteckiger Bau
+  bauzeit: 12. Jahrhundert
+  feature_chor: Chorturm mit romanischen Schall-Öffnungen
+  feature_malereien: gotische Wandmalereien
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: villa
-BEZEICHNUNG: Villa Jamm
-QUELLE: https://www.lahr.de/geschichte-des-stadtparks.7302.htm | Gemeinde-Webseite
+ENTITÄT: kirchenbau
+FACETTE: KULTUR | GESCHICHTE
+BEZEICHNUNG: Stiftskirche Lahr
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://de.wikipedia.org/wiki/Lahr/Schwarzwald | Wikipedia
 EIGENSCHAFTEN:
-  erbauer: "Christian Wilhelm Jamm"
-  beschreibung: "fast fürstlicher Herrensitz"
-  lage: "im Stadtpark Lahr"
-  baumeister: "französische Architekten und Baumeister"
-GUELTIG_AB: 1835
+  rang_unter_kirchen: heutige Hauptkirche der Stadt
+  konfession: evangelisch
+  architektur_typ: frühgotische, dreischiffige Basilika
+  bauzeit_ursprung: 13. Jahrhundert
+  stiftung: 1259 Geroldsecker
+  bauform_westturm_1: um 1500 Westturm angefügt
+  restaurierung: 1850 durch Architekt Friedrich Eisenlohr
+  bauform_westturm_2: 1874 neuer Westturm (Entwurf Ludwig Diemer, Abriss spätgotischer)
+  architektur_westturm_aktuell: 1874 errichtet
+  ursprungliche_name: zu Unserer Lieben Frau
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+FACETTE: FREIZEIT
+BEZEICHNUNG: Hallenbad Lahr
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://www.lahr.de/hallenbad.4375.htm | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eroeffnung: 1974
+  beschreibung: vielfältiges Angebot für Menschen jeder Altersgruppe
+  grundsanierung: nach Eröffnung grundlegend saniert
+  wasserfläche_gesamt: mehr als 500 Quadratmeter
+  schwimmerbecken_laenge: 25 Meter
+  schwimmerbecken_breite: 10 Meter
+  schwimmerbecken_bahnen: 4 Bahnen
+  schwimmerbecken_feature: Startblöcke
+  nichtschwimmerbecken_laenge: 12,5 Meter
+  nichtschwimmerbecken_breite: 9,5 Meter
+  nichtschwimmerbecken_wasserhöhe: niedrig (zum Lernen geeignet)
+  sprungturm_stufen: 3 (1m, 3m, 5m)
+  babybecken: warmes Wasser, Spielplatz
+  ort_betriebsgleichheit: zusammen mit Terrassenbad als gemeinsame Badereinrichtung
+  saison: Ende September bis Ende April
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: person
-BEZEICHNUNG: Christian Wilhelm Jamm
-QUELLE: https://www.lahr.de/geschichte-des-stadtparks.7302.htm | Gemeinde-Webseite
+ENTITÄT: charakteristikum
+FACETTE: FREIZEIT
+BEZEICHNUNG: Naturbad Sulz
+ORTSTEIL_BEZUG: Sulz
+QUELLE: https://www.lahr.de/naturbad-sulz.11507.htm | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  geburtstag: "30. Juni 1809"
-  geburtsort: Lahr
-  todestag: "7. Mai 1875"
-  todeort: Lahr
-  vater_beruf: Schlosserei
-  beruf: "Kaufmann, Importeur, Großhändler"
-  geschäftstätigkeit: "Handel mit Seiden- und Baumwollstoffen"
-  geschäftstätigkeit_orte: "Havanna, Südafrika, Mittelamerika"
-  geschäftstätigkeit_dauer: "20 Jahre auf Kuba"
-  vermächtnis_empfänger: "Stadt Lahr"
-  vermächtnis_bestand: "Stadpark, Villa Jamm, Barmittel, Evangelische Kirche zu Ehren Christi"
-  vermächtnis_form: "testamentarische Anweisungen"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Kirche zu Ehren Christi
-ORTSTEIL_BEZUG: Stadtpark
-QUELLE: https://www.lahr.de/geschichte-des-stadtparks.7302.htm | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  konfession: evangelisch
-  stifter: "Christian Wilhelm Jamm"
-  zweck: "zu Ehren Christi und als privates Grabmal des Stifters"
-  besonderheit: "Stifter testamentarisch beigesetzt, strikte Richtlinien zur Bauweise und Pfarrstellen-Besetzung"
-  größe_beschreibung: "größtes privates Grabmal weit und breit"
-GUELTIG_AB: 1875
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: gremium
-BEZEICHNUNG: Jugendgemeinderat Lahr
-QUELLE: https://www.lahr.de/wir-ueber-uns.11224.htm | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erste_wahl: "10. Oktober 1997"
-  mitglieder_anzahl: 21
-  mitglieder_wahlberechtigung_mindestalter: 13
-  mitglieder_wahlberechtigung_maximalter: 19
-  sitzungen_öffentlich_pro_jahr: 5
-  sitzungen_arbeit_pro_monat: 1
-  begleitung: "Begegnungsstätte Schlachthof - Kinder, Jugend und Kultur"
-  arbeitsgruppen: true
-GUELTIG_AB: 1997
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: wappen
-QUELLE: https://www.lahr.de/stadtwappen.1768.htm | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  form: "gespaltener Schild"
-  linke_hälfte_metall: Gold
-  linke_hälfte_farbe: rot
-  linke_hälfte_element: Balken
-  linke_hälfte_herkunft: "Familie der Geroldsecker (Stadtgründer)"
-  rechte_hälfte_farbe: Blau
-  rechte_hälfte_element: "silberne durchgehende Mauer mit 3 Zinnen, offenes Tor mit hochgezogenem Fallgitter"
-  rechte_hälfte_bedeutung: "typisches Motiv für mittelalterliche Stadt"
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: partnergemeinde
-BEZEICHNUNG: Dole
-QUELLE: https://www.lahr.de/sehenswertes.4489.htm | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  land: Frankreich
-  lage_beschreibung: "idyllisch auf Kalkstein-Hügel oberhalb des Flusses Doubs"
-  geschichtlicher_hintergrund: "im 11. Jahrhundert Brücke vom Schloss des Grafen von Burgund bewacht, mittelalterlicher Brückenbogen bis heute erhalten"
+  eroeffnung: Mai 2003
+  auszeichnung: 2004 vom Naturschutzbund Deutschland (NABU) prämiert
+  rang: einzigartig in der Region
+  standort_beschreibung: eingebettet in Wald und Wiesen, im idyllischen Sulzbachtal
+  wasserbeschaffenheit: natürlich aufbereitet, frei von Chemie
+  wasserfläche_typ: Kombination aus Schwimmbad und Naturteich
+  feature_stege: Holz- und Liegestege
+  umgebung: Vielzahl Pflanzen und Liegewiese
+  wasserfläche_bereiche: Schwimmerbereich, Nichtschwimmerbereich, Kleinkindbereich, Regenerationsbereich
+  regeneration_methode: Selbstreinigungskraft Wasserpflanzen und Filterschichten
+  zusatz_entertainment: Spiel- und Sportelemente, bewirtschaftete Terrasse
+  betreiber: Verein Naturbad Sulz e.V.
+  bauherr: Stadt Lahr
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: partnergemeinde
-BEZEICHNUNG: Belleville
-QUELLE: https://www.lahr.de/sehenswertes.4802.htm | Gemeinde-Webseite
+ENTITÄT: industrie
+FACETTE: GESCHICHTE | ALLTAG
+BEZEICHNUNG: Wirtschaftsgeschichte Lahr
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.lahr.de/wirtschaftsgeschichte.11677.htm | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  land: Kanada
-  parklandschaft_hektar: 205
-  hafenanlagen: 2
-  besonderheit: "Käseproduktion, bekannt für Cheddar"
+  anfaenger: erste Fabrik 18. Jahrhundert
+  anfaenger_produkt: Schnupftabak
+  gruendung_kartonage: 1816 durch C.F. Dreyspring
+  rang_kartonage: Grundstein für weiteren Wirtschaftszweig
+  mitte_19_jh_arbeiter: mehr als 1000 Fabrikarbeiter
+  strukturwandel: von Handels- zur Industriestadt
+  anfang_20_jh_status: Zentrum der badischen Verpackungsindustrie
+  beiname_stadt: "Schächtele-Stadt"
+  mitte_20_jh_branchen: Elektro-, Metall-, Sanitärbranche
+  struktur_wandel_abschluss: Wandel zur Industriestadt abgeschlossen
+  21_jh_branchenmix: vielfältig
+  21_jh_branchen: Werkzeug- und Maschinenbau, Automobilzulieferung, Druck- und Verpackungsindustrie, Sanitärausstattung, Gesundheit, Logistik
+  standorte: Industrie- und Gewerbegebiete im Lahrer Westen
+  unternehmen_charakter: zahlreiche auch international agierende Unternehmen
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: partnergemeinde
-BEZEICHNUNG: Alajuela
-QUELLE: https://www.lahr.de/sehenswertes.10940.htm | Gemeinde-Webseite
+ENTITÄT: charakteristikum
+FACETTE: KULTUR | FREIZEIT
+BEZEICHNUNG: Chrysanthema
+ORTSTEIL_BEZUG: Kernstadt (Altstadt)
+QUELLE: https://de.wikipedia.org/wiki/Lahr/Schwarzwald | Wikipedia
 EIGENSCHAFTEN:
-  land: "Costa Rica"
+  dauer: dreiwöchig
+  zeitraum: Spätjahr (Oktober/November)
+  rang_bundesweit: in Deutschland einzigartig
+  typus: Blumenausstellung
+  ausstattung: aufwendig geschmückte Altstadt
+  besucher_herkunft: tausende Blumeninteressierte aus ganz Deutschland und Nachbarländern
+  begleitung: Kultur- und Musikprogramm
+  bedeutung_fuer_ort: Markenzeichen
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: person
+ENTITÄT: charakteristikum
+FACETTE: GESCHICHTE | KULTUR
+BEZEICHNUNG: Alte Rathaus Lahr
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://de.wikipedia.org/wiki/Lahr/Schwarzwald | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1608
+  architektur_stil: spätgotisch
+  feature_arkaden: wieder freigelegte Arkaden
+  feature_treppe: Freitreppe
+  rang: zu markantesten Punkten der Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+FACETTE: KULTUR | FREIZEIT
+BEZEICHNUNG: Parktheater Lahr
+ORTSTITEL_BEZUG: Kernstadt
+QUELLE: (Zeugen-Liste: "Parktheater (seit 1936)")
+EIGENSCHAFTEN:
+  bestand_seit: 1936
+  typus: Theater
+  nutzer: breite Öffentlichkeit
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1936
+VERTRAUEN_EXTRAKTION: 0.65
+
+---
+
+ENTITÄT: charakteristikum
+FACETTE: GESCHICHTE
+BEZEICHNUNG: Dampflokomotive Badenia
+ORTSTEIL_BEZUG: Kernstadt (wahrscheinlich Bahnhof)
+QUELLE: (Zeugen-Liste: "Dampflokomotive Badenia (seit 1900)")
+EIGENSCHAFTEN:
+  bestand_seit: 1900
+  typus: historische Eisenbahn
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1900
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: charakteristikum
+FACETTE: GESCHICHTE
+BEZEICHNUNG: Kulturwaggon Lahr
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: (Zeugen-Liste: "Kulturwaggon (seit 1922)")
+EIGENSCHAFTEN:
+  bestand_seit: 1922
+  typus: Eisenbahnwaggon mit Kulturfunktion
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1922
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: persoenlichkeit
+FACETTE: GESCHICHTE | KULTUR
 BEZEICHNUNG: Philipp Jakob Siebenpfeiffer
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.lahr.de/persoenlichkeiten.1037.htm | Gemeinde-Webseite
 EIGENSCHAFTEN:
+  geburtsjahr: 1789
   geburtsort: Lahr
-  geburtstag: 1789
-  todestag: 1845
-  beruf: "Jurist, Beamter, Publizist, Professor"
-  bedeutung: "einer der bedeutendsten Liberalen des deutschen Vormärzliberalismus"
-  superlativ: "Organisator des Hambacher Fests"
-  hambacher_fest_jahr: 1832
-  hambacher_fest_besucherzahl: 30000
-  hambacher_fest_forderungen: "föderative deutsche Republik, Allianz demokratischer Kräfte in Europa, gegen restaurative Kräfte der Heiligen Allianz"
-  strafe: "zwei Jahre Haft"
-  flucht_land: Schweiz
-  tätigkeit_nach_flucht: Professor
+  profession: Jurist, Publizist
+  aktivitaet_1818: Landescommissaire in Homburg
+  aktivitaet_voreher: Beamter in Landau
+  grund_pensionierung: publizistische Tätigkeit für liberale Bewegung
+  pensionierung_jahr: 1832
+  hauptleistung: Organisation Hambacher Fest 1832
+  tanzahl_demonstranten_hambacher_fest: etwa 30.000 Menschen
+  motto_hambacher_fest: Einheit und Freiheit, föderative deutsche Republik, Allianz demokratischer Kräfte
+  strafurteil_hambacher_fest: zwei Jahre Haft als Organisator
+  ausgang_haft: Flucht in die Schweiz
+  aktivitaet_schweiz: Professor
+  todesjahr: 1845
+  bedeutung: einer der bedeutendsten Liberalen des deutschen Vormärzliberalismus
+IST_VERMUTLICH_AKTUELL: false
 GUELTIG_AB: 1789
 GUELTIG_BIS: 1845
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Ludwig Eichrodt
-QUELLE: https://www.lahr.de/persoenlichkeiten.1037.htm | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  geburtsort: Durlach
-  geburtstag: 1827
-  todestag: 1892
-  todeort: Lahr
-  beruf: "Jurist, Oberamtsrichter, Schriftsteller"
-  tätigkeit_lahr_ab: 1871
-  bedeutung: "Parodien auf Samuel Friedrich Sauter, Epochenbegriff 'Biedermeier' geht auf ihn zurück"
-  werke: "Gedichte, Balladen, Studentenlieder"
-GUELTIG_AB: 1871
-GUELTIG_BIS: 1892
-IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: person
+ENTITÄT: persoenlichkeit
+FACETTE: KULTUR
 BEZEICHNUNG: Ludwig Sütterlin
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.lahr.de/persoenlichkeiten.1037.htm | Gemeinde-Webseite
 EIGENSCHAFTEN:
+  geburtsjahr: 1865
   geburtsort: Lahr
-  geburtstag: 1865
-  todestag: 1917
-  todeort: Berlin
-  beruf: Grafiker
-  werke: "Zeichnungen Berliner Elektricitätswerke AG (1894), Plakatwettbewerb-Gewinn (1896)"
-  erfindung: "Sütterlin-Schrift (Schulausgangsschrift)"
-  erfindung_auftrag: "preußische Regierung"
-  erfindung_jahr: 1911
-  verwendung_preußen: "ab 1914"
-  verwendung_baden: "1931-1941"
+  profession: Grafiker
+  aufwaechsigung: Kindheit und Jugend in Lahr
+  karrierestart: Berlin
+  erste_erfolge: 1894 Zeichnungen für Jubiläum Berliner Elektricitätswerke, 1896 erster Preis Plakatwettbewerb
+  hauptwerk: Sütterlin-Schrift
+  entwicklung_schrift: 1911 im Auftrag preußische Regierung
+  verwendung_schrift_preussen: ab 1914
+  verwendung_schrift_baden: ab 1931 bis 1941 in Schulen
+  todesjahr: 1917
+  todesort: Berlin
+  grund_tod: Hungerwinter 1917
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Emil Rudolf Weiss
-QUELLE: https://www.lahr.de/persoenlichkeiten.1037.htm | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  geburtsort: Lahr
-  geburtstag: 1875
-  todestag: 1941
-  todeort: Meersburg
-  vater_beruf: Polizeikommissar
-  beruf: "Maler, Grafiker, Buchgestalter"
-  druckschriften: "Weiß-Fraktur, Weiß-Antiqua"
-  bedeutung: "weltweit bekannter Buchgestalter im ersten Drittel des 20. Jahrhunderts"
-  lehr_tätigkeit_ab: 1907
-  lehr_ort: Berlin
-  lehr_institution: "Unterrichtsanstalt des Berliner Kunstgewerbemuseums"
-  vertreibung: 1933
-  grund_vertreibung: Nationalsozialisten
-IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1865
+GUELTIG_BIS: 1917
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: person
-BEZEICHNUNG: Alfred Frank
-QUELLE: https://www.lahr.de/persoenlichkeiten.1037.htm | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  geburtsort: Lahr
-  geburtstag: 1884
-  ausbildung: Chromolithographie
-  ausbildungs_unternehmen: "Ernst Kaufmann (Lahr)"
-  übersiedlung_jahr: 1906
-  übersiedlung_ort: Leipzig
-  beruf: "Grafiker, Maler"
-  politisches_engagement: true
-  partei: KPD
-  partei_beitritt_jahr: 1920
-  verfolgung_ab: 1933
-  verhaftungen: "mehrfach"
-  hinrichtung_datum: "12. Januar 1945"
-  hinrichtung_grund: "Hochverrat und Wehrkraftzersetzung"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Paul Waeldin
-QUELLE: https://www.lahr.de/persoenlichkeiten.1037.htm | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  geburtsort: Lahr
-  geburtstag: 1888
-  todestag: "15. November 1969"
-  studium: Jura
-  promotion_jahr: 1911
-  partei: DDP
-  partei_vorsitz: "1924-1933"
-  amt_oberbürgermeister_stadt: "Stadt Lahr"
-  amt_oberbürgermeister_amtszeit: "1945-1952"
-  amt_regierungspräsident_gebiet: Südbaden
-  amt_regierungspräsident_amtszeit: "1952-1957"
-  amt_regierungspräsident_erster: true
-  mitbegründung: "Demokratische Partei Südbaden (1946)"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: person
+ENTITÄT: persoenlichkeit
+FACETTE: KULTUR
 BEZEICHNUNG: Felix Wankel
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.lahr.de/persoenlichkeiten.1037.htm | Gemeinde-Webseite
 EIGENSCHAFTEN:
+  geburtsjahr: 1902
   geburtsort: Lahr
-  geburtstag: 1902
-  todestag: 1988
-  erfindung: Drehkolbenmotor
-  erfindung_benannt_nach: "Wankel selbst"
-  entwicklungsphase_1: "1920er- und 1930er-Jahre"
-  entwicklungsphase_2: "nach Zweitem Weltkrieg"
-  anwendung_heute: true
+  profession: Ingenieur, Erfinder
+  hauptwerk: Drehkolbenmotor (Wankelmotor)
+  entwicklung_anfaenge: 1920er und 1930er
+  entwicklung_hauptwerk: nach dem Zweiten Weltkrieg
+  status_motor_heute: bis heute im Einsatz
+  todesjahr: 1988
+  ehrung: Ehrenbürger Lahrs seit 1981
 IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1902
+GUELTIG_BIS: 1988
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+FACETTE: POLITIK | GESCHICHTE
+BEZEICHNUNG: Paul Waeldin
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.lahr.de/persoenlichkeiten.1037.htm | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburtsjahr: 1888
+  geburtsort: Lahr
+  profession: Jurist, Lokalpolitiker, Landtagsabgeordneter
+  partei: DDP
+  promotion_jahr: 1911 in Jura
+  position_vorsitzender: DDP-Vorsitzender 1924-1933 in Baden
+  position_oberbürgermeister: 1945-1952
+  position_regierungspraesident: 1952-1957, erster Südbadens
+  position_gruenung_partei: 1946 Mitbegründer Demokratische Partei Südbadens
+  todesjahr: 1969
+  todesjahr_tages: 15. November 1969
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1888
+GUELTIG_BIS: 1969
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: person
+ENTITÄT: persoenlichkeit
+FACETTE: POLITIK | EUROPA
 BEZEICHNUNG: Hans Furler
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.lahr.de/persoenlichkeiten.1037.htm | Gemeinde-Webseite
 EIGENSCHAFTEN:
+  geburtsjahr: 1904
   geburtsort: Lahr
-  geburtstag: 1904
-  todestag: 1975
-  todeort: Oberkirch
-  studium: Jura
-  studium_zeitraum: "1920er-Jahre"
-  beruf_juristisch: "Rechtsanwalt"
-  beruf_juristisch_ort: Pforzheim
-  politische_karriere_ab: 1945
-  partei: CDU
-  partei_herkunftsregion: Baden
-  amt: "Bundestagsabgeordneter"
-  besonderheit: "einer der führenden Europapolitiker"
-  europäisches_parlament_amt: "zweiter Präsident"
-  europäisches_parlament_amtszeit: "1960-1962"
-  europäisches_parlament_stadt: Straßburg
-  zusätzliche_verdienste: "Verhältnis Europas zu postkolonialen Staaten in Afrika"
+  ausbildung: Jurist (Studium 1920er)
+  erste_karriere: Rechtsanwalt in Pforzheim
+  karrierewechsel: nach 1945 über badische CDU in Politik
+  position: Bundestagsabgeordneter
+  rang_bundestagsabgeordneter: einer der führenden Europapolitiker der Republik
+  position_europaparlament: 1960-1962 zweiter Präsident Europäisches Parlament in Straßburg
+  verdienste: Verhältnis Europas zu postkolonialen Staaten in Afrika
+  todesjahr: 1975
+  grabstaette: Oberkirch
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+GUELTIG_AB: 1904
+GUELTIG_BIS: 1975
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: stadtteil
-BEZEICHNUNG: Hugsweier
-QUELLE: https://www.lahr.de/stadtteile.226737.htm | Gemeinde-Webseite
+ENTITÄT: charakteristikum
+FACETTE: GESCHICHTE
+BEZEICHNUNG: Bauverein Lahr GmbH
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.lahr.de/bauverein-lahr-gmbh.6191.htm | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohner: 1500
-  einwohner_ungefähr: true
-  superlativ: "kleinster Stadtteil von Lahr"
-  eingemeindung: 1972
+  gruendung: 1903
+  ursprunglicher_name: Gemeinnütziger Bauverein Lahr
+  anregung_gruendung: Theodor Kaufmann (Verlagsunternehmer)
+  rang: ältestes gemeinnütziges Wohnungsbauunternehmen in der Region
+  stadt_beteiligung: 44,55 Prozent Stammkapital
+  geschaeftsfuehrerin: Judith Kuhn
+  vorsitzender_aufsichtsrat: Bernd Dahlinger
+  wohnungen: 332 Einheiten
+  wohnflaeche: 23.044 Quadratmeter
+  gewerbliche_einheiten: 5
+  garagen: 96
+  wohnungen_post_1996: 103 ehemals bundeseigene Wohnungen nach Abzug kanadische Streitkräfte
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1903
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+FACETTE: KULTUR | FREIZEIT
+BEZEICHNUNG: Landesgartenschau 2018
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://de.wikipedia.org/wiki/Lahr/Schwarzwald | Wikipedia
+EIGENSCHAFTEN:
+  ereignis_datum: 12. April - 14. Oktober 2018
+  bewerbungs_erfolg: Lahr siegte gegen 16 weitere Mitbewerber
+  landesförderung: ca. 5 Millionen Euro
+  arbeitsförderung: ca. 13 Millionen Euro
+  ministaerpraesidenten_aussage: "Fördermittel sollen Region Schub verleihen"
+  beteiligung: Dinglingen mit Moschee (Ulu Camii) neu erbaut 2016-2020
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 2018
+GUELTIG_BIS: 2018
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+FACETTE: KULTUR | FREIZEIT
+BEZEICHNUNG: Landesturnfest 2022
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://www.lahr.de/landesturnfest.134003.htm | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ereignis_datum: 25. bis 29. Mai 2022
+  teilnehmerzahl: ca. 10.000 Menschen
+  programm: abwechslungsreiche Wettkämpfe, Shows, Vorführungen, Mitmachangebote
+  reichweite: bevölkerungsweit
+  kooperation_nachbarkommunen: Ettenheim, Kippenheim, Friesenheim
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 2022
+GUELTIG_BIS: 2022
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: charakteristikum
+FACETTE: LAGE | INFRASTRUKTUR
+BEZEICHNUNG: Flughafen Blackforest Airport
+ORTSTEIL_BEZUG: Lahr
+QUELLE: https://de.wikipedia.org/wiki/Lahr/Schwarzwald | Wikipedia
+EIGENSCHAFTEN:
+  typus: ehemals NATO-Airbase
+  landebahnlaenge: 3 km
+  landebahnbreite: 45 m
+  rang_laenge: zu den längeren in Deutschland
+  geschichte_anfang: mit Flughafen begann Lahrs Geschichte als Garnison
+  nutzer_vor_ww1: deutsche Heere-Einheiten
+  nutzer_post_ww2: französische Streitkräfte
+  nutzer_oben: kanadische Einheiten
+  enddatum_garnison: 1991-1995 Abzug kanadische Streitkräfte
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: stadtteil
-BEZEICHNUNG: Kippenheimweiler
-QUELLE: https://www.lahr.de/stadtteile.226737.htm | Gemeinde-Webseite
+ENTITÄT: charakteristikum
+FACETTE: KULTUR
+BEZEICHNUNG: Wappen Lahr/Schwarzwald
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.lahr.de/stadtwappen.1768.htm | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  alias: Wylert
-  lage: "zwischen Kaiserswald und Wiesen im Mattweg, idyllisch"
-  eingemeindung: 1972
+  beschreibung: gespaltener Schild
+  seite_links: vorne Gold mit rotem Balken
+  bedeutung_links: Farben Stadtgründer (Geroldsecker)
+  seite_rechts: hinten Blau mit silberner Mauer
+  mauerdetail_zinnen: drei Schwalbenschwanzzinnen
+  mauerdetail_tor: offenes Tor
+  mauerdetail_fallgatter: hochgezogenes silbernes Fallgitter
+  bedeutung_rechts: typisches Symbol mittelalterliche Stadt
+  beleg_historie: Wappensymbol schon in Siegeln seit 1305
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: stadtteil
-BEZEICHNUNG: Kuhbach
-QUELLE: https://www.lahr.de/stadtteile.226737.htm | Gemeinde-Webseite
+ENTITÄT: charakteristikum
+FACETTE: KULTUR
+BEZEICHNUNG: Partnerstädte Lahr
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Lahr/Schwarzwald | Wikipedia
 EIGENSCHAFTEN:
-  lage: "am Eingang des Schuttertals"
-  eingemeindung: 1972
+  partnerstadt_1: Dole (Region Bourgogne-Franche-Comté, Frankreich)
+  partnerschaft_datum_1: seit 1962
+  partnerstadt_2: Belleville (Ontario, Kanada)
+  partnerschaft_datum_2: seit 1972
+  partnerstadt_3: Alajuela (Provinz Alajuela, Costa Rica)
+  partnerschaft_datum_3: seit 2006
+  bedeutung_fuer_ort: internationale Verbindungen
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: stadtteil
-BEZEICHNUNG: Langenwinkel
-QUELLE: https://www.lahr.de/stadtteile.226737.htm | Gemeinde-Webseite
+ENTITÄT: charakteristikum
+FACETTE: KULTUR | FREIZEIT
+BEZEICHNUNG: Scheffel-Gymnasium Lahr
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://de.wikipedia.org/wiki/Lahr/Schwarzwald | Wikipedia
 EIGENSCHAFTEN:
-  charakter: "Neu und Alt, Tradition und Zukunft vereint"
-  eingemeindung: 1972
+  begruendung: seit 1804
+  rang: älteste höhere Schule zwischen Karlsruhe und Freiburg
+  profile: Französisch und Englisch, Latein und Englisch, Italienisch
+  spezial_feature: Bilingualer Englisch-Zug, Hochbegabten-Klasse, NaT-Working
+  schwerpunkt: Naturwissenschaft und Technik
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
+GUELTIG_AB: 1804
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: stadtteil
-BEZEICHNUNG: Mietersheim
-QUELLE: https://www.lahr.de/stadtteile.226737.htm | Gemeinde-Webseite
+ENTITÄT: charakteristikum
+FACETTE: KULTUR | FREIZEIT
+BEZEICHNUNG: Clara-Schumann-Gymnasium Lahr
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://de.wikipedia.org/wiki/Lahr/Schwarzwald | Wikipedia
 EIGENSCHAFTEN:
-  superlativ: "einer der ältesten Stadtteile von Lahr"
-  eingemeindung: 1972
+  begruendung: seit 1997
+  schwerpunkt: Musik
+  format_achtjaehrig: mit achtjährigem Zug
+  format_siebenjaehrig: siebenjähriger Aufbauzug ab Klasse 7
+  format_dreijaehrig: dreijähriger Aufbauzug nach Mittlerer Reife
+  spezial_feature: Internatsangebot mit ca. 45 Plätzen
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+GUELTIG_AB: 1997
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: stadtteil
-BEZEICHNUNG: Reichenbach
-QUELLE: https://www.lahr.de/stadtteile.226737.htm | Gemeinde-Webseite
+ENTITÄT: charakteristikum
+FACETTE: GESCHICHTE | KULTUR
+BEZEICHNUNG: Römische Siedlung Lahr (Vicus von Lahr)
+ORTSTEIL_BEZUG: Dinglingen / Gewerbegebiet
+QUELLE: https://de.wikipedia.org/wiki/Lahr/Schwarzwald | Wikipedia
 EIGENSCHAFTEN:
-  typ: "Ferien- und Erholungsort"
-  lage: "eingebettet von Schwarzwaldbergen am Anfang des Schuttertals"
-  eingemeindung: 1972
+  fundort: Gemarkung Lahr-Dinglingen, zwischen Schutter, Mauerfeld, Gewerbegebiet
+  typus: gallorömische Siedlung mit mehrphasiger Bebauung
+  befunde: gallorömischer Umgangstempel, Brunnen, Töpferei, Wirtschaftsgebäude, Streifenhaus
+  bauweise_besonderheit: Fachwerktechnik (charakteristisch röm. Nordwestprovinzen)
+  fundlagerung: Sammlung Stadtmuseum Lahr
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: stadtteil
-BEZEICHNUNG: Sulz
-QUELLE: https://www.lahr.de/stadtteile.226737.htm | Gemeinde-Webseite
+ENTITÄT: charakteristikum
+FACETTE: KULTUR
+BEZEICHNUNG: Kunstort Pumpwerk
+ORTSTITEL_BEZUG: Kernstadt
+QUELLE: (Zeugen-Liste: "Kunstort Pumpwerk (seit 2024)")
 EIGENSCHAFTEN:
-  lage: "zwischen Wald und Reben"
-  charakter: "attraktive Wohngemeinde mit Kernstadtnähe"
-  eingemeindung: 1972
+  bestand_seit: 2024
+  typus: Museum / Kunstgalerie
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+GUELTIG_AB: 2024
+VERTRAUEN_EXTRAKTION: 0.5
 
 ---
 
-ENTITÄT: sanierungsgebiet
-BEZEICHNUNG: "Nördliche Altstadt"
-QUELLE: https://www.lahr.de/abgeschlossene-erneuerungsmassnahme-noerdliche-altstadt.11717.htm | Gemeinde-Webseite
+ENTITÄT: charakteristikum
+FACETTE: KULTUR
+BEZEICHNUNG: Stadtmuseum Tonofenfabrik
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: (Zeugen-Liste: "Stadtmuseum Tonofenfabrik")
 EIGENSCHAFTEN:
-  programm_aufnahme_sep: 2006
-  programm_überführung_aktive_stadt_ortszentren: 2014
-  programm_überführung_lsp: 2021
-  dauer_lsp: "2021-2023"
-  gesamt_laufzeit: "2006-2023"
-  sanierte_denkmäler_anzahl: 23
-  modernisierte_gebäude_anzahl: 12
-  ziele: "Aufwertung öffentlicher Platz- und Straßenräume, Beseitigung Leerstände, Aktivierung Brachen, Ausbau kultureller Angebote, behutsame Sanierung Denkmäler, Erhalt ortsbildprägender Bausubstanz"
-  betonte_projekte: "Urteilsplatz, Friedrichstraße, Kreuzstraße, ehemaliges Falken, Rotes Haus, Rappenareal, Brünnle Areal, Kino, Stadtmuseum"
-  sanierungssatzung_aufhebung: "29. Januar 2024"
-GUELTIG_AB: 2006
-GUELTIG_BIS: 2023
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  typus: Museum mit Fokus Tonofenproduktion/Regionalgeschichte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: charakteristikum
+FACETTE: KULTUR
+BEZEICHNUNG: Hammerschmiede Reichenbach
+ORTSTEIL_BEZUG: Reichenbach
+QUELLE: https://de.wikipedia.org/wiki/Lahr/Schwarzwald | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: sehenswert
+  standort_genau: Stadtteil Reichenbach
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65

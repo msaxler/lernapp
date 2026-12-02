@@ -1,0 +1,582 @@
+ENTITÄT: ort
+BEZEICHNUNG: Kippenheim
+FACETTE: LAGE
+QUELLE: https://www.kippenheim.de/gemeinde/ueber-kippenheim/ortsportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erstmals_urkundlich_erwähnt: 763
+  ursprungsname: Chippinheim
+  lage: Ortenaukreis, Baden-Württemberg
+  lage_beschreibung: an Vorbergen des Schwarzwalds in Oberrheinischer Tiefebene
+  entfernung_lahr: ca. 7 km südlich
+GUELTIG_AB: 763
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Kippenheim
+FACETTE: GESCHICHTE
+QUELLE: https://www.kippenheim.de/gemeinde/ueber-kippenheim/ortsportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  namensherkunft: benannt nach dem Alemannen Chippo, der sich um die Jahrhundertwende an diesem Ort niederließ
+  erste_besiedlung_durch: Kelten
+  alemannische_besetzung: um 250 n. Chr.
+  erste_officiële_erwaehnung: 1225, bestätigt durch Papst Honorius III.
+  kirche_erwaehnung: 1146, Bernhard von Clairvaux rief zum Kreuzzug auf
+  kirchspiel_bildung: 1367 mit Mahlberg
+  protestantischer_vorort: 16./17. Jahrhundert in Herrschaft Mahlberg
+  dreissigjähriger_krieg: 1618-1648 unter Truppendurchzügen
+  zerstörung_durch_franzosen: 1677
+  revolutionsjahre: 1848/49 mit geringen Auswirkungen
+  erste_weltkrieg_gefallene: 51
+  nationalsozialismus_juden_1933: 144 Einwohner
+  deportation_gurs: 1940-10-22
+  zweiter_weltkrieg_zerstoerungen: 1945-02 und 1945-04
+  kapelle_maria_frieden_errichtung: 1946
+GUELTIG_AB: 763
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.92
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Kippenheim
+FACETTE: ALLTAG
+QUELLE: https://www.kippenheim.de/gemeinde/ueber-kippenheim/kennzahlen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 5545
+  einwohner_datum: 2025-09-30
+  einwohner_trend: stetig wachsend
+GUELTIG_AB: 2025
+GUELTIG_BIS: 2025
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Schmieheim
+FACETTE: LAGE
+QUELLE: https://www.kippenheim.de/gemeinde/ueber-kippenheim/ortsportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eingemeindung_zu_kippenheim: 1972-01-01
+GUELTIG_AB: 1144
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.96
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Schmieheim
+FACETTE: GESCHICHTE
+QUELLE: https://www.kippenheim.de/gemeinde/ueber-kippenheim/ortsportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erstmals_erwähnt: 1144-04-03
+  urkundliche_quelle: Kloster St. Trudbert
+  jubilaeum_1994: 850-jähriges Bestehen
+  urbesitz: Herren von Geroldseck
+  wechsel_1277: nach Tod Walthers von Geroldseck
+  tauschvertrag_1367: an Else von Geroldseck
+  besitz_hattstatt: 1367-1439
+  besitz_bock: 1439-1823
+  bock_aussterben_1823: Francisca Freifrau von Landsberg
+  grundherrschaft_teilung_1681: ein Drittel Böcklin, zwei Drittel Wurmser
+  waldner_grundherren_ab_1707: bis 1925
+  gemeinde_schloss_kauf_1925: 10.000 Goldmark für heruntergekommenes Schloss mit 11 Hektar Herrschaftswald
+  dornoeschenschlaf_dauer: 1925-1958
+GUELTIG_AB: 1144
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: Friedenskirche
+FACETTE: GESCHICHTE
+QUELLE: https://www.kippenheim.de/gemeinde/ueber-kippenheim/ortsportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbauung_chor_langhaus: um 1500
+  langhaus_zerstoerung: Anfang 18. Jahrhundert durch Feuer
+  langhaus_wiederaufbau: Anfang 18. Jahrhundert
+  turm_alter: wesentlich älter als 1500
+GUELTIG_AB: 1500
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+
+---
+
+ENTITÄT: kirche_erwaehnung_kreuzzug
+BEZEICHNUNG: Kippenheimer Kirche
+FACETTE: GESCHICHTE
+QUELLE: https://www.kippenheim.de/gemeinde/ueber-kippenheim/ortsportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ereignis: Bernhard von Clairvaux rief zum zweiten Kreuzzug auf
+  ereignis_datum: 1146-12-01
+  bedeutung_fuer_ort: Aufruf zu bedeutsamen religiösen und militärischen Unternehmungen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: rathaus
+BEZEICHNUNG: Rathaus Kippenheim
+FACETTE: LAGE
+QUELLE: https://www.kippenheim.de/gemeinde/ueber-kippenheim/ortsportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbauung: 1610
+  stil: Renaissancestil
+  merkmale: hohe Staffelgiebel, reich verzierte Eckerkern
+  umgestaltung: um 1901
+  fruehe_nutzung: Markthalle, Gasthaus, Fuhrmannsherberge
+  wappen_darstellung: Pflugschar zwischen zwei abgewendeten Rebmessern, an Erker Nordseite unter Jahreszahl 1610
+GUELTIG_AB: 1610
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.96
+
+---
+
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen Kippenheim
+FACETTE: ALLTAG
+QUELLE: https://www.kippenheim.de/gemeinde/ueber-kippenheim/wappen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: auf rotem Hintergrund eine goldene Pflugschar zwischen zwei abgewendeten silbernen Rebmessern mit schwarzem Griff
+  genehmigung: 1961-02-28 durch Innenministerium
+  siegel_1495: Rebmesser im halbrunden Schild
+  siegel_17_jahrhundert: Pflugschar mit Rebmesser
+  entwicklung: im 19. Jahrhundert Pflugschar und Rebmesser nebeneinander
+  symbolik: Ackerbau und Weinbau
+GUELTIG_AB: 1961
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.94
+
+---
+
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen Schmieheim
+FACETTE: ALLTAG
+QUELLE: https://www.kippenheim.de/gemeinde/ueber-kippenheim/wappen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: in silbernem (weißem) Feld zwei grüne Tannen mit schwarzen Stämmen, zwischen deren Wipfeln schwebend eine gestürzte rote Pflugschar
+  siegel_1610: aufgerichteter Bock im roten Schild (Herrschaftsrechte Ludwig Bocks)
+  umgestaltung_1899: Gemeinderat beschloss am 11. März 1899 zwei Tannenbäume und gestürzte rote Pflugschar
+  farbbestimmung_1899: Wappenfarben durch Gemeinderat bestimmt
+  farbkorrektion_2005: Ortschaftsrat wählte am 31. Januar 2005 Schwarz für Tannenstämme statt Braun (heraldische Regel)
+  symbolik: Ackerbau und Forstwirtschaft
+GUELTIG_AB: 1899
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.93
+
+---
+
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Schmieheim
+FACETTE: LAGE
+QUELLE: https://www.kippenheim.de/gemeinde/ueber-kippenheim/ortsportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ort: Ortsteil Schmieheim
+  bauzeit: 1607-1610
+  stil: Renaissancestil
+  bauherren: Friedrich Bock von Gerstheim (1551-1645) und Salomone von Fegersheim (1571-1630)
+  merkmale: drei Türme, unter Denkmalschutz
+  bedeutung_fuer_ort: bekanntes Erkennungszeichen des Ortsteils
+GUELTIG_AB: 1607
+ORTSTEIL_BEZUG: Schmieheim
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Schmieheim
+FACETTE: GESCHICHTE
+QUELLE: https://www.kippenheim.de/gemeinde/ueber-kippenheim/ortsportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  grundherrschaftliche_geschichte: komplexe Besitzverhältnisse 1277-1925
+  waldner_besitz_ende: 1925
+  gemeinde_kauf_1925: 10.000 Goldmark
+  dornoeschenschlaf_bis: 1958
+  generalsanierung_beginn: 1958 unter Bürgermeister Wilhelm Kölle
+  generalsanierung_ende: 1961
+  sanierungsfinanzen: große finanzielle Anstrengungen notwendig
+GUELTIG_AB: 1607
+GUELTIG_BIS: 1961
+ORTSTEIL_BEZUG: Schmieheim
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.92
+
+---
+
+ENTITÄT: synagoge_ehemalig
+BEZEICHNUNG: Ehemalige Synagoge Kippenheim
+FACETTE: GESCHICHTE
+QUELLE: https://www.kippenheim.de/gemeinde/ueber-kippenheim/ortsportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erste_synagoge_kippenheim: um 1750
+  zweite_synagoge_kippenheim: 1793
+  dritte_synagoge_erbauung: 1852
+  architekt: Georg Jakob Schneider
+  stil: neoromanisch
+  jüdische_gemeinde_hoechststand_1871: 323 Personen
+  pogromnacht_zerstoerung: 1938-11-09 bis 1938-11-10
+  gemeinde_erwerb: 1983
+  aussensanierung: 1983 bis Folgejahre
+  denkmal_klassifizierung_1981: als Kulturdenkmal von besonderer Bedeutung
+  renovierungskonzept: 1996 entwickelt durch Förderverein
+  innensanierung: 2002-2003
+  gedenkstätte_seit: 1998 Gedenkstatfel für Kippenheimer Opfer des Holocaust
+  nutzung_heute: Gedenk-, Lern- und Begegnungsstätte
+GUELTIG_AB: 1852
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.94
+
+---
+
+ENTITÄT: friedhof_jüdisch
+BEZEICHNUNG: Jüdischer Friedhof Schmieheim
+FACETTE: GESCHICHTE
+QUELLE: https://www.kippenheim.de/gemeinde/ueber-kippenheim/ortsportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung: 1682
+  traeger: jüdische Gemeinden der südlichen Ortenau
+  graeberzahl: etwa 2.500
+  superlativ: einer der größten jüdischen Friedhöfe Südbadens
+  aeltester_grabstein: 1701
+  kriegerdenkmal_erste_weltkrieg: auf dem Friedhof
+  pogromnacht_schaeden: 1938-11 Leichenhalle zerstört, Grabsteine umgestoßen
+  graberendungen_bis: in die 1980er Jahre hinein
+  denkmalstatus: heute Kulturdenkmal
+  betreuung: Führungen durch Förderverein Ehemalige Synagoge Kippenheim nach Anmeldung
+GUELTIG_AB: 1682
+ORTSTEIL_BEZUG: Schmieheim
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.93
+
+---
+
+ENTITÄT: schlossbrauerei
+BEZEICHNUNG: Schlossbrauerei Schmieheim / Stöckle
+FACETTE: FREIZEIT
+QUELLE: https://www.kippenheim.de/freizeit-kultur/gastronomie/schlossbrauerei-schmieheim | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung_braugerechtigkeit: 1843-04-21
+  gruender_braumeister: Georg Stöckle Schmieheim
+  beerbiersorte: Hieronymusbier (legendär)
+  tradition_dauer: fast zweihundertjährige Tradition
+  bedeutung_fuer_ort: regionale Bedeutung, Heimat des legendären Hieronymusbiers
+GUELTIG_AB: 1843
+ORTSTEIL_BEZUG: Schmieheim
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: schlossbrauerei
+BEZEICHNUNG: Schlossbrauerei Schmieheim / Stöckle
+FACETTE: GESCHICHTE
+QUELLE: https://www.kippenheim.de/freizeit-kultur/gastronomie/schlossbrauerei-schmieheim | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  nachfolger_gruender: Georg-Friedrich Stöckle (Sohn)
+  erwerbung_1880: Vertrieb in andere Wirtschaften
+  kellerbau_1911: zweigeschossige Kelleranlage unter Georg-Friedrich und Ehefrau Magdalena
+  eisbewaelterung: Eis aus Eisweihern im Winter in Keller gebracht
+  tiefbrunnen_1927: 80m Tiefbrunnen ersetzt alte Brunnenanlage
+  brauwasserqualitaet: hoher Reinheitsgrad aus Naturquelle
+  ammoniak_kaelteanlage_1930: Linde-Prinzip
+  kunsteisfabrik_1930: erste weit und breit
+  friedrich_uebernahme_1934: nach Tod von Georg-Friedrich
+  weltkrieg_schliessung_1942: Friedrich eingezogen
+  betriebserholung_1948: Marie Müller (geb. Stöckle) eröffnet neu
+  sudhaus_1956: modernes Sudhaus in Kupfer
+  gaerkeller_1960: neugestaltet und erweitert
+  grundstueck_1962: Nachbar verkauft Grundstück, Halle für Flaschenabfüllanlage
+  kälteanlage_1978: erneuert mit Wärmerückgewinnung
+  sedimentationsbehälter_1982: Klärung von Laugen
+  umweltschutz: phosphatfreie Reinigungsmittel mit biologischer Abbaubarkeit
+  gertrud_lusch_leitung: nach Ehepaar Müller
+  horst_lusch_braumeister: studierter Elektroingenieur, Braumeisterprüfung 1967, Geschäftsführer bis 1999
+  kaefferschaft_uebernahme_1985: April, Kundenstamm Schieble-Brauerei Kenzingen
+  joerg_michael_friedrich_lusch_uebernahme: 1999, Hieronymus-Bier Innovation seit 1999
+  biere_sorten: Hieronymus, Geroldsecker, Schuss, Lager, Pils
+  brauereibesichtigung_moglich: ja, mit Begleitung in Kellergewölbe und Sudhaus
+GUELTIG_AB: 1843
+ORTSTEIL_BEZUG: Schmieheim
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.89
+
+---
+
+ENTITÄT: kapelle
+BEZEICHNUNG: Kapelle Maria Frieden
+FACETTE: GESCHICHTE
+QUELLE: https://www.kippenheim.de/gemeinde/ueber-kippenheim/ortsportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  errichtung: 1946
+  grund_errichtung: Dank, dass Kippenheim vor schweren Kriegsschäden bewahrt blieb
+  lage: Hohbühl inmitten des Weinbaugebietes
+GUELTIG_AB: 1946
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.94
+
+---
+
+ENTITÄT: buergerhaus
+BEZEICHNUNG: Bürgerhaus Kippenheim
+FACETTE: FREIZEIT
+QUELLE: https://www.kippenheim.de/wirtschaft-bauen/buergerhaus/chronologie | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eroeffnung: 2023-03-26
+  bauphase: 2021-2022
+  baugenehmigung: 2020-12
+  baufreigabe: 2021-01
+  bauantrag: 2020-05
+  architekten_beauftrag: 2019-07
+  architekturbuero: K9 Architekten GmbH, Freiburg
+  wettbewerb_auszeichnung: 1. Platz durch Mehrfachbeauftragung 2019-03
+  kostensumme: ca. 7 Mio. Euro
+  kostenrahmen_einhaltung: durch genaue Planungen gelungen
+  projektsteuerer: Beck Projektmanagement, Freiburg
+  baeuerin_igkeit: eingeschossig, teilweise unterkellert
+  nutzung: Ort für kulturelles und gesellschaftliches Leben
+  ausstattung: Veranstaltungssaal, Bibliothek, Seminar- und Proberäume
+  festplatz: groß, nördlich angrenzend
+  festplatz_nutzen: traditionelle Kippenheimer Feste
+  oeffnungszeiten: dauerhafte Einrichtung
+  bedeutung_fuer_ort: großer Meilenstein für die Gemeinde
+GUELTIG_AB: 2023
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.96
+
+---
+
+ENTITÄT: wochenmarkt
+BEZEICHNUNG: Wochenmarkt am Bürgerhaus Kippenheim
+FACETTE: ALLTAG
+QUELLE: https://www.kippenheim.de/freizeit-kultur/wochenmarkt | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  startdatum: 2023-09-15
+  tage: Freitags
+  zeit: 14:00-17:00 Uhr
+  ort: Vorplatz am Bürgerhaus Kippenheim
+  angebot: frisches Obst/Gemüse, Nudeln, Eier, Bauernbrot, Käse, Fleisch-/Wurstwaren, französischer Käse, Honig, Marmelade, regionale/saisonale Produkte
+  besonderheiten: frische italienische Pasta alle zwei Wochen, Fischspezialitäten jeden ersten Freitag im Monat
+GUELTIG_AB: 2023
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.88
+
+---
+
+ENTITÄT: stolpersteine
+BEZEICHNUNG: Stolpersteine Kippenheim
+FACETTE: GESCHICHTE
+QUELLE: https://www.kippenheim.de/freizeit-kultur/kippenheim-entdecken/stolpersteine | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gemeinderat_beschluss: 2004-04-19
+  beteiligung_entscheidung: an Aktion Gunter Demnigs
+  erste_verlegung: 2005-01-13 (sechs Steine)
+  weitere_verlegung_1: 2005-10-13 (sieben Steine)
+  weitere_verlegung_2: 2007-09-26 (fünf Steine)
+  weitere_verlegung_3: 2022-06-23 (acht Steine)
+  aktueller_bestand: 26 Stolpersteine an elf Stellen
+  groesse: 10 x 10 cm, golden
+  beschaffenheit: kleine, unscheinbare Gedenktafeln
+  verlegung_ort: letzten Wohnorte Opfer des Nationalsozialismus
+  platzie_lebenerdig: im öffentlichen Gehwegbereich
+  beschriftung: Schlagbuchstaben, Messingplatte mit HIER WOHNTE, Name, Jahrgang und Schicksal
+  finanzierung: über Patenschaften
+  gemeindeeigentum: Steine werden Schenkung nach Verlegen
+  kunstler: Gunter Demnig (Köln)
+  initiator: Michael Nathanson
+GUELTIG_AB: 2004
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: windkatastrophe
+BEZEICHNUNG: Windhose 1924
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kippenheim | Wikipedia
+EIGENSCHAFTEN:
+  ereignis_datum: 1924-09-09
+  wirkung_halle: massive Halle der Mehlgroßhandlung Wilhelm Wertheimer am Bahnhof zerstört
+  halle_abmessungen: ca. 30 Meter lang, 15 Meter breit
+  schaeden_infrastruktur: Telegraphenstangen umgestürzt
+  schaeden_vegetation: ca. 600 Obstbäume entwurzelt
+  kategorie: Naturkatastrophe
+GUELTIG_AB: 1924
+GUELTIG_BIS: 1924
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.93
+
+---
+
+ENTITÄT: bundesstrasse
+BEZEICHNUNG: Bundesstraße 3
+FACETTE: INFRA
+QUELLE: https://www.kippenheim.de/wirtschaft-bauen/verkehr/bi-b3 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  strecke: Buxtehude–Weil am Rhein
+  verlauf: führt durch Kippenheim
+  täglicher_verkehr: ca. 21.000 Fahrzeuge täglich
+  problem: Verkehrsbelastung für Ortschaft
+  bedeutung: überregionale Straßennetzanbindung
+GUELTIG_AB: 1920
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+
+---
+
+ENTITÄT: buergerinitiative
+BEZEICHNUNG: Bürgerinitiative B3 (BI B3)
+FACETTE: POLITIK
+QUELLE: https://www.kippenheim.de/wirtschaft-bauen/verkehr/bi-b3 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 2020-03-04
+  grund: Verkehrsbelastung durch Bundesstraße 3
+  ziel: Umgehungsstraße zwischen Langenwinkel und Ringsheim westlich der Bahnlinie
+  mitgliederzahl: über 1.000 Personen
+  mitgliederzahl_trend: in letzter Zeit angestiegen
+  aktivitaeten: Demonstrationen, Banner, Öffentlichkeitsarbeit
+  vorsitzender: Matthias Stulz
+  erwartete_wirkung: Verkehrsentlastung, Verbesserung der Wohn- und Lebensqualität
+GUELTIG_AB: 2020
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.91
+
+---
+
+ENTITÄT: freizeitanlage
+BEZEICHNUNG: Freibad Kippenheim
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Kippenheim | Wikipedia
+EIGENSCHAFTEN:
+  öffnungszeitraum_start: Mitte Mai
+  öffnungszeitraum_ende: Mitte September
+GUELTIG_AB: 1960
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: weinbau
+BEZEICHNUNG: Weinbau Kippenheim-Schmieheim
+FACETTE: ALLTAG
+QUELLE: https://www.kippenheim.de/wirtschaft-bauen/landwirtschaft/weinbau | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  tradition: lange Tradition
+  bewirtschafter: Winzergenossenschaft und mehrere private Weingüter
+  lage_qualität: optimale Weinberglagen der Vorbergzone
+  schwerpunkte_sorten: Burgunderweise (Spätburgunder, Grauburgunder), Chardonnay, Auxerrois
+  weitere_sorten: Müller-Thurgau, Riesling, Gewürztraminer, Sekt, Seccos
+  bedeutung_fuer_ort: prägende Wirtschaft und Landschaftselement
+GUELTIG_AB: 1500
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: fest
+BEZEICHNUNG: Kippenheimer Weinfest
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Kippenheim | Wikipedia
+EIGENSCHAFTEN:
+  dauer_tradition: seit mehr als 50 Jahren
+  rhythmus: jährlich am zweiten Septemberwochenende
+  bedeutung_fuer_ort: traditionelle Festveranstaltung
+GUELTIG_AB: 1970
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.91
+
+---
+
+ENTITÄT: religion_gemeinschaft
+BEZEICHNUNG: Wat Phra Dhammakaya Schwarzwald
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kippenheim | Wikipedia
+EIGENSCHAFTEN:
+  gründung_kippenheim: seit 2009
+  typ: Tempel und Meditationszentrum
+  tradition: buddhistische Dhammakaya-Bewegung
+  herkunft: Thailand
+GUELTIG_AB: 2009
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: persoenlichkeit_historisch
+BEZEICHNUNG: Bernhard von Clairvaux
+FACETTE: GESCHICHTE
+QUELLE: https://www.kippenheim.de/gemeinde/ueber-kippenheim/ortsportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ereignis: rief zum zweiten Kreuzzug auf
+  ereignis_ort: Kippenheimer Kirche
+  ereignis_datum: 1146-12-01
+  titel: bekannter Kirchenlehrer
+GUELTIG_AB: 1146
+GUELTIG_BIS: 1146
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit_historisch
+BEZEICHNUNG: Albert Dung
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kippenheim | Wikipedia
+EIGENSCHAFTEN:
+  berufe: Bürgermeister, Apotheker
+  aktivitaet: Abgeordneter in der Badischen verfassunggebenden Versammlung
+  ereignis_jahr: 1849
+  verurteilung: wegen Hochverrats
+  reaktion: Flucht in die Vereinigten Staaten
+  erfolg_emigration: erfolgreich Apotheken betrieben
+  amnestie_rueckkehr_datum: 1879
+  todeort: Baden-Baden
+GUELTIG_AB: 1849
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.92
+
+---
+
+ENTITÄT: persoenlichkeit_kulturell
+BEZEICHNUNG: Kurt Weill
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kippenheim | Wikipedia
+EIGENSCHAFTEN:
+  beruf: Komponist
+  herkunft: Vater Albert Weill stammte aus Kippenheim
+  bedeutung_verbindung: Verbindung zur jüdischen Gemeinde Kippenheim
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.88
+
+---
+
+ENTITÄT: infrastruktur_wasser
+BEZEICHNUNG: Trinkwasserversorgung Kippenheim-Schmieheim
+FACETTE: INFRA
+QUELLE: https://www.kippenheim.de/wirtschaft-bauen/bauen-und-wohnen/trinkwasser | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  haushalte: ca. 2.600
+  jaehrlicher_bedarf: 285.300 m³
+  kippenheim_anteil: 78,30 %
+  schmieheim_anteil: 21,70 %
+  verbindungsleitung_bau: 2020
+  verbindungsleitung_laenge: 1,25 km
+  verbindungsleitung_funktion: Ersatzwasserversorgung zwischen Ortsteilen
+  tiefbrunnen_kippenheim: Schambachtal nördlich der Gemeinde
+  tiefbrunnen_schmieheim: Waldrand des Ortsteils
+  wassergüte: Vollanalyse Mai 2026, bakteriologisch/hygienisch einwandfrei
+  haerte_kippenheim: 24,4°dH (hart)
+  haerte_schmieheim: 14,8°dH (hart)
+  nitrat_kippenheim_2026: 26,8 mg/l
+  nitrat_kippenheim_2025: 26,7 mg/l
+  nitrat_schmieheim_2026: 8,7 mg/l
+  nitrat_schmieheim_2025: 7,58 mg/l
+  grenzwert_nitrat: 50,0 mg/l (TVO)
+  trinkwasserqualität: uneingeschränkt bescheinigt
+GUELTIG_AB: 2020
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95

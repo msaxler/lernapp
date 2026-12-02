@@ -1,0 +1,833 @@
+ZIELORT: Bühl (Stadt)
+LAGE: 40 km südwestlich von Karlsruhe (Luftlinie, Ortsmitte zu Stadtmitte)
+ARTIKEL: Bühl
+
+GRUNDDATEN:
+  landkreis: Rastatt  [dewiki Infobox]
+  bundesland: Baden-Württemberg  [dewiki Infobox]
+  einwohner: 28.433  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 73,18  [Wikidata P2046; Altbestand staedte.json]
+  dichte_ew_km2: 389  [berechnet aus Einwohner und Fläche]
+  hoehe_m: 138  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json; Altbestand geo.sqlite (GeoNames 2941976)]
+  naechste_grossstadt: Karlsruhe, 40 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  km_landeshauptstadt: Stuttgart, 77 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json)]
+  ersterwaehnung: 1283  [dewiki, Extraktion Schicht 1 (Ortsblock)]
+  bahnhof: Bühl (Baden)  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  plz: 77815  [Wikidata P281]
+  vorwahl: 07223  [Wikidata P473]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: CDU 35,1 %, AfD 18,4 %, SPD 13,5 %, GRÜNE 13,5 %, Die Linke 5,6 %; Wahlbeteiligung 83,8 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 83,4 % im Bundesland (Ort 83,8 %, Abstand 0,4 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+  buergermeister: Matthias Bauernfeind (CDU) — AKTUALITÄT NICHT GEPRÜFT  [dewiki Infobox, Stand 2026-10-03]
+  partnerstaedte: Villefranche-sur-Saône, Rajon Călărași, Schkeuditz, Vilafranca del Penedès, Călărași  [Wikidata P190]
+  kfz: OG (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Altbestand staedte.json]
+
+ZEUGEN (OpenStreetMap, Gemeindegrenze; belegt nur, dass es die Sache gibt):
+  Bahnhof: Bühl (Baden)
+  Aussicht: Carl-Netter-Turm (173 m, seit 1902)
+  Aussicht: Bühlerstein
+  Aussicht: Weindenkmal
+  Aussicht: Felsenblick
+  Aussicht: Blick nach Ottersweier
+  Aussicht: Blick nach Bühl
+  Aussicht: Naturpark-AugenBlick Bühl
+  Aussicht: Bergfried
+  Burg/Denkmal: Straßburger Kreuz / Hardstein
+  Burg/Denkmal: Gedenkstätte Fatima
+  Burg/Denkmal: Kriegerdenkmal
+  Burg/Denkmal: LaSalette Gedenkstätte
+  Burg/Denkmal: Friedenskreuz
+  Burg/Denkmal: Lourdesgrotte
+  Burg/Denkmal: Kriegsdenkmal
+  Burg/Denkmal: Jakobspilger
+  Natur: Drei-Röhren Brunnen
+  Natur: S'Narrebrünnele
+  Natur: Heidenbach (352 m, seit 1977)
+  Natur: Konrad-Adenauer Brunnen
+  Natur: Schofersbrunnen
+  Natur: Mühlsteinquelle
+  Natur: Jägerweg Brunnen
+  Gipfel: Schartenberg (526 m)
+  Gipfel: Hardstein (702 m)
+  Gipfel: Vorfeldkopf (949 m)
+  Gipfel: Mehliskopf (1008 m)
+  Gipfel: Omerskopf (874 m)
+  Gipfel: Hochkopf (1039 m)
+  Gipfel: Kälbelskopf (672 m)
+  Gipfel: Geißhäsel (700 m)
+  Freizeit: Barfuss-Pfad
+  Freizeit: Weißtanne 200 Jahre
+  Freizeit: Ludwig-Jahn-Stadion des TV Bühl
+  Freizeit: Weitsprunganlage der Gewerbeschule Bühl (athletics)
+  Freizeit: Sternenberg-Sportplatz
+  Freizeit: Gartengolf in Bühl
+  Freizeit: Felsenrain Stadion - SV Neusatz 1949 (soccer)
+  Freizeit: Kunsteisbahn am Wiedenfelsen
+  Sportstätte: Hochkopf-Unterstmatt (skiing)
+  Sportstätte: Schwarzwaldbad Bühl - Freibad (swimming)
+  Sportstätte: Sporthalle der Gewerbeschule Bühl (gymnastics)
+  Sportstätte: Bühler Boule-Club (boules)
+  Sportstätte: Schwarzwaldbad Bühl - Hallenbad (swimming)
+  Sportstätte: Schwarzwaldhalle (multi)
+  Bildung: Volkshochschule
+  Klinik: Gesundheitszentrum Bühl
+  Klinik: Klinikum Mittelbaden Bühl
+  Klinik: Max-Grundig-Klinik
+  Betrieb: Amadyne GmbH
+  Betrieb: Klöpfer GmbH & Co. KG
+  Betrieb: Amadyne Gmbh
+  Betrieb: Vimbuch
+  Betrieb: Bosch - Geschäftsbereich EM (Bau 101)
+  Betrieb: Bosch - Geschäftsbereich EM (Bau 115 / 117)
+  Betrieb: Gasübergabestation Bühl
+  Betrieb: Natursteinwerk Baumann / Ernst Bestattungsinstitut
+  Brauerei/Winzer: Weingut & Brennerei Burg Windeck
+  Brauerei/Winzer: Affentaler Winzer eG
+  Museum: Heimatmuseum
+  Museum: Stadtgeschichtliches Institut Schloss Waldsteg
+  Museum: Stadtmuseum Bühl
+  Museum: Rohrhirschmühle
+  Gewässer: Kirchgassgraben
+  Gewässer: Sandbach
+  Bad: Schwimmerbecken
+  Bad: Nichtschwimmerbecken
+  Bad: Sprungturmbecken
+  Bad: Beheiztes Becken
+  Bad: Kinderbecken
+  Kultur: Karl-Reinfried-Halle
+  Kultur: Jugend- und Kommunikationszentrum der Stadt Bühl - Komm
+  Schutzgebiet: Gruppenwasserversorgung Balzhofen 16
+  Schutzgebiet: Biotop
+  Schutzgebiet: Am alten Brunnen
+  Schutzgebiet: Nationalpark Schwarzwald
+  Schutzgebiet: Kernzone Nationalpark Schwarzwald
+  Schutzgebiet: Waldhägenich
+  Schutzgebiet: Naturpark Schwarzwald Mitte/Nord
+  Radweg: Schwarzwald-Radweg
+  Wanderweg: Ortenauer Weinpfad
+  Wanderweg: Schwarzwald-Schönbuch-Weg
+  Wanderweg: Rieslingweg
+  Wanderweg: Schartenberg-Rundweg (6.0 km)
+  Wanderweg: Kapellenweg
+  Wanderweg: Reben-Rundweg
+
+PLAN:
+  Karte 1: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 2
+  Karte 2: FACETTE FREIZEIT (Ersatz: ALLTAG), Geschichte, D, wahre Option an Stelle 3
+  Karte 3: FACETTE LAGE (Ersatz: GESCHICHTE), Geschichte, A, wahre Option an Stelle 4
+  Karte 4: FACETTE ALLTAG (Ersatz: FREIZEIT), Geschichte, D, wahre Option an Stelle 1
+  Karte 5: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 2
+  Karte 6: FACETTE INFRA (Ersatz: LAGE), Geschichte, B, Lüge an Stelle 2
+  Karte 7: FACETTE LAGE, Klassiker, EIGENSCHAFT hoehe_m: Höhe des Orts (Ersatz: Einwohner je Quadratkilometer), C, wahre Spanne an Stelle 4
+  Zusatzkarten 8 bis 10 (nur wenn FAKTEN es hergeben): je ein weiteres Charakteristikum, Facette frei, Familie A, B oder D, auf einem bisher ungenutzten Fakt; Stelle der Lösung frei, aber anders als bei der Karte davor
+
+LETZTER_PIN: Ottersweier (Gemeinde)
+  landkreis: Rastatt  [dewiki Infobox]
+  einwohner: 6351  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 29,22  [Wikidata P2046]
+  kfz: RA (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 137 | 140  [Wikidata P2044; dewiki Infobox; Altbestand geo.sqlite (GeoNames 2855984)]
+  naechste_grossstadt: Karlsruhe, 43 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  bahnhof: Bahnhof Ottersweier  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: CDU 37,8 %, AfD 19,8 %, SPD 12,8 %, GRÜNE 11,2 %, FDP 5,2 %; Wahlbeteiligung 83,3 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 83,4 % im Bundesland (Ort 83,3 %, Abstand 0,1 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+
+FAHRT: Wiehre, Waldsee, Altstadt, Stühlinger, Neuburg, Herdern, Zähringen, Brühl, Oberau, Haslach, Sankt Georgen, Vauban, Weingarten, Betzenhausen, Mooswald, Landwasser, Lehen, Rieselfeld, Dietenbach, Opfingen, Tiengen, Munzingen, Waltershofen, Ebnet, Littenweiler, Kappel, Merzhausen, Au, Horben, Günterstal, Ebringen, Schallstadt, Bad Krozingen, Staufen, Heitersheim, Müllheim, Waldkirch, Hochdorf, Gundelfingen, Denzlingen, Glottertal, March, Umkirch, Gottenheim, Merdingen, Bötzingen, Eichstetten, Vörstetten, Reute, Teningen, Bahlingen, Riegel, Endingen, Ihringen, Vogtsburg, Oberrotweil, Achkarren, Burkheim, Bischoffingen, Bickensohl, Oberbergen, Schelingen, Sasbach, Leiselheim, Wyhl, Forchheim, Breisach, Gündlingen, Niederrimsingen, Oberrimsingen, Kirchzarten, Stegen, St. Peter, St. Märgen, Oberried, Buchenbach, Höllental, Hinterzarten, Breitnau, Titisee, Titisee-Neustadt, Feldberg, Schluchsee, Lenzkirch, Eisenbach, Friedenweiler, Löffingen, Bräunlingen, Hüfingen, Donaueschingen, Bad Dürrheim, Villingen-Schwenningen, Tuningen, Rottweil, Oberndorf am Neckar, Sulz am Neckar, Empfingen, Horb am Neckar, Eutingen im Gäu, Bondorf, Gäufelden, Herrenberg, Kayh, Altingen, Breitenholz, Entringen, Pfäffingen, Poltringen, Reusten, Ammerbuch, Tübingen, Unterjesingen, Hagelloch, Weststadt, Waldhäuser Ost, Bebenhausen, Lustnau, Pfrondorf, Südstadt, Derendingen, Weilheim, Kilchberg, Bühl, Hirschau, Dettenhausen, Kirchentellinsfurt, Kusterdingen, Gomaringen, Dußlingen, Wurmlingen, Rottenburg am Neckar, Starzach, Emmendingen, Kenzingen, Herbolzheim, Ringsheim, Rust, Ettenheim, Mahlberg, Kippenheim, Lahr, Friesenheim, Hohberg, Offenburg, Appenweier, Renchen, Achern, Ottersweier, Bühl, Sinzheim, Baden-Baden, Rastatt, Muggensturm, Durmersheim, Ettlingen, Karlsruhe, Weingarten, Stutensee, Graben-Neudorf, Waghäusel, Hockenheim, Schwetzingen, Mannheim, Ladenburg, Weinheim, Laudenbach, Heppenheim, Bensheim, Zwingenberg, Seeheim-Jugenheim, Darmstadt, Langen, Neu-Isenburg, Frankfurt am Main, Rüsselsheim, Weiterstadt, Groß-Gerau, Bischofsheim, Mainz, Wiesbaden, Walluf, Eltville am Rhein, Oestrich-Winkel, Geisenheim, Rüdesheim am Rhein, Lorch, Kaub, St. Goarshausen, Kestert, Kamp-Bornhofen, Osterspai, Braubach, Lahnstein, Vallendar, Andernach, Weißenthurm, Koblenz, Rhens, Spay, Boppard, St. Goar, Oberwesel, Bacharach, Niederheimbach, Trechtingshausen, Bingen, Ingelheim, Alzey, Bodenheim, Nackenheim, Nierstein, Oppenheim, Guntersblum, Osthofen, Worms, Frankenthal, Ludwigshafen, Speyer, Landau, Bruchsal, Knittlingen, Maulbronn, Illingen, Vaihingen an der Enz, Ludwigsburg, Karlsbad, Remchingen, Pforzheim, Niefern-Öschelbronn, Wurmberg, Heimsheim, Rutesheim, Leonberg, Sindelfingen, Leinfelden-Echterdingen, Stuttgart, Esslingen am Neckar, Ostfildern, Denkendorf, Wendlingen am Neckar, Plochingen, Kirchheim unter Teck, Weilheim an der Teck, Aichelberg, Ebersbach an der Fils, Uhingen, Göppingen, Eislingen/Fils, Süßen, Gingen an der Fils, Kuchen, Gruibingen, Mühlhausen im Täle, Drackenstein, Geislingen an der Steige, Merklingen, Nellingen, Amstetten, Dornstadt, Ulm, Neu-Ulm, Elchingen, Nersingen, Leipheim, Günzburg, Offingen, Burgau, Jettingen-Scheppach, Zusmarshausen, Horgau, Dinkelscherben, Adelsried, Gessertshausen, Diedorf, Neusäß, Gersthofen, Augsburg, Friedberg, Kissing, Mering, Dasing, Adelzhausen, Odelzhausen, Althegnenberg, Mammendorf, Mammendorf, Maisach, Sulzemoos, Bergkirchen, Olching, Gröbenzell, Dachau, Karlsfeld, Pasing, München, Geisingen, Immendingen, Engen, Singen, Radolfzell am Bodensee, Stockach, Bodman-Ludwigshafen, Überlingen, Uhldingen-Mühlhofen, Meersburg, Friedrichshafen, Eriskirch, Langenargen, Kressbronn am Bodensee, Nonnenhorn, Wasserburg (Bodensee), Lindau, Sigmarszell, Hergatz, Wangen im Allgäu, Leutkirch im Allgäu, Aitrach, Memmingen, Mindelheim, Türkheim, Bad Wörishofen, Buchloe, Igling, Landsberg am Lech, Greifenberg, Inning am Ammersee, Wörthsee, Gilching, Germering, Eching, Neufahrn bei Freising, Hallbergmoos, Freising, Moosburg an der Isar, Allershausen, Kranzberg, Würzburg, Veitshöchheim, Thüngersheim, Zellingen, Himmelstadt, Karlstadt, Gemünden am Main, Lohr am Main, Partenstein, Heigenbrücken, Laufach, Hösbach, Goldbach, Aschaffenburg, Kahl am Main, Großkrotzenburg, Hanau, Maintal, Offenbach am Main, Kist, Helmstadt, Marktheidenfeld, Wertheim, Weibersbrunn, Stockstadt am Main, Seligenstadt, Obertshausen, Kelsterbach, Raunheim, Niedernhausen, Idstein, Hünfelden, Limburg an der Lahn, Elz, Diez, Montabaur, Heiligenroth, Ransbach-Baumbach, Höhr-Grenzhausen, Bad Breisig, Sinzig, Remagen, Bonn, Bornheim, Brühl, Hürth, Köln, Leverkusen, Langenfeld, Düsseldorf, Ratingen, Duisburg, Mülheim an der Ruhr, Essen, Gelsenkirchen, Bochum, Dortmund, Kamen, Hamm, Ahlen, Oelde, Rheda-Wiedenbrück, Gütersloh, Bielefeld, Herford, Löhne, Bad Oeynhausen, Porta Westfalica, Minden, Bückeburg, Stadthagen, Haste, Wunstorf, Seelze, Hannover, Lehrte, Uetze, Meinersen, Leiferde, Gifhorn, Calberlah, Wolfsburg, Oebisfelde-Weferlingen, Miesterhorst, Mieste, Solpke, Gardelegen, Jävenitz, Uchtspringe, Vinzelberg, Stendal, Staffelde, Tangermünde, Hämerten, Schönhausen, Großwudicke, Rathenow, Nennhausen, Wustermark, Dallgow-Döberitz, Falkensee, Berlin, Spandau, Moabit, Mitte, Friedrichshain, Runkel, Weilburg, Löhnberg, Leun, Solms, Wetzlar, Lahnau, Gießen, Reiskirchen, Grünberg, Homberg (Ohm), Alsfeld, Kirchheim, Niederaula, Bad Hersfeld, Friedewald, Wildeck, Gerstungen, Herleshausen, Eisenach, Waltershausen, Gotha, Nesse-Apfelstädt, Weimar, Jena, Stadtroda, Hermsdorf, Eisenberg, Weißenfels, Bad Dürrenberg, Schkeuditz, Landsberg, Dessau-Roßlau, Coswig (Anhalt), Niemegk, Beelitz, Michendorf, Potsdam, Werder (Havel), Groß Kreutz, Brandenburg an der Havel, Kirchmöser, Wusterwitz, Genthin, Güsen, Burg, Möser, Biederitz, Magdeburg, Niederndodeleben, Eilsleben, Marienborn, Helmstedt, Süpplingen, Königslutter am Elm, Braunschweig, Vechelde, Peine, Rheinbrohl, Leubsdorf, Unkel, Erpel, Bad Honnef, Königswinter, Troisdorf, Neustadt (Wied), Windhagen, Vettelschoß, Asbach, Hennef, Sankt Augustin, Siegburg, Lohmar, Rösrath, Leichlingen, Solingen, Hilden, Haan, Erkrath, Mettmann, Wülfrath, Wuppertal, Velbert, Heiligenhaus, Hattingen, Heisingen, Neuwied, Altwied, Rengsdorf, Niederbieber, Segendorf, Datzeroth, Niederbreitbach, Oberbieber, Melsbach, Hardert, Ehlscheid, Kurtscheid, Roßbach, Hausen (Wied), Bonefeld, Straßenhaus, Oberhonnefeld-Gierend, Willroth, Horhausen, Hümmerich, Krunkel, Breitscheid, Kloster Marienhaus, Wolfenacker, Kupferdreh, Überruhr, Bergerhausen, Rellinghausen, Stadtwald, Fischlaken, Werden, Burgaltendorf, Steele, Byfang, Rüttenscheid, Bredeney, Huttrop, Kettwig, Schuir, Heidhausen, Haarzopf, Margarethenhöhe, Südostviertel, Freisenbruch, Langenhagen, Isernhagen, Burgwedel, Adelheidsdorf, Celle, Hambühren, Winsen (Aller), Wietze, Nienhagen, Wathlingen, Wienhausen, Lachendorf, Eschede, Bergen, Südheide, Faßberg
+
+FAKTEN (Zielort Bühl):
+ID: 15-buehl/001
+ENTITÄT: ort
+BEZEICHNUNG: Bühl
+FACETTE: LAGE | GESCHICHTE | POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Bühl | Wikipedia
+EIGENSCHAFTEN:
+  ersterwähnung_urkundlich: 1149
+  ersterwähnung_gesichert: 1283
+  gründung_burg_windeck: um 1200
+  gueltig_ab_ersterwähnung_urkundlich: 1149
+  gueltig_ab_ersterwähnung_gesichert: 1283
+  marktrecht_verleihung: 1403
+  gueltig_ab_marktrecht: 1403
+  stadtrecht_verleihung: 1835
+  gueltig_ab_stadtrecht: 1835
+  verleihung_stadtrecht_durch: Großherzog Leopold von Baden
+  status_große_kreisstadt: seit 1973
+  gueltig_ab_große_kreisstadt: 1973
+  bedeutung_fuer_ort: Mittelzentrum für Umlandgemeinden
+  einwohner: 29000
+  genauigkeit_einwohner: ca.
+  einwohner_jahr: 2025
+  einwohner_quelle: IHK
+  ist_vermutlich_aktuell: true
+  höhe_min: 123
+  höhe_max: 1038
+  einheit_höhe: m
+  lage_beschreibung: 10 km südwestlich von Baden-Baden
+  lage_bundesland: Baden-Württemberg
+  lage_region: Westen Baden-Württembergs
+  landkreis: Rastatt
+  landrank: drittgrößte Stadt des Landkreises Rastatt
+  landschaft_dreistufig: Rheinebene - Vorbergzone - Schwarzwald
+  nationalpark: ja
+  flüsse: Bühlot, Sandbach
+  vertrauen_extraktion: 0.95
+---
+ID: 15-buehl/002
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Funde aus Stein- und Bronzezeit belegen wesentlich ältere Besiedlung
+  zeit_funde: Altertum
+  krieg_dreißigjähriger_1622: kroatische Truppen zerstören Marktflecken, schwedische Besetzung 1632-34 und 1643
+  krieg_pfälzischer_erbfolgekrieg_1689: fast völlig zerstört
+  krieg_spanischer_erbfolgekrieg_1703_1707: Kriegsschauplatz, Bühl-Stollhofener-Linie verteidigt unter Markgraf Ludwig Wilhelm Baden (Türkenlouis)
+  gueltig_ab: 1200
+  gueltig_bis: 1707
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.9
+---
+ID: 15-buehl/003
+ENTITÄT: ort
+FACETTE: WIRTSCHAFT | ALLTAG
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Global Player wie Bosch, Schaeffler, UHU sind Motoren der Wirtschaft
+  beschreibung: Gegensätze zwischen modernster Industrie und ländlich-charmanter Kulturlandschaft
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
+---
+ID: 15-buehl/004
+ENTITÄT: ort
+FACETTE: INFRASTRUKTUR
+QUELLE: https://de.wikipedia.org/wiki/Bühl | Wikipedia
+EIGENSCHAFTEN:
+  bahn_strecke: Mannheim-Basel
+  bahn_linie_re_2: Karlsruhe-Konstanz
+  bahn_linie_s_7: Karlsruhe Tullastraße/Alter Schlachthof - Achern
+  straße_bundesauto: A5
+  straße_bundesstraße: B3
+  busbahnhof_seit: 2005
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
+---
+ID: 15-buehl/005
+ENTITÄT: ortsteil
+BEZEICHNUNG: Neusatz
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG: Neusatz
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Neusatz/Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ersterwähnung: 1248
+  waldmatt_eingemeindet: 1936
+  neusatz_eingemeind_bühl: 1971
+  gueltig_ab_ersterwähnung: 1248
+  beschreibung: bis Mitte 19. Jahrhundert landwirtschaftlich geprägt, dann vielseitige Wirtschaftsstruktur
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.9
+---
+ID: 15-buehl/006
+ENTITÄT: ortsteil
+BEZEICHNUNG: Moos
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: Moos
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Moos/Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ersterwähnung_urkundlich: 1325
+  erwähnung_als: in banno Mose
+  namensherkunft: Lage im sumpfigen Gebiet der Niederterrasse
+  kloster_zugehörigkeit: Schwarzach
+  kapelle_seit: 1358
+  kirche_bauzeit: 1784-1788
+  wirtschaft_hanfanbau: ja
+  wirtschaft_viehzucht: ja
+  wohlstandsbeleg: beachtlicher Pferdebestand
+  eingemeindung_bühl: 1973
+  gueltig_ab: 1325
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
+---
+ID: 15-buehl/007
+ENTITÄT: ortsteil
+BEZEICHNUNG: Vimbuch
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG: Vimbuch
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Vimbuch/Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ersterwähnung_urkundlich: 1154
+  bedeutung_ersterwähnung: einer der Hauptbesitztümer der Abtei Schwarzach
+  namensherkunft: vermutlich Zusammensetzung aus Heiligenname St. Fintan + Buchenwald
+  gemeindewappen_siegel_basis: 1723
+  gemeindewappen_farben_festgelegt: 1899
+  eingemeindung_bühl: 1973
+  gueltig_ab: 1154
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
+---
+ID: 15-buehl/008
+ENTITÄT: ortsteil
+BEZEICHNUNG: Eisental
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG: Eisental
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Eisental/Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: drei Orte bis 1824 zur Vogtei Müllenbach vereinigt (Eisental, Affental, Müllenbach)
+  müllenbach_ersterwähnung: 1070-1092
+  müllenbach_hofgut_zugehörigkeit: Stift Seltz
+  affental_ersterwähnung: früh 14. Jahrhundert
+  affental_gasthaus_zum_auerhahn: 1715, bis heute überregional bekannt
+  eisental_ersterwähnung: Mitte 16. Jahrhundert
+  eisental_kapelle_seit: spätes 17. Jahrhundert
+  eisental_kapelle_neubau: 1787, Architekt Franz Ignatz Krohmer (Rastatter Hofarchitekt)
+  eisental_kirche_errichtung: 1828
+  eisental_kirche_architekt: Johann Ludwig Weinbrenner
+  eisental_kirche_grund: großzügige Stiftung Nikolaus Pauli (Rastatter Bilderhändler)
+  eingemeindung_bühl: 1972
+  gueltig_ab: 1070
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
+---
+ID: 15-buehl/009
+ENTITÄT: ortsteil
+BEZEICHNUNG: Balzhofen
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG: Balzhofen
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Balzhofen/Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  herkunft: vermutlich Einzelhofsiedlung frühen Mittelalters
+  ersterwähnung_urkundlich: 1325
+  ersterwähnung_als: Baldeltzhofen
+  namensherkunft: Bestimmungswort geht auf Personennamen zurück
+  kloster_zugehörigkeit: Schwarzach
+  bevölkerung_um_1540: 50-70
+  eingemeindung_bühl: 1972
+  gueltig_ab: 1325
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
+---
+ID: 15-buehl/010
+ENTITÄT: ortsteil
+BEZEICHNUNG: Oberbruch
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG: Oberbruch
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Oberbruch/Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: entlang Laufbach in Feuchtgebiet Kinzig-Murg-Rinne
+  archäologie: steinzeitliche Absplisse und vorrömische Scherben gefunden
+  ersterwähnung_urkundlich: 1333
+  ersterwähnung_quelle: Kloster Schwarzach
+  namebedeutung: beschreibt Lage an Sumpf (Bruch)
+  erstes_haus: 1307
+  häuser_früh_17_jhd: ca. 20
+  kapelle_seit: 1661
+  kloster_zugehörigkeit: Schwarzach
+  gemeinderat_seit: 1420er-Jahre
+  bürgemeister_ab: 18. Jahrhundert
+  kommunale_einrichtung_hanfpleuel: ja
+  eingemeindung_bühl: 1972
+  gueltig_ab: 1333
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
+---
+ID: 15-buehl/011
+ENTITÄT: ortsteil
+BEZEICHNUNG: Oberweier
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG: Oberweier
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Oberweier/Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gemarkung_größe: besonders klein
+  dorfform: hufeisenförmig seit ausgehendem 18. Jahrhundert
+  lage: am Sandbach zwischen Hägenich und Vimbuch
+  ersterwähnung_als: Oberwilre
+  ersterwähnung_wann: Mitte 14. Jahrhundert
+  namebedeutung: Wilre bedeutet Weiler, ober bezieht sich auf südlich gelegenes Vimbuch
+  dreißigjähriger_krieg: fast völlig zerstört
+  spanischer_erbfolgekrieg: 1703 niedergebrannt
+  kloster_zugehörigkeit: Schwarzach
+  stab_zugehörigkeit: Vimbucher Stab bis Säkularisation
+  markgrafen_landeshoheit_ab: 15. Jahrhundert
+  kapelle_gebaut: 1717-1718
+  kapelle_umbau: 1896
+  bevölkerung_ende_18_jhd: ca. 160
+  wirtschaft: Viehzucht hauptsächlich
+  eingemeindung_bühl: 1971
+  gueltig_ab: 1350
+  gueltig_bis: 1703
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
+---
+ID: 15-buehl/012
+ENTITÄT: ortsteil
+BEZEICHNUNG: Weitenung
+FACETTE: GESCHICHTE | KULTUR | LAGE
+ORTSTEIL_BEZUG: Weitenung
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Weitenung/Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ersterwähnung_urkundlich: 884
+  ersterwähnung_als: Widendonc
+  wappen_beschreibung: schwarzer Hintergrund, silberner abnehmender Halbmond
+  charakteristika_beschreibung: geschichts- und traditionsbewusster Ort
+  bundeswettbewerb_dorf_hat_zukunft_1975: Silber
+  bundeswettbewerb_dorf_hat_zukunft_1977: Gold
+  bundeswettbewerb_dorf_hat_zukunft_2017: Sonderpreis
+  projekt_einsegnungshalle: 1969-1970
+  projekt_jubiläumskapelle_witstung: 1990-1991
+  bevölkerung: knapp 2500
+  eingemeindung_bühl: 1973
+  dorfverschönerungswettbewerbe: bundesweit erfolgreich
+  gueltig_ab: 884
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
+---
+ID: 15-buehl/013
+ENTITÄT: ortsteil
+BEZEICHNUNG: Altschweier
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG: Altschweier
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Altschweier/Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ersterwähnung_urkundlich: um 1265
+  ersterwähnung_als: Algeswilre
+  namensherkunft: Zusammensetzung Personenname Alger + lateinisch villare
+  grundwort_geschichte: -wiler (Gehöft, Weiler) schon im Frühmittelalter verwendet
+  eingemeindung_bühl: 1973
+  gueltig_ab: 1265
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
+---
+ID: 15-buehl/014
+ENTITÄT: ortsteil
+BEZEICHNUNG: Kappelwindeck
+FACETTE: GESCHICHTE | KULTUR | WIRTSCHAFT | LAGE
+ORTSTEIL_BEZUG: Kappelwindeck
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Stadtteile/Kappelwindeck/Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ersterwähnung_urkundlich: 1291
+  ersterwähnung_als: in via Cappell
+  siedlungstyp: Streusiedlung von Höfen um Kapellenkirche
+  schloss_bach_erbaut: 1311
+  schloss_bach_beschreibung: Niederadelssitz des späten Mittelalters, von Graben umgeben
+  schloss_bach_besitzverlauf: wechselnd, 1727 markgräflich, Ende 18. Jhd. verkauft und abgebrochen
+  herren_von_windeck_zugehörigkeit: Orts- und Gerichtsbarkeit 1302
+  herren_von_bach_herkunft: vermutlich Umkreis Grafen Eberstein
+  gemeinde_organ_heimbürge: 1445 erste Erwähnung
+  bürgemeister_ab: 1765
+  pfarrei_gegründet: vermutlich Wende 12./13. Jahrhundert
+  pfarrei_kirchspiel_umbau: 1498 dem Kollegiatstift Baden anektiert
+  kirche_gebaut: 1762-1767
+  bevölkerung_ende_16_jhd: ca. 300
+  bevölkerung_um_1800: 832
+  wirtschaft_hauptquelle: Weinbau
+  jahrmarkt_erste_erwähnung: um 1576
+  bedeutung_fuer_ort: Heimatfleck der Bühler Frühzwetschge (um 1840)
+  eingemeindung_bühl: 1934
+  gueltig_ab: 1291
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
+---
+ID: 15-buehl/015
+ENTITÄT: charakteristikum_frucht
+BEZEICHNUNG: Bühler Frühzwetschge
+FACETTE: WIRTSCHAFT | FREIZEIT | GESCHICHTE
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Buehler_Fruehzwetschge | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erstentdeckung_ort: Kappelwindeck
+  erstentdeckung_wann: um 1840
+  wissenschaftlicher_name: Prunus domestica
+  klassifizierung: Unterart der Pflaume, Steinobst
+  charakteristika: weniger rundlich, spitzere Enden, ohne Fruchtnaht, lässt sich leicht vom Stein lösen
+  geschmack: säuerlich-aromatisch
+  widerstandsfähigkeit: ja
+  reife: früh
+  verbreitung_märkte: Ruhrgebiet, Rheinland, Hamburg, Berlin, Ausland
+  wirtschaftliche_bedeutung: eine der Haupteinnahmequellen vor Wirtschaftswandel
+  herkunft_ursprung: Vorderasien (wild schon vor 2000 Jahren), von Römern mitgebracht, Mittelmeerraum kultiviert
+  deutschland_produktion_rang: größter Zwetschgenproduzent Europas
+  sort_sorten_lokal: Lützelsachser, Ortenauer, Hanita, President
+  fest_traditionsfeier: alljährlich, Markenzeichen der Stadt
+  fest_erste_auflage: 6-8 August 1927
+  fest_repräsentationsfigur_seit_1927: Zwetschgenkönigin (Blaue Königin)
+  slow_food_aufnahme: 2018, Arche des Geschmacks
+  patenschaftsprogramm_seit: 2018
+  patenschaftsprogramm_kosten_ganzer_baum: 50 Euro pro Jahr
+  patenschaftsprogramm_kosten_halber_baum: 25 Euro pro Jahr
+  patenschaftsprogramm_dauer: 3 Jahre
+  patenschaftsprogramm_ertrag_ganzer_baum: 5 kg pro Jahr
+  patenschaftsprogramm_ertrag_halber_baum: 2.5 kg pro Jahr
+  bedeutung_fuer_ort: Namensgeber "Zwetschgenstadt" seit 2023, Markenzeichen, Wahrzeichen
+  kulinarische_verarbeitung: Zwetschgenkuchen, Zwetschgenmus, Zwetschgenknödel, Marmelade, Zwetschgenwasser
+  gueltig_ab: 1840
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.95
+---
+ID: 15-buehl/016
+ENTITÄT: veranstaltung_fest
+BEZEICHNUNG: Bühler Zwetschgenfest
+FACETTE: FREIZEIT | KULTUR
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Buehler_Fruehzwetschge | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  häufigkeit: alljährlich
+  zeitraum_monat: September
+  zeitraum_wochentag_modul: zweites Septemberwochenende
+  erste_auflage_datum: 6-8 August 1927
+  erste_auflage_dauer_tage: 3
+  beschreibung_tradition: Ehre des Markenzeichens, Zwetschge
+  überregionale_bekanntheit: ja
+  repräsentationsfigur: Bühler Zwetschgenkönigin (Blaue Königin)
+  königin_seit: 1927
+  bedeutung_fuer_ort: große Besucheranzahl, überregionale Bekanntheit
+  gueltig_ab: 1927
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.95
+---
+ID: 15-buehl/017
+ENTITÄT: museum
+BEZEICHNUNG: Stadtmuseum Bühl
+FACETTE: KULTUR | FREIZEIT
+QUELLE: https://www.buehl.de/de/Kultur-Freizeit/Kulturelle-Einrichtungen/Stadtmuseum | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort_straße: Schwanenstraße 11
+  gebäude_baujahr: 1668-1669
+  gebäude_rang: zweitältestes Wohnhaus Bühls
+  odyssee_beginn: 1910
+  endgültiges_domizil_seit: Schwanenstraße 11
+  sanierungsstatus: vorbildlich saniert
+  gebäude_ehemaliger_zweck: Bäckerei
+  themengebiete: Stadtgeschichte, Wirtschaftsgeschichte, Lithografie/Fotografie, Religionsgeschichte
+  exponate_range: Steinzeitwerkzeuge, Pfeilspitzen bis Kettenhemd
+  konzept_besonderheit: grüne Hand (Mitmachstationen)
+  anbau_modern: ja
+  anbau_zweck: Wechselausstellungen und Veranstaltungen
+  ausstellung_aktuell: Mehr als Kuckuck - Die Vielfalt der Schwarzwälder Uhrmacherkunst
+  ausstellung_aktuell_dauer_start: 30. April 2026
+  ausstellung_aktuell_dauer_ende: 31. Januar 2027
+  führungen_angebot: ja
+  museum_pädagogische_angebote: ja
+  kosten_führung: 50 Euro (Gruppentarif, inklusive Materialkosten)
+  kosten_schulen_stadtraumgebiet: kostenlos
+  virtueller_rundgang_angebot: ja
+  virtuelle_rundgang_ausstellung: Zum Wohl - Der Ochsen und andere Traditionsgasthäuser
+  bedeutung_fuer_ort: anschauliche Vermittlung facettenreiche Vergangenheit
+  gueltig_ab: 1910
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
+---
+ID: 15-buehl/018
+ENTITÄT: institution
+BEZEICHNUNG: Stadtgeschichtliches Institut Bühl
+FACETTE: KULTUR | INFRA
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Stadtgeschichtliches-Institut-Buehl | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  träger: Stadt Bühl
+  funktion_archiv: ja
+  funktion_museum: ja
+  sitz_seit: 1998
+  sitz_gebäude: Schloss Waldsteg
+  ortsteil_bezug: Neusatz
+  sanierungsarbeiten_vor_sitz: umfangreich
+  archiv_sammlungen: historische Bestände, Sonderbestände, Nachlässe, archivische Sammlungen
+  archiv_adelsarchive: Rittersbach, Windeck
+  archiv_wappenbücher: ja
+  archivmagazin_beschreibung: umfangreich, gut aufbereitet
+  lesesaal_beratung: ja
+  archivbibliothek_bände: ca. 10000
+  archivbibliothek_schwerpunkt: Lokal- und Regionalgeschichte
+  archivbibliothek_ausleihe: möglich
+  veranstaltungen_kulturell: Ausstellungen, Vorträge, Lesungen
+  veranstaltungsort: Zwinger des Schlosses Waldsteg
+  benutzung: allen Interessierten offen
+  aufgaben: Verwaltungsunterlagen erhalten, ordnen, erschließen; Privatsammlungen dokumentieren
+  publikationen_reihe: Bühler Heimatgeschichte
+  publikationen_formate: Sonderveröffentlichungen, Chroniken, Ausstellungen, Führungen, Tagungen
+  bedeutung_fuer_ort: Kommunales Gedächtnis, architektonische Meisterleistung
+  gueltig_ab: 1998
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
+---
+ID: 15-buehl/019
+ENTITÄT: verein_spitzensport
+BEZEICHNUNG: TV Bühl
+FACETTE: FREIZEIT | KULTUR
+QUELLE: https://www.buehl.de/de/Kultur-Freizeit/Freizeit-Sport/Spitzensport | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  sparte_volleyball: ja
+  sparte_turnen: ja, Kunstturner
+  sparte_schwimmen: ja
+  sparte_baseball: ja, neueste Abteilung
+  volleyball_bundesliga_dauer_jahre: 12
+  volleyball_bundesliga_dauer_bis: 2020-2021
+  volleyball_bundesliga_erste_saison_rang: 7. Platz
+  volleyball_bundesliga_playoff_teilnahme: ja
+  turnen_kunstturner_ansehen: überregional
+  schwimmen_ansehen: überregional
+  bedeutung_fuer_ort: Spitzensport direkt vor der Haustür erlebbar
+  größe_stadt: besonders für Stadt dieser Größe
+  gueltig_ab: Gründung TV Bühl 1847
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
+---
+ID: 15-buehl/020
+ENTITÄT: verein_kultur
+BEZEICHNUNG: SG Kappelwindeck/Steinbach
+FACETTE: FREIZEIT | KULTUR
+QUELLE: https://www.buehl.de/de/Kultur-Freizeit/Freizeit-Sport/Spitzensport | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  sport: Handball
+  sparte: Handballerinnen
+  ansehen: überregional, Bundesliga-Niveau
+  bedeutung_fuer_ort: Spitzensport direkt vor der Haustür
+  gueltig_ab: unbekannt
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
+---
+ID: 15-buehl/021
+ENTITÄT: kirche
+BEZEICHNUNG: St. Peter und Paul
+FACETTE: GESCHICHTE | KULTUR
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit_alte_kirche: 1514-1524
+  bauzeit_neue_kirche: 1873-1876
+  baumeister_neue_kirche: Karl Dernfeld (Baden-Badener Bezirksbauinspekt)
+  funktionswechsel_alte_kirche: seit 1879-1880 Rathaus
+  konfession: katholisch
+  pfarrei: St. Peter und Paul (Kernstadt)
+  standort: Marktplatz
+  bedeutung_fuer_ort: Wahrzeichen der Stadt (Rathaus mit Turm der alten Kirche)
+  gueltig_ab: 1514
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
+---
+ID: 15-buehl/022
+ENTITÄT: kirche
+BEZEICHNUNG: St. Maria
+FACETTE: GESCHICHTE | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Bühl | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Barockkirche
+  konfession: katholisch
+  pfarrei: St. Maria (Kernstadt)
+  bedeutung_fuer_ort: Sehenswürdigkeit
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.8
+---
+ID: 15-buehl/023
+ENTITÄT: kirche
+BEZEICHNUNG: Johanneskirche
+FACETTE: GESCHICHTE | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Bühl | Wikipedia
+EIGENSCHAFTEN:
+  gründung_evangelische_gemeinde_gottesdienste: ab 1850
+  gründung_eigener_pfarrer: ab 1854
+  bethaus_gebaut: 1856
+  kirche_gebaut: 1892
+  kirche_erweitert: 1929
+  kirche_neubau: 1967
+  beschreibung_gebäude: samt Gemeindezentrum mit Gemeinderäumen, Kindergarten, Pfarrhaus
+  konfession: evangelisch
+  gemeindebezirk: Johannesgemeinde Bühl (Oberweier, Vimbuch, Oberbruch, Moos, Balzhofen, Unzhurst)
+  gueltig_ab: 1850
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
+---
+ID: 15-buehl/024
+ENTITÄT: synagoge
+BEZEICHNUNG: Bühler Synagoge
+FACETTE: GESCHICHTE | RELIGION
+QUELLE: https://de.wikipedia.org/wiki/Bühl | Wikipedia
+EIGENSCHAFTEN:
+  erstnachweis_juden_bühl: 1582
+  synagoge_bau_beginn: 1821
+  synagoge_bau_ende: 1823
+  synagoge_standort: Johannesplatz (seit 1898, vorher Synagogenplatz)
+  synagoge_architekt: J. Wagner (Baden-Baden)
+  synagoge_beschreibung: repräsentatives Gebäude, klassizistische Fassade
+  synagoge_besonderheit: weiträumig, im Winter zu kalt für Gottesdienste
+  synagoge_renovierung: 1858
+  synagoge_inventar_menora_stiftung: 1858 von Ehepaar Joseph und Henriette Bielefeld
+  synagoge_inventar_leuchter: goldener großer Leuchter, Stiftung Bielefeld
+  synagoge_inventar_harmonium: um 1850er Jahre
+  synagoge_chor_gegründet: 1858
+  synagoge_chor_jubiläum_40_jahre: 1. August 1898
+  synagoge_kantor: David Brandeis
+  synagoge_zerstörung_datum: 10. November 1938 (Reichspogromnacht)
+  synagoge_zerstörung_besonderheit: nicht am 9. November wie anderswo, sondern am 10. November
+  synagoge_zerstörung_durchführung: Kreisleitung NSDAP
+  synagoge_zerstörung_feuerwehr_weisung: nur Nachbargebäude schützen
+  synagoge_inventar_zerstörung: Großteil zerstört
+  synagoge_inventar_abtransport: sakrale Gegenstände und Parochet nach Brand abtransportiert
+  synagoge_ruine_beseitigung_kosten: 1400 Mark, Gemeinde musste zahlen
+  synagoge_grundstück_verkauf: Gemeinde zwang zum Verkauf für Ruinenbeseitigung
+  synagoge_film: Super-8-Film der Zerstörung vorhanden, Urheber unbekannt
+  synagoge_prozess_beteiliger: Mitarbeiter Kreisleitung zu 4 Monaten Gefängnis
+  synagoge_prozess_anzünder: 5 Jahre Zuchthaus
+  synagoge_gedenkstein: 10. November 1983 enthüllt (Johannesplatz 10)
+  synagoge_grundstück_neubebauung: 1983 (heute Eiscafé)
+  gemeinde_zahl_1933: 72 jüdische Einwohner
+  gemeinde_opfer_ns_zeit: mindestens 24 ums Leben
+  gemeinde_opfer_deportation_1940: 26 jüdische Bürger am 22. Oktober in Lager Gurs
+  gemeinde_opfer_deportation_überlebende: wenige
+  gueltig_ab: 1823
+  gueltig_bis: 1938
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.95
+---
+ID: 15-buehl/025
+ENTITÄT: burg
+BEZEICHNUNG: Burg Windeck
+FACETTE: GESCHICHTE | LAGE
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbauung: um 1200
+  alt_windeck_ruine_seit: 1561
+  alt_windeck_beschreibung: spätestens seit 1561 verfallen
+  herren_von_windeck_wohnung_ab: 1561 im Schlosshof in Bühl
+  schlosshof_standort_heute: Gasthaus Badischer Hof
+  herren_windeck_aussterben: 1592 (Tod Junker Jakob von Windeck)
+  herren_windeck_rang: Rittergeschlecht, verwandt mit prominentesten Geschlechtern Rheinlands
+  geschäfte_windeck_1403: Marktrecht von König Ruprecht der Pfalz
+  gueltig_ab: 1200
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
+---
+ID: 15-buehl/026
+ENTITÄT: charakteristikum_aussichtspunkt
+BEZEICHNUNG: Carl-Netter-Turm
+FACETTE: FREIZEIT | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Bühl | Wikipedia
+EIGENSCHAFTEN:
+  höhe_turm: 173
+  einheit_höhe: m
+  erbauung: 1902
+  grund_erbauung: 50-jähriges Regierungsjubiläum Großherzog Friedrich
+  stifter_brüder: Adolph und Carl Leopold Netter
+  standort_beschreibung: zwischen Ortsteilen Altschweier und Eisental
+  alternativname: Großherzog-Friedrich-Jubiläumsturm
+  bedeutung_fuer_ort: Aussichtspunkt
+  gueltig_ab: 1902
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
+---
+ID: 15-buehl/027
+ENTITÄT: charakteristikum_denkmal
+BEZEICHNUNG: Friedenskreuz Bühl
+FACETTE: LAGE | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Bühl | Wikipedia
+EIGENSCHAFTEN:
+  erbauung: 1952
+  standort_lage: auf Hügel zwischen Bühl und Ottersweier
+  symbolik: Zeichen der Versöhnung zwischen Frankreich und Deutschland und darüber hinaus
+  gueltig_ab: 1952
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
+---
+ID: 15-buehl/028
+ENTITÄT: infrastruktur_wasser
+BEZEICHNUNG: Zentrale Wasserversorgung Bühl
+FACETTE: INFRA | GESCHICHTE
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bau_beginn: 1902
+  gueltig_ab: 1902
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
+---
+ID: 15-buehl/029
+ENTITÄT: infrastruktur_elektrizität
+BEZEICHNUNG: Elektrisches Licht Bühl
+FACETTE: INFRA | GESCHICHTE
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einführung: 1920
+  gueltig_ab: 1920
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
+---
+ID: 15-buehl/030
+ENTITÄT: infrastruktur_abwasser
+BEZEICHNUNG: Kanalisation Bühl
+FACETTE: INFRA | GESCHICHTE
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit: 1926-1934
+  grund_bau: Amtsbezirkvergrößerung 1924
+  gueltig_ab: 1926
+  gueltig_bis: 1934
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
+---
+ID: 15-buehl/031
+ENTITÄT: institution_wirtschaft
+BEZEICHNUNG: Obstabsatzgenossenschaft Bühl
+FACETTE: WIRTSCHAFT | GESCHICHTE
+QUELLE: https://www.buehl.de/de/Stadt-Buerger/Unsere-Stadt/Historisches/Zeitpunkte-der-Buehler-Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung: 1919
+  grund_gründung: Vermarktung Zwetschgen
+  beschreibung_früh: Obstmarkt Hauptstraße, später Friedrichstraße, später Eisenbahnstraße
+  markhalle_bau: 1935
+  entwicklung: Obstabsatzgenossenschaft Erzeuger-Obstgroßmarkt eG
+  standort_sitz: Draisstraße
+  produkte_sortiment: Zwetschgen und viele andere Obstsorten
+  fusion: 1996 mit Obstabsatzgenossenschaften Achern, Ortenberg (Baden), Oberkirch (Renchtal)
+  fusion_neue_name: OGM Obstgroßmarkt Mittelbaden e.G.
+  fusion_neuer_sitz: Konrad-Adenauer-Straße Oberkirch
+  produkte_nach_fusion: Kernobstsorten (Äpfel, Birnen), Beerenobstsorten (Erdbeeren, Himbeeren, Stachelbeeren), Steinobstsorten (Zwetschgen, Pflaumen, Aprikosen, Pfirsiche)
+  bedeutung_fuer_ort: Wirtschaftliches Zentrum des Obstbaus, später regional
+  gueltig_ab: 1919
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
+---
+ID: 15-buehl/032
+ENTITÄT: institution_wirtschaft
+BEZEICHNUNG: Affentaler Winzer eG
+FACETTE: WIRTSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Bühl | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Winzergenossenschaft
+  region_weinbau: um Bühl
+  umfang_region: Neuweier bis Ottersweier
+  mitglieder_zahl: ca. 980
+  gründung_fusion: 2012
+  fusion_genossen: Winzergenossenschaften Neuweier-Bühlertal und Varnhalt
+  standort_sitz: Affental (heute Stadtteil Eisental)
+  standort_sitz_vorher: eigenständige Gemeinde
+  rebsorten: Spätburgunder (Pinot Noir), Riesling, Müller-Thurgau, Traminer
+  verkauf_kanal: Baden-Badener Weinhaus am Mauerberg
+  gueltig_ab: 2012
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
+---
+ID: 15-buehl/033
+ENTITÄT: persönlichkeit_unternehmer
+BEZEICHNUNG: Carl Leopold Netter
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Bühl | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1864
+  beruf: Fabrikant, Mäzen
+  stiftung_turm: Carl Leopold Netter-Turm 1902
+  stiftung_bruder: Adolph Netter
+  ehrenbürger_bühl: 1906
+  tod_datum: 14. Juli 1922
+  tod_ort: Baden-Baden
+  gueltig_ab: 1864
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
+---
+ID: 15-buehl/034
+ENTITÄT: charakteristikum_bad
+BEZEICHNUNG: Schwarzwaldbad Bühl
+FACETTE: FREIZEIT | INFRA
+QUELLE: https://de.wikipedia.org/wiki/Bühl | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Freibad und Hallenbad
+  becken_schwimmerbecken: ja
+  becken_nichtschwimmerbecken: ja
+  becken_sprungturmbecken: ja
+  becken_beheiztes_becken: ja
+  becken_kinderbecken: ja
+  bedeutung_fuer_ort: Freizeitmöglichkeit
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.8
+

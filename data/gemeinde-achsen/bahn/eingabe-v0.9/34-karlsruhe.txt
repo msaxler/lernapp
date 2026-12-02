@@ -1,0 +1,663 @@
+ZIELORT: Karlsruhe (Stadt)
+LAGE: 1 km nördlich von Karlsruhe (Luftlinie, Ortsmitte zu Stadtmitte)
+ARTIKEL: Karlsruhe
+
+GRUNDDATEN:
+  bundesland: Baden-Württemberg  [dewiki Infobox]
+  einwohner: 309.247  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 173,42  [Wikidata P2046; Altbestand staedte.json]
+  dichte_ew_km2: 1783  [berechnet aus Einwohner und Fläche]
+  kfz: KA (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 121 | 115 | 116 | 118  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json; Altbestand geo.sqlite (GeoNames 2892794)]
+  naechste_grossstadt: Karlsruhe, 1 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  km_landeshauptstadt: Stuttgart, 62 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json)]
+  bahnhof: Alter Bahnhof Karlsruhe, Bahnhof Karlsruhe-Hagsfeld, Grötzingen, Grötzingen Krappmühlenweg, Grötzingen Oberausstraße, Haltepunkt Bruchsal Tunnelstraße, Karlsruhe Dammerstock, Karlsruhe Hafen, Karlsruhe Hauptbahnhof, Karlsruhe Hbf Westgruppe, Karlsruhe Herrenstraße, Karlsruhe Schloss Rüppurr, Karlsruhe West, Karlsruhe-Durlach, Karlsruhe-Knielingen, Karlsruhe-Mühlburg, Karlsruhe-Neureut Adolf-Ehrmann-Bad, Karlsruhe-Neureut Bärenweg, Karlsruhe-Neureut Kirchfeld, Karlsruhe-Neureut Welschneureuter Straße, Knielingen Lassallestraße, Maxau, Rüppurr Battstraße, Rüppurr Ostendorfplatz, Rüppurr Tulpenstraße  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  plz: 76131, 76133, 76135, 76137, 76139, 76149, 76185, 76187, 76189, 76199, 76227, 76228, 76229  [Wikidata P281]
+  vorwahl: 0721  [Wikidata P473]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: GRÜNE 24,1 %, CDU 22,4 %, SPD 15,6 %, AfD 13,5 %, Die Linke 11,2 %, FDP 5,2 %; Wahlbeteiligung 83,1 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 83,4 % im Bundesland (Ort 83,1 %, Abstand 0,3 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+  buergermeister: Frank Mentrup (SPD) — AKTUALITÄT NICHT GEPRÜFT  [dewiki Infobox, Stand 2026-10-05]
+  partnerstaedte: Nancy, Nottingham, Krasnodar, Timișoara, Halle (Saale), Torfaen, Winnyzja  [Wikidata P190]
+  gewaesser: Rhein  [Altbestand staedte.json]
+
+ZEUGEN (OpenStreetMap, Umkreis; belegt nur, dass es die Sache gibt):
+  Burg/Denkmal: Georg-Ludwig-Winter-Denkmal
+  Burg/Denkmal: Feldartilleriedenkmal
+  Burg/Denkmal: Prinz-Wilhelm-Denkmal (seit 1901)
+  Burg/Denkmal: Franz-Grashof-Denkmal
+  Burg/Denkmal: Freiherr-Carl-von-Drais-Denkmal
+  Burg/Denkmal: Carl-Benz-Denkmal
+  Burg/Denkmal: Ehrenmal (1870/71)
+  Burg/Denkmal: Wilhelm-Lauter-Denkmal (seit ~189)
+  Gipfel: Lauterberg (153 m)
+  Gipfel: Mount Klotz (130 m)
+  Kultur: Universum City
+  Kultur: Kinemathek
+  Kultur: Sandkorn-Theater
+  Kultur: NCO Club
+  Kultur: Jakobus-Theater
+  Kultur: Kammertheater
+  Kultur: K2
+  Kultur: KOHI
+  Sportstätte: Mrs. Sporty
+  Sportstätte: Halle 1 (multi)
+  Sportstätte: Bogenraum (gymnastics)
+  Sportstätte: ralf AMON aktiv und gesund
+  Sportstätte: Whin Chun Akademie (whin chun)
+  Sportstätte: Halle 2 A - Kletterwand (climbing)
+  Museum: Badisches Landesmuseum
+  Museum: Museum beim Markt
+  Museum: Rechtshistorisches Museum
+  Museum: Stadtmuseum
+  Museum: Museum für Literatur am Oberrhein
+  Museum: Museum in der Majolika
+  Museum: Verkehrsmuseum Karlsruhe
+  Museum: Theartape
+  Betrieb: KONDIMA
+  Betrieb: Langendorf
+  Betrieb: Privatbrauerei Hoepfner
+  Betrieb: VBK - Betriebshof Gerwigstraße
+  Betrieb: VBK - Betriebshof Ost
+  Betrieb: DUSS Umschlagbahnhof
+  Betrieb: Wasserwerk Durlacher Wald
+  Betrieb: Materialprüfungs- und Forschungsanstalt Karlsruhe
+  Bildung: Paracelsus Heilpraktikerschule
+  Bildung: Pädagogische Hochschule Karlsruhe (Gebäude IV)
+  Bildung: Fernuniversität Hagen Campus Karlsruhe
+  Bildung: Bundeswehrfachschule Karlsruhe (seit 2019)
+  Bildung: Duale Hochschule Baden-Württemberg Karlsruhe
+  Bildung: DRK Landesschule Baden-Württemberg Bildungseinrichtung Karlsruhe (seit 2018)
+  Bildung: Freie Duale Fachakademie für Pädagogik (seit 2019)
+  Bildung: Hochschule Karlsruhe - Fakultät für Elektro- und Informationstechnik (EIT)
+  Klinik: Ärztehaus 29
+  Klinik: Laserklinik Karlsruhe
+  Klinik: Parkklinik
+  Klinik: Neurologie am ZKM
+  Klinik: Facharzte fur Frauenheilkunde und geburtshilfe
+  Klinik: Nierenzentrum am ZKM
+  Klinik: Arbeitsmedizinisches Zentrum Karlsruhe
+  Klinik: Hormonzentrum Karlsruhe
+  Bahnhof: Karlsruhe Hauptbahnhof
+  Bahnhof: Albtalbahnhof
+  Freizeit: Am steinernen Sitz
+  Freizeit: Kinderautobahn (seit 1967)
+  Freizeit: Schlossgartenbahn
+  Freizeit: Zoologischer Stadtgarten (seit 1865)
+  Freizeit: Europahalle (seit 1983)
+  Freizeit: Carl-Kaufmann-Stadion (seit 2007, athletics)
+  Freizeit: Minigolfanlage Karlsruhe
+  Freizeit: Gondoletta
+  Gewässer: Alb
+  Brauerei/Winzer: Kühler Krug (seit 1973)
+  Brauerei/Winzer: Badisch Brauhaus
+  Bad: Europabad (seit 2008, swimming)
+  Bad: Warmwasserbecken
+  Bad: Kaltwasserbecken
+  Bad: Geysirbecken
+  Aussicht: Schlossturm
+  Aussicht: Aussichtspunkt Lauterberg
+  Schutzgebiet: Alter Flugplatz (seit 2003)
+  Schutzgebiet: Sandgrube Grüner Weg - West (seit 2019)
+  Schutzgebiet: Sandrasen am Grünen Weg (seit 2020)
+  Schutzgebiet: Gutenbergplatz
+  Schutzgebiet: Neureuter Feldflur (seit 2021)
+  Schutzgebiet: Oberwald-Rißnert (seit 2018)
+  Schutzgebiet: Geschützte Biotope am Heidesee
+  Schutzgebiet: Naturpark Schwarzwald Mitte/Nord
+  Radweg: Schwarzwald-Radweg
+  Radweg: Stromberg-Murrtal-Radweg (166 km)
+  Radweg: City-Route Nord
+  Radweg: City-Route Süd
+  Radweg: Radroute 15
+  Radweg: Radroute 18
+  Wanderweg: Rundweg Zoologischer Stadtgarten
+  Wanderweg: Klangpfad Neureut (10 km)
+  Wanderweg: Barfußweg
+  Wanderweg: Eschenweg
+  Wanderweg: Eichenweg
+  Wanderweg: Ulmenweg
+
+PLAN:
+  Karte 1: FACETTE ALLTAG (Ersatz: FREIZEIT), Geschichte, D, wahre Option an Stelle 3
+  Karte 2: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 4
+  Karte 3: FACETTE FREIZEIT (Ersatz: ALLTAG), Geschichte, D, wahre Option an Stelle 1
+  Karte 4: FACETTE INFRA (Ersatz: LAGE), Geschichte, A, wahre Option an Stelle 2
+  Karte 5: FACETTE LAGE (Ersatz: GESCHICHTE), Geschichte, A, wahre Option an Stelle 3
+  Karte 6: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, B, Lüge an Stelle 3
+  Karte 7: FACETTE INFRA, Klassiker, EIGENSCHAFT einwohner: Einwohnerzahl (Ersatz: Fläche der Gemarkung), C, wahre Spanne an Stelle 1
+  Zusatzkarten 8 bis 10 (nur wenn FAKTEN es hergeben): je ein weiteres Charakteristikum, Facette frei, Familie A, B oder D, auf einem bisher ungenutzten Fakt; Stelle der Lösung frei, aber anders als bei der Karte davor
+
+LETZTER_PIN: Ettlingen (Stadt)
+  landkreis: Karlsruhe  [dewiki Infobox]
+  einwohner: 38.557  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 56,74 | 56,75  [Wikidata P2046; Altbestand staedte.json]
+  kfz: KA (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 132 | 133 | 139 — MEHRERE WERTE  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json; Altbestand geo.sqlite (GeoNames 2928615)]
+  naechste_grossstadt: Karlsruhe, 8 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  bahnhof: Bruchhausen (bei Ettlingen), Ettlingen Albgaubad, Ettlingen Erbprinz / Schloss, Ettlingen Neuwiesenreben, Ettlingen Spinnerei, Ettlingen Stadt, Ettlingen Wasen, Ettlingen West  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: CDU 34,1 %, GRÜNE 16 %, SPD 15,4 %, AfD 14,9 %, FDP 6,1 %, Die Linke 5,7 %; Wahlbeteiligung 84,9 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 83,4 % im Bundesland (Ort 84,9 %, Abstand 1,5 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+
+FAHRT: Wiehre, Waldsee, Altstadt, Stühlinger, Neuburg, Herdern, Zähringen, Brühl, Oberau, Haslach, Sankt Georgen, Vauban, Weingarten, Betzenhausen, Mooswald, Landwasser, Lehen, Rieselfeld, Dietenbach, Opfingen, Tiengen, Munzingen, Waltershofen, Ebnet, Littenweiler, Kappel, Merzhausen, Au, Horben, Günterstal, Ebringen, Schallstadt, Bad Krozingen, Staufen, Heitersheim, Müllheim, Waldkirch, Hochdorf, Gundelfingen, Denzlingen, Glottertal, March, Umkirch, Gottenheim, Merdingen, Bötzingen, Eichstetten, Vörstetten, Reute, Teningen, Bahlingen, Riegel, Endingen, Ihringen, Vogtsburg, Oberrotweil, Achkarren, Burkheim, Bischoffingen, Bickensohl, Oberbergen, Schelingen, Sasbach, Leiselheim, Wyhl, Forchheim, Breisach, Gündlingen, Niederrimsingen, Oberrimsingen, Kirchzarten, Stegen, St. Peter, St. Märgen, Oberried, Buchenbach, Höllental, Hinterzarten, Breitnau, Titisee, Titisee-Neustadt, Feldberg, Schluchsee, Lenzkirch, Eisenbach, Friedenweiler, Löffingen, Bräunlingen, Hüfingen, Donaueschingen, Bad Dürrheim, Villingen-Schwenningen, Tuningen, Rottweil, Oberndorf am Neckar, Sulz am Neckar, Empfingen, Horb am Neckar, Eutingen im Gäu, Bondorf, Gäufelden, Herrenberg, Kayh, Altingen, Breitenholz, Entringen, Pfäffingen, Poltringen, Reusten, Ammerbuch, Tübingen, Unterjesingen, Hagelloch, Weststadt, Waldhäuser Ost, Bebenhausen, Lustnau, Pfrondorf, Südstadt, Derendingen, Weilheim, Kilchberg, Bühl, Hirschau, Dettenhausen, Kirchentellinsfurt, Kusterdingen, Gomaringen, Dußlingen, Wurmlingen, Rottenburg am Neckar, Starzach, Emmendingen, Kenzingen, Herbolzheim, Ringsheim, Rust, Ettenheim, Mahlberg, Kippenheim, Lahr, Friesenheim, Hohberg, Offenburg, Appenweier, Renchen, Achern, Ottersweier, Bühl, Sinzheim, Baden-Baden, Rastatt, Muggensturm, Durmersheim, Ettlingen, Karlsruhe, Weingarten, Stutensee, Graben-Neudorf, Waghäusel, Hockenheim, Schwetzingen, Mannheim, Ladenburg, Weinheim, Laudenbach, Heppenheim, Bensheim, Zwingenberg, Seeheim-Jugenheim, Darmstadt, Langen, Neu-Isenburg, Frankfurt am Main, Rüsselsheim, Weiterstadt, Groß-Gerau, Bischofsheim, Mainz, Wiesbaden, Walluf, Eltville am Rhein, Oestrich-Winkel, Geisenheim, Rüdesheim am Rhein, Lorch, Kaub, St. Goarshausen, Kestert, Kamp-Bornhofen, Osterspai, Braubach, Lahnstein, Vallendar, Andernach, Weißenthurm, Koblenz, Rhens, Spay, Boppard, St. Goar, Oberwesel, Bacharach, Niederheimbach, Trechtingshausen, Bingen, Ingelheim, Alzey, Bodenheim, Nackenheim, Nierstein, Oppenheim, Guntersblum, Osthofen, Worms, Frankenthal, Ludwigshafen, Speyer, Landau, Bruchsal, Knittlingen, Maulbronn, Illingen, Vaihingen an der Enz, Ludwigsburg, Karlsbad, Remchingen, Pforzheim, Niefern-Öschelbronn, Wurmberg, Heimsheim, Rutesheim, Leonberg, Sindelfingen, Leinfelden-Echterdingen, Stuttgart, Esslingen am Neckar, Ostfildern, Denkendorf, Wendlingen am Neckar, Plochingen, Kirchheim unter Teck, Weilheim an der Teck, Aichelberg, Ebersbach an der Fils, Uhingen, Göppingen, Eislingen/Fils, Süßen, Gingen an der Fils, Kuchen, Gruibingen, Mühlhausen im Täle, Drackenstein, Geislingen an der Steige, Merklingen, Nellingen, Amstetten, Dornstadt, Ulm, Neu-Ulm, Elchingen, Nersingen, Leipheim, Günzburg, Offingen, Burgau, Jettingen-Scheppach, Zusmarshausen, Horgau, Dinkelscherben, Adelsried, Gessertshausen, Diedorf, Neusäß, Gersthofen, Augsburg, Friedberg, Kissing, Mering, Dasing, Adelzhausen, Odelzhausen, Althegnenberg, Mammendorf, Mammendorf, Maisach, Sulzemoos, Bergkirchen, Olching, Gröbenzell, Dachau, Karlsfeld, Pasing, München, Geisingen, Immendingen, Engen, Singen, Radolfzell am Bodensee, Stockach, Bodman-Ludwigshafen, Überlingen, Uhldingen-Mühlhofen, Meersburg, Friedrichshafen, Eriskirch, Langenargen, Kressbronn am Bodensee, Nonnenhorn, Wasserburg (Bodensee), Lindau, Sigmarszell, Hergatz, Wangen im Allgäu, Leutkirch im Allgäu, Aitrach, Memmingen, Mindelheim, Türkheim, Bad Wörishofen, Buchloe, Igling, Landsberg am Lech, Greifenberg, Inning am Ammersee, Wörthsee, Gilching, Germering, Eching, Neufahrn bei Freising, Hallbergmoos, Freising, Moosburg an der Isar, Allershausen, Kranzberg, Würzburg, Veitshöchheim, Thüngersheim, Zellingen, Himmelstadt, Karlstadt, Gemünden am Main, Lohr am Main, Partenstein, Heigenbrücken, Laufach, Hösbach, Goldbach, Aschaffenburg, Kahl am Main, Großkrotzenburg, Hanau, Maintal, Offenbach am Main, Kist, Helmstadt, Marktheidenfeld, Wertheim, Weibersbrunn, Stockstadt am Main, Seligenstadt, Obertshausen, Kelsterbach, Raunheim, Niedernhausen, Idstein, Hünfelden, Limburg an der Lahn, Elz, Diez, Montabaur, Heiligenroth, Ransbach-Baumbach, Höhr-Grenzhausen, Bad Breisig, Sinzig, Remagen, Bonn, Bornheim, Brühl, Hürth, Köln, Leverkusen, Langenfeld, Düsseldorf, Ratingen, Duisburg, Mülheim an der Ruhr, Essen, Gelsenkirchen, Bochum, Dortmund, Kamen, Hamm, Ahlen, Oelde, Rheda-Wiedenbrück, Gütersloh, Bielefeld, Herford, Löhne, Bad Oeynhausen, Porta Westfalica, Minden, Bückeburg, Stadthagen, Haste, Wunstorf, Seelze, Hannover, Lehrte, Uetze, Meinersen, Leiferde, Gifhorn, Calberlah, Wolfsburg, Oebisfelde-Weferlingen, Miesterhorst, Mieste, Solpke, Gardelegen, Jävenitz, Uchtspringe, Vinzelberg, Stendal, Staffelde, Tangermünde, Hämerten, Schönhausen, Großwudicke, Rathenow, Nennhausen, Wustermark, Dallgow-Döberitz, Falkensee, Berlin, Spandau, Moabit, Mitte, Friedrichshain, Runkel, Weilburg, Löhnberg, Leun, Solms, Wetzlar, Lahnau, Gießen, Reiskirchen, Grünberg, Homberg (Ohm), Alsfeld, Kirchheim, Niederaula, Bad Hersfeld, Friedewald, Wildeck, Gerstungen, Herleshausen, Eisenach, Waltershausen, Gotha, Nesse-Apfelstädt, Weimar, Jena, Stadtroda, Hermsdorf, Eisenberg, Weißenfels, Bad Dürrenberg, Schkeuditz, Landsberg, Dessau-Roßlau, Coswig (Anhalt), Niemegk, Beelitz, Michendorf, Potsdam, Werder (Havel), Groß Kreutz, Brandenburg an der Havel, Kirchmöser, Wusterwitz, Genthin, Güsen, Burg, Möser, Biederitz, Magdeburg, Niederndodeleben, Eilsleben, Marienborn, Helmstedt, Süpplingen, Königslutter am Elm, Braunschweig, Vechelde, Peine, Rheinbrohl, Leubsdorf, Unkel, Erpel, Bad Honnef, Königswinter, Troisdorf, Neustadt (Wied), Windhagen, Vettelschoß, Asbach, Hennef, Sankt Augustin, Siegburg, Lohmar, Rösrath, Leichlingen, Solingen, Hilden, Haan, Erkrath, Mettmann, Wülfrath, Wuppertal, Velbert, Heiligenhaus, Hattingen, Heisingen, Neuwied, Altwied, Rengsdorf, Niederbieber, Segendorf, Datzeroth, Niederbreitbach, Oberbieber, Melsbach, Hardert, Ehlscheid, Kurtscheid, Roßbach, Hausen (Wied), Bonefeld, Straßenhaus, Oberhonnefeld-Gierend, Willroth, Horhausen, Hümmerich, Krunkel, Breitscheid, Kloster Marienhaus, Wolfenacker, Kupferdreh, Überruhr, Bergerhausen, Rellinghausen, Stadtwald, Fischlaken, Werden, Burgaltendorf, Steele, Byfang, Rüttenscheid, Bredeney, Huttrop, Kettwig, Schuir, Heidhausen, Haarzopf, Margarethenhöhe, Südostviertel, Freisenbruch, Langenhagen, Isernhagen, Burgwedel, Adelheidsdorf, Celle, Hambühren, Winsen (Aller), Wietze, Nienhagen, Wathlingen, Wienhausen, Lachendorf, Eschede, Bergen, Südheide, Faßberg
+
+FAKTEN (Zielort Karlsruhe):
+ID: 34-karlsruhe/001
+ENTITÄT: museum
+BEZEICHNUNG: Badisches Landesmuseum
+FACETTE: KULTUR UND FREIZEIT
+ORTSTEIL_BEZUG: Schloss Karlsruhe
+QUELLE: https://www.karlsruhe.de/kultur-freizeit/kunst-und-museen/museumsgeschichte-in-karlsruhe | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gueltig_ab: 1821
+  standort: Schloss
+  sammlung_schwerpunkt: 5000 Jahre Kulturgeschichte
+  bestaende: Türkenbeute des Markgrafen Ludwig Wilhelm, Majolika-Manufaktur-Produkte
+  besucherza­hlen: 180000
+  gueltig_ab_besucherzahlen: 2010
+GUELTIG_AB: 1821
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 34-karlsruhe/002
+ENTITÄT: museum
+BEZEICHNUNG: Staatliche Kunsthalle Karlsruhe
+FACETTE: KULTUR UND FREIZEIT
+QUELLE: https://www.karlsruhe.de/kultur-freizeit/kunst-und-museen/museumsgeschichte-in-karlsruhe | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eroeffnung_jahr: 1846
+  gebaeude_architekt: Heinrich Hübsch
+  gebaeude_fertigstellung: Verschiedene Phasen bis Moderne
+  beschreibung: Bestand an Werken altdeutscher, niederländischer und französischer Künstler des 16., 17., 18. Jh.
+  bedeutung_fuer_ort: Zählt zu den bedeutendsten Gemäldegalerie der Bundesrepublik
+  kindermuseum_gruendung: 1975
+  besucherza­hlen: 96216
+  gueltig_ab_besucherzahlen: 2010
+GUELTIG_AB: 1846
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 34-karlsruhe/003
+ENTITÄT: museum
+BEZEICHNUNG: Badischer Kunstverein
+FACETTE: KULTUR UND FREIZEIT
+QUELLE: https://www.karlsruhe.de/kultur-freizeit/kunst-und-museen/museumsgeschichte-in-karlsruhe | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 1818
+  status: Zweitältester Kunstverein Deutschlands
+  domizil_seit: 1900
+  domizil_architekt: Friedrich Ratzel
+  auftrag: Information über internationale zeitgenössische Kunst und ihre Voraussetzungen
+GUELTIG_AB: 1818
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 34-karlsruhe/004
+ENTITÄT: museum
+BEZEICHNUNG: Stadtmuseum Karlsruhe
+FACETTE: KULTUR UND FREIZEIT
+ORTSTEIL_BEZUG: Karlstraße 10
+QUELLE: https://www.karlsruhe.de/kultur-freizeit/kunst-und-museen/museumsgeschichte-in-karlsruhe | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eroeffnung: 1981
+  standort: Prinz-Max-Palais
+  auftrag: Stadtgeschichte anschaulich und spannend erlebbar machen
+  schwerpunkt: Meilensteine der Stadtgeschichte und weniger Bekanntes
+  ausstellungstyp: Wechselnde Ausstellungen und Veranstaltungen
+GUELTIG_AB: 1981
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 34-karlsruhe/005
+ENTITÄT: museum
+BEZEICHNUNG: Pfinzgaumuseum
+FACETTE: KULTUR UND FREIZEIT
+ORTSTEIL_BEZUG: Durlach
+QUELLE: https://www.karlsruhe.de/kultur-freizeit/kunst-und-museen/museumsgeschichte-in-karlsruhe | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  grundlagen: Städtische Altertumssammlung 1902
+  standort: Durlacher Karlsburg, Prinzessenbau (16. Jahrhundert)
+  gueltig_ab_jetzige_form: 1924
+  sammlung: Durlacher Stadtgeschichte, Badische Revolution, Fayence-Sammlung aus Durlacher Manufakturproduktion
+GUELTIG_AB: 1902
+GUELTIG_BIS: null
+IST_VERMUTUNG­SKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 34-karlsruhe/006
+ENTITÄT: museum
+BEZEICHNUNG: Karpatendeutsches Heimatmuseum
+FACETTE: KULTUR UND FREIZEIT
+ORTSTEIL_BEZUG: Durlach
+QUELLE: https://www.karlsruhe.de/kultur-freizeit/kunst-und-museen/museumsgeschichte-in-karlsruhe | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 1985
+  standort: Durlacher Karlsburg
+  entstehung_initiative: Karpatendeutsches Kulturwerk
+GUELTIG_AB: 1985
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 34-karlsruhe/007
+ENTITÄT: museum
+BEZEICHNUNG: Rechtshistorisches Museum
+FACETTE: KULTUR UND FREIZEIT
+QUELLE: https://www.karlsruhe.de/kultur-freizeit/kunst-und-museen/museumsgeschichte-in-karlsruhe | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 1982
+  gruender: Gesellschaft für kulturhistorische Dokumentation
+  sammlung: 4000 Jahre Rechtsgeschichte
+  ortsbezug: Residenz des Rechts
+GUELTIG_AB: 1982
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 34-karlsruhe/008
+ENTITÄT: museum
+BEZEICHNUNG: Verkehrsmuseum Karlsruhe
+FACETTE: KULTUR UND FREIZEIT
+QUELLE: https://www.karlsruhe.de/kultur-freizeit/kunst-und-museen/museumsgeschichte-in-karlsruhe | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  traeger: Verkehrswacht
+  inhalt: Welt auf Rädern mit Bezug zu Karlsruher Erfindern
+  bedeutung_fuer_ort: Carl Friedrich Drais erfand das Laufrad, Karl Benz das erste Automobil mit Verbrennungsmotor
+GUELTIG_AB: null
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 34-karlsruhe/009
+ENTITÄT: kulturinstitution
+BEZEICHNUNG: Zentrum für Kunst und Medien (ZKM)
+FACETTE: KULTUR UND FREIZEIT
+QUELLE: https://www.karlsruhe.de/kultur-freizeit/kunst-und-museen/museumsgeschichte-in-karlsruhe | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 1999
+  auftrag: Kunst, Wissenschaft und Technik verbinden, Gattungen Bild, Musik und Wort in Beziehung setzen
+  einrichtungen: Computerlabors, Medientheater, Medienmuseum, Museum für Gegenwartskunst
+  bedeutung_fuer_ort: Wichtigste Kulturinstitution der Stadt
+  besucherza­hlen: 233264
+  gueltig_ab_besucherzahlen: 2010
+GUELTIG_AB: 1999
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 34-karlsruhe/010
+ENTITÄT: bad
+BEZEICHNUNG: Europabad Karlsruhe
+FACETTE: FREIZEIT
+QUELLE: https://www.karlsruhe.de/kultur-freizeit/freizeit-und-tourismus/baeder | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Freizeit- und Familienbad
+  betreiber: KBG - Karlsruher Bädergesellschaft
+  gueltig_ab: 2008
+GUELTIG_AB: 2008
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 34-karlsruhe/011
+ENTITÄT: bad
+BEZEICHNUNG: Therme Vierordtbad
+FACETTE: FREIZEIT
+QUELLE: https://www.karlsruhe.de/kultur-freizeit/freizeit-und-tourismus/baeder | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Wellnessanlage
+  betreiber: Bäderbetriebe der Stadt Karlsruhe
+GUELTIG_AB: null
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 34-karlsruhe/012
+ENTITÄT: markt
+BEZEICHNUNG: Christkindlesmarkt Karlsruhe
+FACETTE: KULTUR UND FREIZEIT
+QUELLE: https://www.karlsruhe.de/kultur-freizeit/maerkte/christkindlesmarkt | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  auflage: 54. Ausgabe 2026
+  zeitraum: 23. November bis 23. Dezember
+  standorte: Marktplatz und Friedrichsplatz
+  staende: 112
+  riesenrad_hoehe: ca. 40 Meter
+  bestaendigkeit: Traditionell, seit mindestens 1972 (54. Ausgabe 2026 = 1972 + 54 = mindestens 1972)
+  atraktionen: Fliegender Weihnachtsmann, Waldweihnacht am Friedrichsplatz, Lichtpyramide
+GUELTIG_AB: null
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 34-karlsruhe/013
+ENTITÄT: markt
+BEZEICHNUNG: Großmarkt Karlsruhe
+FACETTE: WIRTSCHAFT UND ALLTAG
+QUELLE: https://www.karlsruhe.de/kultur-freizeit/maerkte/grossmarkt | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Größtes Frischezentrum der Region
+  angebot: Bio-Produkte, Obst, Gemüse, Südfrüchte, Fleischwaren, Teigwaren, Feinkost, Floristik, Topfpflanzen, Schnittblumen
+  nutzung: Gewerbliche Kunden und Endverbraucher über Wochenmarkt
+  bedeutung_fuer_ort: Versorgungsfunktion für regionale Märkte und Einzelhandel
+GUELTIG_AB: null
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 34-karlsruhe/014
+ENTITÄT: park
+BEZEICHNUNG: Schlossgarten Karlsruhe
+FACETTE: LAGE UND LANDSCHAFT
+QUELLE: https://www.karlsruhe.de/kultur-freizeit/freizeit-und-tourismus/parks-und-gruenanlagen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  flaeche: 22 Hektar
+  beschreibung: Größte Parkanlage Karlsruhes
+  stil: Barock angelegt (Markgraf Karl Wilhelm 1731-1746), später nach englischem Vorbild umgestaltet (Friedrich Schweickardt ab 1787)
+  elemente: Botanischer Garten, Fasanengarten, Plastiken, Denkmäler, Brunnen, großer See
+  bundesgartenschau: 1967 teilweise erneuert
+GUELTIG_AB: 1731
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 34-karlsruhe/015
+ENTITÄT: park
+BEZEICHNUNG: Schlossplatz Karlsruhe
+FACETTE: LAGE UND LANDSCHAFT
+QUELLE: https://www.karlsruhe.de/kultur-freizeit/freizeit-und-tourismus/parks-und-gruenanlagen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  flaeche: ca. 9 Hektar
+  beschreibung: Verbindung zur Stadt, südlich vor dem Schloss
+  elemente: Mythologische Figuren des Barock-Bildhauers Ignaz Lengelacher in erhöhten Wasserstreifen, Staudenstreifen, Najadenbrunnen
+  letzte_umgestaltung: 2012
+GUELTIG_AB: null
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 34-karlsruhe/016
+ENTITÄT: park
+BEZEICHNUNG: Botanischer Garten Karlsruhe
+FACETTE: LAGE UND LANDSCHAFT
+QUELLE: https://www.karlsruhe.de/kultur-freizeit/freizeit-und-tourismus/parks-und-gruenanlagen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 1808
+  gruender: Carl Christian Gmelin
+  beschreibung: Vielfalt unterschiedlicher Pflanzen, zahlreiche exotische Baumarten
+  bestandteile: Historische Brunnen, Skulpturen, historische Gewächshäuser mit wärmeliebenden Pflanzen
+  kategorie: Kleinod für Pflanzenliebhaber
+GUELTIG_AB: 1808
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 34-karlsruhe/017
+ENTITÄT: park
+BEZEICHNUNG: Fasanengarten Karlsruhe
+FACETTE: LAGE UND LANDSCHAFT
+QUELLE: https://www.karlsruhe.de/kultur-freizeit/freizeit-und-tourismus/parks-und-gruenanlagen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 1720
+  ursprung: Aufzucht von Jagdgeflügel
+  umgestaltung: 1787-1790 im englischen Stil durch Friedrich Schweickardt
+  bestandteile: Tierpark mit Rehen und Hirschen, Biberpark mit Teichen, Fasanenschlösschen, Teehäuschen im chinesischen Stil
+  botanik: Viele ausländische Bäume und Sträucher
+GUELTIG_AB: 1720
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 34-karlsruhe/018
+ENTITÄT: park
+BEZEICHNUNG: Günther-Klotz-Anlage
+FACETTE: LAGE UND LANDSCHAFT
+QUELLE: https://www.karlsruhe.de/kultur-freizeit/freizeit-und-tourismus/parks-und-gruenanlagen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  flaeche: 19,7 Hektar
+  architekt: Heinz Jakubeit
+  baubeginn: 1975
+  elemente: Hügel, drei Seen, Spiel- und Freizeitangebote, Stadtbiotope
+  bedeutung_fuer_ort: Beliebter Erholungsort
+GUELTIG_AB: 1975
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 34-karlsruhe/019
+ENTITÄT: zoologische_einrichtung
+BEZEICHNUNG: Zoologischer Stadtgarten Karlsruhe
+FACETTE: KULTUR UND FREIZEIT
+QUELLE: https://www.karlsruhe.de/kultur-freizeit/freizeit-und-tourismus | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gueltig_ab: 1865
+  pflanzen: ca. 700 Bäume, Rosen, Stauden, Sommerblumen
+  besucherza­hlen: Weit über 100.000 jährlich
+GUELTIG_AB: 1865
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 34-karlsruhe/020
+ENTITÄT: schule
+BEZEICHNUNG: Karlsruher Institut für Technologie (KIT)
+FACETTE: INFRASTRUKTUR
+QUELLE: https://de.wikipedia.org/wiki/Karlsruhe | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1825 als Polytechnikum
+  fusion: 1. Oktober 2009 Zusammenschluss Universität Karlsruhe und Forschungszentrum Karlsruhe
+  status: Universität des Landes Baden-Württemberg, nationales Forschungszentrum in der Helmholtz-Gemeinschaft
+  studenten: 22761
+  beschaeftigte: 10107
+  bedeutung_fuer_ort: Größtes Forschungszentrum Deutschlands, größter Arbeitgeber und Ausbilder in Karlsruhe
+  excellence: Exzellenzuniversität seit 2006 (bis 2012), erneut seit 2019
+GUELTIG_AB: 1825
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 34-karlsruhe/021
+ENTITÄT: gericht
+BEZEICHNUNG: Bundesgerichtshof
+FACETTE: POLITIK UND DEMOGRAFIE
+QUELLE: https://de.wikipedia.org/wiki/Karlsruhe | Wikipedia
+EIGENSCHAFTEN:
+  ansiedlung: 1950
+  funktion: Oberster Gerichtshof der ordentlichen Gerichtsbarkeit
+  bedeutung_fuer_ort: Trägt zur Bezeichnung "Residenz des Rechts" bei
+GUELTIG_AB: 1950
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 34-karlsruhe/022
+ENTITÄT: gericht
+BEZEICHNUNG: Bundesverfassungsgericht
+FACETTE: POLITIK UND DEMOGRAFIE
+QUELLE: https://de.wikipedia.org/wiki/Karlsruhe | Wikipedia
+EIGENSCHAFTEN:
+  ansiedlung: 28. September 1951
+  funktion: Verfassungsorgan
+  erster_praesident: Hermann Höpker-Aschoff
+  standortgeschichte: Ab 1951 Prinz-Max-Palais, 1969 moderner Pavillonbau von Paul Baumgarten
+  bedeutung_fuer_ort: Zentraler Baustein der Bezeichnung "Residenz des Rechts"
+GUELTIG_AB: 1951
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 34-karlsruhe/023
+ENTITÄT: denkmal
+BEZEICHNUNG: Georg-Ludwig-Winter-Denkmal
+FACETTE: GESCHICHTE UND IDENTITÄT
+QUELLE: Lokale Daten OpenStreetMap
+EIGENSCHAFTEN:
+  kategorie: Burg/Denkmal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+---
+ID: 34-karlsruhe/024
+ENTITÄT: denkmal
+BEZEICHNUNG: Prinz-Wilhelm-Denkmal
+FACETTE: GESCHICHTE UND IDENTITÄT
+QUELLE: Lokale Daten OpenStreetMap
+EIGENSCHAFTEN:
+  kategorie: Burg/Denkmal
+  aufstellung: seit 1901
+GUELTIG_AB: 1901
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ID: 34-karlsruhe/025
+ENTITÄT: denkmal
+BEZEICHNUNG: Carl-Benz-Denkmal
+FACETTE: GESCHICHTE UND IDENTITÄT
+QUELLE: Lokale Daten OpenStreetMap
+EIGENSCHAFTEN:
+  kategorie: Burg/Denkmal
+  geehrte_person: Carl Benz, Erfinder des Automobils
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ID: 34-karlsruhe/026
+ENTITÄT: denkmal
+BEZEICHNUNG: Franz-Grashof-Denkmal
+FACETTE: GESCHICHTE UND IDENTITÄT
+QUELLE: Lokale Daten OpenStreetMap
+EIGENSCHAFTEN:
+  kategorie: Burg/Denkmal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+---
+ID: 34-karlsruhe/027
+ENTITÄT: denkmal
+BEZEICHNUNG: Freiherr-Carl-von-Drais-Denkmal
+FACETTE: GESCHICHTE UND IDENTITÄT
+QUELLE: Lokale Daten OpenStreetMap
+EIGENSCHAFTEN:
+  kategorie: Burg/Denkmal
+  geehrte_person: Carl von Drais, Erfinder des Laufrades
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+---
+ID: 34-karlsruhe/028
+ENTITÄT: theatre
+BEZEICHNUNG: Badisches Staatstheater Karlsruhe
+FACETTE: KULTUR UND FREIZEIT
+QUELLE: https://www.karlsruhe.de/kultur-freizeit/musik-und-theater | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Mehrspartentheater
+  sparten: Oper, Ballett, Schauspiel, Junges Staatstheater
+  gruendung_alter_bau: 1853 Neubau nach Theaterbrand von 1847
+  traeger: Land Baden-Württemberg
+  standort_modern: Seit 1975 am Ettlinger Tor
+  kapazitaeten: Großes Haus 1000 Plätze, Kleines Haus 350 Plätze, Studio 150 Plätze
+  events: Jährlich Händel-Festspiele
+GUELTIG_AB: 1810
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 34-karlsruhe/029
+ENTITÄT: brauerei
+BEZEICHNUNG: Privatbrauerei Hoepfner
+FACETTE: WIRTSCHAFT UND ALLTAG
+QUELLE: Lokale Daten OpenStreetMap
+EIGENSCHAFTEN:
+  kategorie: Betrieb/Brauerei
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 34-karlsruhe/030
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Karlsruhe Hauptbahnhof
+FACETTE: INFRASTRUKTUR
+QUELLE: https://de.wikipedia.org/wiki/Karlsruhe | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung: Wichtiger Bahnknotenpunkt, Haltepunkt im europäischen Hochgeschwindigkeitsnetz
+  klasse: Bahnhof der höchsten Preisklasse 1 (21 Bahnhöfe in dieser Klasse)
+  historie: 1843 erbaut am Rand der Innenstadt, 1913 verlegt in Hochlage südlich des Stadtgartens
+  entfernung_marktplatz: 1,7 Kilometer
+  auszeichnung: 2008 Bahnhof des Jahres
+GUELTIG_AB: 1843
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 34-karlsruhe/031
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Rheinhäfen Karlsruhe
+FACETTE: INFRASTRUKTUR
+QUELLE: https://de.wikipedia.org/wiki/Karlsruhe | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung: Zweitwichtigster Binnenhafen in Baden-Württemberg nach Mannheim
+  guetertausch_2017: 7,27 Millionen Tonnen
+  rang: Platz 6 der deutschen Binnenhäfen
+  beschreibung: Schleusenfreier Zugang zur Nordsee über den Rhein auf deutscher Seite
+  aufbau: Sechs Becken fingerartig vom Fluss stadteinwärts bis über 3 km
+  schutz: Sperrtor seit 1987 gegen Hochwasser
+GUELTIG_AB: 1901
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 34-karlsruhe/032
+ENTITÄT: startup
+BEZEICHNUNG: INERATEC GmbH
+FACETTE: WIRTSCHAFT UND ALLTAG
+QUELLE: https://www.karlsruhe.de/wirtschaft-wissenschaft/fuer-gruenderinnen-gruender/success-stories-und-best-practices | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 2014
+  entwicklung: Innovativer mobiler chemischer Reaktor
+  anwendung: Umwandlung von Deponie- oder Biogas in flüssigen Treibstoff und Paraffin
+  grundung_unterstuetzung: Prof. Dr.-Ing. Peter Pfeifer vom KIT
+  entwicklung_2021: Renommiertes Unternehmen der Top 100 Cleantech-Unternehmen global
+  auszeichnungen: Deutscher Gründerpreis 2018 (Bundespräsident), Internationale Cleantech OpenGlobal Ideas Challenge, Umwelttechnikpreis Baden-Württemberg 2017, Next Economy Award 2022
+GUELTIG_AB: 2014
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 34-karlsruhe/033
+ENTITÄT: startup
+BEZEICHNUNG: echobot GmbH
+FACETTE: WIRTSCHAFT UND ALLTAG
+QUELLE: https://www.karlsruhe.de/wirtschaft-wissenschaft/fuer-gruenderinnen-gruender/success-stories-und-best-practices | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 2011
+  gruender: Bastian Karweg, Jannis Breitwieser
+  anfang: Software für Medienbeobachtung
+  entwicklung: Umpositionierung zu Sales Intelligence-Lösungen
+  meilensteine: Profitabel nach wenigen Jahren, über 1000 Firmenkunden
+  international: Europäischer Marktführer angestrebt
+  datenschutz: DSGVO-konform
+GUELTIG_AB: 2011
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 34-karlsruhe/034
+ENTITÄT: wanderweg
+BEZEICHNUNG: Klangpfad Neureut
+FACETTE: KULTUR UND FREIZEIT
+QUELLE: Lokale Daten OpenStreetMap
+EIGENSCHAFTEN:
+  laenge: 10 Kilometer
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 34-karlsruhe/035
+ENTITÄT: radweg
+BEZEICHNUNG: Stromberg-Murrtal-Radweg
+FACETTE: KULTUR UND FREIZEIT
+QUELLE: Lokale Daten OpenStreetMap
+EIGENSCHAFTEN:
+  laenge: 166 Kilometer
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 34-karlsruhe/036
+ENTITÄT: ort
+BEZEICHNUNG: Karlsruhe
+FACETTE: LAGE UND LANDSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Karlsruhe | Wikipedia
+EIGENSCHAFTEN:
+  staat: Deutschland
+  bundesland: Baden-Württemberg
+  einwohner: 309247
+  gueltig_ab_einwohner: 31. Dezember 2025
+  platz_landesebene: Drittgrößte Stadt Baden-Württemberg nach Stuttgart und Mannheim
+  platz_bundesebene: Platz 22 der größten deutschen Städte
+  flaeche: 173,46 Quadratkilometer
+  platz_flaeche: Platz 30 der deutschen Großstädte
+  bestandteile: 27 Stadtteile
+  statusflaeche: Kreisfreie Stadt, Verwaltungssitz Regierungsbezirk Karlsruhe, Oberzentrum
+  nachbarland: Länderübergreifend Südpfalz und Nordelsass (Frankreich)
+  klimatyp: Feucht-subtropisches Klima mit heißem Sommer (Köppen Cfa)
+  temperatur_mittel_jahreslich: 11,0 Grad Celsius
+  beschreibung: Eine der wärmsten und sonnigsten Städte Deutschlands
+  gruendung: 17. Juni 1715 durch Markgraf Karl Wilhelm von Baden-Durlach
+  stadtplan_charakteristik: Fächerförmiger Grundriss mit 32 Strahlen vom Schloss ausgehend, daher Beiname Fächerstadt
+  bedeutung_geschichte: Haupt- und Residenzstadt des ehemaligen Landes Baden
+  bedeutung_gegenwart: Residenz des Rechts (Bundesgerichtshof, Bundesverfassungsgericht), bedeutender IT-Standort, UNESCO Creative City of Media Arts
+GUELTIG_AB: 1715
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+

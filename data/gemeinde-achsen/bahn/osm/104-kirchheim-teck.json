@@ -1,0 +1,824 @@
+{
+ "ort": "104-kirchheim-teck",
+ "gebiet": "Gemeindegrenze",
+ "kategorien": {
+  "Bahnhof": [
+   {
+    "name": "Kirchheim (Teck)-Ötlingen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "station"
+    }
+   },
+   {
+    "name": "Kirchheim (Teck)",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "station"
+    }
+   },
+   {
+    "name": "Kirchheim (Teck)-Süd",
+    "zusatz": "seit 1899",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "halt"
+    }
+   }
+  ],
+  "Natur": [
+   {
+    "name": "Stinkbrunnen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "spring"
+    }
+   },
+   {
+    "name": "Allmerbrünnele",
+    "zusatz": "313 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "spring"
+    }
+   }
+  ],
+  "Burg/Denkmal": [
+   {
+    "name": "Reste de \"Natter\"-Startrampe Ablage",
+    "zusatz": "",
+    "wikipedia": "de:Bachem Ba 349",
+    "website": null,
+    "tags": {
+     "historic": "ruins"
+    }
+   },
+   {
+    "name": "Raketenabschussrampe 'Natter' BJ 1945",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "ruins"
+    }
+   },
+   {
+    "name": "Ernst Heinkel",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Konrad Widerholt",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Jesinger Huf-, Nagel- und Wagenschmiede",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Barbara Gonzaga",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Bachem Natter Startrampe 3",
+    "zusatz": "",
+    "wikipedia": "de:Natter-Startstellen Kirchheim/Teck",
+    "website": "https://fgut.wordpress.com/bauwerke/wk2/militarische-anlagen2/baden-wurttemberg/jesingen-natter-basis/",
+    "tags": {
+     "historic": "ruins"
+    }
+   },
+   {
+    "name": "Kirchheimer Schloss",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "castle"
+    }
+   }
+  ],
+  "Freizeit": [
+   {
+    "name": "Märchenecke",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "DAV Kletterhalle Kirchheim",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Literarisches Museum im Max-Eyth-Haus",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.kirchheim-teck.de/museenundgalerien",
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Golfclub Kirchheim-Wendlingen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "golf_course"
+    }
+   },
+   {
+    "name": "Dampflok 03 188",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "locomotive",
+     "tourism": "attraction"
+    }
+   }
+  ],
+  "Museum": [
+   {
+    "name": "Schloss Kirchheim",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "museum"
+    }
+   },
+   {
+    "name": "Feuerwehrmuseum",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.feuerwehrmuseum-kirchheim.de/",
+    "tags": {
+     "tourism": "museum"
+    }
+   }
+  ],
+  "Sportstätte": [
+   {
+    "name": "Joes Fitness Center",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "Kreissporthalle",
+    "zusatz": "multi",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "multi"
+    }
+   },
+   {
+    "name": "TSV Jesingen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "Walter-Jacob-Halle",
+    "zusatz": "multi",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "multi"
+    }
+   },
+   {
+    "name": "Sporthalle Stadtmitte",
+    "zusatz": "basketball",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "basketball"
+    }
+   },
+   {
+    "name": "Modellfluggelände des Modellsport-Clubs Kirchheim/Teck e. V.",
+    "zusatz": "model aerodrome",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "model_aerodrome"
+    }
+   },
+   {
+    "name": "Ludwig-Uhland-Sporthalle",
+    "zusatz": "multi",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_hall",
+     "sport": "multi"
+    }
+   },
+   {
+    "name": "TOP Boulder",
+    "zusatz": "climbing",
+    "wikipedia": null,
+    "website": "https://cms.topboulder.de/kirchheim/",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "climbing"
+    }
+   },
+   {
+    "name": "Sporthalle Rauner",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_hall"
+    }
+   },
+   {
+    "name": "Konrad-Widerholt-Sporthalle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "Bikepark Kirchheim Unter Teck",
+    "zusatz": "cycling;skateboard",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "cycling;skateboard"
+    }
+   }
+  ],
+  "Betrieb": [
+   {
+    "name": "Makino GmbH",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "H.M. Schmidt GmbH & Co.KG",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Kruichling",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Technologiepark Nabern",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Kompostwerk Kirchheim u. T. GmbH",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "recycling",
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "PORR Asphaltmischwerke Kirchheim/Teck - Lindorf",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Bohnau",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Autobahnmeisterei Kirchheim unter Teck",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "LIDL Zentrallager",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Gewerbegebiet Brunnenstraße",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   }
+  ],
+  "Gipfel": [
+   {
+    "name": "Schönblick",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   }
+  ],
+  "Brauerei/Winzer": [
+   {
+    "name": "Braurevolution",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://braurevolution.de",
+    "tags": {
+     "craft": "brewery"
+    }
+   }
+  ],
+  "Gewässer": [
+   {
+    "name": "Mühlbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Lauter",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Kegelesbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Dornbrunnenbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Wangerhaldenbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Gießnaubach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Westerbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Windbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Weppach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Talbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Trinkbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Ehnisbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Lindach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Jauchertbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Seebach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Sairbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   }
+  ],
+  "Bad": [
+   {
+    "name": "Freizeit- und Erlebnisbad Kirchheim",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "recreation_ground",
+     "leisure": "water_park"
+    }
+   }
+  ],
+  "Aussicht": [
+   {
+    "name": "Aussichtsplatte Würstlesberg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   }
+  ],
+  "Kultur": [
+   {
+    "name": "club bastion",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "theatre"
+    }
+   }
+  ],
+  "Klinik": [
+   {
+    "name": "medius KLINIK Kirchheim",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "http://www.kk-es.de/",
+    "tags": {
+     "amenity": "hospital"
+    }
+   }
+  ],
+  "Schutzgebiet": [
+   {
+    "name": "Nägelestal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   },
+   {
+    "name": "Wiestal mit Rauber",
+    "zusatz": "",
+    "wikipedia": "de:Wiestal mit Rauber",
+    "website": null,
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   }
+  ],
+  "Wanderweg": [
+   {
+    "name": "Wendlingen - Owen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Jakobsweg Neresheim - Bodelshofen",
+    "zusatz": "",
+    "wikipedia": "de:Jakobsweg",
+    "website": "https://www.jakobswege-europa.de/wege/rothenburg-rottenburg.htm",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Tiefenbach - Bürgerseen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Reudern - Dettingen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Oberboihinger Rundweg",
+    "zusatz": "11.5 km",
+    "wikipedia": null,
+    "website": "https://www.oberboihingen.de/fileadmin/Dateien/Website/Dateien/karte_03_2018.pdf",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "blauer Punkt Wernau - Kirchheim",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Rauhe Wiesen - Hahnweide",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "blaues Dreieck Kirchheim - Hahnweide",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Kirchheim - Bissingen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Wendlingen, Bahnhof - Donzdorfer Tal - Bürgersee",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Jubiläumswegs ‚125 Jahre Schwäbischer Albverein Notzingen-Wellingen",
+    "zusatz": "11.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Jakobsweg Rothenburg - Rottenburg (3V)",
+    "zusatz": "",
+    "wikipedia": "de:Jakobsweg",
+    "website": "https://www.jakobswege-europa.de/wege/rothenburg-rottenburg.htm",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Ohmdener Rundweg",
+    "zusatz": "9,7 km",
+    "wikipedia": null,
+    "website": "https://www.gemeinde-ohmden.de/freizeit-erlebnis/ohmdener-rundweg",
+    "tags": {
+     "route": "hiking"
+    }
+   }
+  ],
+  "Radweg": [
+   {
+    "name": "Obstroute",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Deutsche Fachwerkstraße Abschnitt Bietigheim-Kirchheim",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.deutsche-fachwerkstrasse.de/",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Radweg Jesingen - Holzmaden",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Radweg Jesingen - Ohmden",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "legacy: Radverkehrsnetz BW, Landkreis Göppingen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Radweg Weilheim Nabern",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Deutsche Fachwerkstraße Abschnitt Kirchheim-Blaubeuren",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.deutsche-fachwerkstrasse.de/",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Radweg Lauter Alb Lindach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.landkreis-esslingen.de/,Lde/start/tourismus/test+radfahren.html",
+    "tags": {
+     "route": "bicycle"
+    }
+   }
+  ]
+ }
+}

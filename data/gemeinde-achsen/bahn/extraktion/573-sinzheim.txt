@@ -1,0 +1,527 @@
+ENTITÄT: ort
+BEZEICHNUNG: Sinzheim
+FACETTE: LAGE | GESCHICHTE | POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Sinzheim | Wikipedia
+EIGENSCHAFTEN:
+  landesland: Baden-Württemberg
+  landkreis: Rastatt
+  lage: Übergang Oberrheinische Tiefebene und Vorgebirgszone Schwarzwald
+  entfernung_baden_baden: 7 km
+  ortsteile_anzahl: 9
+  namensherkunft: fränkischer Personenname Sunnīn
+  ersterwähnung: 884
+  ersterwahnung_name: Sunninisheim
+  ersterwahnung_herrscher: Kaiser Karl III.
+  bombenangriff_1945: 4. März 1945, Bahnhof zerstört
+  landkreis_wechsel_1973: vom Landkreis Bühl zum Landkreis Rastatt
+  eingemeindung_leiberstung: 1. Januar 1973
+GUELTIG_AB: 884
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteile_einwohner
+BEZEICHNUNG: Einwohnerzahl der Ortsteile (30. Juni 2025)
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Sinzheim | Wikipedia
+EIGENSCHAFTEN:
+  sinzheim: 5657
+  kartung: 1954
+  winden: 1103
+  leiberstung: 936
+  halberstung: 725
+  muellhofen: 358
+  schiftung: 176
+  ebenung_vormberg: 894
+GUELTIG_AB: 2025
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+
+---
+
+ENTITÄT: kirche_pfarr
+BEZEICHNUNG: St. Martin
+FACETTE: GESCHICHTE | KULTUR UND FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Sinzheim | Wikipedia
+EIGENSCHAFTEN:
+  konfession: katholisch
+  bauzeit: 1898–1900
+  architekt: Johannes Schroth
+  einweihung_monat: November
+  einweihung_jahr: 1900
+  altarfluegel: 1904 von Gebrüder Moderer bemalt und montiert
+  renovierung_letzten: 1984–1995
+  vorgaengerkirchen: 1154, 1497, 1771
+  seelsorgeeinheit_seit: 23. Oktober 2005
+  seelsorgeeinheit_partner: St. Laurentius Hügelsheim
+  filialorte: Halberstung, Kartung, Müllhofen, Schiftung, Vormberg, Winden, Leiberstung (seit 1986)
+GUELTIG_AB: 1900
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+
+---
+
+ENTITÄT: kirche_evangelisch
+BEZEICHNUNG: Matthäus-Kirche
+FACETTE: KULTUR UND FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Sinzheim | Wikipedia
+EIGENSCHAFTEN:
+  konfession: evangelisch
+GUELTIG_AB: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+
+---
+
+ENTITÄT: badestelle
+BEZEICHNUNG: Badestelle Leiberstung
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Leiberstung
+QUELLE: https://www.sinzheim.de/kultur-freizeit/ausfluege-sehenswertes/sinzheim | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  kostenfrei: true
+  badesaison_start: 15. April
+  badesaison_ende: 15. Oktober
+  oeffnungszeiten: 8 Uhr bis Einbruch der Dunkelheit (spätestens 22 Uhr)
+  wasseraufsicht: nein
+  badebereich_gekennzeichnet: Bojen und Schwimmseile
+  hunde_erlaubt_badesaison: false
+  videoueberwachung_ausserhalb_oeffnungszeiten: true
+  bedeutung_fuer_ort: kostenlose Freizeitattraktion für Gemeindebürger
+GUELTIG_AB: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: freizeitpark
+BEZEICHNUNG: Mehrgenerationenpark
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.sinzheim.de/kultur-freizeit/ausfluege-sehenswertes/sinzheim | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eroeffnung: Juli 2014
+  lage_nahe: Seniorenzentrum, Stadtbahnhaltestelle Sinzheim
+  angebote: Spielplatz mit Sand und Wasser, Kletterturm mit Dschungelbrücke, 10-Meter-Rutsche, Kletter- und Seilparcours, Boule-Felder, Außenschachanlage, Fitnessgeräte
+  grillhuette: mietbar mit Sanitäranlagen
+  bedeutung_fuer_ort: zentraler Treffpunkt für Jung und Alt
+GUELTIG_AB: 2014
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: minigolfplatz
+BEZEICHNUNG: Erlebnisminigolf Sinzheim
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.sinzheim.de/kultur-freizeit/ausfluege-sehenswertes/sinzheim | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: direkt neben Mehrgenerationenpark
+  loechern_anzahl: 18
+  themenschwerpunkt: landschaftliche und kulturelle Besonderheiten Mittelbaden
+  spielbahnmotive: Fremersbergturm, Yburg, Iffezheimer Rennbahn
+  kiosk: kleine Snacks und Getränke
+  erreichbarkeit_oepnv: 2 Gehminuten von KVV-Haltestelle und P+R-Parkplatz
+  erreichbarkeit_fahrrad: sehr gute Erreichbarkeit
+GUELTIG_AB: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: sporthalle
+BEZEICHNUNG: Fremersberghalle
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.sinzheim.de/kultur-freizeit/sportstaetten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1977
+  funktion: Veranstaltungshalle mit Bühne und Küche
+  kapazitaet_zuschauer: ca. 600 Plätze
+  sporthalle_felder: 3 teilbar
+  sporthalle_kapazitaet_sitzplaetze: ca. 400
+  nutzer: Schule, Sportvereine, Turn- und Gymnastikgruppen
+  bedeutung_fuer_ort: Treffpunkt bei zahlreichen Veranstaltungen
+GUELTIG_AB: 1977
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: sporthalle
+BEZEICHNUNG: Altenburghalle
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.sinzheim.de/kultur-freizeit/sportstaetten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  inbetriebnahme: Dezember 2010
+  funktion: Sporthalle
+  lage: grenzt westlich an Fremersberghalle
+  bedeutung_fuer_ort: Trainingsmöglichkeiten für Sportvereine
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: sporthalle
+BEZEICHNUNG: Wendelinushalle
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Leiberstung
+QUELLE: https://www.sinzheim.de/kultur-freizeit/sportstaetten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  fertigstellung: 2003
+  funktion: Mehrzweckhalle mit Küche und Bühne
+  kapazitaet_personen: bis 540
+  lage: direkt neben Grundschule (1999 erbaut)
+  nutzer: Schulsport, Vereine für sportliche und kulturelle Veranstaltungen
+GUELTIG_AB: 2003
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: sportverein
+BEZEICHNUNG: Turnerbund Sinzheim
+FACETTE: FREIZEIT | ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Sinzheim | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1897
+  turnhalle_bau: 1907
+  turnhalle_erweiterung_letzte: 2006
+  turnhalle_lage: Landstraße 19
+  abteilungen: Badminton, Skischule, Tischtennis, Turnen, Asiatische Kampfkunst, Volleyball
+  bedeutung_fuer_ort: zu den wichtigsten Vereinen, breites Sportangebot
+GUELTIG_AB: 1897
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: sportverein
+BEZEICHNUNG: BSV Phönix Sinzheim
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Sinzheim | Wikipedia
+EIGENSCHAFTEN:
+  sportart: Handball
+  liga: Südbadenliga
+GUELTIG_AB: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: sportverein
+BEZEICHNUNG: SV Sinzheim 1929
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Sinzheim | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1929
+  sportart: Fußball
+  liga: Landesliga 1 Südbaden
+  mannschaften_senioren_jugend: 25 spielbetrieb_teilnehmend
+  aktive_spieler: ca. 380
+  bedeutung_fuer_ort: zu den größeren Fußballvereinen im Südbadischen Fußballverband
+GUELTIG_AB: 1929
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Sinzheimer Weinwanderweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.sinzheim.de/kultur-freizeit/rad-wanderwege | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  route: durch Weinberge
+  infotafeln: über Rebsorten und ihre Vorzüge
+GUELTIG_AB: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Sängerrundweg Winden
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Winden
+QUELLE: https://www.sinzheim.de/kultur-freizeit/rad-wanderwege | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  charakteristik: landschaftlich abwechslungsreich
+GUELTIG_AB: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Ortenauer Weinpfad
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.sinzheim.de/kultur-freizeit/rad-wanderwege | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: entlang Vorgebirgszone
+GUELTIG_AB: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Badischer Weinradweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Sinzheim | Wikipedia
+EIGENSCHAFTEN:
+  startpunkt: Grenzach-Wyhlen am Hochrhein
+  endpunkt: Laudenbach im Rhein-Neckar-Kreis
+  durchquerte_weinanbaugebiete: 7 der 9 badischen
+  verlauf_sinzheim: von Bühl kommend über Baden-Badener Stadtteile Neuweier, Steinbach-Osten, Varnhalt nach Sinzheim
+GUELTIG_AB: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Naturpark-Radweg Schwarzwald Mitte/Nord
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Sinzheim | Wikipedia
+EIGENSCHAFTEN:
+  route: rund um Naturpark Schwarzwald Mitte/Nord
+  verlauf_sinzheim: von Bühl durch Mitte Steinbachs nach Sinzheim und weiter wie Badischer Weinradweg
+GUELTIG_AB: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: wasserfläche
+BEZEICHNUNG: Bergsee
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: Vormberg
+QUELLE: https://de.wikipedia.org/wiki/Sinzheim | Wikipedia
+EIGENSCHAFTEN:
+  lage: Hang des Fremersberges
+  entstehung: Flutung eines ehemaligen staatlichen Porphyr-Steinbruchs
+  charakteristik: felsiger Steilhang
+GUELTIG_AB: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: buegermeister
+BEZEICHNUNG: Erik Ernst
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Sinzheim | Wikipedia
+EIGENSCHAFTEN:
+  amtsantritt: 2009
+  partei_initial: parteilos
+  partei_seit: CDU (seit 31. Juli 2025)
+  wiederwahl_jahre: 2017, 2025
+GUELTIG_AB: 2009
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+
+---
+
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen Sinzheim
+FACETTE: GESCHICHTE | POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Sinzheim | Wikipedia
+EIGENSCHAFTEN:
+  einfuehrung: 1903
+  beschreibung: rote Burg über grünem Dreiberg auf silbernem Grund, roter Wimpel auf höchstem Turm, schwarzes Tatzenkreuz links, roter Sester mit rotem Haken rechts
+  herkunft: Elemente eines alten Sinzheimer Gerichtssiegels
+GUELTIG_AB: 1903
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: partnerschaft
+BEZEICHNUNG: Pignan
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Sinzheim | Wikipedia
+EIGENSCHAFTEN:
+  land: Frankreich
+  region: Südfrankreich bei Montpellier
+  charakterisierung_partnerort: Weinbaugemeinde
+  partnerschaftsbeginn: 1975
+  bedeutung_fuer_ort: internationale Verbindung, kultureller Austausch
+GUELTIG_AB: 1975
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: begegnungszentrum
+BEZEICHNUNG: Begegnungszentrum St. Vinzenz
+FACETTE: ALLTAG | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.sinzheim.de/kultur-freizeit/begegnungszentrum-st.-vinzenz | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  funktion: Treffpunkt von Einheimischen und zugewanderten Mitbürger, Veranstaltungsort
+  vorgaenger_gebaeude: ehemaliges Schwesternwohnheim
+  angebote: Vorträge, Workshops, Kochkurse, Filmvorführungen
+  jugendtreff: beheimatet im Zentrum
+  bedeutung_fuer_ort: beliebter Treffpunkt
+GUELTIG_AB: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_buecher
+BEZEICHNUNG: Öffentliches Bücherregal
+FACETTE: ALLTAG | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.sinzheim.de/kultur-freizeit/oeffentliches-buecherregal | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Sinzheimer Rathaus (Foyer)
+  grundbestand: mehr als 4000 Bücher
+  oeffnungszeiten: Montag bis Freiertag während Rathaus-Öffnungszeiten
+  auffuellfrequenz: mehrmals pro Woche
+  grund_erweiterung: Bücherbus fährt Gemeinde nicht mehr an
+  buchgenres: Krimis, historische Romane, Biografien, Fantasy, Sachbücher, regionale Themen, Kinder- und Jugendbücher
+  ausleihfristen: keine
+  bedeutung_fuer_ort: Alternative zur fehlenden Bücherei, täglich zugänglich
+GUELTIG_AB: 
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: bahnhaltepunkt
+BEZEICHNUNG: Sinzheim
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Sinzheim | Wikipedia
+EIGENSCHAFTEN:
+  bahnstrecke: Rheintalbahn (Mannheim–Basel)
+  seit: 2004
+  linien: S7, S71 (Stadtbahn Karlsruhe: Karlsruhe–Rastatt–Baden-Baden–Achern, mindestens stündlich), RB44 (DB Regio Mitte, Hauptverkehrszeit)
+  tarif_verband: Karlsruher Verkehrsverbund (KVV)
+GUELTIG_AB: 2004
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: bahnhaltepunkt
+BEZEICHNUNG: Sinzheim Nord
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Sinzheim | Wikipedia
+EIGENSCHAFTEN:
+  bahnstrecke: Rheintalbahn (Mannheim–Basel)
+  seit: 2004
+  linien: S7, S71 (Stadtbahn Karlsruhe: Karlsruhe–Rastatt–Baden-Baden–Achern, mindestens stündlich), RB44 (DB Regio Mitte, Hauptverkehrszeit)
+  tarif_verband: Karlsruher Verkehrsverbund (KVV)
+GUELTIG_AB: 2004
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: flughafen
+BEZEICHNUNG: Flughafen Karlsruhe/Baden-Baden
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Sinzheim | Wikipedia
+EIGENSCHAFTEN:
+  entfernung_sinzheim_auto: ca. 8 km
+  erreichbarkeit_oepnv: unter einer Stunde mit S7 und Buslinien X34 (über Bühl) oder 215 (über Baden-Baden)
+GUELTIG_AB: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: bundesstrasse
+BEZEICHNUNG: B 3
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Sinzheim | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: Buxtehude–Weil am Rhein
+  wirkung: teilt Sinzheim in West- und Ostteil
+  neubau_status: verzögert, juristische Gründe
+GUELTIG_AB: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: bundesstrasse
+BEZEICHNUNG: B 500
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Sinzheim | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: Iffezheim–Waldshut
+  anschluss: Sinzheim angebunden
+GUELTIG_AB: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: autobahn
+BEZEICHNUNG: A 5
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Sinzheim | Wikipedia
+EIGENSCHAFTEN:
+  entfernung_autobahnzubringer: direkt erreichbar
+  entfernung_km: ca. 4 km
+GUELTIG_AB: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: landwirtschaft
+BEZEICHNUNG: Weinbau
+FACETTE: ALLTAG | WIRTSCHAFT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Sinzheim | Wikipedia
+EIGENSCHAFTEN:
+  region_rheinebene: Getreide
+  region_vorgebirgszone: Obst und Wein
+  haupterwerbsbetriebe: nur noch wenige
+  nebenerwerbsbetriebe_status: stark zurückgegangen (seit 1990er Jahre)
+  weiterbestand: noch von vielen Familien betrieben
+  rebsorten: Riesling, Weißburgunder, Chardonnay
+GUELTIG_AB: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: vereinigung
+BEZEICHNUNG: AGFK (Arbeitsgemeinschaft Fahrrad- und Fußverkehrsfreundlicher Kommunen)
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Sinzheim | Wikipedia
+EIGENSCHAFTEN:
+  mitgliedschaft: Sinzheim
+  bundesland: Baden-Württemberg
+GUELTIG_AB: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9

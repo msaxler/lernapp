@@ -1,530 +1,1286 @@
 ID: 281-suessen/001
 ENTITÄT: ort
 BEZEICHNUNG: Süßen
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
 EIGENSCHAFTEN:
-  namensherkunft: leitet sich aus "Siezun" her, das auf althochdeutsch "siaza" oder "sioza" zurückgeht und ein Waldgrundstück oder Rinderweideplatz am Wald bezeichnet
-  erste_nennung: 1071
-  erste_nennung_quelle: Urkunde des Klosters Lorsch
-  status_ab_1996: Stadt
-  vereinigung_grosssuessen_kleinsuessen: 1933
-  landkreis_seit: 1938 Landkreis Göppingen
-  jubilaeum_erste_nennung: 950 Jahre, gefeiert 2021
-  jubilaeum_stadterhebung: 25 Jahre, gefeiert 2021
-  einwohner_1981: über 8.300
-  einwohner_1996: 10.300
-  arbeitsplaetze_1981: rund 5.000
-  arbeitsplaetze_1996: 5.000
+  lage_absolut: Landkreis Göppingen, Baden-Württemberg, Region Stuttgart, Regierungsbezirk Stuttgart
+  lage_relativ: Filstal zwischen Stuttgart und Ulm
+  entfernung_stuttgart: 49 km
+  entfernung_ulm: 45 km
+  hoehenlage_minimum: 345 m
+  hoehenlage_maximum: 551 m
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 281-suessen/002
 ENTITÄT: ort
-ORTSTEIL_BEZUG: Großsüßen
+BEZEICHNUNG: Süßen
+FACETTE: GESCHICHTE
 QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  verpfaendung_an_ulm: 1382 durch Grafen von Helfenstein
-  gaenzer_uebergang_zu_ulm: 1396
-  zerstoerung_schwäbischer_städtekrieg: 1449 durch Graf Ulrich v. Württemberg
-  reformation_einfuehrung: 1535
-  pest_tote_1596: 158
-  pest_weitere_epidemien: 1607, 1627
-  kirche_schenkunng: 1267 Kirche geschenkt an Prämonstratensekloster Adelberg
-  brand: 1707 zwei Drittel zerstört, 16. Juli, französische Truppen, Spanischer Erbfolgekrieg
-  bayrisch_seit: 1802
-  württembergisch_seit: 1810
-  oberamt: Geislingen (bis 1938)
-  erste_fabrik: 1830, Bandfabrik
-  vereinigung_mit_kleinsuessen: 1933
-  konfession: evangelisch
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  namensherkunft: leitet sich aus althochdeutschen Wörtern "siaza" bzw. "sioza" her, bezeichnet Waldgrundstück oder Rinderweideplatz am Wald
+  erste_urkundliche_erwaehnung: 1071
+  erste_erwaehnung_quelle: Urkunde des Klosters Lorsch
+  erste_erwaehnung_name: Siezun
+  jubilaeumsjahr_950_jahre: 2021
+  ortsteilgeschichte: territoriale Trennung in Großsüßen und Kleinsüßen begann mit Grafen von Spitzenberg-Helfenstein
+  reformation_grosssuessen: 1535
+  reformation_kleinsuessen: blieb katholisch
+  vereinigung_ortsteil: 1933 Vereinigung Großsüßen und Kleinsüßen zur gemeinsamen Gemeinde
+  stadterhebung_jahr: 1996
+  stadterhebung_jubilaeumsjahr: 2021
+  jubilaeumsjahr_stadterhebung_jahre: 25 Jahre
+GUELTIG_AB: 1071
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
 ---
 ID: 281-suessen/003
 ENTITÄT: ort
-ORTSTEIL_BEZUG: Kleinsüßen
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+BEZEICHNUNG: Süßen
+FACETTE: POLITIK
+QUELLE: https://www.suessen.de/home/wirtschaft/haushalt+_+infos.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  konfession: katholisch
-  herren_von_bubenhofen_ab: Mitte 16. Jahrhundert
-  marienkirche_erhoebung: 1493 zur Pfarrkirche
-  marienkirche_rechte_uebernahme: 1493 Rechte der einstigen Hürbelsbacher Pfarrkirche
-  pappenheimer_erbschaft: 1553 Herren von Bubenhofen erben Kleinsüßener Besitz
-  eisenbahn_ankunft: 1847 Eisenbahnlinie Stuttgart - Ulm, Bahnhof in Kleinsüßen
-  nebenbahn: 1901 Süßen - Weißenstein
-  württembergisch_seit: 1806
-  vereinigung_mit_grosssuessen: 1933
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  einwohnerzahl: 10113
+  einwohnerzahl_stand: 31.03.2026
+  landkreis_seit: 1938
+GUELTIG_AB: 2026
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 281-suessen/004
-ENTITÄT: person
-BEZEICHNUNG: Johann Georg Fischer
-ORTSTEIL_BEZUG: Großsüßen
+ENTITÄT: ortsteil
+BEZEICHNUNG: Großsüßen
+FACETTE: GESCHICHTE
 QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beruf: Dichter und Lehrer
-  geburt: 25. Oktober 1816
-  tod: 4. Mai 1897
-GUELTIG_AB: 1816
-GUELTIG_BIS: 1897
+  beschreibung: ursprünglicher Name Siezun, gehörte zunächst Grafen von Spitzenberg-Helfenstein und dann Reichsstadt Ulm
+  brand_1707: Zerstörung durch französische Soldaten während Spanischen Erbfolgekrieges
+  reformation: 1535 Einführung der Reformation
+  grenzlage_geschichte: Geleitgrenze zwischen Herzogtum Württemberg und Reichsstadt Ulm
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 281-suessen/005
-ENTITÄT: person
-BEZEICHNUNG: Valentin Feinstlin
-ORTSTEIL_BEZUG: Großsüßen
+ENTITÄT: ortsteil
+BEZEICHNUNG: Kleinsüßen
+FACETTE: GESCHICHTE
 QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beruf: Schulmeister
-  strafe: Verurteilung und Hinrichtung
-  grund: Brandstiftung
-GUELTIG_AB: 1552
-GUELTIG_BIS: 1552
+  beschreibung: ursprünglicher Name Minnern Süßen, gehörte Herren von Rechberg, dann Reichsmarschälle von Pappenheim, dann Herren von Bubenhofen
+  konfession: blieb katholisch
+  bahnhof_errichtung: 1847 Eisenbahn erreicht Kleinsüßen
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 281-suessen/006
-ENTITÄT: person
-BEZEICHNUNG: Katharina Ruess
-ORTSTEIL_BEZUG: Großsüßen
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+ENTITÄT: event_jaehrlich
+BEZEICHNUNG: Ostermarkt
+FACETTE: KULTUR
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/ostermarkt.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  strafe: Enthauptung und Verbrennung in Ulm
-  grund: Hexenwahn
-GUELTIG_AB: 1613
-GUELTIG_BIS: 1613
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  termin_wiederkehrend: Ostermontag
+  erstmalige_durchfuehrung: 1833
+  edition_bei_durchfuehrung_2027: 194
+  ort_im_stadtgebiet: historische Ortsmitte, Marktstraße, Kirchstraße, J.-G.-Fischer-Straße, Bachstraße, Bauschstraße
+  oeffnungszeit: ab 07:00 Uhr
+  verkaufsoffener_feiertag: parallel Sonntag 12-17 Uhr
+  fokus: Krämerstände mit Strickwaren, Haushaltswaren, Lederwaren, kulinarische Spezialitäten
+  kinderangebote: Kinderkarussell, Fahrgeschäfte, Marktspiele wie Entenangeln
+  charakter: Markt mit Krämermarktflair
+  bedeutung_fuer_ort: pulsendes Herz der Stadt, Ort des Zusammenkommens und gemeinsamer Erlebnisse
+GUELTIG_AB: 1833
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
 ---
 ID: 281-suessen/007
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Brand von Großsüßen im Spanischen Erbfolgekrieg
-ORTSTEIL_BEZUG: Großsüßen
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+ENTITÄT: event_jaehrlich
+BEZEICHNUNG: Stadtfest Süßen
+FACETTE: KULTUR
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/stadtfest.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  datum: 16. Juli 1707
-  grund: französische Soldaten zogen durch den Ort
-  umfang: zwei Drittel von Großsüßen
-GUELTIG_AB: 1707
-GUELTIG_BIS: 1707
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  termin: 09.-12. Juli
+  termin_jahr_referenz: 2026
+  ort: Innenstadt Süßen
+  motto: Von Vereinen für Vereine
+  charakteristika: Musik, Begegnungen, kulinarische Genüsse, Unterhaltung
+  programm_gestalter: örtliche Vereine
+  besonderheit_entenrennen: traditionelles Entenrennen seit 1999
+  bedeutung_fuer_ort: zeichen für starken Zusammenhalt der Vereine und aktives Miteinander
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 281-suessen/008
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Pest in Süßen
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+ENTITÄT: brauch_tradition
+BEZEICHNUNG: Entenrennen
+FACETTE: KULTUR
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/stadtfest.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  periode_anfang: 1596
-  periode_ende: 1648
-  tote_grosssuessen_1596: 158
-  pestepidemien: 1607, 1627
-  bevölkerungsverlust: erfasste fast die Hälfte der Einwohnerschaft
-GUELTIG_AB: 1596
-GUELTIG_BIS: 1648
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  beschreibung: traditionelles Rennen für Jung und Alt
+  erstmalige_durchfuehrung: 1999
+  anlass: Süßener Stadtfest
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 281-suessen/009
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Dreißigjähriger Krieg in Süßen
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_wasser
+BEZEICHNUNG: Hallenbad Süßen
+FACETTE: FREIZEIT
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/hallenbad.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  hauptereignis_jahr: 1634 Nördlinger Schlacht
-  tote_total: 180
-  tote_auf_flucht: 31
-  tote_pest_darauf: 134 starben im darauffolgenden Jahr
-GUELTIG_AB: 1634
-GUELTIG_BIS: 1634
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  sanierung_modernisierung: umfassende Sanierung mit moderner Technik
+  becken_typ: Edelstahlbecken
+  saison_start_2026_2027: 15. September
+  zahlungsart: ab Saison 2026/2027 nur bargeldlose Zahlung
+  bedeutung_fuer_ort: Charakteristikum mit Hallenbad
+GUELTIG_AB: 2026
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
 ---
 ID: 281-suessen/010
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Zweiter Weltkrieg in Süßen
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+ENTITÄT: gebaeude_kulturell
+BEZEICHNUNG: Kulturhalle Süßen
+FACETTE: KULTUR
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/kulturhalle.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gefallene_vermisste: 371
-  einmarsch_amerikaner: 20. April 1945
-  heimatvertriebene_1946: über 1600
-  heimatvertriebene_anteil: 42 % der Einwohnerschaft
-  heimatvertriebene_bis_1948: rund 1.400
-GUELTIG_AB: 1939
-GUELTIG_BIS: 1945
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  errichtung_jahr: 2010
+  sanierung_erweiterung_marktstr: 2010 Sanierung und Erweiterung Gebäude Marktstraße 13-16
+  neubau_halle_sporthalle: 2018 Eröffnung Kulturhalle und Sporthalle mit FITplus des TSV Süßen
+  funktion: kulturelles Zentrum mit Theater, Konzert, Lesung, Kabarett, Tanz, Festivitäten
+  ausstattung: verschiedene Raumgrößen, neueste Veranstaltungstechnik, Küche, Theke, Terrasse
+  aussenbereich: Sitzmöglichkeiten auf Rasenflächen, Spielteich mit Seilzugfloß, naturnah gestalteter Mühlkanal, zugängliche Fils
+  finnenbahn_laenge: ca. 400 m
+  bedeutung_fuer_ort: Heimat der örtlichen Vereine, kulturelles Zentrum der Stadt
+GUELTIG_AB: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.93
 ---
 ID: 281-suessen/011
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Judenverfolgung in Süßen
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+ENTITÄT: gebaeude_kulturell
+BEZEICHNUNG: Bürgerhaus
+FACETTE: KULTUR
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/buergerhaus.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  periode: Drittes Reich
-  beschreibung: zahlreiche jüdische Mitbürger in Konzentrationslager deportiert und ermordet
-  gedenken_2008: Verlegung Stolpersteine für Familie Lang, deportiert und ermordet 1941
-GUELTIG_AB: 1933
-GUELTIG_BIS: 1945
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  errichtung_jahr: 1932
+  urspruengliche_funktion: evangelisches Gemeindehaus mit Kinderschule
+  spender_großzuegige_spende: Familie John Jacob Bausch
+  spende_betrag: 100000 reichsmark
+  saal_benennung: "John Jakob Bausch Saal" benannt nach Spender
+  erwerb_stadt: Ende 70er Jahre durch Stadt Süßen
+  renovierung_eigenleistung_vereine: bis 1982 von Vereinen in Eigenleistung renoviert
+  sanierung_jahr: 2013 Beschluss, 2014 Fertigstellung
+  sanierung_foerderung: Land Baden-Württemberg bezuschusste mit ca. 600000 Euro
+  sanierung_merkmale: moderne energetische Standards, neue Heizungsanlage, Treppenlifts, renovierte Sanitäranlagen, neue Küchen, flexible Jugendräume
+  john_jakob_bausch_saal_kapazitaet: ca. 99 Personen
+  nutzer_heute: Kultur-Vereine unter einem Dach
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
 ---
 ID: 281-suessen/012
-ENTITÄT: kirche
-BEZEICHNUNG: Ulrichskirche
-ORTSTEIL_BEZUG: Großsüßen
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+ENTITÄT: persoenlichkeit_historisch
+BEZEICHNUNG: John Jacob Bausch
+FACETTE: GESCHICHTE
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/buergerhaus.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  architekturstil: gotisch
-  reformation_einfuehrung: 1531/1535
-  brand: 1707 ausgebrannt
-  konfession_nach_reformation: evangelisch
+  lebensdaten: 1830-1926
+  beruf: Optiker
+  betaetigung_usa: emigriert aus Süßen, führte erfolgreiches Optiker-Unternehmen in USA
+  produkt_besonderheit: Unternehmen stellte spezielle Pilotenbrillen für Air Force her
+  verkaeufer_marke: Produkte vertrieben unter dem Namen Ray Ban
+  verbindung_suessen: Spende von 100000 Reichsmark fuer Buergerhaus-Errichtung 1932
+GUELTIG_AB: 1830
+GUELTIG_BIS: 1926
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 281-suessen/013
-ENTITÄT: kirche
-BEZEICHNUNG: Marienkirche
-ORTSTEIL_BEZUG: Kleinsüßen
+ENTITÄT: persoenlichkeit_historisch
+BEZEICHNUNG: Johann Georg Fischer
+FACETTE: GESCHICHTE
 QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  pfarrkirche_erhoebung: 1493
-  rechte_uebernahme: 1493 Rechte der einstigen Hürbelsbacher Pfarrkirche übertragen
-  konfession: katholisch
-GUELTIG_AB: 1493
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+  lebensdaten: 1816-1897
+  beruf_tätigkeit: Dichter und Lehrer
+  geburtsjahr_geburtsdatum: 25. Oktober 1816
+  geburtsjahr_geburtsdatum_lage: Großsüßen
+  sterbejahr_sterbedatum: 4. Mai 1897
+  ehrenbuerger: Ehrenbürger Süßen
+  bedeutung_regionaler_kontext: 125. Todestag 2022
+  denkmal: Denkmal an der Heidenheimer Straße
+  kultur_bedeutung: Gedichte vertonungen und Spazierweg "Am Flusse der Heimat" entlang der Fils mit 14 Metalltafeln
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 281-suessen/014
-ENTITÄT: kirche
-BEZEICHNUNG: Kirche Großsüßen (Schenk an Adelberg)
-ORTSTEIL_BEZUG: Großsüßen
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Bahnhof Süßen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
 EIGENSCHAFTEN:
-  schenk_durch: Graf Ludwig von Spitzenberg-Helfenstein und Sohn Eberhard
-  schenk_an: Prämonstratensekloster Adelberg
-  schenk_mit: alle Rechte
-GUELTIG_AB: 1267
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  bahnlinie: Filstalbahn von Stuttgart nach Neu-Ulm
+  verbindung_erreicht: 1847
+  verbindung_erreicht_ortsteil: Kleinsüßen
+  zugtypen: Züge des Schienenpersonennahverkehrs (Metropolexpress und vereinzelt Regional-Express)
+  bedeutung_fuer_ort: Anbindung an Eisenbahnnetz, später Ankerpunkt der Route der Industriekultur
+GUELTIG_AB: 1847
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
 ---
 ID: 281-suessen/015
-ENTITÄT: kirchengemeinde
-BEZEICHNUNG: Evangelische Kirchengemeinde Süßen
-QUELLE: https://www.suessen.de/home/buerger+und+service/kirchen.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Bahnstrecke Süßen–Weißenstein
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
 EIGENSCHAFTEN:
-  pfarramt_sued_leiterin: Pfarrerin Michaela Köger
-  pfarramt_nord_leiter: Pfarrer Christian Gräfe
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  beschreibung: Nebenlinie
+  errichtung_jahr: 1901
+  status_heute: stillgelegt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 281-suessen/016
-ENTITÄT: kirchengemeinde
-BEZEICHNUNG: Katholische Kirchengemeinde Mariä Himmelfahrt
-QUELLE: https://www.suessen.de/home/buerger+und+service/kirchen.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Bundesstraße 10
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
 EIGENSCHAFTEN:
-  pfarrer: Pater Joseph Shaji
+  beschreibung: Bundesstraße mit überregionaler Anbindung
+  bedeutung: Anbindung an überregionales Straßennetz
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 281-suessen/017
-ENTITÄT: kirchengemeinde
-BEZEICHNUNG: Neuapostolische Kirche
-QUELLE: https://www.suessen.de/home/buerger+und+service/kirchen.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Bundesstraße 466
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
 EIGENSCHAFTEN:
-  vorsteher: Frank Wysotzki
+  beschreibung: Bundesstraße mit überregionaler Anbindung
+  umgehungsstrasse_errichtung: 2016 Einweihung B466 neu zwischen Süßen und Donzdorf
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 281-suessen/018
-ENTITÄT: bauwerk
-BEZEICHNUNG: Marktbrunnen
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Bundesstraße 10 neu
+FACETTE: INFRA
 QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einweihung: 1981
-  motiv: zeigt Ereignisse aus über 950jähriger Geschichte Süßens
-  beschreibung: Brunnensäule bekrönt vom Süßener Wappen sowie Wappen von Groß- und Kleinsüßen
-GUELTIG_AB: 1981
-GUELTIG_BIS: 
+  ereignis: Eröffnung B10 neu bis Süßen Ost
+  ereignis_jahr: 2011
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 281-suessen/019
-ENTITÄT: infrastruktur
-BEZEICHNUNG: Mühlkanal
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+ENTITÄT: radweg
+BEZEICHNUNG: Filstalroute
+FACETTE: FREIZEIT
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/route+der+industriekultur.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bedeutung: wichtig für Industrialisierung Großsüßens seit 1830
-  ausstattung: Mühlen und Wasserbetriebwerke
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  beschreibung: Radweg entlang der Fils
+  laenge_ungefaehr: ca. 70 Kilometer
+  verknuepfung: mit Route der Industriekultur identisch
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
 ---
 ID: 281-suessen/020
-ENTITÄT: infrastruktur
-BEZEICHNUNG: Eisenbahn Stuttgart - Ulm
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+ENTITÄT: radweg
+BEZEICHNUNG: Route der Industriekultur im Filstal
+FACETTE: FREIZEIT
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/route+der+industriekultur.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erreichte_kleinsuessen: 1847
-  bahnhof_errichtung: 1847 Bahnhof in Kleinsüßen
-GUELTIG_AB: 1847
-GUELTIG_BIS: 
+  laenge: ca. 78 Kilometer
+  strecke_start: Wiesensteig
+  strecke_ende: Plochingen
+  eröffnung_jahr: 2015
+  einweihung_erste_infostationen: 18. Juni 2015
+  konzeptentwicklung: von 16 Kommunen gemeinsam mit Verband Region Stuttgart basierend auf Filstalradweg
+  infostationen_anzahl: 4 Stationen (Bad Ditzenbach, Geislingen, Kuchen, Plochingen)
+  infostationen_suessen: 2 Stelen am Mühlkanal und an der Zehntscheuer
+  charakter: verbindet Natur, Bewegung mit Informationen zur wirtschaftlichen Entwicklung und technischem Fortschritt
+  streckenmerkmale: führt durch Biosphärengebiet Schwäbische Alb, Oberes Filstal, Naturschutzgebiete, mit Ausblicken
+  ankerpunkte: 20 anfänglich, historische Mühlen, Firmen und Zeugnisse der Industriegeschichte
+  bedeutung_fuer_ort: Charakteristikum - Themenweg mit überörtlicher Bedeutung
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 281-suessen/021
-ENTITÄT: infrastruktur
-BEZEICHNUNG: Nebenbahn Süßen - Weißenstein
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_wasser
+BEZEICHNUNG: Mühlkanal
+FACETTE: GESCHICHTE
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/route+der+industriekultur.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erbaut: 1901
-GUELTIG_AB: 1901
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  bedeutung_geschichte: war wichtig fuer die 1830 einsetzende Industrialisierung von Großsüßen
+  funktion_historisch: Energielieferant durch Wasserkraft
+  ausstattung_historisch: Mühlen und Wasserbetriebwerke
+  beispiel_industriekultur: historisches Wasserrad ist anschauliches Beispiel der Industriekultur
+  heutige_gestaltung_kulturhalle: naturnah gestaltet vor der Kulturhalle, Fils zugänglich gemacht
+  bedeutung_fuer_ort: Charakteristikum des Ortes in der Industriegeschichte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.88
 ---
 ID: 281-suessen/022
-ENTITÄT: infrastruktur
-BEZEICHNUNG: Fachmarktzentrum
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_wasser
+BEZEICHNUNG: Fils
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
 EIGENSCHAFTEN:
-  lage: Bühlstraße
-  entwicklung_seit: 2004
-GUELTIG_AB: 2004
-GUELTIG_BIS: 
+  beschreibung: Gewässer, in das die Lauter mündet
+  mündung_der_lauter: in Süßen mündet die Lauter in die Fils
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 281-suessen/023
-ENTITÄT: infrastruktur
-BEZEICHNUNG: Umgehungsstraße B466 neu
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  verlauf: zwischen Süßen und Donzdorf
-  einweihung: 2016
-GUELTIG_AB: 2016
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 281-suessen/024
-ENTITÄT: infrastruktur
-BEZEICHNUNG: B10 neu
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  eroeffnung: 2011
-  endet_bei: Süßen Ost
-GUELTIG_AB: 2011
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 281-suessen/025
-ENTITÄT: infrastruktur
-BEZEICHNUNG: Kulturhaus
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  sanierung_erweiterung: 2010
-  adresse: Marktstraße 13-16
-GUELTIG_AB: 2010
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 281-suessen/026
-ENTITÄT: infrastruktur
-BEZEICHNUNG: Kulturhalle und Sporthalle FITplus
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  eroeffnung: 2018
-  betreiber: TSV Süßen Sportvereinszentrum
-GUELTIG_AB: 2018
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 281-suessen/027
-ENTITÄT: projekt
-BEZEICHNUNG: Straßennamen erklärt
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gebiet: Rabenwiesen
-  gemeinderat_beschluss: 1997
-  benennung_nach: Widerstandskämpfer im Dritten Reich
-  massnahme: QR-Codes an Straßenschildern
-  vermoegen_geehrt: Mut und Entschlossenheit gegen Regime, Freiheit, Gerechtigkeit, Menschlichkeit
-GUELTIG_AB: 1997
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 281-suessen/028
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Vereinigung Großsüßen und Kleinsüßen
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  datum: 15. September 1933
-  bisherige_trennung: durch Landesgrenze und konfessionelle Grenze (Großsüßen evangelisch, Kleinsüßen katholisch)
-GUELTIG_AB: 1933
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 281-suessen/029
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Triumphbogen zu Ehren Napoleons
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  datum: 18. Januar 1806
-  ort: zwischen Großsüßen und Kleineislingen
-  grund: zu Ehren Napoleons
-  kontext: König Friedrich I. ließ errichten, Napoleon zog von Austerlitz zurück
-GUELTIG_AB: 1806
-GUELTIG_BIS: 1806
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 281-suessen/030
-ENTITÄT: wappen
-BEZEICHNUNG: Wappen Großsüßen
-ORTSTEIL_BEZUG: Großsüßen
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  heraldisch: Schräglinsbalken
-  herkunft: Wappen des einstigen Ortsadels
-GUELTIG_AB: 
-GUELTIG_BIS: 1933
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 281-suessen/031
-ENTITÄT: wappen
-BEZEICHNUNG: Wappen Kleinsüßen
-ORTSTEIL_BEZUG: Kleinsüßen
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  heraldisch: gespaltener Schild, vorne zwei rote Löwen, hinten drei Zickzacken
-GUELTIG_AB: 
-GUELTIG_BIS: 1933
-IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 281-suessen/032
-ENTITÄT: person
-BEZEICHNUNG: Graf Ludwig von Spitzenberg-Helfenstein
+ID: 281-suessen/023
+ENTITÄT: infrastruktur_wasser
+BEZEICHNUNG: Lauter
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Gewässer
+  mündung: mündet in die Fils in Süßen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 281-suessen/024
+ENTITÄT: radweg
+BEZEICHNUNG: Schwäbische Alb Radweg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  typ: Fernradweg
+  laenge: 417 km
+  strecke_start: Bodensee
+  strecke_ende: Donauwörth
+  durchfuehrung_suessen: führt durch Süßen, über Eschenbach und Schlat nach Süßen und weiter über Donzdorf und Lauterstein
+  bedeutung_fuer_ort: Charakteristikum - überörtliche Radwegroute
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 281-suessen/025
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Radschnellweg RS 14 Filstal
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  strecke_start: Geislingen an der Steige
+  strecke_ende: Reichenbach an der Fils
+  status_fertigstellung: teilweise fertiggestellt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/026
+ENTITÄT: kirche
+BEZEICHNUNG: Evangelische Kirchengemeinde Süßen
+FACETTE: GESCHICHTE
+QUELLE: https://www.suessen.de/home/buerger+und+service/kirchen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  pfarramt_suedwest: Pfarrerin Michaela Köger, Marktstraße 11
+  pfarramt_nord: Pfarrer Christian Gräfe, Heidenheimer Straße 59/1
+  gemeinde_online: www.suessen-evangelisch.de
+  reformation_einfuehrung_großsuessen: 1535
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 281-suessen/027
+ENTITÄT: kirche
+BEZEICHNUNG: Katholische Kirchengemeinde Mariä Himmelfahrt
+FACETTE: GESCHICHTE
+QUELLE: https://www.suessen.de/home/buerger+und+service/kirchen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  pfarramt: Pater Joseph Shaji, Lange Straße 24
+  pfarrkirche_name: Pfarrkirche Mariä Himmelfahrt (Neue Marienkirche)
+  bauweise: Expressionismus verpflichteter Bau von Otto Linder
+  bauzeit: 1928–1929
+  ausmalung_geschichte: 1971 übertüncht, 2006 wieder freigelegt (Ausmalung Alois Schenk)
+  kleinsuessen_konfession_geschichte: Kleinsüßen blieb katholisch
+  gemeinde_online: www.se-sgk.de
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 281-suessen/028
+ENTITÄT: kirche
+BEZEICHNUNG: Ulrichskirche (Gotische Kirche Großsüßen)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  typ: Gotische Kirche
+  zeitraum_errichtung: erste Hälfte des 18. Jahrhunderts
+  turm_merkmale: Turm mit Zwiebeldach
+  kunstwerk_oelberg: Ölberg an Nordfassade, lange Jörg Syrlins Werkstatt zugeschrieben, neuerer Forschung Bildhauerwerkstatt Kloster Adelberg um 1510–1520
+  kunstwerk_merkmale: deutliche Züge der Werkstatt Tilman Riemenschneiders
+  schadensereignis_1707: im Spanischen Erbfolgekrieg ausgebrannt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 281-suessen/029
+ENTITÄT: kirche
+BEZEICHNUNG: Alte Marienkirche (Gotische Kirche Kleinsüßen)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  typ: Gotische Kirche
+  ausstattung_besonderheit: originalgetreue Nachbildung eines romanischen Vortrage- oder Altarkreuzes
+  pfarrkirche_erneuerung: 1493 zur Pfarrkirche erhoben
+  pfarrrechte_ursprung: Pfarrechte der einstigen Hürbelsbacher Pfarrkirche übertragen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 281-suessen/030
+ENTITÄT: kunstwerk_kirchlich
+BEZEICHNUNG: Romanisches Vortrage- oder Altarkreuz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  zeitraum_entstehung: zweite Hälfte des 12. Jahrhunderts
+  material: Bronze
+  merkmale_christus: Gesichtsausdruck bringt nicht Leiden sondern Überwindung des Todes zum Ausdruck
+  merkmale_koerperbau: doppelte Seilkrone, bis zu den Knien reichendes Lendentuch, nicht gekreuzte Beine
+  herkunft_ursprung: wohl ursprünglich in Hürbelsbacher Kapelle
+  ortswechsel_jahr: 1493 im Zuge Übertragung der Pfarrechte an Marienkapelle Süßen gekommen
+  superlativ: einziges erhaltenes bewegliches Kunstwerk aus staufisch-romanischer Zeit im Land um den Hohenstaufen
+  aufbewahrungsort_original: Kirchenschatz von St. Marien Süßen
+  status_seit_1977: Sehenswürdigkeit an der Straße der Staufer
+  ausstellung_besonderheit: 1977 bei Stuttgarter Stauferausstellung zu sehen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 281-suessen/031
+ENTITÄT: denkmal_brunnen
+BEZEICHNUNG: Historischer Marktbrunnen
+FACETTE: GESCHICHTE
 QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  handlung: schenkung der Kirche von Großsüßen an Prämonstratensekloster Adelberg
-  schenkungsjahr: 1267
-  wappentier: Elefant
-GUELTIG_AB: 1267
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  errichtung_monat_jahr: September 1981
+  entwerfer: Emil Jo Homolka (Künstler, 1925 in Stuttgart geboren)
+  funktion_symbolisch: stellt Episoden aus der Geschichte Süßens dar
+  grundlage_vorgaben: Begebenheiten aus Ortsgeschichte von 1971 bei Festzug zur 900-Jahr-Feier
+  stationen_zahl: mehrere Stationen
+  stationen_beispiele: Ersterwähnung 1071, Christoph Graf Ludwig von Spitzenberg-Helfenstein 1267, Marienkirche Kleinsüßen 1493, Reformation 1531, Hexenwahn und Pest 1552-1648, Napoleon 1806, Eisenbahn 1847, Industrialisierung, Vereinigung 1933, Judenverfolgung, Flüchtlinge, 1981
+  standort_informationen: Informationen an Rückseite nahestehender Bushaltestelle
+  thema_deportation: erinnert auch an Deportation Süßener Juden
+  bedeutung_fuer_ort: Charakteristikum - prägendes Kunstwerk mit Ortsgeschichte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 281-suessen/032
+ENTITÄT: denkmal_person
+BEZEICHNUNG: Johann-Georg-Fischer-Denkmal
+FACETTE: GESCHICHTE
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/Archiv.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: an der Heidenheimer Straße
+  anlass_kranzlegung: Todestag des Dichters (125. Todestag 2022)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
 ---
 ID: 281-suessen/033
-ENTITÄT: person
-BEZEICHNUNG: Eberhard von Spitzenberg-Helfenstein
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Stadtarchiv Süßen
+FACETTE: KULTUR
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/Archiv.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  handlung: schenkung Kirche mit Vater Ludwig
-  schenkungsjahr: 1267
-GUELTIG_AB: 1267
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  standort_adresse: Bachstraße 44, 1. OG
+  aufgabe_zentrale: zentrale Anlaufstelle für Fragen zur Süßener Geschichte
+  bestaende_gemeinden: Schriftgut der bis 1933 selbstständigen Gemeinden Großsüßen und Kleinsüßen sowie 1933 gebildeter Gemeinde Süßen
+  sammlungen: Bildarchiv, künstlerische Nachlässe (Helmut Baumann, Friedrich Geiger), umfangreiches Material zu Johann Georg Fischer
+  objektsammlungen: reichhaltige Sammlung volkskundlicher Objekte mit örtlichem/regionalem Bezug
+  erschliessungsstand: Archivbestände durch Findbücher und EDV erschlossen
+  angebot_recherche: Recherchen möglich nach Absprache
+  angebot_verstaendnis: Führungen zu verschiedenen Themen der Stadtgeschichte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 281-suessen/034
-ENTITÄT: person
-BEZEICHNUNG: Graf Ulrich v. Württemberg
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Stadtbücherei Süßen
+FACETTE: KULTUR
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/Archiv.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  handlung: Zerstörung von Großsüßen
-  kontext: Schwäbischer Städtekrieg
-GUELTIG_AB: 1449
-GUELTIG_BIS: 1449
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  standort: im alten Amtshaus (Teil des Kulturhauses Marktstraße 13)
+  ausstattung: großes und vielfältiges Angebot von Medien
+  angebot_lesecafe: Lesecafé zum längeren Verweilen und Lesen
+  angebot_veranstaltungen: regelmäßig Lesungen und Kinderveranstaltungen
+  raeume_besonderheit: Romanzimmer für Romanliteratur
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 281-suessen/035
-ENTITÄT: person
-BEZEICHNUNG: Kaiser Napoleon I.
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Volkshochschule Süßen
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
 EIGENSCHAFTEN:
-  ereignis: Durchzug mit Truppen durch Filstal
-  datum: 18. Januar 1806
-  kontext: Rückkehr von der Schlacht bei Austerlitz
-GUELTIG_AB: 1806
-GUELTIG_BIS: 1806
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  standort: im Kulturhaus
+  angebot_fachbereiche: vielfältiges Angebot in allen bekannten Fachbereichen
+  semester_starts: September und Februar
+  kurse_jaehrlich: ca. 300 Kurse, Einzelveranstaltungen, Fahrten oder Workshops pro Jahr
+  kooperation: arbeitet eng mit Vereinen und anderen Kultureinrichtungen zusammen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 281-suessen/036
-ENTITÄT: industriebetrieb
-BEZEICHNUNG: Bandfabrik
-ORTSTEIL_BEZUG: Großsüßen
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Kolping-Musikschule
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
 EIGENSCHAFTEN:
-  status: erste Fabrik in Großsüßen
-  erbaurt: 1830
-  nachfolger: heute Anwesen der Fa. Schuler
-GUELTIG_AB: 1830
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: false
+  angebot_unterricht: Kinder, Jugendliche und Erwachsene können Instrument erlernen im Einzel- oder Gruppenunterricht
+  angebot_ensembles: verschiedene Ensembles
+  angebot_workshops: mehrmals im Jahr Workshops in verschiedenen Musikrichtungen
+  angebot_konzerte: regelmäßig Vorspiele und größere Konzerte
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 281-suessen/037
-ENTITÄT: industriebetrieb
-BEZEICHNUNG: Strassacker
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Bauerngarten
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
 EIGENSCHAFTEN:
-  periode_gruendung: 1919-1925 Gründerzeit
-GUELTIG_AB: 1919
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.80
+  ausstattung: Blumenstauden, Sommerblumen, Heil- und Gewürzkräuter
+  verwaltung: von den Landfrauen betreut
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
 ---
 ID: 281-suessen/038
-ENTITÄT: industriebetrieb
-BEZEICHNUNG: KellerBau
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Kulturhaus Süßen
+FACETTE: KULTUR
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/Archiv.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  periode_gruendung: 1919-1925 Gründerzeit
-GUELTIG_AB: 1919
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.80
+  gründung_form: 2010 Restaurierung und Verbindung von drei historischen Gebäuden
+  standort: Marktstraße 13-16
+  nutzer: Stadtbücherei, Volkshochschule, Lokale Agenda, Stadtsenioren-Treffpunkt
+  erdgeschoss: Lesecafé mit Lesegarten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 281-suessen/039
-ENTITÄT: industriebetrieb
-BEZEICHNUNG: Spindelfabrik
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Geschwister-Scholl-Realschule
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
 EIGENSCHAFTEN:
-  periode_gruendung: 1919-1925 Gründerzeit
-GUELTIG_AB: 1919
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.80
+  reorganisation: 2016 ging in Schulverbund Süßen auf
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
 ---
 ID: 281-suessen/040
-ENTITÄT: industriebetrieb
-BEZEICHNUNG: Staufen-Wolle
-QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: J.-G.-Fischer-Grund- und Gemeinschaftsschule
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
 EIGENSCHAFTEN:
-  periode_gruendung: 1919-1925 Gründerzeit
-GUELTIG_AB: 1919
-GUELTIG_BIS: 
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.80
+  reorganisation: 2016 ging in Schulverbund Süßen auf
+  neubau_sekundarstufe_fertigstellung: Ende 2025
+  neubau_sbbz: beherbergt auch J.-G.-Fischer SBBZ (Lernen)
+  sanierung_primarstufe: 2025 ebenfalls saniert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
 ---
 ID: 281-suessen/041
-ENTITÄT: industriebetrieb
-BEZEICHNUNG: Kammgarnspinnerei
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Hornwiesenschule
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  typ: reine Grundschule
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/042
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: Spindelfabrik Suessen
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  konzernangehoerigkeit: Teil des Schweizer Konzerns Rieter
+  bedeutung_fuer_ort: bedeutender ansässiger Betrieb
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 281-suessen/043
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: Kunstgießerei Strassacker
+FACETTE: ALLTAG
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/route+der+industriekultur.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  angebot_besonderheit: Galerie und Skulpturengarten zum Besuchen
+  bedeutung_fuer_ort: Ankerpunkt Route der Industriekultur, bedeutender ansässiger Betrieb
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 281-suessen/044
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: Carl Stahl
+FACETTE: ALLTAG
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/route+der+industriekultur.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Ankerpunkt Route der Industriekultur, bedeutender ansässiger Betrieb
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/045
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: Firma Weidmann
+FACETTE: ALLTAG
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/route+der+industriekultur.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Ankerpunkt Route der Industriekultur, bedeutender ansässiger Betrieb
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/046
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: Kunstmühle Schuler
+FACETTE: ALLTAG
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/route+der+industriekultur.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Ankerpunkt Route der Industriekultur, bedeutender ansässiger Betrieb
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/047
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: Firma Finckh (ehemals Staufer Wolle)
+FACETTE: ALLTAG
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/route+der+industriekultur.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: früherer Produzent der Staufer Wolle
+  bedeutung_fuer_ort: Ankerpunkt Route der Industriekultur, bedeutender ansässiger Betrieb
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/048
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: Schoeller+Stahl und Austermann-Wolle
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  konzernangehoerigkeit: Teil der Schoeller Spinning Group, siehe Schoeller'sche Kammgarnspinnerei
+  bedeutung_fuer_ort: bedeutender ansässiger Betrieb
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/049
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: NOE-Schaltechnik
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: bedeutender ansässiger Betrieb
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/050
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: Blechverarbeitung Mehler GmbH
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: bedeutender ansässiger Betrieb
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/051
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: Kayser Plastics
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: bedeutender ansässiger Betrieb
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/052
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Buslinien Süßen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  routen: Buslinien nach Geislingen, Göppingen und Heidenheim
+  verbundsystem_seit: seit Januar 2021 in Verkehrs- und Tarifverbund Stuttgart integriert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 281-suessen/053
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Törökbálint (Großturwall)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  land: Ungarn
+  anlass_partnerschaft: Vertriebenenverband – 26. Februar 1946 erster Gruppentransport mit 266 Ungarndeutschen von Törökbálint nach Süßen
+  bedeutung_fuer_ort: Partnerstadt mit Städtepartnerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 281-suessen/054
+ENTITÄT: partnerschaft_patenschaft
+BEZEICHNUNG: Hladké Životice
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  patenschaft_seit: 1962 Patenschaft übernommen
+  bedeutung_fuer_ort: Patenschaftsgemeinde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/055
+ENTITÄT: persoenlichkeit_historisch
+BEZEICHNUNG: Valentin Feinstlin
+FACETTE: GESCHICHTE
 QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  periode_gruendung: 1919-1925 Gründerzeit
-GUELTIG_AB: 1919
-GUELTIG_BIS: 
+  beruf: Schulmeister
+  ereignis: 1552 Verurteilung und Hinrichtung wegen Brandstiftung
+  ortsbezug: Süßen
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.80
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/056
+ENTITÄT: persoenlichkeit_historisch
+BEZEICHNUNG: Katharina Ruess
+FACETTE: GESCHICHTE
+QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  herkunft: von Großsüßen
+  ereignis: 1613 Hexenwahn - enthauptet und verbrannt in Ulm
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/057
+ENTITÄT: persoenlichkeit_historisch
+BEZEICHNUNG: Bürgermeister Marc Kersting
+FACETTE: POLITIK
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/ostermarkt.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  amtszeit_seit: seit 2010
+  parteiaffinitaet: CDU
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/058
+ENTITÄT: event_jaehrlich
+BEZEICHNUNG: Schützenfest
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  termin_wiederkehrend: am 3. September-Wochenende
+  frueherer_name: Krautfestwochenende
+  namenswechsel_jahr: ab 2019
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 281-suessen/059
+ENTITÄT: event_jaehrlich
+BEZEICHNUNG: Süßener Kulturfrühling
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  dauer: 1–2 Wochen
+  zeitpunkt: im März oder April
+  veranstalter: Jugendhaus, Kolping-Musikschule, Stadtbücherei und Volkshochschule
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 281-suessen/060
+ENTITÄT: event_jaehrlich
+BEZEICHNUNG: Kleinkunsttage in der Zehntscheuer
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  termin_wiederkehrend: 2. Novemberwoche
+  veranstalter: Stadtverwaltung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 281-suessen/061
+ENTITÄT: event_jaehrlich
+BEZEICHNUNG: Weihnachtsmarkt Süßen
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  termin_wiederkehrend: Samstag vor dem 2. Advent
+  veranstalter: Beirat Süßener Vereine
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 281-suessen/062
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Zehntscheuer
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  nutzung: Veranstaltungsort (Kleinkunsttage)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/063
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Filsbogenpark
+FACETTE: FREIZEIT
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/Archiv.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  nutzung: Veranstaltungsort für kulturelle Veranstaltungen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/064
+ENTITÄT: wanderweg
+BEZEICHNUNG: Buchrain-Riedwald-Weg
+FACETTE: FREIZEIT
+QUELLE: Belegt durch ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: Wanderweg in der Region Süßen
+  bedeutung_fuer_ort: Charakteristikum - Fernwanderweg/Themenweg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 281-suessen/065
+ENTITÄT: wanderweg
+BEZEICHNUNG: "Am Flusse der Heimat"
+FACETTE: KULTUR
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/Archiv.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Spazierweg entlang der Fils im Süßener Stadtgebiet
+  strecke: vom Gingener bis zum Salacher Wehr
+  ausstattung: 14 Metalltafeln mit Gedicht des Dichters Johann Georg Fischer
+  bedeutung_fuer_ort: Charakteristikum - Themenweg verbunden mit Dichter-Denkmal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 281-suessen/066
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Filspromenade Mühlhausen im Täle
+FACETTE: FREIZEIT
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/route+der+industriekultur.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Rast- und Verweilplatz an der Route der Industriekultur
+  foerderung: Verband Region Stuttgart mit Kofinanzierungsprogramm unterstützt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 281-suessen/067
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Finnenbahn Kulturhalle
+FACETTE: FREIZEIT
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/kulturhalle.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge: ca. 400 m
+  lage: um das Gebäude der Kulturhalle laufend
+  nutzung: für Läufer und Spaziergänger
+  bedeutung_fuer_ort: optimale Bedingungen für Sport und Erholung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/068
+ENTITÄT: infrastruktur_cultural_tour
+BEZEICHNUNG: Virtueller Stadtrundgang Süßen
+FACETTE: KULTUR
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/Archiv.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: digitaler Stadtrundgang durch Süßen
+  funktionalitaet: interaktive Erkundung von Gebäuden, Geschichte, Funktion historischer Gebäude
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/069
+ENTITÄT: infrastruktur_cultural_tour
+BEZEICHNUNG: Historischer Stadtrundgang Süßen
+FACETTE: KULTUR
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/Archiv.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einfuehrung_jahr: Sommer 2012
+  beschreibung: Rundgang an beschilderten Baudenkmälern durch Süßens Geschichte
+  schwerpunkt_gebaeude: historische Gebäude von Gründerzeit bis heute
+  schwerpunkt_kunstwerke: zahlreiche Skulpturen des Ortes
+  begleitmaterial: Broschüre "Stadtrundgang durch Süßen" kostenlos im Rathaus und Kulturhaus oder als PDF
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 281-suessen/070
+ENTITÄT: event_kultur
+BEZEICHNUNG: Musikalisch-literarischer Spaziergang
+FACETTE: KULTUR
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/Archiv.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ereignis_datum: 4. Mai 2022
+  anlass: 125. Todestag des Dichters Johann Georg Fischer
+  veranstalter: Volkshochschule, Stadtarchiv, Kulturhalle
+  routen_beschreibung: Spaziergang entlang der Fils mit 14 Metalltafeln des Gedichts "Am Flusse der Heimat"
+  bestandteile: Vertonungen von Gedichten, Kranzlegung am Denkmal
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/071
+ENTITÄT: infrastruktur_wasser
+BEZEICHNUNG: Filsfreibad
+FACETTE: FREIZEIT
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/route+der+industriekultur.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: historisches Freibad an der Fils
+  themenführung_verfuegbar: ja
+  thema_fuehrer: "Süßen und die Fils – Von Mühlen, Überschwemmungen und vom Süßener Sauerbrunnen"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 281-suessen/072
+ENTITÄT: infrastruktur_kulturell_hist
+BEZEICHNUNG: Rathaus Süßen
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Gebäude mit historischer Bedeutung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 281-suessen/073
+ENTITÄT: infrastruktur_kulturell_hist
+BEZEICHNUNG: Gasthaus zur Post
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  erbauung_jahr: Anfang des 19. Jahrhunderts
+  beschreibung: als "Gasthaus Zum Roten Ochsen" gebaut
+  umwidmung_1948: 1948 vorübergehend zur Postexpedition, bis 1901 noch Posthalterei
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/074
+ENTITÄT: infrastruktur_kulturell_hist
+BEZEICHNUNG: Rotes Ochsen
+FACETTE: KULTUR
+QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: historisches Gasthaus
+  ereignis_postexpedition: 1848 Thurn und Taxissche Postexpedition hier eingerichtet
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 281-suessen/075
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: Bandfabrik
+FACETTE: ALLTAG
+QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung_jahr: 1830
+  beschreibung: erste Fabrik in Großsüßen
+  standort: Anwesen der heutigen Fa. Schuler
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 281-suessen/076
+ENTITÄT: infrastruktur_kulturell_hist
+BEZEICHNUNG: Grau'sche Mühle
+FACETTE: ALLTAG
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/route+der+industriekultur.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Ankerpunkt Route der Industriekultur
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 281-suessen/077
+ENTITÄT: infrastruktur_kulturell_hist
+BEZEICHNUNG: Firma Kuntze
+FACETTE: ALLTAG
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/route+der+industriekultur.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Ankerpunkt Route der Industriekultur
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 281-suessen/078
+ENTITÄT: infrastruktur_verkehr_hist
+BEZEICHNUNG: Stichbahn Süßen-Weißenstein
+FACETTE: INFRA
+QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bau_jahr: 1901
+  status_heute: stillgelegt
+  bedeutung_historisch: Nebenlinie der Eisenbahn Süßen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/079
+ENTITÄT: persoenlichkeit_region
+BEZEICHNUNG: Hans Gaukel
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1872-1914
+  beruf: Maler und Grafiker
+  herkunft: Süßen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/080
+ENTITÄT: persoenlichkeit_region
+BEZEICHNUNG: Georg Sigwart
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1881-1952
+  beruf: Philologe
+  herkunft: Süßen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/081
+ENTITÄT: persoenlichkeit_region
+BEZEICHNUNG: Friedrich Geiger
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1907-1996
+  beruf: Automobilkonstrukteur
+  herkunft: Süßen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/082
+ENTITÄT: persoenlichkeit_region
+BEZEICHNUNG: Hermann Finckh
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1910-1962
+  beruf: Politiker, MdL, MdB
+  herkunft: Süßen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/083
+ENTITÄT: persoenlichkeit_region
+BEZEICHNUNG: Wilhelm Reissmüller
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1911-1993
+  beruf: Verleger und Herausgeber des Donaukuriers (Ingolstadt)
+  herkunft: Süßen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/084
+ENTITÄT: persoenlichkeit_region
+BEZEICHNUNG: Hermann Kellenbenz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1913-1990
+  beruf: Wirtschaftshistoriker
+  herkunft: Süßen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/085
+ENTITÄT: persoenlichkeit_region
+BEZEICHNUNG: Erich Topp
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1914-2005
+  beruf: Diplom-Ingenieur und Marineoffizier, U-Boot-Kommandant, zuletzt Konteradmiral der Bundesmarine
+  sterbeort: Süßen
+  herkunft: Süßen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/086
+ENTITÄT: persoenlichkeit_region
+BEZEICHNUNG: Hans Moser
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  lebensdaten: 1926-2008
+  beruf: Tierzuchtbeamter und Hochschullehrer
+  herkunft: Süßen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/087
+ENTITÄT: persoenlichkeit_region
+BEZEICHNUNG: Walter Ziegler
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  geborenenjahr: 1947
+  beruf: Historiker und Archivar
+  herkunft: Süßen (gebürtiger Süßener)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/088
+ENTITÄT: persoenlichkeit_region
+BEZEICHNUNG: Christoph Hessel
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  geborenenjahr: 1952
+  beruf: Grafiker
+  herkunft: Süßen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/089
+ENTITÄT: persoenlichkeit_region
+BEZEICHNUNG: Roland Brückner
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  geborenenjahr: 1955
+  beruf: Turner
+  herkunft: Süßen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/090
+ENTITÄT: persoenlichkeit_region
+BEZEICHNUNG: Aribert Günzler
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  geborenenjahr: 1957
+  beruf: Pianist, Dirigent, Autor und Komponist
+  wohnort: lebt in Süßen
+  herkunft: Süßen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/091
+ENTITÄT: persoenlichkeit_region
+BEZEICHNUNG: Sabine Holtz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  geborenenjahr: 1959
+  beruf: Historikerin
+  herkunft: Süßen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/092
+ENTITÄT: persoenlichkeit_region
+BEZEICHNUNG: Klaus Riegert
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  geborenenjahr: 1959
+  beruf: Politiker, MdB
+  herkunft: Süßen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/093
+ENTITÄT: persoenlichkeit_region
+BEZEICHNUNG: Bettina Pfleiderer
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  geborenenjahr: 1961
+  beruf: Medizinerin und Hochschullehrerin
+  position_besonderheit: Präsidentin des Weltärztinnenbundes 2016 bis 2019
+  herkunft: Süßen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/094
+ENTITÄT: persoenlichkeit_region
+BEZEICHNUNG: Martin Wabitsch
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  geborenenjahr: 1963
+  beruf: Mediziner
+  position_besonderheit: Leiter der Sektion Pädiatrische Endokrinologie und Diabetologie des Universitätsklinikum Ulm
+  herkunft: Süßen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/095
+ENTITÄT: persoenlichkeit_region
+BEZEICHNUNG: Martin Reik
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  geborenenjahr: 1970
+  beruf: Schauspieler
+  herkunft: Süßen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/096
+ENTITÄT: persoenlichkeit_region
+BEZEICHNUNG: Ignazio Ceffalia
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  geborenenjahr: 1983
+  beruf: Kommunalpolitiker
+  herkunft: Süßen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/097
+ENTITÄT: persoenlichkeit_region
+BEZEICHNUNG: Eva-Maria Virsinger
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Süßen | Wikipedia
+EIGENSCHAFTEN:
+  geborenenjahr: 1995
+  beruf: Fußballtrainerin und -spielerin
+  herkunft: Süßen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/098
+ENTITÄT: stolpersteine
+BEZEICHNUNG: Stolpersteine Familie Lang
+FACETTE: GESCHICHTE
+QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  verlegung_jahr: 2008
+  bedeutung: Gedenken an Familie Lang, ehemalige Süßener Bürger
+  ereignis: 1941 Deportation und Ermordung durch Nationalsozialisten
+  beschreibung: Stolpersteine erinnern an Judenverfolgung in Süßen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 281-suessen/099
+ENTITÄT: straßenname_projekt
+BEZEICHNUNG: Straßennamen Rabenwiesen
+FACETTE: GESCHICHTE
+QUELLE: https://www.suessen.de/home/stadt+und+politik/stadtinfo.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Benennungen nach Widerstandskämpfern im Dritten Reich
+  beschluss_jahr: 1997
+  thema: Mut und Entschlossenheit gegen NS-Regime
+  werte: Freiheit, Gerechtigkeit und Menschlichkeit
+  projekt_informationen: Projekt "Straßenname erklärt" mit QR-Codes an Straßenschildern
+  online_resource: www.suessen-virtuell.de erweitert mit Kurzbiografien
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 281-suessen/100
+ENTITÄT: infrastruktur_freizeit_hist
+BEZEICHNUNG: Sportvereinszentrum FITplus
+FACETTE: FREIZEIT
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/kulturhalle.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung_errichtung: 2018 Eröffnung mit Kulturhalle und Sporthalle
+  betreiber: TSV Süßen
+  bedeutung_fuer_ort: angegliedertes Sportvereinszentrum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 281-suessen/101
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Spielteich Kulturhalle
+FACETTE: FREIZEIT
+QUELLE: https://www.suessen.de/home/kultur+und+freizeit/kulturhalle.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ausstattung: Seilzugfloß
+  lage: Aussenbereich Kulturhalle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75

@@ -1,0 +1,51 @@
+{
+ "stufe": "stufe2-portraet",
+ "ort": "115-muenchen",
+ "prompt": "prompt-stufe2-v0.1.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5",
+  "claude-haiku-4-5-20251001"
+ ],
+ "eingabe_zeichen": 18153,
+ "token_ein": 485919,
+ "token_aus": 9231,
+ "usage": {
+  "input_tokens": 24,
+  "cache_creation_input_tokens": 45405,
+  "cache_read_input_tokens": 440490,
+  "output_tokens": 9231,
+  "output_tokens_details": {
+   "thinking_tokens": 3491
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 45405,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4498,
+    "cache_read_input_tokens": 51322,
+    "cache_creation_input_tokens": 985,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 985
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 0.946977,
+ "sekunden": 127,
+ "fehler": false,
+ "zeit": "2026-12-02T11:10:45"
+}

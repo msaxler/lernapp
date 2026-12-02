@@ -1,105 +1,733 @@
 ID: 295-gessertshausen/001
-ENTITÄT: kirche
-BEZEICHNUNG: Taufkirche Dietkirch
-ORTSTEIL_BEZUG: Dietkirch
-QUELLE: https://www.gessertshausen.de/unsere-gemeinde/geschichte-wappen/geschichte-von-gessertshausen | Gemeinde-Webseite
+ENTITÄT: ort
+BEZEICHNUNG: Gessertshausen
+FACETTE: LAGE | GESCHICHTE | ALLTAG | INFRA | POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/zahlen-daten | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage_historisch: ursprünglich auf einer Insel, jetzt an der Schmutter
-  bedeutung_regional: für die weite Umgebung wichtig
-  kirchenbau_jahr: 1723
-  baumeister: Franz Beer
-  baumeister_herkunft: Südtirol
-GUELTIG_AB: 1723
+  einwohner: 4668 [2026-12-31]
+  einwohner_1960: 1119
+  einwohner_1980: 2681
+  einwohner_1990: 3935
+  einwohner_2010: 4088
+  einwohner_2020: 4450
+  einwohner_2021: 4456
+  einwohner_2022: 4471
+  einwohner_2023: 4520
+  einwohner_2024: 4519
+GUELTIG_AB: 2025
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 295-gessertshausen/002
-ENTITÄT: ehrenbuerger
-BEZEICHNUNG: Max Strehle
-QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/ehrenringtraeger-und-ehrenbuerger | Gemeinde-Webseite
+ENTITÄT: ort
+BEZEICHNUNG: Gessertshausen
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Gessertshausen | Wikipedia
 EIGENSCHAFTEN:
-  landtagsmitgliedschaft_dauer: 31 Jahre
-  kreistagsmitgliedschaft_dauer: 48 Jahre
-  stellv_landrat_dauer: 18 Jahre
-  ehrenbuerger_verleihung: 2022
-  verleihungsanlass: 950-Jahr Feier in Deubach
-GUELTIG_AB: 1900
+  lage_beschreibung: Westlich von Augsburg an der Schmutter
+  entfernung_augsburg: 15 [km]
+  region: Schwabisches Land
+  landkreis: Augsburg
+  naturpark: Augsburg – Westliche Wälder
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.98
 ---
 ID: 295-gessertshausen/003
-ENTITÄT: ehrenbuerger
-BEZEICHNUNG: Manfred Kopp
-QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/ehrenringtraeger-und-ehrenbuerger | Gemeinde-Webseite
+ENTITÄT: ort
+BEZEICHNUNG: Gessertshausen
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/geschichte-wappen/geschichte-von-gessertshausen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gemeinderat: 1972-2008
-  zweiter_buergermeister: 1984-2008
-  ehrenbuerger_verleihung: 2009
-  verleihungsgrund: herausragendes bürgerschaftliches Engagement
-GUELTIG_AB: 1972
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  ersterwahnung_urkundlich: Gotsherhusen
+  ersterwahnung_zeitpunkt: um 1150
+  siedlungsgeschichte: erste Niederlassungen im Schmuttertal und Ausgangspunkt für Besiedlung der Umgebung
+  fruehe_herrschaft: Hochstift Augsburg
+  grund_wechsel_zu_kloster: Schenkung und Kauf
+  dominante_herrschaft_ab: Kloster Oberschönenfeld
+  dominante_herrschaft_ab_jahr: 13. Jahrhundert
+  dominante_herrschaft_bis: 1803 (Säkularisation)
+GUELTIG_AB: 1150
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.92
 ---
 ID: 295-gessertshausen/004
-ENTITÄT: ehrenbuerger
-BEZEICHNUNG: Josef Kastner
-QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/ehrenringtraeger-und-ehrenbuerger | Gemeinde-Webseite
+ENTITÄT: ort
+BEZEICHNUNG: Gessertshausen
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/geschichte-wappen/die-buergermeister | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  geburt: 12.05.1935
-  tod: 16.09.2024
-  todort: Stadtbergen
-  gemeinderat_deubach: 1966-1978
-  gemeinderat_gessertshausen: 1978-2008
-  ehrenbuerger_verleihung: 2009
-  verleihungsgrund: herausragendes bürgerschaftliches Engagement
-GUELTIG_AB: 1966
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  gemeindegrundung_1972: Fusion Gessertshausen + Margertshausen + Wollishausen
+  gemeindeerweiterung_1978: Hinzunahme Deubach + Döpshofen
+  burgermeister: Jürgen Mögele
+  burgermeister_amtsantritt: 2016
+GUELTIG_AB: 1972
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.97
 ---
 ID: 295-gessertshausen/005
-ENTITÄT: ehrenbuerger
-BEZEICHNUNG: Monsignore Josef Wittmann
-QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/ehrenringtraeger-und-ehrenbuerger | Gemeinde-Webseite
+ENTITÄT: ort
+BEZEICHNUNG: Gessertshausen
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Gessertshausen | Wikipedia
 EIGENSCHAFTEN:
-  geburt: 28.10.1920
-  tod: 02.08.2003
-  todort: Obergriesbach
-  priesterweihe: 25.07.1954
-  seelsorgebereich: Pfarreien Dietkirch, Margertshausen, Döpshofen
-  pfarramt_zeitraum: 13.12.1987 bis 15.09.2002
-GUELTIG_AB: 1954
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  schmuttertal_status: ausgewiesenes FFH-Gebiet mit europaweiter Bedeutung
+  bedeutung_fuer_ort: Naherholungsgebiet geprägt durch Schmutter- und Schwarzachtal
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
 ---
 ID: 295-gessertshausen/006
-ENTITÄT: ehrenbuerger
-BEZEICHNUNG: H.H. Wilhelm Brücklmeier
-QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/ehrenringtraeger-und-ehrenbuerger | Gemeinde-Webseite
+ENTITÄT: wappen
+BEZEICHNUNG: Gemeindewappen Gessertshausen
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/geschichte-wappen/gemeindewappen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  geburt: 13.12.1911
-  geburtort: Neu-Ulm
-  tod: 07.05.1995
-  todort: Gessertshausen
-  priesterweihe: 1937
-  priesterweihe_ort: Dillingen
-  kaplan_in: St. Pankratius Lechhausen
-  benefiziat_in: Dinkelsbühl
-  pfarrer: 1941-1995 St. Georg Margertshausen
-  nachbarfarre_uebernahme: 1976 Döpshofen
-  ehrenbuerger_verleihung: 1987
-  verleihungsgrund: 50. Priesterjubliäum
-GUELTIG_AB: 1937
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  blasonierung: Auf von Rot und Silber schräggeteiltem Schild eine stehende, goldengekrönte und nimbierte Madonna in blauem Mantel und rotem Untergewand, auf dem rechten Arm das Kind, in der Linken einen Rosenzweig haltend
+  komponente_madonna: Bildsiegel des Klosters Oberschönenfeld seit 14. Jahrhundert
+  komponente_farbaufteilung: Familienwappen der Vögte von Hattenberg
+  bedeutung_fuer_ort: enge Beziehung des Klosters zu der Gemeinde
+  fuehrung_ab: 1952
+  grund_einfuehrung: Ehrung der Verbindung zur Klostersiedlung
+GUELTIG_AB: 1952
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
 ---
 ID: 295-gessertshausen/007
-ENTITÄT: bildungseinrichtung
-BEZEICHNUNG: vhs Augsburger Land e.V.
-QUELLE: https://www.gessertshausen.de/leben-in-gessertshausen/kinderbetreuung-bildung/vhs-augsburger-land-e-v | Gemeinde-Webseite
+ENTITÄT: kloster
+BEZEICHNUNG: Zisterzienserinnen-Abtei Oberschönenfeld
+FACETTE: LAGE | GESCHICHTE | KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Oberschönenfeld
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/geschichte-wappen/baudenkmaeler | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  typ: Volkshochschule
-  zentrale: Holbeinstraße 12, Augsburg
-  oertliche_leitung: Herbert Gürzing
-  ortsteile_betreuung: Gessertshausen
-IST_VERMUTLICH_AKTUELL: true
+  typ: Zisterzienserinnenkloster
+  gruendung: Beginenkloster
+  gruendung_jahr: 1211
+  gruendung_genauigkeit: wohl
+  architekt_kirche: Franz Beer
+  bau_kirche: 1721/22
+  kirche_name: Mariae Himmelfahrt
+  kirche_typ: Wandpfeilerkirche
+  kirche_stil: Vorarlberger Schule
+  gebaeude_architekt: Franz Beer
+  gebaeude_baujahr: 1718-1722
+  gebaeude_beschreibung: Vierflügelanlage
+  sakularisation: 1803
+  wiedererrichtung: 1836
+  kunsthistorische_bedeutung: Klosterkirche kunsthistorisch bemerkenswert
+  superlativ: gesamter Klosterkomplex in ursprünglicher Form Einmaligkeit im ganzen deutschen Raum
+  bedeutung_fuer_ort: großer Anziehungspunkt
+GUELTIG_AB: 1211
+IST_VERMUTUNG_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 295-gessertshausen/008
+ENTITÄT: museum
+BEZEICHNUNG: Museum Oberschönenfeld
+FACETTE: LAGE | KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Oberschönenfeld
+QUELLE: https://www.gessertshausen.de/freizeit-und-naherholung/freizeit-und-sport/natur-kultur | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  vollname: Schwäbisches Volkskundemuseum Oberschönenfeld
+  standort: ehemalige Wirtschaftsgebäude der Zisterzienserinnenabtei Oberschönenfeld
+  schwerpunkte: Geschichten aus Schwaben, exemplarische Biografien, 800-jährige Geschichte der Abtei
+  besucherzentrum: Besucherzentrum Oberschönenfeld und Bayerisch-Schwaben
+  besucherzentrum_angebot: Servicebereich mit Kasse Shop Garderobe, kleine Ausstellung zu Oberschönenfeld Stauden Museum Schwaben
+  schwabische_galerie: Einzelausstellungen schwäbischer Künstler des 20. und 21. Jahrhunderts
+  öffnungszeiten: Di.-So. 10.00-17.00 Uhr
+  öffnungszeiten_feiertage: Faschingsdienstag Heiligabend Silvester 10.00-14.00 Uhr
+  öffnungszeiten_montag: geschlossen
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 295-gessertshausen/009
+ENTITÄT: museum
+BEZEICHNUNG: Bauernmuseum Staudenhaus
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Oberschönenfeld
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/geschichte-wappen/baudenkmaeler | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Einfirsthof mit strohgedecktem Frackdach (Staudentyp)
+  herkunft: 18. Jahrhundert
+  transfer: 1976 aus Döpshofen nach Oberschönenfeld transferiert
+  einrichtung: als Bauernhausmuseum eingerichtet
+  charakteristikum_typ: historisches Bauernhaus
+GUELTIG_AB: 1976
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 295-gessertshausen/010
+ENTITÄT: naturpark
+BEZEICHNUNG: Naturpark Augsburg – Westliche Wälder
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.gessertshausen.de/freizeit-und-naherholung/freizeit-und-sport/natur-kultur | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  flaeche: 1200 [km²]
+  status: einziger Naturpark Mittelschwabens
+  bedeutung_fuer_ort: Naherholungsgebiet großer Bedeutung als Erholungsraum und Holzlieferant
+  angebot: Wander- und Radwanderwege, Führungsangebote, Wanderungen, Veranstaltungen, Seminare
+  naturpark_haus: im Schwäbischen Volkskundemuseum Oberschönenfeld
+  naturpark_haus_oeffnungszeiten: Di.-So. 10.00-17.00 Uhr
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 295-gessertshausen/011
+ENTITÄT: kirchengebaeude
+BEZEICHNUNG: St. Johannes der Täufer (Dietkirch)
+FACETTE: LAGE | GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: Dietkirch
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/geschichte-wappen/baudenkmaeler | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: kath. Pfarrkirche
+  standort: ursprünglich auf einer Insel, jetzt an der Schmutter
+  regional_bedeutung: Taufkirche für die weite Umgebung
+  turmunterbau_bau: 12. Jahrhundert
+  turmoberbau_bau: 1618
+  turmoberbau_architekt: David Hebel
+  neubau_baujahr: 1723/24
+  neubau_architekt: Franz Beer
+  neubau_stil: barocker Neubau des Vorarlberger Typs
+  bedeutung_fuer_ort: kunsthistorisch bemerkenswert und regional bedeutsam
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 295-gessertshausen/012
+ENTITÄT: kirchengebaeude
+BEZEICHNUNG: St. Georg (Margertshausen)
+FACETTE: LAGE | GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: Margertshausen
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/geschichte-wappen/baudenkmaeler | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: kath. Kuratiekirche
+  baujahr: 1723
+  stil: barocker Neubau
+  architekt: Jörg Paulus
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 295-gessertshausen/013
+ENTITÄT: kirchengebaeude
+BEZEICHNUNG: St. Leonhard (Gessertshausen)
+FACETTE: LAGE | GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: Gessertshausen
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/geschichte-wappen/baudenkmaeler | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: kath. Filialkirche
+  baujahr: 1728
+  stil: barocker Neubau
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 295-gessertshausen/014
+ENTITÄT: kirchengebaeude
+BEZEICHNUNG: St. Martin (Döpshofen)
+FACETTE: LAGE | GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: Döpshofen
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/geschichte-wappen/baudenkmaeler | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: kath. Pfarrkirche
+  turmoberteil_bau: um 1600
+  langhaus_erhoehung_chor_bau: 1701/02
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 295-gessertshausen/015
+ENTITÄT: kirchengebaeude
+BEZEICHNUNG: St. Gallus (Deubach)
+FACETTE: LAGE | GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: Deubach
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/geschichte-wappen/baudenkmaeler | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: kath. Filialkirche
+  ursprung: ehemalige Schlosskapelle
+  kernbau: 2. Hälfte 12. Jahrhundert
+  chor_langhauserhöhung: Ende 15. Jahrhundert
+  turm_bau: Anfang 17. Jahrhundert
+  nutzungswechsel_ab: Dorfkirche
+  grund_nutzungswechsel: Schloss wurde 1837 abgebrochen
+  gift_datum: 1820
+  gift_von: Rudolf Zech
+  gift_an: Gemeinde Deubach
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 295-gessertshausen/016
+ENTITÄT: kirchengebaeude
+BEZEICHNUNG: St. Peter und Paul (Wollishausen)
+FACETTE: LAGE | GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: Wollishausen
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/geschichte-wappen/baudenkmaeler | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: kath. Filialkirche
+  baujahr: um 1747
+  stil: barocker Neubau
+  architekten: Hans Adam Dossenberger und Joseph Dossenberger d.J.
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 295-gessertshausen/017
+ENTITÄT: schloss
+BEZEICHNUNG: Burg Windach
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Deubach
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/geschichte-wappen/burg-windach | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: zwischen Deubach Agawang und Rommelsried
+  lage_bezeichnung: Deubacher Hölle
+  zerstaerung_jahr: 1308
+  grund_zerstoerung: unbekannt
+  nachnutzung: Deubacher Schloss aus Überresten wohl im 15. Jahrhundert erbaut
+  schloss_abbruch: 1837
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.80
+---
+ID: 295-gessertshausen/018
+ENTITÄT: schlosschen
+BEZEICHNUNG: ehem. Schlösschen (Engelshof)
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Engelshof
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/geschichte-wappen/baudenkmaeler | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  kernbau_zeitraum: 17./18. Jahrhundert
+  brand_jahr: 1870
+  neuerrichtung_nach_brand: erneuert
+  ostflügel_beschreibung: Reste des Schlösschens im Erdgeschoss
+  ostflügel_bau_jahr: angeblich 1732
+  höhe: 530 [m]
+  nutzungswechsel: später Gutshof
+  beschreibung: kleines Schlossgut
+GUELTIG_AB: 1732
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 295-gessertshausen/019
+ENTITÄT: kapelle
+BEZEICHNUNG: Waldkapelle St. Loreto (Döpshofen)
+FACETTE: LAGE | GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: Döpshofen
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/geschichte-wappen/baudenkmaeler | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  alternativer_name: Scheppacher Kapelle
+  kernbau: 1601
+  langhaus_anbau: 1741
+  langhaus_abbruch: 1865
+  lage: Ostwärts im Wald gelegen
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 295-gessertshausen/020
+ENTITÄT: kapelle
+BEZEICHNUNG: Waldkapelle St. Hubertus (Oberschönenfeld)
+FACETTE: LAGE | GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: Oberschönenfeld
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/geschichte-wappen/baudenkmaeler | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1917
+  lage: südlich des Klosters
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 295-gessertshausen/021
+ENTITÄT: brauerei
+BEZEICHNUNG: Brauerei Schimpfle
+FACETTE: ALLTAG | INFRA
+ORTSTEIL_BEZUG: Gessertshausen
+QUELLE: https://www.gessertshausen.de/leben-in-gessertshausen/gewerbetreibende/branchenbuch | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  vollname: Brauerei Schimpfle GmbH & Co KG
+  bedeutung_fuer_ort: praegender Betrieb der Gemeinde
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 295-gessertshausen/022
+ENTITÄT: golfanlage
+BEZEICHNUNG: Golfanlage Weiherhof
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: Weiherhof
+QUELLE: https://www.gessertshausen.de/freizeit-und-naherholung/freizeit-und-sport/sportanlagen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Erholungsangebot und Freizeitattraktion
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+---
+ID: 295-gessertshausen/023
+ENTITÄT: wanderweg
+BEZEICHNUNG: Walderlebnispfad Oberschönenfeld
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: Oberschönenfeld
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/zahlen-daten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge: 2 [km]
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 295-gessertshausen/024
+ENTITÄT: radweg
+BEZEICHNUNG: Archäologischer Radweg
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/zahlen-daten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge: 48.4 [km]
+  thema: Archäologie
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+---
+ID: 295-gessertshausen/025
+ENTITÄT: radweg
+BEZEICHNUNG: Wita-Quelle Radrundweg
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/zahlen-daten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge: 20 [km]
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+---
+ID: 295-gessertshausen/026
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Gessertshausen
+FACETTE: LAGE | INFRA
+ORTSTEIL_BEZUG: Gessertshausen
+QUELLE: https://de.wikipedia.org/wiki/Gessertshausen | Wikipedia
+EIGENSCHAFTEN:
+  bahnstrecke: Augsburg–Ulm (Maximiliansbahn)
+  errichtung_jahr: 1853
+  errichtung_datum: 26. September 1853
+  bahnstrecke_teilabschnitt: Augsburg–Dinkelscherben
+  status: Eisenbahnknoten seit 1910-1912 (Zweigbahn Gessertshausen–Türkheim)
+  verbindungen_express: Regional-Express-Linie 9 (Ulm–Augsburg–München)
+  verbindungen_regional: Regionalbahn-Linie 86 (Dinkelscherben–Augsburg–München)
+  verbindungen_takt: Stundentakt Hauptstrecke, Halbstundentakt zwischen Dinkelscherben und Augsburg
+  park_and_ride: kostenfreier Park-and-ride-Platz
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 295-gessertshausen/027
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesstraße 300
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Gessertshausen | Wikipedia
+EIGENSCHAFTEN:
+  strecke: Memmingen–Augsburg
+  verlauf_durch: Gessertshausen
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 295-gessertshausen/028
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Staatsstraße 2026
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Gessertshausen | Wikipedia
+EIGENSCHAFTEN:
+  startpunkt: Gessertshausen
+  funktion: Querverbindung bis zum Ort Hausen (Gemeinde Pfaffenhausen) an Bundesstraße 16
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 295-gessertshausen/029
+ENTITÄT: personengruppe
+BEZEICHNUNG: Joseph Dossenberger
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Gessertshausen | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1721-1785
+  profession: Baumeister
+  bedeutung_fuer_ort: Architekt wichtiger Gebäude im Kloster und der Gemeinde
+  baukunde: zahlreiche Klostergebäude und Kapellen
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 295-gessertshausen/030
+ENTITÄT: personengruppe
+BEZEICHNUNG: Max Strehle
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Deubach
+QUELLE: https://de.wikipedia.org/wiki/Gessertshausen | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1946
+  geburtsort: Deubach
+  profession: Politiker
+  funktion: Abgeordneter des Bayerischen Landtags
+  partei: CSU
+  amtsdauer: 1982-2013
+  superlativ: 31 Jahre Landtag, 48 Jahre Kreistag, 18 Jahre stellv. Landrat
+  ehrenbuerger_seit: 2022
+  anlass_ehrenbuerger: 950-Jahr Feier in Deubach
+GUELTIG_AB: 1982
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 295-gessertshausen/031
+ENTITÄT: personengruppe
+BEZEICHNUNG: Jürgen Mögele
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Gessertshausen
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/geschichte-wappen/die-buergermeister | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  amtsbezeichnung: Erster Bürgermeister
+  amtsantritt: 2016-01-04
+  amtsantritt_genauigkeit: seit
+  partei: CSU
+GUELTIG_AB: 2016
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+---
+ID: 295-gessertshausen/032
+ENTITÄT: personengruppe
+BEZEICHNUNG: Manfred Kopp
+FACETTE: GESCHICHTE | POLITIK
+ORTSTEIL_BEZUG: Gessertshausen
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/ehrenringtraeger-und-ehrenbuerger | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburtsdatum: 1937-08-31
+  todesjahr_monat_tag: 2026-10-01
+  todesort: Gessertshausen
+  gemeinderat_jahre: 1972-2008
+  zweiter_buergermeister_jahre: 1984-2008
+  ehrenbuerger_seit: 2009
+  grund_ehrenbuerger: herausragendes bürgerschaftliches Engagement
+  superlativ: 36 Jahre Gemeinderat, 24 Jahre Zweiter Bürgermeister
+  ehrenringtraeger: ja
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 295-gessertshausen/033
+ENTITÄT: personengruppe
+BEZEICHNUNG: Josef Kastner
+FACETTE: GESCHICHTE | POLITIK
+ORTSTEIL_BEZUG: Deubach / Gessertshausen
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/ehrenringtraeger-und-ehrenbuerger | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburtsdatum: 1935-05-12
+  todesjahr_monat_tag: 2024-09-16
+  todesort: Stadtbergen
+  gemeinderat_deubach_jahre: 1966-1978
+  gemeinderat_gessertshausen_jahre: 1978-2008
+  ehrenbuerger_seit: 2009
+  grund_ehrenbuerger: herausragendes bürgerschaftliches Engagement
+  superlativ: 42 Jahre Gemeinderat (12 Deubach + 30 Gessertshausen)
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 295-gessertshausen/034
+ENTITÄT: personengruppe
+BEZEICHNUNG: Monsignore Josef Wittmann
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: Dietkirch / Margertshausen / Döpshofen
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/ehrenringtraeger-und-ehrenbuerger | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburtsdatum: 1920-10-28
+  todesjahr_monat_tag: 2003-08-02
+  todesort: Obergriesbach
+  priesterweihe_datum: 1954-07-25
+  seelsorge_parraeien: Dietkirch, Margertshausen, Döpshofen
+  seelsorge_jahre: 1987-12-13 bis 2002-09-15
+  ehrenbuerger_seit: Jahr nicht genannt
+  superlativ: segensreiche Priesterjahre in den Pfarreien
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 295-gessertshausen/035
+ENTITÄT: personengruppe
+BEZEICHNUNG: H.H. Wilhelm Brücklmeier
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: Margertshausen / Döpshofen
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/ehrenringtraeger-und-ehrenbuerger | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburtsdatum: 1911-12-13
+  geburtort: Neu-Ulm
+  todesjahr_monat_tag: 1995-05-07
+  todesort: Gessertshausen
+  priesterweihe_jahr: 1937
+  priesterweihe_ort: Dillingen
+  pfarrer_margertshausen_jahre: 1941-1995
+  pfarrer_doepshofen_ab: 1976
+  ehrenbuerger_seit: 1987
+  anlass_ehrenbuerger: 50. Priesterjubliäum
+  bedeutung_fuer_ort: Betreuung Bombengeschädigter Augsburgs, Integration Flüchtlinge und Heimatvertriebene, Renovierungen und Bauten, Seelsorge
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 295-gessertshausen/036
+ENTITÄT: ortsteil
+BEZEICHNUNG: Deubach
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Deubach
+QUELLE: https://de.wikipedia.org/wiki/Gessertshausen | Wikipedia
+EIGENSCHAFTEN:
+  status: Kirchdorf und Gemarkung
+  lage: 17 [km] südwestlich von Augsburg
+  siedlung_ab: 10. Jahrhundert (urkundlich)
+  ortsname_urbeleg: Madelgershausen
+  ortsname_urbeleg_zeitpunkt: um 1140
+  fruehe_herrschaft: Spital des Bischofs Ulrich von Augsburg
+  dominante_herrschaft_ab: Augustiner-Chorherrenstift Heilig Kreuz
+  dominante_herrschaft_ab_jahr: 12. Jahrhundert
+  dominante_herrschaft_bis: 1803 (Säkularisation)
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 295-gessertshausen/037
+ENTITÄT: ortsteil
+BEZEICHNUNG: Margertshausen
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Margertshausen
+QUELLE: https://de.wikipedia.org/wiki/Gessertshausen | Wikipedia
+EIGENSCHAFTEN:
+  status: Kirchdorf und Gemarkung
+  lage: am rechten Ufer der Schmutter
+  lage_entfernung_augsburg: 17 [km] südwestlich von Augsburg
+  siedlung_ab: 8.-9. Jahrhundert (vermutlich)
+  siedlung_urkundlich_ab: 10. Jahrhundert
+  ortsname_urbeleg: Madelgershausen
+  ortsname_urbeleg_zeitpunkt: um 1140
+  fruehe_herrschaft: Spital des Bischofs Ulrich von Augsburg
+  dominante_herrschaft_ab: Augustiner-Chorherrenstift Heilig Kreuz
+  dominante_herrschaft_ab_jahr: 12. Jahrhundert
+  dominante_herrschaft_bis: 1803 (Säkularisation)
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.88
+---
+ID: 295-gessertshausen/038
+ENTITÄT: ortsteil
+BEZEICHNUNG: Oberschönenfeld
+FACETTE: LAGE | GESCHICHTE | KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Oberschönenfeld
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/ortsteile | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  status: Pfarrdorf und Klostersiedlung
+  bedeutung_fuer_ort: Kloster und Museum, Naturpark-Haus, Kultureinrichtungen
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 295-gessertshausen/039
+ENTITÄT: ortsteil
+BEZEICHNUNG: Wollishausen
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Wollishausen
+QUELLE: https://de.wikipedia.org/wiki/Gessertshausen | Wikipedia
+EIGENSCHAFTEN:
+  status: Kirchdorf und Gemarkung
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+---
+ID: 295-gessertshausen/040
+ENTITÄT: ortsteil
+BEZEICHNUNG: Döpshofen
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Döpshofen
+QUELLE: https://de.wikipedia.org/wiki/Gessertshausen | Wikipedia
+EIGENSCHAFTEN:
+  status: Pfarrdorf und Gemarkung
+  ortschaften_zugehörig: Dorf Weiherhof, Weiler Engelshof
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+---
+ID: 295-gessertshausen/041
+ENTITÄT: gewässer
+BEZEICHNUNG: Schmutter
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/lage-verkehrsanbindung | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Prägung Naherholungsgebiet, FFH-Gebiet mit europaweiter Bedeutung
+  tal_charakter: Schmuttertal
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 295-gessertshausen/042
+ENTITÄT: berg
+BEZEICHNUNG: Aitinger Berg
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/zahlen-daten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hoehe: 569 [m]
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 295-gessertshausen/043
+ENTITÄT: berg
+BEZEICHNUNG: Döpshofer Berg
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/zahlen-daten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hoehe: 572 [m]
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 295-gessertshausen/044
+ENTITÄT: berg
+BEZEICHNUNG: Weiherberg
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/zahlen-daten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hoehe: 563 [m]
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 295-gessertshausen/045
+ENTITÄT: berg
+BEZEICHNUNG: Mühlberg
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/zahlen-daten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hoehe: 565 [m]
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 295-gessertshausen/046
+ENTITÄT: berg
+BEZEICHNUNG: Reiterberg
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/zahlen-daten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hoehe: 560 [m]
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 295-gessertshausen/047
+ENTITÄT: berg
+BEZEICHNUNG: Klaffenberg
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/zahlen-daten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hoehe: 555 [m]
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 295-gessertshausen/048
+ENTITÄT: berg
+BEZEICHNUNG: Geißberg
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/zahlen-daten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hoehe: 561 [m]
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 295-gessertshausen/049
+ENTITÄT: berg
+BEZEICHNUNG: Hungerberg
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.gessertshausen.de/unsere-gemeinde/ortsportraet/zahlen-daten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hoehe: 530 [m]
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85

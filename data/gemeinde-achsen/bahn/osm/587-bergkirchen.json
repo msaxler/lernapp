@@ -1,0 +1,578 @@
+{
+ "ort": "587-bergkirchen",
+ "gebiet": "Gemeindegrenze",
+ "kategorien": {
+  "Kultur": [
+   {
+    "name": "Hoftheater Bergkirchen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://hoftheater-bergkirchen.de/",
+    "tags": {
+     "amenity": "theatre"
+    }
+   }
+  ],
+  "Bahnhof": [
+   {
+    "name": "Bachern",
+    "zusatz": "",
+    "wikipedia": "en:Bachern station",
+    "website": null,
+    "tags": {
+     "railway": "halt"
+    }
+   }
+  ],
+  "Betrieb": [
+   {
+    "name": "WMS Zerspanungstechnik",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Umspannwerk Oberbachern",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Gewerbegebiet Günding",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Abfallheizkraftwerk Geiselbullach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "WSCAD GmbH",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.wscad.com/",
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Salzlager",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   }
+  ],
+  "Sportstätte": [
+   {
+    "name": "TeamSport E-Karting Kart Palast Funpark",
+    "zusatz": "karting",
+    "wikipedia": null,
+    "website": "https://teamsport-ekarting.de/standorte/muenchen-west-kart-palast",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "karting"
+    }
+   },
+   {
+    "name": "GenDai Budo Dachau",
+    "zusatz": "judo",
+    "wikipedia": null,
+    "website": "https://www.gendai-family.de",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "judo"
+    }
+   },
+   {
+    "name": "TC Rot-Weiß Eschenried",
+    "zusatz": "tennis",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "tennis"
+    }
+   },
+   {
+    "name": "FV Rot-Weiß Birkenhof-Eschenried e.V.",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.fv-birkenhof.de/",
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "SV Günding",
+    "zusatz": "soccer",
+    "wikipedia": null,
+    "website": "https://www.sv-guending.de",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "soccer"
+    }
+   },
+   {
+    "name": "TC Lauterbach",
+    "zusatz": "tennis",
+    "wikipedia": null,
+    "website": "https://www.tennisverein-lauterbach.de",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "tennis"
+    }
+   },
+   {
+    "name": "TSV Bergkirchen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.tsv-bergkirchen.de/",
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   }
+  ],
+  "Burg/Denkmal": [
+   {
+    "name": "Kriegerdenkmal Deutenhausen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Schloss Lauterbach",
+    "zusatz": "",
+    "wikipedia": "de:Schloss Lauterbach (Bergkirchen)",
+    "website": "http://schloss-lauterbach.de/",
+    "tags": {
+     "historic": "castle"
+    }
+   }
+  ],
+  "Gewässer": [
+   {
+    "name": "Rothbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Amper",
+    "zusatz": "",
+    "wikipedia": "de:Amper",
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Gröbenbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Maisach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Lüßgraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Augraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Breitengraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Längenmoosgraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Kalterbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Bulachgraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Ascherbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Plodergraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Breitwiesgraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Schwefelgraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Mühlbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Samgraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Krebsbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Prieler Graben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Einsbacher Bach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Biberecker Bach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Langwieder Bach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Fischbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Webelsbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Ballaufgraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   }
+  ],
+  "Schutzgebiet": [
+   {
+    "name": "Ampertal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {}
+   },
+   {
+    "name": "Langwieder See",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {}
+   },
+   {
+    "name": "Graßlfinger Moos und Olchinger See",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {}
+   },
+   {
+    "name": "Fußberger Moos",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {}
+   },
+   {
+    "name": "Palsweiser Moos",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {}
+   },
+   {
+    "name": "Untere Amper",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {}
+   },
+   {
+    "name": "Amperauen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {}
+   }
+  ],
+  "Bad": [
+   {
+    "name": "FKK",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "swimming_area"
+    }
+   }
+  ],
+  "Radweg": [
+   {
+    "name": "RRM Etappe 4",
+    "zusatz": "",
+    "wikipedia": "de:RadlRing München",
+    "website": "https://www.pv-muenchen.de/themen/mobilitaet/radlring-muenchen-planung-und-umsetzung-mit-themenrouten-2005",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Ammer-Amper-Radweg",
+    "zusatz": "",
+    "wikipedia": "de:Ammer-Amper-Radweg",
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Dachau Schwabhausen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Fahrradhauptroute Allach - Langwieder Seen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Räuber Kneißl Radweg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.räuber-kneissl-radweg.de/",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Hopfenschleife - Wasser-Radlwege Oberbayern - Alternative",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.oberbayern.de/erleben/wasser-radlwege/hopfenschleife/",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Hopfenschleife - Wasser-Radlwege Oberbayern - Abschnitt 1",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.oberbayern.de/erleben/wasser-radlwege/hopfenschleife/",
+    "tags": {
+     "route": "bicycle"
+    }
+   }
+  ],
+  "Wanderweg": [
+   {
+    "name": "Münchner Jakobsweg (Zubringer Vötting - Ammersee)",
+    "zusatz": "",
+    "wikipedia": "fr:Pèlerinage de Saint-Jacques-de-Compostelle",
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Wanderweg 1",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "MVV Wanderweg Dreieck Dachau Olching",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Wanderweg 2",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "neuer Jakobsweg Dachau - Olching",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   }
+  ],
+  "Freizeit": [
+   {
+    "name": "Münchner Golfplatz Eschenried",
+    "zusatz": "golf",
+    "wikipedia": null,
+    "website": "https://www.muenchner-golf-eschenried.de/",
+    "tags": {
+     "leisure": "golf_course",
+     "sport": "golf"
+    }
+   }
+  ]
+ }
+}

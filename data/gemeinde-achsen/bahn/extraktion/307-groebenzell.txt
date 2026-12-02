@@ -1,144 +1,100 @@
 ENTITÄT: ort
-BEZEICHNUNG: Gröbenzell
+FACETTE: LAGE
 QUELLE: https://www.groebenzell.de/ueber-grobenzell/gemeindeportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: 16 km westlich des Münchner Stadtzentrums
+  entfernung_muenchen_zentrum: 16 km
+  richtung_von_muenchen: westlich
   landkreis: Fürstenfeldbruck
   bezirk: Oberbayern
-  fläche: 6.341644 [km²]
-  hoehe_ueber_nn: 506.67 [m]
+  flaeche: 6.341644 km²
+  hoehe_nn: 506.67 m
   einwohner: 20000
   charakterisierung: Gartenstadt
-GUELTIG_AB: 1952
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
 ENTITÄT: ort
-BEZEICHNUNG: Gröbenzell
-QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
-EIGENSCHAFTEN:
-  lage: etwa 16 km nordwestlich des Münchner Stadtzentrums
-  lage_detailliert: am Rande des Graßlfinger/Dachauer Mooses
-  nachbargemeinden_direkt: Puchheim (südlich), Lochhausen (östlich)
-  dichteste_besiedelung: eine der am dichtesten besiedelten Gemeinden Deutschlands
-  superlativ: einwohnermäßig größte Gemeinde des Landkreises Fürstenfeldbruck ohne Stadtrecht
-GUELTIG_AB: 1952
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: ort
-BEZEICHNUNG: Gröbenzell
+DESIGNA TION: Gröbenzell
+FACETTE: GESCHICHTE
 QUELLE: https://www.groebenzell.de/ueber-grobenzell/gemeindeportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gründung_als_gemeinde: 1. August 1952
-  komponenten_bei_gründung: Teile von München, Puchheim, Olching, Geiselbullach
-  buergerentscheid: 2011
-  buergerentscheid_ergebnis: Entscheidung, Gemeinde zu bleiben (statt Stadtstatus anzustreben)
+  ersterwähnung_jahr: 1583
+  grund_ersterwähnung: Herzog Albrecht V. ließ 1570 Gröbenhüterhaus bauen
+  urkundliche_ersterwähnung_jahr: 1725
+  gemeindegruendung_jahr: 1952
+  gemeindegruendung_datum: 1952-08-01
+  gemeindegruendung_quellen: München, Puchheim, Olching, Geiselbullach
+  buergerentscheid_stadtstatus: 2011
+  buergerentscheid_resultat: Gemeinde bleiben (bewusste Entscheidung)
+IST_VERMUTLICH_AKTUELL: false
 GUELTIG_AB: 1952
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.98
-
----
-
-ENTITÄT: ort
-BEZEICHNUNG: Gröbenzell
-QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
-EIGENSCHAFTEN:
-  erste_erwaehnung: 1725
-  grund_erste_erwaehnung: urkundliche Erwähnung mit Erklärung des Namensursprungs
-  namensherkunft: vom Zöllner am Gröbenbach, ursprünglich Gröbenzoll
-GUELTIG_AB: 1725
-IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
 ENTITÄT: ort
-BEZEICHNUNG: Gröbenzell
+FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
 EIGENSCHAFTEN:
-  groebenhaueterhaus_errichtung: um 1560
-  groebenhaueterhaus_funktion: Zollstelle
-  groebenhaueterhaus_dauer: bis Anfang 19. Jahrhundert
-  anlass: Herzog Albrecht V. ließ das Haus errichten
-GUELTIG_AB: 1560
-GUELTIG_BIS: 1800
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  namensherkunft: Bezeichnung des Baches (Gröben) und des Zöllners
+  zollstation_aufgeloest: 1766
+  bedeutung_fuer_ort: Namensgeber – Zollstation prägte Ortsidentität
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: partnergemeinde
 BEZEICHNUNG: Pilisvörösvár
-ORTSTEIL_BEZUG: Ungarn
+FACETTE: POLITIK
 QUELLE: https://www.groebenzell.de/ueber-grobenzell/gemeindeportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
   land: Ungarn
   einwohner: 14000
   lage: 17 km nordwestlich von Budapest
-  lage_detailliert: zwischen Hügelzügen zwischen Visegráder Gebirge (norden) und Pilis-Gebirge (süden)
-  namensherkunft: vom Pilis-Gebirge
-  geschichte_roemertum: römisches Lager, Teil des Limes
-  geschichte_16_jahrhundert: Schauplatz von Kämpfen während der Türkenherrschaft
-  wirtschaft_historisch: Wein- und Getreideanbau, Steinkohle
-  wirtschaft_aktuell: Handel und Gewerbe
-  ethnische_zusammensetzung: 60 Prozent der Bevölkerung deutscher Abstammung
-  infrastruktur: vier große Fischteiche
+  lage_oertlich: zwischen Hügelzügen (Visegráder Gebirge, Pilis-Gebirge)
+  partnerschaft_seit: 1989
+  frueherer_charakter: Bergwerksdörfchen
+  bevölkerung_abstammung: 60 Prozent deutscher Abstammung
 GUELTIG_AB: 1989
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: partnergemeinde
 BEZEICHNUNG: Garches
-ORTSTEIL_BEZUG: Frankreich
+FACETTE: POLITIK
 QUELLE: https://www.groebenzell.de/ueber-grobenzell/gemeindeportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
   land: Frankreich
   einwohner: 18000
   lage: 12 km westlich von Paris
-  lage_detailliert: an einem Hügel zwischen Park von Saint-Cloud und Forêt de la Malmaison
-  erste_erwaehnung: 1063
-  infrastruktur_bahn: Bahnhof ist Teil des Pariser S-Bahnnetzes
-  geschichte_praehistorie: Spuren von prähistorischen Siedlungen (Alt- und Jungsteinzeit)
-  kirche_bau_beginn: 1298
-  marktplatz: zentral gelegenheit, beliebte Sehenswürdigkeit
-  geschichte_18_jahrhundert: starkes Wachstum, Ausdehnung des Weinbaus
-  geschichte_krieg: 1870/71 schwer beschädigt im Deutsch-Französischen Krieg
-  klinik: Raymond Poincaré Klinik mit internationalem Ruf, spezialisiert auf Traumata und Rehabilitation
+  lage_oertlich: an Hügel zwischen Park von Saint-Cloud und Forêt de la Malmaison
+  ersterwähnung_jahr: 1063
+  bahnanbindung: Teil des Pariser S-Bahnnetzes
+  kirche_baubeginn: 1298
+  krieg_schaeden: 1870-1871 (Deutsch-Französischer Krieg, schwer beschädigt)
+  partnerschaft_seit: 1993
+  sehenswertheit: Raymond Poincaré Klinik (internationaler Ruf, Trauma/Unfälle/Rehabilitation)
 GUELTIG_AB: 1993
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: kirche
-BEZEICHNUNG: Katholische Pfarrgemeinde St. Johann Baptist
-ORTSTEIL_BEZUG: Gröbenzell
+BEZEICHNUNG: St. Johann Baptist
+FACETTE: GESCHICHTE
 QUELLE: https://www.groebenzell.de/ueber-grobenzell/gemeindeportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  adresse: Kirchenstraße 16 b, 82194 Gröbenzell
   konfession: katholisch
-GUELTIG_AB: 1924
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Katholische Pfarrkirche St. Johann Baptist
-ORTSTEIL_BEZUG: Gröbenzell
-QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
-EIGENSCHAFTEN:
-  baujahr: 1925
+  baustart: 1924
+  fertigstellung: 1925
   architektur: Saalbau mit eingezogenem Chor, Chorseitenturm mit Zwiebelhaube
-  wappenbedeutung: Wahrzeichen Gröbenzells
-  adresse: Kirchenstraße 16 b, 82194 Gröbenzell
+  bedeutung_fuer_ort: Wahrzeichen Gröbenzells
 GUELTIG_AB: 1925
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
@@ -147,102 +103,70 @@ VERTRAUEN_EXTRAKTION: 0.95
 
 ENTITÄT: kirche
 BEZEICHNUNG: Evangelisch-Lutherische Zachäusgemeinde
-ORTSTEIL_BEZUG: Gröbenzell
+FACETTE: ALLTAG
 QUELLE: https://www.groebenzell.de/ueber-grobenzell/gemeindeportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  adresse: Rathausstraße 8, 82194 Gröbenzell
-  konfession: evangelisch-lutherisch
-GUELTIG_AB: 1955
+  konfession: evangelisch
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Zachäuskirche
-ORTSTEIL_BEZUG: Gröbenzell
-QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
-EIGENSCHAFTEN:
-  baujahr: 1955
-GUELTIG_AB: 1955
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: kirche
 BEZEICHNUNG: Neuapostolische Kirche Gröbenzell
-ORTSTEIL_BEZUG: Gröbenzell
+FACETTE: ALLTAG
 QUELLE: https://www.groebenzell.de/ueber-grobenzell/gemeindeportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  adresse: Finkenstraße 10, 82194 Gröbenzell
   konfession: neuapostolisch
-  lage_im_ort: Norden Gröbenzells
-GUELTIG_AB: 1900
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: museum
-BEZEICHNUNG: Heimat- & Torfmuseum
-ORTSTEIL_BEZUG: Gröbenzell
+BEZEICHNUNG: Heimat- und Torfmuseum
+FACETTE: FREIZEIT
 QUELLE: https://www.groebenzell.de/ueber-grobenzell/gemeindeportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  adresse: Alte Schule, Rathausstraße 3, 82194 Gröbenzell
-  trägerschaft: Verein Gröbenhüter
-  lage_im_gebaeude: Dachgeschoss des Restaurants Alte Schule
-  inhalt: Geschichte Gröbenzells, Torfabbau
-GUELTIG_AB: 1998
+  thema: Geschichte Gröbenzells, Torfgewinnung
+  standort_gebaeude: Alte Schule (Dachgeschoss)
+  traeger: Verein Gröbenhüter
+  bedeutung: liefert ausführliche Informationen zur Ortsgeschichte
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: schulgebaeude
+ENTITÄT: schule
 BEZEICHNUNG: Alte Schule
-ORTSTEIL_BEZUG: Gröbenzell
+FACETTE: GESCHICHTE
 QUELLE: https://www.groebenzell.de/ueber-grobenzell/gemeindeportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  baujahr: 1925
-  urspruengliche_funktion: Schulhaus
-  adresse: Rathausstraße 3, 82194 Gröbenzell
-  betriebsbeginn_als_schule: 1925
-  betriebsende_als_schule: 1964
-  nutzung_1965_1992: Filiale der Deutschen Bundespost
-  nutzung_seit_1998: Restaurant (Alte Schule), Heimat- und Torfmuseum
-  nutzung_aktuell: Gasthaus, Vereinsräume, Museum
+  baustart: 1924
+  fertigstellung: 1925
+  bautyp: Volksschule (später Grund- und Hauptschule)
+  schulbetrieb_ende: 1964
+  nutzung_1965_1992: Filiale Deutsche Bundespost
+  nutzung_seit_1998: Restaurant Alte Schule, Heimat- und Torfmuseum
+  bedeutung: erste dauerhafte Schuleinrichtung nach provisorischer Baracke (1920)
 GUELTIG_AB: 1925
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: gebaeude
-BEZEICHNUNG: Hartmannhaus
-ORTSTEIL_BEZUG: Gröbenzell
-QUELLE: https://www.groebenzell.de/ueper-grobenzell/gemeindeportrait/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  baujahr: 1910
-  architektur: reduzierter Heimatstil mit Jugendstil-Elementen
-  nutzung: Kindergarten
-  adresse: Alpenstraße 2, 82194 Gröbenzell
-GUELTIG_AB: 1910
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: bruecke
+ENTITÄT: bauwerk
 BEZEICHNUNG: Russenbrücke
-ORTSTEIL_BEZUG: Gröbenzell
+FACETTE: GESCHICHTE
 QUELLE: https://www.groebenzell.de/ueber-grobenzell/gemeindeportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
   baujahr: 1916
+  baumeister: französische Kriegsgefangene (aus Lager Eschenhof, Eschenried)
   architektur: Jugendstil
-  konstruktoren: französische und russische Kriegsgefangene aus Lager Eschenhof in Eschenried
-  lage: nordöstlicher Ortsrand (Zillerhofstraße, nähe Eschenrieder Straße)
-  sanierung: 2014
+  planer: kriegsgefangener französischer Offizier und Architekt
+  volkstümliche_bezeichnung: Russenbrücke (fälschlicherweise)
+  sanierung: 1988 (Neuausbau der Zillerhofstraße, neue Brücke daneben gebaut)
+  weiteres_sanierung: 2014 (umfangreiche Sanierung)
   superlativ: Gröbenzells ältestes Bauwerk
 GUELTIG_AB: 1916
 IST_VERMUTLICH_AKTUELL: true
@@ -250,394 +174,704 @@ VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: naturdenkmal
-BEZEICHNUNG: Naturdenkmal am Lochhauser Sandberg
-ORTSTEIL_BEZUG: Gröbenzell
+ENTITÄT: denkmal
+BEZEICHNUNG: Gerhart-Hauptmann-Platz
+FACETTE: FREIZEIT
 QUELLE: https://www.groebenzell.de/ueber-grobenzell/gemeindeportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  flaeche: 4000 [qm]
-  genauigkeit: "ca."
-  beschreibung: letzter Rest von Vegetation auf Almkalk im Dachauer Moos
-GUELTIG_AB: 1900
+  denkmal_name: Gerhart-Hauptmann-Denkmal
+  gestalter: Herbert Thomas (Bildhauer)
+  stifter: Landsmannschaft Schlesien Gröbenzell
+  stiftung_jahr: 1986
+  lage: Ecke Puchheimer Straße und Gerhart-Hauptmann-Platz
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: buegermeister
-BEZEICHNUNG: Daniel Holmer
-QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+ENTITÄT: denkmal
+BEZEICHNUNG: Mahnmal für die Opfer des Nationalsozialismus
+FACETTE: GESCHICHTE
+QUELLE: https://www.groebenzell.de/ueber-grobenzell/gemeindeportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  partei: Bündnis 90/Die Grünen
-  amt_beginn: 1. Mai 2026
-  titel: Erster Bürgermeister
-  vorgaenger: Martin Schäfer
-  wahlsieg: Stichwahl gegen Jens Wäcken (CSU) mit 51,6 Prozent und 298 Stimmen Vorsprung
-  besonderheit: erster Bürgermeister der Grünen im Landkreis Fürstenfeldbruck
-GUELTIG_AB: 2026
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.98
-
----
-
-ENTITÄT: buegermeister
-BEZEICHNUNG: Gregor von Uckermann
-QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
-EIGENSCHAFTEN:
-  partei: SPD
-  titel: 2. Bürgermeister
-  wahltermin: 7. Mai 2026
-GUELTIG_AB: 2026
+  stiftung_jahr: 1993
+  standort: vor dem Postamt
+  material: Eisen (geschmiedete Skulptur)
+  zweck: Erinnerung an 260 KZ-Häftlinge (Zwangsarbeit WK II), 80 italienische Militärinternierte
+  jahrestag: 27. Januar (Gedenktag für Opfer des NS)
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: buegermeister
-BEZEICHNUNG: Claudia O'Hara-Jung
+ENTITÄT: denkmal
+BEZEICHNUNG: Stolperstein Kurt Schroeter
+FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
 EIGENSCHAFTEN:
-  partei: UWG
-  titel: 3. Bürgermeisterin
-  wahltermin: 7. Mai 2026
-GUELTIG_AB: 2026
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: buegermeister
-BEZEICHNUNG: Martin Schäfer
-QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
-EIGENSCHAFTEN:
-  partei: UWG (Wählergemeinschaft)
-  amtszeit_beginn: 2014
-  amtszeit_ende: 2026
-GUELTIG_AB: 2014
-GUELTIG_BIS: 2026
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.98
-
----
-
-ENTITÄT: buegermeister
-BEZEICHNUNG: Dieter Rubenbauer
-QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
-EIGENSCHAFTEN:
-  partei: CSU
-  amtszeit_beginn: 2004
-  amtszeit_ende: 2014
-GUELTIG_AB: 2004
-GUELTIG_BIS: 2014
-IST_VERMUTUNG_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.98
-
----
-
-ENTITÄT: buegermeister
-BEZEICHNUNG: Bernd Rieder
-QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
-EIGENSCHAFTEN:
-  partei: CSU
-  amtszeit_beginn: 1980
-  amtszeit_ende: 2004
-GUELTIG_AB: 1980
-GUELTIG_BIS: 2004
-IST_VERMUTUNG_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.98
-
----
-
-ENTITÄT: buegermeister
-BEZEICHNUNG: Eicke Götz
-QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
-EIGENSCHAFTEN:
-  partei: CSU
-  amtszeit_beginn: 1972
-  amtszeit_ende: 1980
-GUELTIG_AB: 1972
-GUELTIG_BIS: 1980
-IST_VERMUTUNG_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.98
-
----
-
-ENTITÄT: buegermeister
-BEZEICHNUNG: Bernhard Rößner
-QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
-EIGENSCHAFTEN:
-  partei: SPD
-  amtszeit_beginn: 1952
-  amtszeit_ende: 1957
-  erster_buergermeister_nach_gruendung: true
-  memorabilia: Straße und informell eine Grundschule nach ihm benannt
-  kontroverse: Mitgliedschaft in der NSDAP führt zu Widerstand gegen offizielle Schulbenennung
-GUELTIG_AB: 1952
-GUELTIG_BIS: 1957
-IST_VERMUTUNG_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: rathaus
-BEZEICHNUNG: Rathaus Gröbenzell
-ORTSTEIL_BEZUG: Gröbenzell
-QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
-EIGENSCHAFTEN:
-  provisorische_nutzung_bis: Ende 2021
-  provisorische_nutzung_adresse: Danziger Straße 23 (angemietetes Bürogebäude)
-  neubau_standort: bisheriger Standort im Zentrum
-  neubau_architekt: Behnisch Architekten
-  abriss_vorgaenger: 2018
-  abriss_beschreibung: östlicher (50er Jahre), westlicher Anbau (1972) abgerissen
-  westlicher_anbau_architekt: Götz-Dieter Raths
-GUELTIG_AB: 1950
+  verlegung_datum: 2012-03-22
+  verleger: Gunter Demnig (Künstler)
+  standort: Bahnhofsstraße 3
+  material: Beton mit Messingplatte
+  person_bezeichnung: Kurt Schroeter (Elektroingenieur, Konzertmeister, Violinlehrer)
+  person_lebensdaten: 1923–1944
+  person_schicksal: starb in Auschwitz
+  person_wohnung_bis: 1937 (Berufsverbot)
+  person_abstammung_ursprung: NS-Opfer
 IST_VERMUTUNG_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: kunstwerk
 BEZEICHNUNG: Sterntaler
-ORTSTEIL_BEZUG: Gröbenzell
+FACETTE: FREIZEIT
 QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
 EIGENSCHAFTEN:
-  kuenstler: Ferdinand Auerhammer (Bildhauer und Keramiker)
-  hoehe: 1.50 [m]
+  kuenstler: Ferdinand Auerhammer (Bildhauer, Keramiker)
   material: Bronze
-  darstellung: Mädchen aus Grimm-Märchen Die Sterntaler
-  details: Rock hochgehalten zum Auffangen von Silbertaler, Münzen plastisch herausgearbeitet mit verschiedenen Prägungen
-  baujahr: 1965
-  urspruengliche_funktion: Brunnenfigur
-  urspruenglicher_standort: rechts neben der Sparkasse
-  stifter_original: Sparkasse
-  verlegung: südlicher S-Bahn-Zugang
-  heutige_nutzung: Grünanlage gegenüber S-Bahn-Kiosk
-  beteiligte_kuenstler: Arno Visino, Wolf Hirtreiter, Götz-Dieter Raths, Josef Fottner
-GUELTIG_AB: 1965
-IST_VERMUTUNG_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: kunstwerk
-BEZEICHNUNG: Gerhart-Hauptmann-Denkmal
-ORTSTEIL_BEZUG: Gröbenzell
-QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
-EIGENSCHAFTEN:
-  kuenstler: Herbert Thomas (Bildhauer)
-  lage: Ecke Puchheimer Straße und Gerhart-Hauptmann-Platz
-  stiftung: 1986
-  stifter: Landsmannschaft Schlesien Gröbenzell
-GUELTIG_AB: 1986
-IST_VERMUTUNG_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: kunstwerk
-BEZEICHNUNG: Zwangsarbeiter-Gedenkstätte
-ORTSTEIL_BEZUG: Gröbenzell
-QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
-EIGENSCHAFTEN:
-  material: Eisen, geschmiedet
-  lage: vor dem Postamt
-  erstellung: seit 1993
-  gedenkanlass: 260 Häftlinge Zwangsarbeit während des Zweiten Weltkrieges, 80 italienische Militärinternierte
-  gedenktermin_jaehrlich: 27. Januar (Gedenktag für die Opfer des Nationalsozialismus)
-  ritual: Kranzniederlegung
-GUELTIG_AB: 1993
-IST_VERMUTUNG_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: kunstwerk
-BEZEICHNUNG: Stele Knospe
-ORTSTEIL_BEZUG: Gröbenzell
-QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
-EIGENSCHAFTEN:
-  kuenstler: Hubert Elsässer (Bildhauer)
-  hoehe: 1.60 [m]
-  lage: Foyer des Bürgerhauses
-GUELTIG_AB: 1900
-IST_VERMUTUNG_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
-
----
-
-ENTITÄT: kunstwerk
-BEZEICHNUNG: Vier-Elemente-Brunnen
-ORTSTEIL_BEZUG: Gröbenzell
-QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
-EIGENSCHAFTEN:
-  kuenstler: Hubert Elsässer (Bildhauer)
-  lage: vor der katholischen Kirche
-GUELTIG_AB: 1900
-IST_VERMUTUNG_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
+  hoehe: 1.50 m
+  motiv: Maedchen aus Grimm-Märchen "Die Sterntaler" (Rock hochgehoben, fängt Silbertaler)
+  fertigungsjahr: 1965
+  original_standort: Brunnenfigur (rechts neben Sparkasse)
+  jetziger_standort: Grünanlage gegenüber S-Bahn-Kiosk
+  beschreibung: Münzen plastisch herausgearbeitet mit unterschiedlichen Prägungen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: kunstwerk
 BEZEICHNUNG: Feenschlösschen
-ORTSTEIL_BEZUG: Gröbenzell
+FACETTE: FREIZEIT
 QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
 EIGENSCHAFTEN:
   kuenstler: Richard Litzinger (Werkzeugmacher)
-  material: Holz (Kastanienstamm)
-  technik: Kettensäge
+  material: Holz (Baumstamm einer Kastanie)
   entstehung: Herbst 2013
-  ursprungsmaterial: etwa 2,50 m hoher Restbaumstamm einer beschädigten Kastanie am Gröbenbach
-  darstellung: zahlreiche kleine Häuschen mit Treppen, die sich emporwinden
-  lage: Gröbenbach
-GUELTIG_AB: 2013
-IST_VERMUTUNG_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.80
+  hoehe: ca. 2.50 m
+  technik: Kettensägenkunst
+  standort: am Gröbenbach
+  beschreibung: zahlreiche kleine Häuschen mit Treppen, die sich dem Stamm emporwinden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
 ENTITÄT: kunstwerk
-BEZEICHNUNG: Lüftlmalerei Bahnhofsapotheke
-ORTSTEIL_BEZUG: Gröbenzell
+BEZEICHNUNG: Lueftlmalerei (Bahnhofsapotheke)
+FACETTE: FREIZEIT
 QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
 EIGENSCHAFTEN:
-  baujahr: 1949
-  lage_original: Bahnhofsapotheke (damals)
-  kuenstler: G.W. (Initialen)
-  inhalt: Arbeiten im Zusammenhang mit Torfstecherei
+  entstehung: 1949
+  standort: damalige Bahnhofsapotheke
+  kuenstler: G.W. (nur Initialen bekannt)
+  thema: Torfstecherei (typische Arbeiten der Gegend)
   restaurierung: 1980
-  abriss_original_gebaeude: Herbst 2019
-GUELTIG_AB: 1949
-IST_VERMUTUNG_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  gebaeude_abriss: Herbst 2019
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 2019
+VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
 ENTITÄT: kunstwerk
-BEZEICHNUNG: Weihnachtskrippe
-ORTSTEIL_BEZUG: Gröbenzell
+BEZEICHNUNG: Knospe
+FACETTE: FREIZEIT
 QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
 EIGENSCHAFTEN:
-  zeitraum: Adventszeit bis Sonntag nach Heilig Drei Könige (6. Januar)
-  lage: rechts neben Haupteingang katholische Pfarrkirche St. Johann Baptist
-  betreiber: Holzschnitzerei Kreutz
-  unterkunft: Bretterbude
-  ausfuehrung: durchgehend beleuchtet
-  figuren_jaehrlich_wechselnd: Landschaft, Figurenstil, Heilige Familie mit Ochs und Esel vor Bauernhaus mit Stall, Weise aus dem Morgenland mit Gefolge, Elefant, Pferd, Schafherde mit Hirten
-GUELTIG_AB: 2000
-IST_VERMUTUNG_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  kuenstler: Hubert Elsässer (Gröbenzeller Bildhauer)
+  hoehe: 1.60 m
+  material: (Material nicht genannt)
+  standort: Foyer des Bürgerhauses
+  typ: Stele
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
 ENTITÄT: kunstwerk
-BEZEICHNUNG: Stolperstein Kurt Schroeter
-ORTSTEIL_BEZUG: Gröbenzell
+BEZEICHNUNG: Vier-Elemente-Brunnen
+FACETTE: FREIZEIT
 QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
 EIGENSCHAFTEN:
-  kuenstler: Gunter Demnig
-  verlegung_datum: 22. März 2012
-  lage: Bahnhofsstraße 3
-  adresse_original_wohnsitz: Bahnhofsstraße 3
-  material_form: quaderförmiges Betonquader mit Messingplatte
-  groesse: etwa 10 cm Kantenlänge
-  gravur: Name und Lebensdaten Kurt Schroeter
-  haendler_nachkrieg: Ehefrauen, zwei Töchter
-  beruf: Elektroingenieur, Konzertmeister, Violinlehrer
-  ns_opfer: ja
-  wohnzeit: 1923 bis Berufsverbot 1937
-  tod: 1944 in Auschwitz
-  haus_abriss: Herbst 2012
-  heutige_lage: S-Bahn-Fahrradabstellplatz
-GUELTIG_AB: 2012
-IST_VERMUTUNG_AKTUELL: true
+  kuenstler: Hubert Elsässer (Gröbenzeller Bildhauer)
+  standort: vor der katholischen Kirche
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: weihnachtskrippe
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+EIGENSCHAFTEN:
+  standort: neben Haupteingang der katholischen Pfarrkirche St. Johann Baptist
+  zeitraum: Adventszeit bis Sonntag nach Heilig Drei Könige (ca. 6. Januar)
+  jaehrliche_wechsel: Landschaft und Figurenstil wechseln
+  betreiber: Holzschnitzerei Kreutz (ortsansässig)
+  behausung: Bretterbude
+  leuchtung: durchgehend beleuchtet
+  figuren: Heilige Familie mit Ochs und Esel, Bauernhaus mit Stall, Weise aus Morgenland mit Gefolge, Elefant, Pferd, Schafherde mit Hirten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: freizeitzentrum
+FACETTE: FREIZEIT
+QUELLE: https://www.groebenzell.de/leben-in-groebenzell/sport-freizeit/sportflaechen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  sporthallen: Sporthalle 1, Sporthalle 2 (mit Kletterwand)
+  kunstrasenplatz: vorhanden
+  baseballplatz: vorhanden
+  leichtathletikstadion: vorhanden
+  calisthenicsanlage: vorhanden
+  streetsoccerplatz: vorhanden
+  beachvolleyballanlage: vorhanden
+  boulebahn: vor dem Rathaus
+  trimm_dich_pfad: 11 Stationen
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: villa
-BEZEICHNUNG: Villa Zierer
-ORTSTEIL_BEZUG: Gröbenzell
-QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+ENTITÄT: wasserspielpatz
+FACETTE: FREIZEIT
+QUELLE: https://www.groebenzell.de/leben-in-groebenzell/wirtschaftsfoerderung/westallianz-muenchen/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: Weiherweg
-  besitzer_original: Otto Zierer (Schriftsteller)
-  baujahr: 1955
-  architekt: Hans von Peschke
-  architektur_stil: mediterraner Stil
-  nutzung_als_filmkulisse: ja
-  beispiel_drehorte: Martina Gedeck, Eva Pflug, Katharina Böhm, Bully Herbig, Dietmar Schönherr, Peter Vogel, Tatort-Kommissare Udo Wachtveitl und Miro Nemec
-GUELTIG_AB: 1955
-IST_VERMUTUNG_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  flaeche: 15450 m²
+  standort: am Ascherbach
+  superlativ: größter Spielplatz Gröbenzells
+  ausstattung: Streetballplatz, Klettergeräte (Boulderwand, Seilzirkus), Schaukeln, Seilbahn, Wasserspielplatz am Bach
+  zielgruppe: alle Altersgruppen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: sportverein
-BEZEICHNUNG: HCD Gröbenzell
-ORTSTEIL_BEZUG: Gröbenzell
-QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+ENTITÄT: infrastruktur
+FACETTE: INFRA
+QUELLE: https://www.groebenzell.de/ueber-grobenzell/gemeindeportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  sportart: Handball (Damen)
-  beschreibung: erfolgreichster Sportverein der Gemeinde
-  erfolg_saison: 2017/18 in der Zweiten Bundesliga
-GUELTIG_AB: 1900
-IST_VERMUTUNG_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.80
+  bahnstation: seit 1898
+  bahnlinie: S-Bahn Linie S3 (Mammendorf–Holzkirchen)
+  fahrtzeit_muenchen: ca. 20 Minuten
+  bahnstrecke: München–Augsburg (1838–1840 erbaut)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: sportverein
-BEZEICHNUNG: G'zell Gazellen
-ORTSTEIL_BEZUG: Gröbenzell
+ENTITÄT: infrastruktur
+FACETTE: INFRA
 QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
 EIGENSCHAFTEN:
-  sportart: Roundnet
-  erfolg_saison: 2021/22 in der Qualifikationsrunde für Roundnet Bundesliga
-GUELTIG_AB: 2020
-IST_VERMUTUNG_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
+  autobahn_a8: Anschlussstellen Dachau/Fürstenfeldbruck oder Lochhausen/Langwied
+  autobahn_a99: Anschlussstelle München-Lochhausen/Gröbenzell
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: bahnhof
-BEZEICHNUNG: Gröbenzell Bahnhaltepunkt
-ORTSTEIL_BEZUG: Gröbenzell
+ENTITÄT: infrastruktur
+FACETTE: INFRA
 QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
 EIGENSCHAFTEN:
-  bahn_eröffnung: November 1898
-  bahnstrecke: München–Augsburg
-  sbahn_linie: S3 (Mammendorf–Holzkirchen)
-  fahrzeit_muenchen_innenstadt: ca. 20 Minuten
-  verkehrsverbund: MVV (Münchner Verkehrs- und Tarifverbund)
-  infrastruktur_fahrraeder: Abstellanlagen an allen vier Seiten
-  fahrradluftpumpen: zwei seit Mai 2015 an Nord- und Südzugang
-  ladestation_elektroautos: ja
-GUELTIG_AB: 1898
-IST_VERMUTUNG_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+  buslinien: X80 (Puchheim–Lochhausen–Obermenzing–Moosach), 830 (Puchheim–Lochhausen), 832 (Puchheim–Olching), N80/N81 (Ringlinie)
+  nachtbus: N80, N81
+  ruftaxi: 8300 (Fürstenfeldbruck/Gernlinden/Olching/Puchheim/Gröbenzell)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+EIGENSCHAFTEN:
+  elektroladestationen: 3 Standorte (Rathaus-/Kirchenstraße, Danzinger Straße 15/Kauflandparkplatz, Industriestraße 29/Bayernwerk)
+  betreiber: E-WALD (seit Dezember 2019)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+EIGENSCHAFTEN:
+  fahrradabstellplaetze: vier Seiten der S-Bahnstation
+  fahrradpumpen: 2 Edelstahl-Radfpumpen (Nord- und Südzugang zur S-Bahn)
+  fahrradwerkzeugsaeuele: eine
+  agfk_bayern_mitglied_seit: 2016
+  adfc_bewertung: vergleichsweise gut in Fahrradklima-Tests
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Heimatrunde – Blaue Tour (Historisches Gröbenzell)
+FACETTE: FREIZEIT
+QUELLE: https://www.groebenzell.de/leben-in-groebenzell/wirtschaftsfoerderung/westallianz-muenchen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  distanz: 4.5 km
+  gehzeit: 75 Minuten
+  start_ziel: Bahnhof Gröbenzell (nördlicher Ausgang)
+  beschaffenheit: asphaltierte Wege
+  kinderwagengeeignet: true
+  focus: Ortsgeschichte, historische Hintergründe
+  stationen: Stolperstein Kurt Schroeter, Bahnhof, Gröbenbachschule, Kneippstelle, Russenbrücke, Sportgelände/Bildungscampus, Bürgerpark
+  initiative: WestAllianz München (Arbeitsgruppe Tourismus/Naherholung)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Heimatrunde – Orange Tour (Naturnahes Gröbenzell)
+FACETTE: FREIZEIT
+QUELLE: https://www.groebenzell.de/leben-in-groebenzell/wirtschaftsfoerderung/westallianz-muenchen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  distanz: 4 km
+  gehzeit: 60 Minuten
+  start_ziel: Bahnhof Gröbenzell (südlicher Ausgang)
+  beschaffenheit: asphaltierte Wege, kurzer geschotterter Fußweg
+  kinderwagengeeignet: true
+  focus: Natur, Gröbenbach, Parks und Spielplätze
+  stationen: Ährenfeldschule, Gröbenbach, Kneippstelle, Spielplatz, Spielplatz am Ascherbach, Ortszentrum
+  initiative: WestAllianz München
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Räuber Kneißl Radweg
+FACETTE: FREIZEIT
+QUELLE: https://www.groebenzell.de/leben-in-groebenzell/wirtschaftsfoerderung/westallianz-muenchen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  route: durch sieben Gemeinden der WestAllianz (Bergkirchen, Gröbenzell, Karlsfeld, Maisach, Odelzhausen, Pfaffenhofen, Sulzemoos)
+  finanzierung: LEADER-Förderung
+  thema: Lokalgeschichte des Mathias Kneißl (Räuber, lebte in der Region)
+  verknuepfung: Freizeit/Erholung in der Natur mit Lokalgeschichte
+  entwicklung: Arbeitsgruppe WestAllianz für Tourismus und Naherholung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: politisches_amt
+BEZEICHNUNG: Bürgermeister
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+EIGENSCHAFTEN:
+  amtsinhaber_seit_mai_2026: Daniel Holmer (Bündnis 90/Die Grünen)
+  vorgaenger: Martin Schäfer (UWG)
+  wahl_stichwahl_prozent: 51.6%
+  wahl_stimmen_vorsprung: 298
+  superlativ: erster Bürgermeister der Grünen im Landkreis Fürstenfeldbruck
+  zweiter_buergermeister: Gregor von Uckermann (SPD)
+  dritter_buergermeister: Claudia O'Hara-Jung (UWG)
+  konstituierende_sitzung: 2026-05-07
+GUELTIG_AB: 2026-05-01
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: gemeinderat
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+EIGENSCHAFTEN:
+  sitze_ab_2026: 30
+  sitze_vorher: 24 (2020)
+  grund_sitzererhoehung: mehr als 20.000 Einwohner
+  grund_seit_2020: 30 Sitze
+  wahlen_2026_zusammensetzung: CSU 11, SPD 5, Grüne 7, FDP 1, Linke 1, UWG 5
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: wappen
+FACETTE: GESCHICHTE
+QUELLE: https://www.groebenzell.de/ueber-grobenzell/gemeindeportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einfuehrung: 1962 (10-Jahresfeier der Gemeinde)
+  elemente: weiß-blaue Zollschranke, blaues Wellenband (Gröbenbach), zwei rote heraldische Rosen, grüner Boden
+  symbolik_rosen: Gröbenzell als Gartenstadt
+  symbolik_bach: Gröbenbach
+  symbolik_zollschranke: historische Zollstelle
+  symbolik_boden: ursprüngliche ausgedehnte Moorgebiete
+  designer: Klemens Stadler (Leiter Sachgebiet Heraldik beim Bayerischen Hauptstaatsarchiv)
+  flagge: längs weiß-grün geteilt mit Wappen in der Mitte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
 ENTITÄT: schule
 BEZEICHNUNG: Gymnasium Gröbenzell
-ORTSTEIL_BEZUG: Gröbenzell
+FACETTE: ALLTAG
 QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
 EIGENSCHAFTEN:
   schultyp: Gymnasium
-GUELTIG_AB: 1981
-IST_VERMUTUNG_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.80
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: schule
-BEZEICHNUNG: Rudolf-Steiner-Schule Gröbenzell
-ORTSTEIL_BEZUG: Gröbenzell
+BEZEICHNUNG: Waldorfschule (Rudolf-Steiner-Schule Gröbenzell)
+FACETTE: ALLTAG
 QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
 EIGENSCHAFTEN:
-  schultyp: Waldorfschule
-GUELTIG_AB: 1900
-IST_VERMUTUNG_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
+  schultyp: private Waldorfschule
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: schule
+BEZEICHNUNG: Ährenfeldschule
+FACETTE: ALLTAG
+QUELLE: https://www.groebenzell.de/leben-in-groebenzell/wirtschaftsfoerderung/westallianz-muenchen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  schultyp: Grundschule
+  superlativ: älteste der Gröbenzeller Grundschulen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: schule
+BEZEICHNUNG: Grundschule an der Bernhard-Rößner-Straße
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+EIGENSCHAFTEN:
+  schultyp: Grundschule
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: schule
+BEZEICHNUNG: Gröbenbachschule
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+EIGENSCHAFTEN:
+  schultyp: Grund- und Hauptschule
+  schueleranzahl: 280
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: bildungseinrichtung
+BEZEICHNUNG: Volkshochschule Gröbenzell
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+EIGENSCHAFTEN:
+  bestand_seit: über 75 Jahre vor 2026 (also ab ca. 1951)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Kirchenstraße (Ortsmitte)
+FACETTE: INFRA
+QUELLE: https://www.groebenzell.de/kirchenstrasse/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: lebendige Einkaufsstraße im Herzen Gröbenzells mit direkter Anbindung an S-Bahnhof
+  charakter: prägt das tägliche Leben vieler Bürger
+  neugestaltung_status: Neugestaltung im Mittelpunkt der Ortsentwicklung
+  neugestaltung_ziele: zukunftsfähig, sicher und attraktiv gestalten
+  entwurfsplan_beschluss: 2026-01-29 (einstimmig Gemeinderat)
+  planer: Planstatt Senner, Breinlinger Ingenieure
+  foerderung_potential: bis 60% der förderfähigen Kosten (vorbehaltlich Städtebauförderungsrichtlinien)
+  buergereinbeziehung: Bürgerfest Sommer 2025, Meinungsabfrage, Gespräche mit Gewerbetreibenden
+  nächster_schritt: Ausführungsplanung (ab 2026)
+  gewuenschte_merkmale_bürger: Fußgängerzone mit Grün und Sitzgelegenheiten, Klimaanpassung, barrierefreie Wege, Freiräume für Jugendliche, bessere Radinfrastruktur, öffentliche Toilette
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: wirtschaftsfoerderung
+FACETTE: ALLTAG
+QUELLE: https://www.groebenzell.de/leben-in-groebenzell/wirtschaftsfoerderung/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bestand_seit: 2016
+  funktion: zentrale Anlaufstelle für Unternehmen, Existenzgründer, Wirtschaftsakteure
+  aufgaben: Unternehmensbetreuung, Netzwerkbildung, Veranstaltungen, Kontaktvermittlung, Fachkräftemangel-Strategien, Standortmarketing, Beratung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: verband
+BEZEICHNUNG: WestAllianz München
+FACETTE: ALLTAG
+QUELLE: https://www.groebenzell.de/ueber-grobenzell/wirtschaftsstaerke-zukunftsfaehigkeit/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gröbenzell_mitglied_seit: 2017
+  mitgliedsgemeinden: Bergkirchen, Gröbenzell, Karlsfeld, Maisach, Odelzhausen, Pfaffenhofen, Sulzemoos
+  beschreibung: interkommunale Zusammenarbeit für erfolgreiche Wirtschaft
+  lage: Wirtschaftsraum westlich München entlang A8
+  projekte: JobPortal, Wirtschaftsforum, Expertengespräche, Ausbildungskompass, Räuber-Kneißl-Radweg, Heimatrunde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: programm
+BEZEICHNUNG: Ausbildungsschmiede Gröbenzell
+FACETTE: ALLTAG
+QUELLE: https://www.groebenzell.de/leben-in-groebenzell/wirtschaftsfoerderung/ausbildung-weiterbildung/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gütesiegel_typ: für Auszubildende bei Gröbenzeller Unternehmen
+  zweck: Persönlichkeitsentwicklung zusätzlich zur fachlichen Ausbildung
+  programme: Schulungen, Förderungen, Kompetenztrainings
+  ziel: Fachkräftemangel entgegenwirken, Nachwuchskräfte fördern
+  nutzen_arbeitgeber: Alleinstellungsmerkmal, Differenzierung von anderen Arbeitgebern
+  nutzen_azubis: Networking mit anderen Azubis, Zertifikat für Stellenmarkt
+  initiative: Gemeinde Gröbenzell Wirtschaftsförderung
+  bedeutung_fuer_ort: Bindung von Fachkräften an den Ort nach Ausbildung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Rathaus Gröbenzell
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+EIGENSCHAFTEN:
+  temporaerer_standort_bis_2021: angemietetes Bürogebäude (Danziger Straße 23)
+  neubau_architekt: Behnisch Architekten
+  neubau_standort: im Zentrum (bisheriger Standort)
+  abriss_vorgaenger_gebaeude: 2018
+  vorgaenger_gebaeude: östlicher Teil (1950er), westlicher Anbau (1972, von Götz-Dieter Raths)
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2021
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: naturdenkmal
+FACETTE: LAGE
+QUELLE: https://www.groebenzell.de/ueber-grobenzell/gemeindeportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  name: Naturdenkmal am Lochhauser Sandberg
+  flaeche: 4000 m² (knapp)
+  inhalt: letzter Rest von Vegetation auf Almkalk im Dachauer Moos
+  bedeutung: Schutz seltener Vegetation
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: oertlichkeit
+BEZEICHNUNG: Dachauer Moos
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Moos, in dessen Rand Gröbenzell liegt
+  bedeutung: prägt Landschaft und Geschichte (Mooransiedlungen, Torfstecherei)
+  ursprungszustand: ausgedehnte Moorgebiete
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: oertlichkeit
+BEZEICHNUNG: Graßlfinger Moos
+FACETTE: LAGE
+QUELLE: https://www.groebenzell.de/ueber-grobenzell/gemeindeportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: nordwestlich von Gröbenzell
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: oertlichkeit
+BEZEICHNUNG: Olchinger See
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+EIGENSCHAFTEN:
+  lage: auf Olchinger Gebiet, nördlich der Bahnstrecke München–Augsburg
+  lage_relativ_groebenzell: nördlich und nordwestlich der Ortsgrenze
+  ausstattung: Wasserwachtstation, gastronomische Betriebe (Sommer, 2), Minigolfanlage (Ostseite)
+  beliebtheit: ganzjährig bei Radfahrern, Joggern, Spaziergängern
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: oertlichkeit
+BEZEICHNUNG: Kleiner See (Gröbenzeller See)
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+EIGENSCHAFTEN:
+  lage: auf Olchinger Gebiet, südlich der Bahnstrecke München–Augsburg
+  lage_relativ_groebenzell: nördlich und nordwestlich der Ortsgrenze
+  bewirtschaftung: unbewirtschaftet
+  sommernutzung_besonderheit: FKK-Gelände (Ostseite)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: oertlichkeit
+BEZEICHNUNG: Gröbenbach
+FACETTE: LAGE
+QUELLE: https://www.groebenzell.de/ueber-grobenzell/gemeindeportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Bach, fließt durch Gemeinde
+  bedeutung_name: Namensgeber für "Gröbenzell" (Gröben = Bach, -zell = Zöllner)
+  bedeutung_wappen: symbolisiert im Gemeindewappen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: oertlichkeit
+BEZEICHNUNG: Kleiner Ascherbach
+FACETTE: LAGE
+QUELLE: https://www.groebenzell.de/ueber-grobenzell/gemeindeportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Bach im Gemeindegebiet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: wochenmarkt
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+EIGENSCHAFTEN:
+  tag: Freitag
+  standort: Rathausstraße
+  haeufigkeit: wöchentlich
+  angebot: breit gefächert (Fleisch, Fisch, Wurst, Obst, Gemüse, Blumen, Käse, Brot, anderes)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kunstwerk
+BEZEICHNUNG: Villa Zierer
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+EIGENSCHAFTEN:
+  bewohner: Otto Zierer (Schriftsteller, 1909–1983)
+  architektur: mediterraner Stil
+  architekten: Hans von Peschke
+  fertigstellung: 1955
+  standort: Weiherweg
+  filmkulisse: beliebtes Motiv für Film- und TV-Produktionen (u.a. Tatort)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: verein
+BEZEICHNUNG: Sportclub Gröbenzell
+FACETTE: FREIZEIT
+QUELLE: https://www.groebenzell.de/leben-in-groebenzell/sport-freizeit/vereine/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Sportverein
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: verein
+BEZEICHNUNG: HCD Gröbenzell (Handballclub Damen)
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+EIGENSCHAFTEN:
+  sportart: Handball (Damen)
+  superlativ: erfolgreichster Sportverein der Gemeinde
+  erfolg_2017_2018: Spielbetrieb in der Zweiten Bundesliga
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: verein
+BEZEICHNUNG: 1. SC Gröbenzell
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+EIGENSCHAFTEN:
+  sportart: Fußball
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: verein
+BEZEICHNUNG: FC Grün-Weiß Gröbenzell
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+EIGENSCHAFTEN:
+  sportart: Fußball
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: verein
+BEZEICHNUNG: Fechtclub Gröbenzell
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+EIGENSCHAFTEN:
+  sportart: Fechten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: verein
+BEZEICHNUNG: Schützenverein SSV Almrausch Gröbenzell
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+EIGENSCHAFTEN:
+  sportart: Schießsport
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: verein
+BEZEICHNUNG: Deutsch-Französischer Verein Gröbenzell / Deutsch-Ungarischer Verein Gröbenzell
+FACETTE: POLITIK
+QUELLE: https://www.groebenzell.de/ueber-grobenzell/gemeindeportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  funktion: vorantreiben der Partnerschaften mit Garches und Pilisvörösvár
+  fusion: 2021 (beide Vereine fusioniert)
+  bedeutung: füllen Partnerschaften mit Leben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: straßenname_geschichte
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Gröbenzell | Wikipedia
+EIGENSCHAFTEN:
+  straße: heutige Rathausstraße
+  früherer_name_1: Kirchenstraße
+  zeitraum_1: nach Gemeindegründung 1952
+  früherer_name_2: John-F.-Kennedy-Straße
+  zeitraum_2: 1964–1995 (Umbenennung nach Ermordung JFKs 1963)
+  jetziger_name: Rathausstraße
+  grund_umbenennung_1964: ehrenhalber nach Ermordung US-Präsident (November 1963)
+  grund_umbenennung_1995: Gemeinderatsbeschluss
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 1995 (für 2. Name)
+VERTRAUEN_EXTRAKTION: 0.9

@@ -1,103 +1,167 @@
 ENTITÄT: ort
-BEZEICHNUNG: Plochingen
+FACETTE: LAGE
 QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: Zusammenfluss Neckar und Fils
-  funktion_regional: östliches Eingangstor zur Region Stuttgart
-  geographische_laenge: 9°15´00"
-  geographische_breite: 48°42´45"
-  ausdehnung_nord_sued: 2,5 km
-  ausdehnung_ost_west: 5,0 km
-  umfang_stadtgebiet: 18 km
-  markungsflaeche: 1064 ha
-  waldflaeche: 463 ha
-  einwohner: 14500
-  genauigkeit_einwohner: "ca."
-  funktion: Unterzetrum
-  funktion_verkehr: Bahnknotenpunkt Stuttgart-Tübingen und Stuttgart-Ulm-München, S-Bahnhof, Neckarhafen
-  entfernung_bundesautobahn: 7 km
-  entfernung_flughafen_stuttgart: 20 km
-  genauigkeit_flughafen: "ca."
-  erreichbarkeit_landeshauptstadt: 25 Minuten
-  reformation: evangelisch geprägt
-GUELTIG_AB: 1648
+  lage: Zusammenfluss von Neckar und Fils, östliches Eingangstor zur Region Stuttgart
+  oestliche_laenge: 09°15'00"
+  noerdliche_breite: 48°42'45"
+  hoehe_bahnhof_m: 252
+  hoehe_stumpenhof_m: 398
+  ausdehnung_nord_sued_km: 2,5
+  ausdehnung_ost_west_km: 5,0
+  umfang_km: 18
+  markungsflaeche_ha: 1064
+  waldflaeche_ha: 463
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
 ENTITÄT: ort
-BEZEICHNUNG: Plochingen
+FACETTE: ALLTAG
 QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohner_vor_30jaehriger_krieg: 1320
-  gueltig_bis_1635: true
-  einwohner_nach_30jaehriger_krieg: 250
-  gueltig_ab_1635: true
-GUELTIG_AB: 1620
-GUELTIG_BIS: 1635
-IST_VERMUTLICH_AKTUELL: false
+  einwohner: 14000
+  genauigkeit: ca.
+  funktion: Unterzentrum
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: ort
-BEZEICHNUNG: Plochingen
+FACETTE: INFRA
 QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ersterwähnung_schriftlich: 1146
-  urkunde_aussteller: König Konrad III. von Hohenstaufen
-  urkunde_2: 1153
-  urkunde_2_aussteller: König Friedrich I. (Barbarossa)
-  urkunde_3: 1220
+  bahnknotenpunkt: Stuttgart-Tübingen und Stuttgart-Ulm-München
+  s_bahn_anschluss: Verkehrsverbund Stuttgart
+  bundesstrassen: B 10 Stuttgart-Ulm, B 313 nach Nürtingen
+  entfernung_autobahn_a8_wendlingen_km: 7
+  entfernung_flughafen_stuttgart_km: 20
+  reichweite_stuttgart_min: 25
+  verkehrsform: S-Bahn oder Auto
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Neckarhafen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnungsdate: 1968
+  eroeffnungstag: 12. Juli
+  bedeutung: Endpunkt des schiffbaren Neckars
+  konzept: Gütertransport ohne Personenschifffahrt
+  hafenbecken: 2
+  unternehmen_ansiedlungen: ca. 20
+  investitionsvolumen_mio_euro: 100
+  hauptgueter: Eisen- und Stahlprodukte, Schrott, Altholz, Futtermittel, Getreide, Mineralöl, Holz
+  gueterumschlag_mio_tonnen_jahr: 1,4
+GUELTIG_AB: 1968
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: geschichte
+FACETTE: GESCHICHTE
+QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  roemer_zeit_von: 90
+  roemer_zeit_bis: 260
+  roemer_limes_grenzziehung: Kastelle Wimpfen, Walheim, Benningen, Böckingen, Cannstatt, Königten
+  roemer_kastell_cannstatt_bau: 90
+  roemer_kastell_koengen_bau: 150
+  roemer_strasse_durch_gegend: ja
+GUELTIG_AB: 90
+GUELTIG_BIS: 260
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: geschichte
+FACETTE: GESCHICHTE
+QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ereignis: Alemannische Eroberung
+  jahr: 260
+  beschreibung: Alemannen überstiegen den Limes und vertrieben die Römer
+  sippengruendung: Sippe des Blocko
+  bevoelkerung_nach_gruendung: 100
+  genauigkeit: ca.
+  siedlung_fokus: Vordere Gasse (heutige Marktstraße)
+  gruendungsjahrhundert: 3.-4. Jahrhundert
+GUELTIG_AB: 260
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erste_schriftliche_erwaehnung: 1146
+  erste_erwaehnung_name: Blochingen
+  erste_erwaehnung_quelle: Urkunde König Konrad III. von Hohenstaufen
 GUELTIG_AB: 1146
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: festung
+ENTITÄT: burg
 BEZEICHNUNG: Reichsfeste
-ORTSTEIL_BEZUG: Burgplatz
+FACETTE: GESCHICHTE
 QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beschreibung: Wasserburg unter den Staufern am Bereich des heutigen Burgplatzes
-  namen_designation: Reichsfeste (nur vom Kaiser verliehen)
-  gründer: Herren von Plochingen (Gefolgsleute der Staufer)
+  bau_jahr: 1331
+  standort: Burgplatz (heutig)
+  bezeichnung_bedeutung: nur vom Kaiser verliehen
+  herrscher: Herren von Plochingen (Staufer-Gefolgsleute)
 GUELTIG_AB: 1331
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: adliger
+ENTITÄT: personage
 BEZEICHNUNG: Marquardt von Randeck
+FACETTE: GESCHICHTE
 QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
   titel: Bischof von Augsburg und Patriarch von Aquileia
-  besitztum: Plochinger Burg (1366)
-  vermachts: Wald, Viehweiden, Gerechtigkeiten (offener Frucht-, Salz-, Vieh- und Weinhandel)
+  vermoegensuebernahme_jahr: 1366
+  vermoegensuebernahme_grund: Verdienste um Kaiser und Reich
   testament_jahr: 1371
-  auswirkung: zum Aufblühen Plochingens wesentlich beitragen
-  nachwirkung: Marquardtstraße, Marquardtschule, Marquardtfest
+  testament_inhalt: Wald, Viehweiden und Gerechtigkeiten (Handel mit Obst, Salz, Vieh, Wein)
+  bedeutung_fuer_ort: Schenkung trug wesentlich zum Aufblühen Plochingens bei
+  namensvermaechtnis: Marquardtstraße, Marquardtschule, Marquardtfest
 GUELTIG_AB: 1366
-GUELTIG_BIS: 1371
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: ereignis
+ENTITÄT: ereignis_krieg
 BEZEICHNUNG: Dreißigjähriger Krieg
+FACETTE: GESCHICHTE
 QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
   zeitraum: 1618-1648
-  beschreibung: Religionskrieg, der Deutschland durchtobte und in Trümmer legte
-  auswirkung_auf_plochingen: Raub, Mord, Brand, Pest
-  eroberung_plochingen: 16. September 1634
-  kaiserliche_truppen_herkunft: Göppingen, Filstal
-  pest_intensitaet: Juli, August, September 1635 besonders stark
-  bevoelkerungsverlust: von 1320 auf 250 Einwohner nach 1635
+  ereignis_1621: Kipper- und Wipperzeit
+  ereignis_1623: Hungersnot
+  ereignis_datum: 27. August 1634
+  ereignis_1634: Schlacht bei Nördlingen, Württembergs Niederlage
+  eroberung_datum: 16. September 1634
+  eroberung_beschreibung: Kaiserliche Truppen wüteten mit Raub, Mord und Brand
+  begleitende_pest: 1635 (Juli, August, September besonders stark)
+  begleitende_pest_folge: fast ganze Dörfer weggerafft
+  bevoelkerung_vor_krieg: 1320
+  bevoelkerung_nach_1635: 250
 GUELTIG_AB: 1618
 GUELTIG_BIS: 1648
 IST_VERMUTLICH_AKTUELL: false
@@ -105,134 +169,514 @@ VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: friedensvertrag
-BEZEICHNUNG: Westfälischer Frieden
-QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Holzbruecke Neckar
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
 EIGENSCHAFTEN:
-  verhandlungsort: Münster
-  monat: Oktober
-GUELTIG_AB: 1648
+  bau_jahr: 1778
+  architekt: Johann Christian Adam Etzel
+  spannweite_meter: 70
+  spannweite_charakteristik: ohne Zwischenpfeiler freitragend
+  material: Holz, gedeckt
+  status_bis: 1905
+  ende_grund: Erweiterung Bahnhofsanlagen
+GUELTIG_AB: 1778
+GUELTIG_BIS: 1905
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: aussichtsturm
-BEZEICHNUNG: Albvereinsturm
-ORTSTEIL_BEZUG: Stumpenhof
-QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Eisenbahn Filstalbahn
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
 EIGENSCHAFTEN:
-  betreiber: Schwäbischer Albverein
-  urspruengliche_form: hölzerne Aussichtsplattform
-  original_jahr: 1892
-  ersatz_durch: massiven Jubiläumsturm
-  jubilaeum_anlass: 50. Jubiläum Schwäbischer Albverein
-  hoehe: 12.5 m
-  material: Plochinger Angulatensandstein
-  funktion: Aussichtsturm, Wahrzeichen, Landmarke
-  blick_richtung: Schwäbische Alb, Schurwald, Neckartal
-GUELTIG_AB: 1938
+  anschluss_jahr: 1846
+  bedeutung: Plochingen an Königlich Württembergische Staats-Eisenbahnen angebunden
+  strecke_stuttgart_ulm_start: 1850
+  strecke_ulm_friedrichshafen_start: 1850
+  bahnknotenpunkt_seit: 1858
+GUELTIG_AB: 1846
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Eisenbruecke Neckar
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  erbaut_jahr: 1905
+  grund: Ersatz der Holzbrücke von 1778
+  material: Eisen
+GUELTIG_AB: 1905
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
 ENTITÄT: verein
 BEZEICHNUNG: Schwäbischer Albverein
-QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
 EIGENSCHAFTEN:
-  gruendung: 1888
-  gruendungsort: Waldhorn (Plochingen)
-  jubilaeum: 50. Jahre (1938)
+  gruendung_datum: 1888
+  gruendungsort: Waldhorn-Gaststätte in Plochingen
+  bedeutung_fuer_ort: bedeutender Wanderverein
 GUELTIG_AB: 1888
 IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ereignis
+BEZEICHNUNG: Tornado
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  datum: 1. Juni 1913
+  folge: zahlreiche Gebäude zerstört
+GUELTIG_AB: 1913
+IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: gebaeude
-BEZEICHNUNG: Altes Rathaus
-QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
+ENTITÄT: ort
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
 EIGENSCHAFTEN:
-  baujahr: 1530
-  baustil: alemannischer Fachwerkbau
-  balkenform: Schwäbischer Mann (angeblattete Fuß- und Kopfbänder)
-  baugeschichtliche_bedeutung: regional
-  urspruenglicher_standort: Neckarstraße
-  versetzung: 1977
-  neuer_standort: Marktplatz
-  versetzungsfinanzierung: Bürgerspenden (Bürgeraktion)
-  nutzung_heute: standesamtliche Trauungen, Sitzungsort Gemeinderat
-  kunstwerk: Wandbild "Allegorie der guten Regierung"
-  kunstwerk_kuenstler: Michael Triegel (Leipzig)
-  kunstwerk_jahr: November 2000
-GUELTIG_AB: 1530
+  stadt_status_seit: 13. April 1948
+  kriegszone_bis_1945: Amerikanische Besatzungszone
+  bundesland_1945_bis_1952: Land Württemberg-Baden
+  bundesland_seit_1952: Baden-Württemberg
+  landkreis_seit_1938: Landkreis Esslingen
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.93
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: kunstwerk
-BEZEICHNUNG: Allegorie der guten Regierung
-ORTSTEIL_BEZUG: Altes Rathaus
-QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_bahn
+BEZEICHNUNG: Bahnbetriebswerk Plochingen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
 EIGENSCHAFTEN:
-  kuenstler: Michael Triegel
-  herkunftsort_kuenstler: Leipzig
-  anbringung_ort: Sitzungssaal Altes Rathaus
-  anbringung_jahr: November 2000
-  beschreibung: allegorische Darstellung Plochingens an der Schwelle zur Jahrtausendwende
-GUELTIG_AB: 2000
+  aufgabe: S-Bahn Fahrzeuge technisch warten und reinigen
+  betrieb_start: 1. Oktober 1978
+  betrieb_grund: S-Bahn-Betrieb Großraum Stuttgart
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: bahnhof
-BEZEICHNUNG: Plochinger Bahnhof
-QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
+ENTITÄT: event
+BEZEICHNUNG: Landesgartenschau
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/Bruckenwasen.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  baujahr: 1905-1907
-  architekt: Theodor Fischer
-  baustil: Jugendstil
-  meereshoehe: 252 m ü. NN
-  erste_bahnanbindung: 1846
-  bahnknotenpunkt_seit: 1858
-  funktion: Kreuzungspunkt wichtiger Bahnlinien, Verknüpfungspunkt Bundesbahn und S-Bahn
-  arbeitplaetze: zahlreich seit vergangenen Jahrhundert
-GUELTIG_AB: 1905
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+  jahr: 1998
+  position_land: 16. baden-württembergisch
+  folge: Entstehung Landschaftspark Bruckenwasen
+GUELTIG_AB: 1998
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: siedlung
-BEZEICHNUNG: Eisenbahnersiedlung
-QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
+ENTITÄT: charakteristikum_freizeit
+BEZEICHNUNG: Landschaftspark Bruckenwasen
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/Bruckenwasen.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  architekt: Theodor Fischer
-  ausstattung: Portale mit Jugendstilreliefs
-  lage: gegenüber Bahnhof
-GUELTIG_AB: 1905
-IST_VERMUTISMUS_AKTUELL: true
+  flaeche_ha: 16
+  entstehung_grund: Landesgartenschau 1998
+  herkunft: Brachlandschaft am Neckarufer
+  besonderheit: grüne Oase mit Freizeitmöglichkeiten für ganze Familie
+  ausstattung: Spielplätze, Boulebahn, Dampfbahnanlage, Biergarten
+  bedeutung_fuer_ort: wiederbindung Naturlandschaft mit Stadt, grünes Eingangstor Stuttgart-Region
+  umweltzentrum: Umweltzentrum Neckar-Fils am Bruckenbach
+GUELTIG_AB: 1998
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Otto-Steg
+FACETTE: INFRA
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/Bruckenwasen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Fußgängersteg
+  fluss: Neckar
+  beschreibung: ermöglicht Blick auf Neckarhafen und Auenlandschaft
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: brunnen
-BEZEICHNUNG: Fischbrunnen
+ENTITÄT: charakteristikum_freizeit
+BEZEICHNUNG: Dampfeisenbahn
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/Bruckenwasen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  vollname: Dampfbahner Plochingen
+  strecke_km: 1,2
+  standort: Landschaftspark Bruckenwasen
+  besonderheit: längste Parkbahnanlage Deutschlands
+  antrieb: Dampf- oder Dieselmotorantrieb
+  loks: originalgetreue Modelle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Archimedes-Schraube
+FACETTE: INFRA
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/Bruckenwasen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: oberer Neckarsteg
+  funktion: transportiert Wasser vom Neckar nach oben
+  zielgewaesser: künstlich angelegter Bruckenbach
+  prinzip: antik
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_kulturelle
+BEZEICHNUNG: Galerie der Stadt Plochingen
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/Galerie.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: Fußgängerzone, PlochingenInfo Gebäude
+  adresse: Marktstraße 36
+  barrierefreiheit: ja
+  kunstsparten: Malerei, Graphik, Skulptur, Fotografie
+  zeitgenuss: zeitgenössische Kunst
+  regie: Kulturamt der Stadt Plochingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_kulturelle
+BEZEICHNUNG: Union-Theater
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/Theater.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Kino
+  erstellung_jahr: 1938
+  besonderheit: mehrfach unter Top 10 beliebteste Kinos in Deutschland gewählt
+  programm_fokus: aktuelle Filme und besondere Filme abseits Kassenhits
+  nutzung_zusaetzlich: Spezialveranstaltungen im Kinosaal
+GUELTIG_AB: 1938
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_kulturelle
+BEZEICHNUNG: Stadthalle
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/stadthalle.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  adresse: Hermannstraße 25
+  nutzungen: Vereinsfeste, Jubiläen, Tagungen, Konzerte, Vorträge, Hochzeiten
+  ausstattung: neueste Licht- und Tontechnik
+  nutzer: Theater, Musikveranstaltungen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_kulturelle
+BEZEICHNUNG: Stadtarchiv
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/stadtarchiv.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: Rathaus I
+  betreuung_fachlich: Kreisarchiv Esslingen
+  archivarin: Gabriele Mühlnickel-Heybach
+  kollege: Jochen Fuchs
+  aelteste_dokumente_jahr: 1486
+  aeltestes_buch_jahr: 1564
+  gerichtsprotokolle_ab: 1656
+  guetertische_ab: 1618
+  kaeufe_ab: 1615
+  inventuren_teilungen_ab: 1730
+  rechnungen_ab: 1806
+  archivgut_regalmeter: 325
+  genauigkeit: über
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: sammlung
+BEZEICHNUNG: Nachlass Otto Löffler
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/stadtarchiv.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  person: Otto Löffler (1871-1949)
+  person_profil: Volksliedkomponist
+  standort: Stadtarchiv Plochingen
+  inhalt_typ: Nachlass (Tagebuch von 1947 erwähnt)
+GUELTIG_AB: 1871
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: sammlung
+BEZEICHNUNG: Nachlass Hans Weisen
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/stadtarchiv.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  person: Hans Weisen (1883-1954)
+  person_profil: Architekt
+  standort: Stadtarchiv Plochingen
+GUELTIG_AB: 1883
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: sammlung
+BEZEICHNUNG: Nachlass Manfred Reiner
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/stadtarchiv.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  person: Manfred Reiner (1926-2020)
+  person_profil: Historiker
+  standort: Stadtarchiv Plochingen
+  bedeutung_fuer_ort: umfangreiche Plochinger Wegspuren-Publikationen
+GUELTIG_AB: 1926
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_kulturelle
+BEZEICHNUNG: Stadtbibliothek
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/stadtbibliothek.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bestand_buecher: 20000
+  genauigkeit: ca.
+  bestand_typen: Bücher, Hörbücher, Musik-CDs, DVDs, Konsolenspiele, Brettspiele, Zeitschriften, Zeitungen, E-Books
+  speziell: Bibliothek der Dinge (Sharing Economy)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_kulturelle
+BEZEICHNUNG: Kulturpark Dettinger
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/KulturparkDettinger.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  herkunft: ehemalige Mühlsteinfabrik Dettinger
+  umwandlung_jahr: 1992
+  bestandteile: Produktionsgebäude (19. Jahrhundert), Jugendstilvilla, Gartenpark
+  denkmalschutz: ja
+  kuenstler_ateliers: 12 Maler und Bildhauer (Ateliergemeinschaft Dettinger)
+  kunstwerkstatt_standort: alter Pferdestall
+  ausstellungen_standort: ehemalige Steingießerei
+  musikpavillon: neu geschaffen, Probe und Auftrittsmöglichkeiten
+  gartenpark_ausstattung: alter Baumbestand, Kinderspielplatz, Boulebahnen
+  bedeutung_fuer_ort: kulturelle Keimzelle inmitten der Stadt
+GUELTIG_AB: 1992
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: industrie_geschichte
+BEZEICHNUNG: Mühlsteinfabrik Dettinger
+FACETTE: ALLTAG
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/KulturparkDettinger.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung_jahr: 1852
+  gruender: Johann Georg Dettinger (Leinenwebermeister)
+  original_geschaeft: Handelsfirma für Müllereibedarfsartikel
+  expansion: Produktionszweig Mühlsteinherstellung
+  fabrik_bau_start: 1871
+  hauptprodukt_zeit: bis 1950er Jahre
+  kundengebiet: Mühlen in ganz Europa
+  produktion_switch_1960er: Schleifscheiben statt Mühlsteinen
+  grund_switch: modernere und rationellere Mahlmethoden
+  konkurrenz_ergebnis: konnte nicht standhalten
+  produktion_ende: Ende 1980er Jahre
+  fabrik_erwerb_stadt: 1990
+GUELTIG_AB: 1852
+GUELTIG_BIS: 1990
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: personage_geschichte
+BEZEICHNUNG: Johann Georg Dettinger
+FACETTE: ALLTAG
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/KulturparkDettinger.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  profession: Leinenwebermeister und Fabrikant
+  gruendung_jahr: 1852
+  produkt: Mühlsteine, später Schleifscheiben
+  villa_bau: 1901
+  architektur_stil: Jugendstil
+  ausstattung_villa: Wohnhaus mit herrlichem großen Gartenpark
+GUELTIG_AB: 1852
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum_kulturelle
+BEZEICHNUNG: Kunstsammlung Volker Sammet
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/Die+Kunstsammlung+Volker+Sammet.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erwerb_jahr: 2012
+  erwerb_grund: Kunsthistorisch bedeutsamer Künstlernachlass
+  bestandteile: über 100 Ölbilder, ca. 1500 graphische Blätter, Bücher mit Illustrationen, Kassetten, Radierplatten, Lithosteine, Skulpturen
+  kuenstler_name: Volker Sammet
+  kuenstler_geburt: 1941 Stuttgart
+  kuenstler_taetig_seit: 1979 Plochingen
+  druckwerkstatt_bis: 2006
+  spezialisierung: Lithographie und Radierung
+  ruf: ausgezeichnet in Fachkreisen
+  arbeiten_fuer: Horst Janssen, Rolf Nesch (andere Künstler)
+  schaffen_jahre: 1966-2006
+  katalogisierung: Dauerausstellung Verwaltungsrathaus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kirchengemeinde
+BEZEICHNUNG: Evangelische Kirchengemeinde Plochingen
+FACETTE: POLITIK
+QUELLE: https://www.plochingen.de/start/leben+_+wohnen/Kirchen+und+religioese+Gemeinschaften.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  dominanz_seit: Reformation
+  kirchen: St. Blasius (Stadtkirche), Paul-Gerhardt-Kirche
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kirchengemeinde
+BEZEICHNUNG: Römisch-katholische Kirchengemeinde Plochingen
+FACETTE: POLITIK
+QUELLE: https://www.plochingen.de/start/leben+_+wohnen/Kirchen+und+religioese+Gemeinschaften.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  unabhaengigkeit_seit: 1909
+  kirchen: St. Konrad, St. Johann (Stumpenhof)
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum_lage
+BEZEICHNUNG: Schurwald
+FACETTE: LAGE
+QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage_zu_plochingen: nördlich
+  beschreibung: Höhenzug
+  erreichbarkeit: in wenigen Minuten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum_lage
+BEZEICHNUNG: Schwäbische Alb
+FACETTE: LAGE
+QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage_zu_plochingen: südlich
+  beschreibung: Mittelgebirge
+  erreichbarkeit: in wenigen Minuten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Plochinger Bahnhof
+FACETTE: INFRA
 QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ersterwähnung: 14. Jahrhundert
-  urspruengliche_funktion: Frischhalten von Fischfang durch Neckarfischer
-  eichgeschirre_funktion: Vorgabe von Hohlmaßeinheiten
-  alte_bezeichnung: Eychbrunnen
-  neugestalltung_jahr: 1982
-  neugestaltung_kuenstler: Franz Otto Lipp
-  material_neugestaltung: Stein und Bronze
-  kunstwerk_beschreibung: Bronzeplastik einer Wasser schöpfenden Bäuerin
-  lage: unteres Ende Marktstraße
-GUELTIG_AB: 1982
+  bau_jahre: 1905-1907
+  architekt: Theodor Fischer (berühmter Architekt)
+  baustil: Jugendstil
+  beschreibung: Verkehrsknotenpunkt mit Eisenbahnersiedlung (ebenfalls Theodor Fischer) mit Jugendstilreliefs
+  verbindung_zueige: Fernverkehrszüge, Regionalzüge, S-Bahn Stuttgart Linie S1
+  wartung: Triebwagen der S-Bahn Stuttgart
+GUELTIG_AB: 1905
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum_lage
+BEZEICHNUNG: Albvereinsturm / Jubiläumsturm
+FACETTE: LAGE
+QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: Stumpenhof auf Schurwald-Höhen
+  vorlaeuferbau: 1892 hölzerne Aussichtsplattform (Verschönerungsverein Plochingen)
+  bau_jahr: 1938
+  anlass_bau: 50jähriges Jubiläum Schwäbischer Albverein (gegründet 1888 Waldhorn)
+  material: Plochinger Angulatensandstein
+  hoehe_m: 12,5
+  form_beschreibung: trutziger Bergfried
+  bedeutung: Plochinger Wahrzeichen, weithin sichtbare Landmarke
+  ausblick: Schwäbische Alb, Schurwald, Neckartal
+GUELTIG_AB: 1938
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: gebaeude_historisch
+BEZEICHNUNG: Altes Rathaus
+FACETTE: GESCHICHTE
+QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bau_jahr: 1530
+  baustil: alemannischer Fachwerkbau
+  architektur_besonderheit: Schwäbischer Mann Rahmen mit angeblatteten Fuß- und Kopfbändern
+  flaeche_und_rang: regional baugeschichtliche Bedeutung
+  versetzung: 1977 von Neckarstraße zum Marktplatz
+  versetzung_grund: Innenstadtsanierung
+  nutzung: standesamtliche Trauungen, Gemeinderat
+  kunstwerk: Wandbild Allegorie der guten Regierung von Michael Triegel (seit Nov 2000)
+  kunstwerk_inhalt: allegorische Darstellung Plochingens an der Jahrtausendwende
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur_kulturelle
+BEZEICHNUNG: Fischbrunnen
+FACETTE: ALLTAG
+QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: unteres Ende Marktstraße am Fischbrunnenplatz
+  material: Stein mit Bronzeplastik
+  kunstwerk_jahr: 1982
+  kunstwerk_artist: Franz Otto Lipp (Bildhauer)
+  kunstwerk_beschreibung: Wasserschöpfende Bäuerin
+  erstmention: 14. Jahrhundert
+  ursprung: Neckarfischer hielten Fang frisch
+  zweite_name: Eychbrunnen (Eichgeschirre als Maßeinheiten)
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
@@ -240,470 +684,981 @@ VERTRAUEN_EXTRAKTION: 0.9
 
 ENTITÄT: kunstwerk
 BEZEICHNUNG: Frauenfiguren
+FACETTE: ALLTAG
 QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  kuenstler: Wolfgang Thiel
-  erstellungsjahr: 1996
-  anzahl: 8 Stück
-  urspruengliche_form: eine Holzskulptur (Ur-Frau)
-  weitere_formen: 8 Betonabgüsse
-  farbgebung: nach Standort verschieden
-  sockel: hohe Betonsockel mit Hinweistafeln
-  funktion: Wegweisung für Fußgänger und Radfahrer an wichtigen Schnittstellen
-  standorte: verschiedene Orte in der Stadt
-GUELTIG_AB: 1996
+  anzahl: 8
+  kuenstler: Wolfgang Thiel (in Plochingen arbeitend)
+  jahr: 1996
+  material_original: Holz (Ur-Frau)
+  material_serienausfuehrung: Betonabgüsse
+  standorte: wichtige Schnittstellen in der Stadt
+  funktion: weisen Fußgängern und Radfahrern den Weg
+  gestaltung: farbig gefasst unterschiedlich je Standort
+  basisausfuehrung: hohe Betonsockel mit Hinweistafeln
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: gebaeude
+ENTITÄT: gebaeude_historisch
 BEZEICHNUNG: Frühmesserhaus
+FACETTE: GESCHICHTE
 QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  baujahr: 1594
-  baustil: Renaissance-Fachwerk
-  merkmale: Halbrosetten, Sonnenräder, Flechtwerkverzierungen, Sterngitter im fränkischen Stil, Doppelkopf im Giebel, geschnitzte Fensterrahmen
-  regionale_besonderheit: selten im süddeutschen Raum
-  urspruenglicher_standort: direkt hinter Ottilienkapelle
-  versetzung: 1978
-  grund_versetzung: Innenstadtsanierung (Straßenbau)
-  rekonstruktion: originale Fachwerkfassade dem neuen Baukörper vorgeblendet
+  bau_jahr: 1594
+  baustil: Renaissance-Fachwerkbau
+  architektur_seltenheit: im süddeutschen Raum vergleichbar selten
+  dekoration: Halbrosetten, Sonnenräder, Flechtwerkverzierungen, Sterngitter (fränkischer Stil)
+  giebelschmuck: Doppelkopf, geschnitzter Fensterrahmen mit Köpfen
+  standort_urspruenglich: hinter Ottilienkapelle
+  versetzung: 1978 im Rahmen Innenstadtsanierung
+  versetzung_methode: neu aufgebaut, originale Fachwerkfassade vorgeblendet
   nutzung_heute: Stadtbücherei, Volkshochschule
-GUELTIG_AB: 1594
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: gebaeude
+ENTITÄT: gebaeude_historisch
 BEZEICHNUNG: Fuhrmannshaus
+FACETTE: GESCHICHTE
 QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bauherr: Georg Wagner (reicher Weinfuhrmann)
-  baujahr: 1613
-  zimmermann: Hans Peltin
-  grund_standortwahl: Nähe zu Brunnen mit heilkräftigem Wasser gegen Augenleiden
-  baustil: Fachwerkhaus
-  ausstattung: Schmuckgiebel mit spezifischen Schnitzverzierungen
-  inschrift: Namen Georg Wagner und Hans Peltin am linken Eckpfosten
-  relief: spitzbärtiger Kopf in Flachrelief auf Firstpfosten
-GUELTIG_AB: 1613
-IST_VERMUTLICH_AKTUELL: false
+  auftraggeber: Georg Wagner (reicher Weinfuhrmann)
+  standortwunsch: vis á vis zur Kapelle
+  begruendung: Erblindung drohend, Nähe zum Brunnen mit heilkräftigem Wasser gegen Augenleiden wichtig
+  verbleib: Six Jahre nach Hausbau trotzdem erblinded, musste verkaufen
+  bau_jahr: 1613
+  baumeister: Hans Peltin (künstlerischer Plochinger Zimmermann)
+  schmuckausfuehrung: Frontgebälk mit spezifischen Schnitzverzierungen
+  schmuck_resultat: herrlicher Schmuckgiebel
+  namensvermaechtnis: Namen Wagner und Peltin am linken Eckpfosten sichtbar
+  kunstdetail: Flachrelief spitzbärtiger Kopf zur Ottilienkapelle blickend
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: gebaeude
+ENTITÄT: gebaeude_historisch
 BEZEICHNUNG: Grafsches Haus
+FACETTE: GESCHICHTE
 QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  baujahr: 1604
-  bauherr: Schultheiß Hieronimus Buntz
-  zimmermeister: Hans Peltin
-  qualitaet_fachwerk: schönstes Plochinger Fachwerk des Handwerkers
-  dekoration_balken: Flachrelief mit Renaissance-Motiven (Lebensbaum aus römischer Amphore)
-  bauherr_verewigung: am rechten Eckbalken
-  portal: Renaissanceportal von Michael Krell (Steinmetzarbeit)
-  keller: großes Kellergewölbe des ehemaligen Weinkellers
-  lage: oberer Marktplatz
-GUELTIG_AB: 1604
+  bau_jahr: 1604
+  auftraggeber: Schultheiß Hieronimus Buntz
+  baumeister: Hans Peltin (berühmter Zimmermeister)
+  architektur_bewertung: schönstes Plochinger Fachwerk von Peltin
+  dekoration: Fachwerkbalken mit Flachrelief-Motiven geschmückt
+  dekoration_beispiel: Mittelständer oberes Dachgeschoss zeigt Renaissance-Motiv (Lebensbaum aus römischer Amphore)
+  bauherr_signatur: Hieronimus Buntz auf rechtem Eckbalken verewigt
+  portal: Renaissanceportal von Steinmetz Michael Krell
+  kelleranlage: großes Kellergewölbe des ehemaligen Weinkellers
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: gebaeude
-BEZEICHNUNG: Grüner Baum
-QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  glochenspiel_anbringung: 1989
-  glochenspiel_anzahl_glocken: 15
-  glockenspiel_material: Bronze
-  spielzeiten: täglich 11:05 Uhr, 15:05 Uhr, 17:05 Uhr
-GUELTIG_AB: 1989
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: gebaeude
-BEZEICHNUNG: Haus Gablenberg
-QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  baujahr: 1799
-  typ: Wengerterwohnhaus
-  lage: Schulstraße
-  nutzung_heute: Besenwirtschaft
-  besonderheit: historische Dampfhammerschmiede mit Transmissionsantrieb im Untergeschoß
-  dampfhammerschmiede_funktion: Vorführungsbetrieb möglich
-GUELTIG_AB: 1799
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: ausstellung
-BEZEICHNUNG: HAP Grieshaber Holzschnitte
-QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  kuenstler: HAP Grieshaber
-  herkunftsort: Reutlingen
-  kunstform: Holzschnitte
-  ausstellungsort: Schalterhalle Kreissparkasse
-  oeffnungszeiten: Schalteröffnungszeiten
-  schaffensperiode: vierzigjährig
-  besonderheit: monumentale Sintflutdarstellung aus 12 Einzelholzschnitten (je 1 m breit, 3 m hoch)
-  verbreitung_sintflut: 3 Abdrücke (Nationaltheater Mannheim, Rostock, Plochingen)
-GUELTIG_AB: 1900
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
 ENTITÄT: kunstwerk
-BEZEICHNUNG: Heiliger Urban
+BEZEICHNUNG: Glockenspiel am Haus Grüner Baum
+FACETTE: ALLTAG
 QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  typ: Bronzestatuette
-  kuenstler: Franz Otto Lipp
-  erstellungsjahr: 1987
-  lage: Wandnische Volksbankgebäude
-  legend_funktion: Heiliger Urban lehrte Weinanbau in Cannstatt
-  verehrung_grund: Schutzpatron der Winzer im einstigen Weinbauflecken Plochingen
-  ursprueng_darstellung: Bildstock im Mittelalter an dieser Stelle
-  nahe_zu: Urbanstraße
-GUELTIG_AB: 1987
+  anbringung_jahr: 1989
+  material: 15 Bronzeglocken
+  rhythmus: täglich 11:05, 15:05, 17:05 Uhr
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: gebaeude
-BEZEICHNUNG: Hundertwasser-Wohnhaus "Wohnen unterm Regenturm"
+ENTITÄT: gebaeude_historisch
+BEZEICHNUNG: Haus Gablenberg
+FACETTE: GESCHICHTE
 QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  planung: 1985
-  architekten: zwei Plochinger (nicht benannt)
-  grundflaeche: 1.5 ha
-  lage: südlich Marktstraße
-  planungskonzept: Ringbau um Innenhof, eingeschrieben in Straßenzüge
-  wohnungen: 64
-  gewerbliche_einheiten: 16
-  tiefgaragenplatz: 300 zusätzlich (+ 120 Nachbargebäude)
-  einkaufsmarkt_flaeche: 2300 qm
-  baugenehmigung: 1990 baugenehmigungsreif
-  innenhofgestaltung_idee: 1990
-  kuenstler_hintergrund: österreichischer Künstler
-  kuenstler: Friedensreich Hundertwasser
-  kontakt_kuenstler: 1992
-  realisierung_innenhof: Hundertwasser bereit, Fassade des Innenhofes zu gestalten
-  besonderheit_innenhof: "nur noch Hundertwasser um sich und den Himmel über sich"
-  neuheit_fuer_kuenstler: bei keinem bisherigen Bau der Fall
-  baukosten: 60 Millionen Mark
-  finanzierung: privat
-  regenturm_hoehe: 33 m
-  regenturm_krone: vier goldene Kugeln
-  regenturm_bedeutung: Wahrzeichen der Stadt
-  regenturm_sichtbarkeit: weithin sichtbar
-  innenhof_charakteristika: fröhliche Farbigkeit, gerundete Formen, verspielte Balkone, Keramiksäulen, Keramikbänder (Regenschlieren), Bäume wachsen aus Erkern, Dachbegrünung
-  innenhof_philosophie: organische Formen, keine geraden Linien oder rechten Winkel, tanzende Fenster
-  untergeschoß: Einkaufsmarkt und Tiefgarage
-  attraktivitaet: vielbesuchter Anziehungspunkt
-GUELTIG_AB: 1992
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: gebaeude
-BEZEICHNUNG: Köblinhaus
-QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  baujahr: 1488
-  bauherr: Hans Köblin
-  beruf_bauherr: Barchenttuchhändler und Weingärtner
-  bedeutung: ältestes noch erhaltenes Wohn- und Geschäftshaus der Stadt
-  besitz_familie: Familie Köblin bis ins 17. Jahrhundert
-  familienname_zusatz: "Schörrich"
-  differenzierung: Beinamen zur Unterscheidung vieler Köblinfamilien
-  napoleonische_zeit: Branntweinschenke im ersten Stock unter Georg Friedrich Bühl (Küfer)
-  branntweinschenke_ruf: im ganzen Umkreis bekannt und geschätzt
-  restaurierung: 1987 von Grund auf restauriert und ausgebaut
-GUELTIG_AB: 1488
+  bau_jahr: 1799
+  gebaeude_typ: typisches Wengerterwohnhaus
+  standort: Schulstraße
+  nutzung: Besenwirtschaft
+  besonderheit_untergeschoss: historische Dampfhammerschmiede mit Transmissionsantrieb (zu Vorführungen noch betriebsfähig)
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: gebaeude
+ENTITÄT: kunstsammlung
+BEZEICHNUNG: HAP Grieshaber Ausstellung
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: Schalterhalle Kreissparkasse
+  kuenstler: HAP Grieshaber (berühmter Reutlinger Holzschneider)
+  ausfuehrung: Holzschnitte
+  umfang: Auswahl aus 40 Jahren Schaffenswerk
+  bekanntestes_werk: Der Osterritt von der Achalm zum Kloster Siessen
+  spezialwerk: monumentale Sintflutdarstellung aus 12 Einzelholzschnitten (je 1m breit x 3m hoch)
+  spezialwerk_seltenheit: nur 3 Abdrucke weltweit (Mannheim Nationaltheater, Rostock, Plochingen)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kunstwerk
+BEZEICHNUNG: Heiliger Urban Statuette
+FACETTE: ALLTAG
+QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  jahr: 1987
+  kuenstler: Franz Otto Lipp (Bildhauer)
+  material: Bronze
+  standort: Wandnische am Volksbankgebäude
+  figurenperson: Heiliger Urban
+  bedeutung_heiliger: Schutzpatron der Winzer (lehrte Weinanbau in Cannstatt)
+  ehrung_plochingen: hoch geehrt im einstigen Weinbauflecken Plochingen
+  vorlaeuferbau: Bildstock mit St. Urban an dieser Stelle (Mittelalter), wo Urbanstraße zu Weingärten führte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum_kulturelle
+BEZEICHNUNG: Hundertwasser-Wohnhaus "Wohnen unterm Regenturm"
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  planung_jahr: 1985
+  planer: zwei Plochinger Architekten
+  grundkonzept: Ringbau um Innenhof mit 64 Wohnungen, 16 gewerbliche Einheiten
+  tiefgarage_plaetze: 300 neu + 120 angrenzend
+  einzelhandelsfläche_qm: 2300
+  flaeche_gesamt_ha: 1,5
+  standort: südlich Marktstraße
+  baugenehmigiung: 1990
+  gestaltung_innenhof: 1992 Friedensreich Hundertwasser engagiert
+  besonderheit_innenhof: "nur noch Hundertwasser um sich und den Himmel über sich" - einzigartig
+  finanzierung: privatwirtschaftlich
+  kosten_mio_mark: 60
+  regenturm_hoehe_m: 33
+  regenturm_krone: 4 goldene Kugeln
+  regenturm_beschreibung: weithin sichtbares Wahrzeichen der Stadt
+  architektur_hundertwasser: fröhliche Farbigkeit, gerundete Formen, verspielte Balkone auf Keramiksäulen
+  dekoration: Keramikbänder (Regenschlieren), Bäume aus Erkern, Bäume auf Dächern
+  philosophie: Natur hat hohen Stellenwert, wirkt wie natürlicher Garten
+  formen: alle organisch, keine geraden Linien oder rechten Winkel
+  fenster: tanzen auf Fassade, jede von Hand des Wiener Künstlers
+GUELTIG_AB: 1991
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: gebaeude_historisch
+BEZEICHNUNG: Köblinhaus
+FACETTE: GESCHICHTE
+QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bau_jahr: 1488
+  gebaeude_alter_rang: ältestes noch erhaltenes Wohn- und Geschäftshaus der Stadt
+  gruender: Hans Köblin (Barchenttuchhändler und Weingärtner)
+  beruecksichtigung: bis 17. Jahrhundert im Besitz reiche Familie Köblin (Beiname Schörrich)
+  beiname_funktion: unterschied viele Köblinfamilien
+  spezial_nutzung: Napoleon-Ära - Küfer Georg Friedrich Bühl Branntweinschenke auf erstem Stock (im ganzen Umkreis bekannt und geschätzt)
+  restauration: 1987 von Grund auf restauriert und ausgebaut
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_kulturelle
 BEZEICHNUNG: les toilettes
+FACETTE: ALLTAG
 QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  thematik: öffentliche Toilettenanlagen
-  kontakt_kuenstler_jahr: 2005
-  kuenstler: Tomi Ungerer (Elsässer Graphiker, Illustrator, Autor, Satiriker)
-  entwurf_finalisierung: Mai 2007
+  aufgabe_thema: öffentliche Toilettenanlagen als architektonische Gestaltungsaufgabe
+  engagement_jahr: 2005
+  gestalter: Tomi Ungerer (berühmter elsässischer Graphiker, Illustrator, Autor, Satiriker)
+  entwurf_abgabe: Mai 2007
   eroeffnung: 15. September 2007
-  lage: zentral Innenstadt, zwischen Marktplatz und Schorndorfer Straße
-  lage_details: Fußgängerzone, nahe Hundertwasser Regenturm
-  besonderheit: Toilettenhäuschen als Kunstobjekt statt Notwendigkeit
-GUELTIG_AB: 2007
+  standort: zentral in Innenstadt zwischen Marktplatz und Schorndorfer Straße
+  nachbarschaft: direkt an Fußgängerzone, nahe Regenturm Hundertwasser
+  besonderheit: zeigenwürdige architektonische Gestaltung
+  bedeutung: innovativer Umgang mit Infrastruktur
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: kirche
-BEZEICHNUNG: St. Blasius
-QUELLE: https://www.plochingen.de/start/leben+_+wohnen/Kirchen+und+religioese+Gemeinschaften.html | Gemeinde-Webseite
+ENTITÄT: charakteristikum_lage
+BEZEICHNUNG: Neckar
+FACETTE: LAGE
+QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  typ: evangelisch
-  gemeinde: Evangelische Kirchengemeinde Plochingen
-  funktion_stadt: Wahrzeichen der Stadt
-  adresse: Kirchberg 8
-  alternative_name: Stadtkirche
-GUELTIG_AB: 1600
+  beschreibung: Fluss
+  bedeutung: Zusammenfluss mit Fils prägt Plochingen
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: kirche
-BEZEICHNUNG: Paul-Gerhardt-Kirche
-QUELLE: https://www.plochingen.de/start/leben+_+wohnen/Kirchen+und+religioese+Gemeinschaften.html | Gemeinde-Webseite
+ENTITÄT: charakteristikum_lage
+BEZEICHNUNG: Fils
+FACETTE: LAGE
+QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  typ: evangelisch
-  gemeinde: Evangelische Kirchengemeinde Plochingen
-  adresse: Teckplatz 12
-GUELTIG_AB: 1950
+  beschreibung: Fluss
+  bedeutung: Zusammenfluss mit Neckar prägt Plochingen
+  speziell: mündet in Neckar
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: kirche
-BEZEICHNUNG: St. Konrad
-QUELLE: https://www.plochingen.de/start/leben+_+wohnen/Kirchen+und+religioese+Gemeinschaften.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Jahnstadion
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/Aktiv+in+Plochingen.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  typ: römisch-katholisch
-  gemeinde: Katholische Kirchengemeinde Plochingen
-  adresse: Hindenburgstraße 57
-GUELTIG_AB: 1920
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: St. Johann
-ORTSTEIL_BEZUG: Stumpenhof
-QUELLE: https://www.plochingen.de/start/leben+_+wohnen/Kirchen+und+religioese+Gemeinschaften.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  typ: römisch-katholisch
-  gemeinde: Katholische Kirchengemeinde Plochingen
-  adresse: Stuifenstraße 1
-GUELTIG_AB: 1950
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: kirchengemeinde
-BEZEICHNUNG: Evangelische Kirchengemeinde Plochingen
-QUELLE: https://www.plochingen.de/start/leben+_+wohnen/Kirchen+und+religioese+Gemeinschaften.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  konfession: evangelisch
-  kirchen: St. Blasius (Stadtkirche), Paul-Gerhardt-Kirche
-  kinder_jugendeinrichtungen: Jugendtreff, Kindergärten
-GUELTIG_AB: 1648
+  ausstattung: schön gelegene Tennisanlagen
+  nutzung: sportliche Wettkämpfe
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: kirchengemeinde
-BEZEICHNUNG: Katholische Kirchengemeinde Plochingen
-QUELLE: https://www.plochingen.de/start/leben+_+wohnen/Kirchen+und+religioese+Gemeinschaften.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Sportanlagen Pfostenberg
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/Aktiv+in+Plochingen.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  konfession: römisch-katholisch
-  kirchen: St. Konrad, St. Johann (Stumpenhof)
-  kinder_jugendeinrichtungen: Kindergärten
-GUELTIG_AB: 1900
+  ausstattung: schön gelegene Tennisanlagen
+  nutzung: sportliche Wettkämpfe
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Spiel- und Bolzplätze
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/spiel-+und+bolzplaetze.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  verbreitung: im gesamten Stadtgebiet vorhanden
+  anzahl: Vielzahl
+  unterhalt: Stadtverwaltung
+  sicherheit: regelmäßige Überprüfung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: event
+BEZEICHNUNG: Plochinger Frühling
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: alljährliche Veranstaltung
+  anziehung: viele Besucher aus ganzer Umgebung
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
-ENTITÄT: kapelle
-BEZEICHNUNG: Ottilienkapelle
-QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
+ENTITÄT: event
+BEZEICHNUNG: Plochinger Herbst
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  superlativ: ältestes Bauwerk Plochingens
-GUELTIG_AB: 1400
-IST_VERMUTLICH_AKTUELL: false
+  typ: alljährliche Veranstaltung
+  anziehung: viele Besucher aus ganzer Umgebung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: event
+BEZEICHNUNG: Bruckenwasenfest
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: alljährliche Veranstaltung
+  standort: Landschaftspark Bruckenwasen
+  anziehung: viele Besucher aus ganzer Umgebung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: event
+BEZEICHNUNG: Marquardtfest
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  monat: Juli
+  typ: feste Tradition
+  namensperson: Marquardt von Randeck
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: event
+BEZEICHNUNG: Plochinger Weihnachtsmarkt
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  termin: erstes Adventswochenende
+  standort: festlich geschmückte Fußgängerzone
+  typ: feste Tradition
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_info
+BEZEICHNUNG: PlochingenInfo
+FACETTE: ALLTAG
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  adresse: Marktstraße 36
+  funktion: Anlaufstelle für Kultur- und Freizeitbereich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Filstalroute
+FACETTE: INFRA
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/Bruckenwasen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Fernradweg
+  maendung: im Neckartal-Radweg bei Bruckenwasen
+  verlauf: weiter direkt am Fluss entlang durch Park
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Neckartal-Radweg
+FACETTE: INFRA
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/Bruckenwasen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Fernradweg
+  herkunft: von Villingen her kommend
+  treffpunkt: Filstalroute bei Bruckenwasen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Umweltzentrum Neckar-Fils
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/Bruckenwasen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: am Bruckenbach im Landschaftspark
+  funktion: informiert über schwäbische Flusslandschaft, Flora und Fauna am Ufer und Wasser
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Schau- und Lehrgarten Obst- und Gartenbauverein
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/Bruckenwasen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: Landschaftspark Bruckenwasen
+  ausstattung: Obstbäume, Heil- und Gewürzkräuter, Zier- und Blumengarten
+  bewirtung_sommer: Most und Schmalzbrot auf großer Terrasse
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: infrastruktur_gastronomie
+BEZEICHNUNG: Restaurant Fischerhütte
+FACETTE: ALLTAG
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/Bruckenwasen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: Filshechtkopf (Mündung Fils in Neckar)
+  oeffnungsstart: Dienstag
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.75
 
 ---
 
-ENTITÄT: park
-BEZEICHNUNG: Landschaftspark Bruckenwasen
-QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_gastronomie
+BEZEICHNUNG: Café Steiner Am Fluss
+FACETTE: ALLTAG
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/Bruckenwasen.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  anlass_entstehung: Landesgartenschau 1998
-  lage: Neckarauen, gegenüberliegende Neckarseite
-  ausstattung: Spielplätze, Boulebahn, Dampfbahnanlage, Biergarten
-  funktion: Freizeitmöglichkeiten für Familie
-  zusatz_infrastruktur: Uferpromenade, Radwege
-  neubaugebiet_anschluss: Wohngebiet für ca. 600 Bewohner
-GUELTIG_AB: 1998
+  standort: historisches Jahnhaus im Landschaftspark
+  ausstattung: Küche, regelmäßige Kulturveranstaltungen
+  spezial_sommer: großer Biergarten unter alten Bäumen
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
-ENTITÄT: ereignis
-BEZEICHNUNG: Landesgartenschau
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Bouleclub Plochingen Le Cochonnet
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/Bruckenwasen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: Landschaftspark Bruckenwasen
+  anlage: Boulebahn
+  aktivitaet: regelmäßiges Trainieren der Vereinsmitglieder
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: vereinigung_freizeit
+BEZEICHNUNG: Bürgerinitiative Bruckenwasen
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/Bruckenwasen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  betreuung_seit: 1999
+  aktivitaet: hegt und pflegt Naherholungsgebiet
+  unterstuetzung: städtischer Bauhof
+  mannschaft: zwei Trupps
+  aktivitaetszeitraum: April bis Oktober
+  aktivitaetsfrequenz: fast jede Woche
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_kulturelle
+BEZEICHNUNG: Lange Kunstnacht
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/Freizeit+_+Kultur/KulturparkDettinger.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: alljährliches Event
+  standort: Kulturpark Dettinger
+  organisatoren: Künstler, Kulturamt der Stadt, Landratsamt Esslingen
+  aktivitaet: Künstler öffnen Ateliers
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: personage
+BEZEICHNUNG: Friedensreich Hundertwasser
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  profession: österreichischer Künstler
+  verbindung_plochingen: gestaltete Innenhof Fassade Hundertwasserhaus 1992
+  besonderheit: einzige Hundertwasser-Fassade wo nur Hundertwasser und Himmel sichtbar
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: personage
+BEZEICHNUNG: Tomi Ungerer
+FACETTE: FREIZEIT
+QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  profession: elsässischer Graphiker, Illustrator, Autor, Satiriker
+  verbindung_plochingen: gestaltete öffentliches Toilettenhaus les toilettes 2007
+  bekanntheit: berühmt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_kulturelle
+BEZEICHNUNG: Gemeinderat Plochingen
+FACETTE: POLITIK
+QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Sehenswuerdigkeiten.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: Altes Rathaus, Marktplatz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_bau
+BEZEICHNUNG: Heutiges Rathaus
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  bau_jahr: 1900
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum_stadtbereich
+BEZEICHNUNG: Stumpenhof
+FACETTE: LAGE
 QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  jahr: 1998
-  ort: Plochingen (Neckarauen)
-  ergebnis_infrastruktur: Landschaftspark Bruckenwasen
-GUELTIG_AB: 1998
-GUELTIG_BIS: 1998
+  typ: Stadtteil/oberer Stadtteil
+  entstehung: 1950er Jahre
+  zentrum: Teckplatz
+  topographie: Höhenlage
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum_stadtraum
+BEZEICHNUNG: Innenstadt Plochingen
+FACETTE: ALLTAG
+QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Fußgängerzone mit schönen Fachwerkhäusern und Hundertwasser-Wohnhaus
+  fokus: Marktplatz und Kirchberg
+  gebaeude: zahlreiche historische Gebäude und Fachwerkhäuser
+  atmosphaere: Flair mit verwinkelten Gassen und alten Wengerterhäusern
+  fokus_erbe: Weinbaugeschichte spürbar
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Omnibusbahnhof
+FACETTE: INFRA
+QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  qualitaet: ausgezeichneter Anschluss an ÖPNV
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Plochinger Dreieck
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  typ: Autobahnähnliches Bauwerk
+  beschreibung: Abzweigung B 313 Richtung Tübingen und Stockach von B 10
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Straßenbrücken Neckar
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  anzahl: zwei weitere Straßenbrücken + eine Fußgängerbrücke
+  beschreibung: überspannen den Neckar bei Plochingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Bahnstrecke Plochingen–Immendingen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  bahnhof_zugehoerigkeit: Plochingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Filstalbahn
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  strecke: Stuttgart nach Neu-Ulm
+  bahnhof_zugehoerigkeit: Plochingen
+  bedienung: Fernverkehrszüge, Regionalzüge, S-Bahn Stuttgart Linie S1
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Busverkehr Plochingen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  unternehmen: Fischle
+  linien: 8
+  rahmen: Verkehrs- und Tarifverbund Stuttgart (VVS)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Alltagsradrouten Plochingen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  netz: Radnetz Baden-Württemberg
+  verbindungen: Altbach-Esslingen, Wernau-Wendlingen, Reichenbach-Ebersbach-Uhingen-Göppingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Württemberger Weinradweg
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  strecke: Rottenburg am Neckar nach Niederstetten
+  verlauf_plochingen: mit Neckartal-Radweg identisch
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Neckartal-Radweg
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  typ: Landes-Radfernweg
+  strecke: Villingen-Schwenningen nach Mannheim
+  verlauf: durch Plochingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: industrie
+BEZEICHNUNG: Decathlon S.A.
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  standsart: Sporteinzelhandelskette
+  status_plochingen: Deutschlandzentrale
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: industrie
+BEZEICHNUNG: CeramTec GmbH
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  branche: Technische Keramik
+  status: Globalplayer
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: industrie
+BEZEICHNUNG: Robert Bosch GmbH
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  taetigkeitsfelder: Kfz-Prüftechnik, Training
+  status: Globalplayer
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: industrie
+BEZEICHNUNG: Schrott- und Metallhandel M. Kaatsch GmbH
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  branche: Recycling
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Gymnasium Plochingen
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  typ: allgemeinbildende Schule
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Realschule
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  typ: allgemeinbildende Schule
+  standort: Plochingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Grund- und Werkrealschule
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  typ: allgemeinbildende Schule
+  standort: Plochingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Förderschule
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  typ: spezialschule
+  standort: Plochingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Kindergärten
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  anzahl: 9
+  standort: Plochingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Musikzentrum Baden-Württemberg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 3. September 2021
+  funktion: Tagungshaus und Weiterbildungsakademie für Amateurmusik
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: GARP-Bildungszentrum
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  auftraggeber: IHK Region Stuttgart e.V.
+  funktion: Bildungszentrum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum_kulturelle
+BEZEICHNUNG: Württemberger Weinstraße
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: führt durch alle württembergische Weinregionen
+  verlauf: an vielen Sehenswürdigkeiten vorbei
+  verbindung: Plochingen liegt an der Strecke
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_kulturelle
+BEZEICHNUNG: Gotische Stadtkirche St. Blasius
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  bau_jahr: 1488
+  baustil: Gotik
+  rang: Wahrzeichen der Stadt Plochingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_kulturelle
+BEZEICHNUNG: Ottilienkapelle
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  bau_jahr: 1328
+  rang: ältestes Bauwerk Plochingens
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_kulturelle
+BEZEICHNUNG: Katholische Kirche St. Konrad
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  bau_jahr: 1929
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum_lage
+BEZEICHNUNG: Weinbergtürmle
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  typ: Aussichtsturm / Denkmal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: charakteristikum_lage
+BEZEICHNUNG: Aussichtsturm Stumpenhof
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  standort: Stumpenhof
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Parkbahn Neckarauen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Parkbahnanlage
+  laenge_km: 1,5
+  betrieb: Ostermontag bis Oktober, jeden Wochenende
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum_freizeit
+BEZEICHNUNG: Naturpark Bühleiche
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  standort: Stumpenhof
+  typ: Natur
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: personage_geschichte
+BEZEICHNUNG: Frank Buß
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  geburt: 1964
+  position: Bürgermeister
+  amtsantritt: 2008
+  status_derzeit: amtierend
+GUELTIG_AB: 2008
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: personage_geschichte
+BEZEICHNUNG: Eugen Beck
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  geburt: 1940
+  tod: 2022
+  position: Bürgermeister
+  amtszeit: 1969-2008
+  ehrung: Ehrenbürger
+GUELTIG_AB: 1969
+GUELTIG_BIS: 2008
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: stadtteil
-BEZEICHNUNG: Stumpenhof
-QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
+ENTITÄT: charakteristikum_partnerschaft
+BEZEICHNUNG: Partnerstädte
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
 EIGENSCHAFTEN:
-  meereshoehe: 398 m ü. NN
-  charakterisierung: Höhenstadtteil
-  entstehung: 1950er Jahre
-  zentrum: Teckplatz
-GUELTIG_AB: 1950
+  stadt_1: Landskrona, Schweden (seit 1971)
+  stadt_2: Zwettl, Österreich (seit 1993)
+  stadt_3: Oroszlány, Ungarn (seit 2010)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum_partnerschaft
+BEZEICHNUNG: Freundschaftliche Beziehungen
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  stadt_1: Luckau, Brandenburg (seit 1990)
+  stadt_2: Cividale del Friuli, Italien (seit 2003)
+  stadt_3: Svitavy, Tschechien (seit 1992)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_bau
+BEZEICHNUNG: Eigenbetrieb Wohnen
+FACETTE: INFRA
+QUELLE: https://www.plochingen.de/start/verwalten+_+gestalten/eigenbetriebe+der+stadt+plochingen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 2007
+  vorgaenger: Gemeinnützige Baugesellschaft Plochingen GmbH
+  aufgabe: Wohnungsversorgung, Bewirtschaftung und Verwaltung
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: stadtteil
-BEZEICHNUNG: Lettenäcker I
-QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur_bau
+BEZEICHNUNG: Eigenbetrieb Abwasserbeseitigung Plochingen
+FACETTE: INFRA
+QUELLE: https://www.plochingen.de/start/verwalten+_+gestalten/eigenbetriebe+der+stadt+plochingen.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: östliche Halbhöhenlage
-  erschliessung: Ende der 1970er Jahre
-GUELTIG_AB: 1970
+  aufgabe: Stadtentwässerung, Abwasserabeit, Abwasserreinigung
+  klaeranlagen_verbunden: Esslingen-Zell, Reichenbach
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: stadtteil
-BEZEICHNUNG: Lettenäcker II
-QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  lage: östliche Halbhöhenlage
-  erschliessung: Mitte der 1990er Jahre
-GUELTIG_AB: 1995
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: stadtteil
-BEZEICHNUNG: Musikerviertel
-QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  lage: oberhalb Kernstadt Richtung Schurwald
-  entstehung: ab 1930er Jahre
-GUELTIG_AB: 1930
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: stadtteil
-BEZEICHNUNG: Dornendreher
-QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  lage: oberhalb Kernstadt, anschließend an Höhenstadtteil Stumpenhof
-  entstehung: ab 1930er Jahre
-GUELTIG_AB: 1930
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: stadtteil
-BEZEICHNUNG: Hindenburg-/Panoramastraße
-QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  lage: oberhalb Kernstadt Richtung Schurwald
-  entstehung: ab 1930er Jahre
-GUELTIG_AB: 1930
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: zeitliche_periode
-BEZEICHNUNG: Römische Zeit
-QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zeitraum: 90-260 n.Chr.
-  kastellum_bau: um 90 n.Chr. (Cannstatt, Neckarlimes)
-  roesterstrasse_durch_plochingen: ja
-  roesterstrasse_herkunft: Kastell Cannstatt nach Kastell Köngen
-  roesterstrasse_verlauf: entlang rechtem Neckarufer, Plochingen, Filstal über Süßen/Heidenheim zur Donau
-  limes_vorverlagerung: 150 n.Chr. in Schwäbischen Wald bis Linie Öhringen-Lorch
-  befestigung: Wall und Graben
-  weitere_roesterstrasse: Köngen über Plochingen/Faurndau/Schurwald zu Kastell Lorch (Remstal)
-  weitere_roesterstrasse_2: Köngen über Fildern nach Cannstatt
-  roemische_villen_fund: Wernau (1811, südlich ansteigender Höhe), Deizisau (westlich), Altbach, vermutlich Kirchberg Plochingen
-GUELTIG_AB: 90
-GUELTIG_BIS: 260
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: zeitliche_periode
-BEZEICHNUNG: Alemannische Zeit
-QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erstwähnung_stamm: 213 n.Chr.
-  eroberung_neckarland: 260 n.Chr.
-  ursprung_name: Alemannen = Männerverband
-  herkunft_stammesbund: Vereinigung verschiedener sübischer Völkerschaften Mitteldeutschlands
-  unternehmung_charakter: planmäßige kolonisatorische Unternehmung
-  sippe_plochingen: Blocko
-  sippe_besiedlung: Feldmark, Dorf um "Vordere Gasse" (heutige Marktstraße)
-  gassen_entwicklung: Hintere Gasse (Bergstraße), Untere Gasse (Neckarstraße), Obere Gasse (obere Marktstraße)
-  sippenälteste_wohnsitz: Kirchberg
-  gruendung_datierung: 3. oder 4. Jahrhundert
-  erste_einwohner: ca. 100
-  organisationsform: Hundertschaften mit Sippenlandverteilung
-  namenbildung: Personenname Sippenältester + Silbe "-ingen"
-  expansion: Überquerung Rhein, Elsaß und Teile der Schweiz
-  hemmnis_expansion: römische Intervention
-  verbreitungsgebiet: feste Wohnsitze in deutschen Grenzgebieten
-GUELTIG_AB: 260
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: sippe
-BEZEICHNUNG: Sippe Blocko
-QUELLE: https://www.plochingen.de/start/erkunden+_+orientieren/Stadtportrait.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ethnizitaet: alemannisch
-  wohnsitz: Plochingen (Feldmark)
-  gruendung_ort: ca. 3./4. Jahrhundert
-GUELTIG_AB: 260
-IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_bau
+BEZEICHNUNG: Stadtwerke Plochingen
+FACETTE: INFRA
+QUELLE: https://www.plochingen.de/start/verwalten+_+gestalten/eigenbetriebe+der+stadt+plochingen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  aufgabe: Trinkwasserversorgung, Parkhäuser, Parkplätze
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum_wirtschaft
+BEZEICHNUNG: Weinanbau
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Plochingen | Wikipedia
+EIGENSCHAFTEN:
+  entwicklung: seit einigen Jahren wieder
+  lage_großlage: Weinsteige
+  bereich: Remstal-Stuttgart
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8

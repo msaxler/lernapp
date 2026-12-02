@@ -1,0 +1,51 @@
+{
+ "stufe": "stufe2-portraet",
+ "ort": "298-friedberg-bayern",
+ "prompt": "prompt-stufe2-v0.1.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5",
+  "claude-haiku-4-5-20251001"
+ ],
+ "eingabe_zeichen": 22430,
+ "token_ein": 1310800,
+ "token_aus": 17194,
+ "usage": {
+  "input_tokens": 54,
+  "cache_creation_input_tokens": 59990,
+  "cache_read_input_tokens": 1250756,
+  "output_tokens": 17194,
+  "output_tokens_details": {
+   "thinking_tokens": 8476
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 59990,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 6148,
+    "cache_read_input_tokens": 64930,
+    "cache_creation_input_tokens": 1962,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1962
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 1.7751862000000003,
+ "sekunden": 267,
+ "fehler": false,
+ "zeit": "2026-12-02T11:04:39"
+}

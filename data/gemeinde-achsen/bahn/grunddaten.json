@@ -1,5 +1,5 @@
 {
- "erzeugt": "2026-11-29",
+ "erzeugt": "2026-12-02",
  "katalog": [
   {
    "schluessel": "bundesland",
@@ -974,7 +974,44 @@
   "Vechelde: hoehe_m 74 (Wikidata P2044) gegen 82 (Altbestand geo.sqlite (GeoNames 2817813))",
   "Peine: geo.sqlite hat für Kreis 03157 kein Kennzeichen",
   "Peine: kfz PE (Wikidata P395) gegen PW (Altbestand staedte.json)",
-  "Peine: kfz PE (Wikidata P395) gegen PW (Altbestand kfz_kennzeichen.csv)"
+  "Peine: kfz PE (Wikidata P395) gegen PW (Altbestand kfz_kennzeichen.csv)",
+  "Ringsheim: einwohner 2810 (Wikidata P1082) gegen 2112 (Altbestand geo.sqlite (GeoNames 2846584))",
+  "Ringsheim: hoehe_m 225 (Wikidata P2044) gegen 169 (dewiki Infobox)",
+  "Ringsheim: hoehe_m 225 (Wikidata P2044) gegen 171 (Altbestand geo.sqlite (GeoNames 2846584))",
+  "Rust: einwohner 4874 (Wikidata P1082) gegen 3577 (Altbestand geo.sqlite (GeoNames 2842861))",
+  "Ettenheim: Wikidata P131 nennt „Landkreis Lahr“ ohne Enddatum, Infobox „Ortenaukreis“",
+  "Ettenheim: kfz OG (Wikidata P395) gegen TUT (Altbestand staedte.json)",
+  "Ettenheim: hoehe_m 193 (Wikidata P2044) gegen 173 (Altbestand staedte.json)",
+  "Ettenheim: hoehe_m 193 (Wikidata P2044) gegen 173 (Altbestand geo.sqlite (GeoNames 2928659))",
+  "Mahlberg: einwohner 5239 (Wikidata P1082) gegen 4421 (Altbestand geo.sqlite (GeoNames 2874486))",
+  "Mahlberg: kfz WOL (Wikidata P395) gegen TUT (Altbestand staedte.json)",
+  "Mahlberg: kfz WOL (Wikidata P395) gegen OG (Altbestand geo.sqlite (Kreis 08317))",
+  "Mahlberg: hoehe_m 180 (Wikidata P2044) gegen 191 (Altbestand staedte.json)",
+  "Mahlberg: hoehe_m 180 (Wikidata P2044) gegen 191 (Altbestand geo.sqlite (GeoNames 2874486))",
+  "Kippenheim: Wikidata P131 nennt „Landkreis Lahr“ ohne Enddatum, Infobox „Ortenaukreis“",
+  "Ottersweier: Wikidata P131 nennt „Landkreis Bühl“ ohne Enddatum, Infobox „Rastatt“",
+  "Ottersweier: kfz RA (Wikidata P395) gegen OG (Altbestand geo.sqlite (Kreis 08216))",
+  "Sinzheim: kfz RA (Wikidata P395) gegen OG (Altbestand geo.sqlite (Kreis 08216))",
+  "Muggensturm: kfz RA (Wikidata P395) gegen OG (Altbestand geo.sqlite (Kreis 08216))",
+  "Ettlingen: kfz KA (Wikidata P395) gegen FR (Altbestand staedte.json)",
+  "Ettlingen: hoehe_m 132 (Wikidata P2044) gegen 139 (Altbestand staedte.json)",
+  "Ettlingen: hoehe_m 132 (Wikidata P2044) gegen 139 (Altbestand geo.sqlite (GeoNames 2928615))",
+  "Weingarten: staedte.json führt den Namen mit Koordinaten 160 km entfernt",
+  "Weingarten: kfz KA (Wikidata P395) gegen RV (Altbestand geo.sqlite (Kreis 08436))",
+  "Weingarten: hoehe_m 144 (Wikidata P2044) gegen 115 (Altbestand geo.sqlite (GeoNames 2812197))",
+  "Knittlingen: kfz PF (Wikidata P395) gegen WT (Altbestand staedte.json)",
+  "Knittlingen: kfz PF (Wikidata P395) gegen WT (Altbestand geo.sqlite (Kreis 08236))",
+  "Maulbronn: kfz PF (Wikidata P395) gegen WT (Altbestand staedte.json)",
+  "Maulbronn: kfz PF (Wikidata P395) gegen WT (Altbestand geo.sqlite (Kreis 08236))",
+  "Illingen: kfz PF (Wikidata P395) gegen WT (Altbestand geo.sqlite (Kreis 08236))",
+  "Illingen: kfz PF (Wikidata P395) gegen ILL (Altbestand kfz_kennzeichen.csv)",
+  "Nellingen: geo.sqlite hat für Kreis 08425 kein Kennzeichen",
+  "Nersingen: kfz ILL (Wikidata P395) gegen NU (Altbestand geo.sqlite (Kreis 09775))",
+  "Horgau: geo.sqlite hat für Kreis 09772 kein Kennzeichen",
+  "Horgau: einwohner 2935 (Wikidata P1082) gegen 2459 (Altbestand geo.sqlite (GeoNames 2899048))",
+  "Diedorf: geo.sqlite hat für Kreis 09772 kein Kennzeichen",
+  "Mammendorf: geo.sqlite hat für Kreis 09179 kein Kennzeichen",
+  "Bergkirchen: hoehe_m 491 (Wikidata P2044) gegen 521 (dewiki Infobox)"
  ],
  "orte": [
   {
@@ -21502,6 +21539,855 @@
    }
   },
   {
+   "slug": "566-ringsheim",
+   "rolle": "ziel",
+   "name": "Ringsheim",
+   "einheit": "Gemeinde",
+   "wikidata": "Q557798",
+   "lat": 48.2475,
+   "lon": 7.77889,
+   "gemeindeschluessel": "08317113",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Ortenaukreis",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Baden-Württemberg",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 2810,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 2112,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2846584)",
+      "abweichend": true
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 11.31,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 248,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "OG",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "OG",
+      "quelle": "Altbestand geo.sqlite (Kreis 08317)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 225,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 169,
+      "quelle": "dewiki Infobox",
+      "abweichend": true
+     },
+     {
+      "wert": 171,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2846584)",
+      "abweichend": true
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Freiburg im Breisgau",
+       "km": 29
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "29 km nördlich von Freiburg im Breisgau (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Stuttgart",
+       "km": 119
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Haltepunkt Ringsheim/Europa-Park"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "77975"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "77975"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "07822"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 36.0,
+        "AfD": 16.3,
+        "SPD": 13.7,
+        "GRÜNE": 11.8,
+        "Die Linke": 6.3,
+        "FDP": 5.8
+       },
+       "wahlbeteiligung_prozent": 87.3,
+       "gueltige_zweitstimmen": 1622
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Pascal Weber",
+       "partei": "parteilos"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-12-02",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "567-rust",
+   "rolle": "ziel",
+   "name": "Rust",
+   "einheit": "Gemeinde",
+   "wikidata": "Q632924",
+   "lat": 48.26833,
+   "lon": 7.72778,
+   "gemeindeschluessel": "08317114",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Ortenaukreis",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Baden-Württemberg",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 4874,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 3577,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2842861)",
+      "abweichend": true
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 13.27,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 367,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "OG",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "OG",
+      "quelle": "Altbestand geo.sqlite (Kreis 08317)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 169,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 169,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 162,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2842861)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Freiburg im Breisgau",
+       "km": 32
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "32 km nördlich von Freiburg im Breisgau (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Stuttgart",
+       "km": 121
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "77977"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "77977"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "07822"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 35.1,
+        "AfD": 23.3,
+        "SPD": 13.9,
+        "GRÜNE": 9.0,
+        "Die Linke": 5.4,
+        "FDP": 5.0
+       },
+       "wahlbeteiligung_prozent": 83.6,
+       "gueltige_zweitstimmen": 2288
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Kai-Achim Klare",
+       "partei": "SPD"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-12-02",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "partnerstaedte": [
+     {
+      "wert": [
+       "Marlenheim"
+      ],
+      "quelle": "Wikidata P190"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "568-ettenheim",
+   "rolle": "ziel",
+   "name": "Ettenheim",
+   "einheit": "Stadt",
+   "wikidata": "Q506871",
+   "lat": 48.25556,
+   "lon": 7.81194,
+   "gemeindeschluessel": "08317026",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Ortenaukreis",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Baden-Württemberg",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 13670,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 13722,
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": 11995,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2928659)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 48.8,
+      "quelle": "Wikidata P2046"
+     },
+     {
+      "wert": 48.8,
+      "quelle": "Altbestand staedte.json"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 280,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "OG",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "TUT",
+      "quelle": "Altbestand staedte.json",
+      "abweichend": true
+     },
+     {
+      "wert": "OG",
+      "quelle": "Altbestand geo.sqlite (Kreis 08317)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 193,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 193,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 173,
+      "quelle": "Altbestand staedte.json",
+      "abweichend": true
+     },
+     {
+      "wert": 173,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2928659)",
+      "abweichend": true
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Freiburg im Breisgau",
+       "km": 29
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "29 km nördlich von Freiburg im Breisgau (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Stuttgart",
+       "km": 116
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "77949–77955"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "77955"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "07822"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 33.0,
+        "AfD": 19.2,
+        "SPD": 15.1,
+        "GRÜNE": 13.5,
+        "Die Linke": 5.3,
+        "FDP": 5.3
+       },
+       "wahlbeteiligung_prozent": 84.4,
+       "gueltige_zweitstimmen": 8618
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Bruno Metz"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-12-02",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "partnerstaedte": [
+     {
+      "wert": [
+       "Benfeld",
+       "Avelgem",
+       "Castelló d’Empúries"
+      ],
+      "quelle": "Wikidata P190"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "569-mahlberg",
+   "rolle": "ziel",
+   "name": "Mahlberg",
+   "einheit": "Stadt",
+   "wikidata": "Q532167",
+   "lat": 48.28694,
+   "lon": 7.81139,
+   "gemeindeschluessel": "08317073",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Ortenaukreis",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Baden-Württemberg",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 5239,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 5254,
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": 4421,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2874486)",
+      "abweichend": true
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 16.59,
+      "quelle": "Wikidata P2046"
+     },
+     {
+      "wert": 16.59,
+      "quelle": "Altbestand staedte.json"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 316,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "WOL",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "TUT",
+      "quelle": "Altbestand staedte.json",
+      "abweichend": true
+     },
+     {
+      "wert": "OG",
+      "quelle": "Altbestand geo.sqlite (Kreis 08317)",
+      "abweichend": true
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 180,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 180,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 191,
+      "quelle": "Altbestand staedte.json",
+      "abweichend": true
+     },
+     {
+      "wert": 191,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2874486)",
+      "abweichend": true
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Freiburg im Breisgau",
+       "km": 33
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "33 km nördlich von Freiburg im Breisgau (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Stuttgart",
+       "km": 115
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Orschweier"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "77972"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "77972"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "07825"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 29.4,
+        "AfD": 25.5,
+        "SPD": 14.8,
+        "GRÜNE": 9.8,
+        "Die Linke": 5.5
+       },
+       "wahlbeteiligung_prozent": 81.5,
+       "gueltige_zweitstimmen": 3007
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Alexander Schröder"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-12-02",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "570-kippenheim",
+   "rolle": "ziel",
+   "name": "Kippenheim",
+   "einheit": "Gemeinde",
+   "wikidata": "Q527898",
+   "lat": 48.29472,
+   "lon": 7.82139,
+   "gemeindeschluessel": "08317059",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Ortenaukreis",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Baden-Württemberg",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 5534,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 5040,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2890795)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 20.85,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 265,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "OG",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "OG",
+      "quelle": "Altbestand geo.sqlite (Kreis 08317)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 170,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 169,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 170,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 169,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2890795)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Freiburg im Breisgau",
+       "km": 33
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "33 km nördlich von Freiburg im Breisgau (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Stuttgart",
+       "km": 114
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "77971"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "77971"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "07825"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 30.3,
+        "AfD": 23.0,
+        "SPD": 16.2,
+        "GRÜNE": 10.1,
+        "Die Linke": 5.3
+       },
+       "wahlbeteiligung_prozent": 81.3,
+       "gueltige_zweitstimmen": 3155
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Matthias Gutbrod"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-12-02",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
    "slug": "13-lahr",
    "rolle": "ziel",
    "name": "Lahr",
@@ -21851,6 +22737,134 @@
      {
       "wert": "nein",
       "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "571-hohberg",
+   "rolle": "ziel",
+   "name": "Hohberg",
+   "einheit": "Gemeinde",
+   "wikidata": "Q533642",
+   "lat": 48.42389,
+   "lon": 7.90833,
+   "gemeindeschluessel": "08317047",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Ortenaukreis",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Baden-Württemberg",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 8143,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 28.95,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 281,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "OG",
+      "quelle": "Wikidata P395"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 179,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 179,
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Freiburg im Breisgau",
+       "km": 48
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "48 km nördlich von Freiburg im Breisgau (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Stuttgart",
+       "km": 101
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "77749"
+      ],
+      "quelle": "Wikidata P281"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "07808"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 35.4,
+        "AfD": 20.2,
+        "SPD": 13.8,
+        "GRÜNE": 10.9
+       },
+       "wahlbeteiligung_prozent": 86.5,
+       "gueltige_zweitstimmen": 5367
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Andreas Heck",
+       "partei": "CDU"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-12-02",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
      }
     ]
    }
@@ -22596,6 +23610,177 @@
    }
   },
   {
+   "slug": "572-ottersweier",
+   "rolle": "ziel",
+   "name": "Ottersweier",
+   "einheit": "Gemeinde",
+   "wikidata": "Q80571",
+   "lat": 48.67111,
+   "lon": 8.11083,
+   "gemeindeschluessel": "08216041",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Rastatt",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Rastatt",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Baden-Württemberg",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 6351,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 6441,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2855984)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 29.22,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 217,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "RA",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "OG",
+      "quelle": "Altbestand geo.sqlite (Kreis 08216)",
+      "abweichend": true
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 137,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 140,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 137,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 140,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2855984)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Karlsruhe",
+       "km": 43
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "43 km südwestlich von Karlsruhe (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Stuttgart",
+       "km": 79
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Ottersweier"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "77833"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "77833"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "07223"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 37.8,
+        "AfD": 19.8,
+        "SPD": 12.8,
+        "GRÜNE": 11.2,
+        "FDP": 5.2
+       },
+       "wahlbeteiligung_prozent": 83.3,
+       "gueltige_zweitstimmen": 3909
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Jürgen Pfetzer",
+       "partei": "CDU"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-12-02",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
    "slug": "15-buehl",
    "rolle": "ziel",
    "name": "Bühl",
@@ -22781,6 +23966,174 @@
      {
       "wert": "OG",
       "quelle": "Altbestand geo.sqlite (Kreis 08216)"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "573-sinzheim",
+   "rolle": "ziel",
+   "name": "Sinzheim",
+   "einheit": "Gemeinde",
+   "wikidata": "Q81210",
+   "lat": 48.76194,
+   "lon": 8.16694,
+   "gemeindeschluessel": "08216049",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Rastatt",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Rastatt",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Baden-Württemberg",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 11547,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 11078,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2831853)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 28.5,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 405,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "RA",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "OG",
+      "quelle": "Altbestand geo.sqlite (Kreis 08216)",
+      "abweichend": true
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 128,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 128,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 125,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2831853)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Karlsruhe",
+       "km": 33
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "33 km südwestlich von Karlsruhe (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Stuttgart",
+       "km": 74
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Sinzheim (bei Bühl)",
+       "Sinzheim Nord"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "76547"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "76547"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "07221"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 35.4,
+        "AfD": 20.7,
+        "SPD": 12.8,
+        "GRÜNE": 11.9,
+        "FDP": 5.6
+       },
+       "wahlbeteiligung_prozent": 84.3,
+       "gueltige_zweitstimmen": 7265
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Erik Ernst",
+       "partei": "CDU"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-12-02",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
      }
     ],
     "kueste": [
@@ -23203,6 +24556,177 @@
    }
   },
   {
+   "slug": "574-muggensturm",
+   "rolle": "ziel",
+   "name": "Muggensturm",
+   "einheit": "Gemeinde",
+   "wikidata": "Q80708",
+   "lat": 48.8725,
+   "lon": 8.27944,
+   "gemeindeschluessel": "08216033",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Rastatt",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Rastatt",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Baden-Württemberg",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 6103,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 6243,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2868807)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 11.55,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 528,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "RA",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "OG",
+      "quelle": "Altbestand geo.sqlite (Kreis 08216)",
+      "abweichend": true
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 122,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 116,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 122,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 116,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2868807)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Karlsruhe",
+       "km": 18
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "18 km südwestlich von Karlsruhe (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Stuttgart",
+       "km": 66
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Muggensturm",
+       "Muggensturm Badesee"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "76461"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "76461"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "07222"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 31.8,
+        "AfD": 22.4,
+        "SPD": 18.7,
+        "GRÜNE": 11.2
+       },
+       "wahlbeteiligung_prozent": 85.4,
+       "gueltige_zweitstimmen": 3858
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Johannes Kopp",
+       "partei": "SPD"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-12-02",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
    "slug": "33-durmersheim",
    "rolle": "ziel",
    "name": "Durmersheim",
@@ -23367,6 +24891,212 @@
      {
       "wert": [
        "Chennevières-sur-Marne"
+      ],
+      "quelle": "Wikidata P190"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "575-ettlingen",
+   "rolle": "ziel",
+   "name": "Ettlingen",
+   "einheit": "Stadt",
+   "wikidata": "Q14893",
+   "lat": 48.93333,
+   "lon": 8.4,
+   "gemeindeschluessel": "08215017",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Karlsruhe",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Karlsruhe",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Baden-Württemberg",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 38557,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 38578,
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": 38942,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2928615)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 56.74,
+      "quelle": "Wikidata P2046"
+     },
+     {
+      "wert": 56.75,
+      "quelle": "Altbestand staedte.json"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 680,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "KA",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "FR",
+      "quelle": "Altbestand staedte.json",
+      "abweichend": true
+     },
+     {
+      "wert": "KA",
+      "quelle": "Altbestand geo.sqlite (Kreis 08215)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 132,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 133,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 139,
+      "quelle": "Altbestand staedte.json",
+      "abweichend": true
+     },
+     {
+      "wert": 139,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2928615)",
+      "abweichend": true
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Karlsruhe",
+       "km": 8
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "8 km südlich von Karlsruhe (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Stuttgart",
+       "km": 59
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bruchhausen (bei Ettlingen)",
+       "Ettlingen Albgaubad",
+       "Ettlingen Erbprinz / Schloss",
+       "Ettlingen Neuwiesenreben",
+       "Ettlingen Spinnerei",
+       "Ettlingen Stadt",
+       "Ettlingen Wasen",
+       "Ettlingen West"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "76275"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "76275"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "07243"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 34.1,
+        "GRÜNE": 16.0,
+        "SPD": 15.4,
+        "AfD": 14.9,
+        "FDP": 6.1,
+        "Die Linke": 5.7
+       },
+       "wahlbeteiligung_prozent": 84.9,
+       "gueltige_zweitstimmen": 23872
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Johannes Arnold",
+       "partei": "parteilos"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-12-02",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "partnerstaedte": [
+     {
+      "wert": [
+       "Gattschina",
+       "Épernay",
+       "Clevedon",
+       "Löbau",
+       "Menfi",
+       "Middelkerke"
       ],
       "quelle": "Wikidata P190"
      }
@@ -23625,6 +25355,177 @@
        "Rhein"
       ],
       "quelle": "Altbestand staedte.json"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "576-weingarten-baden",
+   "rolle": "ziel",
+   "name": "Weingarten",
+   "einheit": "Gemeinde",
+   "wikidata": "Q550666",
+   "lat": 49.05139,
+   "lon": 8.53056,
+   "gemeindeschluessel": "08215090",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Karlsruhe",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Karlsruhe",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Baden-Württemberg",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 10582,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 9556,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2812197)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 29.38,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 360,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "KA",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "RV",
+      "quelle": "Altbestand geo.sqlite (Kreis 08436)",
+      "abweichend": true
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 144,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 144,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 115,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2812197)",
+      "abweichend": true
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Karlsruhe",
+       "km": 10
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "10 km nordöstlich von Karlsruhe (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Stuttgart",
+       "km": 56
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Weingarten (Baden)"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "76356"
+      ],
+      "quelle": "Wikidata P281"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "07244"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 32.3,
+        "GRÜNE": 18.1,
+        "SPD": 15.4,
+        "AfD": 14.5,
+        "FDP": 6.3,
+        "Die Linke": 5.8
+       },
+       "wahlbeteiligung_prozent": 86.3,
+       "gueltige_zweitstimmen": 6492
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Eric Bänziger"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-12-02",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "partnerstaedte": [
+     {
+      "wert": [
+       "Liverdun",
+       "Olesa de Montserrat"
+      ],
+      "quelle": "Wikidata P190"
      }
     ],
     "kueste": [
@@ -35674,6 +37575,539 @@
    }
   },
   {
+   "slug": "577-knittlingen",
+   "rolle": "ziel",
+   "name": "Knittlingen",
+   "einheit": "Stadt",
+   "wikidata": "Q80565",
+   "lat": 49.02389,
+   "lon": 8.75694,
+   "gemeindeschluessel": "08236033",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Enzkreis",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Baden-Württemberg",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 8138,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 8188,
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": 7454,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2887140)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 26.33,
+      "quelle": "Wikidata P2046"
+     },
+     {
+      "wert": 26.33,
+      "quelle": "Altbestand staedte.json"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 309,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "PF",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "WT",
+      "quelle": "Altbestand staedte.json",
+      "abweichend": true
+     },
+     {
+      "wert": "WT",
+      "quelle": "Altbestand geo.sqlite (Kreis 08236)",
+      "abweichend": true
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 196,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 196,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 190,
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": 190,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2887140)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Pforzheim",
+       "km": 16
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "16 km nördlich von Pforzheim (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Stuttgart",
+       "km": 41
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Knittlingen-Kleinvillars"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "75438"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "75438"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "07043"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 28.9,
+        "AfD": 26.0,
+        "SPD": 13.3,
+        "GRÜNE": 10.5,
+        "FDP": 5.8,
+        "Die Linke": 5.8
+       },
+       "wahlbeteiligung_prozent": 83.8,
+       "gueltige_zweitstimmen": 4656
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Alexander Kozel",
+       "partei": "Grüne"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-12-02",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "578-maulbronn",
+   "rolle": "ziel",
+   "name": "Maulbronn",
+   "einheit": "Stadt",
+   "wikidata": "Q80560",
+   "lat": 49.00028,
+   "lon": 8.81083,
+   "gemeindeschluessel": "08236038",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Enzkreis",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Baden-Württemberg",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 6371,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 6452,
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": 6817,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2872777)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 25.44,
+      "quelle": "Wikidata P2046"
+     },
+     {
+      "wert": 25.4,
+      "quelle": "Altbestand staedte.json"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 250,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "PF",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "WT",
+      "quelle": "Altbestand staedte.json",
+      "abweichend": true
+     },
+     {
+      "wert": "WT",
+      "quelle": "Altbestand geo.sqlite (Kreis 08236)",
+      "abweichend": true
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 251,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 251,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 247,
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": 247,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2872777)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Pforzheim",
+       "km": 15
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "15 km nordöstlich von Pforzheim (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Stuttgart",
+       "km": 36
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Bahnhof Maulbronn Stadt/Kloster",
+       "Bahnhof Maulbronn West"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "75433"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "75433"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "07043"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 29.0,
+        "AfD": 22.2,
+        "SPD": 15.4,
+        "GRÜNE": 13.4,
+        "FDP": 5.8,
+        "Die Linke": 5.7
+       },
+       "wahlbeteiligung_prozent": 85.5,
+       "gueltige_zweitstimmen": 3755
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Aaron Treut"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-12-02",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "579-illingen",
+   "rolle": "ziel",
+   "name": "Illingen",
+   "einheit": "Gemeinde",
+   "wikidata": "Q83230",
+   "lat": 48.95528,
+   "lon": 8.91889,
+   "gemeindeschluessel": "08236028",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Enzkreis",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Baden-Württemberg",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 7639,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 7205,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2896539)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 29.37,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 260,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "PF",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "WT",
+      "quelle": "Altbestand geo.sqlite (Kreis 08236)",
+      "abweichend": true
+     },
+     {
+      "wert": "ILL",
+      "quelle": "Altbestand kfz_kennzeichen.csv",
+      "abweichend": true
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 235,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 235,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 231,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2896539)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Pforzheim",
+       "km": 18
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "18 km nordöstlich von Pforzheim (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Stuttgart",
+       "km": 27
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Illingen (Württ)"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "75428"
+      ],
+      "quelle": "Wikidata P281"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "07042",
+       "07043"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 32.9,
+        "AfD": 22.8,
+        "SPD": 13.3,
+        "GRÜNE": 12.0,
+        "FDP": 6.7
+       },
+       "wahlbeteiligung_prozent": 85.9,
+       "gueltige_zweitstimmen": 4629
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Armin Pioch",
+       "partei": "Grüne"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-12-02",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "partnerstaedte": [
+     {
+      "wert": [
+       "Castelnovo ne’ Monti"
+      ],
+      "quelle": "Wikidata P190"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
    "slug": "97-vaihingen",
    "rolle": "ziel",
    "name": "Vaihingen an der Enz",
@@ -39322,6 +41756,193 @@
    }
   },
   {
+   "slug": "580-weilheim-teck",
+   "rolle": "ziel",
+   "name": "Weilheim an der Teck",
+   "einheit": "Stadt",
+   "wikidata": "Q80678",
+   "lat": 48.615,
+   "lon": 9.53861,
+   "gemeindeschluessel": "08116070",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Esslingen",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Esslingen",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Baden-Württemberg",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 10007,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 9887,
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": 9634,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2812509)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 26.51,
+      "quelle": "Wikidata P2046"
+     },
+     {
+      "wert": 26.51,
+      "quelle": "Altbestand staedte.json"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 377,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 385,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 384,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 385,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 383,
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": 383,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2812509)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Reutlingen",
+       "km": 28
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "28 km nordöstlich von Reutlingen (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Stuttgart",
+       "km": 32
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "ersterwaehnung": [
+     {
+      "wert": 769,
+      "quelle": "Wikidata P1249"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "73235"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "73235"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "07023"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 36.3,
+        "AfD": 18.7,
+        "SPD": 13.7,
+        "GRÜNE": 11.5,
+        "FDP": 6.3
+       },
+       "wahlbeteiligung_prozent": 84.8,
+       "gueltige_zweitstimmen": 5847
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Johannes Züfle",
+       "partei": "parteilos"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-12-02",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "partnerstaedte": [
+     {
+      "wert": [
+       "Neustadt in Sachsen"
+      ],
+      "quelle": "Wikidata P190"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "ES",
+      "quelle": "Altbestand staedte.json"
+     },
+     {
+      "wert": "ES",
+      "quelle": "Altbestand geo.sqlite (Kreis 08116)"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
    "slug": "277-aichelberg",
    "rolle": "ziel",
    "name": "Aichelberg",
@@ -41073,6 +43694,137 @@
    }
   },
   {
+   "slug": "581-drackenstein",
+   "rolle": "ziel",
+   "name": "Drackenstein",
+   "einheit": "Gemeinde",
+   "wikidata": "Q81158",
+   "lat": 48.55694,
+   "lon": 9.67861,
+   "gemeindeschluessel": "08117016",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Göppingen",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Göppingen",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Baden-Württemberg",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 430,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 5.68,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 76,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "GP",
+      "quelle": "Wikidata P395"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 741,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 729,
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Ulm",
+       "km": 29
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "29 km nordwestlich von Ulm (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Stuttgart",
+       "km": 45
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "73345"
+      ],
+      "quelle": "Wikidata P281"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "07335"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 38.2,
+        "AfD": 23.6,
+        "SPD": 12.5,
+        "BSW": 5.1
+       },
+       "wahlbeteiligung_prozent": 87.9,
+       "gueltige_zweitstimmen": 296
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Roland Lang"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-12-02",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ]
+   }
+  },
+  {
    "slug": "106-geislingen",
    "rolle": "ziel",
    "name": "Geislingen an der Steige",
@@ -41420,6 +44172,167 @@
       },
       "quelle": "dewiki Infobox",
       "stand": "2026-10-08",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "582-nellingen",
+   "rolle": "ziel",
+   "name": "Nellingen",
+   "einheit": "Gemeinde",
+   "wikidata": "Q540835",
+   "lat": 48.54194,
+   "lon": 9.79139,
+   "gemeindeschluessel": "08425084",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Alb-Donau-Kreis",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Baden-Württemberg",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 2056,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 1873,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2866561)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 35.78,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 57,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "UL",
+      "quelle": "Wikidata P395"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 684,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 691,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 684,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 691,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2866561)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Ulm",
+       "km": 22
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "22 km nordwestlich von Ulm (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "Stuttgart",
+       "km": 52
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Oppingen"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "89191"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "89191"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "07337"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CDU",
+       "anteile_prozent": {
+        "CDU": 43.5,
+        "AfD": 26.3,
+        "SPD": 7.2,
+        "GRÜNE": 6.4,
+        "FDP": 5.9
+       },
+       "wahlbeteiligung_prozent": 88.9,
+       "gueltige_zweitstimmen": 1412
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Christoph Jung"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-12-02",
       "hinweis": "zeitabhängig; Aktualität nicht geprüft"
      }
     ],
@@ -42342,6 +45255,186 @@
       "quelle": "dewiki Infobox",
       "stand": "2026-10-13",
       "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "583-nersingen",
+   "rolle": "ziel",
+   "name": "Nersingen",
+   "einheit": "Gemeinde",
+   "wikidata": "Q514223",
+   "lat": 48.42889,
+   "lon": 10.12194,
+   "gemeindeschluessel": "09775134",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Neu-Ulm",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Neu-Ulm",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Bayern",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 9725,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 9177,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2866473)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 24.28,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 401,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "ILL",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": "NU",
+      "quelle": "Altbestand geo.sqlite (Kreis 09775)",
+      "abweichend": true
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 465,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 465,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 462,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2866473)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Ulm",
+       "km": 10
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "10 km östlich von Ulm (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "München",
+       "km": 112
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "ersterwaehnung": [
+     {
+      "wert": 1143,
+      "quelle": "Wikidata P1249"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Nersingen"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "89278"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "89278"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "07308"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CSU",
+       "anteile_prozent": {
+        "CSU": 38.1,
+        "AfD": 21.6,
+        "SPD": 12.5,
+        "GRÜNE": 8.0
+       },
+       "wahlbeteiligung_prozent": 85.5,
+       "gueltige_zweitstimmen": 5726
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Fabian Sniatecki",
+       "partei": "CSU"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-12-02",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "partnerstaedte": [
+     {
+      "wert": [
+       "Reichenau"
+      ],
+      "quelle": "Wikidata P190"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
      }
     ]
    }
@@ -43406,6 +46499,160 @@
    }
   },
   {
+   "slug": "584-horgau",
+   "rolle": "ziel",
+   "name": "Horgau",
+   "einheit": "Gemeinde",
+   "wikidata": "Q532260",
+   "lat": 48.4,
+   "lon": 10.68333,
+   "gemeindeschluessel": "09772159",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Augsburg",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Augsburg",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Bayern",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 2935,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 2459,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2899048)",
+      "abweichend": true
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 26.47,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 111,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "A",
+      "quelle": "Wikidata P395"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 465,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 465,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 466,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2899048)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Augsburg",
+       "km": 16
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "16 km westlich von Augsburg (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "München",
+       "km": 72
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "86497"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "86497"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "08294"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CSU",
+       "anteile_prozent": {
+        "CSU": 40.2,
+        "AfD": 18.1,
+        "GRÜNE": 12.2,
+        "SPD": 10.6,
+        "FREIE WÄHLER": 5.4
+       },
+       "wahlbeteiligung_prozent": 88.7,
+       "gueltige_zweitstimmen": 2051
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Matthias Mahler",
+       "partei": "Bürgerverein Rothtal"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-12-02",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
    "slug": "293-dinkelscherben",
    "rolle": "ziel",
    "name": "Dinkelscherben",
@@ -43878,6 +47125,168 @@
       },
       "quelle": "dewiki Infobox",
       "stand": "2026-10-13",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "585-diedorf",
+   "rolle": "ziel",
+   "name": "Diedorf",
+   "einheit": "Markt",
+   "wikidata": "Q506614",
+   "lat": 48.35,
+   "lon": 10.76667,
+   "gemeindeschluessel": "09772130",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Augsburg",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Augsburg",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Bayern",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 10634,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 10006,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2937553)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 33.29,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 319,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "A",
+      "quelle": "Wikidata P395"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 478,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 485,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 494,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2937553)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Augsburg",
+       "km": 10
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "10 km westlich von Augsburg (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "München",
+       "km": 64
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Diedorf (Schwab)"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "86420"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "86420"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "0821",
+       "08238"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CSU",
+       "anteile_prozent": {
+        "CSU": 41.2,
+        "AfD": 16.7,
+        "GRÜNE": 13.4,
+        "SPD": 11.5
+       },
+       "wahlbeteiligung_prozent": 87.8,
+       "gueltige_zweitstimmen": 6870
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Andreas Müller",
+       "partei": "Wir für Diedorf"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-12-02",
       "hinweis": "zeitabhängig; Aktualität nicht geprüft"
      }
     ],
@@ -45647,6 +49056,167 @@
    }
   },
   {
+   "slug": "586-mammendorf",
+   "rolle": "ziel",
+   "name": "Mammendorf",
+   "einheit": "Gemeinde",
+   "wikidata": "Q252426",
+   "lat": 48.2,
+   "lon": 11.15,
+   "gemeindeschluessel": "09179136",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Fürstenfeldbruck",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Fürstenfeldbruck",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Bayern",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 5068,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 4540,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2874006)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 21.22,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 239,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "FFB",
+      "quelle": "Wikidata P395"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 536,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 536,
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": 536,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2874006)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "Augsburg",
+       "km": 27
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "27 km südöstlich von Augsburg (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "München",
+       "km": 32
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Mammendorf Bahnhof"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "82291"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "82291"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "08145"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CSU",
+       "anteile_prozent": {
+        "CSU": 39.4,
+        "AfD": 16.1,
+        "GRÜNE": 14.5,
+        "SPD": 10.4
+       },
+       "wahlbeteiligung_prozent": 87.6,
+       "gueltige_zweitstimmen": 3179
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Josef Heckl",
+       "partei": "Bürgergemeinschaft Mammendorf"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-12-02",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
    "slug": "304-mammendorf",
    "rolle": "ziel",
    "name": "Mammendorf",
@@ -46119,6 +49689,174 @@
       },
       "quelle": "dewiki Infobox",
       "stand": "2026-10-13",
+      "hinweis": "zeitabhängig; Aktualität nicht geprüft"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "587-bergkirchen",
+   "rolle": "ziel",
+   "name": "Bergkirchen",
+   "einheit": "Gemeinde",
+   "wikidata": "Q514940",
+   "lat": 48.25,
+   "lon": 11.36667,
+   "gemeindeschluessel": "09174113",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Dachau",
+      "quelle": "dewiki Infobox"
+     },
+     {
+      "wert": "Landkreis Dachau",
+      "quelle": "Wikidata P131"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Bayern",
+      "quelle": "dewiki Infobox"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 7636,
+      "quelle": "Wikidata P1082",
+      "stand": "2025-12-31"
+     },
+     {
+      "wert": 6955,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2950340)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 59.96,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 127,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "DAH",
+      "quelle": "Wikidata P395"
+     },
+     {
+      "wert": [
+       "PAF",
+       "DAH"
+      ],
+      "quelle": "Altbestand geo.sqlite (Kreis 09174)"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 491,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 521,
+      "quelle": "dewiki Infobox",
+      "abweichend": true
+     },
+     {
+      "wert": 509,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2950340)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "München",
+       "km": 20
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "20 km nordwestlich von München (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "München",
+       "km": 20
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "Haltepunkt Bachern"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "plz": [
+     {
+      "wert": [
+       "85232"
+      ],
+      "quelle": "Wikidata P281"
+     },
+     {
+      "wert": [
+       "85232"
+      ],
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ],
+    "vorwahl": [
+     {
+      "wert": [
+       "08131"
+      ],
+      "quelle": "Wikidata P473"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CSU",
+       "anteile_prozent": {
+        "CSU": 48.0,
+        "AfD": 18.7,
+        "GRÜNE": 8.7,
+        "SPD": 7.5
+       },
+       "wahlbeteiligung_prozent": 89.9,
+       "gueltige_zweitstimmen": 5137
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "Summe aller Urnen- und Briefwahlbezirke der Gemeinde"
+     }
+    ],
+    "buergermeister": [
+     {
+      "wert": {
+       "name": "Dagmar Wagner"
+      },
+      "quelle": "dewiki Infobox",
+      "stand": "2026-12-02",
       "hinweis": "zeitabhängig; Aktualität nicht geprüft"
      }
     ],
@@ -46862,6 +50600,137 @@
        "Muro Lucano"
       ],
       "quelle": "Wikidata P190"
+     }
+    ],
+    "kueste": [
+     {
+      "wert": "nein",
+      "quelle": "Altbestand geo.sqlite"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "588-pasing",
+   "rolle": "ziel",
+   "name": "Pasing",
+   "einheit": "Ortsteil von München",
+   "wikidata": "Q256731",
+   "lat": 48.15,
+   "lon": 11.45,
+   "gemeindeschluessel": "09162000",
+   "eigenschaften": {
+    "landkreis": [
+     {
+      "wert": "Stadtkreis München",
+      "quelle": "Wikidata P131",
+      "hinweis": "gilt für die Gemeinde München, nicht für den Stadtteil allein"
+     }
+    ],
+    "bundesland": [
+     {
+      "wert": "Bayern",
+      "quelle": "über die Gemeinde",
+      "hinweis": "gilt für die Gemeinde München, nicht für den Stadtteil allein"
+     }
+    ],
+    "einwohner": [
+     {
+      "wert": 35728,
+      "quelle": "Wikidata P1082",
+      "stand": "2014-08-14"
+     },
+     {
+      "wert": 35728,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2855334)"
+     }
+    ],
+    "flaeche_km2": [
+     {
+      "wert": 1074.0,
+      "quelle": "Wikidata P2046"
+     }
+    ],
+    "dichte_ew_km2": [
+     {
+      "wert": 33,
+      "quelle": "berechnet aus Einwohner und Fläche"
+     }
+    ],
+    "kfz": [
+     {
+      "wert": "MUC",
+      "quelle": "Wikidata P395",
+      "hinweis": "gilt für die Gemeinde München, nicht für den Stadtteil allein"
+     }
+    ],
+    "hoehe_m": [
+     {
+      "wert": 527,
+      "quelle": "Wikidata P2044"
+     },
+     {
+      "wert": 527,
+      "quelle": "Altbestand geo.sqlite (GeoNames 2855334)"
+     }
+    ],
+    "naechste_grossstadt": [
+     {
+      "wert": {
+       "name": "München",
+       "km": 9
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern"
+     }
+    ],
+    "lage": [
+     {
+      "wert": "9 km westlich von München (Luftlinie, Ortsmitte zu Stadtmitte)",
+      "quelle": "berechnet aus Koordinaten"
+     }
+    ],
+    "km_landeshauptstadt": [
+     {
+      "wert": {
+       "name": "München",
+       "km": 9
+      },
+      "quelle": "berechnet aus Koordinaten (Wikidata, staedte.json)"
+     }
+    ],
+    "ersterwaehnung": [
+     {
+      "wert": 763,
+      "quelle": "Wikidata P1249"
+     }
+    ],
+    "bahnhof": [
+     {
+      "wert": [
+       "München Pasing Wende Ost"
+      ],
+      "quelle": "Wikidata (Bahnhöfe mit P131 = Ort)",
+      "hinweis": "Liste nicht gesichert vollständig"
+     }
+    ],
+    "wahl_btw25": [
+     {
+      "wert": {
+       "staerkste_partei": "CSU",
+       "anteile_prozent": {
+        "CSU": 29.4,
+        "GRÜNE": 23.5,
+        "SPD": 15.3,
+        "AfD": 9.3,
+        "Die Linke": 8.9,
+        "FDP": 6.1
+       },
+       "wahlbeteiligung_prozent": 84.3,
+       "gueltige_zweitstimmen": 780916
+      },
+      "quelle": "Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich)",
+      "stand": "2025-02-23",
+      "hinweis": "gilt für die Gemeinde München, nicht für den Stadtteil allein"
      }
     ],
     "kueste": [

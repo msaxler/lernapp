@@ -1,0 +1,51 @@
+{
+ "stufe": "stufe2-portraet",
+ "ort": "01-kenzingen",
+ "prompt": "prompt-stufe2-v0.1.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5",
+  "claude-haiku-4-5-20251001"
+ ],
+ "eingabe_zeichen": 20181,
+ "token_ein": 779884,
+ "token_aus": 14913,
+ "usage": {
+  "input_tokens": 30,
+  "cache_creation_input_tokens": 60870,
+  "cache_read_input_tokens": 718984,
+  "output_tokens": 14913,
+  "output_tokens_details": {
+   "thinking_tokens": 5844
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 60870,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 5826,
+    "cache_read_input_tokens": 66406,
+    "cache_creation_input_tokens": 1366,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1366
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 1.5695617999999998,
+ "sekunden": 176,
+ "fehler": false,
+ "zeit": "2026-12-02T03:18:07"
+}

@@ -1,0 +1,1650 @@
+ID: 575-ettlingen/001
+ENTITÄT: ort
+FACETTE: LAGE
+EIGENSCHAFTEN:
+  name: Ettlingen
+  land: Baden-Württemberg
+  lage: südlich von Karlsruhe, Übergang der Rheinebene in den nördlichen Schwarzwald
+  portalgemeinde_des: Naturpark Schwarzwald Mitte/Nord
+  teil_von: Albtal
+  fluss: Alb (mündet in den Rhein)
+  nachbargemeinden: Karlsruhe, Waldbronn, Karlsbad, Marxzell, Malsch, Durmersheim, Rheinstetten
+  rang_einwohner: zweitgrößte Stadt des Landkreises Karlsruhe (nach Bruchsal)
+  funktion: Mittelzentrum für die umliegenden Gemeinden
+  status: Große Kreisstadt seit 1. Januar 1966
+  status_früher: Amtsstadt (ab 1535)
+  stadtteile_seit_reform_1970er: Bruchhausen, Ettlingenweier, Oberweier, Schluttenbach, Schöllbronn, Spessart
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1
+---
+ID: 575-ettlingen/002
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  ersterwähnung: 788 als Ediningom (Schenkungsurkunde Kloster Weißenburg)
+  ersterwähnung_als_stadt: 1192 (wahrscheinlich, durch Kaiser Heinrich VI.)
+  bestaetigung_stadtrecht: 1234 (Kaiser Friedrich II., Urkunde für Markgraf)
+  stadtelevation_grund: Stauferzeit
+  markgraf_hermann_v: 1219 belehnt
+  stadt_renamed_spalte: von Ediningom (788) → Etiningem (ab 1143) → Ettenigen (1234) → Etiningen (13. Jh.) → Ettliningen (ab 1288) → Ettelingen (ab 1358) → Etlingen (ab 1370) → Ettlingen (ab 1532)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 575-ettlingen/003
+ENTITÄT: burg_schloss
+BEZEICHNUNG: Markgräfliches Schloss / Barockschloss Ettlingen
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  beschreibung: Das Schloss ist Hauptsehenswürdigkeit der Stadt
+  geschichte: Beginn mit Bau einer Burg notwendig nach Stadterhebung (wahrscheinlich 1192); Markgrafen von Baden seit 1219 im Besitz; Bergfried aus Zeit des Ausbaus durch Markgrafen erhalten
+  renaissanceschloss_bauzeit: gegen 1600
+  renaissanceschloss_grund: Demonstration der Macht gegenüber Durlacher Haus nach Aufteilung der Markgrafschaft Baden 1535
+  zerstoerung: 1689 im Pfälzischen Erbfolgekrieg von Truppen Ludwigs XIV. niedergebrannt
+  barockschloss_bauzeit: 1727-1733
+  barockschloss_initiatorin: Markgräfin Sibylla Augusta (Witwe des Markgrafen Ludwig Wilhelm von Baden)
+  barockschloss_zweck: Witwensitz der Markgräfin
+  barockschloss_hofbaumeister: Johann Michael Ludwig Rohrer
+  barockschloss_besonderheit: Bergfried integriert (um zwei Geschosse gekürzt, im Innenhof noch erkennbar)
+  nutzung_1733_bis: Niedergang nach Tod der Markgräfin im Jahr 1733
+  nutzung_gaestehaus: danach
+  nutzung_1812_ab: Militärhospital und Uniformarsenal
+  nutzung_1871_ab: Unterbringung preußische Unteroffiziersschule
+  nutzung_1912_ab: Besitz der Stadt Ettlingen
+  nutzung_heute: Sitz Ettlinger Museum, Konzertsaal (Asamsaal), Veranstaltungsort
+  bedeutung_fuer_ort: Kulturelles Flaggschiff und Highlight der Stadt
+GUELTIG_AB: 1727
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.97
+---
+ID: 575-ettlingen/004
+ENTITÄT: schlosskapelle
+BEZEICHNUNG: Schlosskapelle / Asamsaal
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  beschreibung: Ehemalige Schlosskapelle, heute Asamsaal genannt
+  nutzung_heute: vor allem als Konzertsaal
+  kunsthöhepunkt: Ausgestaltung des Barock
+  freskogestal: Cosmas Damian Asam (1686-1739), großer Meister des Spätbarocks
+  freskoinhalt: Legende und Leben des heiligen Nepomuk
+GUELTIG_AB: 1727
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 575-ettlingen/005
+ENTITÄT: personage_historisch
+BEZEICHNUNG: Markgräfin Sibylla Augusta
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  lebensdaten: 1675-1733
+  status: Witwe des Markgrafen Ludwig Wilhelm von Baden
+  amtszeit: 1727 bis Tod 1733
+  verdienst: Wiederaufbau des Schlosses als Barockanlage nach Zerstörung
+  wohnsitz: Schloss Ettlingen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 575-ettlingen/006
+ENTITÄT: personage_historisch
+BEZEICHNUNG: Cosmas Damian Asam
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  lebensdaten: 1686-1739
+  profession: Barockmaler, großer Meister des Spätbarocks
+  werk_ettlingen: Gestaltung Fresco Schlosskapelle (Legende und Leben des heiligen Nepomuk)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 575-ettlingen/007
+ENTITÄT: schlossfestspiele
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  beschreibung: Kulturelles Flaggschiff und Highlight der Stadt Ettlingen
+  zeitraum: Juni bis August, jeden Sommer
+  ort: Innenhof des Barockschlosses
+  seit: 1979 (erste Schlossfestspiele)
+  programm: Musiktheater, Schauspiel, Kinder- & Jugendtheater, klassische und moderne Stücke
+  besonderheit: Überdachung des Schlosshofes sorgt für wetterunabhängiges Sommertheater
+  bedeutung_fuer_ort: überregional bekannt, Anziehungspunkt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.97
+---
+ID: 575-ettlingen/008
+ENTITÄT: kirche
+BEZEICHNUNG: St. Martin
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  beschreibung: Katholische Pfarrkirche, älteste Kirche der Stadt
+  wiederaufbau_bauzeit: 1732/1733
+  geschichte_untergrund: Steht über römischem Bad, 2000-jährige Geschichte
+  fundament: auf römischen Ruinen aus 2. Jahrhundert
+  turm_unterer_teil: romanisch, 12. Jahrhundert
+  turm_gotischer_achteckiger_Teil: 14. Jahrhundert
+  turm_behelmung: 1715 im Barock
+  chor: gotisch, 15. Jahrhundert
+  chor_erweiterung: 1733 mit barockem Langhaus erweitert
+  westfassade: Plastik des Heiligen und markgräfliches Allianzwappen
+  orgel: Brüder Stieffell (Söhne des Johann Ferdinand Balthasar Stieffell)
+  deckengemälde: Emil Wachter, 1988, 812 m²
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 575-ettlingen/009
+ENTITÄT: kirche
+BEZEICHNUNG: Herz-Jesu-Kirche
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  bauzeit: 1902-1906
+  stil: neoromanisch
+  architekt: Johannes Schroth (Leiter des Erzbischöflichen Bauamts Karlsruhe)
+  turmhoehe: knapp 70 Meter, höchstes Gebäude in Ettlingen
+  besonderheit: Vierungskuppel 1990 von Clemens Hillebrand ausgemalt
+  gründer: Ludwig Albert (Pfarrer, 1891 ernannt zum Bau betraut)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 575-ettlingen/010
+ENTITÄT: kirche
+BEZEICHNUNG: St. Dionysius (Ettlingenweier)
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Ettlingenweier
+EIGENSCHAFTEN:
+  beschreibung: Bedeutendstes Bauwerk Ettlingenweiers, schon von weitem erkennbar als Wahrzeichen
+  besonderheit: Beheimatet barocken Hauptaltar der Schlosskirche des Ettlinger Schlosses
+  altar_geschichte: Nach Säkularisation Anfang 19. Jh. erst nach Kuppenheim dann nach Ettlingenweier gebracht
+  altar_bedeutung: einzig erhaltene Mobilie der Schlosskirche
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/011
+ENTITÄT: kirche
+BEZEICHNUNG: Johannesgemeinde / Johanneskirche (evangelisch)
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  beschreibung: älteste protestantische Kirche Ettlingens
+  gruendung_geistlicher: 1848
+  kirche_seit: 1869
+  begruendung: Zunahme der zugezogenen Protestanten seit 19. Jahrhundert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/012
+ENTITÄT: stadtteil
+BEZEICHNUNG: Bruchhausen
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Bruchhausen
+EIGENSCHAFTEN:
+  charakteristikum: größter Stadtteil von Ettlingen
+  flaeche: 412 ha
+  einwohner_1969: 3725
+  einwohner_2023: 5013
+  beurteilung_wachstum: 35 Prozent Steigerung 1969-2023
+  eingemeindung: 1. Oktober 1974
+  widerstand: lange Wehrte sich gegen Eingemeindung
+  buergermeister_frueherer: Franz Kühn (bemühte sich, Selbstständigkeit zu erhalten, Fokus auf Bürger)
+  geschichte: Übergang von Landgemeinde zu Arbeiterdorf zu moderner Wohngemeinde früher und konsequenter als andere
+  besonderheit: Über 800-jährige Geschichte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 575-ettlingen/013
+ENTITÄT: stadtteil
+BEZEICHNUNG: Ettlingenweier
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Ettlingenweier
+EIGENSCHAFTEN:
+  flaeche: 503 ha
+  einwohner_1969: 2222
+  einwohner_2023: 2853
+  beurteilung_wachstum: 28 Prozent Steigerung 1969-2023
+  eingemeindung: 1. Oktober 1974
+  ersterwähnung: um 1110 als Owenswiler (Hirsauer Codex als Schenkung an Kloster)
+  geschichte_markgrafen: frühen 13. Jahrhundert an Markgrafen von Baden
+  verwaltungsgebilde: 1307 Stab Weiter (mit Bruchhausen und Oberweier) als Verwaltungseinheit
+  stab_weiter_dauer: bis ins 19. Jahrhundert
+  verhandlung_grund: Gemeinde hatte frühes Interesse am Zusammenschluss, aber immer wieder Verzögerungen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 575-ettlingen/014
+ENTITÄT: stadtteil
+BEZEICHNUNG: Oberweier
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Oberweier
+EIGENSCHAFTEN:
+  flaeche: 413 ha
+  einwohner_1969: 1194
+  einwohner_2023: 1496
+  beurteilung_wachstum: 25 Prozent Steigerung 1969-2023
+  eingemeindung: 1. Oktober 1974
+  verhandlung_haltung: zunächst abwartend, später aktiv mit Nachbargemeinden und Ettlingen verhandelt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 575-ettlingen/015
+ENTITÄT: stadtteil
+BEZEICHNUNG: Schluttenbach
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Schluttenbach
+EIGENSCHAFTEN:
+  charakteristikum: kleinster Stadtteil von Ettlingen
+  flaeche: 172 ha
+  einwohner_1969: 484
+  einwohner_2023: 828
+  beurteilung_wachstum: 71 Prozent Steigerung 1969-2023 (höchste unter allen Stadtteilen)
+  eingemeindung: 1. Oktober 1974
+  widerstand: alle Versuche und Bemühungen um Selbstständigkeit
+  namensvariante: "Sensenbach" (Zweitname, laut Sage)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 575-ettlingen/016
+ENTITÄT: stadtteil
+BEZEICHNUNG: Schöllbronn
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Schöllbronn
+EIGENSCHAFTEN:
+  charakteristikum: größter Höhenstadtteil von Ettlingen
+  flaeche: 688 ha
+  einwohner_1969: 1914
+  einwohner_2023: 2827
+  beurteilung_wachstum: 48 Prozent Steigerung 1969-2023
+  eingemeindung: 1. Oktober 1974
+  widerstand: Gemeinde gab sich alle Mühe ihre Selbstständigkeit zu behalten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 575-ettlingen/017
+ENTITÄT: stadtteil
+BEZEICHNUNG: Spessart
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Spessart
+EIGENSCHAFTEN:
+  flaeche: 445 ha
+  einwohner_1969: 1799
+  einwohner_2023: 2772
+  beurteilung_wachstum: 54 Prozent Steigerung 1969-2023
+  eingemeindung: 1. März 1972 (erste Ortschaft, die sich mit Ettlingen zusammenschloss, Beginn der Neubildung)
+  lage: in den Bergen des Schwarzwaldes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 575-ettlingen/018
+ENTITÄT: denkmal
+BEZEICHNUNG: Zwangsarbeitermahnmal
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  beschreibung: Erinnert an Zwangsarbeiter während des Nationalsozialismus
+  einweihung: 8. September 2019
+  ort: Friedhof der Kernstadt hinter der Aussegnungshalle (zusätzlich zu früheren Namenstafeln und Sandsteinkreuzen)
+  umfang_opfer: über 3000 Menschen
+  herkunft_nationen: 13 Nationen
+  opfer_frauen: 800 Frauen
+  status_opfer: Kriegsgefangene und Ausländer als Fremdarbeiter zur Zwangsarbeit
+  herkunftslaender_hauptquelle: Frankreich und Sowjetunion
+  berufe: Landwirtschaft, Forstwirtschaft, Handel und Handwerk, Stadtverwaltung, private Haushalte
+  nutzbringer: 250 Ettlinger Unternehmen profitierten vom Einsatz
+  design: Welthalbkugel mit brennendem Europa in Rot, schwarzer Marker zeigt Ettlingens Position, 13 schwarze Linien verbinden die Herkunftsländer
+  inschrift: "Unrecht niemals vergessen!"
+  initiator: Thomas Fedrow (ehemaliger Bürgermeister), Ettlinger Bündnis gegen Rassismus und Neonazis
+  arbeitsgruppe: Dieter Behringer, Monika Engelhardt-Behringer, Axel Hildinger, Johannes Jakubeit (Stadtgeschichtliche Kommission), Gerhard Laier (Deutsch-Russische-Gesellschaft), Wolfgang Weber (Deutscher Gewerkschaftsbund), Stadtarchiv und Stadtbauamt
+  architekt_entwurf: Johannes Jakubeit
+  kuenstler_umsetzung: Hannelore Langhans (Karlsruhe)
+  bedeutung_fuer_ort: Gedenkstätte, Mahnung an Vergangenheit
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+---
+ID: 575-ettlingen/019
+ENTITÄT: kunstfigur
+BEZEICHNUNG: Dohletreppler
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  beschreibung: Neckname der Ettlinger, entstammt einer örtlichen Sage
+  material: Lindenholz
+  erschaffung_jahr: 2026
+  kuenstler: Rudi Bannwarth (bekannter Ettlinger Holzschnitzkünstler)
+  initiator_idee: Harald Fehrer (bekannter Filmemacher, Mitglied der Geschichtswerkstatt Ettlingen)
+  foerderer: Dieter Stöcklin, Josef Jilg
+  unterstuetzer: Dr. Erwin Vetter (ehemaliger Oberbürgermeister und Ehrenbürger, moralische und ideelle Unterstützung)
+  ort_aufstellung: Foyer des Verwaltungsgebäudes des Quartiers Alte Feuerwehr
+  aufstellungsdatum: 10. Juli 2026
+  zweck: Vermittlung der örtlichen Heimatgeschichte und des Brauchtums
+  sage_ursprung: Zeiten als Abwässer in muldenförmigen Gräben (Gräwe oder Gräwele) flossen, mit Stein- und Eisenplatten (Dohlen) abgedeckt
+  sage_erkaerung: Jungen und Alte spazierten gern auf den Dohlen, männliche Kirchgänger trippelten sonntags vor und nach dem Gottesdienst, Buben mit Holzschuhen machten gewaltigen Lärm
+  namensvariante_doehlenaze: Deutung von Ignaz (Taufname nach Ignatius von Loyola, Gründer Jesuitenorden) + Dohlen
+  jesuitenkloster: existierte 1663-1773 in Ettlingen, aber keine Häufung von Namen Ignaz nachweisbar
+  sage_quelle: Ludwig Bopp (1931)
+  figurencharakteristika: junger Mann mit Schülermütze, blauer Jacke, Schulranzen, holzbeschuhtes Bein mit Schwung beim Niederfall, dynamische Bewegung eingefangen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 575-ettlingen/020
+ENTITÄT: museum
+BEZEICHNUNG: Museum Ettlingen
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  ort: Schloss
+  bestand: Stadtgeschichte mit Archäologie, Schlossgeschichte in barocken Sälen, Städtische Galerie, Sonderausstellungen
+  programme: breites Veranstaltungsprogramm
+  bedeutung_fuer_ort: Sitz des Museums
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/021
+ENTITÄT: museum
+BEZEICHNUNG: Museum am Lauerturm
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  beschreibung: Museumsraum am Lauerturm
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 575-ettlingen/022
+ENTITÄT: museum
+BEZEICHNUNG: Art Ettlingen
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  beschreibung: Kunstmuseum in Ettlingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 575-ettlingen/023
+ENTITÄT: brunnen
+BEZEICHNUNG: Georgsbrunnen
+FACETTE: LAGE
+EIGENSCHAFTEN:
+  bauzeit: 1494
+  stil: spätgotisch
+  ort: Marktplatz
+  wappen_auf_brunnenschaft: Österreich (vorne), Baden-Sponheim (rechts), Ettlingen (links), Trier (hinten)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/024
+ENTITÄT: brunnen
+BEZEICHNUNG: Delphinbrunnen
+FACETTE: LAGE
+EIGENSCHAFTEN:
+  ort: Schlossinnenhof
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 575-ettlingen/025
+ENTITÄT: brunnen
+BEZEICHNUNG: Narrenbrunnen
+FACETTE: LAGE
+EIGENSCHAFTEN:
+  bauzeit: 1549
+  stil: Renaissancebrunnen
+  besonderheit: Portrait des Hofnarren Hans von Singen auf Brunnenschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/026
+ENTITÄT: statue
+BEZEICHNUNG: Nepomukstatue
+FACETTE: LAGE
+EIGENSCHAFTEN:
+  bauzeit: 1724
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 575-ettlingen/027
+ENTITÄT: gebaeude
+BEZEICHNUNG: Rathaus
+FACETTE: LAGE
+EIGENSCHAFTEN:
+  bauzeit: 1737/1738
+  bestandteil: Rathausturm
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/028
+ENTITÄT: turm
+BEZEICHNUNG: Rathausturm
+FACETTE: LAGE
+EIGENSCHAFTEN:
+  beschreibung: Ehemaliges Stadttor
+  aufstockung_bauzeit: 1737/1739
+  aufstockung: Achteck und barocke Behelmung
+  verbindung: mit dem Rathaus verbunden
+  nutzung: trägt Kriegerdenkmal von Oskar Kiefer mit Namenstafeln gefallener Ettlinger aus dem Ersten Weltkrieg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/029
+ENTITÄT: turm
+BEZEICHNUNG: Lauerturm
+FACETTE: LAGE
+EIGENSCHAFTEN:
+  beschreibung: Erhalten von der Stadtbefestigung
+  wappenvorstufe: Zinnenturm (später als Lauerturm auf Kopf gestellt auf Weisung des Markgrafen 1402)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/030
+ENTITÄT: turm
+BEZEICHNUNG: Bismarckturm
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  ort: Rand des Wattkopfs
+  seit: 1901
+  bedeutung_fuer_ort: Aussichtspunkt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 575-ettlingen/031
+ENTITÄT: gebaeude_historisch
+BEZEICHNUNG: Obere Papiermühle
+FACETTE: LAGE
+EIGENSCHAFTEN:
+  beschreibung: Fachwerkbau mit Mansarddach
+  bauzeit: 1791
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 575-ettlingen/032
+ENTITÄT: gebaeude_historisch
+BEZEICHNUNG: Erbprinz
+FACETTE: LAGE
+EIGENSCHAFTEN:
+  beschreibung: Hotel-Restaurant, stadtbildprägend
+  besonderheit: zur Straße gelegener Teil ist ältester Gebäudekomplex und heute Weinstube
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 575-ettlingen/033
+ENTITÄT: gebaeude_kulturell
+BEZEICHNUNG: Künstlerhaus Wilhelmshöhe
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  gruendung: 1898 als Kurhotel
+  nutzung_1920er_1930er: Sportinternat, Olympiastützpunkt in den 1930ern
+  nutzung_1941: geheimes Reservelazarett
+  nutzung_wk2: Hauptverbandsplatz für Schwerstverwundete
+  nutzung_seit_1980er: Künstlerhaus, wichtige Beiträge zur Kultur Ettlingens
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/034
+ENTITÄT: bad
+BEZEICHNUNG: Albgaubad
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  beschreibung: Freibad mit Bahnhaltestelle (Ettlingen Albgaubad)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 575-ettlingen/035
+ENTITÄT: park
+BEZEICHNUNG: Horbachpark
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  historie: zur Landesgartenschau 1988 im Süden der Stadt angelegt
+  flaeche: größere Fläche mit Wasserlauf und See
+  nutzung_heute: Spaziergänger und Modellbootfans
+  besonderheit: Spieleschrank (Digitalisierungsprojekt mit Chayns)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/036
+ENTITÄT: park
+BEZEICHNUNG: Rosengarten
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  historie: zur Landesgartenschau 1988 angelegt
+  ort: ehemaliges Gartengelände am markgräflichen Schloss
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 575-ettlingen/037
+ENTITÄT: park
+BEZEICHNUNG: Watthaldenpark
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  beschreibung: kleinerer Park mit Teich und vielen alten Bäumen
+  lage: östliche Richtung, versteckt
+  veranstaltung: Watthalden-Festival mit Musik (einmal jährlich an Sommerwochenende)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 575-ettlingen/038
+ENTITÄT: park
+BEZEICHNUNG: Alter Friedhof / Friedhofs-Erholungsfläche
+FACETTE: LAGE
+EIGENSCHAFTEN:
+  ort: hinter Herz-Jesu-Kirche
+  geschichte: früher Friedhof der Stadt
+  nutzung_heute: Erholungsfläche
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 575-ettlingen/039
+ENTITÄT: park
+BEZEICHNUNG: Ettlinger Stadtpark
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  bestandteil: Springbrunnen (zum Anlass der Landesgartenschau gebaut)
+  beete: kunstvoll bepflanzte Beete der Stadtgärtner
+  anbindung: direkter Anschluss zur Albtalbahn
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/040
+ENTITÄT: wanderweg
+BEZEICHNUNG: Saumweg
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  beschreibung: Fernwanderweg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 575-ettlingen/041
+ENTITÄT: wanderweg
+BEZEICHNUNG: Moosalbweg
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  beschreibung: Themenweg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 575-ettlingen/042
+ENTITÄT: wanderweg
+BEZEICHNUNG: Bergdörfer Grenzweg
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  beschreibung: Wanderweg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 575-ettlingen/043
+ENTITÄT: wanderweg
+BEZEICHNUNG: Badischer Jakobusweg (nördlicher Teil)
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  beschreibung: Fernwanderweg mit nördlichem Teil durch Ettlingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 575-ettlingen/044
+ENTITÄT: wanderweg
+BEZEICHNUNG: Badischer Jakobusweg (mittlerer Teil)
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  beschreibung: Fernwanderweg mit mittlerem Teil durch Ettlingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 575-ettlingen/045
+ENTITÄT: wanderweg
+BEZEICHNUNG: Völkersbacher Rundweg (Weitblickwandern)
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  beschreibung: Rundweg mit Weitblickwandern-Konzept
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 575-ettlingen/046
+ENTITÄT: persoenlichkeit_ehrenbuerger
+BEZEICHNUNG: Dr. Erwin Vetter
+FACETTE: POLITIK
+EIGENSCHAFTEN:
+  lebensjahr: geb. 1937
+  status: Ehrenbürger seit 1987, ehemaliger Oberbürgermeister
+  verdienste: maßgeblich an Neubildung der Stadt Ettlingen beteiligt, Planung und Durchführung der Altstadtsanierung
+  aktivitaet_heute: aktiver Teil der Gemeinde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/047
+ENTITÄT: persoenlichkeit_ehrenbuerger
+BEZEICHNUNG: Kurt Müller-Graf
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  lebensjahr: 1913-2013
+  status: Ehrenbürger seit 2008
+  verdienste: erster Intendant und Mitinitiator der Ettlinger Schlossfestspiele, leidenschaftlicher Schauspieler, machte Schlossfestspiele über lokale Grenzen bekannt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/048
+ENTITÄT: persoenlichkeit_ehrenbuerger
+BEZEICHNUNG: Hugo Rimmelspacher
+FACETTE: POLITIK
+EIGENSCHAFTEN:
+  lebensjahr: 1906-1986
+  status: Ehrenbürger seit 1974, Oberbürgermeister
+  amtszeit_dauer: 26 Jahre
+  verdienste: Engagement für Partnerschaften mit Épernay und Middelkerke, wertvolle Aufbauarbeiten nach Zweitem Weltkrieg
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/049
+ENTITÄT: persoenlichkeit_ehrenbuerger
+BEZEICHNUNG: Joseph Rummel
+FACETTE: POLITIK
+EIGENSCHAFTEN:
+  lebensjahr: 1876-1964
+  status: Ehrenbürger seit 1955
+  aktivitaet_ettlingen: kurze Zeit in Ettlingen, blieb Stadt in guter Erinnerung
+  karriere: Pfarrer, später Erzbischof von New Orleans
+  verdienste: nach beiden Weltkriegen Spendsammlungen für Ettlinger Bürger, aktiv gegen Rassentrennung
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/050
+ENTITÄT: persoenlichkeit_ehrenbuerger
+BEZEICHNUNG: Karl Albiker
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  lebensjahr: 1878-1961
+  status: Ehrenbürger seit 1951
+  profession: bekannter Bildhauer
+  aktivitaet_ettlingen: mehrfach als Künstler tätig
+  akademische_laufbahn: Professor an verschiedenen hochangesehenen Kunstakademien
+  wirkung: Kunstschaffen in ganz Deutschland anerkannt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/051
+ENTITÄT: persoenlichkeit_historisch
+BEZEICHNUNG: Ludwig Albert
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  lebensjahr: 1847-1923
+  status: Ehrenbürger 1921
+  amtszeit_pfarrer: 1891 Pfarrer in Ettlingen
+  verdienste: mit Bau der Herz-Jesu-Kirche betraut, errichtete verschiedene soziale und caritative Einrichtungen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/052
+ENTITÄT: persoenlichkeit_historisch
+BEZEICHNUNG: Florian Buhl
+FACETTE: WIRTSCHAFT
+EIGENSCHAFTEN:
+  lebensjahr: 1826-1910
+  status: Ehrenbürger 1905
+  verdienste: bei Arbeitern der Papierfabrik Gebrüder Buhl angesehen, setzte sich für ihre Sorgen ein, baute Fabrik weiter aus
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/053
+ENTITÄT: persoenlichkeit_historisch
+BEZEICHNUNG: Rudolf Buhl
+FACETTE: WIRTSCHAFT
+EIGENSCHAFTEN:
+  lebensjahr: 1857-1941
+  status: Ehrenbürger 1922
+  verdienste: als Firmeneigentümer Papierfabrik Gebrüder Buhl, Mitglied Bürgerausschuss und Gemeinderat, beeinflusste Stadtentwicklung, 30-jährige Amtszeit
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/054
+ENTITÄT: persoenlichkeit_historisch
+BEZEICHNUNG: Wilhelm Lorenz
+FACETTE: WIRTSCHAFT
+EIGENSCHAFTEN:
+  lebensjahr: 1842-1926
+  status: Ehrenbürger 1919
+  aktivitaet: 1890 erwarb Blechwarenfabrik (eine der bekanntesten Firmen der Stadt)
+  verdienste: während Lebensmittelkrise nach Erstem Weltkrieg versorgte Bevölkerung mit Nahrungsmitteln, ließ Arbeiterwohnungen bauen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/055
+ENTITÄT: persoenlichkeit_historisch
+BEZEICHNUNG: Helmuth Gietz
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  lebensjahr: 1911-1993
+  status: Ehrenbürger 1986
+  verdienste: unter seiner Führung wurde der Erbprinz in der kulinarischen Fachwelt bekannt, soziales Engagement, Gastmahle für Hilfsbedürftige
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/056
+ENTITÄT: persoenlichkeit_historisch
+BEZEICHNUNG: Anton Bell
+FACETTE: BILDUNG
+EIGENSCHAFTEN:
+  lebensjahr: 1815-1904
+  status: Ehrenbürger 1882 (zu 50. Dienstjubiläum)
+  aktivitaet: Unterlehrer Lehrerseminar Ettlingen, lehrte Musik, leitete Chor des Gesangsvereins Liedertafel
+  amtszeit: seit 1835
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/057
+ENTITÄT: persoenlichkeit_historisch
+BEZEICHNUNG: Karl Hofheinz
+FACETTE: BILDUNG
+EIGENSCHAFTEN:
+  lebensjahr: 1839-1917
+  status: Ehrenbürger 1904
+  aktivitaet: über 40 Jahre unterrichtete an Gemeinschaftsschule, Organist und Leiter Kirchenchor evangelische Gemeinde
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/058
+ENTITÄT: persoenlichkeit_historisch
+BEZEICHNUNG: Friedrich Kücherer
+FACETTE: BILDUNG
+EIGENSCHAFTEN:
+  lebensjahr: 1827-1900
+  status: Ehrenbürger 1896
+  aktivitaet: unterrichtete an Gewerbeschule und höherer Bürgerschule, 40-jährige Tätigkeit
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/059
+ENTITÄT: personage_historisch
+BEZEICHNUNG: Paul von Hindenburg
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  lebensjahr: 1847-1934
+  status: Ehrenbürger 1933 (heute kritische Distanz der Stadt)
+  aktivitaet_wk1: Generalfeldmarschall und Chef des Generalstabes
+  aktivitaet_weimar: Reichspräsident
+  bemerkung: Ehrenbürgerwürde nicht abererkannt nach 1945 wegen Dolchstoßlegende, Auflösung Reichstag, Ernennung Hitler, aber Stadt nimmt kritische Distanz zur Ehrenbürgerwürde
+IST_VERMUTLICH_AKTUELL: true (Status bleibt, aber kritisch)
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/060
+ENTITÄT: personage_historisch
+BEZEICHNUNG: Wolfgang Lorch
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  lebensjahr: 1940-2014
+  status: Ehrenbürger 2014
+  verdienste: Rektor Anne-Frank-Realschule, begnadeter Heimatforscher, viele Publikationen und Artikel über Ettlinger Geschichte
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/061
+ENTITÄT: personage_historisch
+BEZEICHNUNG: Helma Hofmeister-Jakubeit
+FACETTE: SOZIALES
+EIGENSCHAFTEN:
+  lebensjahr: geb. 1941
+  status: Ehrenbürger 2023
+  verdienste: umfangreiches und langjähriges Wirken um die Stadt, Altenpflege und Hospiz, grundlegend beim Aufbau Hospizarbeit Ettlingen und Landkreis Karlsruhe, Gründungsmitglied Förderverein Hospiz Ettlingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/062
+ENTITÄT: persoenlichkeit_historisch
+BEZEICHNUNG: Augustin Kast
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  lebensjahr: 1876-1950
+  status: Ehrenbürger 1947
+  aktivitaet: 1922 Pfarrer nach Ettlingen, linderte Lebensmittelkrise, gründete Bau- und Spargenossenschaft Alba
+  verdienste: schrieb Aufsätze über Stadtgeschichte, Forschungen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/063
+ENTITÄT: persoenlichkeit_historisch
+BEZEICHNUNG: Karl Springer
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  lebensjahr: 1871-1950
+  status: Ehrenbürger 1931
+  verdienste: Weinhändler, leidenschaftlicher Heimatforscher Ettlinger Geschichte, umfangreiche Forschungen und Publikationen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/064
+ENTITÄT: persoenlichkeit_historisch
+BEZEICHNUNG: Rudolf Plank
+FACETTE: WISSENSCHAFT
+EIGENSCHAFTEN:
+  lebensjahr: 1886-1973
+  status: Ehrenbürger 1960
+  verdienste: wertvolle Forschungsarbeit Entwicklung Gefrierverfahren zur Lebensmittelkonservierung, maßgeblich Wiederaufbau Technische Hochschule Karlsruhe nach Krieg
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/065
+ENTITÄT: persoenlichkeit_historisch
+BEZEICHNUNG: Mathias Schach
+FACETTE: BILDUNG
+EIGENSCHAFTEN:
+  lebensjahr: 1800-1874
+  status: erster Ehrenbürger von Ettlingen
+  aktivitaet: Oberlehrer Lehrerseminar und städtische Knabenschule
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/066
+ENTITÄT: persoenlichkeit_historisch
+BEZEICHNUNG: Joseph Schleinkofer
+FACETTE: POLITIK
+EIGENSCHAFTEN:
+  lebensjahr: 1821-1904
+  status: Ehrenbürger 1894
+  aktivitaet: Gerichtsnotar, 20-jährige Tätigkeit, soziales Engagement im Bürgerausschuss
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/067
+ENTITÄT: event
+BEZEICHNUNG: Marktfest
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  zeitpunkt: letztes Augustwochenende
+  ort: historische Altstadt
+  beschreibung: die meisten Ettlinger Vereine präsentieren sich
+  besucher: 30.000-40.000 jährlich
+  bedeutung_fuer_ort: regional sehr bekannte Veranstaltung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/068
+ENTITÄT: event
+BEZEICHNUNG: Kunsthandwerkermarkt / Kunst und Handwerk
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  zeitpunkt: 07.11. + 08.11.2026
+  ort: Schlossgartenhalle, Schloss (EG, 1. OG), Schlosshof
+  aussteller: über 100 Kunsthandwerker
+  angebot: handgefertigte Unikate, Schmuck, Mode, Accessoires, Glas, Keramik, Holzarbeiten, Papeterie, Kunst, Duftkreationen, dekorative Stücke
+  besonderheit: Vorführungen und Einblicke in verschiedene Handwerke
+  verpflegung: Schreberjugend Ettlingen im Schlosscafé Rohrersaal mit herbstlichen Köstlichkeiten
+  eintritt: frei
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 575-ettlingen/069
+ENTITÄT: event
+BEZEICHNUNG: Fasnacht / Karnevalsumzüge
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  zeitpunkt: jährlich
+  orte: Ettlingen Innenstadt (größter Fastnachtsumzug), Schöllbronn, Spessart
+  besucher_hauptumzug: bis zu 20.000 Zuschauer
+  organisationen: 10 ortsansässige Narrenvereine in Narrenvereinigung Ettlingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/070
+ENTITÄT: event
+BEZEICHNUNG: Watthalden-Festival
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  zeitpunkt: einmal jährlich an Sommerwochenende
+  ort: Watthaldenpark
+  musik: verschiedenste Richtungen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 575-ettlingen/071
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Eisenbahn Ettlingen West
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  strecke: Bahnstrecke Mannheim–Basel
+  bedienung: Linien S 71, RB41, RB44
+  bedeutung_fuer_ort: Hauptbahnhof an Eisenbahnnetz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/072
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Albtalbahn
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  strecke_von_bis: Karlsruhe nach Bad Herrenalb
+  stationen_ettlingen: Neuwiesenreben, Wasen, Erbprinz, Stadt, Albgaubad, Spinnerei
+  bedienung: Linien S 1, S 11, S 12
+  besonderheit_seitenbahn: Ettlinger Seitenbahn verbindet Bahnhof Ettlingen West mit Bahnhof Ettlingen Stadt, nur saisonal einzelne Reisezüge
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/073
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Wattkopftunnel
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  beschreibung: bergmännisch vorgetriebener Tunnel
+  seit: 1994
+  fachleute: österreichische Fachleute
+  route: Straße aus dem Schwarzwald von Bad Herrenalb durch das Albtal
+  funktion: führt an Stadt vorbei
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/074
+ENTITÄT: persoenlichkeit_stadtteil
+BEZEICHNUNG: Franz Kühn
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Bruchhausen
+EIGENSCHAFTEN:
+  lebensjahr: 1919-2000
+  status: Ehrenbürger von Bruchhausen 1978
+  aktivitaet: lange Jahre Bürgermeister Bruchhausen, nach Neubildung Ortsvorsteher Bruchhausen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/075
+ENTITÄT: persoenlichkeit_stadtteil
+BEZEICHNUNG: Josef Diebold
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Oberweier
+EIGENSCHAFTEN:
+  lebensjahr: 1880-1973
+  status: Ehrenbürger von Oberweier 1970
+  profession: gelernter Maurer
+  verdienste: Hilfe beim Wiederaufbau der durch Krieg beschädigten Kirche und Ehrenmal, Bau des Friedhofs und der Leichenhalle
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/076
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Historischer Stadtrundgang
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  stationen: 26 Stationen durch die historische Altstadt
+  beschreibung: Erläuterungstafeln an Gebäuden in Kombination mit Broschüre erzählen Geschichte Ettlingens
+  sprachen: Englisch und Französisch zusätzlich
+  zugaenglichkeit: alle imposanten Sehenswürdigkeiten bequem zu Fuß erreichbar
+  bestandteile: Schlossinnenhof mit Delphinbrunnen, Rathaus mit Rathausturm, Weißenberger Hof, Albwehr
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/077
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Audiotour Historischer Stadtrundgang
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  tourstopps: 25 in der Altstadt
+  dauer: 60 Minuten
+  laenge: 1,5 km
+  route_start: Barockschloss
+  route_ende: Albbrücke mit dem Heiligen Nepomuk
+  besonderheit: barrierefrei und kinderwagenfreundlich
+  sprachen: deutsch, französisch, englisch
+  platform: kostenfreie App guidable (Apple Store oder Google Play)
+  unterstuetzer: Stadt Ettlingen mit Unterstützung von guidable.com
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/078
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Tour de Bruchhausen
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: Bruchhausen
+EIGENSCHAFTEN:
+  beschreibung: Entdeckungstour durch Bruchhausen
+  route: über Felder und Wiesen, durch Wald, entlang des Buchtzigsees
+  highlights: abendliche Sonnenuntergänge, seltene und bekannte Tiere, urwüchsiger Schilfgürtel des Malscher Landgrabens
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/079
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Historischer Rundgang Ettlingenweier
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: Ettlingenweier
+EIGENSCHAFTEN:
+  stationen: 18 Stationen durch Stadtteil
+  highlights: Fachwerkhäuser, Rathaus, Kirche St. Dionysius geben Einblick in Geschichte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/080
+ENTITÄT: infrastruktur_archive
+BEZEICHNUNG: Stadtarchiv Ettlingen
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  aufgaben: öffentliche Informationseinrichtung, Sicherung und Zugänglichkeit von Unterlagen mit Bezug zu Ettlingen
+  bestaende: von Stadtverwaltung entstandene Unterlagen, Nachlässe, Schriftsammlungen, Medien (Dias, Fotos, Pläne, Plakate)
+  zugang: Online-Findbuch für Einsicht mit detaillierten Beschreibungen
+  archivarin: Christiane Pechwitz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/081
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Geschichtswerkstatt Ettlingen
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  seit: 2022
+  kooperation: Volkshochschule, Museum, Stadtarchiv Ettlingen
+  aktivitaet: geschichtsinteressierte Bürger erarbeiten in Projekten geschichtliche Ereignisse
+  mitgliedschaft: kostenlos und unverbindlich
+  bedingung: Ergebnisse mit Öffentlichkeit teilen
+  treffen: dienstags 16-18 Uhr im Stadtarchiv Ettlingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/082
+ENTITÄT: infrastruktur_medien
+BEZEICHNUNG: Podcast "Ettlingen: 50 Jahre, 6 Stadtteile, 1 Stadt"
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  thema: Neubildung der Stadt Ettlingen vor 50 Jahren und Geschichte der einzelnen Stadtteile
+  erstausstrahlung_ab: 7. Mai 2024
+  plattformen: Spotify, iTunes, Castbox, Podcaster.de
+  ersteller: Christiane Pechwitz (Stadtarchivarin)
+  unterstuetzer: Stadtarchiv-Team, Musikschule
+  struktur: erste Folge Gemeindereform, danach jeder Stadtteil mit eigener Folge, letzte Folge über Resultate
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 575-ettlingen/083
+ENTITÄT: infrastruktur_medien
+BEZEICHNUNG: Podcast "Santé & Broschd"
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  thema: 70. Städtepartnerschaftsjubiläum zwischen Ettlingen und Épernay
+  content: Geschichte der Städtepartnerschaft und Personen, die dazu beigetragen haben
+  plattformen: Spotify, iTunes, Podcaster.de
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/084
+ENTITÄT: infrastruktur_medien
+BEZEICHNUNG: Podcast "digi.talk"
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  thema: Digitalisierung in Ettlingen
+  projekte: verschiedene Digitalisierungsprojekte und Partner
+  moderatorin: Marie-Claire Grethler (Mitglied Digiteam Ettlingen, Digitalisierungskoordinatorin), Christiane Pechwitz (Stadtarchivarin)
+  plattformen: Spotify, Castbox, Podcaster.de
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/085
+ENTITÄT: persoenlichkeit_kulturell
+BEZEICHNUNG: Rudi Bannwarth
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  profession: Ettlinger Holzschnitzkünstler / Bildhauer
+  werk: Dohletreppler-Figur (2026)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/086
+ENTITÄT: persoenlichkeit_kulturell
+BEZEICHNUNG: Harald Fehrer
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  profession: bekannter Filmemacher
+  aktivitaet: Mitglied der Geschichtswerkstatt Ettlingen
+  idee: Erstellung einer Dohletreppler-Figur zur Heimatgeschichtsvermittlung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/087
+ENTITÄT: persoenlichkeit_kulturell
+BEZEICHNUNG: Karl Hofer
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  lebensjahr: 1878 Karlsruhe
+  profession: Maler und Bildhauer
+  verw_ettlingen: Werke in Städtischer Galerie im Museum Ettlingen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 575-ettlingen/088
+ENTITÄT: persoenlichkeit_kulturell
+BEZEICHNUNG: Oskar Kiefer
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  lebensjahr: 1874-1938
+  geburtsort: Offenburg
+  verbindung_ettlingen: stammte aus Ettlingen, verbrachte meiste Zeit seines Lebens dort
+  werk: Anti-Kriegsdenkmal am Ettlinger Rathausturm
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/089
+ENTITÄT: persoenlichkeit_kulturell
+BEZEICHNUNG: Berthold Waßmer
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  lebensjahr: 1886-1969
+  profession: Kirchenmusiker
+  aktivitaet_ettlingen: meiste Zeit Organist und Dirigent Herz-Jesu-Kirche, schrieb Chorwerke
+  werk: Weihnachtsmesse (opus 60)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/090
+ENTITÄT: persoenlichkeit_stadtteil_ehrenbuerger
+BEZEICHNUNG: Josef Alois Fettig
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: Schöllbronn
+EIGENSCHAFTEN:
+  lebensjahr: 1886-1961
+  status: Ehrenbürger von Schöllbronn 1954
+  aktivitaet: über 25 Jahre Seelsorger und Gemeindepfarrer
+  verdienste: Kümmerei um Nöte Kriegszeit
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/091
+ENTITÄT: persoenlichkeit_stadtteil_ehrenbuerger
+BEZEICHNUNG: Otto Haberstroh
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: Schöllbronn
+EIGENSCHAFTEN:
+  lebensjahr: 1908-1985
+  status: Ehrenbürger von Schöllbronn 1970
+  verdienste: seelsorgerisches Wirken, Beteiligung Renovierung Gemeindekirche St. Bonifatius
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/092
+ENTITÄT: persoenlichkeit_stadtteil_ehrenbuerger
+BEZEICHNUNG: Ottilie Decker
+FACETTE: BILDUNG
+ORTSTEIL_BEZUG: Spessart
+EIGENSCHAFTEN:
+  lebensjahr: 1872-1951
+  status: Ehrenbürgerin von Spessart 1948
+  profession: erste Hauptlehrerin von Spessart
+  aktivitaet: unterrichtete Gemeindeschule, aktiv Wiederaufbau des schulischen Lebens nach Zweitem Weltkrieg
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/093
+ENTITÄT: persoenlichkeit_stadtteil_ehrenbuerger
+BEZEICHNUNG: Otto Junker
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: Spessart
+EIGENSCHAFTEN:
+  lebensjahr: 1892-1970
+  status: Ehrenbürger von Spessart 1958
+  profession: Pfarrer
+  verdienste: viele Jahre Begleitung der Spessarter Gemeinde
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/094
+ENTITÄT: persoenlichkeit_stadtteil_ehrenbuerger
+BEZEICHNUNG: Karl Ludwig Martus
+FACETTE: BILDUNG
+ORTSTEIL_BEZUG: Spessart
+EIGENSCHAFTEN:
+  lebensjahr: 1859-1942
+  status: Ehrenbürger von Spessart 1931
+  profession: Hauptlehrer Spessarter Gemeindeschule (24 Jahre)
+  verdienste: Initiative bei Gründung Obst- und Gartenbauvereins Spessart 1920 (während Lebensmittelknappheit)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/095
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Teater / Kleine Bühne Ettlingen
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  beschreibung: Theaterverein seit 1982
+  programme: zwei Eigenproduktionen pro Spielzeit (Erwachsenentheater), Jugendtheater Arcobaleno
+  beteiligung: offen für alle, professionelle Bedingungen
+  jugendgruppe_arcobaleno: Kinder ab 10 Jahren
+  nebenrolle: Förderung Kleinkunst, regionale Künstler
+BEZEICHNUNG: Kleine Bühne Ettlingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/096
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Kabarett Graue Zellen
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  beschreibung: Ettlinger Kabarett, eines der ältesten Senioren-Kabaretts Deutschlands
+  gruender: Fritz Pechovsky (geb. 1925)
+  programme_seit: 1995 jährlich neues Programm
+  thema: Satire mit zeitkritischen und gesellschaftspolitischen Themen
+  auftritt: bundesweit
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/097
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Internationaler Wettbewerb für Junge Pianisten
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  seit: 1988
+  rhythmus: alle zwei Jahre
+  ruf: weltweit renommiert
+  beispielsieger: Lang Lang (1994, 11 Jahre, Kategorie A bis 15 Jahre), Lise de la Salle (2000, 12 Jahre, Kategorie A)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/098
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Musikverein Ettlingen
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  seit: 1920
+  kooperation_seit_2000: mit Musikverein Harmonie Rüppurr großes Blasorchester
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/099
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Mandolinenorchester Ettlingen
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  neugründung: 2005
+  herkunft: aus Gruppierung Kolpingsfamilie Ettlingen
+  ziel: Verbreitung und Bekanntmachung Mandoline und deren Musik, Unterricht Mandoline und Gitarre
+IST_VERMUTUMI_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 575-ettlingen/100
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Jazz-Club "Birdland 59"
+FACETTE: KULTUR
+EIGENSCHAFTEN:
+  seit: wenige Jahre vor aktueller Zeit
+  beschreibung: Jazz-Club
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 575-ettlingen/101
+ENTITÄT: infrastruktur_wirtschaft
+BEZEICHNUNG: Spinnerei und Weberei Ettlingen
+FACETTE: WIRTSCHAFT
+EIGENSCHAFTEN:
+  gruendung: 1836
+  status: erste Aktiengesellschaft und größtes Unternehmen der Textilindustrie im Großherzogtum Baden
+  groesse_zeitraum: bis 1880er Jahre größte Fabrik im gesamten Großherzogtum
+  bedeutung_fuer_ort: bedeutender historischer Betrieb
+GUELTIG_AB: 1836
+GUELTIG_BIS: 1880er (als größte im Großherzogtum)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/102
+ENTITÄT: infrastruktur_wirtschaft
+BEZEICHNUNG: Papierfabriken Ettlingen / Papiererzeugung
+FACETTE: WIRTSCHAFT
+EIGENSCHAFTEN:
+  beschreibung: Ettlingen war in der Vergangenheit bekannt für Papierfabriken
+  entwicklung: eigentliche Papierherstellung wanderte im 20. Jahrhundert ab, heute nur noch Papierverarbeitung
+  bedeutung_fuer_ort: Wirtschaftsgeschichte
+IST_VERMUTLICH_AKTUELL: false (als Papierherstellung)
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/103
+ENTITÄT: infrastruktur_wirtschaft
+BEZEICHNUNG: Schneidersöhne (Papierhändler)
+FACETTE: WIRTSCHAFT
+EIGENSCHAFTEN:
+  status: ehemals Europas größter Papierhändler in Familienbesitz, größter Arbeitgeber Ettlingens
+  entwicklung: seit 2005 zur Papyrus-Gruppe, 2010 vollständig integriert, Name verschwand vom Markt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/104
+ENTITÄT: infrastruktur_wirtschaft
+BEZEICHNUNG: Bardusch
+FACETTE: WIRTSCHAFT
+EIGENSCHAFTEN:
+  stammsitz: Ettlingen
+  aktivitaet: international tätig, Textilleasing, Berufsbekleidung, Stoffhandtuchspender
+  bedeutung: bedeutender Arbeitgeber
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/105
+ENTITÄT: infrastruktur_wirtschaft
+BEZEICHNUNG: Vivavis AG
+FACETTE: WIRTSCHAFT
+EIGENSCHAFTEN:
+  konzernsitz: Ettlingen (Konzernzentrale der Unternehmensgruppe)
+  aktivitaet: Informationstechnik, europaweit tätig
+  mitarbeiter: über 250
+  branche: Software für Energiewirtschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/106
+ENTITÄT: infrastruktur_wirtschaft
+BEZEICHNUNG: Bruker Optik
+FACETTE: WIRTSCHAFT
+EIGENSCHAFTEN:
+  mitarbeiter: 344
+  produkte: Infrarotspektroskope
+  bedeutung: weiterer wichtiger Arbeitgeber der Region
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 575-ettlingen/107
+ENTITÄT: infrastruktur_wirtschaft
+BEZEICHNUNG: AMO (Abbott Medical Optics Germany GmbH)
+FACETTE: WIRTSCHAFT
+EIGENSCHAFTEN:
+  beschreibung: Ophthalmo-Chirurgie und Kontaktlinsenhygiene
+  standort_zentrale: Ettlingen als Zentrale für Europa, Afrika und Asia-Pacific
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 575-ettlingen/108
+ENTITÄT: infrastruktur_wirtschaft
+BEZEICHNUNG: Rotronic
+FACETTE: WIRTSCHAFT
+EIGENSCHAFTEN:
+  herkunft: Schweiz
+  gruendung: 1965
+  niederlassung_ettlingen: seit 1977
+  branche: Messtechnikhersteller
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 575-ettlingen/109
+ENTITÄT: infrastruktur_wirtschaft
+BEZEICHNUNG: Walter TeleMedien-Gruppe
+FACETTE: WIRTSCHAFT
+EIGENSCHAFTEN:
+  branche: Call-Center-Branche, führendes Unternehmen
+  mitarbeiter_ettlingen_stand_2005: über 1000 in Festanstellung
+  einordnung: sogenannter Billiglohn-Sektor
+  entwicklung_1990er: regional bekannt wegen steuerlicher Probleme bei freiberuflichen Mitarbeitern
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 575-ettlingen/110
+ENTITÄT: infrastruktur_wirtschaft
+BEZEICHNUNG: Cirquent
+FACETTE: WIRTSCHAFT
+EIGENSCHAFTEN:
+  branche: IT-Beratungsunternehmen
+  standort: Niederlassung am nördlichen Ortseingang von Ettlingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 575-ettlingen/111
+ENTITÄT: infrastruktur_wirtschaft_negativ
+BEZEICHNUNG: FlowTex (Skandal)
+FACETTE: WIRTSCHAFT
+EIGENSCHAFTEN:
+  beschreibung: Ettlinger Firma mit betrügerischen Geschäften
+  betrug_art: nicht vorhandene Bohrgeräte
+  aufdeckung_jahr: 2000
+  bedeutung: Skandal
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/112
+ENTITÄT: infrastruktur_medien
+BEZEICHNUNG: Badische Neueste Nachrichten (BNN) - Lokalteil Ettlingen
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  erscheinungsweise: Tageszeitung
+  verlagsort: Karlsruhe mit Lokalausgabe Ettlingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 575-ettlingen/113
+ENTITÄT: infrastruktur_medien
+BEZEICHNUNG: Der Sonntag
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  erscheinungsweise: Wochenzeitung (Sonntag)
+  ausgabenart: kostenlos
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 575-ettlingen/114
+ENTITÄT: infrastruktur_medien
+BEZEICHNUNG: radioEttlingen.de
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  seit: Februar 2014
+  standort: Virtualys Multimedia KG in Waldbronn bei Ettlingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 575-ettlingen/115
+ENTITÄT: infrastruktur_geschichte
+BEZEICHNUNG: Kampf bei Malsch 1796
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  beschreibung: Schlacht bei Malsch 1796, international als Bataille d'Ettlingen bekannt
+  verewigung: im Arc de Triomphe de l'Étoile in Paris
+  bedeutung_fuer_ort: historisches Ereignis mit überörtlicher Bedeutung
+GUELTIG_AB: 1796
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/116
+ENTITÄT: infrastruktur_geschichte
+BEZEICHNUNG: Zerstörung Ettlingens 1689
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  ereignis: Pfälzischer Erbfolgekrieg
+  angreifer: Truppen des französischen Königs Ludwig XIV.
+  zerstoerungsgrad: Stadt fast völlig niedergebrannt
+  folge: danach wieder aufgebaut
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 575-ettlingen/117
+ENTITÄT: infrastruktur_geschichte
+BEZEICHNUNG: Reformationszeit Ettlingen
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  ab_wann: seit etwa 1520
+  folge: Reformation fasste Fuß in Ettlingen
+  rekatholisierung: wegen Zugehörigkeit katholische Linie Baden-Baden und Jesuiten ab 1624 Rekatholisierung
+  neuansiedlung_protestanten: erst im 19. Jahrhundert wieder Protestanten
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/118
+ENTITÄT: infrastruktur_geschichte
+BEZEICHLUNG: Jüdische Gemeinde Ettlingen
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  nachweisseit: 17. Jahrhundert
+  wohnort: Färbergasse (früher Judengasse genannt)
+  synagoge_erste: 1849 Albstraße
+  synagoge_erste_abriss: 1888 (Platz für Neubau)
+  synagoge_neue: 1889 Pforzheimer Straße eingeweiht
+  ereignis: Novemberpogrom 1938 Zerstörung Synagoge
+  folge: meiste noch in Ettlingen lebenden jüdischen Bürger deportiert
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 575-ettlingen/119
+ENTITÄT: infrastruktur_geschichte
+BEZEICHNUNG: Erste Weltkrieg Ettlingen - Reservelazarett
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  beschreibung: Reservelazarett für Typhuskranke
+  chefarzt: Ernst Georg Kürz (3. Januar bis 5. September 1915), Heidelberger Bezirksarzt, Sozialhygieniker
+  umwandlung: 5. September 1915 zu chirurgisch-orthopädischem Lazarett
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/120
+ENTITÄT: infrastruktur_geschichte
+BEZEICHNUNG: Reformationen Ettlingens 1972-1974
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  ereignis: Gemeindegebietsreform Baden-Württemberg
+  eingemeindung_1972: 1. März 1972 Spessart (erste Ortschaft, Beginn)
+  eingemeindung_1974_oktober: 1. Oktober 1974 Ettlingenweier, Bruchhausen, Oberweier (freiwilliger Zusammenschluss), Schluttenbach, Schöllbronn
+  resultat: Überschreitung 30.000-Einwohnermarke
+  geplante_eingemeindung_abgelehnt: Gemeinde Busenbach (schloss sich stattdessen mit Reichenbach und Etzenrot zur Gemeinde Waldbronn zusammen)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 575-ettlingen/121
+ENTITÄT: infrastruktur_geschichte
+BEZEICHNUNG: Landesgartenschau 1988 Ettlingen
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  ereignis: 1988 war Ettlingen Gastgeber
+  folgen: Horbachpark und Rosengarten angelegt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/122
+ENTITÄT: infrastruktur_geschichte
+BEZEICHNUNG: Heimattage Baden-Württemberg 1994
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  ereignis: 1994 Ettlingen war Gastgeber
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/123
+ENTITÄT: infrastruktur_geschichte
+BEZEICHNUNG: Rheinlandkaserne Ettlingen
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  ereignis: 1995 zogen amerikanische Soldaten ab
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/124
+ENTITÄT: infrastruktur_geschichte
+BEZEICHNUNG: Orkan Lothar 1999
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  ereignis: 1999 suchte Orkan Lothar die Stadt heim
+  folge: zahlreiche Gebäude und große Waldflächen zerstört
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/125
+ENTITÄT: infrastruktur_geschichte
+BEZEICHNUNG: Erste Bürgerentscheid 2008
+FACETTE: POLITIK
+EIGENSCHAFTEN:
+  ereignis: 27. April 2008 erste Bürgerentscheid in Ettlingens Geschichte
+  thema: Wiedereinführung der unechten Teilortswahl
+  wahlbeteiligung: 32,9% (gering)
+  quorum: verpasstes Quorum von 25% Ja-Stimmen aller Wahlberechtigten (7.513 nötig, 6.374 Ja-Stimmen)
+  folge: Entscheidung an Gemeinderat zurück, dieser lehnte Wiedereinführung ab
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/126
+ENTITÄT: infrastruktur_geschichte
+BEZEICHNUNG: Erste Oberbürgermeisterin 2003
+FACETTE: POLITIK
+EIGENSCHAFTEN:
+  ereignis: 2003 Gabriela Büssemaker erstmals Frau ins Amt des Stadtoberhauptes gewählt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/127
+ENTITÄT: infrastruktur_geschichte
+BEZEICHNUNG: Stauferstadt 2017
+FACETTE: GESCHICHTE
+EIGENSCHAFTEN:
+  ereignis: 2017 Stauferstele auf Kurt-Müller-Graf-Platz errichtet
+  grund: Erinnerung an Stadtgründung durch die Staufer (wahrscheinlich 1192)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/128
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Städtepartnerschaft Ettlingen - Épernay
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  seit: 1953 (70. Jubiläum 2023)
+  beschreibung: eine der ältesten Städtepartnerschaften in Deutschland
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 575-ettlingen/129
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Städtepartnerschaft Ettlingen - Middelkerke
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  land: Belgien
+  seit: 1971
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/130
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Städtepartnerschaft Ettlingen - Clevedon
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  land: Vereinigtes Königreich
+  seit: 1980
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/131
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Städtepartnerschaft Ettlingen - Löbau
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  land: Deutschland
+  seit: 1990
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/132
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Städtepartnerschaft Ettlingen - Gattschina
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  land: Russland
+  seit: 1992
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/133
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Städtepartnerschaft Ettlingen - Menfi
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  land: Italien
+  seit: 2007
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 575-ettlingen/134
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Sportpartnerschaft Bruchhausen - Fère-Champenoise
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Bruchhausen
+EIGENSCHAFTEN:
+  land: Frankreich
+  seit: 1962
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/135
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Sportpartnerschaft Oberweier - Étoges
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Oberweier
+EIGENSCHAFTEN:
+  land: Frankreich
+  seit: 1973
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/136
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Sportpartnerschaft Oberweier - Fèrebrianges/Beaunay
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Oberweier
+EIGENSCHAFTEN:
+  land: Frankreich
+  seit: 1994
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 575-ettlingen/137
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Sportpartnerschaft Schluttenbach - Soudron
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Schluttenbach
+EIGENSCHAFTEN:
+  land: Frankreich
+  seit: 1961
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85

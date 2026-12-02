@@ -1,0 +1,788 @@
+{
+ "ort": "274-ostfildern",
+ "gebiet": "Gemeindegrenze",
+ "kategorien": {
+  "Klinik": [
+   {
+    "name": "Ärzte am Werk",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "clinic"
+    }
+   },
+   {
+    "name": "medius Klinik Ostfildern-Ruit",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.medius-kliniken.de/standorte/medius-klinik-ostfildern-ruit/startseite-ostfildern-ruit/",
+    "tags": {
+     "amenity": "hospital"
+    }
+   }
+  ],
+  "Natur": [
+   {
+    "name": "Eichenbrunnen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "spring"
+    }
+   }
+  ],
+  "Sportstätte": [
+   {
+    "name": "Turnhalle Lindenschule",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "Vitalis",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "Akademie für Kampfkunst und Gewaltprävention",
+    "zusatz": "martial arts",
+    "wikipedia": null,
+    "website": "https://wtaa-stuttgart.de/",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "martial_arts"
+    }
+   },
+   {
+    "name": "Tennisclub Ruit",
+    "zusatz": "tennis",
+    "wikipedia": null,
+    "website": "https://tc-ruit.de/",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "tennis"
+    }
+   },
+   {
+    "name": "Vitalcenter Ruit",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.vitalcenter-ruit.de/",
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "Stadion TV Nellingen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "Top Tennis",
+    "zusatz": "tennis",
+    "wikipedia": null,
+    "website": "https://toptennis-stuttgart.de/de/",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "tennis"
+    }
+   },
+   {
+    "name": "Sporthalle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "Hallenbad Kemnat",
+    "zusatz": "swimming",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "swimming"
+    }
+   },
+   {
+    "name": "Körschtalhalle",
+    "zusatz": "multi",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "multi"
+    }
+   },
+   {
+    "name": "Radfahrerverein Kemnat",
+    "zusatz": "bicycle",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "bicycle"
+    }
+   },
+   {
+    "name": "Sportanlage Talwiesen",
+    "zusatz": "soccer;basketball;athletics;beachvolleyball;handball",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "soccer;basketball;athletics;beachvolleyball;handball"
+    }
+   },
+   {
+    "name": "Turnhalle II",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "Nellingen Hallenbad",
+    "zusatz": "swimming",
+    "wikipedia": null,
+    "website": "https://stadtwerke.ostfildern.de/Gesch%C3%A4ftsbereiche/Hallenb%C3%A4der/Hallenbad+Nellingen.html",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "swimming"
+    }
+   },
+   {
+    "name": "Ludwig-Jahn-Sporthalle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_hall"
+    }
+   },
+   {
+    "name": "Riegelhofturnhalle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_hall"
+    }
+   },
+   {
+    "name": "Sporthalle Schule im Park",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "Sporthalle 1",
+    "zusatz": "multi",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "multi"
+    }
+   },
+   {
+    "name": "Modellflugplatz Ostfildern",
+    "zusatz": "model aerodrome",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "model_aerodrome"
+    }
+   }
+  ],
+  "Freizeit": [
+   {
+    "name": "Scharnhauser Vulkan",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   }
+  ],
+  "Gipfel": [
+   {
+    "name": "Hart",
+    "zusatz": "429 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Haschberg",
+    "zusatz": "424 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   }
+  ],
+  "Burg/Denkmal": [
+   {
+    "name": "Grenzstein",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Ernst Illi",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Albert Fritz",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "100 Jahre Hänchen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.haenchen.de/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Schloss Scharnhausen",
+    "zusatz": "",
+    "wikipedia": "de:Lustschloss Scharnhausen",
+    "website": null,
+    "tags": {
+     "historic": "castle"
+    }
+   }
+  ],
+  "Bahnhof": [
+   {
+    "name": "Nellingen Ostfildern",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "halt"
+    }
+   },
+   {
+    "name": "Nellingen Technische Akademie",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "halt"
+    }
+   },
+   {
+    "name": "Scharnhauser Park Kreuzbrunnen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "halt"
+    }
+   },
+   {
+    "name": "Scharnhauser Park",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "halt"
+    }
+   },
+   {
+    "name": "Parksiedlung",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "halt"
+    }
+   },
+   {
+    "name": "Ruit Zinsholz",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "halt"
+    }
+   },
+   {
+    "name": "Ruit",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "halt"
+    }
+   }
+  ],
+  "Betrieb": [
+   {
+    "name": "Bilz Werkzeugfabrik",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.bilz.de/",
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Telerob",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.telerob.com",
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Gustav Barth",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "craft": "metal_construction",
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Heyd-Messzeuge",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Klärwerk Plieningen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial",
+     "man_made": "wastewater_plant"
+    }
+   },
+   {
+    "name": "Gewerbegebiet Ruit",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Wittumäcker",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Glohr Holzbau",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.glohr.com/",
+    "tags": {
+     "craft": "carpenter",
+     "landuse": "industrial",
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Gewerbegebiet Kemnat",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Knödler-Getriebe",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.knoedler-getriebe.de/",
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Gehring Technologies",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "http://www.gehring.de",
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Holzbau-Götz",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "craft": "carpenter",
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "VAUTID GmbH",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://vautidgroup.com/",
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Herbert Hänchen GmbH",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.haenchen.de/",
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Würschum Areal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Würschum",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Städtischer Bauhof",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Novotechnik",
+    "zusatz": "",
+    "wikipedia": "de:Novotechnik",
+    "website": "https://www.novotechnik.de",
+    "tags": {
+     "landuse": "industrial",
+     "man_made": "works"
+    }
+   },
+   {
+    "name": "Wevo Chemie",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "man_made": "works"
+    }
+   }
+  ],
+  "Brauerei/Winzer": [
+   {
+    "name": "Edelbrennerei Aichele",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "craft": "distillery"
+    }
+   },
+   {
+    "name": "Brennerei Wieder",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "craft": "distillery"
+    }
+   }
+  ],
+  "Gewässer": [
+   {
+    "name": "Katzenbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Rohrgraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Ramsbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Körsch",
+    "zusatz": "",
+    "wikipedia": "de:Körsch",
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Klingenbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Mühlbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Oberer Wiesenbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Krähenbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Höfelbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Auener Bach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   }
+  ],
+  "Schutzgebiet": [
+   {
+    "name": "Häslachwald",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   }
+  ],
+  "Kultur": [
+   {
+    "name": "\"An der Halle\"",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "theatre"
+    }
+   }
+  ],
+  "Wanderweg": [
+   {
+    "name": "Nebenlinie Doggenburg - Ruit",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Nebenlinie Degerloch - Schloß Hohenheim",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Nebenlinie Denkendorf - Ruit",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Nebenlinie Ruit - Heumaden",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Esslingen - Denkendorf",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Krankenhaus - Weil - Mettingen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Nebenlinie Ruit - Esslingen Pliensauvorstadt",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Eichwiesen - Neuhausen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Nebenlinie Ruit/Im Holder - Parksiedlung",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Querweg Körschtal - Stelle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   }
+  ],
+  "Radweg": [
+   {
+    "name": "Filderradrunde",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Kraut- und Rübenweg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   }
+  ]
+ }
+}

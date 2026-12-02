@@ -1,0 +1,760 @@
+ZIELORT: Kirchheim unter Teck (Stadt)
+LAGE: 25 km südöstlich von Stuttgart (Luftlinie, Ortsmitte zu Stadtmitte)
+ARTIKEL: Kirchheim unter Teck
+
+GRUNDDATEN:
+  landkreis: Esslingen  [dewiki Infobox]
+  bundesland: Baden-Württemberg  [dewiki Infobox]
+  einwohner: 42.382  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 40,47  [Wikidata P2046; Altbestand staedte.json]
+  dichte_ew_km2: 1047  [berechnet aus Einwohner und Fläche]
+  kfz: ES (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 311 | 312 | 316  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json; Altbestand geo.sqlite (GeoNames 2890473)]
+  naechste_grossstadt: Stuttgart, 25 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  km_landeshauptstadt: Stuttgart, 25 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json)]
+  bahnhof: Kirchheim (Teck), Kirchheim (Teck) Süd  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  plz: 73230  [Wikidata P281]
+  vorwahl: 07021  [Wikidata P473]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: CDU 30,8 %, AfD 17,6 %, GRÜNE 15,1 %, SPD 14,6 %, FDP 6,7 %, Die Linke 6,7 %; Wahlbeteiligung 82,1 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 83,4 % im Bundesland (Ort 82,1 %, Abstand 1,3 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+  buergermeister: Pascal Bader (parteilos) — AKTUALITÄT NICHT GEPRÜFT  [dewiki Infobox, Stand 2026-10-08]
+  partnerstaedte: Rambouillet, Kalocsa  [Wikidata P190]
+
+ZEUGEN (OpenStreetMap, Gemeindegrenze; belegt nur, dass es die Sache gibt):
+  Bahnhof: Kirchheim (Teck)-Ötlingen
+  Bahnhof: Kirchheim (Teck)
+  Bahnhof: Kirchheim (Teck)-Süd (seit 1899)
+  Natur: Stinkbrunnen
+  Natur: Allmerbrünnele (313 m)
+  Burg/Denkmal: Reste de "Natter"-Startrampe Ablage
+  Burg/Denkmal: Raketenabschussrampe 'Natter' BJ 1945
+  Burg/Denkmal: Ernst Heinkel
+  Burg/Denkmal: Konrad Widerholt
+  Burg/Denkmal: Jesinger Huf-, Nagel- und Wagenschmiede
+  Burg/Denkmal: Barbara Gonzaga
+  Burg/Denkmal: Bachem Natter Startrampe 3
+  Burg/Denkmal: Kirchheimer Schloss
+  Freizeit: Märchenecke
+  Freizeit: DAV Kletterhalle Kirchheim
+  Freizeit: Literarisches Museum im Max-Eyth-Haus
+  Freizeit: Golfclub Kirchheim-Wendlingen
+  Freizeit: Dampflok 03 188
+  Museum: Schloss Kirchheim
+  Museum: Feuerwehrmuseum
+  Sportstätte: Kreissporthalle (multi)
+  Sportstätte: Walter-Jacob-Halle (multi)
+  Sportstätte: Sporthalle Stadtmitte (basketball)
+  Sportstätte: Modellfluggelände des Modellsport-Clubs Kirchheim/Teck e. V. (model aerodrome)
+  Sportstätte: Ludwig-Uhland-Sporthalle (multi)
+  Sportstätte: TOP Boulder (climbing)
+  Betrieb: Makino GmbH
+  Betrieb: H.M. Schmidt GmbH & Co.KG
+  Betrieb: Kruichling
+  Betrieb: Technologiepark Nabern
+  Betrieb: Kompostwerk Kirchheim u. T. GmbH
+  Betrieb: PORR Asphaltmischwerke Kirchheim/Teck - Lindorf
+  Betrieb: Bohnau
+  Betrieb: Autobahnmeisterei Kirchheim unter Teck
+  Gipfel: Schönblick
+  Brauerei/Winzer: Braurevolution
+  Gewässer: Lauter
+  Gewässer: Lindach
+  Bad: Freizeit- und Erlebnisbad Kirchheim
+  Aussicht: Aussichtsplatte Würstlesberg
+  Kultur: club bastion
+  Klinik: medius KLINIK Kirchheim
+  Schutzgebiet: Nägelestal
+  Schutzgebiet: Wiestal mit Rauber
+  Wanderweg: Oberboihinger Rundweg (11.5 km)
+  Wanderweg: Ohmdener Rundweg (9,7 km)
+  Radweg: Obstroute
+
+PLAN:
+  Karte 1: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 1
+  Karte 2: FACETTE FREIZEIT (Ersatz: ALLTAG), Geschichte, A, wahre Option an Stelle 2
+  Karte 3: FACETTE LAGE (Ersatz: GESCHICHTE), Geschichte, A, wahre Option an Stelle 3
+  Karte 4: FACETTE ALLTAG (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 4
+  Karte 5: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 1
+  Karte 6: FACETTE INFRA (Ersatz: LAGE), Geschichte, B, Lüge an Stelle 2
+  Karte 7: FACETTE LAGE, Klassiker, EIGENSCHAFT flaeche_km2: Fläche der Gemarkung (Ersatz: Höhe des Orts), C, wahre Spanne an Stelle 3
+  Zusatzkarten 8 bis 10 (nur wenn FAKTEN es hergeben): je ein weiteres Charakteristikum, Facette frei, Familie A, B oder D, auf einem bisher ungenutzten Fakt; Stelle der Lösung frei, aber anders als bei der Karte davor
+
+LETZTER_PIN: Plochingen (Stadt)
+  landkreis: Esslingen  [dewiki Infobox]
+  einwohner: 14.503  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 10,64  [Wikidata P2046; Altbestand staedte.json]
+  kfz: ES (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 276 | 268  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json; Altbestand geo.sqlite (GeoNames 2853180)]
+  naechste_grossstadt: Stuttgart, 19 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  bahnhof: Bahnhof Plochingen  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: CDU 29,6 %, SPD 17,3 %, AfD 17,2 %, GRÜNE 12,6 %, Die Linke 8,9 %, FDP 6 %; Wahlbeteiligung 81,7 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 83,4 % im Bundesland (Ort 81,7 %, Abstand 1,7 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+
+FAHRT: Wiehre, Waldsee, Altstadt, Stühlinger, Neuburg, Herdern, Zähringen, Brühl, Oberau, Haslach, Sankt Georgen, Vauban, Weingarten, Betzenhausen, Mooswald, Landwasser, Lehen, Rieselfeld, Dietenbach, Opfingen, Tiengen, Munzingen, Waltershofen, Ebnet, Littenweiler, Kappel, Merzhausen, Au, Horben, Günterstal, Ebringen, Schallstadt, Bad Krozingen, Staufen, Heitersheim, Müllheim, Waldkirch, Hochdorf, Gundelfingen, Denzlingen, Glottertal, March, Umkirch, Gottenheim, Merdingen, Bötzingen, Eichstetten, Vörstetten, Reute, Teningen, Bahlingen, Riegel, Endingen, Ihringen, Vogtsburg, Oberrotweil, Achkarren, Burkheim, Bischoffingen, Bickensohl, Oberbergen, Schelingen, Sasbach, Leiselheim, Wyhl, Forchheim, Breisach, Gündlingen, Niederrimsingen, Oberrimsingen, Kirchzarten, Stegen, St. Peter, St. Märgen, Oberried, Buchenbach, Höllental, Hinterzarten, Breitnau, Titisee, Titisee-Neustadt, Feldberg, Schluchsee, Lenzkirch, Eisenbach, Friedenweiler, Löffingen, Bräunlingen, Hüfingen, Donaueschingen, Bad Dürrheim, Villingen-Schwenningen, Tuningen, Rottweil, Oberndorf am Neckar, Sulz am Neckar, Empfingen, Horb am Neckar, Eutingen im Gäu, Bondorf, Gäufelden, Herrenberg, Kayh, Altingen, Breitenholz, Entringen, Pfäffingen, Poltringen, Reusten, Ammerbuch, Tübingen, Unterjesingen, Hagelloch, Weststadt, Waldhäuser Ost, Bebenhausen, Lustnau, Pfrondorf, Südstadt, Derendingen, Weilheim, Kilchberg, Bühl, Hirschau, Dettenhausen, Kirchentellinsfurt, Kusterdingen, Gomaringen, Dußlingen, Wurmlingen, Rottenburg am Neckar, Starzach, Emmendingen, Kenzingen, Herbolzheim, Ringsheim, Rust, Ettenheim, Mahlberg, Kippenheim, Lahr, Friesenheim, Hohberg, Offenburg, Appenweier, Renchen, Achern, Ottersweier, Bühl, Sinzheim, Baden-Baden, Rastatt, Muggensturm, Durmersheim, Ettlingen, Karlsruhe, Weingarten, Stutensee, Graben-Neudorf, Waghäusel, Hockenheim, Schwetzingen, Mannheim, Ladenburg, Weinheim, Laudenbach, Heppenheim, Bensheim, Zwingenberg, Seeheim-Jugenheim, Darmstadt, Langen, Neu-Isenburg, Frankfurt am Main, Rüsselsheim, Weiterstadt, Groß-Gerau, Bischofsheim, Mainz, Wiesbaden, Walluf, Eltville am Rhein, Oestrich-Winkel, Geisenheim, Rüdesheim am Rhein, Lorch, Kaub, St. Goarshausen, Kestert, Kamp-Bornhofen, Osterspai, Braubach, Lahnstein, Vallendar, Andernach, Weißenthurm, Koblenz, Rhens, Spay, Boppard, St. Goar, Oberwesel, Bacharach, Niederheimbach, Trechtingshausen, Bingen, Ingelheim, Alzey, Bodenheim, Nackenheim, Nierstein, Oppenheim, Guntersblum, Osthofen, Worms, Frankenthal, Ludwigshafen, Speyer, Landau, Bruchsal, Knittlingen, Maulbronn, Illingen, Vaihingen an der Enz, Ludwigsburg, Karlsbad, Remchingen, Pforzheim, Niefern-Öschelbronn, Wurmberg, Heimsheim, Rutesheim, Leonberg, Sindelfingen, Leinfelden-Echterdingen, Stuttgart, Esslingen am Neckar, Ostfildern, Denkendorf, Wendlingen am Neckar, Plochingen, Kirchheim unter Teck, Weilheim an der Teck, Aichelberg, Ebersbach an der Fils, Uhingen, Göppingen, Eislingen/Fils, Süßen, Gingen an der Fils, Kuchen, Gruibingen, Mühlhausen im Täle, Drackenstein, Geislingen an der Steige, Merklingen, Nellingen, Amstetten, Dornstadt, Ulm, Neu-Ulm, Elchingen, Nersingen, Leipheim, Günzburg, Offingen, Burgau, Jettingen-Scheppach, Zusmarshausen, Horgau, Dinkelscherben, Adelsried, Gessertshausen, Diedorf, Neusäß, Gersthofen, Augsburg, Friedberg, Kissing, Mering, Dasing, Adelzhausen, Odelzhausen, Althegnenberg, Mammendorf, Mammendorf, Maisach, Sulzemoos, Bergkirchen, Olching, Gröbenzell, Dachau, Karlsfeld, Pasing, München, Geisingen, Immendingen, Engen, Singen, Radolfzell am Bodensee, Stockach, Bodman-Ludwigshafen, Überlingen, Uhldingen-Mühlhofen, Meersburg, Friedrichshafen, Eriskirch, Langenargen, Kressbronn am Bodensee, Nonnenhorn, Wasserburg (Bodensee), Lindau, Sigmarszell, Hergatz, Wangen im Allgäu, Leutkirch im Allgäu, Aitrach, Memmingen, Mindelheim, Türkheim, Bad Wörishofen, Buchloe, Igling, Landsberg am Lech, Greifenberg, Inning am Ammersee, Wörthsee, Gilching, Germering, Eching, Neufahrn bei Freising, Hallbergmoos, Freising, Moosburg an der Isar, Allershausen, Kranzberg, Würzburg, Veitshöchheim, Thüngersheim, Zellingen, Himmelstadt, Karlstadt, Gemünden am Main, Lohr am Main, Partenstein, Heigenbrücken, Laufach, Hösbach, Goldbach, Aschaffenburg, Kahl am Main, Großkrotzenburg, Hanau, Maintal, Offenbach am Main, Kist, Helmstadt, Marktheidenfeld, Wertheim, Weibersbrunn, Stockstadt am Main, Seligenstadt, Obertshausen, Kelsterbach, Raunheim, Niedernhausen, Idstein, Hünfelden, Limburg an der Lahn, Elz, Diez, Montabaur, Heiligenroth, Ransbach-Baumbach, Höhr-Grenzhausen, Bad Breisig, Sinzig, Remagen, Bonn, Bornheim, Brühl, Hürth, Köln, Leverkusen, Langenfeld, Düsseldorf, Ratingen, Duisburg, Mülheim an der Ruhr, Essen, Gelsenkirchen, Bochum, Dortmund, Kamen, Hamm, Ahlen, Oelde, Rheda-Wiedenbrück, Gütersloh, Bielefeld, Herford, Löhne, Bad Oeynhausen, Porta Westfalica, Minden, Bückeburg, Stadthagen, Haste, Wunstorf, Seelze, Hannover, Lehrte, Uetze, Meinersen, Leiferde, Gifhorn, Calberlah, Wolfsburg, Oebisfelde-Weferlingen, Miesterhorst, Mieste, Solpke, Gardelegen, Jävenitz, Uchtspringe, Vinzelberg, Stendal, Staffelde, Tangermünde, Hämerten, Schönhausen, Großwudicke, Rathenow, Nennhausen, Wustermark, Dallgow-Döberitz, Falkensee, Berlin, Spandau, Moabit, Mitte, Friedrichshain, Runkel, Weilburg, Löhnberg, Leun, Solms, Wetzlar, Lahnau, Gießen, Reiskirchen, Grünberg, Homberg (Ohm), Alsfeld, Kirchheim, Niederaula, Bad Hersfeld, Friedewald, Wildeck, Gerstungen, Herleshausen, Eisenach, Waltershausen, Gotha, Nesse-Apfelstädt, Weimar, Jena, Stadtroda, Hermsdorf, Eisenberg, Weißenfels, Bad Dürrenberg, Schkeuditz, Landsberg, Dessau-Roßlau, Coswig (Anhalt), Niemegk, Beelitz, Michendorf, Potsdam, Werder (Havel), Groß Kreutz, Brandenburg an der Havel, Kirchmöser, Wusterwitz, Genthin, Güsen, Burg, Möser, Biederitz, Magdeburg, Niederndodeleben, Eilsleben, Marienborn, Helmstedt, Süpplingen, Königslutter am Elm, Braunschweig, Vechelde, Peine, Rheinbrohl, Leubsdorf, Unkel, Erpel, Bad Honnef, Königswinter, Troisdorf, Neustadt (Wied), Windhagen, Vettelschoß, Asbach, Hennef, Sankt Augustin, Siegburg, Lohmar, Rösrath, Leichlingen, Solingen, Hilden, Haan, Erkrath, Mettmann, Wülfrath, Wuppertal, Velbert, Heiligenhaus, Hattingen, Heisingen, Neuwied, Altwied, Rengsdorf, Niederbieber, Segendorf, Datzeroth, Niederbreitbach, Oberbieber, Melsbach, Hardert, Ehlscheid, Kurtscheid, Roßbach, Hausen (Wied), Bonefeld, Straßenhaus, Oberhonnefeld-Gierend, Willroth, Horhausen, Hümmerich, Krunkel, Breitscheid, Kloster Marienhaus, Wolfenacker, Kupferdreh, Überruhr, Bergerhausen, Rellinghausen, Stadtwald, Fischlaken, Werden, Burgaltendorf, Steele, Byfang, Rüttenscheid, Bredeney, Huttrop, Kettwig, Schuir, Heidhausen, Haarzopf, Margarethenhöhe, Südostviertel, Freisenbruch, Langenhagen, Isernhagen, Burgwedel, Adelheidsdorf, Celle, Hambühren, Winsen (Aller), Wietze, Nienhagen, Wathlingen, Wienhausen, Lachendorf, Eschede, Bergen, Südheide, Faßberg
+
+FAKTEN (Zielort Kirchheim unter Teck):
+ID: 104-kirchheim-teck/001
+ENTITÄT: denkmal
+BEZEICHNUNG: Mahnmal zum Gedenken an die zivilen Opfer des Nationalsozialismus
+FACETTE: GESCHICHTE
+QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Historisches/Denkmal | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: Alter Friedhof unter einer Blutbuche
+  blickachse: zum Soldatendenkmal
+  anlage_komponenten: Metallstangen mit sich überlagernden rostigen Spruchbändern
+  künstler: Monika Majer
+  zeitraum_opfer: 1933-1945
+  beschreibung: begehbarer Raum zur Auseinandersetzung mit Schicksalen ziviler Opfer
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 104-kirchheim-teck/002
+ENTITÄT: altstadt
+DESIGNAT: Historische Altstadt von Kirchheim unter Teck
+FACETTE: LAGE
+QUELLE: https://www.kirchheim-teck.de/de/Wirtschaft-Bauen/Planen-Bauen/Planen-und-Bauen-in-der-Altstadt | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  denkmalschutzstatus: Gesamtanlage gemäß § 19 DSchG geschützt
+  bedeutung_fuer_ort: Wahrzeichen der Stadt mit Schloss, Martinskirche, Kornhaus, Bastion, Fachwerkrathaus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 104-kirchheim-teck/003
+ENTITÄT: museum
+BEZEICHNUNG: Literarisches Museum im Max-Eyth-Haus
+FACETTE: FREIZEIT
+QUELLE: https://www.kirchheim-teck.de/de/Freizeit-Tourismus/Aktiv-Sehenswert/In-Kirchheim-unter-Teck/Museen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gebaeude: Max-Eyth-Haus
+  baujahr_gebaeude: um 1540
+  gebaeude_funktion_urspruenglich: Lateinschule
+  superlativ: ältestes Fachwerkhaus der Innenstadt (neben dem Schloss)
+  gebaeude_umwidmung_datum: 1923
+  gebaeude_umwidmung_grund: Geburtsort Max Eyth
+  museum_eroeffnung: 1994
+  schwerpunkt: Max Eyth (1836-1906) als Dichter und Ingenieur
+  erdgeschoss_ausstellung: Werke Johann Simon Kerner (1755-1830), Botaniker
+  personen_gewuerdigt: Max Eyth, Hermann Kurz (1813-1873), Hans Bethge (1876-1946), Hermann Hesse (1877-1962)
+  bedeutung_fuer_ort: erinnert an Kirchheimer Literaten und Schriftsteller
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 104-kirchheim-teck/004
+ENTITÄT: museum
+BEZEICHNUNG: Feuerwehrmuseum Kirchheim
+FACETTE: FREIZEIT
+QUELLE: https://www.kirchheim-teck.de/de/Freizeit-Tourismus/Aktiv-Sehenswert/In-Kirchheim-unter-Teck/Museen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  flaeche: 780 Quadratmeter
+  betrieb: ehrenamtlich
+  schwerpunkte: historische Feuerwehrtechnik, alte Ausrüstungen
+  ausstellungsstuecke_besonderheit: Magirus-Dampfspritze von 1908, Hansa-Lloyd-Löschfahrzeug von 1937
+  superlativ: weltweit einzigartige Exponate zur historischen Feuerwehrtechnik
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 104-kirchheim-teck/005
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Kirchheim
+FACETTE: LAGE
+QUELLE: https://www.kirchheim-teck.de/de/Freizeit-Tourismus/Aktiv-Sehenswert/In-Kirchheim-unter-Teck/Museen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1538-1560
+  architekturstil: Renaissance
+  original_zweck: herzogliche Residenz und Festung
+  funktion_17_19_jhdt: Witwensitz für württembergische Herzoginnen
+  anzahl_herzoginnen: 6
+  heutige_nutzung: Sitz des Pädagogischen Fachseminars seit 1947
+  traeger: Staatliche Schlösser und Gärten Baden-Württembergs
+  bedeutung_fuer_ort: Wahrzeichen, beherrschte Stadtbild über Jahrhunderte
+  komponenten: herzogliche Wohnräume für Besucher, Kasematten, Graben, Bastion
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 104-kirchheim-teck/006
+ENTITÄT: strasse
+BEZEICHNUNG: Deutsche Fachwerkstraße
+FACETTE: FREIZEIT
+QUELLE: https://www.kirchheim-teck.de/radfahren | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  route_art: ausgeschilderter Radweg
+  laenge: ca. 540 Kilometer
+  anzahl_fachwerkstadte: 24
+  verlauf: Mosbach am Neckar bis Meersburg
+  position_kirchheim: südlicher Teil, östliche Strecke
+  beschreibung: verbindet Fachwerkstädte miteinander
+  bedeutung_fuer_ort: Kirchheim als Etappenpunkt einer überregionalen Route
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 104-kirchheim-teck/007
+ENTITÄT: kunstweg
+BEZEICHNUNG: Kirchheimer Kunstweg
+FACETTE: FREIZEIT
+QUELLE: https://www.kirchheim-teck.de/Geschichten-unter-Teck | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Sammlung zeitgenössischer Werke
+  kuenstler: deutsche und internationale Künstler
+  orte: Innenstadt und Ötlingen
+  gueltig_ab: 2004
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/008
+ENTITÄT: markt
+BEZEICHNUNG: Wollmarkt
+FACETTE: GESCHICHTE
+QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/Historische-Maerkte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gueltig_ab: 1819
+  gueltig_bis: 1914
+  bedeutung_original: größter Wollmarkt in Süddeutschland
+  konkurrenz_geschlagen: Göppingen, Cannstatt
+  zeit_jahr: Woche von Johanni (24. Juni)
+  festcharakter: Riesenfest mit Schulfrei für Kinder
+  superlativ: bedeutendster Markt in Kirchheims Geschichte
+  grund_bedeutung: trieb Industrialisierung voran, Textilindustrie
+  beschreibung: in Markttagen fast so viele Fremde wie Einwohner
+  gueltig_ab_wiederbelebung: 2010 historischer Markt wiederbelebt
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 104-kirchheim-teck/009
+ENTITÄT: markt
+BEZEICHNUNG: Märzenmarkt
+FACETTE: FREIZEIT
+QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/Historische-Maerkte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  termin: erster Montag des Monats März
+  dauer: viertägig
+  komponenten: großer Vergnügungspark auf dem Ziegelwasen
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/010
+ENTITÄT: markt
+BEZEICHNUNG: Gallusmarkt
+FACETTE: FREIZEIT
+QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/Historische-Maerkte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  termin: erster Montag des Monats November
+  dauer: viertägig
+  komponenten: Vergnügungspark
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/011
+ENTITÄT: ort
+BEZEICHNUNG: Kirchheim unter Teck
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  lage_absolut: ca. 25 km südöstlich von Stuttgart
+  lage_regional: Region Stuttgart, europäische Metropolregion Stuttgart
+  lage_relativ: Albvorland der mittleren Schwäbischen Alb
+  rang_landkreis: drittgrößte Stadt des Landkreises Esslingen
+  funktion: Mittelzentrum für umliegende Gemeinden
+  status_ab: 1956 Große Kreisstadt
+  verwaltungsgemeinschaft: mit Dettingen unter Teck und Notzingen
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 104-kirchheim-teck/012
+ENTITÄT: ort
+DESIGNAT: Kirchheim unter Teck
+FACETTE: ALLTAG
+QUELLE: https://www.kirchheim-teck.de/de/Wirtschaft-Bauen/Wirtschaftsstandort/Zahlen,-Daten,-Fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bevoelkerung: 42324
+  stand_bevoelkerung: 30.09.2025
+  auslaender_anzahl: 6652
+  markungs_flaeche: 4047 Hektar
+  bevoelkerungsdichte: 991 Einwohner pro Quadratkilometer
+  arbeitslosenquote: 4.8%
+  vermoeglichst_beschaeftigte_am_wohnort: 17711
+  einpendler_anzahl: 13848
+  auspendler_anzahl: 12048
+  versicherungspflichtig_beschaeftigte: 19514
+  betriebe_anzahl: 2265
+  hebesatz_gewerbesteuer: 390
+  hebesatz_grundsteuer_a: 225
+  hebesatz_grundsteuer_b: 203
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 104-kirchheim-teck/013
+ENTITÄT: ort
+DESIGNAT: Kirchheim unter Teck
+FACETTE: INFRA
+QUELLE: https://www.kirchheim-teck.de/de/Wirtschaft-Bauen/Wirtschaftsstandort/Zahlen,-Daten,-Fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage_autobahn: direkt an der Autobahn A8 (Karlsruhe-Stuttgart-München)
+  anschlussstellen: Kirchheim-West und Kirchheim-Ost
+  fahrzeit_messe_flughafen_stuttgart: 15 Minuten
+  bahnanbindung: S1-Linie Stuttgart
+  neckarhafen_entfernung: 7 Kilometer Plochingen
+  bundesstrasse: 297 (Lorch-Tübingen)
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 104-kirchheim-teck/014
+ENTITÄT: ort
+DESIGNAT: Kirchheim unter Teck
+FACETTE: ALLTAG
+QUELLE: https://www.kirchheim-teck.de/de/Wirtschaft-Bauen/Wirtschaftsstandort/Zahlen,-Daten,-Fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  schlafgelegenheiten_anzahl: 637
+  uebernachtungen_anzahl: 53892
+  stand_uebernachtungen: 31.12.2023
+  auslaender_uebernachtungen_anzahl: 8487
+  aufenthaltsdauer_tage: 2.1
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/015
+ENTITÄT: ort
+DESIGNAT: Kirchheim unter Teck
+FACETTE: GESCHICHTE
+QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erstmennung_datum: 960
+  erstmennung_grund: Königsurkunde Ottos des Großen, übergabe an Bischof Hartbert von Chur
+  siedlung_frueheste_spuren: Jungsteinzeit
+  siedlung_kelten: belegt
+  siedlung_roemer: Römerstraßen Verbindung Kastell Köngen über Kastell Urspring
+  siedlung_alemannen: 3.-8. Jahrhundert, Reihengräberfriedhöfe
+  stadterhoebung_datum: um 1220/1230
+  stadterhoebung_vorbild: Freiburger Recht
+  stadtrecht_datum: 1261
+  marktrecht_datum: 1059
+  muenzstaette_datum: 1059
+  stadtmauer_datum: 1293
+  stadtsiegel_datum: 1295
+  grund_stadtsiegel: Wecken (Symbol Herzöge von Teck)
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 104-kirchheim-teck/016
+ENTITÄT: ort
+DESIGNAT: Kirchheim unter Teck
+FACETTE: GESCHICHTE
+QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/Mittelalter-und-Neuzeit | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  landesfestung_ab: 1534
+  landesfestung_grund: Herzog Ulrich Reformationspolitik
+  landesfestung_ausbauphasen: 1538-1541 große Befestigungsanlage, 1538-1560 Schloss
+  komponenten_befestigung: Stadtmauer, Zwingermauer, 4 Bastionen, Stadtgraben
+  stadt_abbau_befestigung_ab: Anfang 19. Jahrhundert
+  grund_abbau: Kriegstechnik moderner, Erhaltungskosten
+  stadtbrand_datum: 1690
+  stadtbrand_zerstoerungen: 257 Häuser, 114 Scheuern
+  stadtbrand_ueberlebende_gebaeude: nur 4 innerhalb Stadtmauern
+  stadtbrand_folge: Wiederaufbau nach herzoglicher Bauordnung (einheitliches Stadtbild)
+  rathaus_neubau_ab: 1722-1724
+  rathaus_grund_standortwechsel: herzogliche Regierung entzog alten Platz
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 104-kirchheim-teck/017
+ENTITÄT: ort
+DESIGNAT: Kirchheim unter Teck
+FACETTE: ALLTAG
+QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/Industrialisierung | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  industrialisierung_start: 19. Jahrhundert mit Textilgewerbe
+  industrialisierung_grund: Wollmarkt seit 1819
+  bahnverbindung_datum: 1864
+  bahnverbindung_name: erste Privatbahn Württembergs (Unterboihingen-Kirchheim)
+  bahnverbindung_folge: Ansiedlung Metall verarbeitende Industrie
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 104-kirchheim-teck/018
+ENTITÄT: ort
+DESIGNAT: Kirchheim unter Teck
+FACETTE: GESCHICHTE
+QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte/20.-Jahrhundert | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  nsdap_hochburg_1923: true
+  nsdap_wahlstimmen_nov_1932: 35%
+  nsdap_wahlstimmen_maerz_1933: 49%
+  nsdap_ortsgruppen_ab_1934: 4
+  nsdap_mitglieder_kriegsende: 1228
+  eingemeindungen_1935: Ötlingen und Lindorf
+  fluechtlinge_aufnahme_ab: 1945
+  fluechtlinge_aufnahme_bis: 1947
+  fluechtlinge_anzahl: ca. 7000
+  bevoelkerung_vor_fluechtlingen: ca. 13000
+  folgen_expansion: neue Industriegebiete, verbesserte Verkehr, Wohngebiete, Schulen, Sportstaetten
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 104-kirchheim-teck/019
+ENTITÄT: ort_stadtteil
+DESIGNAT: Ötlingen
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  entfernung_kirchheim_kern: ca. 2.5 Kilometer westlich
+  bevoelkerung: ca. 6400
+  markungs_flaeche: 375 Hektar
+  verbindung_kirchheim: durch Gewerbegebiet zusammengewachsen
+  erstmennung_datum: 788
+  erstmennung_quelle: Lorscher Codex
+  erstmennung_name: Adiningen
+  eingemeindung_datum: 1935
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 104-kirchheim-teck/020
+ENTITÄT: ort_stadtteil
+DESIGNAT: Lindorf
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  entfernung_kirchheim_kern: ca. 2 Kilometer westlich (andere Seite A8)
+  bevoelkerung: ca. 1500
+  markungs_flaeche: 262 Hektar
+  erstmennung_datum: 1090
+  erstmennung_quelle: Bempflinger Vertrag
+  eingemeindung_datum: 1935
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 104-kirchheim-teck/021
+ENTITÄT: ort_stadtteil
+DESIGNAT: Nabern
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  entfernung_kirchheim_kern: ca. 4 Kilometer südöstlich
+  lage: am Fuß der Burg Teck
+  bevoelkerung: ca. 1900
+  markungs_flaeche: 443 Hektar
+  erstmennung_datum: 861
+  erstmennung_quelle: Schenkungsurkunde von Pfalzgraf Rudolf Alaholfinger
+  flugplatz: Verkehrslandeplatz Nabern als zweiter Flugplatz Kirchheims
+  eingemeindung_datum: 1974
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 104-kirchheim-teck/022
+ENTITÄT: ort_stadtteil
+DESIGNAT: Jesingen
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  entfernung_kirchheim_kern: ca. 2 Kilometer südöstlich
+  bevoelkerung: ca. 3600
+  markungs_flaeche: 574 Hektar
+  erstmennung_datum: 769
+  erstmennung_quelle: Lorscher Codex
+  erstmennung_name: Osingen
+  superlativ: ältester schriftlich erwähnter Teilort von Kirchheim
+  eingemeindung_datum: 1974
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 104-kirchheim-teck/023
+ENTITÄT: kirche
+BEZEICHNUNG: Martinskirche
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  erstmennung_datum: 960
+  neubau_errichtung: Mitte 15. Jahrhundert
+  architekturstil: Gotik
+  funktion: evangelische Hauptkirche der Stadt
+  superlativ: Dekanatskirche des Dekanats Kirchheim unter Teck
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 104-kirchheim-teck/024
+ENTITÄT: kirche
+BEZEICHNUNG: St. Ulrich
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1910
+  konfession: katholisch
+  grund_bau: erste katholische Kirche seit Neuzeit
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/025
+ENTITÄT: kirche
+BEZEICHNUNG: Maria Königin
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1967
+  konfession: katholisch
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/026
+ENTITÄT: gebaeude
+BEZEICHNUNG: Kornhaus
+FACETTE: LAGE
+QUELLE: https://www.kirchheim-teck.de/de/Freizeit-Tourismus/Aktiv-Sehenswert/In-Kirchheim-unter-Teck/Museen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: um 1550
+  lage: Kirchheimer Innenstadt
+  funktion_original: Kornhaus
+  funktion_heute: Kultureinrichtungen (Sachgebiet Museen, Kunstbeirat, VHS Kulturring, Kunstverein)
+  status_bau: vorübergehend geschlossen wegen Umbaumaßnahmen
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.80
+---
+ID: 104-kirchheim-teck/027
+ENTITÄT: gebaeude
+BEZEICHNUNG: Altes Haus
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: vor 1690
+  funktion_original: Stadttorherberge
+  superlativ: eines der ältesten Gebäude der Stadt (mit Max-Eyth-Haus)
+  grund_erhaeltung: überdauerte großen Stadtbrand 1690
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/028
+ENTITÄT: gebaeude
+BEZEICHNUNG: Rathaus Kirchheim
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1722-1724
+  baustil: Fachwerkbau
+  bewertung: zu den schönsten Fachwerkbauten zählend
+  features: Kassettendecke, Mondphasenuhr
+  grund_neubau: Verlegung nach Stadtbrand 1690
+  bedeutung_fuer_ort: Wahrzeichen der Stadt
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 104-kirchheim-teck/029
+ENTITÄT: gebaeude
+BEZEICHNUNG: Schlössle
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  baujahr_kern: 1427
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/030
+ENTITÄT: gebaeude
+BEZEICHNUNG: Wachthaus
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: einzigst erhaltenes von ehemals vier Wachthäusern
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+---
+ID: 104-kirchheim-teck/031
+ENTITÄT: gebaeude
+BEZEICHNUNG: Spital
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 14. Jahrhundert
+  vollname: Hl.-Geist-Spital
+  grund_stiftung_original: 1360 Herzog Friedrich von Teck
+  beschreibung: entwickelte sich zu einem der reichsten Spitäler in der Grafschaft Württemberg
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/032
+ENTITÄT: burg
+BEZEICHNUNG: Burg Teck
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  erstmennung_datum: 1152
+  erstmennung_quelle: Urkunde Friedrich Barbarossas
+  baujahr_ca: um 1060
+  funktion_original: Herrschafts- und Verwaltungsmittelpunkt Herzöge von Teck
+  status_1525: zur Ruine seit Bauernkrieg
+  lage: einige Kilometer südlich bei Owen (Teck)
+  bedeutung_fuer_ort: namensgebend für Stadt
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 104-kirchheim-teck/033
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Max Eyth
+FACETTE: GESCHICHTE
+QUELLE: https://www.kirchheim-teck.de/de/Freizeit-Tourismus/Aktiv-Sehenswert/In-Kirchheim-unter-Teck/Museen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geborensdatum: 06.05.1836
+  geburtsorstadt: Kirchheim unter Teck
+  sterbedatum: 1906
+  berufe: Ingenieur, Dichter
+  bedeutung_fuer_ort: namensgebend für Max-Eyth-Haus und Max-Eyth-Straße
+  eltern: Prof. Dr. Eduard Eyth (Oberpräzeptor der Lateinschule), Julie Eyth geb. v. Capoll
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 104-kirchheim-teck/034
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Konrad Widerholt
+FACETTE: GESCHICHTE
+QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geborensdatum: 20.04.1598
+  sterbedatum: 13.06.1667
+  wirkungsort: Kirchheim unter Teck
+  funktion: Festungskommandant Hohentwiel, ab 1650 Obervogt Kirchheim
+  bedeutung_fuer_ort: Festungsgeschichte, Gedenkmünze, Namensgebung Konrad-Widerholt-Halle
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 104-kirchheim-teck/035
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Henriette von Württemberg
+FACETTE: GESCHICHTE
+QUELLE: https://www.kirchheim-teck.de/de/Stadt-Rathaus/Unsere-Stadt/Stadtarchiv/Kirchheimer-Stadtgeschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geborensdatum: 22.04.1780
+  sterbedatum: 02.01.1857
+  wirkungsort: Kirchheim unter Teck
+  funktion: Herzogin, Wohltäterin
+  beschreibung: hielt sich häufig in der Stadt auf, stiftete Wohltätiges
+  bedeutung_fuer_ort: Förderin der Stadt, soziales Wirken
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/036
+ENTITÄT: partnerstadt
+DESIGNAT: Rambouillet
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  stadt_land: Frankreich
+  stadtteilpartnerschaft_ab: 1967
+  grund_partnerschaft: kulturelle und wirtschaftliche Verbindung
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 104-kirchheim-teck/037
+ENTITÄT: partnerstadt
+DESIGNAT: Kalocsa
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  stadt_land: Ungarn
+  stadtteilpartnerschaft_ab: 1997
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/038
+ENTITÄT: partnerstadt
+DESIGNAT: Bački Petrovac
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  stadt_land: Serbien
+  stadtteilpartnerschaft_ab: 2017
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/039
+ENTITÄT: infrastruktur
+DESIGNAT: Bahnverbindung
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  strecke: Wendlingen nach Oberlenningen (Teckbahn)
+  bahnhoefe_haltepunkte: Kirchheim (Teck)-Ötlingen, Kirchheim (Teck), Kirchheim (Teck) Süd
+  s_bahn_linie: S1
+  s_bahn_takt: 30-Minuten-Takt
+  regional_bahn: stündlich bis Oberlenningen
+  gueterzug: mehrmals wöchentlich nach Dettingen
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 104-kirchheim-teck/040
+ENTITÄT: infrastruktur
+DESIGNAT: Flugplaetze
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Verkehrslandeplatz Nabern, Segelflugplatz Hahnweide
+  kommerziell_angeflogen: false
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/041
+ENTITÄT: infrastruktur
+DESIGNAT: Denkmalschutz_Rampe_Natter
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Startrampet für Raketenflugzeug Bachem Ba 349 Natter
+  baujahr: 1945
+  anzahl_urspruenglich: 3 Startrampen im Hasenholz-Wald
+  status_heute: 1 verbleibend öffentlich zugänglich
+  grund_abbau: Bauarbeiten S21
+  anmerkung: Startrampe auf Heuberg-Truppenübungsplatz in Militärsperrgebiet
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/042
+ENTITÄT: industrie
+DESIGNAT: Recaro
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  branche: Sitzhersteller
+  bedeutung_fuer_ort: bekanntes Unternehmen mit Sitz in Kirchheim
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/043
+ENTITÄT: industrie
+DESIGNAT: Leki
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  branche: Wander- und Skistockhersteller
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/044
+ENTITÄT: industrie
+DESIGNAT: Schempp-Hirth Flugzeugbau
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  branche: Flugzeugbau
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/045
+ENTITÄT: industrie
+DESIGNAT: Mosolf
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  branche: Logistik, Automobillogistik
+  hauptsitz: Kirchheim unter Teck
+  beschreibung: größte Unternehmen auf dem Gebiet der Automobillogistik in ganz Europa
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 104-kirchheim-teck/046
+ENTITÄT: infrastruktur
+DESIGNAT: Medius Klinik Kirchheim
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Kirchheim_unter_Teck | Wikipedia
+EIGENSCHAFTEN:
+  betten_anzahl: 435
+  mitarbeiter_anzahl: 900
+  beschreibung: größter Arbeitgeber in Kirchheim
+  grund: Kreiskrankenhaus des Landkreises Esslingen, psychiatrische Abteilung seit Februar 2017
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+

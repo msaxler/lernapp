@@ -1,819 +1,820 @@
 ID: 110-guenzburg/001
 ENTITÄT: ort
 BEZEICHNUNG: Günzburg
+FACETTE: LAGE | GESCHICHTE | ALLTAG | FREIZEIT | INFRA | POLITIK
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
   ist_kreisstadt: true
-  bundesland: Bayern
-  regierungsbezirk: Schwaben
-  einwohner: 21291 [Stand 31.12.2025]
-  verkehrsanbindung_autobahn: A8
-  oberzentrum: Donau-Iller-Region (zusammen mit Leipheim)
-  stadtflaeche: 5541 [ha]
-  waldflaeche: 822 [ha]
-  landwirtschaftsflaeche: 2998 [ha]
-  wasserflaeche: 377 [ha]
-  erholungsflaeche: 174 [ha]
-  hoehenlage_min: 440 [m ü. NN]
-  hoehenlage_max: 517 [m ü. NN]
+  einwohner: 21526
+  einwohner_datum: 2026-06-30
+  status: Große Kreisstadt
+  lage_bundesland: Bayern
+  lage_regierungsbezirk: Schwaben
+  lage_landkreis: Günzburg
+  verkehrslage: an Autobahn A8 zwischen München und Stuttgart
+  entfernung_muenchen: ca. 30 Minuten Autofahrt
+  entfernung_augsburg: ca. 30 Minuten Autofahrt
+  entfernung_ulm: ca. 30 Minuten Autofahrt
+  entfernung_stuttgart: ca. 30 Minuten Autofahrt
+  hoehenlage_min: 440 m
+  hoehenlage_max: 517 m
+  flaechengroesse: 5541 ha
+  waldfläche: 822 ha
+  landwirtschaftsfläche: 2998 ha
+  wasserfläche: 377 ha
+  erholungsfläche: 174 ha
   gemarkungen: 8
-  fluerstuecke: 16103
+  flurstücke: 16103
+  bedeutung_fuer_ort: Tourismus-Standort durch LEGOLAND, Oberzentrum der Region Donau-Iller
+  ist_fairtrade_stadt: true
+  gueltig_ab_fairtrade: 2014
+  namenherkunft: von indogermanisch *gheu (gießen, wasserreicher Fluss), römisch Gontia/Guntia, keltische Fluss-Göttin Gôntia
+  beschreibung: liegt an Mündungen von Günz und Nau in die Donau
+GUELTIG_AB: 1065
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 110-guenzburg/002
 ENTITÄT: freizeitpark
 BEZEICHNUNG: LEGOLAND
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gruendung: 2002
-  besucher_jaehrlich: 1900000 [genauigkeit: ca.]
-  herkunftslaender_besucher: über 120
-  rang: einer der meistbesuchten Freizeitparks in Deutschland
-  auswirkung: Günzburg zu bedeutendem Tourismus-Standort in Bayern gemacht
+  eroeffnung: 2002-05-17
+  standort: weltweit vierter Park der Firma LEGO
+  besucher_jaehrlich: 1900000
+  besucher_datum: 2026
+  bedeutung_fuer_ort: Leitprojekt für Tourismus und Wirtschaftsentwicklung, Trendwende für Stadt, Grund für Statuswechsel zur Freizeitmetropole
+  nationen_der_besucher: über 120
 GUELTIG_AB: 2002
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 110-guenzburg/003
-ENTITÄT: naturraum
-BEZEICHNUNG: Donauried
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  charakterisierung: Naturraum von europäischem Rang
-  nutzung: Baden, Entspannung
-  besonderheit: zahlreiche Seen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 110-guenzburg/004
-ENTITÄT: bad
-BEZEICHNUNG: Waldbad
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  lage: Auwald an der Donau
-  alternative_bezeichnung: Freibad Günzburgs
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 110-guenzburg/005
-ENTITÄT: bahnhof
-BEZEICHNUNG: Günzburger Bahnhof
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  halt_typen: IC- und EC-Halt
-  haupt_strecke: (Paris) - Karlsruhe - Stuttgart - München – Salzburg – (Wien)
-  neben_strecken: Donautalbahn (über Donauwörth und Ingolstadt nach Regensburg), Mittelschwabenbahn (über Krumbach nach Mindelheim)
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 110-guenzburg/006
-ENTITÄT: institution
-BEZEICHNUNG: Stadtverwaltung Günzburg
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gebäude_historical: ehemaliges österreichisches Münzgebäude
-  sitz: Schloßplatz 1, 89312 Günzburg
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 110-guenzburg/007
-ENTITÄT: zertifizierung
-BEZEICHNUNG: FairtradeStadt
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  verleihung: Günzburg
-GUELTIG_AB: 2014
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 110-guenzburg/008
-ENTITÄT: initiative
-BEZEICHNUNG: #GZplastikfrei
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ziel: Verpackungsmüll vermeiden
-  fokus: Verpackungsreduzierung
-GUELTIG_AB: 2019
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 110-guenzburg/009
-ENTITÄT: agenda
-BEZEICHNUNG: Agenda 21
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  fokus: nachhaltige Projekte
-  beteiligung: lokale Agenda
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 110-guenzburg/010
-ENTITÄT: stadtteil
+ENTITÄT: ortsteil
 BEZEICHNUNG: Deffingen
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 630 [genauigkeit: ca.]
-  lage: Günztalterasse an Autobahnausfahrt Günzburg und Bundesstraße B 16
-  urkundliche_ersterwähnung: 12.-13. Jahrhundert [als Besitztum der Herren "de Tafingen"]
-  burg: Schlossberg (Burg stand auf nördlichem Ortsrand)
-  burg_abtra: 1839
-  erwerb_guenzburg: 1571 [durch Kauf]
-  gemeinde_status_ab: 1818
-  gemeinde_status_bis: 1978
-  eingemeindung_guenzburg: 1978
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 110-guenzburg/011
-ENTITÄT: kirche
-BEZEICHNUNG: Ulrichskirche
+FACETTE: LAGE | GESCHICHTE
 ORTSTEIL_BEZUG: Deffingen
 QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: Ortszentrum Deffingen
-  stil_detail: späte Gotik (im Chor erkennbar)
-  charakterisierung: markantes Baudenkmal
+  lage: auf Günztalterasse an Autobahnausfahrt Günzburg und Bundesstraße B16
+  einwohner: 630
+  urkundlich_erwaehnt: 12.-13. Jahrhundert
+  urkundlich_erwaehnt_als: Besitztum der Herren „de Tafingen"
+  burg_erwähnung: Burg auf Schlossberg am nördlichen Ortsrand, 1839 abgetragen
+  eingemeindung: 1978
+  baudenkmale: Ulrichskirche (späte Gotik im Chor)
+GUELTIG_AB: 1978
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 110-guenzburg/012
-ENTITÄT: stadtteil
+ID: 110-guenzburg/004
+ENTITÄT: ortsteil
 BEZEICHNUNG: Denzingen
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 1500
-  lage: südlich von Günzburg in unmittelbarer Nachbarschaft
-  siedlungsspuren: neolithisch und römisch
-  alteste_siedlung_region: ja
-  urkundliche_ersterwähnung: 12. Jahrhundert [Mühle zu "Tainzingen" an Kloster St. Ulrich und Afra zu Augsburg geschenkt]
-  bombenangriff_datum: 12. September 1944
-  bombenangriff_kraft: amerikanisch
-  bombenangriff_opfer: 9 Tote, zahlreiche Verwundete
-  eingemeindung_guenzburg: 1978
-  bauliche_verbindung_vorangemeindung: ja
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 110-guenzburg/013
-ENTITÄT: kirche
-BEZEICHNUNG: St. Anna
+FACETTE: LAGE | GESCHICHTE
 ORTSTEIL_BEZUG: Denzingen
 QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  typ: Filialkirche
-  bau_zeitraum: vermutlich spätes Mittelalter [genauigkeit: vermutlich]
-  charakterisierung: Baudenkmal
+  lage: südlich von Günzburg, vom Günztal bis zur Höhe des Günztalrandes
+  siedlungsgeschichte: neolithische und römische Spuren, ältestes Siedlungsgebiet in der Umgebung
+  urkundlich_erwaehnt: 12. Jahrhundert
+  urkundlich_erwaehnt_als: Kleriker Sigeboto schenkte Mühle „Tainzingen" an Kloster St. Ulrich und Afra
+  ereignis_kriegsschaeden: Bombenangriff 9. September 1944, 9 Tote, zahlreiche Verwundete
+  ereignis_datum: 1944-09-12
+  baudenkmale: Filialkirche St. Anna (spätes Mittelalter)
+  einwohner: 1500
+GUELTIG_AB: 1978
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/005
+ENTITÄT: ortsteil
+BEZEICHNUNG: Leinheim
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Leinheim
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Südhang des Ost-West-Einschnitts der Autobahn, zwischen Günz und Kammel
+  siedlungsstruktur: langgestreckter Ort aus mehreren Teilsiedlungen
+  mittelalterliche_herrschaft: vermutlich Herren von Roth (14. Jahrhundert)
+  erwerbung_durch_stadt: 1454
+  baudenkmale: Kirche St. Blasius (1715 erbaut, 1955 renoviert), Schulhaus (1820 errichtet, 1950 erweitert)
+  einwohner: 630
+GUELTIG_AB: 1978
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/006
+ENTITÄT: ortsteil
+BEZEICHNUNG: Nornheim
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Nornheim
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: auf fruchtbarer Höhe zwischen Günz und Kammel
+  urkundlich_erwaehnt: 1209
+  urkundlich_erwaehnt_als: päpstlicher Schutzbrief für Kloster Ursberg, Besitz eines Gutes „Nordrunhain"
+  baudenkmale: Filialkirche St. Erhard (1631 erbaut, ersetzt Vorgänger aus 12./13. Jahrhundert), Stuckaltar mit Gemälde von Franz Joseph Bernhard de la Pesterie (1738), spätgotische Muttergottesfigur (spätes 15. Jahrhundert)
+  kinderbetreuung: Montessori-Kinderhaus
+  einwohner: 666
+  eingemeindung: 1972
+GUELTIG_AB: 1972
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/007
+ENTITÄT: burg
+BEZEICHNUNG: Reisensburg
+FACETTE: LAGE | GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Reisensburg
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ersterwähnung: 6. Jahrhundert als Feste Rizinis
+  bedeutung: Wahrzeichen des Ortes und des ganzen Landkreises
+  bedeutung_fuer_ort: bedeutende Befestigung für die Alemannen
+  heutige_nutzung: Tagungs- und Wissenschaftszentrum der Universität Ulm
+GUELTIG_AB: 500
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 110-guenzburg/008
+ENTITÄT: ortsteil
+BEZEICHNUNG: Reisensburg
+FACETTE: LAGE | GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Reisensburg
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Talkessel am nordöstlichen Rand von Günzburg
+  eingemeindung: 1978
+  baudenkmale: Pfarrkirche St. Sixtus (18. Jahrhundert), Kreuzberg ehemals Kalvarienberg
+  ereignis_kreuzweg: offiziell errichtet und eingeweiht 1747, Kreuzbergkapelle 1828
+  ereignis_buergerpark: 1814 angelegt auf Anregung von Oberförster Gottlieb von Greyerz
+  ereignis_sanierung_buergerpark: Sanierung 2015 zum 200-jährigen Bestehen
+  infrastruktur: katholischer Kindergarten, Grundschule mit Turn- und Mehrzweckhalle
+  wissenschaft: Sitz des Tagungs- und Wissenschaftszentrums der Universität Ulm
+  einwohner: 2100
+GUELTIG_AB: 1978
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/009
+ENTITÄT: ortsteil
+BEZEICHNUNG: Riedhausen
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Riedhausen
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: 8,5 km nördlich von Günzburg nahe württembergischer Grenze, inmitten des Donaumooses
+  mittelalterliche_geschichte: Sitz eines ritterlichen Geschlechts
+  urkundlich_erwaehnt: 1219 Ritter Fredericus de Riethusen
+  ereignis_pachtverhaeltnis: seit 1675 wegen drückender Schuldenlast des 30-jährigen Krieges
+  ereignis_pachtverhaeltnis_ende: 1921
+  ereignis_zuwanderung: Siebenbürger Sachsen nach Zweitem Weltkrieg, Verdopplung der Einwohnerzahl
+  einwohner: 430
+  eingemeindung: 1978
+GUELTIG_AB: 1978
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/010
+ENTITÄT: ortsteil
+BEZEICHNUNG: Wasserburg
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Wasserburg
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: zwischen Günz und westlichem Talrand, entlang des Kötzer Wegs
+  mittelalter_burg: (Wasser-)Burg zwischen zwei Armen der Günz errichtet
+  ereignis_zerstoerung: 1465 auf Befehl Kaiser Friedrichs III. angezündet
+  ereignis_umgestaltung: Oberstjägermeister Johann Josef Freiherr von Imhof (ab 1719) baute Mühle zu Ansitz aus
+  ereignis_gruendung_dorf: Grundstein für heutiges Dorf durch Häuser und Wohnhäuser
+  ereignis_besitztransfer: 1748 an Stadt Günzburg
+  infrastruktur: Kindergarten, Grund- und Mittelschule
+  einwohner: 940
+  eingemeindung: 1978
+GUELTIG_AB: 1978
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/011
+ENTITÄT: oberbuergermeister
+BEZEICHNUNG: Michael Jahn
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/grusswort-ob/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  amtsantritt: 2026-05-01
+  partei: SPD
+  amtswahlstimmen: 58.2 %
+  alter_bei_amtsantritt: 30
+  superlativ: jüngster Oberbürgermeister Bayerns
+GUELTIG_AB: 2026
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 110-guenzburg/012
+ENTITÄT: kirche
+BEZEICHNUNG: Frauenkirche
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit: 1736-1741
+  architekt: Dominikus Zimmermann
+  baustil: Rokoko
+  anlass_bau: Brand der Nordhälfte der Oberstadt 1735
+  kunsthistorische_bedeutung: zu den vornehmsten Leistungen des 18. Jahrhunderts gezählt (Georg Dehio)
+  vorgaenger: gotische Frauenkirche
+  superaltiv: Vorgängerin der Wieskirche des Architekten
+GUELTIG_AB: 1736
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/013
+ENTITÄT: schloss
+BEZEICHNUNG: Markgräfliches Schloss (Schloss Günzburg)
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit: 1577-1580
+  bauherr: Erzherzog Ferdinand II.
+  architektur: Renaissancestil mit Hofkirche
+  baumeister: Alberto Lucchese
+  bewohner_1609_1618: Markgraf Karl von Habsburg-Burgau (Residenz)
+  ereignis_brand_1703: brannte im Zuge des Spanischen Erbfolgekriegs mit 26 Häusern nieder
+  bedeutung_fuer_ort: einziges von Habsburgern erbautes Schloss in Deutschland
+GUELTIG_AB: 1577
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 110-guenzburg/014
-ENTITÄT: stadtteil
-BEZEICHNUNG: Leinheim
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+ENTITÄT: muenzstaette
+BEZEICHNUNG: Münzstätte Günzburg
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohner: 630 [genauigkeit: ca.]
-  lage: Südhang Ost-West-Einschnitt (Autobahn)
-  entstehung: mehrere Teilsiedlungen
-  mittelalter_herrschaft: wahrscheinlich Herren von Roth [genauigkeit: wahrscheinlich]
-  urkunden_herren_roth: 14. Jahrhundert
-  erwerb_guenzburg: 1454
-  eingemeindung_guenzburg: 1978
+  betrieb_zeitraum: 1764-1805 (unter österreichischer Herrschaft)
+  gebaeude_heute: Rathaus (ehemaliges österreichisches Münzgebäude)
+  hauptprodukt: Maria-Theresia-Taler
+  taler_herkunft: bis heute in Wien geprägt mit Initialen der Günzburger Münzmeister „SF"
+  muenzmeister: Tobias Schöbl und Joseph Faby (Initialen SF)
+  taler_anzahl_gesamt: 389000 Stück (bis 2000)
+  anlass_errichtung: unter Kaiserin Maria Theresia
+GUELTIG_AB: 1764
+GUELTIG_BIS: 1805
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 110-guenzburg/015
-ENTITÄT: kirche
-BEZEICHNUNG: St. Blasius
-ORTSTEIL_BEZUG: Leinheim
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+ENTITÄT: event
+BEZEICHNUNG: Guntiafest
+FACETTE: FREIZEIT | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/kultur-feste/feste-maerkte/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bau: 1715
-  renovation: 1955
-  charakterisierung: Baudenkmal
+  erstmalig: 1977 (Stadtjubiläum)
+  zeitpunkt: letztes Wochenende im Juni (Samstag und Sonntag, beide im Juni)
+  terminal_2027: 2027-06-26 bis 2027-06-27
+  bedeutung_fuer_ort: Stadtfest, seit Jahrzehnten Teil des Jahreslaufs
+  charakter: Jung und frisch, wandelt sich mit Erwartungen der Gäste
+GUELTIG_AB: 1977
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 110-guenzburg/016
-ENTITÄT: schulhaus
-BEZEICHNUNG: Schulhaus Leinheim
-ORTSTEIL_BEZUG: Leinheim
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+ENTITÄT: event
+BEZEICHNUNG: Kultursommer
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/kultur-feste/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  errichtung: 1820
-  erweiterung: 1950
-  charakterisierung: Baudenkmal
-  vorgaenger: Unterricht auf Hof mit Hausnamen "beim Schulmeister" [genauigkeit: vermutlich]
+  zeitpunkt: Sommer, zwei Monate
+  bekanntheit: überregional bekannt
+  charakter: Buntes Programm für alle Geschmäcker, meist im Freien
+GUELTIG_AB: 
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 110-guenzburg/017
-ENTITÄT: stadtteil
-BEZEICHNUNG: Nornheim
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+ENTITÄT: event
+BEZEICHNUNG: Volksfest
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/kultur-feste/feste-maerkte/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohner: 666
-  lage: fruchtbare Höhe zwischen Günz und Kammel
-  urkundliche_ersterwähnung: 1209 [päpstlicher Schutzbrief, Kloster Ursberg]
-  eingemeindung_guenzburg: 1972
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
+  zeitpunkt: zehn Tage im August, in die das Fest Mariä Himmelfahrt (15. August) fällt
+  terminal_2027: 2027-08-06 bis 2027-08-15
+  charakter: Renommierte Vergnügungen Süddeutschlands
+  beschreibung: Fahrgeschäfte auf Festplatz am Donaustrand, Speisen und Getränke, Festzelt mit abwechslungsreichem Programm
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 110-guenzburg/018
-ENTITÄT: kirche
-BEZEICHNUNG: St. Erhard
-ORTSTEIL_BEZUG: Nornheim
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+ENTITÄT: markt
+BEZEICHNUNG: Wochenmarkt Günzburg
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/kultur-feste/feste-maerkte/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  typ: Filialkirche
-  bau: 1631 [anstelle mittelalterlicher Vorgängerbau aus 12.-13. Jahrhundert]
-  ausstattung_altar: Stuckaltar mit Gemälde des Günzburger Malers Franz Joseph Bernhard de la Pesterie (1738)
-  ausstattung_figur: spätgotische Muttergottesfigur (spätes 15. Jahrhundert)
-  charakterisierung: bedeutendstes historisches Gebäude Nornheims
+  zeitpunkt: jeden Dienstag
+  verlegung_geschichte: 1397 von Unterstadt auf den Marktplatz der Oberstadt verlegt
+  standort_vorher: Nähe Spitalkirche (Unterstadt)
+  bedeutung_fuer_ort: seit alters her Markt für Versorgung mit Lebensmitteln und Alltag
+GUELTIG_AB: 1397
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 110-guenzburg/019
-ENTITÄT: kindergarten
-BEZEICHNUNG: Montessori-Kinderhaus
-ORTSTEIL_BEZUG: Nornheim
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+ENTITÄT: event
+BEZEICHNUNG: Altstadtweihnacht
+FACETTE: FREIZEIT | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/kultur-feste/altstadtweihnacht/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  paedagogik: Montessori
+  zeitpunkt: vier Tage im Dezember
+  terminal_2026: 2026-12-02 bis 2026-12-05
+  standort: Dossenbergerhof in der Altstadt
+  charakter: Festlich erleuchtetes Weihnachtsdorf mit Kunsthandwerk, kulinarischen Spezialitäten, Bühnenprogramm
+GUELTIG_AB: 
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 110-guenzburg/020
-ENTITÄT: stadtteil
-BEZEICHNUNG: Reisensburg
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+ENTITÄT: event
+BEZEICHNUNG: Nikolausmarkt
+FACETTE: FREIZEIT | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/kultur-feste/altstadtweihnacht/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohner: 2100 [genauigkeit: ca.]
-  lage: Talkessel am nordöstlichen Rand von Günzburg
-  eingemeindung_guenzburg: 1978
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 110-guenzburg/021
-ENTITÄT: burg
-BEZEICHNUNG: Reisensburg
-ORTSTEIL_BEZUG: Reisensburg
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  wahrzeichen: ja [des Ortes und des ganzen Landkreises]
-  ersterwähnung: 6. Jahrhundert [als Feste Rizinis]
-  bedeutung_antike: alemannische Befestigung
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 110-guenzburg/022
-ENTITÄT: kirche
-BEZEICHNUNG: St. Sixtus
-ORTSTEIL_BEZUG: Reisensburg
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  typ: Pfarrkirche
-  bau: 18. Jahrhundert
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 110-guenzburg/023
-ENTITÄT: heiligtum
-BEZEICHNUNG: Kreuzberg
-ORTSTEIL_BEZUG: Reisensburg
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  historischer_name: Kalvarienberg
-  kreuzweg_errichtung: 1747
-  kreuzweg_einweihung: 1747
-  kapelle_bau_abschluss: 1828
-GUELTIG_AB: 1747
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 110-guenzburg/024
-ENTITÄT: park
-BEZEICHNUNG: Bürgerpark Reisensburg
-ORTSTEIL_BEZUG: Reisensburg
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  anlegung: 1814 [auf Anregung Oberförster Gottlieb von Greyerz]
-  uebernahme_stadt_guenzburg: 1889
-  sanierung_neueroffnung: 2015 [zum 200-jährigen Bestehen der Stadt]
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 110-guenzburg/025
-ENTITÄT: stadtteil
-BEZEICHNUNG: Riedhausen
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 430 [genauigkeit: ca.]
-  lage: 8,5 km nördlich von Günzburg, nahe württembergischer Grenze
-  landschaft: Donaumoos mit zahlreichen Baggerseen
-  eingemeindung_guenzburg: 1978
-  burgstall: ja [Spuren mittelalterlicher Burgstall]
-  urkundliche_ersterwähnung_person: 1219 [Ritter "Fredericus de Riethusen"]
-  ortsherrschaft_15jh: Söhne des Ulmer Patriziers Hans Strölin d. Ä.
-  pachtverhältnis: 1675-1921 [wegen drückender Schuldenlast infolge 30-jähriger Krieg]
-  zuzug_siebenbuerger_sachsen: nach Zweitem Weltkrieg [Einwohnerzahl verdoppelt sich]
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 110-guenzburg/026
-ENTITÄT: schutzgebiet
-BEZEICHNUNG: Vogelschutzgebiet Mooswaldseen
-ORTSTEIL_BEZUG: Riedhausen
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  typ: Vogelschutzgebiet
-  lage: Mooswaldseen in der Nähe von Riedhausen
+  erstmalig: ausgehendes 19. Jahrhundert
+  zeitpunkt: 5. Dezember
+  standort: Marktplatz
+  charakter: Traditionell, festlich dekoriert, mit Ständen, Hobbykünstlern, Vereinen
+GUELTIG_AB: 1800
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 110-guenzburg/027
-ENTITÄT: stadtteil
-BEZEICHNUNG: Wasserburg
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+ID: 110-guenzburg/021
+ENTITÄT: museum
+BEZEICHNUNG: Heimatmuseum und Stadtarchiv Günzburg
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/kultur-feste/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohner: 940 [genauigkeit: ca.]
-  lage: zwischen Günz und westlichem Talrand
-  eingemeindung_guenzburg: 1748
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  sammlung_roman: eines der größten ausgegrabenen römischen Gräberfelder nördlich der Alpen
+  sammlung_beschreibung: große frühgeschichtliche Sammlungen, mehrere tausend Bestattungen
+  muenzreihen: von Kaiser Augustus bis Anastasius
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 110-guenzburg/022
+ENTITÄT: museum
+BEZEICHNUNG: Besenwelten
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/kultur-feste/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: privates Besenmuseum präsentiert Überraschendes aus vier Kontinenten
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 110-guenzburg/023
+ENTITÄT: stadthalle
+BEZEICHNUNG: Forum am Hofgarten
+FACETTE: KULTUR | FREIZEIT | INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/kultur-feste/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eroeffnung: Anfang der 1990er Jahre
+  beschreibung: Veranstaltungs- und Tagungszentrum der Donaustadt
+  angebot: Tourneetheater, Musikproduktionen, Tagungen
+  kino: modernes Kinozentrum mit vier Sälen
+  kinotradition: bald 100 Jahre
+GUELTIG_AB: 1990
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/024
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Lannion
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/staedtepartnerschaften/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  land: Frankreich
+  region: Bretagne (Côte d'Armor)
+  einwohner: 20000
+  partnerschaft_seit: 1981
+GUELTIG_AB: 1981
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/025
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Sternberk (Šternberk)
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/staedtepartnerschaften/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  land: Tschechien
+  region: Mähren
+  partnerschaft_seit: 2011-09-16
+GUELTIG_AB: 2011
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/026
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Neustadt in Sachsen
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/staedtepartnerschaften/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  land: Deutschland
+  land_region: Sachsen
+  vertragstyp: Freundschaftsvertrag
+  vertragsabschluss: 1991
+GUELTIG_AB: 1990
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/027
+ENTITÄT: bad
+BEZEICHNUNG: Waldbad (Freibad Günzburg)
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: im Auwald an der Donau
+  bedeutung_fuer_ort: Freizeitmöglichkeit zum Baden und Entspannen
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
 ---
 ID: 110-guenzburg/028
-ENTITÄT: burg
-BEZEICHNUNG: Wasserburg (Wasser-Burg)
-ORTSTEIL_BEZUG: Wasserburg
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+ENTITÄT: brauerei
+BEZEICHNUNG: Radbrauerei Gebr. Bucher
+FACETTE: ALLTAG | WIRTSCHAFT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/wohnen-wirtschaft/zahlen-und-daten/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: zwischen zwei Armen der Günz
-  zerstoerung: 1465 [auf Befehl Kaiser Friedrichs III.]
-  zerstoerung_art: angezündet und dem Erdboden gleichgemacht
-IST_VERMUTLICH_AKTUELL: false
+  produkt: Günzburger Weizen
+  regional_bekannt: true
+  beschreibung: regional bekanntes Bier
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 110-guenzburg/029
-ENTITÄT: muehle
-BEZEICHNUNG: Mühle Wasserburg
-ORTSTEIL_BEZUG: Wasserburg
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+ENTITÄT: klinik
+BEZEICHNUNG: Bezirkskrankenhaus Günzburg
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Günzburg | Wikipedia
 EIGENSCHAFTEN:
-  umnutzung: zu freiadeligen Ansitz umgebaut [durch Johann Josef Freiherr von Imhof zu Untermeitingen, 1719]
-  beschreibung: bestehende Mühle wurde ausgebaut
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.82
+  betten_und_behandlungsplaetze: über 700 (zusammen mit Kreiskrankenhaus)
+  mitarbeiter: ca. 1500 (zusammen mit Kreiskrankenhaus)
+  spezialisierung: ausschließlich Versorgung von Erkrankungen des zentralen und peripheren Nervensystems
+  superlativ: einziges Krankenhaus in Deutschland mit dieser Spezialisierung
+  kooperation: Universitätsklinikum Ulm
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 110-guenzburg/030
-ENTITÄT: person
-BEZEICHNUNG: Michael Jahn
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/grusswort-ob/ | Gemeinde-Webseite
+ENTITÄT: klinik
+BEZEICHNUNG: Kreiskrankenhaus Günzburg
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Günzburg | Wikipedia
 EIGENSCHAFTEN:
-  titel: Oberbürgermeister
-  amtsantritt: 1. Mai 2026
-  amtsantritt_typ: Neuwahl
+  betten_und_behandlungsplaetze: über 700 (zusammen mit Bezirkskrankenhaus)
+  mitarbeiter: ca. 1500 (zusammen mit Bezirkskrankenhaus)
+GUELTIG_AB: 
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 110-guenzburg/031
-ENTITÄT: person
-BEZEICHNUNG: Alexander Heilmeyer
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Josef Mengele
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lebensdaten: 1872-1940
-  profession: Schriftsteller
-  bezug_guenzburg: Vaterstadt
-  zitat: "Günzburgs Schicksal und seine Geschichte liegen am Wege"
+  geburt: 1911
+  tod: 1979
+  herkunft_familie: Günzburger Industriellenfamilie (Mengele Agrartechnik)
+  rolle: KZ-Arzt
+  vergehen: grauenvolle Menschenversuche in Auschwitz
+  schicksal: Flucht nach Südamerika, Entzug von Verurteilung
+  bedeutung_fuer_ort: negativer Schatten auf Vaterstadt, Weltpresse-Skandal
+  denkmal: Mahnmal zum Gedenken an die Opfer Mengeles am 8. März 2005 enthüllt
+GUELTIG_AB: 1911
+GUELTIG_BIS: 1979
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 110-guenzburg/032
-ENTITÄT: roemische_siedlung
-BEZEICHNUNG: Gontia
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Franz Xaver Schwarz
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gesichert_ab: 77-78 [n. Chr.]
-  typ: Kastell, blühende Siedlung
-  bestand_bis: erste Hälfte 5. Jahrhundert
-  bedeutung: Donauübergang und Straßenkreuzungspunkt
-  wohlstand: belegt durch Bodenfunde
-  funde_charakterisierung: mehr als 1.900 Grabinventare, größtes freigelegtes Gräberfeld nördlich der Alpen
-  namensherkunft: keltische Flussgottheit
-  verehrung: auch von Römern verehrt
-GUELTIG_AB: 77
-GUELTIG_BIS: 450
+  geburt: 1875
+  tod: 1947
+  rolle: NSDAP-Reichsschatzmeister
+  vergeben_aufgabe: verantwortlich für Finanzen der Partei Adolf Hitlers
+  bedeutung_fuer_ort: negativer Schatten auf Vaterstadt, weniger öffentlich bekannt als Mengele
+GUELTIG_AB: 1875
+GUELTIG_BIS: 1947
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 110-guenzburg/033
-ENTITÄT: person
-BEZEICHNUNG: König Heinrich IV.
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Otto Geiselhart
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lebensdaten: 1056-1106
-  historisches_ereignis: Unterzeichnung Urkunde "ze Gunceburch"
-GUELTIG_AB: 1065
+  rolle: Reichstagsabgeordneter, Gegner des NS-Systems
+  ereignis_tod: 1933 von Nazis in den Tod getrieben
+  bedeutung_fuer_ort: Widerstandskaempfer gegen NS-Regime
+GUELTIG_AB: 1933
+GUELTIG_BIS: 1933
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.8
 ---
 ID: 110-guenzburg/034
-ENTITÄT: territorium
-BEZEICHNUNG: Markgrafschaft Burgau
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Adam Birner
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  aufnahme_guenzburg: nach 1280
-  ende_mark_grund: Aussterben der Markgrafenfamilie
-  ende_mark_date: 1301 [Tod Heinrich III. von Berg]
-  nachfolger: Habsburger
-  charakterisierung: Teil der österreichischen Vorlande
-  dauer_habsburger: über 500 Jahre
-GUELTIG_AB: 1280
-GUELTIG_BIS: 1805
+  rolle: Stadtpfarrer, Gegner des NS-Systems
+  ereignis_widerstand: mutig gegen Regime gepredigt
+  ereignis_verhaftung: 1941 verhaftet
+  ereignis_tod: Todesfälle unter ungeklärten Umständen im Augsburger Gestapo-Gefängnis
+  bedeutung_fuer_ort: Widerstandskämpfer gegen NS-Regime
+GUELTIG_AB: 1941
+GUELTIG_BIS: 1941
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.8
 ---
 ID: 110-guenzburg/035
-ENTITÄT: schlossbau
-BEZEICHNUNG: Schloss Günzburg
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
+ENTITÄT: event
+BEZEICHNUNG: Landesgartenschau 2029
+FACETTE: FREIZEIT | POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/grusswort-ob/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bauzeit: 1577-1580
-  stil: Renaissance
-  auftraggeber: Erzherzog Ferdinand II.
-  zusatzbau: Hofkirche im Renaissancestil
-  lage: Oberstadt
-  residenz: Karl (Markgraf von Burgau), 1609-1618
-  bau_veranlassung: Habsburger erkannten verkehrstechnisch günstige Lage
-GUELTIG_AB: 1577
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
+  jahr: 2029
+  zuschlag_entscheidung: August 2022
+  ziel: Meilenstein für langfristige städtebauliche Aufwertung
+  zielgruppen_prozess: im engen Austausch mit Bürgern
+GUELTIG_AB: 2029
+GUELTIG_BIS: 2029
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 110-guenzburg/036
-ENTITÄT: kirche
-BEZEICHNUNG: Frauenkirche
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
+ENTITÄT: fl_gebiet
+BEZEICHNUNG: Donauried
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  vorgaenger: gotische Kirche
-  brand_datum: 8. Mai 1735
-  brand_bereich: gesamte Nordhälfte der Oberstadt
-  neubau_bauzeit: 1736-1741
-  neubau_stil: Rokoko
-  baumeister: Dominikus Zimmermann (Wessobrunner)
-  baumeister_bekannt_durch: Wieskirche
-  kunsthistorische_bewertung: "zu den vornehmsten Leistungen des 18. Jahrhunderts" (Georg Dehio)
-GUELTIG_AB: 1736
+  bedeutung_fuer_ort: Naturraum von europäischem Rang
+  beschreibung: zahlreiche Seen zum Baden und Entspannen
+GUELTIG_AB: 
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.93
+VERTRAUEN_EXTRAKTION: 0.8
 ---
 ID: 110-guenzburg/037
-ENTITÄT: herrscherin
-BEZEICHNUNG: Maria Theresia
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
+ENTITÄT: radweg
+BEZEICHNUNG: Donauradweg / EuroVelo Route EV6
+FACETTE: FREIZEIT | INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Günzburg | Wikipedia
 EIGENSCHAFTEN:
-  herrschaft: 1740-1780
-  auswirkung_guenzburg: Blütezeit für die Stadt
-  herrschafts_reform: Regierungsantritt, danach Beginn der Blüte
-GUELTIG_AB: 1740
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  route_name: Donauradweg bzw. europäische Verlängerung EuroVelo Route EV6
+  strecke: Atlantik – Schwarzes Meer
+  bedeutung_fuer_ort: idealer Ausgangspunkt für Radwanderer
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 110-guenzburg/038
-ENTITÄT: verkehrsader
-BEZEICHNUNG: Poststraße
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
+ENTITÄT: wanderweg
+BEZEICHNUNG: DonAUwald-Premiumwanderweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  route: Wien - Paris
-  passage_guenzburg: über Marktplatz
-GUELTIG_AB: 1760
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
+  laenge: 59 km
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
 ---
 ID: 110-guenzburg/039
-ENTITÄT: person
-BEZEICHNUNG: Pfarrer Feuchtmayer
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Gundelfinger Moos
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  predigt_datum: Neujahrstag 1806
-  predigt_text: "Jetzt sind wir also bayerisch geworden - wahrscheinlich haben wir es wegen unserer Sünden auch nicht besser verdient!"
-  kontext: bayerische Eingliederung nach Napoleon
-IST_VERMUTLICH_AKTUELL: false
+  status: Naturschutzgebiet
+  schutz_seit: 1983
+GUELTIG_AB: 1983
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 110-guenzburg/040
-ENTITÄT: person
-BEZEICHNUNG: Napoleon Bonaparte
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Nauwald
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  besuch_guenzburg: Oktober 1805
-  beschreibung: "ungeliebter Gast"
-  aktion: Eingliederung Günzburgs in Königreich Bayern
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  status: Naturschutzgebiet
+  schutz_seit: 1982
+GUELTIG_AB: 1982
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 110-guenzburg/041
-ENTITÄT: bahnlinie
-BEZEICHNUNG: Bahnstrecke München-Stuttgart
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Leipheimer Moos
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  fertigstellung: 1853
-  auswirkung: Beginn der industriellen Produktion in Günzburg und Umgebung
-  entwicklung_danach: bis heute andauernde Aufwärtsentwicklung
-GUELTIG_AB: 1853
+  status: Naturschutzgebiet
+  schutz_seit: 1992
+GUELTIG_AB: 1992
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 110-guenzburg/042
-ENTITÄT: krieg
-BEZEICHNUNG: Dreißigjähriger Krieg
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
+ENTITÄT: event
+BEZEICHNUNG: Jahrmarkt (Fastenmarkt, Maimarkt, Herbstmarkt, Kathreinmarkt)
+FACETTE: ALLTAG | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/kultur-feste/feste-maerkte/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  zeit: 1618-1648
-  auswirkung_guenzburg: Not und Elend über die Bevölkerung
-GUELTIG_AB: 1618
-GUELTIG_BIS: 1648
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
+  tradition: seit frühem 16. Jahrhundert, bis 1841 weitere Markttage dazugekommen
+  zeitpunkte_2027: Fastenmarkt (2027-02-14), Maimarkt (2027-05-02), Herbstmarkt (2027-10-10), Kathreinmarkt (2027-11-21)
+  charakter: Zeichen von Kontinuität und Beliebtheit
+GUELTIG_AB: 1500
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 110-guenzburg/043
-ENTITÄT: krieg
-BEZEICHNUNG: Spanischer Erbfolgekrieg
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Günzburg
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  zeit: 1701-1714
-  ereignis: Schloss und umliegende Häuser brennen ab 1703
-GUELTIG_AB: 1701
-GUELTIG_BIS: 1714
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
+  bahnstrecke: Paris – Karlsruhe – Stuttgart – München – Salzburg – Wien
+  verbindung_zuege: IC- und EC-Züge
+  bedeutung_fuer_ort: bindet Stadt an Hauptbahnstrecke
+  modernisierung_kosten: 8,3 Millionen Euro (2006-2009)
+  nebenbahnverbindung_1: Donautalbahn über Donauwörth und Ingolstadt nach Regensburg
+  nebenbahnverbindung_2: Mittelschwabenbahn über Krumbach nach Mindelheim
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 110-guenzburg/044
-ENTITÄT: ereignis_historisch
-BEZEICHNUNG: Landeshauptstadt Vorderösterreich
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
+ENTITÄT: event
+BEZEICHNUNG: Bauernmarkt
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/kultur-feste/feste-maerkte/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  datum: 18. Mai 1803
-  region: Vorderösterreich
-  dauer: kurzzeitig
-GUELTIG_AB: 1803
-GUELTIG_BIS: 1803
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
+  zeitpunkt: jeden Samstagvormittag
+  zeit_oeffnung: 8:30 bis 12:00 Uhr
+  standort: Dossenbergerhof
+  beschreibung: reichhaltiges Angebot an frischen Produkten aus der Region
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 110-guenzburg/045
-ENTITÄT: person
-BEZEICHNUNG: Franz Xaver Schwarz
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
+ENTITÄT: kaserne
+BEZEICHNUNG: Prinz-Eugen-Kaserne
+FACETTE: GESCHICHTE | INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Günzburg | Wikipedia
 EIGENSCHAFTEN:
-  geburt: Günzburg
-  position: Reichsschatzmeister der NSDAP
-  aufgabe: verantwortlich für Finanzen der Partei Adolf Hitlers
-  zeit: Nationalsozialismus
-  bekanntheit_heute: kaum öffentlich bekannt
-  charakterisierung: wirft Schatten auf Vaterstadt
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 110-guenzburg/046
-ENTITÄT: person
-BEZEICHNUNG: Josef Mengele
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  geburt: Günzburg
-  position: KZ-Arzt
-  verbrechen: grauenvolle Menschenversuche in Auschwitz
-  flucht: Südamerika [jahrzehntelang]
-  entkommen_verfolgung: ja
-  auswirkung_auf_stadt: Günzburg "am Pranger der Weltpresse"
-  mahnmal_errichtung: 8. März 2005
-  mahnmal_widmung: Gedenken an die Opfer Mengeles
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.93
----
-ID: 110-guenzburg/047
-ENTITÄT: person
-BEZEICHNUNG: Otto Geiselhart
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  geburt: Günzburg
-  position: Reichstagsabgeordneter
-  widerstand_ns: entgegengestellt
-  schicksal: 1933 von Nazis in den Tod getrieben
+  nutzung_nach_krieg: US-Army, später Bundeswehr
+  stilllegung: 2003
+  nachnutzung: Gewerbegebiet
+GUELTIG_AB: 1945
+GUELTIG_BIS: 2003
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 ---
+ID: 110-guenzburg/046
+ENTITÄT: branche
+BEZEICHNUNG: Lebensmittelindustrie (Günzburger Betriebe)
+FACETTE: WIRTSCHAFT | ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/wohnen-wirtschaft/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: große Produktionsstätten, überörtliche Bedeutung als Arbeitsstadt
+  beschreibung: Betriebe vom produzierenden Gewerbe bis Lebensmittelindustrie
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 110-guenzburg/047
+ENTITÄT: gewerbegebiet
+BEZEICHNUNG: Prinz-Eugen-Park
+FACETTE: INFRA | WIRTSCHAFT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/wohnen-wirtschaft/gewerbegebiete/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Gewerbegebiet Baugebiet 2.3
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
 ID: 110-guenzburg/048
-ENTITÄT: person
-BEZEICHNUNG: Dr. Adam Birner
+ENTITÄT: pefrsonlichkeit
+BEZEICHNUNG: Dominikus Zimmermann
+FACETTE: KULTUR | GESCHICHTE
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  position: Stadtpfarrer
-  widerstand_ns: mutig gegen das Regime gepredigt
-  verhaftung: 1941
-  ort_tod: Augsburger Gestapo-Gefängnis
-  tod_umstaende: ungeklärt
+  rolle: Wessobrunner Baumeister
+  werke: Frauenkirche in Günzburg, berühmter Baumeister der Wieskirche
+GUELTIG_AB: 1700
+GUELTIG_BIS: 1800
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 110-guenzburg/049
-ENTITÄT: staedtepartnerschaft
-DESIGNNUNG: Partnerschaft Lannion
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/staedtepartnerschaften/ | Gemeinde-Webseite
+ENTITÄT: freizeitpark
+BEZEICHNUNG: Peppa Pig Park
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Günzburg | Wikipedia
 EIGENSCHAFTEN:
-  partnerstadt: Lannion
-  land: Frankreich
-  region: Bretagne
-GUELTIG_AB: 1981
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 110-guenzburg/050
-ENTITÄT: staedtepartnerschaft
-BEZEICHNUNG: Partnerschaft Sternberk
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/staedtepartnerschaften/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  partnerstadt: Sternberk
-  land: Tschechien
-GUELTIG_AB: 2011
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 110-guenzburg/051
-ENTITÄT: staedtepartnerschaft
-BEZEICHNUNG: Partnerschaft Neustadt
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/staedtepartnerschaften/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  partnerstadt: Neustadt
-  land: Deutschland
-  region: Sachsen
-  charakterisierung: innerdeutsche Städtefreundschaft
-GUELTIG_AB: 1991
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 110-guenzburg/052
-ENTITÄT: museum
-BEZEICHNUNG: Heimatmuseum Günzburg
-QUELLE: https://www.guenzburg.de/museum/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  groesse: 600 [qm]
-  gruendung: 1904
-  leitung: Sarah Maria Lorenz
-  sammlung_schwerpunkte: vorgeschichtliche und römische Archäologie, sakrale Kunst (Gotik bis 19. Jahrhundert), religiöse Handwerkskunst (18./19. Jahrhundert), Objekte der Herrschaftsgeschichte und Alltagskultur
-  foerderung: Historischer Verein Günzburg [seit 1904]
-  oeffnungszeiten: Montag bis Freitag 8:00-12:00 Uhr
-  adresse: Rathausgasse 2, 89312 Günzburg
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 110-guenzburg/053
-ENTITÄT: projekt
-BEZEICHNUNG: Geschichtsorte Günzburg
-QUELLE: https://www.guenzburg.de/museum/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  partnerschaft: Maria-Ward-Gymnasium und Heimatmuseum Günzburg
-  typ: Web-App
-  startdatum: Frühjahr 2026
-  zugang: QR-Code
-  schwerpunkte: ca. 40 Stationen zur NS-Zeit (1933-1945)
-  beteiligung: Schüler, Jugendliche
-  recherche_ort: Stadtarchiv
-  partizipation: offene Lücken für Bürgerbeteiligung
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 110-guenzburg/054
-ENTITÄT: person_ns_geschichte
-BEZEICHNUNG: Erna Dobler
-QUELLE: https://www.guenzburg.de/museum/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  schicksal: denunziert wegen kritischer Einschätzung zum Kriegsverlauf
-  kritik: Zweifel an zu niedrigen Gefallenenzahlen Hitlers
-  folge_gestapo: Verhör durch Gestapo
-  folge_schule: rigoros geschnitten durch Mitschülerinnen
-  app_station: zentrale Station der App
-  tochter: Petra Dobler-Zanghi
-  tochter_wohnort: Italien
-  tochter_auftritt_app: Frühjahr 2026
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 110-guenzburg/055
-ENTITÄT: widerstandsgruppe
-BEZEICHNUNG: Untergruppe Katholischer Frauenbund
-QUELLE: https://www.guenzburg.de/museum/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ort: Günzburg
-  zeit: NS-Zeit
-  art: kollektiver Widerstand
-GUELTIG_AB: 1933
-GUELTIG_BIS: 1945
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.82
----
-ID: 110-guenzburg/056
-ENTITÄT: veranstaltungsreihe
-BEZEICHNUNG: Museumsdonnerstag
-QUELLE: https://www.guenzburg.de/museum/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  haeufigkeit: einmal im Monat an Donnerstagen
-  format: exklusive Führungen
-  angebot_zusatz: Glas Wein oder Wasser, Gespräche
-  eintritt: 8 [€]
-  inbegriff_getraenk: ja
-  beginn_uhrzeit: 19 Uhr
-  anmeldung_empfohlen: ja
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 110-guenzburg/057
-ENTITÄT: ereignis_veranstaltung
-BEZEICHNUNG: Bayerische Landesgartenschau
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/grusswort-ob/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 2029
-  ort: Günzburg
-  zweck: Impulsgeber für langfristige städtebauliche Aufwertung
-  beteiligung: enge Abstimmung mit Bürgerschaft
-GUELTIG_AB: 2029
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 110-guenzburg/058
-ENTITÄT: zertifizierung
-BEZEICHNUNG: European Energy Award in Gold
-QUELLE: https://www.guenzburg.de/geschichte-zukunft/grusswort-ob/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  fokus: Energieeffizienz
-  rang: Gold
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 110-guenzburg/059
-ENTITÄT: veranstaltung
-BEZEICHNUNG: Kultursommer
-QUELLE: https://www.guenzburg.de/kultur-feste/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahreszeit: Sommer
-  haeufigkeit: jährlich
-  dauer: 2 Monate
-  angebot: buntes Programm für alle Geschmäcker
-  publikum: Urlaubsgäste und Einheimische
-  besonderheit: überregional bekannt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 110-guenzburg/060
-ENTITÄT: veranstaltung
-BEZEICHNUNG: Guntiafest
-QUELLE: https://www.guenzburg.de/kultur-feste/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahreszeit: Sommer
-  charakterisierung: Volksfest
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 110-guenzburg/061
-ENTITÄT: veranstaltung
-BEZEICHNUNG: Altstadtweihnacht
-QUELLE: https://www.guenzburg.de/kultur-feste/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahreszeit: Winter
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 110-guenzburg/062
-ENTITÄT: veranstaltung
-BEZEICHNUNG: Schwabentag 2024
-QUELLE: https://www.guenzburg.de/schwabentag/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  fokus: Fahrrad
-  aktivitaeten: Radeln, Rätsel, Basteln
-  besuchersegment: große und kleine Gäste
-  thema: "was die Region zu bieten hat"
-  foerderung: Bezirk Schwaben, AOK Günzburg
+  eroeffnung: 2024
+  beschreibung: Erster Peppa Pig Themenpark Deutschlands
+  bedeutung_fuer_ort: neue Freizeitattraktion
 GUELTIG_AB: 2024
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 110-guenzburg/063
-ENTITÄT: institution
-BEZEICHNUNG: Kulturamt Günzburg
-QUELLE: https://www.guenzburg.de/kultur-feste/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  aufgaben: Verwaltung Veranstaltungen, Kulturprojekte, Vereinsförderung, Städtepartnerschaften
-  sitz: Forum am Hofgarten
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 110-guenzburg/064
-ENTITÄT: institution
-BEZEICHNUNG: Forum am Hofgarten
-QUELLE: https://www.guenzburg.de/kultur-feste/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  alternative_bezeichnung: Günzburger Stadthalle, Tagungs- und Veranstaltungszentrum
-  angebot: Theateraufführungen, Tanzveranstaltungen, Konzerte, Vorträge, Tagungen, Familienfeiern
-  kino: 4 Säle
-  kinotraditionen: bald 100 Jahre
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.85

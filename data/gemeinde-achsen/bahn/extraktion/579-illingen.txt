@@ -1,0 +1,844 @@
+ENTITÄT: ort
+FACETTE: LAGE
+QUELLE: https://illingen-enzkreis.de/gemeinde/zahlen-fakten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage_zu_stuttgart: 30 km nordwestlich
+  lage_zwischen_staedten: zwischen Mühlacker und Vaihingen/Enz
+  bundesland: Baden-Württemberg
+  landkreis: Enzkreis
+  regierungsbezirk: Karlsruhe
+  postleitzahl: 75428
+  koordinaten: 48°57'N, 8°55'O
+  flaeche: 2939 ha
+  hoehenlage_minimum: 196 m
+  hoehenlage_maximum: 395 m
+  ortsteile: 2 (Illingen, Schützingen)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+FACETTE: LAGE
+QUELLE: https://illingen-enzkreis.de/gemeinde/zahlen-fakten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohnerzahl: 7811
+  einwohnerzahl_illingen: 6878
+  einwohnerzahl_schuetzingen: 933
+  waldflaechenanteil: 45.9 %
+  landwirtschaftsflaechenanteil: 39.2 %
+  siedlungsflaechenanteil: 8.4 %
+  verkehrsflaechenanteil: 5.6 %
+GUELTIG_AB: 2024
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://illingen-enzkreis.de/gemeinde/geschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ersterwachnung_jahr: 766
+  ersterwachnung_quelle: Lorscher Codex (Urkundenbuch Kloster Lorsch)
+  namensherkunft: alemannischer Personenname Illo (vermutlich Sippenältester)
+  namensherkunft_genauigkeit: vermutlich
+  siedlungstyp_ursprung: alemannisches Urdorf
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 766
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://illingen-enzkreis.de/gemeinde/geschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_strategisch: Zentrum der Postbeförderung (Lage an römischen Handelswegen Cannstatt→Straßburg und Cannstatt→Mainz)
+  beschreibung_lage_strategisch: Weggabelung als Illinger Eck, historische Besonderheit, 1500 Jahre nach Römern zur Poststation
+  herrscher_chronologie: Alemannen → Franken (ca. 500) → Grafen von Calw (über 200 Jahre bis 1260) → Grafschaft Vaihingen → Württemberg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://illingen-enzkreis.de/gemeinde/geschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  klosterbindung_seit: 1479/1481
+  klosterbindung_name: Kloster Maulbronn
+  klosterbindung_status: Maulbronner Klosterdorf
+  klosterbindung_sichtbare_zeichen: Klosterseen
+  kloster_wuerdigungsaktuell: UNESCO-Weltkulturerbe
+GUELTIG_AB: 1479
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://illingen-enzkreis.de/gemeinde/geschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  kriegslast_dreissigjähriger_krieg: glimpflich bezüglich Zerstörungen, aber Pest und Hungersnöte
+  kriegslast_revolutionskriege: Belastung durch Einquartierungen und Requisitionen
+  kriegslast_napoleonische_kriege: Belastung
+  bemerkung_napoleon: vermutlich einmal in Illingen übernachtet
+  siedlung_17jh: Waldenser und österreichische Protestanten angesiedelt zur Repopulation
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  kriegslast_welt_kriege_erste: 59 Gefallene
+  kriegslast_welt_kriege_zweite_kampfhandlungen: Anfang April 1945
+  kriegslast_welt_kriege_zweite_opfer: 157 Gefallene und Vermisste
+  kriegslast_welt_kriege_zweite_besatzung: französische Truppen, Gewalt gegen Zivilbevölkerung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  politische_zugehoerigkeit_seit_1504: Württembergisches Klosteramt Maulbronn
+  politische_ausnahmeperiode_1762_1766: Amt Vaihingen
+  politische_zugehoerigkeit_ab_1806: Oberamt Maulbronn
+  politische_zugehoerigkeit_ab_1938: Landkreis Vaihingen
+  politische_zugehoerigkeit_ab_1945: Amerikanische Besatzungszone → Württemberg-Baden (1945) → Baden-Württemberg (1952)
+  politische_zugehoerigkeit_ab_1973: Enzkreis (Kreisreform Baden-Württemberg, Illingen östlichste Gemeinde)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortschaft
+BEZEICHNUNG: Schützingen
+ORTSTEIL_BEZUG: Schützingen
+FACETTE: GESCHICHTE
+QUELLE: https://illingen-enzkreis.de/gemeinde/geschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ersterwachnung_jahr: 1023
+  ausdehnung_erreicht_ab: 14. Jahrhundert
+  ausdehnung_heutige_seit: 14. Jahrhundert (bis 19. Jahrhundert beibehalten)
+  status_vor_1974: eigenstaendige Gemeinde
+  status_ab_1974: Ortsteil von Illingen
+  gemeindefusion_datum: 1. Januar 1974
+  bezeichnung_vor_fusion: gute Stube der Gemeinde
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1023
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: bauwerk
+BEZEICHNUNG: Schützinger Kelter
+ORTSTEIL_BEZUG: Schützingen
+FACETTE: FREIZEIT
+QUELLE: https://illingen-enzkreis.de/gemeinde/geschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1558
+  bedeutung_lokal: eine der größten Bauten im Ort, neben Ulrichskirche
+  bauhistorie: ursprünglich errichtet, später erweitert und umgebaut
+GUELTIG_AB: 1558
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: bauwerksgruppe
+BEZEICHNUNG: Fachwerkbauten Schützingen
+ORTSTEIL_BEZUG: Schützingen
+FACETTE: ALLTAG
+QUELLE: https://illingen-enzkreis.de/gemeinde/geschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 16. Jahrhundert
+  bedeutung_kulturelle: eindrucksvolle Zeugen der bäuerlichen mittelalterlichen Kultur
+  wettbewerbserfolg_name: "Unser Dorf soll schöner werden"
+  wettbewerbserfolg_preis: erster Preis
+  wettbewerbserfolg_jahr: 1972
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1500
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: wappen
+BEZEICHNUNG: Gemeindewappen Illingen
+FACETTE: GESCHICHTE
+QUELLE: https://illingen-enzkreis.de/gemeinde/zahlen-fakten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  blasonierung: In von Blau und Gold schrägrechts geteiltem Schild oben an schräglinker roter Stange mit goldener Spitze eine rechtshin flatternde goldene Fahne, unten ein schräggestellter roter Schlüssel
+  verleihung_datum: 1. März 1974
+  verleihende_behoerde: Innenministerium Baden-Württemberg
+  komponente_fahne_herkunft: Wappen des Ministerialiengeschlechts derer von Illingen (14. Jahrhundert erloschen)
+  komponente_fahne_farben_ursprung: Farben frei gewählt (historische Originalfarben nicht überliefert)
+  komponente_fahne_ortsteil: Illingen
+  komponente_schluessel_herkunft: Siegel/Fleckenzeichen Schützingen ab mindestens 1684
+  komponente_schluessel_bedeutung_kloster: Kloster Maulbronn (Einflussbereich historisch)
+  komponente_schluessel_bedeutung_apostel: Apostel Petrus
+  komponente_schluessel_ortsteil: Schützingen
+GUELTIG_AB: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: kirchengebaeude
+BEZEICHNUNG: Cyriakuskirche
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  konfession: evangelisch
+  einweihung_jahr: 1488
+  vorgängerkirche_ersterwachnung: 774
+  reformation: im 16. Jahrhundert reformiert
+  bedeutung_alter: geht auf ältere Kirche zurück
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1488
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kirchengebaeude
+BEZEICHNUNG: St. Josef
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  konfession: katholisch
+  einweihung_jahr: 1957
+  grund_erbauung: immens angewachsene katholische Gemeinde nach Zweitem Weltkrieg
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1957
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: bauwerk
+BEZEICHNUNG: Posthof
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1583
+  bautyp: dreistöckiges Fachwerkhaus
+  geschichte_1669: kam an Abtei Maulbronn
+  geschichte_1812_1851: Postamt und Posthalterei der Thurn-und-Taxis-Post
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1583
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kulturdenkmal
+BEZEICHNUNG: Ölmühle Illingen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  baujahr_einrichtung: 1904
+  baujahr_motorisierung: 1922 (elektrischer Antrieb)
+  bedeutung: technisches Kulturdenkmal
+  erhaltungszustand: vollständig erhalten
+  besichtigung: nach Voranmeldung möglich
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1904
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ortszentrum
+DESIGNNATION: Ortszentrum Illingen
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  bauzeitraum: 1977-1982
+  bauherr: Bürgermeister Ewald Veigel
+  bestandteile: Rathaus, Dienstleistungslokale, Wohnungen, Feuerwehrhaus
+  architektur_stil: Brutalismus
+  architekt: Lothar Götz (Karlsruhe)
+  bedeutung: prägt Illingen bis heute
+  bedeutung_regional: regionales Zeugnis der Architektur der 1960er–1980er Jahre
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1977
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_bahnhof
+BEZEICHNUNG: Bahnhof Illingen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung_jahr: 1854
+  bahnlinie: Württembergische Westbahn
+  verbindungen_richtung_west: Mühlacker (weiter Pforzheim oder Bruchsal)
+  verbindungen_richtung_ost: Bietigheim über Vaihingen/Enz
+  verkehrstyp: Taktverkehr RE- und S-Züge
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1854
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Stromberg-Schwäbischer-Wald-Weg
+FACETTE: FREIZEIT
+QUELLE: https://illingen-enzkreis.de/wirtschaft-bauen/wirtschaftsstandort-illingen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge: 170 km
+  bedeutung_fuer_ort: Fernwanderweg für Tourismus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Stromberg-Murrtal-Radweg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  laenge: 166 km
+  kategorie: Landes-Radfernweg
+  startpunkt: Karlsruhe
+  endpunkt: Gaildorf
+  verbindungen: Rheinradweg mit Kocher-Jagst-Radweg
+  strecke_detail: von Maulbronn über Zaisersweiher nach Schützingen nach Vaihingen/Enz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Metterradweg
+FACETTE: FREIZEIT
+QUELLE: https://illingen-enzkreis.de/gemeinde/zahlen-fakten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge: 28.62 km
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Naturpark Stromberg-Heuchelberg
+FACETTE: LAGE
+QUELLE: https://illingen-enzkreis.de/gemeinde/zahlen-fakten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einrichtung_jahr: 1986
+  flaeche: umfasst Gemeindeteile Illingens
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1986
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: unternehmen
+BEZEICHNUNG: Stahlbaufirma Wilhelm Luig
+FACETTE: ALLTAG
+QUELLE: https://illingen-enzkreis.de/wirtschaft-bauen/wirtschaftsstandort-illingen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung_zeitraum: um Jahrhundertwende (1900)
+  bedeutung_lokal: einziger Industriebetrieb und größter Arbeitgeber bis Ende Zweiter Weltkrieg
+  zeitraum_dominanz: bis 1945
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 1945
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: unternehmen
+BEZEICHNUNG: Otto Ezel Bauunternehmen
+FACETTE: ALLTAG
+QUELLE: https://illingen-enzkreis.de/wirtschaft-bauen/wirtschaftsstandort-illingen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  entwicklung: Handwerksbetrieb nach WWII zu erfolgreichem Unternehmen
+  kategorie: Bauhandwerk
+  zeitraum: nach 1945
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1945
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: unternehmen
+BEZEICHNUNG: Steinbruch Sämann
+FACETTE: ALLTAG
+QUELLE: https://illingen-enzkreis.de/wirtschaft-bauen/wirtschaftsstandort-illingen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  entwicklung: Handwerksbetrieb nach WWII zu erfolgreichem Unternehmen
+  kategorie: Steinabbau
+  zeitraum: nach 1945
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1945
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: unternehmen
+BEZEICHNUNG: Bullinger Kartonagen
+FACETTE: ALLTAG
+QUELLE: https://illingen-enzkreis.de/wirtschaft-bauen/wirtschaftsstandort-illingen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ansiedlung_zeitraum: 1960er–1970er Jahre
+  standort: Industriegebiet Osten Illingen
+  nachfolger: Südwestkarton
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1960
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: unternehmen
+BEZEICHNUNG: Mosolf SE & Co. KG
+FACETTE: ALLTAG
+QUELLE: https://illingen-enzkreis.de/wirtschaft-bauen/wirtschaftsstandort-illingen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung_jahr: 1973
+  standort: erweitertes Industriegebiet
+  beschreibung: internationale Autospedition
+  bedeutung_lokal: schnell bedeutender Arbeitgeber
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1973
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: unternehmen
+BEZEICHNUNG: Kärcher (Anlagentechnik CSA-Sonderanlagen)
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Anlagentechnik / CSA-Sonderanlagen
+  bedeutung_fuer_ort: Wirtschafts-Ankergefühl durch Expansion
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: unternehmen
+BEZEICHNUNG: WINKEL GmbH
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Linear- und Handhabungstechnik / Schwerlasthandling
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: unternehmen
+BEZEICHNUNG: Avantec
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Zerspantechnik
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Elias Dillmann
+FACETTE: GESCHICHTE
+QUELLE: https://illingen-enzkreis.de/buerger/persoenlichkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburtsdatum: 22. November 1794
+  geburtsort: Illingen
+  sterbedatum: 5. März 1877
+  sterbeort: Illingen
+  begraebnis: Alter Friedhof Illingen
+  beruf: Schulmeister von Illingen
+  amtsantritt: Juni 1819
+  amtsdauer: fast ein halbes Jahrhundert
+  ruhestand: 1867
+  auszeichnung: Goldene Civilverdienstmedaille von König Majestät
+  bedeutung_ort: Verkörperte dörfliche Schulgeschichte, machte Heimat weit über Württemberg hinaus bekannt
+  respekt: höchster Respekt und größte Anerkennung
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1819
+GUELTIG_BIS: 1877
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: August Friedrich Christian Dillmann
+FACETTE: GESCHICHTE
+QUELLE: https://illingen-enzkreis.de/buerger/persoenlichkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburtsdatum: 25. April 1823
+  geburtsort: Illingen
+  sterbedatum: 4. Juli 1894
+  sterbeort: Berlin
+  begraebnis: Alter Matthäi-Friedhof Berlin
+  familienrolle: ältester Sohn von Elias Dillmann
+  beruf: Theologe, Orientalist, Professor
+  karriere_staationen: Universität Tübingen (Habilitant 1851), Universität Kiel (1854 Extraordinariat, 1859 Ordinarius), Universität Gießen (1864–1869), Berliner Universität (1869–1894 Lehrstuhl Altes Testament)
+  position_endfinal: Rektor der Berliner Universität
+  mitglied: Berliner Akademie der Wissenschaften
+  spezialisierung: Sprachforscher, besonders Äthiopisch
+  veroeffentlichungen: Äthiopische Grammatik (1857), Äthiopisches Lexikon (1865), Äthiopische Chrestomatie (1866), Kommentare alttestamentliche Bücher
+  bedeutung_wissenschaft: genoss Wertschätzung weit über Deutschlands Grenzen hinaus
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1823
+GUELTIG_BIS: 1894
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Christian Heinrich Dillmann
+FACETTE: GESCHICHTE
+QUELLE: https://illingen-enzkreis.de/buerger/persoenlichkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburtsdatum: 30. Dezember 1829
+  geburtsort: Illingen (Illinger Schulhaus)
+  sterbedatum: 18. Dezember 1899
+  sterbeort: Stuttgart
+  begraebnis: Pragfriedhof Stuttgart
+  familienrolle: zweitältester Sohn von Elias Dillmann
+  beruf: Pädagoge, Professor
+  schultyp_innovation: Mitbegründer des Realgymnasiums (vereinigt humanistisches Gymnasium mit Oberrealschule)
+  veroeffentlichung: 1862 "Die Volksbildung nach den Forderungen des Realismus"
+  position_schluessel: 1873 Rektor des Realgymnasiums Stuttgart
+  positionen: Professor Katharinenstift, außerordentliches Mitglied Oberstudienbehörde
+  ehrungen: Ritter Friedrichs-Orden 1. Klasse, Orden Württembergische Krone 2. Klasse (1878), Orden Württembergische Krone 1. Klasse mit persönlichem Adel (1882)
+  nachruem: Stuttgarter Realgymnasium 1926 in "Dillmann-Realgymnasium" umbenannt, Dillmann-Straße in Stuttgart nach ihm benannt
+  bedeutung_bildung: Lehrplan prägt alle Gymnasien (außer humanistische) bis heute
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1829
+GUELTIG_BIS: 1899
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Jakob Friedrich Wanner
+FACETTE: GESCHICHTE
+QUELLE: https://illingen-enzkreis.de/buerger/persoenlichkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburtsdatum: 28. April 1830
+  geburtsort: Illingen
+  sterbedatum: 24. Januar 1903
+  sterbeort: vermutlich Zürich (Schlaganfall)
+  beruf: Architekt
+  berufsausbildung: Lehrling bei Christian Friedrich von Leins (später Professor Technische Hochschule Stuttgart), Meisterbriefe Mauer-, Zimmermanns-, Steinhauergewerbe
+  karriere_staationen: Bauführer Villa Berg Stuttgart (1853), Architekt Schweizer Nordostbahn NOB Zürich (1853–1856, 3 Jahre), Stadtbaumeister Zürich (1860), Chef-Architekt NOB (1861–1871)
+  hauptwerk: Hauptbahnhof Zürich (Planung ab 1865, Fertigstellung 1871, noch heute fast unverändert erhalten)
+  weitere_werke: Bahnhöfe Frauenfeld, Turgi, Aarau, Winterthur; Schlachthausanlage Neumühlequai; Fleischhalle; Gessler-Schloss Gessler-Allee (1878 ff, noch heute "Wanner-Häuser" genannt)
+  bedeutung_international: bedeutendstes Werk Zürichs
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1830
+GUELTIG_BIS: 1903
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Gottlob Banzhaf
+FACETTE: GESCHICHTE
+QUELLE: https://illingen-enzkreis.de/buerger/persoenlichkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburtsdatum: 19. November 1858
+  geburtsort: Kirchstraße Illingen (Familie zog von Schützingen nach)
+  sterbedatum: Oktober 1930
+  beruf: Kaufmann, Unternehmer
+  firma_original: Riedlinger mechanische Werkstätte (Schwager Christian Schmidt, Strickmaschinen)
+  firma_umbau: 1884 Familienaktiengesellschaft, Banzhaf Leitung
+  firma_umzug: vor 1880 nach Neckarsulm
+  firma_diversifikation: 1885 Fahrradproduktion, 1900 Motorradproduktion, danach Kraftfahrzeuge
+  firma_endfinal: Neckarsulmer Fahrzeugwerke AG → AUDI
+  bedeutung_fuer_ort: Urgroßvater aus Schützingen, Banzhaf forschte zur Familiengeschichte
+  veroeffentlichung: "Die Familie Banzhaf in Illingen und Schützingen" (wertvolles Material zur Illinger Geschichte)
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1858
+GUELTIG_BIS: 1930
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Wilhelm Hager
+FACETTE: GESCHICHTE
+QUELLE: https://illingen-enzkreis.de/buerger/persoenlichkeiten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburtsdatum: 26. Mai 1921
+  geburtsort: Karlsbad (Karlovy Vary, Tschechien)
+  sterbedatum: 2006
+  sterbeort: vermutlich Illingen
+  ausbildung_staationen: Staats-Fachschule Porzellanindustrie Karlsbad (1935), Bauhaus-Nachfolge Weimar (1937, Schüler Walther Klemm), Hochschule Bildende Kunst Berlin (1939, Bildhauer), Ateliergemeinschaft Berlin (Schüler Käthe Kollwitz)
+  kunstrichtung: expressiver Realismus
+  themen: soziale Themen, Mahn- und Denkmale
+  kriegserlebnis: 1941 Kriegsdienst, 1943 schwer verwundet bei Charkow
+  verbindung_illingen: 1944 nach Illingen gekommen (verwundeter Soldat), 1946 Return nach Kriegsende, heiratete Irmgard Kilian
+  positionen: 1951 Kunstpreis Jugend Baden-Württemberg, 1953 Auftrag Deutsche Literaturarchiv Marbach (Porträts Hermann Hesse, Thomas Mann), 1958 überregional bekannt (Porträt Bundespräsident Theodor Heuss)
+  arbeitsgebiete: Bildhauer, Maler, Kopist
+  werke_illingen: Friedhofsbrunnen, Ehrenmal, Relief an Stromberghalle
+  karriere_endfinal: Professor e.h. (Ehrenprofessor)
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1921
+GUELTIG_BIS: 2006
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: gemeindeverbindung
+BEZEICHNUNG: Partnerstadt Castelnovo ne' Monti
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  land: Italien
+  statustyp: Städtepartnerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: gemeindeverbindung
+BEZEICHNUNG: Städtefreundschaft Thonhausen
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  bundesland: Thüringen
+  statustyp: Städtefreundschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: gemeindeverbindung
+BEZEICHNUNG: Städtefreundschaft Elchesheim-Illingen
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  bundesland: Baden-Württemberg
+  statustyp: Städtefreundschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: gemeindeverbindung
+BEZEICHNUNG: Städtefreundschaft Illingen (Saar)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  bundesland: Saarland
+  statustyp: Städtefreundschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: gemeindeverbindung
+BEZEICHNUNG: Städtefreundschaft Jánossomorja
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  land: Ungarn
+  statustyp: Städtefreundschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: veranstaltung
+BEZEICHNUNG: Illinger City-Lauf
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  termin: Ende April
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: veranstaltung
+BEZEICHNUNG: Dorf- und Kelterfest
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  termin: Ende Juni
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: veranstaltung
+BEZEICHNUNG: Motorradherbst
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  termin: Ende September
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: veranstaltung
+BEZEICHNUNG: Kunsthandwerkermarkt
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  termin: Anfang November
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: veranstaltung
+BEZEICHNUNG: Weihnachtsmarkt im historischen Ortskern
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  termin: 3. Adventswochenende
+  standort: historischer Ortskern
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: vereinigung
+BEZEICHNUNG: Sportverein Illingen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  gruendungsjahr: 1906
+  ortsteil: Illingen
+  angebote: Badminton, Fuß- und Handball, Tischtennis, Turnen
+  bedeutung_fuer_ort: Charakteristikum der Gemeinde
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1906
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: vereinigung
+BEZEICHNUNG: Tanzsportclub Illingen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_groessen: größerer Sportverein
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: vereinigung
+BEZEICHNUNG: Tennisclub Illingen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_groessen: größerer Sportverein
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Gemeinschaftsschule Schule am Stromberg Illingen-Maulbronn
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  nachfolge_von: Verbundschule GHRS Illingen
+  standort_grundschule_unterstufe: Illingen (Rektorat)
+  standort_mittelstufe: Illingen (Klassen 5–7)
+  standort_oberstufe: Maulbronn (Klassen 8–10)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Grundschule Schützingen
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Schützingen
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  eigenstaendigkeit: eigenständige Grundschule
+  schuelerzahl: unter 20
+  superlativ: kleinste Schule des Enzkreises
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Kindergärten Illingen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  anzahl: 6
+  davon_in_schuetzingen: 1
+  davon_kirchlicher_traegerschaft: 2
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: landwirtschaft
+BEZEICHNUNG: Weinbau Schützingen
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Schützingen
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: traditioneller Weinbauort
+  betriebe_anzahl: 3 Weinbaubetriebe
+  grosslage: Stromberg
+  bereich: Württembergisch-Unterland
+  ortliche_lagen: Heiligenberg, Schanzreiter, Halde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_strasse
+DESIGNNATION: Bundesstraße 10
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Illingen liegt verkehrsgünstig daran
+  erschliessung: von Pforzheim A8 erreichbar in ca. 15 Minuten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_strasse
+DESIGNNATION: Bundesstraße 35
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: am Illinger Eck beginnt/endet die B35
+  erschliessung: von Bruchsal A5 erreichbar in ca. 45 Minuten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: landschaft
+DESIGNNATION: Höhenzug Stromberg
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  lage_zu_gemeinde: südliche Flanke des Strombergs
+  prägung_landschaft: durch Wechsel Täler (Grünland, Streuobstwiesen) mit bewaldeten Bergen und Weinbergen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: gewaesser
+BEZEICHNUNG: Klosterseen
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Illingen_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_lokal: beliebtes lokales Ausflugsziel
+  verbindung_geschichte: sichtbare Verbindung zur Klosterbindung Maulbronn
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85

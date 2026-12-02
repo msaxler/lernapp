@@ -1,0 +1,50 @@
+{
+ "stufe": "pruefung-portraet",
+ "ort": "291-jettingen-scheppach",
+ "prompt": "prompt-pruefung-v0.2.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5"
+ ],
+ "eingabe_zeichen": 132437,
+ "token_ein": 89870,
+ "token_aus": 13470,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 82966,
+  "cache_read_input_tokens": 6902,
+  "output_tokens": 13470,
+  "output_tokens_details": {
+   "thinking_tokens": 8653
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 82966,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 13470,
+    "cache_read_input_tokens": 6902,
+    "cache_creation_input_tokens": 82966,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 82966
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 0.9345163999999999,
+ "sekunden": 108,
+ "fehler": false,
+ "zeit": "2026-12-02T10:43:21"
+}

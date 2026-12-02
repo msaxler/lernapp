@@ -1,148 +1,83 @@
 ENTITÄT: ort
 BEZEICHNUNG: Olching
-ORTSTEIL_BEZUG:
+FACETTE: LAGE
 QUELLE: https://www.olching.de/politik-and-service/stadtportrait/zahlen-daten-fakten | Gemeinde-Webseite
 EIGENSCHAFTEN:
+  hoehenlage: 503 m
+  flaeche: 29.91 km²
+  einwohner: 28399
+  einwohnerstand_datum: 2026-11-03
   landkreis: Fürstenfeldbruck
   bundesland: Bayern
-  fläche: 29.91 [km²]
-  hoehenlage: 503 [m über NN]
-  einwohner: 28377 [Stand 2026-10-05]
-  entfernung_muenchen: 20 [km]
-  lage: Oberbayern, westlich München, zu beiden Seiten der Amper
-  stadtteile: Olching, Esting, Neu-Esting, Geiselbullach, Graßlfing
-GUELTIG_AB:
-GUELTIG_BIS:
+  lage_beschreibung: westlich von München
+  entfernung_muenchen: 20 km
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: ort_statusaenderung
-BEZEICHNUNG: Gebietsreform 1978
-ORTSTEIL_BEZUG:
-QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
+ENTITÄT: ort
+BEZEICHNUNG: Olching
+FACETTE: GESCHICHTE
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  datum: 1978-05-01
-  komponenten: Olching, Esting, Geiselbullach, Graßlfing
-  resultat: Großgemeinde Olching
-GUELTIG_AB: 1978
-GUELTIG_BIS: 2011
-IST_VERMUTLICH_AKTUELL: false
+  gründung_als_stadt: 2011
+  gründung_als_gemeinde: 1978
+  zusammenschluss_gemeinden: Olching, Esting, Geiselbullach
+  stadt_nummer_bayerns: 317
+GUELTIG_AB: 2011
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: ort_statusaenderung
-BEZEICHNUNG: Stadterhebung 2011
-ORTSTEIL_BEZUG:
-QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
+ENTITÄT: ort
+BEZEICHNUNG: Olching
+FACETTE: LAGE
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/zahlen-daten-fakten | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  datum: 2011-06-19
-  rang: 317. Stadt Bayerns
-  event: Olching wird zur Stadt erhoben
-GUELTIG_AB: 2011
-GUELTIG_BIS:
+  ortsteile: Olching, Esting, Neu-Esting, Geiselbullach, Graßlfing
+  fluss: Amper
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
 ENTITÄT: wappen
-BEZEICHNUNG: Wappen Olching
-ORTSTEIL_BEZUG:
+BEZEICHNUNG: Wappen der Stadt Olching
+FACETTE: GESCHICHTE
 QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/wappen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  verleihung: 1951-07-10
-  schildhaupt: Bayerische Rauten in Silber
-  hauptelement: Grünes Schilfrohr mit schwarzem Kolben, flanktiert von Halmen mit goldener Ähre
-  wellensymbol: Gesenkter blauer Wellenbalken
-  grund_schilfrohr: Moorige Böden des Dachauer Mooses
-  grund_aehren: Landwirtschaft als Haupterwerbszweig
-  grund_welle: Lage an der Amper
-  grund_rauten: Beziehungen zum bayerischen Herrscherhaus und Tradition der Gemeindepolizei
-  grund_ausnahmegenehmigung: Unterscheidung vom Wappen von Kolbermoor
-  annahme_1981: 1981 von Großgemeinde unverändert übernommen
+  verleihung: 1951
+  blasonierung: Unter Schildhaupt mit bayerischen Rauten in Silber ein grünes Schilfrohr mit schwarzem Kolben, beseitet von je einem grünen Halm mit goldener Ähre, überdeckt mit einem gesenkten blauen Wellenbalken
+  bedeutung_rohrkolben: Moorige Böden des Dachauer Mooses mit Schilf- und Rohrkolbenbewuchs
+  bedeutung_aehren: Landwirtschaft als wichtigster Erwerbszweig der Bevölkerung
+  bedeutung_wellenbalken: Lage an der Amper
+  bedeutung_rauten: Enge Beziehungen zum bayerischen Herrscherhaus
+  besonderheit: Ausnahmegenehmigung für Rauten trotz Verbot seit 1928, um Unterscheidung von Kolbermoor zu gewährleisten
+  uebernahme_1981: Wappen von 1951 unverändert übernommen nach Gebietsreform
 GUELTIG_AB: 1951
-GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: ortsteil
-BEZEICHNUNG: Esting
-ORTSTEIL_BEZUG: Esting
-QUELLE: https://www.olching.de/politik-and-service/stadtportrait/zahlen-daten-fakten | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 1965
-  ersterwähnung: 793-806 [in Freisinger Traditionen]
-  charakterisierung: Frühe bajuwarische Ansiedlung
-GUELTIG_AB:
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: ortsteil
-BEZEICHNUNG: Neu-Esting
-ORTSTEIL_BEZUG: Neu-Esting
-QUELLE: https://www.olching.de/politik-and-service/stadtportrait/zahlen-daten-fakten | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 4550
-  erstes_wohnhaus: 1876
-GUELTIG_AB:
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: ortsteil
-BEZEICHNUNG: Geiselbullach
-ORTSTEIL_BEZUG: Geiselbullach
-QUELLE: https://www.olching.de/politik-and-service/stadtportrait/zahlen-daten-fakten | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 1950
-GUELTIG_AB:
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: ortsteil
-BEZEICHNUNG: Graßlfing
-ORTSTEIL_BEZUG: Graßlfing
-QUELLE: https://www.olching.de/politik-and-service/stadtportrait/zahlen-daten-fakten | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 4583
-  urspruenge: Frühmittelalter
-  ersterwähnung: 1200 [Kloster Schäftlarn]
-GUELTIG_AB:
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
 ENTITÄT: kirche
 BEZEICHNUNG: St. Peter und Paul
 ORTSTEIL_BEZUG: Olching
+FACETTE: LAGE | GESCHICHTE
 QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  kategorie: Pfarrkirche
-  bauzeitraum: 1899-1901
-  weihe_datum: 1901-09-22
-  grund_neubau: Mittelalterliche Kirche zu klein und baufällig
-  glocken_anzahl: 3
-  glocken_gießerei: A.J. Bachmeier, Erding
-  glocken_weihe: 1901-08-30
-  pfarrststatus: Seit 1909
-  glocken_kriegsschaeden: 1942 abgeliefert
+  baustil: neoromanischer Backsteinbau
+  bauzeit: 1899-1901
+  baumeister: Moritz von Horstig
+  weihe: 1901-09-22
+  status_ab_1909: Pfarrkirche
+  vorgaenger_abbruch: 1904
+  bedeutung_fuer_ort: Erste große Pfarrkirche nach wachsender Bevölkerung durch Industrialisierung
+  glocken_erste_weihe: 1901-08-30
+  glocken_beschlagnahme: 1942
 GUELTIG_AB: 1901
-GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
@@ -151,16 +86,16 @@ VERTRAUEN_EXTRAKTION: 0.9
 ENTITÄT: kirche
 BEZEICHNUNG: St. Stephanus
 ORTSTEIL_BEZUG: Esting
+FACETTE: LAGE | GESCHICHTE
 QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  stil: Romanisch
-  erbauzeitraum: 13. Jahrhundert
-  superlativ: älteste erhaltene Baudenkmal im Gemeindegebiet
-  urspruengliche_zugehoerigkeit: Filiale der Pfarrei Emmering
-  glocken_neuanschaffung_jahr: 1896
-  glocken_gießerei: Kortler, München
-GUELTIG_AB:
-GUELTIG_BIS:
+  baustil: romanisch
+  bauzeit: 13. Jahrhundert
+  superlativ: ältestes erhaltenes Baudenkmal im Gemeindegebiet
+  ursprung: Filiale der Pfarrei Emmering
+  status_heute: Filialkirche der Pfarrei St. Elisabeth in Esting
+  glocken_erstneu: 1896
+  glocken_materialien: zwei Bronzeglocken (1896), zwei Stahlglocken (1922)
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
@@ -169,243 +104,420 @@ VERTRAUEN_EXTRAKTION: 0.85
 ENTITÄT: kapelle
 BEZEICHNUNG: St. Nepomuk Kapelle
 ORTSTEIL_BEZUG: Geiselbullach
+FACETTE: LAGE | GESCHICHTE
 QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erbauer: Adam Geisler
-  baujahr: 1724
-  bauherr: Kurfürst Max Emanuel
-  ausmalung: Rokoko-Stil durch Hofmaler Johann Adam von Schöpf
-  turm_baujahr: 1816
-  wall fahrtsziel: 18. Jahrhundert
+  bauherr: Adam Geisler
+  gründung: 1724
+  baumeister_ausmalung_1764: Johann Adam von Schöpf
+  ausmalung_stil: feinstes Rokoko
+  turm_bau: 1816
+  renovierung: 2017
+  beschreibung: Teil des Schlosses Geiselbullach mit eingefriedetem Park
 GUELTIG_AB: 1724
-GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: kloster
-BEZEICHNUNG: Fürstenfeld
-ORTSTEIL_BEZUG:
+ENTITÄT: kirche
+BEZEICHNUNG: Johanneskirche
+ORTSTEIL_BEZUG: Olching
+FACETTE: LAGE | GESCHICHTE
+QUELLE: https://www.olching.de/bildung-and-freizeit/kirchen-und-pfarraemter | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  konfession: evangelisch-lutherisch
+  betrieb_ab: 1953
+  status_kirche_seit: 1975
+  renovierung: 1974-1975, 2010
+  orgel_neu: 2010-10
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: schloss
+BEZEICHNUNG: Estinger Schloss
+ORTSTEIL_BEZUG: Esting
+FACETTE: LAGE | GESCHICHTE | FREIZEIT
 QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gruendung_initial: 1258 [Aiblinger Gebiet]
-  verlegung_nach_olching: 1262-08-14
-  grund_gruendung: Sühne für Mord des Herzogs Ludwig der Strenge an Maria von Brabant
-  initial_konstruktion: Hölzerner Bau
-  erster_abt: Anselmus
-  umzug_von_olching: 1263
-  orden: Zisterzienser
-  begüterung_in_olching: Bis Säkularisierung 1802/03
-  grund_umzug: Vermutlich Starzelhochwasser oder Eigentumsstreitigkeiten
-GUELTIG_AB: 1262
-GUELTIG_BIS: 1803
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
+  bauherr: Johannes Senser (Kaufmann, Tabakmonopolist)
+  neuaufbau_nach_zerstoerung: Spanischer Erbfolgekrieg
+  kapelle_baujahr: 1599
+  kapelle_weihe: 1599
+  kapelle_besonderheit: Ziel einer regionalen Wallfahrt im 18. Jahrhundert
+  besitzer_wechsel: häufig im 18. Jahrhundert
+  besucher_max_emanuel: Bayerischer Kurfürst Max Emanuel war Jagdgast
+  ausmalung_kapelle_1925: Karl Sonner
+  beschreibung: Barocker Kirchenraum mit gotischer Marienfigur (um 1500) auf dem Altar
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
 ENTITÄT: schloss
 BEZEICHNUNG: Schloss Geiselbullach
 ORTSTEIL_BEZUG: Geiselbullach
+FACETTE: LAGE | GESCHICHTE
 QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
   erbauer: Adam Geisler
   baujahr: 1724
-  zusatzbauten: Kapelle und Häuser für Gütler und Handwerker
-  besitzer_1918: Familie Raadts
-  besitzer_modern: Familie Stürzer
-  massnahmen_modern: Aufwendige Restaurierung
-GUELTIG_AB: 1724
-GUELTIG_BIS:
+  bauherr_titel: Hofkammerrat (später geadelt)
+  ausmalung_1764: Johann Adam von Schöpf, Rokoko
+  turm_kapelle_bau: 1816
+  besitzer_1918: Familie Raadts aus Ungarn
+  besitzer_1947: Ernst Raadts wird Landrat Fürstenfeldbruck
+  besitzer_heute: Familie Stürzer
+  renovierung_zustand: aufwendig restauriert
+  beschreibung: Schlösschen mit eingefriedetem Park und Kapelle
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: schwaige
-BEZEICHNUNG: Kurfürstliche Schwaige Graßlfing
+ENTITÄT: oertlichkeit
+BEZEICHNUNG: Graßlfing
 ORTSTEIL_BEZUG: Graßlfing
+FACETTE: LAGE | GESCHICHTE
 QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gruendung: 1605
-  gruender: Kurfürst Maximilian I.
-  zweck: Pferdezucht
-  pferdebestand_max: 300
-  gesamtfläche: 3280 [Tagwerk]
-  nutzung_1783: Jagdgebiet unter Kurfürst Karl Theodor
-  veraeusserung_1791: An Mätresse vermacht
-  militaere_nutzung: 1818 Remontedepot für Kavallerie
-  moderne_verwaltung: Seit 1918 Wittelsbacher Ausgleichsfonds
-GUELTIG_AB: 1605
-GUELTIG_BIS:
+  ersterwähnung_quelle: Kloster Schäftlarn
+  ersterwahnung: 1200
+  urspruenge: bis ins frühe Mittelalter
+  besitztum: Schäftlarn, Ettal, Fürstenfeld
+  kurfuerstliche_schwaige: seit 1605 unter Kurfürst Maximilian I.
+  schwaige_zweck: Pferdezucht
+  pferde_anzahl: bis zu 300 Pferde
+  flaeche_nutzen: 3280 Tagwerk
+  besitzer_1777: Verkauf nach Erlöschen der altbayerischen Kurlinie
+  besitzer_1783: Kurfürst Karl Theodor erworben
+  besitzer_1791: einer Mätresse vermacht
+  besitzer_1818: Militärfiskus
+  besitzer_ab_1920: Wittelsbacher Ausgleichsfonds
+  verstaendnis: Remontedepot für die Kavallerie
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: fluss
-BEZEICHNUNG: Amper
-ORTSTEIL_BEZUG:
-QUELLE: https://www.olching.de/politik-and-service/stadtportrait | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Eisenbahn München-Augsburg
+FACETTE: INFRA
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beschreibung: Lebensader von Olching
-  laenge: 185 [km]
-  rolle: Wichtigster Zufluss der Isar
-  quelle: Ausfluss des Ammersees
-  muendung: Isar bei Moosburg
-  flusssystem: Zusammenhängend mit der Ammer
-  naturzustand: Über weite Bereiche naturnahe
-  regulierung: Ab 1933 in Olching und Esting
-GUELTIG_AB:
-GUELTIG_BIS:
+  bedeutung_fuer_ort: Auslöser der Entwicklung von Bauerndörfern zur Großgemeinde
+  streckenabschnitt_muenchen_olching_fertigstellung: 1839-10-27
+  streckenlaenge_muenchen_olching: 19 km
+  streckenabschnitt_olching_augsburg_fertigstellung: 1840-10-04
+  streckenlaenge_olching_augsburg: 43 km
+  betreiber: München-Augsburger Eisenbahn-Gesellschaft
+  betreiber_typ: zunächst privat
+  bedeutung_fuer_ort_entwicklung: Ansiedlung Holzstoff-Fabrik
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: eisenbahnlinie
-BEZEICHNUNG: München-Augsburger Eisenbahn
-ORTSTEIL_BEZUG:
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Olching
+FACETTE: INFRA
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/zahlen-daten-fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  s_bahn_linie: S6
+  s_bahn_eroeffnung: 1972-03-28
+  fahrzeit_muenchen: weniger als 30 Minuten
+  taktzahl: 10-20 Minutentakt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Esting
+FACETTE: INFRA
 QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  fertigstellung_bis_olching: 1839-10-27
-  fertigstellung_bis_augsburg: 1840
-  erster_dampfzug: 1840
-  opposition: Widerstand der Posthaltersfamilie Weiß in Fürstenfeldbruck gegen ursprüngliche Trassenführung
-GUELTIG_AB: 1839
-GUELTIG_BIS:
+  s_bahn_eroeffnung: 1980-06-01
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: infrastruktur_sbahn
-BEZEICHNUNG: S-Bahn Olching
-ORTSTEIL_BEZUG: Olching
-QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  eroeffnung: 1972-03-28
-  linie: S3 Mammendorf – München – Holzkirchen
-  taktung: 10 bzw. 20 Minuten
-  fahrzeit_muenchen_zentrum: 27 [Minuten]
-  grund_errichtung: Anläßlich Olympiade 1972
-GUELTIG_AB: 1972
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: infrastruktur_sbahn_station
-BEZEICHNUNG: S-Bahnstation Esting
-ORTSTEIL_BEZUG: Esting
-QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  eroeffnung: 1980-06-01
-GUELTIG_AB: 1980
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: fabrik
-BEZEICHNUNG: Holzstoff-Fabrik der München-Dachauer AG
-ORTSTEIL_BEZUG: Olching
+ENTITÄT: industrie
+BEZEICHNUNG: Holzstoff-Fabrik
+FACETTE: LAGE | ALLTAG
 QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
   betreiber: München-Dachauer AG für Papiererzeugung
-  funktion: Papiererzeugung
-  effekt: Erheblicher Bevölkerungsanstieg durch Arbeitskräfte-Ansiedlung
-  oberes_werk_baujahr: 1877
-  oberes_werk_abbruch: 1921-1922
-  unteres_werk_gruendung: 1894
-  unteres_werk_stilllegung: 1970
-GUELTIG_AB:
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.75
-
----
-
-ENTITÄT: archaeologische_periode
-BEZEICHNUNG: Glockenbecherzeit
-ORTSTEIL_BEZUG: Esting
-QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zeitperiode: Neolithikum, Ende
-  datierung: ca. 2000 [v.C.]
-  fund_anzahl: 25 [Gräber]
-GUELTIG_AB:
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.75
-
----
-
-ENTITÄT: archaeologische_periode
-BEZEICHNUNG: La-Tène-Zeit
-ORTSTEIL_BEZUG:
-QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  fund: Hügelgräber entlang Straße Neu-Esting – Geiselbullach
-  grabungen_akademie: 1789 durch Kurfürstliche Akademie der Wissenschaften
-  grabungen_verein: 1873 durch Historischer Verein von Oberbayern
-  huegel_anzahl: 21 [keltische]
-  inventar: Aschenurnen in Wagengräbern
-GUELTIG_AB:
-GUELTIG_BIS:
+  betreiber_kuerzel: MD
+  auswirkung: erheblicher Bevölkerungszuwachs durch Arbeitskräfte
+  ortsteil: Neu-Olching
+  bedeutung_fuer_ort: erste große Industrieansiedlung, Prägung der Arbeiterkultur
+  beschreibung: Oberes und Unteres Werk
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
-ENTITÄT: person
-BEZEICHNUNG: Tassilo III.
-ORTSTEIL_BEZUG:
-QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Oberes Werk (Holzstoff-Fabrik)
+FACETTE: ALLTAG | INFRA
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  titel: Agilolfinger-Herzog
-  charakterisierung: Letzter Agilolfingerherzog
-  handlung: Schenkung von Olching mit Kirche und Getreidemühle
-  empfaenger: Kloster Benediktbeuren
-  jahr: 740
-  quellenzuverlaessigkeit: Umstritten, nur in spätmittelalterlicher Abschrift überliefert
-GUELTIG_AB:
-GUELTIG_BIS:
+  bau_oekonomigebaeude: 1877
+  abbruch_werk: 1921-1922
+  nachnutzung: Einrichtung der Kraftzentrale Olching I
+  platzierung: auf dem Platz des alten Turbinenhauses
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.65
+GUELTIG_AB: 1877
+GUELTIG_BIS: 1922
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: person
-BEZEICHNUNG: Ludwig der Strenge
-ORTSTEIL_BEZUG:
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Unteres Werk (Holzstoff-Fabrik)
+FACETTE: ALLTAG | INFRA
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  errichtung: 1894
+  betreiber: München-Dachauer Aktiengesellschaft für Maschinen-Papierfabrikation
+  stilllegung: 1970
+  nachnutzung: Wohnsiedlung auf dem Schwaigfeld
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1894
+GUELTIG_BIS: 1970
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Hallenbad Olching
+FACETTE: FREIZEIT
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtarchiv/2018-2019/2020-2021/hallenbad | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ausmalung_jahr: 1988
+  kuenstlerin: Ricarda Dietz
+  technik: Illusionsmalerei
+  motive_beschreibung: unterschiedlichste bunte Motive gegen sterile, kalte Ausstrahlung der gefliesten Wände und weißen Türen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Vogelpark Olching
+FACETTE: FREIZEIT
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtarchiv/2018-2019/2020-2021/naherholungsgebiet-amperauen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eroeffnung: 1972
+  platzierung: in den Amperauen hinter dem Volksfestplatz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Olchinger Volksfest
+FACETTE: KULTUR | FREIZEIT
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/feste-braeuche | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  dauer: seit ueber 70 Jahren
+  ausloeser_1949: Finanzierung des sozialen Wohnungsbaus
+  zeitpunkt: zweite Pfingstferienwoche, zehn Tage
+  ort: Volksfestplatz
+  bedeutung_fuer_ort: etablierte Traditionsveranstaltung, weit über Grenzen hinaus bekannt
+  bestandteile: Fahrgeschäfte, Schaustellerbetriebe, kulinarische Spezialitäten
+  festival_programm: Blaskapelle, Showbands, Kabarett, Feuerwerk, Rennen
+  ausfaelle: 1962 (Flutkatastrophe Hamburg), 1990 (Orkan Wiebke), 1991 (Golfkrieg), 2020-2022
+  besucher_zahlen: 30000-40000 Zuschauer
+  festbier_historie: 1950-2008 Spaten-Brauerei München, seit 2009 Brauerei Maisach
+  weissbier: seit mehreren Jahren Olchinger Braumanufaktur
+GUELTIG_AB: 1949
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Christkindlmarkt Olching
+FACETTE: KULTUR | FREIZEIT
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/feste-braeuche | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zeitpunkt: alle vier Adventswochenenden
+  ort: Nöscherplatz
+  oeffnungszeiten: Freitag ab 17.00 Uhr, Samstag und Sonntag ab 14.00 Uhr
+  besonderheit: AmperPerchten am letzten Abend
+  programm: Kunsthandwerk, Musikgruppen, Handwerkspräsentationen
+  kulinarik: hausgemachte Weihnachtsleckereien, Getränke, Speisen
+  beschreibung: traditioneller Weihnachtsmarkt mit Brauchtum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Faschingszug Olching
+FACETTE: KULTUR | FREIZEIT
 QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  titel: Herzog
-  handlung: Gründung eines Klosters
-  grund_klosterggruendung: Sühne für eifersüchtigen Mord an Gemahlin Maria von Brabant
-  initial_kloster_ort: Aiblinger Gebiet
-  initial_kloster_jahr: 1258
-  verlegung_ort: Olching
-  verlegung_jahr: 1262
-GUELTIG_AB:
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: false
+  ersterwahnung: um 1923
+  ersterwahnung_ort: Esting
+  organisator_original: Burschenverein Esting
+  ausfaelle: 1938-1952
+  neubeginn: 1953
+  superlativ: größter Faschingszug in ganz Oberbayern
+  zeitpunkt: Faschingsdienstag um 14 Uhr
+  ausfaelle_geschichte: 1962 (Flutkatastrophe Hamburg), 1990 (Orkan Wiebke), 1991 (Golfkrieg)
+  zuschauer: etwa 30000-40000
+  bedeutung_fuer_ort: Traditon mit langer Geschichte, großes kulturelles Event
+GUELTIG_AB: 1923
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Speedwayrennen
+FACETTE: FREIZEIT
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtarchiv/2018-2019/2020-2021/volksfest | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eroeffnung_bahn: 1950
+  initiator: Turn- und Sportverein
+  verein_sportveranstaltung: Motorsportclub Olching
+  erstes_rennen: 1951
+  rennen_typ: internationales Speedway-Rennen
+  besucher_1951: 15000
+  zeitpunkt: an Fronleichnam
+  verbindung: räumlich und zeitlich mit Volksfest verbunden
+  pferderennen: 1951 und 1952 jeweils zwei Pferdetrabrennen mit Sulky (Rennverein Fürstenfeldbruck)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Feuerwerk auf dem Volksfest
+FACETTE: FREIZEIT
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtarchiv/2018-2019/2020-2021/volksfest | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erstausführung: 1954
+  erstausfuehrungsort: Speedwaystadion
+  seit: 1955
+  anbieter: Firma Sauer aus Gersthofen
+  anbieter_gruendung: 1863
+  beschreibung: Brillantfeuerwerk
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Steckerlfisch-Hütte
+FACETTE: FREIZEIT
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtarchiv/2018-2019/2020-2021/volksfest | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruender: Toni Groß (Friseur)
+  gruendung: 1973
+  bezeichnung: Tonis Fischhütte
+  grill_konstruktion: speziell geeigneter Grill
+  fisch_qualitaet: hochwertige Fische aus Schottland
+  betreiber_kontinuitaet: Familie Groß, Sohn Kurt, Tochter Astrid
+  bedeutung_fuer_ort: ueberregional hochgeschaetzte Steckerlfische
+  geheimnis: spezielle Gewürzmischung nicht preisgegeben
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
-ENTITÄT: person
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Stadtfest Olching
+FACETTE: KULTUR | FREIZEIT
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/feste-braeuche | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zeitpunkt: letzer Samstag vor oder erster Samstag in Sommerferien
+  ort: Nöscherplatz
+  beschreibung: Nöscherplatz verwandelt sich in größten Biergarten der Stadt
+  programm: Livemusik, Kinderprogramm
+  organisation: Stadt Olching in Kooperation mit Olchinger Vereinen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Marktsonntag Olching
+FACETTE: ALLTAG | FREIZEIT
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/feste-braeuche | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  haeufigkeit: dreimal im Jahr
+  ort: Olchinger Hauptstraße und Nöscherplatz
+  haendler_anzahl: etwa 130
+  oeffnungszeiten_geschaefte: 12.00-17.00 Uhr
+  wochenendtage: dritter Sonntag März, erster Sonntag Mai, vorletzter Sonntag Oktober
+  kulinarik: Steckerlfisch, Rostbratwürste, Steaksemmeln, süße Leckereien
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: S-Bahn München-Augsburg
+FACETTE: INFRA
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Lage an S-Bahnlinie seit 1972 grundlegend für urbane Entwicklung
+  bahnhof_olching_erstellung: 1972-03-28
+  anlass: Olympische Spiele München
+  fahrzeit_muenchen: 20 Minuten
+  taktzahl: 10-20 Minutentakt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Kulturwerkstatt am Olchinger Mühlbach (KOM)
+FACETTE: KULTUR | FREIZEIT
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eroeffnung: 2004-04-30
+  ursprung: Ökonomiegebäude der Oberen Fabrik
+  nachnutzung: kulturelle Einrichtung
+  programm: Kunstausstellungen, Kabarett, Musikveranstaltungen
+  bedeutung_fuer_ort: Kulturzentrum mit Ausstellungen und Events
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Autobahn A 8
+FACETTE: INFRA | LAGE
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baubeginn: 1937
+  eroeffnung_teilabschnitt_muenchen_geiselbullach: 1938-12-02
+  verbindung: München nach Stuttgart
+  anschlussstellen: Dachau/Fürstenfeldbruck, Lochhausen/Langwied
+  bedeutung_fuer_ort: Verkehrsanbindung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: persoenlichkeit
 BEZEICHNUNG: Wilhelm Leibl
-ORTSTEIL_BEZUG: Graßlfing
+FACETTE: LAGE | GESCHICHTE
 QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  titel: Maler
-  kunstbewegung: Münchner Schule
+  beruf: Maler
+  schule: Münchner Schule
+  aufenthaltsort: Graßlfing
   aufenthalt_zeitraum: 1872-1876
+  bedeutung: von überregionaler Bekanntheit
 GUELTIG_AB: 1872
 GUELTIG_BIS: 1876
 IST_VERMUTLICH_AKTUELL: false
@@ -413,296 +525,449 @@ VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: person
+ENTITÄT: persoenlichkeit
 BEZEICHNUNG: Karl Sonner
-ORTSTEIL_BEZUG: Graßlfing
+FACETTE: LAGE | GESCHICHTE
 QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  titel: Maler und Lüftlmaler
-  gruendung_malschule: 1927
-  bekanntestes_werk: Wandmalereien 1924/25 an Estinger Schloßkapelle
+  beruf: Maler und Lüftlmaler
+  gruender_malschule: 1927 in Graßlfing
+  bedeutung: von überregionaler Bedeutung
+  bekanntestes_werk: Zyklus von Wandmalereien an der Außenwand der Estinger Schloßkapelle
+  werk_datuemierung: 1924-1925
+  weitere_taetigkeiten: Ausmalungen in Graßlfing und Esting, Kunstmaler lokal und regional
 GUELTIG_AB: 1927
-GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Albert Leiss
-ORTSTEIL_BEZUG:
-QUELLE: https://www.olching.de/politik-and-service/stadtportrait/partnerstaedte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  titel: Apotheker und Gemeinderat
-  initiative: Partnerschaft mit Feurs
-  gedanken_seit: Mitte 1950er Jahre
-  gemeinderat_beschluss: 1959-01-28
-  verschwisterungsurkunde: 1963-08-03
-GUELTIG_AB:
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Félix Nigay
-ORTSTEIL_BEZUG:
-QUELLE: https://www.olching.de/politik-and-service/stadtportrait/partnerstaedte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  titel: Bürgermeister von Feurs
-  lebensdaten: 1901-1974
-  amtsantritt: 1953
-  erfahrung: Kriegsgefangenschaft im WWII
-  ziel: Verständigung Deutschlands und Frankreichs
-  verschwisterungsurkunde: 1963-08-02
-GUELTIG_AB: 1953
-GUELTIG_BIS: 1974
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: partnerstadt
-BEZEICHNUNG: Feurs
-ORTSTEIL_BEZUG:
-QUELLE: https://www.olching.de/politik-and-service/stadtportrait/partnerstaedte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  land: Frankreich
-  lage: 65 [km] westlich Lyon, Loire-Ufer, Forez-Ebene
-  departement: Loire
-  einwohner: Ca. 8000
-  partnerschaft_datum: 1963-08-02
-  partnerschaft_bedeutung: Eine der ersten deutsch-französischen Partnerschaften nach WWII
-  gruender_olching: Albert Leiss
-  gruender_feurs: Félix Nigay
-  austausch_form: Schüleraustausch, Feuerwehr-Beziehungen, persönliche Freundschaften
-GUELTIG_AB: 1963
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: partnerstadt
-BEZEICHNUNG: Tuchola
-ORTSTEIL_BEZUG:
-QUELLE: https://www.olching.de/politik-and-service/stadtportrait/partnerstaedte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  land: Polen
-  lage: An der Brda (Brahe)
-  urspruenge: Bis 13. Jahrhundert
-  erstkontakt: Ende 1960er Jahre [Jungsozialisten]
-  erstkontakt_typ: Mit polnischem offiziellen Jugendverband
-  delegation_olching: April 1989
-  gegenbesuch: September 1989
-  partnerschaft_gruendung: 1994-10-01
-  partnerschaft_rang: 700. Städtepartnerschaft einer bayerischen Kommune mit Ausland
-  partnerschaft_bedeutung: Nach Krakau-Nürnberg erst zweite polnisch-bayerische Partnerschaft
-  austausch_bereiche: Wirtschaftlich, kulturell, sportlich, Jugendaustausch
-GUELTIG_AB: 1994
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: kriegsereignis
-BEZEICHNUNG: Dreißigjähriger Krieg
-ORTSTEIL_BEZUG:
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Heinrich Kaspar Schmid
+FACETTE: LAGE | GESCHICHTE
 QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  konsequenz_olching: Katastrophal, starke Dezimierung
-  anwesen_vorher: 67 [1631]
-  anwesen_nachher: 9 [1648]
-  belastung: Umland stärker belastet als München
-GUELTIG_AB: 1631
-GUELTIG_BIS: 1648
+  beruf: Komponist und Kirchenmusiker
+  buerger_seit: 1933
+  buerger_gemeinde: Geiselbullach
+  bedeutung: von überregionaler Bedeutung
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: kriegsereignis
-BEZEICHNUNG: Bombenangriff 1944
-ORTSTEIL_BEZUG: Olching
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Josef Tauscheck
+FACETTE: LAGE | GESCHICHTE
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beruf: SPD-Bürgermeister
+  amtszeiten: 1919-1933, nach 1945
+  verfolgung_ns: KZ-Haft und endlose Schikanen ab 1933
+  bedeutung: SPD-Politker mit Überzeugung
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Nöscherplatz
+FACETTE: LAGE
 QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  datum: 1944-02-22
-  bombentypen: Ca. 75 Spreng- und 200 Brandbomben
-  tote: 22
-  zielgruppe_tote: Darunter polnische Zwangsarbeiterin und russischer Zwangsarbeiter
-  hauser_vollstaendig_zerstoert: 58
-GUELTIG_AB: 1944
-GUELTIG_BIS: 1944
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  benennung: nach Georg Nöscher
+  benennung_jahr: 1918
+  namensgeber_titel: Expositus und Kirchenförderer
+  ort_beschreibung: Zentrumsplatz Olchings
+  nutzung: Marktsonntag, Christkindlmarkt, Stadtfest, Brunnen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: gebaeude
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Brunnenanlage Nöscherplatz
+FACETTE: LAGE
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/feste-braeuche | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  errichtung: 2010
+  ortsbeschreibung: am neugestalteten Nöscherplatz bei der katholischen Kirche
+  beschreibung: großer Brunnen mit neuer Gestaltung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Brunnenbuberl
+FACETTE: LAGE
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  stiftung_jahr: 1975
+  stifter: Sebastian Miller
+  ursprungsort: Nöscherplatz bei Kirche
+  versetzung: Mai 2011
+  neuer_standort: vor Modehaus Miller, ehemaliges Postgelände (Königshof)
+  anlehnung: Fischerbuberl-Brunnen von Ignatius Taschner (1910)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Grünanger
+FACETTE: LAGE | FREIZEIT
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eroeffnung: 2008-05-30
+  ort: Schwaigfeld (Ortsteil Graßlfing)
+  beschreibung: groß angelegte Parkanlage
+  ausstattung: Baumbestand, Bolzplätze, Spielplätze, Schlittenhang, Bachlauf, Veranstaltungsfläche
+  nutzung: Open Air, Laufveranstaltungen
+  bedeutung_fuer_ort: Lebensmittelpunkt für Olchinger Familien
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
 BEZEICHNUNG: Rathaus Olching
-ORTSTEIL_BEZUG: Olching
+FACETTE: INFRA | POLITIK
 QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
 EIGENSCHAFTEN:
   einweihung: 1973-06-16
-GUELTIG_AB: 1973
-GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
-ENTITÄT: gebaeude
+ENTITÄT: infrastruktur
 BEZEICHNUNG: Gymnasium Olching
-ORTSTEIL_BEZUG: Olching
+FACETTE: INFRA
 QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
 EIGENSCHAFTEN:
   einweihung: 1974-06-29
-GUELTIG_AB: 1974
-GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
-ENTITÄT: kulturzentrum
-BEZEICHNUNG: Kulturwerkstatt am Olchinger Mühlbach (KOM)
-ORTSTEIL_BEZUG: Olching
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Sozialzentrum Olching
+FACETTE: INFRA
 QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einweihung: 2004-04-30
-  funktionen: Kunstausstellungen, Kabarett, Musikveranstaltungen, Archivveranstaltungen
-GUELTIG_AB: 2004
-GUELTIG_BIS:
+  einweihung: 2009-03-20
+  ausstattung: mit Kinderhaus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Krippe der Pfarrkirche St. Peter und Paul
+FACETTE: KULTUR
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtarchiv/2018-2019/2020-2021/krippe-in-der-pfarrkirche | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  aufstellung_seit: 1942
+  auftraggeber: Pfarrer Georg Handwerker
+  bildhauer: Otto Zehentbauer
+  kunstmaler: Bartholomäus Wappmannsberger
+  mesner_aufbauhilfe: Franz Müller
+  beschreibung: Jahreskrippe mit mehrmaliger Umdekorierung im Laufe des Kirchenjahres
+  bewertung_presse_1950: eine der schönsten und künstlerisch wirksamsten Volkskrippen in Oberbayern
+  verein_pflege: Verein der Olchinger Schnitz- und Krippenfreunde (aufgelöst 2022)
+  verwendung: Miniaturmodell seit Anfang 2000er als Motiv für Jahreskrippe
+  beschreibung_weihnachtskrippe: original Weihnachtskrippe jedes Jahr auf Christkindlmarkt vor Kirche
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Eisenbahnunterführung Hauptstraße
+FACETTE: INFRA
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eroeffnung: 1971-01-01
+  folge: Wegfall der Bahnschranke
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Amperauen
+FACETTE: LAGE | FREIZEIT
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: naturnahe Flusssystem
+  fluss_laenge: 185 Kilometer
+  fluss_beschreibung: wichtigster Zufluss der Isar
+  mündung: in die Isar bei Moosburg
+  anfang: Ausfluss des Ammersees
+  bedeutung_fuer_ort: Erholung und Freizeitgestaltung, Flusssystem verbindet Ammer und Amper
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Olchinger See
+FACETTE: LAGE | FREIZEIT
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  uebergabe: 1969-06-03
+  uebergabe_von: Landkreis an Gemeinde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Graßlfinger Moos
+FACETTE: LAGE | FREIZEIT
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Landschaftsschutzgebiet
+  flaeche: etwa 590 ha
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Untere Amper
+FACETTE: LAGE | FREIZEIT
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Landschaftsschutzgebiet
+  flaeche_gesamt: etwa 553 ha
+  flaeche_olching: 316 ha auf Gebiet der Stadt Olching
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: ereignis
+BEZEICHNUNG: Bombenangriff auf Olching
+FACETTE: GESCHICHTE
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  datum: 1944-02-22
+  verursacher: US Air Force
+  Zeit: mittags
+  bombenlast: etwa 75 Spreng- und 200 Brandbomben
+  tote: 22 Menschen
+  tote_zwangsarbeiter: 1 Polnerin und 1 Russe
+  zerstoerungen: 58 Häuser vollständig oder teilweise zerstört
+  beschreibung: erhebliche Zerstörungen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ereignis
+BEZEICHNUNG: Dreißigjähriger Krieg in Olching
+FACETTE: GESCHICHTE
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  auswirkung: Dezimierung der Bevölkerung
+  referenzbasis_1631: 67 Anwesen
+  bestand_1648: 9 Anwesen erhalten
+  beschreibung: katastrophale Auswirkungen für Münchner Umland
+  begruendung: Last des Krieges auf Umland verlagert, da München gegen Kontribution verschont blieb
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Kloster Fürstenfeld
+FACETTE: LAGE | GESCHICHTE
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  verlegung: 1263
+  verlegungsort: "des Fürsten Feld" (heutige Nähe von Fürstenfeldbruck)
+  ursprungsort: Aiblinger Gebiet (Thal)
+  ursache_verlegung: vermutlich Hochwasser des Starzelbaches oder ungeklärte Eigentumsverhältnisse
+  gruendungsanlass: Sühne des Herzogs Ludwig der Strengen für Mord an Gemahlin Maria von Brabant
+  gruendungsjahr: 1258 (im Aiblinger Gebiet)
+  verlegungsjahr_olching: 1262-08-14
+  verlegungsjahr_endgueltig: 1263
+  moenche_typ: Zisterziensermönche
+  ankunftszug_olching: Zisterziensermönche am Abend vor Mariä Himmelfahrt
+  erster_abt: Anselmus (gewählt 1262)
+  bedeutung_bis: Säkularisation 1802-1803
+  beschreibung: sehr begütert in Olching, große Besitztümer
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Partnergemeinde Tuchola
+FACETTE: POLITIK
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/zahlen-daten-fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  land: Polen
+  verschwisterungsurkunde: 1994-10-01
+  jubilaeum_25_jahre: 2019-10-18
+  jubilaeum_maßnahme: Sitzbank mit Mosaiksteinen am Kistler-Kreisel
+  beschreibung: Städtepartnerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Partnergemeinde Feurs
+FACETTE: POLITIK
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/zahlen-daten-fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  land: Frankreich
+  vertragsunterzeichnung: 1963-08-03
+  beschreibung: Städtepartnerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Maximilian Gigl
+FACETTE: POLITIK
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/zahlen-daten-fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  amt: Erster Bürgermeister
+  partei: CSU
+  amtsanntritt: 2026-05
+  wahl_ergebnis: 50.1 Prozent
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: verein
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Friedrich Pfanzelt
+FACETTE: LAGE | GESCHICHTE
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtarchiv/2018-2019/2020-2021/volksfest | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beruf: Pfarrer
+  status: Ehrenbürger Olchings
+  bedeutung: langjähriger Pfarrer
+  anekdote: 1955 leitete er im Festzelt als Dirigent
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: infrastruktur
 BEZEICHNUNG: Freiwillige Feuerwehr Olching
-ORTSTEIL_BEZUG: Olching
+FACETTE: INFRA
 QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gruendung: 1895
-GUELTIG_AB: 1895
-GUELTIG_BIS:
+  gruendung: 1895-01
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: verein
+ENTITÄT: infrastruktur
 BEZEICHNUNG: Freiwillige Feuerwehr Esting
-ORTSTEIL_BEZUG: Esting
+FACETTE: INFRA
 QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
 EIGENSCHAFTEN:
   gruendung: 1899-01-06
-GUELTIG_AB: 1899
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: fest
-BEZEICHNUNG: Olchinger Volksfest
-ORTSTEIL_BEZUG: Olching
-QUELLE: https://www.olching.de/politik-and-service/stadtportrait | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erstmals: 1949 [auf der Insel]
-  zeitpunkt_wiederkehrend: Ab erstem Freitag der Pfingstferien
-  dauer: 10 [Tage]
-  bekanntheit: Weit über Landkreisgrenzen hinaus
-  charakterisierung: Geselligkeit, Attraktionen, bayerische Spezialitäten, Brauchtum
-GUELTIG_AB: 1949
-GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: fest
-BEZEICHNUNG: Christkindlmarkt
-ORTSTEIL_BEZUG: Olching
-QUELLE: https://www.olching.de/politik-and-service/stadtportrait | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zeitpunkt: Alle vier Adventswochen Freitag bis Sonntag
-  erste_krippe: 1975
-  standort: Vor Kirche St. Peter und Paul
-  rahmenprogramm: Kunsthandwerker, Musikgruppen
-GUELTIG_AB: 1975
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: platz
-BEZEICHNUNG: Nöscherplatz
-ORTSTEIL_BEZUG: Olching
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Erste Schule Olching
+FACETTE: INFRA
 QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  benennung: 1918
-  benannt_nach: Georg Nöscher
-  grund_benennung: Expositus und Kirchenförderer
-GUELTIG_AB: 1918
-GUELTIG_BIS:
+  bau: 1834-1835
+  ort: an der Hauptstraße
+  nachnutzungen: Gemeindekanzlei, Jugendzentrum
+  abriss: 2010
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1834
+GUELTIG_BIS: 2010
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Elektrische Straßenbeleuchtung Olching
+FACETTE: INFRA
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  installation: 1911-1912
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: brücke
-BEZEICHNUNG: Römerbrücke (Amperbrücke)
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Wasserleitungsnetz Olching
+FACETTE: INFRA
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erstellung: 1933
+  beschreibung: für ganz Olching
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Amper-Regulierung
+FACETTE: INFRA | LAGE
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  regulierung_ab: 1933
+  orte: Olching und Esting
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Feste Amperbrücke Esting
+BEZEICHNUNG: Römerbrücke
 ORTSTEIL_BEZUG: Esting
+FACETTE: INFRA | LAGE
 QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  errichtung: 1907-09-07
-  material: Fest [Stein]
-  historische_bedeutung: Lage an Amperbrücke förderte Estings Entwicklung
-  zollrecht: Brückenzoll seit Spätmittelalter, seit 1330 regelmäßig
-GUELTIG_AB: 1907
-GUELTIG_BIS:
+  erbauung: 1907-06
+  bezeichnung: Römerbrücke
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: chronik
-BEZEICHNUNG: Chronik der Stadt Olching
-ORTSTEIL_BEZUG:
-QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/chronik | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bahnunterführung Hauptstraße Olching
+FACETTE: INFRA
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtgeschichte/zeitachse | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  autoren_original: Konrad Bauer, Tobias Weger, Fritz Scherer
-  publikation_original: 1990er Jahre
-  veroeffentlichung_neuauflage: 2021-12
-  autoren_ueberarbeitung: Tobias Weger
-  autoren_ab_1978: Werner Dreher mit Christin Gruber-Scheuermann
-  enddatum_inhalte: 2011 [Stadterhebung]
-  preis: 49 [Euro]
-  verkauf: Rathaus Olching, Treffpunkt Wagner
-GUELTIG_AB:
-GUELTIG_BIS:
+  eroeffnung: 1971-06-01
+  folge: Wegfall Bahnschranke
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: archive
-BEZEICHNUNG: Stadtarchiv Olching
-ORTSTEIL_BEZUG: Olching
-QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtarchiv | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Volksfestplatz Olching
+FACETTE: FREIZEIT | INFRA
+QUELLE: https://www.olching.de/politik-and-service/stadtportrait/stadtarchiv/2018-2019/2020-2021/volksfest | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  betreuung_seit: 1982
-  archivarin: Angelika Steer
-  zugaenglichkeit: Nicht öffentlich zugänglich
-  sammlungen_bereiche: 20 [Bereiche]
-  fotoarchiv_negativ_ca: 30000
-  luftbildarchiv_aufnahmen: 1300+ [von 2005/2006]
-  veranstaltung: Monatlicher Archivstammtisch in der KOM
-GUELTIG_AB: 1982
-GUELTIG_BIS:
+  belaegung: 1979
+  material: Teer
+  frueherer_zustand: unversiegelter Platz, bei Regen unzuganglich
+  schuttberg_nebenan: seit 1971 angelegt
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.8

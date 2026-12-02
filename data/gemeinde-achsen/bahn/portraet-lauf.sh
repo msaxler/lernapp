@@ -11,6 +11,7 @@ N="$*"
 [ -n "$N" ] || { echo "keine Orte"; exit 1; }
 D=scripts/data-build/gemeinde_achsen_direkt.py
 M=claude-opus-5-5
+P=${GA_PARALLEL:-3}  # 2026-12-02: Nachtlauf Freiburg–München mit 4
 echo "Orte: $N"
 # GA_OSM_FERTIG=1: Zeugen wurden vorab geholt (2026-10-27: Overpass so langsam, dass sie parallel vorab liefen)
 if [ "$GA_OSM_FERTIG" = 1 ]; then echo "== OSM-Zeugen übersprungen (vorab geholt) $(date +%T)"; else
@@ -28,9 +29,9 @@ for s in $N; do
   [ -f data/gemeinde-achsen/bahn/eingabe-v0.9/$s.txt ] || { echo "ABBRUCH: keine Eingabe für $s"; echo "Fertig mit Abbruch $(date +%T)"; exit 1; }
 done
 echo "== Karten v0.9 ($M) $(date +%T)"
-python -X utf8 $D karten --model $M --parallel 3 --tag portraet $N
+python -X utf8 $D karten --model $M --parallel $P --tag portraet $N
 echo "== Prüfstufe 1 ($M) $(date +%T)"
-python -X utf8 $D pruefung --model $M --parallel 3 --tag portraet $N
+python -X utf8 $D pruefung --model $M --parallel $P --tag portraet $N
 echo "== Stufe 2 ($M) $(date +%T)"
-python -X utf8 $D stufe2 --model $M --parallel 3 --tag portraet $N
+python -X utf8 $D stufe2 --model $M --parallel $P --tag portraet $N
 echo "Fertig $(date +%T)"

@@ -1,0 +1,896 @@
+ENTITÄT: ort
+BEZEICHNUNG: Weingarten
+FACETTE: LAGE | ALLTAG | INFRA | POLITIK
+QUELLE: https://www.weingarten-baden.de/leben-in-weingarten/unsere-gemeinde/zahlen-fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 10543
+  einwohner_stand: 2024
+  haushalte: 4798
+  gesamtflaeche_ha: 2937
+  waldflaechea_ha: 1031
+  waldflaeche_prozent: 35,1
+  landwirtschaftsflaeche_ha: 1282
+  rebflaeche_zulassig_ha: 99,95
+  rebflaeche_bestockt_ha: 63,67
+  siedlungsflaeche_ha: 276
+  siedlungsflaeche_prozent: 9,4
+  verkehrsflaeche_ha: 198
+  gewaessersflaeche_ha: 19
+  arbeitslosenquote_prozent: 1,3
+  beschaeftigte_am_arbeitsort: 2915
+  beschaeftigte_am_wohnort: 4301
+  tourismushotels_ferienwohnungen: 15
+  uebernachtungen_2022: 13305
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,95
+
+---
+
+ENTITÄT: ort
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Weingarten_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  lage_beschreibung: "am Rande des Kraichgaus am Ausgang des Walzbachtals in die Rheinebene"
+  entfernung_karlsruhe_km: 10
+  entfernung_karlsruhe_richtung: "südwestlich"
+  entfernung_bruchsal_km: 10
+  entfernung_bruchsal_richtung: "nordöstlich"
+  lokaldialekt_name: "Wengerde"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,98
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://www.weingarten-baden.de/leben-in-weingarten/unsere-gemeinde/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erste_menschliche_besiedlung_jaehrchen: "um 3000-2400 v.Chr."
+  erste_menschliche_besiedlung_kultur: "jüngere Bandkeramik"
+  mammutskelette_fund_jahr: 1960
+  mammutskelette_fund_alter: "ca. 10000 Jahre (letzte Eiszeit)"
+  huegelgraeber_zeitspanne: "1500 v.Chr. bis 450 v.Chr."
+  huegelgraeber_anzahl_ca: 100
+  roemische_villen_anzahl: 4
+  roemische_besiedlung_zeit: "um 58 v.Chr."
+  merowingerzeit_ansiedlungen: 2
+  erste_urkundliche_nennung_jahr: 985
+  erste_urkundliche_nennung_quelle: "Archiv des Benediktinerklosters Wissembourg im Elsass"
+  erste_urkundliche_nennung_text: "wingarten ultra renum"
+  kloster_besitz_zehnte_jaehrlich_liter: 6000
+  grund_erste_nennung: "gewaltsame Loslösung des Klosterbesitzes durch Gaugraf Otto von Worms"
+  schmalenstein_zerstoerung_jahr: 1504
+  schmalenstein_zerstoerung_grund: "Herzog Ulrich von Württemberg"
+  schmalenstein_zerstoerung_grund_erlaeuterung: "bei Kriegszug gegen Markgrafschaft Baden"
+  dreissigjähriger_krieg_zerstoerung_jahr: 1622
+  dreissigjähriger_krieg_zerstoerung_grund: "Truppen des Feldherrn Tilly (kaiserliche Dienste)"
+  schwedische_besatzung_jahre: "1633/34"
+  schwedische_besatzung_folgen: "Zerstörungen, Plünderungen, Verwüstungen, Hungersnot, Pest"
+  pfälzischer_erbfolgekrieg_jahre: "1674, 1689, 1691"
+  pfaelzischer_erbfolgekrieg_folgen: "Zerstörung, nur noch 28 Bürger übrig"
+  bevoelkerung_1700_wiederaufbau: true
+  einwohner_1800: 2000
+  neuansiedler_herkunft: "Schweiz (auf Veranlassung des Kurfürsten)"
+  einwohner_1617: 2000
+  handwerker_1800_ca: 120
+  weinproduktion_1781_liter: 576700
+  weinproduktion_1781_fuder: 534
+  weinanbauflaeche_1800_ha: 70
+  kurpfaelzisch_bis_jahr: 1803
+  grund_badische_zugehoerigkeit: "Reichsdeputationshauptschluss 1803, Napoleon-Verheißung"
+  marktbruecke_baujahr: 1823
+  marktbruecke_erbauer: "Ingenieur-Oberst Johann Gottfried Tulla"
+  bahnstrecke_genehmigung_jahr: 1838
+  bahnstrecke_inbetriebnahme_jahr: 1843
+  bahnstrecke_inbetriebnahme_datum: "10. April 1843"
+  bahnstrecke_route: "Heidelberg-Karlsruhe-Schweizer Grenze"
+  deutsche_revolution_ereignis_Jahr: "1848/49"
+  deutsche_revolution_battaglia_datum: "25. Juni 1849"
+  deutsche_revolution_battaglia_ort: "Durlach bei der Obermühle"
+  deutsche_revolution_battaglia_unterlegene: "preußische Soldaten"
+  deutsche_revolution_battaglia_verluste_preussisch: "10 Offiziere, 114 Mann"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0,92
+
+---
+
+ENTITÄT: naturschutzgebiet
+BEZEICHNUNG: Weingartener Moor
+FACETTE: LAGE | FREIZEIT
+QUELLE: https://www.weingarten-baden.de/freizeit-tourismus/sehenswertes/moor | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Niedermoor mit offenen Wasserflächen und großflächigem Bruchwald"
+  bedeutung: "eine der letzten naturnahen Restflächen der Kinzig-Murg-Rinne"
+  amphibienarten: 14
+  amphibienarten_rang: "europäisch"
+  amphibienarten_laichplatz: true
+  tierwelt_artenreich: true
+  vogelwelt_vielfalt: "besonders vielfältig"
+  regional_bekanntheit: "eines der bekanntesten Naturschutzgebiete in der Umgebung von Karlsruhe"
+  bedrohung_grund: "Entwässerungsmaßnahmen zugunsten landwirtschaftlicher Nutzung"
+  bedrohung_seltenheit: "Feucht- und Naßbiotope sehr selten geworden im Karlsruher Raum"
+  superlativ: "wichtigster Amphibienlaichplatz von europäischem Rang"
+  bedeutung_fuer_ort: "bedeutendes Naturschutzgebiet und Freizeitziel"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,96
+
+---
+
+ENTITÄT: charakteristikum_weinbau
+FACETTE: ALLTAG | GESCHICHTE | FREIZEIT
+QUELLE: https://www.weingarten-baden.de/freizeit-tourismus/sehenswertes/weinbau | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Weingartener Wein – bis heute ein Begriff"
+  grund_moderne_reputation: "Rebflurbereinigung auf dem Katzenberg in den ersten Nachkriegsjahren förderte den Anbau hochwertiger Rebsorten"
+  typische_rebsorten: "Burgundersorten und Riesling"
+  burgundersorten_arten: ["Blauer Spätburgunder (Pinot Noir)", "Grauer Burgunder (Pinot gris)", "Weißer Burgunder (Pinot blanc)", "Auxerrois (Pinot d'Auxerrois)", "Schwarzriesling (Pinot meunier)"]
+  deutsche_rebsorten: ["Riesling", "Müller-Thurgau"]
+  fest_name: "Weingartener Wein- und Straßenfest"
+  fest_haeufigkeit: "alle zwei Jahre"
+  fest_ort: "historischer Ortskern"
+  fest_rang: "eines der schönsten Feste weit und breit"
+  fest_tradition_koenigin: true
+  winzergenossenschaft_name: "Winzergenossenschaft Weingarten"
+  winzergenossenschaft_besonderheit: "gestaltet Etiketten von Weingartener Künstlern"
+  bodenbeschaffenheit: "steinige Kalkböden"
+  klimatische_verhaeltnisse_beschreibung: "Klima und Boden begünstigen Burgunderweine"
+  superlativ: "Kein Weinort kann ebenso viele Burgundersorten bieten"
+  bedeutung_fuer_ort: "Weinbau prägt Ortsidentität seit mindestens 1200 Jahren"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,94
+
+---
+
+ENTITÄT: charakteristikum_muehlenrad
+BEZEICHNUNG: Wasserrad (neuerrichtet)
+FACETTE: ALLTAG | GESCHICHTE | FREIZEIT
+QUELLE: https://www.weingarten-baden.de/freizeit-tourismus/sehenswertes/wasserrad | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  aufstellung_datum: "September 2002"
+  aufstellung_genau_einweihung: "28. September 2002"
+  standort_beschreibung: "Ecke Walzbach beim Anwesen Viehweger, am früheren Gailbumber"
+  material: "Stahl, rostfreier Edelstahl, Eichenholz aus dem Weingartener Wald"
+  gewicht_tonnen: 3.1
+  schaufeln_anzahl: 32
+  durchmesser_m: 4.8
+  initiator: "Bürger- und Heimatverein Weingarten"
+  konstrukteure: "Ernst Wolf und Paul Wolf (Söhne, Weingartener Ingenieure)"
+  grund_errichtung: "Rückbesinnung auf alte Mühlradromantik"
+  grund_vorbild: "historisches Mühlrad am selben Ort"
+  grund_vorbild_alter_durchmesser_m: 4.8
+  grund_vorbild_bis_jahr: "ca. 1930er Jahre"
+  grund_vorbild_vermutlich_abgebaut: "bei Sanierung des Mitteldammes"
+  technikat_ausschuess_entscheidung_jahr: 1994
+  bauvorhaben_entscheidung: "einstimmig befürwortet"
+  finanzierung_erstes_plan_jahr: 1994
+  finanzierung_plan_quelle: "Sponsoren"
+  finanzierung_tatsaechlich_kosten_prozent_kulturstiftung: 70
+  finanzierung_kulturstiftung: "Kulturstiftung der Sparkasse Karlsruhe"
+  historische_muehlentraditoin_ursprung: "seit mindestens 1443 (3 Mühlen urkundlich erwähnt)"
+  untermühle_bis_jahr: 1907
+  untermühle_funktion_bis_1918: "Getreidemühle"
+  untermühle_funktion_nach_1918: "Ölmühle"
+  untermühle_funktion_danach: "stillgelegt"
+  wasserwirtschaftliche_genehmigung_jahr: 2000
+  wasserwirtschaftliche_genehmigung_datum: "13. September 2000"
+  wasserwirtschaftliche_genehmigung_quelle: "Landratsamt Karlsruhe"
+  wasserwirtschaftliche_genehmigung_ort: "Walzbach-Mühlkanal bei km 0+230, Kirchstraße 3, Haus Viehweger"
+  bedeutung_fuer_ort: "Symbol der Mühlentradition, touristisches Merkmal"
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2002
+VERTRAUEN_EXTRAKTION: 0,93
+
+---
+
+ENTITÄT: charakteristikum_bruecke
+BEZEICHNUNG: Marktbrücke / Tulla-Brücke
+FACETTE: LAGE | GESCHICHTE
+QUELLE: https://www.weingarten-baden.de/freizeit-tourismus/sehenswertes/marktbruecke | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1823
+  planer: "Oberstleutnant und Ingenieur Tulla"
+  standort: "Ortsmitte"
+  sanierung_jahr: 1986
+  sanierung_umfang: "mit Marktplatzbereich und Ufermauer entlang des offenen Walzbaches"
+  bedeutung_fuer_ortsbild: "prägt mit Rathaus (1901) und beiden Kirchen den Ortsmittelpunkt in bewundernswerter Harmonie"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,95
+
+---
+
+ENTITÄT: charakteristikum_wartturm
+BEZEICHNUNG: Wartturm
+FACETTE: LAGE | GESCHICHTE | FREIZEIT
+QUELLE: https://www.weingarten-baden.de/freizeit-tourismus/sehenswertes/wartturm-heimatmuseum | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1589
+  grund_errichtung: "Knotenpunkt von 3 Geleitstraßen"
+  geleitstrassen: ["Weingarten-Gondelsheim-Bretten", "Weingarten-Sinsheim-Mosbach", "Weingarten bis Pfinzbrücke bei Staffort"]
+  grund_errichtung_text: "Schutz der Reisenden gegen Entgelt auf Geleitstraßen"
+  grund_nebennutzung: "Beobachtung der Nachbargemeinden und der unteren Hardt"
+  bauschmuck: "Engelsrelief aus Sandstein"
+  bauschmuck_jahr: 1956
+  bauschmuck_artist: "Bildhauer Edzard Hobbing"
+  nutzung_heute: "heimatgeschichtliche Ausstellung (betreut vom Bürger- und Heimatverein)"
+  superlativ: "von 1589 an Knotenpunkt des Geleitstraßensystems"
+  bedeutung_fuer_ort: "Wahrzeichen und Ausflugsziel"
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1589
+VERTRAUEN_EXTRAKTION: 0,96
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Heimatmuseum Weingarten
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://www.weingarten-baden.de/freizeit-tourismus/sehenswertes/wartturm-heimatmuseum | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: "Durlacherstraße"
+  betreiber: "Bürger- und Heimatverein Weingarten"
+  ausstellung_huegelgraeber: "Originalfunde aus Hügel­gräbern"
+  ausstellung_roemerzeit: "Funde aus Römerzeit"
+  ausstellung_merowingerzeit: "Funde aus Merowingerzeit"
+  ausstellung_mittelalter: "Funde aus dem Mittelalter"
+  ausstellung_naturkunde: "Fossilien von Mammuts, Insekten und heimischen Tierarten"
+  ausstellung_porzellan: "Objekte von der ehemaligen Weingartener Porzellanfabrik"
+  ausstellung_wechsel: true
+  ausstattung_bibliothek: "umfangreiche Bücher und Schriftensammlungen über Weingarten"
+  ausstattung_publikationen: "Heimatblätter und Literatur über Weingartener Ortsgeschehen"
+  ausstattung_kuenstlerzimmer: "Werke von Weingartener Malern"
+  ausstattung_scheune: "wird derzeit aufgewertet"
+  ausstattung_scheune_geplant: "alte Werkzeuge, Gegenstände aus Haus und Hof, Handwerksberufe"
+  ausstattung_keller_geplant: "Infos über Weinbau, Mostherstellung, Schnapsbrennerei"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,91
+
+---
+
+ENTITÄT: burg
+BEZEICHNUNG: Burg Schmalenstein
+FACETTE: GESCHICHTE | LAGE
+QUELLE: https://www.weingarten-baden.de/leben-in-weingarten/unsere-gemeinde/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Wasserburg im Walzbachtal"
+  standort: "oberhalb des Dorfes, in der Nähe der Straße nach Jöhlingen"
+  standort_detail: "am Walzbach"
+  zeit_erste_erwaehnung: "im Zusammenhang mit 'Herren von Schmalenstein' (spätes Mittelalter)"
+  herren_beschreibung: "altes schwäbisches Rittergeschlecht, Lehensmänner der Pfalzgrafen bei Rhein"
+  herren_besitztum_in_weingarten: true
+  gründungsdatum: "unbekannt (im tiefen geschichtlichen Dunkel)"
+  untergang_jahr: 1504
+  untergang_grund: "Herzog Ulrich von Württemberg"
+  untergang_kontext: "Kriegszug gegen die Markgrafschaft Baden"
+  erhaltung_heute: "nur noch geringe Mauerreste"
+  zeitliche_bestimmung: "vermutlich ab 13. Jahrhundert (C13)"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0,88
+
+---
+
+ENTITÄT: infrastruktur_bahnhof
+BEZEICHNUNG: Bahnhof Weingarten
+FACETTE: INFRA
+QUELLE: https://www.weingarten-baden.de/leben-in-weingarten/unsere-gemeinde/zahlen-fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bahnstrecke: "Rheintalbahn (Baden-Kurpfalz-Bahn Karlsruhe–Heidelberg)"
+  verbundsystem: "Karlsruher Verkehrsverbund"
+  linien_stadtbahn_karlsruhe: ["S31", "S32"]
+  linie_sbahn_rheinneckar: "S3"
+  linie_sbahn_rheineckar_haltverhalten: "durchfährt, hält aber nur zu bestimmten Zeiten"
+  verbindungen: ["Karlsruhe", "Bruchsal"]
+  bahnstrecke_inbetriebnahme: "10. April 1843"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,97
+
+---
+
+ENTITÄT: charakteristikum_badesee
+BEZEICHNUNG: Baggersee Weingarten
+FACETTE: FREIZEIT
+QUELLE: https://www.weingarten-baden.de/freizeit-tourismus/freizeit-bademoeglichkeiten/baggersee | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: "Freizeitgebiet Breitheide, nordöstlich des Ortsteils Waldbrücke"
+  eintritt: "frei"
+  wassertiefen_max_m: 22
+  untergrund: "meist kiesig"
+  ausstattung: ["Liegewiese", "Sandstrand", "Spielplatz", "Beachvolleyballfeld", "Grillstellen", "Trimm-Dich-Pfad", "Wald-Lehrstationen", "Toiletten (saisonal)"]
+  badeguards_dienstzeit: "Wochenenden und Ferienzeit (DLRG)"
+  badesaison_start: "16. Mai 2026"
+  besonderheit_abbau: "aktiver Kiesabbau"
+  besonderheit_temperatur: "stark unterschiedlich (Kalte Strömungen, Temperaturschichtungen)"
+  besonderheit_gefahr: "teilweise plötzlich steile Uferböschungen"
+  mammutskelette_fund: true
+  mammutskelette_fund_jahreszahl: 1960
+  mammutskelette_fund_alter: "aus der letzten Eiszeit (ca. 10000 Jahre)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,94
+
+---
+
+ENTITÄT: charakteristikum_hallenbad
+BEZEICHNUNG: Walzbachbad (Hallenbad und Freibad)
+FACETTE: FREIZEIT
+QUELLE: https://www.weingarten-baden.de/freizeit-tourismus/freizeit-bademoeglichkeiten/walzbachbad-hallen-und-freibad | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hallenbad_becken_anzahl: 5
+  hallenbad_becken_groesse: "25 m Sportbecken"
+  hallenbad_bereiche: ["Schwimmbahnen", "Nichtschwimmberbereich", "Eltern-Kind-Bereich mit Wasserpilz"]
+  hallenbad_ausstattung: ["Duschen", "Umkleidekabinen", "Schließfächer"]
+  saunalandschaft_bereiche_aussen: "Blocksauna (85-90°C)"
+  saunalandschaft_bereiche_innen: ["Sanarium Kräuterbad", "Griechisch-römisches Dampfbad", "Tauchbecken", "Fußbäder"]
+  freibad_becken: ["Außenbecken (Edelstahl)", "Kinderbecken mit Sonnenschutz & Elefantenrutsche"]
+  freibad_ausstattung: ["Liegewiese", "Leuchturm-Umkleidekabinen", "Sonnenschirme", "Außendusche", "Kinderspielplatz", "Beachvolleyballfeld", "Tischtennisplatten", "Kiosk mit Terrasse"]
+  freibad_service: ["Sonnenschirm-Verleih", "Strandkorb-Vermietung"]
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,91
+
+---
+
+ENTITÄT: charakteristikum_wanderweg
+BEZEICHNUNG: Weinlehrpfad Katzenberg
+FACETTE: FREIZEIT
+QUELLE: https://www.weingarten-baden.de/freizeit-tourismus/rad-wanderwege/wandern | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  tafeln_anzahl: 20
+  tafeln_inhalt: "Geschichte des Weinbaues, Arbeit im Weinberg, Rebsorten"
+  gestaltung_jahr: 1993
+  gestalter: "Schwarzwaldverein Weingarten"
+  einweihung_ereignis: "Weingartner-Wein-Wandertag (WWW)"
+  rundwanderwege_anzahl: 3
+  ausstattung_sitzbankenen: true
+  ausstattung_huette: "August-Russel-Hütte beim Köpfle auf dem Katzenberg"
+  parkplatz: "Parkplatz Setz"
+  bedeutung_fuer_ort: "touristisches Markmal, vermittelt Wissen über Weinbau"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,92
+
+---
+
+ENTITÄT: charakteristikum_radweg
+BEZEICHNUNG: Paneuropa-Radweg
+FACETTE: FREIZEIT | INFRA
+QUELLE: https://www.weingarten-baden.de/freizeit-tourismus/rad-wanderwege/radfahren | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "länderübergreifende Radwegverbindung zwischen Tschechien, Deutschland und Frankreich"
+  startpunkt: "Prag"
+  route_stationen: ["Prag", "Pilsen", "Eslarn", "Nürnberg", "Heidelberg", "Strasbourg", "Nancy", "Chálons en Champagne", "Paris"]
+  laenge_km: 1570
+  durchfuehrung_weingarten: true
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,93
+
+---
+
+ENTITÄT: charakteristikum_radweg
+BEZEICHNUNG: Badischer Weinradweg
+FACETTE: FREIZEIT | INFRA
+QUELLE: https://www.weingarten-baden.de/freizeit-tourismus/rad-wanderwege/radfahren | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Landes-Radfernweg"
+  startpunkt: "Grenzach-Wyhlen am Hochrhein"
+  endpunkt: "Laudenbach im Rhein-Neckar-Kreis"
+  route: "von Grenzach-Wyhlen über Freiburg und Heidelberg nach Laudenbach"
+  route_durchfuehrung_detail: "vom Karlsruher Stadtteil Durlach kommend durch Weingarten nach Bruchsal, dann Schleife über Obergrombach, Helmsheim und Heidelsheim"
+  weginfunktion: "verbindet sieben der neun badischen Weinanbaugebiete"
+  bedeutung: "touristischer Landes-Radfernweg"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,93
+
+---
+
+ENTITÄT: charakteristikum_sportverein
+BEZEICHNUNG: SV Germania Weingarten
+FACETTE: ALLTAG | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Weingarten_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  gruendung_jahr: 1904
+  sportart: "Ringen"
+  bundesliga_teilnahme: true
+  deutsche_meisterschaften_vizemeister_jahre: ["2009/10", "2013/2014", "2014/2015", "2015/16"]
+  deutsche_meisterschaften_meister_jahre: ["2010/11", "2011/12", "2016/17", "2019/20"]
+  meistertitel_gesamt: 4
+  liga_ab_2017_18: "Deutsche Ringerliga"
+  mannschaften_ligen: ["Bundesliga", "Oberliga", "Landesliga"]
+  bedeutung_fuer_ort: "erfolgreichster Sportverein, überregional bekannt"
+  superlativ: "vier Meistertitel (2010/11, 2011/12, 2016/17, 2019/20)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,94
+
+---
+
+ENTITÄT: charakteristikum_motorclubsport
+BEZEICHNUNG: MSC '72 Weingarten
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Weingarten_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  bekanntheit: "überregional bekannt"
+  wurzeln: "Rallye-Sport"
+  aktivitaeten: ["Jugendkart", "Automobilslalom", "Rallyes", "Rundstrecken- und Kartrennen", "historischer Motorsport"]
+  fahrer_anzahl: "über 35"
+  besonderheit: "sportlicher Ausrichter des Porsche Sports Cup Deutschland"
+  veranstaltung: "Großer Preis von Weingarten auf dem Hockenheimring"
+  veranstaltung_start_jahr: 2009
+  bedeutung_fuer_ort: "Motorsport-Kulisse"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,91
+
+---
+
+ENTITÄT: charakteristikum_musikfestival
+BEZEICHNUNG: Weingartner Musiktage Junger Künstler
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Weingarten_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  gruendung_jahr: 1980
+  gruender: "Reinhold Friedrich"
+  gruendungszweck: "jungen und unbekannten Künstlern die Möglichkeit zu einem Auftritt vor Publikum geben"
+  festzyklus: "jährlich an zwei Wochenenden im Oktober"
+  anspruch: "Programme abseits der ausgetretenen Pfade"
+  atmoshaere: "familiäre und sympathische"
+  fokus: "musikalischer Nachwuchs"
+  stilistische_bandbreite: ["Klassik", "Jazz", "Crossover"]
+  begleitveranstaltungen: "Sonderkonzerte im Frühjahr und Winter"
+  bekanntheit: "überregional"
+  bedeutung_fuer_ort: "Kulturveranstaltung"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,93
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Waldbrücke
+FACETTE: LAGE | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Weingarten_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  bevoelkerung_ca: 1000
+  lage: "nordwestlich des Ortskerns zwischen Bahn und Autobahn A5"
+  gruendung_grund: "hauptsächlich zur Ansiedlung Heimatvertriebener"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,88
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Sallenbusch
+FACETTE: LAGE | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Weingarten_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "landwirtschaftliche Siedlung"
+  lage: "in den Hügeln östlich und nordöstlich des Ortes"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,88
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Sohl
+FACETTE: LAGE | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Weingarten_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "landwirtschaftliche Siedlung"
+  lage: "in den Hügeln östlich und nordöstlich des Ortes"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,88
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Werrabronn
+FACETTE: LAGE | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Weingarten_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "Weiler"
+  lage: "im Süden an der Gemarkungsgrenze"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,85
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Hermann Kanzler
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Weingarten_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1822
+  todesjahr: 1888
+  qualifiaktion: "päpstlicher General"
+  herkunft: "Sohn/Tochter der Gemeinde"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0,92
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Reinhold Friedrich
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Weingarten_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1958
+  qualifiaktion: "Musiker"
+  bekanntheit: "Gründer der Weingartner Musiktage Junger Künstler"
+  herkunft: "Sohn/Tochter der Gemeinde"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,91
+
+---
+
+ENTITÄT: infrastruktur_schulen
+BEZEICHNUNG: Turmberg-Gemeinschaftsschule
+FACETTE: INFRA | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Weingarten_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  klassenstufen: "1 bis 10"
+  schultyp: "Gemeinschaftsschule"
+  standort: "Weingarten"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,89
+
+---
+
+ENTITÄT: infrastruktur_kirche
+BEZEICHNUNG: Evangelische Kirchengemeinde Weingarten
+FACETTE: ALLTAG
+QUELLE: https://www.weingarten-baden.de/leben-in-weingarten/kirche-glaube | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bekenntnis: "evangelisch"
+  adresse: "Kirchstraße 6, 76356 Weingarten (Baden)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,88
+
+---
+
+ENTITÄT: infrastruktur_kirche
+BEZEICHNUNG: Katholische Kirchengemeinde Weingarten
+FACETTE: ALLTAG
+QUELLE: https://www.weingarten-baden.de/leben-in-weingarten/kirche-glaube | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bekenntnis: "katholisch"
+  adresse: "Kirchstraße 1, 76356 Weingarten (Baden)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,88
+
+---
+
+ENTITÄT: charakteristikum_burg
+BEZEICHNUNG: Burg Ravensburg
+FACETTE: FREIZEIT
+QUELLE: https://www.weingarten-baden.de/freizeit-tourismus/kraichgau-stromberg-tourismus | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage_zu_weingarten: "benachbart (touristisches Ziel der Region)"
+  beschreibung: "Ausflugsziel in der umgebung"
+  bedeutung_regional: "Ausflugsziel mit Gastgewerbe"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,78
+
+---
+
+ENTITÄT: charakteristikum_partnergemeinde
+BEZEICHNUNG: Liverdun
+FACETTE: POLITIK | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Weingarten_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  land: "Frankreich"
+  partnerschaft_seit: 1979
+  bedeutung: "Gemeindepartnerschaft"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,93
+
+---
+
+ENTITÄT: charakteristikum_partnergemeinde
+BEZEICHNUNG: Olesa de Montserrat
+FACETTE: POLITIK | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Weingarten_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  land: "Spanien"
+  partnerschaft_seit: 1983
+  bedeutung: "Gemeindepartnerschaft"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,93
+
+---
+
+ENTITÄT: charakteristikum_betrieb
+BEZEICHNUNG: Kleiberit SE & Co. KG
+FACETTE: ALLTAG | INFRA
+QUELLE: https://www.weingarten-baden.de/leben-in-weingarten/unsere-gemeinde/zahlen-fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  branche: "Chemie (Leime/Klebstoffe)"
+  mitarbeitende: 500
+  bedeutung_fuer_ort: "größter Arbeitgeber"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,89
+
+---
+
+ENTITÄT: charakteristikum_betrieb
+BEZEICHNUNG: KLOCKE Verpackungs-Service GmbH
+FACETTE: ALLTAG | INFRA
+QUELLE: https://www.weingarten-baden.de/leben-in-weingarten/unsere-gemeinde/zahlen-fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  branche: "Verpackung"
+  mitarbeitende: 313
+  beschreibung: "Stammhaus der Klocke-Gruppe"
+  bekanntheit: "international tätige Gruppe"
+  bedeutung_fuer_ort: "zweitgrößter Arbeitgeber"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,91
+
+---
+
+ENTITÄT: charakteristikum_betrieb
+BEZEICHNUNG: Megaforce-Gruppe
+FACETTE: ALLTAG | INFRA
+QUELLE: https://de.wikipedia.org/wiki/Weingarten_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  branche: "diverse"
+  bekanntheit: "international tätige Megaforce-Gruppe"
+  standort_stammhaus: "Weingarten"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,85
+
+---
+
+ENTITÄT: charakteristikum_betrieb
+BEZEICHNUNG: GEGGUS
+FACETTE: ALLTAG | INFRA
+QUELLE: https://de.wikipedia.org/wiki/Weingarten_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  bekanntheit: "international tätige Gruppe mit Stammsitz Weingarten"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,78
+
+---
+
+ENTITÄT: charakteristikum_naturschutz
+BEZEICHNUNG: Ungeheuerklamm
+FACETTE: LAGE | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Weingarten_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "Naturschutzgebiet"
+  lage: "an der Gemeindegrenze zwischen Weingarten und Bruchsal (bei Bruchsal Stadtteilen Untergrombach und Obergrombach)"
+  beschreibung_detail: "Schlucht"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,88
+
+---
+
+ENTITÄT: charakteristikum_naturschutz
+BEZEICHNUNG: Steppenheide am Bittberg
+FACETTE: LAGE
+QUELLE: https://www.weingarten-baden.de/wirtschaft-bauen/natur-und-umweltschutz/naturdenkmale | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Naturdenkmal"
+  beschreibung_typ: "Steppenheide"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,85
+
+---
+
+ENTITÄT: charakteristikum_naturschutz
+BEZEICHNUNG: Steinbruch Mauertal
+FACETTE: LAGE | GESCHICHTE
+QUELLE: https://www.weingarten-baden.de/wirtschaft-bauen/natur-und-umweltschutz/naturdenkmale | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Naturdenkmal"
+  historische_funktion: "Abbau von Baumaterial"
+  bedeutung_kultur: "Weingartener Kultur- und Wirtschaftsgeschichte"
+  renaturierung_jahr: 2011
+  renaturierung_aufwand: "vier Arbeitseinsätze"
+  renaturierung_durchfuehrer: "Weingartener Bürgerbewegung"
+  renaturierung_maßnahmen: ["Schrott und Müll Ausräumen und Entsorgung", "Bewuchs Roden und Entfernen"]
+  nutzen_nach_renaturierung: "Wärmeliebende Tiere wie Eidechsen und Schlingnattern und Pflanzen können sich ansiedeln"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,88
+
+---
+
+ENTITÄT: charakteristikum_naturschutz
+BEZEICHNUNG: Bockshäldenhohlweg
+FACETTE: LAGE
+QUELLE: https://www.weingarten-baden.de/wirtschaft-bauen/natur-und-umweltschutz/naturdenkmale | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Naturdenkmal"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,78
+
+---
+
+ENTITÄT: charakteristikum_naturschutz
+BEZEICHNUNG: Husarenberg
+FACETTE: LAGE
+QUELLE: https://www.weingarten-baden.de/wirtschaft-bauen/natur-und-umweltschutz/naturdenkmale | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Naturdenkmal"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,78
+
+---
+
+ENTITÄT: charakteristikum_naturschutz
+BEZEICHNUNG: Steinbruch Sohl
+FACETTE: LAGE
+QUELLE: https://www.weingarten-baden.de/wirtschaft-bauen/natur-und-umweltschutz/naturdenkmale | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Naturdenkmal"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,78
+
+---
+
+ENTITÄT: charakteristikum_naturschutz
+BEZEICHNUNG: Weingartener Moor-Bruchwald Grötzingen
+FACETTE: LAGE
+QUELLE: https://www.weingarten-baden.de/wirtschaft-bauen/natur-und-umweltschutz/naturdenkmale | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Naturschutzgebiet"
+  zusammenhang: "mit Weingartener Moor eines der bekanntesten Naturschutzgebiete"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,85
+
+---
+
+ENTITÄT: charakteristikum_berg
+BEZEICHNUNG: Hohes Bild
+FACETTE: LAGE
+QUELLE: Zeugen (OpenStreetMap)
+EIGENSCHAFTEN:
+  hoehe_m: 254
+  beschreibung_typ: "Gipfel"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,8
+
+---
+
+ENTITÄT: charakteristikum_berg
+BEZEICHNUNG: Hinterer Heuberg
+FACETTE: LAGE
+QUELLE: Zeugen (OpenStreetMap)
+EIGENSCHAFTEN:
+  hoehe_m: 252
+  beschreibung_typ: "Gipfel"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,8
+
+---
+
+ENTITÄT: charakteristikum_berg
+BEZEICHNUNG: Vorderer Heuberg
+FACETTE: LAGE
+QUELLE: Zeugen (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung_typ: "Gipfel"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,78
+
+---
+
+ENTITÄT: charakteristikum_berg
+BEZEICHNUNG: Katzenberg
+FACETTE: LAGE | FREIZEIT | ALLTAG
+QUELLE: Zeugen (OpenStreetMap) + https://www.weingarten-baden.de/freizeit-tourismus/rad-wanderwege/wandern | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hoehe_m: 249
+  bedeutung_fuer_ortsbild: "zum Ortsbild gehört neben den beiden Kirchen und dem Wartturm der Katzenberg mit herrlichen Rebanlagen"
+  rebanlage: true
+  ausstattung_parkplatz: "Parkplatz Setz"
+  ausstattung_infotafel: true
+  ausstattung_huette: "August-Russel-Hütte"
+  bedeutung_fuer_ort: "touristisches Merkmal"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,91
+
+---
+
+ENTITÄT: charakteristikum_berg
+BEZEICHNUNG: Hinterkatzenberg
+FACETTE: LAGE
+QUELLE: Zeugen (OpenStreetMap)
+EIGENSCHAFTEN:
+  hoehe_m: 253
+  beschreibung_typ: "Gipfel"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,8
+
+---
+
+ENTITÄT: charakteristikum_berg
+BEZEICHNUNG: Kirchberg
+FACETTE: LAGE
+QUELLE: Zeugen (OpenStreetMap)
+EIGENSCHAFTEN:
+  hoehe_m: 236
+  beschreibung_typ: "Gipfel"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,8
+
+---
+
+ENTITÄT: charakteristikum_winzergenossenschaft
+BEZEICHNUNG: Winzergenossenschaft Weingarten
+FACETTE: ALLTAG | FREIZEIT
+QUELLE: https://www.weingarten-baden.de/freizeit-tourismus/sehenswertes/weinbau | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Weingärtner-Verband für Weinbau"
+  qualitaet: "besondere Qualität"
+  besonderheit: "gestaltet Etiketten mit Werken von Weingartener Künstlern"
+  rebsorten_fokus: "Burgundersorten, insbesondere Schwarzriesling (Pinot meunier)"
+  bedeutung_fuer_ort: "wichtiger Träger der Weinkultur"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,88
+
+---
+
+ENTITÄT: infrastruktur_straßenbahn
+BEZEICHNUNG: Badische Sparkasse Kulturstiftung
+FACETTE: ALLTAG | FREIZEIT
+QUELLE: https://www.weingarten-baden.de/freizeit-tourismus/sehenswertes/wasserrad | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  unterstuetzung: "Finanzierung des Wasserrad-Projekts zu ca. 70%"
+  beschreibung: "gemeinnützige Stiftung"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,87
+
+---
+
+ENTITÄT: charakteristikum_buegermeister
+BEZEICHNUNG: Eric Bänziger
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Weingarten_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  amtzeit_start: 2010
+  partei: "parteilos"
+  amtszeit_dauer_jahre: 8
+  vorgaenger: "Klaus-Dieter Scholz (CDU)"
+  vorgaenger_amtszeit: "1985 bis 2010"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,94
+
+---
+
+ENTITÄT: charakteristikum_mauernwerk
+BEZEICHNUNG: Evangelisches Pfarrhaus
+FACETTE: GESCHICHTE | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Weingarten_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "geht auf einen Pfleghof des Deutschritterordens zurück"
+  grundung_des_ursprungsbaus: 1414
+  grund_gruendung: "seit der Angliederung der Ortskirche an den Deutschen Orden"
+  verwendung_nach_orden_auflosung: "dem reformierten Pfarrer als Wohnhaus zugesprochen"
+  gegenwart_standort: "Kirchstraße (gegenüber katholische Kirche)"
+  gegenwart_besonderheit: "zwei Wappensteine des Deutschen Ordens an der östlichen Giebelecke"
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,91
+
+---
+
+ENTITÄT: charakteristikum_mauernwerk
+BEZEICHNUNG: Walk'sche Haus
+FACETTE: GESCHICHTE | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Weingarten_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "prächtiges Fachwerkhaus am Marktplatz"
+  kern_alter: "Beginn des 16. Jahrhunderts"
+  zerstoerung_ereignis: "Pfälzischer Erbfolgekrieg"
+  wiederaufbau_jahr: 1701
+  gegenwart_nutzung: "seit den 1980er Jahren Restaurant- und Hotelbetrieb"
+  bedeutung_fuer_ort: "architektonisches Wahrzeichen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,92
+
+---
+
+ENTITÄT: charakteristikum_mauernwerk
+BEZEICHNUNG: Villa Wald-Frieden
+FACETTE: ALLTAG | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Weingarten_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  baujahr_ca: 1900
+  bautyp: "Holzhaus"
+  lage: "Gewann Unterer Heuberg"
+  gruender: "Karl Brutzer (1894–1964)"
+  qualifiaktion_gruender: "Kunstmaler"
+  funktion_urspruenglich: "Künstlertreffpunkt und Inspirationsquelle"
+  personen_verkehr: ["August Kutterer (Maler)", "Wilhelm Martin (Maler)", "weitere Maler"]
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0,88

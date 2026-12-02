@@ -1,0 +1,1093 @@
+ZIELORT: Bruchsal (Stadt)
+LAGE: 20 km nordöstlich von Karlsruhe (Luftlinie, Ortsmitte zu Stadtmitte)
+ARTIKEL: Bruchsal
+
+GRUNDDATEN:
+  landkreis: Karlsruhe  [dewiki Infobox]
+  bundesland: Baden-Württemberg  [dewiki Infobox]
+  einwohner: 47.578  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 93,19 | 93,04  [Wikidata P2046; Altbestand staedte.json]
+  dichte_ew_km2: 511  [berechnet aus Einwohner und Fläche]
+  kfz: KA (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 135 | 114 | 118 — MEHRERE WERTE  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json; Altbestand geo.sqlite (GeoNames 2943560)]
+  naechste_grossstadt: Karlsruhe, 20 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  km_landeshauptstadt: Stuttgart, 57 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json)]
+  ersterwaehnung: 976  [Wikidata P1249]
+  bahnhof: Bruchsal, Bruchsal Gewerbliches Bildungszentrum, Bruchsal Schlossgarten, Bruchsal Sportzentrum, Bruchsal Stegwiesen, Bruchsal am Mantel, Haltepunkt Bruchsal Schlachthof, Haltepunkt Heidelsheim, Haltepunkt Heidelsheim Nord, Haltepunkt Helmsheim, Untergrombach  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  plz: 76646  [Wikidata P281]
+  vorwahl: 07251, 07257  [Wikidata P473]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: CDU 31,9 %, AfD 20,6 %, SPD 14 %, GRÜNE 13,5 %, Die Linke 6,3 %, FDP 5,2 %; Wahlbeteiligung 81,3 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 83,4 % im Bundesland (Ort 81,3 %, Abstand 2,1 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+  buergermeister: Sven Weigt (CDU) — AKTUALITÄT NICHT GEPRÜFT  [dewiki Infobox, Stand 2026-10-08]
+  partnerstaedte: Sainte-Menehould, Cwmbran, Sainte-Marie-aux-Mines, Gornja Radgona, Volterra  [Wikidata P190]
+
+ZEUGEN (OpenStreetMap, Gemeindegrenze; belegt nur, dass es die Sache gibt):
+  Bahnhof: Bruchsal
+  Bahnhof: Untergrombach
+  Bahnhof: Bruchsal Schlossgarten
+  Bahnhof: Bruchsal Schlachthof (seit 1994)
+  Bahnhof: Bruchsal Tunnelstraße (seit 1994)
+  Bahnhof: Heidelsheim Nord (seit 1994)
+  Bahnhof: Heidelsheim
+  Bahnhof: Helmsheim (seit 1994)
+  Natur: Näherquelle
+  Natur: Kindlesbrunnen/Heiligenquelle
+  Natur: Grombachquelle
+  Natur: Saubrunnen
+  Natur: Weiertlesquelle
+  Gipfel: Michaelsberg (268 m)
+  Gipfel: Rotenberg (215 m)
+  Gipfel: Pfadberg (251 m)
+  Museum: Streuobstmuseum
+  Museum: Deutsches Musikautomatenmuseum
+  Museum: Heimatmuseum Untergrombach
+  Museum: Schloss Bruchsal
+  Museum: Städtisches Museum Bruchsal
+  Museum: Graf-Kuno-Museum (Wingerthäusle)
+  Burg/Denkmal: Eisenhut
+  Burg/Denkmal: Kriegerdenkmal Erster Weltkrieg
+  Burg/Denkmal: Dr. W. S. I IX 1890
+  Burg/Denkmal: Kriegerdenkmal
+  Burg/Denkmal: Gedenkstein km 50 NBS Mannheim - Stuttgart (seit 1989)
+  Burg/Denkmal: Fritz Sicher (seit 2015)
+  Burg/Denkmal: Recha Sicher (seit 2015)
+  Burg/Denkmal: Adelheid Heß (seit 2015)
+  Freizeit: Bergfried
+  Freizeit: Bürgerpark
+  Freizeit: Esel
+  Freizeit: Enten
+  Freizeit: Blauer Pfau
+  Freizeit: Königsfasan
+  Freizeit: Fasanen
+  Freizeit: Hasen
+  Kultur: Badische Landesbühne
+  Kultur: Theater im Kunsthof
+  Kultur: Cineplex Bruchsal
+  Kultur: die Koralle
+  Kultur: Kunsthof
+  Kultur: Exil Theater
+  Sportstätte: Therapiezentrum Bruchsal
+  Sportstätte: Brusler Mauer (climbing)
+  Sportstätte: Sporthalle Heidelsheim (multi)
+  Sportstätte: Michaelsbergstadion
+  Sportstätte: Reitgemeinschaft Seehof Büchenau (equestrian)
+  Sportstätte: Tennisclub 76 Heidelsheim e.V. (tennis)
+  Klinik: Zentrum für Psychische Gesundheit Bruchsal
+  Klinik: Fürst-Stirum-Klinik
+  Aussicht: Andreastafel
+  Gewässer: Pfinzkorrektion
+  Betrieb: West I
+  Betrieb: Heck
+  Betrieb: Schollengarten
+  Betrieb: Technologiedorf
+  Betrieb: Stegwiesen
+  Betrieb: Kläranlage Bruchsal
+  Betrieb: Durst Malz Malzfabrik
+  Betrieb: Mühle Wachter
+  Bad: Freibad Obergrombach
+  Bad: Freibad Heidelsheim
+  Bad: Kinderplanschbecken SASCH
+  Schutzgebiet: Naturdenkmal Steinbruch Pfaffenloch
+  Schutzgebiet: Ungeheuerklamm
+  Schutzgebiet: Kaiserberg
+  Schutzgebiet: Beim Reutwald
+  Schutzgebiet: Kreuzhohle
+  Schutzgebiet: Michaelsberg und Habichtsbuckel
+  Schutzgebiet: Saalbachniederung (seit 2024)
+  Brauerei/Winzer: Weingut Klumpp
+  Wanderweg: Weinpfad Kraichgau
+  Wanderweg: Riedwiesenweg (8.5 km)
+  Wanderweg: Kappelbergweg (2.5 km)
+  Wanderweg: Badischer Jakobusweg -nördlicher Teil-
+  Radweg: Heidelberg-Schwarzwald-Bodensee-Weg (307.8 km)
+  Radweg: Bruchsaler-Ringroute
+
+PLAN:
+  Karte 1: FACETTE FREIZEIT (Ersatz: ALLTAG), Geschichte, D, wahre Option an Stelle 3
+  Karte 2: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 4
+  Karte 3: FACETTE ALLTAG (Ersatz: FREIZEIT), Geschichte, D, wahre Option an Stelle 1
+  Karte 4: FACETTE LAGE (Ersatz: GESCHICHTE), Geschichte, A, wahre Option an Stelle 2
+  Karte 5: FACETTE INFRA (Ersatz: LAGE), Geschichte, D, wahre Option an Stelle 3
+  Karte 6: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, B, Lüge an Stelle 1
+  Karte 7: FACETTE LAGE, Klassiker, EIGENSCHAFT dichte_ew_km2: Einwohner je Quadratkilometer (Ersatz: Einwohnerzahl), C, wahre Spanne an Stelle 1
+  Zusatzkarten 8 bis 10 (nur wenn FAKTEN es hergeben): je ein weiteres Charakteristikum, Facette frei, Familie A, B oder D, auf einem bisher ungenutzten Fakt; Stelle der Lösung frei, aber anders als bei der Karte davor
+
+LETZTER_PIN: Landau (Stadt)
+  einwohner: 48.280  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 82,94  [Wikidata P2046; Altbestand staedte.json]
+  kfz: LD (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 142 | 144  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json; Altbestand geo.sqlite (GeoNames 2881646)]
+  naechste_grossstadt: Karlsruhe, 29 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  ersterwaehnung: 1268  [dewiki, Extraktion Schicht 1 (Ortsblock)]
+  bahnhof: Bahnhof Godramstein, Landau (Pfalz) Hauptbahnhof, Q117286119  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: CDU 25,3 %, SPD 18,4 %, GRÜNE 18,2 %, AfD 14,7 %, Die Linke 11 %; Wahlbeteiligung 82,4 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 83 % im Bundesland (Ort 82,4 %, Abstand 0,6 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+
+FAHRT: Wiehre, Waldsee, Altstadt, Stühlinger, Neuburg, Herdern, Zähringen, Brühl, Oberau, Haslach, Sankt Georgen, Vauban, Weingarten, Betzenhausen, Mooswald, Landwasser, Lehen, Rieselfeld, Dietenbach, Opfingen, Tiengen, Munzingen, Waltershofen, Ebnet, Littenweiler, Kappel, Merzhausen, Au, Horben, Günterstal, Ebringen, Schallstadt, Bad Krozingen, Staufen, Heitersheim, Müllheim, Waldkirch, Hochdorf, Gundelfingen, Denzlingen, Glottertal, March, Umkirch, Gottenheim, Merdingen, Bötzingen, Eichstetten, Vörstetten, Reute, Teningen, Bahlingen, Riegel, Endingen, Ihringen, Vogtsburg, Oberrotweil, Achkarren, Burkheim, Bischoffingen, Bickensohl, Oberbergen, Schelingen, Sasbach, Leiselheim, Wyhl, Forchheim, Breisach, Gündlingen, Niederrimsingen, Oberrimsingen, Kirchzarten, Stegen, St. Peter, St. Märgen, Oberried, Buchenbach, Höllental, Hinterzarten, Breitnau, Titisee, Titisee-Neustadt, Feldberg, Schluchsee, Lenzkirch, Eisenbach, Friedenweiler, Löffingen, Bräunlingen, Hüfingen, Donaueschingen, Bad Dürrheim, Villingen-Schwenningen, Tuningen, Rottweil, Oberndorf am Neckar, Sulz am Neckar, Empfingen, Horb am Neckar, Eutingen im Gäu, Bondorf, Gäufelden, Herrenberg, Kayh, Altingen, Breitenholz, Entringen, Pfäffingen, Poltringen, Reusten, Ammerbuch, Tübingen, Unterjesingen, Hagelloch, Weststadt, Waldhäuser Ost, Bebenhausen, Lustnau, Pfrondorf, Südstadt, Derendingen, Weilheim, Kilchberg, Bühl, Hirschau, Dettenhausen, Kirchentellinsfurt, Kusterdingen, Gomaringen, Dußlingen, Wurmlingen, Rottenburg am Neckar, Starzach, Emmendingen, Kenzingen, Herbolzheim, Ringsheim, Rust, Ettenheim, Mahlberg, Kippenheim, Lahr, Friesenheim, Hohberg, Offenburg, Appenweier, Renchen, Achern, Ottersweier, Bühl, Sinzheim, Baden-Baden, Rastatt, Muggensturm, Durmersheim, Ettlingen, Karlsruhe, Weingarten, Stutensee, Graben-Neudorf, Waghäusel, Hockenheim, Schwetzingen, Mannheim, Ladenburg, Weinheim, Laudenbach, Heppenheim, Bensheim, Zwingenberg, Seeheim-Jugenheim, Darmstadt, Langen, Neu-Isenburg, Frankfurt am Main, Rüsselsheim, Weiterstadt, Groß-Gerau, Bischofsheim, Mainz, Wiesbaden, Walluf, Eltville am Rhein, Oestrich-Winkel, Geisenheim, Rüdesheim am Rhein, Lorch, Kaub, St. Goarshausen, Kestert, Kamp-Bornhofen, Osterspai, Braubach, Lahnstein, Vallendar, Andernach, Weißenthurm, Koblenz, Rhens, Spay, Boppard, St. Goar, Oberwesel, Bacharach, Niederheimbach, Trechtingshausen, Bingen, Ingelheim, Alzey, Bodenheim, Nackenheim, Nierstein, Oppenheim, Guntersblum, Osthofen, Worms, Frankenthal, Ludwigshafen, Speyer, Landau, Bruchsal, Knittlingen, Maulbronn, Illingen, Vaihingen an der Enz, Ludwigsburg, Karlsbad, Remchingen, Pforzheim, Niefern-Öschelbronn, Wurmberg, Heimsheim, Rutesheim, Leonberg, Sindelfingen, Leinfelden-Echterdingen, Stuttgart, Esslingen am Neckar, Ostfildern, Denkendorf, Wendlingen am Neckar, Plochingen, Kirchheim unter Teck, Weilheim an der Teck, Aichelberg, Ebersbach an der Fils, Uhingen, Göppingen, Eislingen/Fils, Süßen, Gingen an der Fils, Kuchen, Gruibingen, Mühlhausen im Täle, Drackenstein, Geislingen an der Steige, Merklingen, Nellingen, Amstetten, Dornstadt, Ulm, Neu-Ulm, Elchingen, Nersingen, Leipheim, Günzburg, Offingen, Burgau, Jettingen-Scheppach, Zusmarshausen, Horgau, Dinkelscherben, Adelsried, Gessertshausen, Diedorf, Neusäß, Gersthofen, Augsburg, Friedberg, Kissing, Mering, Dasing, Adelzhausen, Odelzhausen, Althegnenberg, Mammendorf, Mammendorf, Maisach, Sulzemoos, Bergkirchen, Olching, Gröbenzell, Dachau, Karlsfeld, Pasing, München, Geisingen, Immendingen, Engen, Singen, Radolfzell am Bodensee, Stockach, Bodman-Ludwigshafen, Überlingen, Uhldingen-Mühlhofen, Meersburg, Friedrichshafen, Eriskirch, Langenargen, Kressbronn am Bodensee, Nonnenhorn, Wasserburg (Bodensee), Lindau, Sigmarszell, Hergatz, Wangen im Allgäu, Leutkirch im Allgäu, Aitrach, Memmingen, Mindelheim, Türkheim, Bad Wörishofen, Buchloe, Igling, Landsberg am Lech, Greifenberg, Inning am Ammersee, Wörthsee, Gilching, Germering, Eching, Neufahrn bei Freising, Hallbergmoos, Freising, Moosburg an der Isar, Allershausen, Kranzberg, Würzburg, Veitshöchheim, Thüngersheim, Zellingen, Himmelstadt, Karlstadt, Gemünden am Main, Lohr am Main, Partenstein, Heigenbrücken, Laufach, Hösbach, Goldbach, Aschaffenburg, Kahl am Main, Großkrotzenburg, Hanau, Maintal, Offenbach am Main, Kist, Helmstadt, Marktheidenfeld, Wertheim, Weibersbrunn, Stockstadt am Main, Seligenstadt, Obertshausen, Kelsterbach, Raunheim, Niedernhausen, Idstein, Hünfelden, Limburg an der Lahn, Elz, Diez, Montabaur, Heiligenroth, Ransbach-Baumbach, Höhr-Grenzhausen, Bad Breisig, Sinzig, Remagen, Bonn, Bornheim, Brühl, Hürth, Köln, Leverkusen, Langenfeld, Düsseldorf, Ratingen, Duisburg, Mülheim an der Ruhr, Essen, Gelsenkirchen, Bochum, Dortmund, Kamen, Hamm, Ahlen, Oelde, Rheda-Wiedenbrück, Gütersloh, Bielefeld, Herford, Löhne, Bad Oeynhausen, Porta Westfalica, Minden, Bückeburg, Stadthagen, Haste, Wunstorf, Seelze, Hannover, Lehrte, Uetze, Meinersen, Leiferde, Gifhorn, Calberlah, Wolfsburg, Oebisfelde-Weferlingen, Miesterhorst, Mieste, Solpke, Gardelegen, Jävenitz, Uchtspringe, Vinzelberg, Stendal, Staffelde, Tangermünde, Hämerten, Schönhausen, Großwudicke, Rathenow, Nennhausen, Wustermark, Dallgow-Döberitz, Falkensee, Berlin, Spandau, Moabit, Mitte, Friedrichshain, Runkel, Weilburg, Löhnberg, Leun, Solms, Wetzlar, Lahnau, Gießen, Reiskirchen, Grünberg, Homberg (Ohm), Alsfeld, Kirchheim, Niederaula, Bad Hersfeld, Friedewald, Wildeck, Gerstungen, Herleshausen, Eisenach, Waltershausen, Gotha, Nesse-Apfelstädt, Weimar, Jena, Stadtroda, Hermsdorf, Eisenberg, Weißenfels, Bad Dürrenberg, Schkeuditz, Landsberg, Dessau-Roßlau, Coswig (Anhalt), Niemegk, Beelitz, Michendorf, Potsdam, Werder (Havel), Groß Kreutz, Brandenburg an der Havel, Kirchmöser, Wusterwitz, Genthin, Güsen, Burg, Möser, Biederitz, Magdeburg, Niederndodeleben, Eilsleben, Marienborn, Helmstedt, Süpplingen, Königslutter am Elm, Braunschweig, Vechelde, Peine, Rheinbrohl, Leubsdorf, Unkel, Erpel, Bad Honnef, Königswinter, Troisdorf, Neustadt (Wied), Windhagen, Vettelschoß, Asbach, Hennef, Sankt Augustin, Siegburg, Lohmar, Rösrath, Leichlingen, Solingen, Hilden, Haan, Erkrath, Mettmann, Wülfrath, Wuppertal, Velbert, Heiligenhaus, Hattingen, Heisingen, Neuwied, Altwied, Rengsdorf, Niederbieber, Segendorf, Datzeroth, Niederbreitbach, Oberbieber, Melsbach, Hardert, Ehlscheid, Kurtscheid, Roßbach, Hausen (Wied), Bonefeld, Straßenhaus, Oberhonnefeld-Gierend, Willroth, Horhausen, Hümmerich, Krunkel, Breitscheid, Kloster Marienhaus, Wolfenacker, Kupferdreh, Überruhr, Bergerhausen, Rellinghausen, Stadtwald, Fischlaken, Werden, Burgaltendorf, Steele, Byfang, Rüttenscheid, Bredeney, Huttrop, Kettwig, Schuir, Heidhausen, Haarzopf, Margarethenhöhe, Südostviertel, Freisenbruch, Langenhagen, Isernhagen, Burgwedel, Adelheidsdorf, Celle, Hambühren, Winsen (Aller), Wietze, Nienhagen, Wathlingen, Wienhausen, Lachendorf, Eschede, Bergen, Südheide, Faßberg
+
+FAKTEN (Zielort Bruchsal):
+ID: 96-bruchsal/001
+ENTITÄT: ort
+FACETTE: LAGE | LANDSCHAFT
+EIGENSCHAFTEN:
+  lage: westlicher Rand des Kraichgaus
+  entfernung_zu_karlsruhe: "ca. 20 km nördlich"
+  gewässer: Saalbach (Nebenfluss des Rheins)
+  nachbarregion: Oberrheinische Tiefebene
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/002
+ENTITÄT: ort
+FACETTE: GESCHICHTE | IDENTITÄT
+EIGENSCHAFTEN:
+  erste_urkundliche_erwahnung: 976
+  name_bei_erwahnung: "Bruohsella (=Herrenhof im Sumpf)"
+  anlass_erwahnung: Kaiser Otto II. stellte im Königshof eine Urkunde zugunsten des Klosters St. Bavo in Gent aus
+  erste_erwahnung_als_stadt: 1248
+  gründung_als_stadt_beschreibung: "in einer Urkunde erstmals als oppidum (=Stadt) bezeichnet"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 976
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.98
+---
+ID: 96-bruchsal/003
+ENTITÄT: ort
+FACETTE: GESCHICHTE | IDENTITÄT
+EIGENSCHAFTEN:
+  bedeutendes_historisches_ereignis: "Friede von Bruchsal"
+  jahr: 1002
+  ereignis_beschreibung: "Am Remigiustag (1. Oktober) nimmt Kaiser Heinrich II. hier die Unterwerfung seines Rivalen Hermann von Schwaben entgegen"
+  niederschlag_in_geschichtsbuechern: true
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1002
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.98
+---
+ID: 96-bruchsal/004
+ENTITÄT: ort
+FACETTE: GESCHICHTE | IDENTITÄT
+EIGENSCHAFTEN:
+  gehörte_zu: "Hochstift Speyer"
+  zeitraum_zugehörigkeit: "1056-1803"
+  grund_zugehörigkeit: "Heinrich III. schenkt seine Besitzungen im Bruhrain samt dem Bruchsaler Königshof dem Speyerer Bischof Konrad I."
+  bedeutung_fuer_ort: "Bis zum Jahre 1803 gehört Bruchsal zum Hochstift Speyer, 1716 wird Residenzstadt"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1056
+GUELTIG_BIS: 1803
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.98
+---
+ID: 96-bruchsal/005
+ENTITÄT: bauwerk
+FACETTE: GESCHICHTE
+BEZEICHNUNG: Bergfried
+EIGENSCHAFTEN:
+  baujahr: 1358
+  grund_bau: "unter Bischof Gerhard von Ehrenberg erbaut"
+  superlativ: "ältestes noch erhaltenes Bauwerk der Stadt"
+  beschreibung: "hat sich mit Eckbuckelquadern erhalten"
+  nutzung_heute: "seit 1987 in das moderne Bürgerzentrum eingebunden"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1358
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+---
+ID: 96-bruchsal/006
+ENTITÄT: bauwerk
+FACETTE: GESCHICHTE
+BEZEICHNUNG: Stadtkirche Unsere Liebe Frau
+EIGENSCHAFTEN:
+  grundsteinlegung_chor: 1447
+  erste_urkundliche_erwahnung_als_kirche: 1768
+  anlass_erwahnung: "Erste urkundliche Erwähnung vor 750 Jahren"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1447
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/007
+ENTITÄT: personlichkeit
+FACETTE: GESCHICHTE | IDENTITÄT
+BEZEICHNUNG: Joß Fritz
+EIGENSCHAFTEN:
+  beruf: "Untergrombacher Bauernführer"
+  tätigkeit: "Anführer des Bundschuh-Aufstandes"
+  aufstand_jahr: 1502
+  ergebnis_aufstand: "gescheitert"
+  bekanntheit: "Erste Bauernerhebung vor 500 Jahren"
+  bedeutung_fuer_ort: "nach Joß Fritz benannte Schule (Joß-Fritz-Schule)"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1502
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.98
+---
+ID: 96-bruchsal/008
+ENTITÄT: bauwerk
+FACETTE: LAGE | LANDSCHAFT
+BEZEICHNUNG: Schloss Bruchsal
+EIGENSCHAFTEN:
+  baustil: Barock
+  grundsteinlegung: 1722
+  initiator: "Damian Hugo von Schönborn"
+  beschluss_zum_bau: 1720
+  planer_treppenhaus: "Balthasar Neumann (seit 1731 Bauleitung)"
+  superlativ: "eines der schönsten Barockschlösser Deutschlands"
+  beschreibung_treppenhaus: "gilt gemeinhin als eine der gelungensten Lösungen einer barocken Treppenanlage"
+  zerstörung_zweiter_weltkrieg: 1945
+  wiederaufbau_abschluss: 1975
+  nutzung_heute: "Museumsanlage"
+  bedeutung_fuer_ort: "Publikumsmagnet für zahlreiche Museumsbesucher und Kunstfreunde"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 1722
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+---
+ID: 96-bruchsal/009
+ENTITÄT: bauwerk
+FACETTE: GESCHICHTE
+BEZEICHNUNG: St. Peter (Pfarrkirche)
+EIGENSCHAFTEN:
+  baustil: Barock
+  bauzeit: "1742-1744"
+  planer: "Balthasar Neumann nach Johann Georg Stahl"
+  architektur: "barocker Zentralbau mit Doppelturmfassade"
+  bedeutendste_kirche: true
+  superlativ: "beherrscht einen Hügel am südlichen Stadtrand"
+  besonderheit: "als einziges Bruchsaler Gotteshaus hat sie den Zweiten Weltkrieg unbeschadet überstanden"
+  nutzung: "Grablege der letzten Fürstbischöfe von Speyer"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 1742
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+---
+ID: 96-bruchsal/010
+ENTITÄT: schule
+FACETTE: ALLTAG
+BEZEICHNUNG: Schönborn-Gymnasium
+EIGENSCHAFTEN:
+  gründung: 1757
+  grund_gründung: "gegründet durch Fürstbischof Franz Christoph von Hutten"
+  gründer_information: true
+  beschreibung: "gehört zu den ältesten Schulen Baden-Württembergs"
+  jubilaeum_250_jahre: 2005
+  nutzung_gebäude: "ehemaliges fürstbischöfliches Wasserreservoir von 1750"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1757
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+---
+ID: 96-bruchsal/011
+ENTITÄT: klinik
+FACETTE: INFRA
+BEZEICHNUNG: Fürst-Stirum-Klinik
+EIGENSCHAFTEN:
+  gründung: 1777
+  grund_gründung: "Spitalgründung durch Damian August von Limburg-Stirum"
+  beschreibung: "originally eine Spitalanlage"
+  bedeutung_fuer_ort: "wichtige Gesundheitseinrichtung"
+  jubilaeum_100_jahre_a_bau: 2006
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1777
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/012
+ENTITÄT: infrastruktur
+FACETTE: INFRA
+BEZEICHNUNG: Bahnlinie Heidelberg-Bruchsal-Karlsruhe
+EIGENSCHAFTEN:
+  eröffnung: 1843
+  bedeutung_fuer_ort: "Bruchsal erhält einen Bahnhof und ist somit an das sich ausbreitende Schienennetz angeschlossen"
+  verkehrsknotenpunkt: true
+  schnellfahrstrecke: "Verbindungskurve zur Schnellfahrstrecke Mannheim–Stuttgart"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1843
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+---
+ID: 96-bruchsal/013
+ENTITÄT: bauwerk
+FACETTE: INFRA | GESCHICHTE
+BEZEICHNUNG: Justizvollzugsanstalt Bruchsal
+EIGENSCHAFTEN:
+  name_original: "Neues Männerzuchthaus zu Bruchsal"
+  fertigstellung: 1848
+  architekt: "Heinrich Hübsch (bekannter Baumeister)"
+  vorbild: "englisches Gefängnis in Pentonville"
+  erste_insassen: "zahlreiche Revolutionäre der Jahre 1848/49"
+  architekturliche_besonderheit: "Anstaltskirche in der Kuppel des Zentralbaus (renoviert 1989)"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1848
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/014
+ENTITÄT: infrastruktur
+FACETTE: GESCHICHTE | ALLTAG
+BEZEICHNUNG: Städtische Volksbücherei (Stadtbibliothek)
+EIGENSCHAFTEN:
+  gründung: 1884
+  beschreibung: "kann auf eine 125jährige Geschichte zurückblicken (Stand 2009)"
+  bedeutung_fuer_ort: "wichtige Bildungseinrichtung"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1884
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/015
+ENTITÄT: infrastruktur
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  telekommunikation_einführung: 1889
+  beschreibung: "Nach der Erfindung des Telefons werden auch in Bruchsal die ersten Fernsprecher installiert"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1889
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 96-bruchsal/016
+ENTITÄT: museum
+FACETTE: KULTUR
+BEZEICHNUNG: Städtisches Museum Bruchsal
+EIGENSCHAFTEN:
+  eröffnung: 1902
+  inhalt: "dokumentiert die Historie des Bruchsaler Raumes von der Steinzeit (Michelsberger Kultur) bis zum Luftangriff vom 1. März 1945"
+  standort: "Bruchsaler Schloss"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1902
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/017
+ENTITÄT: ort
+FACETTE: GESCHICHTE | IDENTITÄT
+BEZEICHNUNG: Bombenangriff Bruchsal
+EIGENSCHAFTEN:
+  datum: "1. März 1945"
+  grund: "Zweiter Weltkrieg"
+  zerstörung_prozentsatz: "80 % der Innenstadt"
+  zerstörung_beschreibung: "nahezu vollständig zerstört"
+  todesfälle: "über 1.000 Menschen"
+  auslöser: "Feuersturm ausgelöst durch Bombardement"
+  bedeutung_fuer_ortsgeschichte: "prägende Katastrophe"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.98
+---
+ID: 96-bruchsal/018
+ENTITÄT: ort
+FACETTE: POLITIK
+EIGENSCHAFTEN:
+  status_ernennung: "Große Kreisstadt"
+  jahr_ernennung: 1956
+  grund_ernennung: "Nach einem Jahrzehnt Wiederaufbau"
+  bedingung_vorher: "Einwohnerzahl überschritt 1955 die Grenze von 20.000"
+  gueltig_ab: "1. April 1956 (mit Inkrafttreten der baden-württembergischen Gemeindeordnung)"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1956
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+---
+ID: 96-bruchsal/019
+ENTITÄT: schule
+FACETTE: KULTUR
+BEZEICHNUNG: Musik- und Kunstschule Bruchsal
+EIGENSCHAFTEN:
+  gründung: 1969
+  name_original: "Jugendmusikschule"
+  jubilaeum_50_jahre: 2019
+  beschreibung: "aus der eine Vielzahl bekannter Musiker und Ensembles hervorgegangen sind"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1969
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/020
+ENTITÄT: ort
+FACETTE: LAGE | LANDSCHAFT
+EIGENSCHAFTEN:
+  eingemeindungen: "Obergrombach, Untergrombach, Büchenau, Helmsheim, Heidelsheim"
+  eingemeindung_zeitraum: "1971-1974"
+  folge_eingemeindung: "Verfünffachung der Einwohnerzahl und Fläche"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1971
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/021
+ENTITÄT: museum
+FACETTE: KULTUR
+BEZEICHNUNG: Deutsches Musikautomaten-Museum
+EIGENSCHAFTEN:
+  sammlung: "Jan Brauers - einzigartige Kollektion mechanischer Musikinstrumente"
+  unterkunft: "Bruchsaler Schloss"
+  jahr_eröffnung: 1984
+  bedeutung_fuer_ort: "Publikumsmagnet"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1984
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/022
+ENTITÄT: bauwerk
+FACETTE: KULTUR
+BEZEICHNUNG: Bürgerzentrum Bruchsal
+EIGENSCHAFTEN:
+  einweihung: 1987
+  bauzeit: "3 Jahre"
+  standort: "Stadtmitte"
+  gelande: "ehemaliges Psycha-Frauengefängnis"
+  bedeutung_fuer_ort: "Kulturzentrum mit Theater und Veranstaltungsraum"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1987
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/023
+ENTITÄT: infrastruktur
+FACETTE: BILDUNG
+BEZEICHNUNG: Landesfeuerwehrschule Baden-Württemberg
+EIGENSCHAFTEN:
+  bestand_seit: 1952
+  trainings_zentrum_inbetriebnahme: 2000
+  bauzeit_trainings_zentrum: "3 Jahre"
+  beschreibung_trainings_zentrum: "hochmodern"
+  standort: "Bruchsal"
+  bedeutung_fuer_ort: "wichtige Einrichtung für Aus- und Fortbildung"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1952
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/024
+ENTITÄT: ort
+FACETTE: LAGE | LANDSCHAFT
+EIGENSCHAFTEN:
+  bevölkerung: "mehr als 46.000 Einwohner"
+  rang_im_landkreis: "bevölkerungsreichste Stadt des Landkreises Karlsruhe"
+  status: "Mittelzentrum für die umliegenden Gemeinden"
+  grenzenwert_überschritten_1994: 40000
+QUELLE: https://www.bruchsal.de/informieren/stadt-bruchsal/die+stadt+bruchsal | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/025
+ENTITÄT: brauchtum
+FACETTE: KULTUR
+BEZEICHNUNG: Bruchsaler Fasnacht
+EIGENSCHAFTEN:
+  beschreibung: "internationale Fasnachtsumzug bereitet tausenden Menschen Jahr für Jahr eine riesige Freude"
+  teilnehmer: "aus Nah und Fern zahlreiche Gruppen"
+  charakter: "5. Jahreszeit"
+  tradition: "etabliertes Brauchtum seit vielen Jahren"
+  umzuege_anzahl_2025: "57. Umzug mit ca. 85 Zugnummern"
+QUELLE: https://www.bruchsal.de/erleben/freizeit/feste+_+brauchtum | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 96-bruchsal/026
+ENTITÄT: brauchtum
+FACETTE: KULTUR
+BEZEICHNUNG: Sommertagszug
+EIGENSCHAFTEN:
+  beschreibung: "traditionelles Fest und Brauch in Bruchsal"
+  termin_2026: "26. April 2026"
+QUELLE: https://www.bruchsal.de/erleben/freizeit/feste+_+brauchtum | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 96-bruchsal/027
+ENTITÄT: brauchtum
+FACETTE: KULTUR
+BEZEICHNUNG: Joß Fritz Fest (Untergrombach)
+EIGENSCHAFTEN:
+  beschreibung: "Fest zu Ehren der Bauernerhebung des Joß Fritz"
+  termin_2025: "2. bis 4. August 2025"
+  ortsteil: "Untergrombach"
+QUELLE: https://www.bruchsal.de/erleben/freizeit/feste+_+brauchtum | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 96-bruchsal/028
+ENTITÄT: brauchtum
+FACETTE: KULTUR
+BEZEICHNUNG: Reichsstadtfest (Heidelsheim)
+EIGENSCHAFTEN:
+  termin_2025: "19. bis 21. Juli 2025"
+  ortsteił: "Heidelsheim"
+  beschreibung: "Fest im historischen Ortskern"
+QUELLE: https://www.bruchsal.de/erleben/freizeit/feste+_+brauchtum | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 96-bruchsal/029
+ENTITÄT: theater
+FACETTE: KULTUR
+BEZEICHNUNG: Badische Landesbühne
+EIGENSCHAFTEN:
+  beschreibung: "Theater mit Ensemble in Bruchsal"
+  spielort: "Bürgerzentrum (auf dem Gelände der ehemaligen Psycha)"
+  bedeutung_fuer_ort: "wichtige Kultureinrichtung"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 96-bruchsal/030
+ENTITÄT: theater
+FACETTE: KULTUR
+BEZEICHNUNG: Exil Theater
+EIGENSCHAFTEN:
+  gründung: 2007
+  spielort_vorher: "Aula der Handelslehranstalt"
+  spielort_seit_2011: "Bahnstadt am Güterbahnhof 5"
+  platzangebot: "ca. 90 bis 189 Sitze (variabel)"
+  spielplan: "4 bis 6 Stücke jährlich"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 2007
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 96-bruchsal/031
+ENTITÄT: theater
+FACETTE: KULTUR
+BEZEICHNUNG: Die Koralle
+EIGENSCHAFTEN:
+  gründung: 1965
+  beschreibung: "Theatergruppe führt jährlich zwei bis drei klassische und moderne Stücke auf"
+  spielstätte: "das Riff im Eggerten 47"
+  tradition: "Sommerstück als Freilichtspiel am Belvedere"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 1965
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 96-bruchsal/032
+ENTITÄT: veranstaltungsreihe
+FACETTE: KULTUR
+BEZEICHNUNG: Bruchsaler Schlosskonzerte
+EIGENSCHAFTEN:
+  gründung: 1955
+  grund: "teilweiser Wiederaufbau des Residenzschlosses"
+  zeitraum: "September bis Mai"
+  veranstalter: "Kulturring Bruchsal e. V. (teilweise in Zusammenarbeit mit SWR)"
+  auftretende: "renommierte Musiker und hochbegabte Nachwuchskünstler der internationalen Kammermusikszene"
+  spielort: "Louis-Seize-Ambiente des Kammermusiksaals"
+  beschreibung: "seit 50 Jahren veranstaltet der Kulturring Bruchsal zusammen mit dem heutigen SWR die international renommierte Kammermusikreihe"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1955
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/033
+ENTITÄT: orchester
+FACETTE: KULTUR
+BEZEICHNUNG: Sinfonieorchester 1837
+EIGENSCHAFTEN:
+  gründung: 1837
+  jubilaeum_175_jahre: 2012
+  bedeutung_fuer_ort: "wichtige Musikeinrichtung"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1837
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 96-bruchsal/034
+ENTITÄT: museum
+FACETTE: KULTUR
+BEZEICHNUNG: Heimatmuseum Untergrombach
+EIGENSCHAFTEN:
+  beschreibung: "zeigt Heimatgeschichte"
+  bauwerk: "Firstsäulenständerbau aus dem 15. Jahrhundert"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 96-bruchsal/035
+ENTITÄT: museum
+FACETTE: KULTUR
+BEZEICHNUNG: Heimatmuseum Heidelsheim
+EIGENSCHAFTEN:
+  ortsteil: "Heidelsheim"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 96-bruchsal/036
+ENTITÄT: museum
+FACETTE: KULTUR
+BEZEICHNUNG: Graf-Kuno-Museum (Wingerthäusle)
+EIGENSCHAFTEN:
+  thema: "Graf Kuno und Bruchsaler Fasnacht"
+  bedeutung_fuer_ort: "zeigt Fasnachtstradition"
+QUELLE: https://www.bruchsal.de/erleben/freizeit/feste+_+brauchtum | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 96-bruchsal/037
+ENTITÄT: brauchtum
+FACETTE: KULTUR
+BEZEICHNUNG: "Der Brusler Dorscht"
+EIGENSCHAFTEN:
+  beschreibung: "Lied des Bruchsalers Otto Oppenheimer"
+  charakter: "gilt als heimliche Hymne der Stadt"
+  erste_aufführung: 1901
+  verbindung_graf_kuno: "das Lied erzählt vom erfundenen Grafen Kuno"
+  stammlokal_graf_kuno: "offizielles Stammlokal des erfundenen Grafen Kuno ist der Rappen"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/bilderraetsel+zur+stadtgeschichte | Gemeinde-Webseite
+GUELTIG_AB: 1901
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 96-bruchsal/038
+ENTITÄT: personlichkeit
+FACETTE: KULTUR
+BEZEICHNUNG: Otto Oppenheimer
+EIGENSCHAFTEN:
+  tätigkeit: "Bruchsaler Liedermacher"
+  bekanntheit: "Autor von 'Der Brusler Dorscht'"
+  lebenszeit: "1900-1978 (laut Publikation)"
+  bedeutung_fuer_ort: "kulturelle Persönlichkeit mit lokalem Einfluss"
+QUELLE: https://www.bruchsal.de/erleben/kultur/kommission-fuer-stadtgeschichte | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 96-bruchsal/039
+ENTITÄT: personlichkeit
+FACETTE: GESCHICHTE
+BEZEICHNUNG: Marianne Kirchgessner
+EIGENSCHAFTEN:
+  bekanntheit: "Bruchsaler Glasharmonikavirtuosin"
+  geburtsjubilaeum: "250. Jahrestag in 2019"
+  bedeutung_fuer_ort: "wichtige historische Persönlichkeit"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 96-bruchsal/040
+ENTITÄT: infrastruktur
+FACETTE: LAGE | LANDSCHAFT
+EIGENSCHAFTEN:
+  flugplatz: "Sonderlandeplatz"
+  standort: "westlich der Innenstadt"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 96-bruchsal/041
+ENTITÄT: wanderweg
+FACETTE: FREIZEIT
+BEZEICHNUNG: Badischer Jakobusweg
+EIGENSCHAFTEN:
+  teil: "nördlicher Teil"
+  beschreibung: "pilgerweg"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia (Zeugen)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 96-bruchsal/042
+ENTITÄT: wanderweg
+FACETTE: FREIZEIT
+BEZEICHNUNG: Weinpfad Kraichgau
+EIGENSCHAFTEN:
+  thema: "Weinbau im Kraichgau"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia (Zeugen)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 96-bruchsal/043
+ENTITÄT: radweg
+FACETTE: FREIZEIT
+BEZEICHNUNG: Heidelberg-Schwarzwald-Bodensee-Radweg
+EIGENSCHAFTEN:
+  länge: 307.8
+  einheit: km
+  startpunkt: Heidelberg
+  endpunkt: Radolfzell
+  verlauf_bruchsal: "von St. Leon, Kronau und Ubstadt kommend durch Bruchsal und weiter über Gondelsheim nach Bretten"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 96-bruchsal/044
+ENTITÄT: radweg
+FACETTE: FREIZEIT
+BEZEICHNUNG: Badische Weinradweg
+EIGENSCHAFTEN:
+  startpunkt: "Grenzach-Wyhlen am Hochrhein"
+  endpunkt: "Laudenbach im Rhein-Neckar-Kreis"
+  länge: 355
+  einheit: km
+  beschreibung: "verbindet sieben der neun badischen Weinanbaugebiete"
+  verlauf_bruchsal: "in großen Schleifen durch die Weinanbaugebiete von Weingarten (Baden) über die Stadtteile Obergrombach, Helmsheim und Heidelsheim nach Bruchsal und weiter über Kraichtal, Oberderdingen, Sulzfeld und Östringen"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 96-bruchsal/045
+ENTITÄT: infrastruktur
+FACETTE: INFRA
+BEZEICHNUNG: Bruchsal als Verkehrsknotenpunkt
+EIGENSCHAFTEN:
+  bahnlinien: "Mannheim–Basel (Rheintalbahn), Westbahn, Bruhrainbahn"
+  fernverkehr: "Verschiedene ICE- und IC-Züge halten in Bruchsal"
+  bundesautobahn: "Bundesautobahn 5 (Karlsruhe–Frankfurt) mit Anschlussstelle Bruchsal"
+  bundesstrassen: "Bundesstraßen 3 (Karlsruhe–Heidelberg) und 35 (Bretten–Germersheim)"
+  bedeutung_fuer_ort: "wichtiger Verkehrsknotenpunkt mit großer Innovations- und Wirtschaftskraft"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/046
+ENTITÄT: partnerstadt
+FACETTE: POLITIK
+BEZEICHNUNG: Sainte-Menehould
+EIGENSCHAFTEN:
+  land: Frankreich
+  partnerschaft_seit: 1965
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 1965
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/047
+ENTITÄT: partnerstadt
+FACETTE: POLITIK
+BEZEICHNUNG: Cwmbran
+EIGENSCHAFTEN:
+  land: Wales, Vereinigtes Königreich
+  region: "County Borough Torfaen"
+  partnerschaft_seit: 1979
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 1979
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/048
+ENTITÄT: partnerstadt
+FACETTE: POLITIK
+BEZEICHNUNG: Sainte-Marie-aux-Mines
+EIGENSCHAFTEN:
+  land: Frankreich
+  partnerschaft_seit: 1989
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 1989
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/049
+ENTITÄT: partnerstadt
+FACETTE: POLITIK
+BEZEICHNUNG: Gornja Radgona
+EIGENSCHAFTEN:
+  land: Slowenien
+  partnerschaft_seit: 2006
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 2006
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/050
+ENTITÄT: partnerstadt
+FACETTE: POLITIK
+BEZEICHNUNG: Volterra
+EIGENSCHAFTEN:
+  land: Italien
+  partnerschaft_seit: 2008
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 2008
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/051
+ENTITÄT: infrastruktur
+FACETTE: KULTUR
+BEZEICHNUNG: efeuCampus (Forschungsprojekt)
+EIGENSCHAFTEN:
+  gründung: 2019
+  gelande: "ehemalige Dragonerkaserne"
+  beschreibung: "Forschungsprojekt für urbane und autonome Güterlogistik mit autonomen Lieferrobotern"
+  beschreibung_ziel: "erprobt Gütertransport der Zukunft 'auf der letzten Meile'"
+  förderung: "Europäische Union und Land Baden-Württemberg"
+  bedeutung_fuer_ort: "innovatives Vorzeigeprojekt"
+QUELLE: https://www.bruchsal.de/informieren/stadt-bruchsal/die+stadt+bruchsal | Gemeinde-Webseite
+GUELTIG_AB: 2019
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 96-bruchsal/052
+ENTITÄT: infrastruktur
+FACETTE: INFRA
+BEZEICHNUNG: Digital-Hub
+EIGENSCHAFTEN:
+  standort: "Triwo-Technopark (auf dem ehemaligen Siemens-Areal)"
+  beschreibung: "eines der Zentren in Baden-Württemberg, die die Digitalisierung in Wirtschaft und Gesellschaft vorantreiben sollen"
+  bedeutung_fuer_ort: "Vorzeigeprojekt für Innovation"
+QUELLE: https://www.bruchsal.de/informieren/stadt-bruchsal/die+stadt+bruchsal | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 96-bruchsal/053
+ENTITÄT: unternehmen
+FACETTE: ALLTAG
+BEZEICHNUNG: Volocopter
+EIGENSCHAFTEN:
+  beschreibung: "Start-up im Bereich Luftfahrt"
+  tätigkeit: "entwickelt zukunftsweisende Fluggeräte für den Personen- und Lastentransport"
+  bedeutung_fuer_ort: "innovatives Unternehmen"
+QUELLE: https://www.bruchsal.de/informieren/stadt-bruchsal/die+stadt+bruchsal | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 96-bruchsal/054
+ENTITÄT: unternehmen
+FACETTE: ALLTAG
+BEZEICHNUNG: Durst Malz (Malzfabrik)
+EIGENSCHAFTEN:
+  tätigkeit: "produziert Malz für die Brauereiindustrie"
+  bedeutung_fuer_ort: "wichtiger Betrieb"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 96-bruchsal/055
+ENTITÄT: unternehmen
+FACETTE: ALLTAG
+BEZEICHNUNG: Weingut Klumpp
+EIGENSCHAFTEN:
+  beschreibung: "Bioweinbaubetrieb mit zahlreichen Auszeichnungen"
+  bedeutung_fuer_ort: "Charakteristikum für Bruchsal"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 96-bruchsal/056
+ENTITÄT: gremium
+FACETTE: POLITIK
+BEZEICHNUNG: Kommission für Stadtgeschichte Bruchsal
+EIGENSCHAFTEN:
+  gründung: 2019
+  grund: "Initiative des Stadtrates Prof. Dr. Werner Schnatterbeck"
+  vorsitzender_bis_2025: "Prof. Dr. Werner Schnatterbeck"
+  vorsitzender_seit_2026: "Dr. Jürgen Treffeisen"
+  stellv_vorsitzende: "Prof. Dr. Konrad Dussel, Steffen Maisch"
+  aufgabe: "fachliches und beratendes Gremium für die Stadt Bruchsal in historischen Fragen"
+  aktivitäten: "Vorträge, regelmäßige Publikationen ('Bausteine zur Geschichte der Stadt Bruchsal')"
+  kooperationen: "Fotofreunde Heidelsheim"
+QUELLE: https://www.bruchsal.de/erleben/kultur/kommission-fuer-stadtgeschichte | Gemeinde-Webseite
+GUELTIG_AB: 2019
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/057
+ENTITÄT: gremium
+FACETTE: POLITIK
+BEZEICHNUNG: Historische Kommission der Stadt Bruchsal
+EIGENSCHAFTEN:
+  bestand_zeitraum: "1980-2005"
+  beschreibung: "Vorgänger der heutigen Kommission für Stadtgeschichte"
+  tätigkeit: "veröffentlichte 27 Bände zu Bruchsaler Geschichte"
+QUELLE: https://www.bruchsal.de/erleben/kultur/kommission-fuer-stadtgeschichte | Gemeinde-Webseite
+GUELTIG_AB: 1980
+GUELTIG_BIS: 2005
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/058
+ENTITÄT: oberbürgermeister
+FACETTE: POLITIK
+BEZEICHNUNG: Cornelia Petzold-Schick
+EIGENSCHAFTEN:
+  amtszeit: "2009-2025"
+  bedeutung_fuer_ort: "erste Frau an der Verwaltungsspitze Bruchsals"
+  parteiverbindung_ab_2023: "Bündnis 90/Die Grünen"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 2009
+GUELTIG_BIS: 2025
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/059
+ENTITÄT: oberbürgermeister
+FACETTE: POLITIK
+BEZEICHNUNG: Sven Weigt
+EIGENSCHAFTEN:
+  amtszeit_start: 2025
+  parteiverbindung: CDU
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 2025
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/060
+ENTITÄT: garten
+FACETTE: FREIZEIT
+BEZEICHNUNG: Stadtgarten
+EIGENSCHAFTEN:
+  größe: 3
+  einheit: ha
+  gelande: "Bruchsaler Steinsberg"
+  stadt_besitzübernahme: 1877
+  gründung_als_öffentlicher_garten: 1901
+  inhalt: "seltene Bäume und Sträucher"
+  gebäude_im_garten: "Belvedere (1756 im chinesischen Stil erbaut), Reservegebäude (1750 als Wasserreservoir)"
+  denkmal: "Ferdinand-Keller-Brunnen (1912)"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 1901
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/061
+ENTITÄT: garten
+FACETTE: FREIZEIT
+BEZEICHNUNG: Bürgerpark
+EIGENSCHAFTEN:
+  größe: 1.5
+  einheit: ha
+  standort: "Zentrum von Bruchsal"
+  gründung: "Ende der 1980er Jahre beim Bau des städtischen Bürgerzentrums"
+  gelande: "Areal des Alten Schlosses und der alten Strafanstalten"
+  besitz_vorher: "Land Baden-Württemberg"
+  zerstörung_geschichte: "während der Bombardierung Bruchsals am 1. März 1945 fast vollständig zerstört"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 1987
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/062
+ENTITÄT: naturschutzgebiet
+FACETTE: LAGE | LANDSCHAFT
+BEZEICHNUNG: Ungeheuerklamm
+EIGENSCHAFTEN:
+  tiefe: "bis zu 100 m"
+  beschreibung: "Schlucht, die vom Kraichgau in den Rhein herabströmende Flüsse gegraben haben"
+  tiefe_des_durchbruchs: "bis zu 15 m in den Muschelkalk"
+  etymologie: "Bezeichnung 'ungeheuer' ist von 'groß' beziehungsweise 'tief' abgeleitet"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/063
+ENTITÄT: naturschutzgebiet
+FACETTE: LAGE | LANDSCHAFT
+BEZEICHNUNG: Kaiserberg
+EIGENSCHAFTEN:
+  beschreibung: "Naturschutzgebiet neben dem Michaelsberg"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 96-bruchsal/064
+ENTITÄT: naturdenkmal
+FACETTE: LAGE | LANDSCHAFT
+BEZEICHNUNG: Kreuzhohle
+EIGENSCHAFTEN:
+  bestandteil: "alte Ortsverbindung 'Alter Unteröwisheimer Weg'"
+  status_schutz: "flächenhaftes Naturdenkmal seit 2. Mai 1986"
+  vegetation: "dichter Heckenbestand, artenreiche Trockenrasen"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 1986
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 96-bruchsal/065
+ENTITÄT: gipfel
+FACETTE: LAGE | LANDSCHAFT
+BEZEICHNUNG: Michaelsberg
+EIGENSCHAFTEN:
+  höhe: 268
+  einheit: m
+  bedeutung: "Wallfahrtsort mit Michaelskapelle"
+  kultur: "Michelsberger Kultur (archäologische Funde)"
+  kirche_name: "Wallfahrtskirche"
+  kirche_erbauer: "Hensel Frosch"
+  kirche_baujahr: "15. Jahrhundert"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 96-bruchsal/066
+ENTITÄT: gipfel
+FACETTE: LAGE | LANDSCHAFT
+BEZEICHNUNG: Rotenberg
+EIGENSCHAFTEN:
+  höhe: 215
+  einheit: m
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia (Zeugen)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 96-bruchsal/067
+ENTITÄT: gipfel
+FACETTE: LAGE | LANDSCHAFT
+BEZEICHNUNG: Pfadberg
+EIGENSCHAFTEN:
+  höhe: 251
+  einheit: m
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia (Zeugen)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 96-bruchsal/068
+ENTITÄT: bad
+FACETTE: FREIZEIT
+BEZEICHNUNG: Freibad Obergrombach
+EIGENSCHAFTEN:
+  beschreibung: "beliebte und viel besuchte Freizeiteinrichtung"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 96-bruchsal/069
+ENTITÄT: bad
+FACETTE: FREIZEIT
+BEZEICHNUNG: Freibad Heidelsheim
+EIGENSCHAFTEN:
+  beschreibung: "beliebte und viel besuchte Freizeiteinrichtung"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 96-bruchsal/070
+ENTITÄT: infrastruktur
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  hallenbäder: true
+  beschreibung: "Frei- und Hallenbäder der Stadtwerke Bruchsal sind beliebte und viel besuchte Freizeiteinrichtungen"
+QUELLE: https://www.bruchsal.de/informieren/stadt-bruchsal/die+stadt+bruchsal | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 96-bruchsal/071
+ENTITÄT: infrastruktur
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  baggerseen: true
+  beschreibung: "Baggerseen sind beliebte und viel besuchte Freizeiteinrichtungen"
+QUELLE: https://www.bruchsal.de/informieren/stadt-bruchsal/die+stadt+bruchsal | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 96-bruchsal/072
+ENTITÄT: infrastruktur
+FACETTE: ALLTAG
+EIGENSCHAFTEN:
+  vereine_und_initiativen: 350
+  beschreibung: "mehr als 350 Vereine und Initiativen ermöglichen Freizeitgestaltung und Engagement"
+QUELLE: https://www.bruchsal.de/informieren/stadt-bruchsal/die+stadt+bruchsal | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 96-bruchsal/073
+ENTITÄT: infrastruktur
+FACETTE: POLITIK
+EIGENSCHAFTEN:
+  fair_trade_stadt: true
+  familienfreundliche_kommune: true
+  european_energy_award: "mehrfach zertifiziert und rezertifiziert"
+QUELLE: https://www.bruchsal.de/informieren/stadt-bruchsal/die+stadt+bruchsal | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+

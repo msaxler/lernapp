@@ -1,689 +1,599 @@
 ENTITÄT: ort
 BEZEICHNUNG: München
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
+FACETTE: LAGE | GESCHICHTE | POLITIK
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/München | Wikipedia
 EIGENSCHAFTEN:
-  erste_urkundliche_erwähnung: 1158
-  namensherkunft: Mönch; Ortsname "Munichen" im Mittelalter auf "Mönch" zurückgeführt
-  ursprung: Schenkung an Kloster Schäftlarn im Jahr 782
-  stadtwappen_siegel_herkunft: Mönch mit übergezogener Kapuze (seit 1239), später stehender Mönch mit Tonsur (ab 1304)
-  stadtsiegel_entwicklung: ab 1239 Kopf eines Mönchs; ab 1304 stehender Mönch mit Tonsur, Segenshand und Evangelienbuch; später als "Münchner Kindl" reinterpretiert
-  stadtfarben: schwarz und gelb (gold)
-  stadtfarben_herkunft: Farben des Reiches; Gebrauch wohl seit Kaiser Ludwig der Bayer (1314-1347)
-  entwicklung_marktort_zu_residenzstadt: ca. 100 Jahre nach 1158
-  residenzstadt_eines_teilherzogtums: ja
-  teilherzogtum: Oberbayern
-  hauptstadt_herzogtum_bayern: seit 1506
-  status_als_amtssitz: seit 1255 Amtssitz eines Landesherrn
-  kaiserliche_residenzstadt: seit 1314 (Kaiser Ludwig der Bayer)
+  erstmalige_erwaehnung: 1158
+  namensherkunft: "bei den Mönchen" (mittelhochdeutsch munichen, Dativ Plural von Mönch)
+  status: Landeshauptstadt des Freistaates Bayern
+  ist_kreisfreie_stadt: true
+  ist_welstadt: true
+  einwohner: 1612429 [31.12.2025]
+  einwohnerdichte: 4844 [Einwohner pro km²]
+  fläche: 310.7191 [km²]
+  superlativ: "drittgrößte Gemeinde Deutschlands"
+  superlativ: "am dichtesten bevölkerte Gemeinde Deutschlands"
+  einwohnerentwicklung_geschichte: "1852 Großstadt (100.000), 1883 250.000, 1901 500.000, 1933 840.000, 1957 über 1 Million, 1972 1.338.924"
+  bedeutung_fuer_ort: "Zentrum der Metropolregion München (6,2 Mio. Einwohner)"
 GUELTIG_AB: 1158
+GUELTIG_BIS:
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: kirche
+ENTITÄT: politisches_ereignis
+BEZEICHNUNG: Erste urkundliche Erwähnung
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  jahr: 1158
+  beschreibung: "Münichen Gegenstand eines Streits zwischen Bischof Otto von Freising und Heinrich dem Löwen vor Kaiser und Reichstag in Augsburg"
+  quellentyp: "Augsburger Schied vom 14. Juni 1158 von Kaiser Friedrich I."
+  bedeutung_fuer_ort: "Offizielle Gründung der Stadt"
+GUELTIG_AB: 1158
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: kirchenbau
 BEZEICHNUNG: Frauenkirche
+FACETTE: FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: Altstadt-Lehel
 QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
   baubeginn: 1468
-  baumeister: Jörg von Halspach
-  charakteristisches_merkmal: Kuppeln aus Kupferblech
-  kuppeln_fertigstellung: 1525
-  besonderheit_der_kuppeln: charakteristisch für das Stadtbild
+  bauende: 1488
+  baumeister: "Jörg von Halspach"
+  bauzeit_jahre: "nur zwanzig Jahre"
+  stil: spätgotisch
+  material: Backstein
+  charakteristikum: "zwei markante Türme mit Renaissancehauben"
+  superlativ: "monumentalste Backsteinkirchen Europas"
+  funktion: Dom
+  besonderheit: "charakteristische Kupferblechkuppeln seit 1525"
+  bedeutung_fuer_ort: "Wahrzeichen Münchens"
 GUELTIG_AB: 1468
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: gebaeude
-BEZEICHNUNG: Altes Rathaus
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  baujahr: 1462
-  erbauer: Jörg von Halspach
-  funktion: städtisches Fest- und Tanzhaus
-  zusatzfunktion: fürstliche Repräsentationszwecke
-  saal_künstler: Münchner Künstler (Ausstattung des großen Saals)
-  künstlerischer_höhepunkt: Moriskentänzer von Erasmus Grasser
-  moriskentänzer_originalstandort: Münchner Stadtmuseum
-  parterre_nutzung: Brotverkaufsstände und Stadtgefängnis
-  decke_zentrum: Wappen Kaiser Ludwigs des Bayern mit doppelköpfigem Reichsadler und weiß-blau gerautetem Herzschild
-  decke_wappen_count: 99 Wappen am unteren Rand (Herrschaftsmächte des 15. Jahrhunderts)
-  zerstörung_weltkrieg: Zweiter Weltkrieg (schwer zerstört)
-  wiederaufbau: Ausstattung dem ursprünglichen Zustand weitestgehend angeglichen
-GUELTIG_AB: 1462
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: platz
-BEZEICHNUNG: Marktplatz / Schrannenplatz
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  umbau_entfernung_gebäude: 1481
-  vorherige_nutzung: diverse Gebäude (u.a. eine Kapelle)
-  form_nach_umbau: rechteckiger freier Platz
-  ursprüngliche_bezeichnung: Platz oder Markt
-  namensgebung_seit: 1487
-  namenherkunft: nach dem dort stattfindenden Getreidemarkt (Getreideschranne)
-  heutige_größe_erworben: nach dem Zweiten Weltkrieg (Zurückverlegung der Baulinie auf der Südseite)
-GUELTIG_AB: 1481
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
 ENTITÄT: denkmal
 BEZEICHNUNG: Mariensäule
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Altstadt-Lehel (Marienplatz)
 QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  errichtung: 1638
-  auftraggeber: Kurfürst Maximilian
-  anlass: Gelübde von 1632 für die Verschonung seiner beiden Hauptstädte Landshut und München vor feindlicher Zerstörung
-  ikonografischer_grund: Symbol für den durch den Dreißigjährigen Krieg wiedererstarkten Glauben
-  dargestellung: Gottesmutter
-  entwurf: wohl Hubert Gerhart
-  bronzene_skulpturen: Heldenputti zu Füßen der Gottesmutter
-  heldenputti_symbolik: kämpfen gegen vier Plagen der Zeit: Ketzerei (Schlange), Krieg (Löwe), Hunger (Drache), Pest (Basilisk)
+  jahr_errichtung: 1638
+  anlass: "Gelübde Kurfürst Maximilians für Verschonung vor feindlicher Zerstörung im Dreißigjährigen Krieg"
+  künstler: "Entwurf wohl von Hubert Gerhart"
+  beschreibung: "Gottesmutter mit bronzenen Heldenputti zu Füßen, die gegen vier Plagen kämpfen: Ketzerei (Schlange), Krieg (Löwe), Hunger (Drache), Pest (Basilisk)"
+  bedeutung_fuer_ort: "Symbol für durch Krieg wiedererstarkten Glauben"
+  standort: "Marienplatz"
 GUELTIG_AB: 1638
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.93
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: kirche
-BEZEICHNUNG: St. Kajetan
+ENTITÄT: kirchenbau
+BEZEICHNUNG: Jesuitenkirche St. Michael
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Kreuzviertel
 QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  grundsteinlegung: 1663
-  architekten: Barelli, später Zuccalli
-  fassade_architekt: Cuvilliés
-  zugehörig: anschließender Klosterkomplex der Theatiner
-  entstehungsgrund: Gelöbnis der Kurfürstin Henriette Adelaide
-  anlass_gelöbnis: Geburt eines Thronfolgers
-  thronfolger_name: Erbprinz Max Emanuel
-  geburtsjahrgang: 1662
-GUELTIG_AB: 1663
+  baubeginn: 1583
+  bauende: 1590
+  architekten: "Friedrich Sustris"
+  stil: Renaissance
+  bedeutung_kulturhistorisch: "größte Renaissancekirche nördlich der Alpen"
+  superlativ: "nach St. Peter/Rom größtes Tonnengewölbe der Welt"
+  bedeutung_fuer_kunstgeschichte: "leitet neuen Stil des Barock in Süddeutschland ein"
+  bemerkung: "beispielhaft für zahlreiche Nachfolgebauten"
+  ausstattung: "Jesuitenkolleg anschließend"
+GUELTIG_AB: 1583
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
 ENTITÄT: schloss
 BEZEICHNUNG: Schloss Nymphenburg
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Neuhausen-Nymphenburg
 QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
   baubeginn: 1664
-  architekten: Barelli, später Zuccalli
-  entwicklung: ausgebaut zu imposanter Anlage mit weitläufigem Park
+  architekten: "Barelli, später Zuccalli"
+  anlass: "Barock-Ausbau von Schloss und Residenz"
+  entwicklung: "ausgebaut zu imposanter Anlage mit weitläufigem Park"
+  parkanlagen: "Schlosspark im Westen, französischer Stil, später englischer Stil; Nördlich Neuer Botanischer Garten"
+  ausstattung: "Parkburgen, Lustheim"
+  museum: "Schauräume, Marstallmuseum, Nymphenburger Porzellansammlung, Museum Mensch und Natur"
 GUELTIG_AB: 1664
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: schloss
-BEZEICHNUNG: Neues Schloss Schleißheim
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  grundsteinlegung: 1701
-  funktion: Sommerresidenz des Kurfürsten
-  nachbargebäude: Altes Schloss Schleißheim (erbaut 1616)
-GUELTIG_AB: 1701
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Jesuitenkirche St. Michael
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  baubeginn: 1583
-  bauende: 1590
-  architekt: Friedrich Sustris
-  ort_adresse: Neuhauser Straße
-  architekturstil: Renaissance-Stil
-  superlativ: größte Kirche im Renaissance-Stil nördlich der Alpen
-  tonnengewölbe: nach St. Peter/Rom größtes Tonnengewölbe der Welt
-  stilhistorische_bedeutung: leitet den neuen Stil des Barock in Süddeutschland ein
-  vorbildfunktion: beispielhaft für zahlreiche Nachfolgebauten
-GUELTIG_AB: 1583
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.93
-
----
-
-ENTITÄT: gebaeude_komplex
-BEZEICHNUNG: Residenz München
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  baubeginn_neuveste: 1560
-  bauende_neuveste: 1570
-  ort_neuveste: heutige Residenzstraße
-  entwicklung: umfangreiche Anlage aus Neuveste
-  hofgarten_anlage: 1613
-  funktion: Wohnungsort und Regierungszentrale der Herzöge, Kurfürsten und Könige
-GUELTIG_AB: 1560
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: bibliothek
-BEZEICHNUNG: Hofbibliothek (heute Bayerische Staatsbibliothek)
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gründung: 1558
-  aktuelle_bezeichnung: Bayerische Staatsbibliothek
-GUELTIG_AB: 1558
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
 ENTITÄT: brauerei
-BEZEICHNUNG: Braunes Hofbräuhaus
+BEZEICHNUNG: Hofbräuhaus
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: Altstadt-Lehel
 QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gründung: 1589
-  gründer: Herzog Wilhelm V.
-  ort_adresse: heutige Sparkassenstraße
-  spezialisierung: Brauen von braunem Bier
-  vorbezug: Herzogshof bezog Bier von bürgerlichen Brauern oder von auswärts (u.a. aus Einbeck in Niedersachsen)
-  umstrukturierung: 1808 mit Weißem Hofbräuhaus vereinigt
-  betriebsverlagerung: 1890 aus Innenstadt an Peripherie verlegt
-  aktuelle_funktion: Gaststätte (seit 1890)
-  gebäude_modernisierung: heutige Gestalt 1896
+  gruendung_braunes: 1589
+  gruender_braunes: "Herzog Wilhelm V."
+  zweck_braunes: "Brauen von braunem Bier"
+  gruendung_weisses: 1602
+  standort_weisses: "Platzl"
+  zweck_weisses: "Brauen von Weißbier"
+  vereinigung: 1808
+  neugestaltung: 1896
+  verlagerung_brauereibetrieb: 1890
+  wandel: "heute Gaststätte, kein Brauereibetrieb mehr in der Innenstadt"
+  bedeutung_fuer_ort: "weltberühmte Gaststätte"
 GUELTIG_AB: 1589
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.92
 
 ---
 
-ENTITÄT: brauerei
-BEZEICHNUNG: Weiße Hofbräuhaus (Hofbräuhaus)
+ENTITÄT: kirchenbau
+BEZEICHNUNG: Theatinerkirche (St. Kajetan)
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Altstadt-Lehel (Odeonsplatz)
 QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  errichtung: 1602
-  ort_adresse: Platzl
-  spezialisierung: Brauen von Weißbier
-  umstrukturierung: 1808 mit Braunem Hofbräuhaus vereinigt
-  ruhm_heute: weltberühmt
-GUELTIG_AB: 1602
+  grundsteinlegung: 1663
+  architekten: "Barelli, später Zuccalli, Fassade von Cuvilliés"
+  anlass: "Gelöbnis der Kurfürstin Henriette Adelaide für Geburt eines Thronfolgers"
+  geburt_stammhalter: 1662
+  merkmal: "mächtiger Kuppelbau"
+  bedeutung_kulturhistorisch: "italienischer Barock zog mit dieser Kirche in München ein"
+  kirche_und_klosterkomplex: "mit anschließendem Klosterkomplex der Theatiner"
+GUELTIG_AB: 1663
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: rathaus
+BEZEICHNUNG: Altes Rathaus
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Graggenau (Marienplatz)
+QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baubeginn: 1462
+  baumeister: "Jörg von Halspach"
+  funktion: "Fest- und Tanzhaus, fürstliche Repräsentationszwecke"
+  saalbau: "großer Saal im Obergeschoss von Münchner Künstlern ausgestattet"
+  kunstwerk: "'Moriskentänzer' von Erasmus Grasser"
+  untergeschoss: "Brotverkaufsstände, Stadtgefängnis"
+  dachausstattung: "99 Wappen am unteren Rand (Herrschaftsmächte des 15. Jh.), zentrales Wappen Kaiser Ludwigs des Bayern im Strahlenkranz"
+  kriegsschaeden: "im Zweiten Weltkrieg schwer zerstört"
+  wiederaufbau: "Ausstattung dem ursprünglichen Zustand angeglichen"
+GUELTIG_AB: 1462
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: marktplatz
+BEZEICHNUNG: Marienplatz
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Altstadt-Lehel
+QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Mittelpunkt Münchens"
+  platzname_ursprung: "zunächst nur 'Platz' oder 'Markt'"
+  umgestaltung: 1481
+  befreiung_von_gebaeuden: "Kapelle und andere Gebäude entfernt"
+  form: "rechteckiger freier Platz"
+  namenswechsel: "ab 1487 'Schrannenplatz' nach Getreidemarkt (Getreideschranne)"
+  groessenaenderung: "heutige Größe erst nach Zweitem Weltkrieg durch Zurückverlegung Südseite"
+  funktionen: "Getreidemarkt, später Viktualienmarkt in der Nähe"
+GUELTIG_AB: 1481
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
 ENTITÄT: brauordnung
-BEZEICHNUNG: Reinheitsgebot für München
+BEZEICHNUNG: Reinheitsgebot
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG:
 QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erlassung: 1487
-  erlasser: Herzog Albrecht IV.
-  regelbereich: München
-  bestimmung: Bier darf nur aus Hopfen, Gerste (als Malz) und Wasser gebraut werden
-  regionalisierung: 1516 in das "Buch der gemeinen Landgebot, Landesordnung, Satzung und Gebräuch" übernommen
-  regionalisierung_gültig_ab: 1516
-  gültig_für: gesamtes Herzogtum Bayern
-  heutige_tradition: Münchner Bierbrauer erneuern jährlich auf dem Brauertag den "Preu-Eid"
-  rechtliche_gültigkeit_ende: 1986 (Entscheidung des Europäischen Gerichtshofes)
+  jahr_erlass_muenchen: 1487
+  herrscher: "Herzog Albrecht IV."
+  stadt: München
+  verbreitung: 1516
+  verbreitungsumfang: "Buch der gemeinen Landgebot, Landesordnung, Satzung und Gebräuch"
+  territorium_1516: "ganzes Herzogtum Bayern"
+  bestandteile: "Hopfen, Gerste (Malz), Wasser"
+  tradition: "jährliche Erneuerung durch Münchner Bierbrauer am Brauertag ('Preu-Eid')"
+  gueltigkeitsverlust: "nach Europäischem Gerichtshof 1986 keine Gültigkeit mehr (außer in Bayern Tradition)"
 GUELTIG_AB: 1487
-GUELTIG_BIS: 1986
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: park
-BEZEICHNUNG: Englischer Garten
+ENTITÄT: residenz
+BEZEICHNUNG: Münchner Residenz
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Altstadt-Lehel
 QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  anlage: 1789
-  anlage_ende: 1790
-  besonderheit: am Rande des Gartens entstand die Schönfeldvorstadt
+  baubeginn_neuveste: "1560/70 an heutiger Residenzstraße"
+  architekten_renaissance: "Innenhof Alte Münze, ehemaliger Marstall"
+  entwicklung: "aus Neuveste entstand in folgenden Jahrhunderten umfangreiche Anlage"
+  funktion: "Wohnungsort und Regierungszentrum der Herzöge, Kurfürsten und Könige"
+  gemaeldesammlung: "begann Geschichte der Alten Pinakothek"
+  hofgarten: 1613
+  renaissance_bauten: "Maximilianische Residenz, Florentiner Königsbau, Festsaalbau, Allerheiligen-Hofkirche"
+  antiquarium: "bedeutendster erhaltener Sammlungsbau Renaissance, größter Renaissancesaal nördlich der Alpen"
+  grottenhof: "Grottenhalle, Hauptwerk des Manierismus in Deutschland"
+  ausstellung: "Residenzmuseum, Schatzkammer, Münzsammlung"
+GUELTIG_AB: 1560
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: garten
+BEZEICHNUNG: Englischer Garten
+FACETTE: FREIZEIT | LAGE
+ORTSTEIL_BEZUG: Schwabing-Freimann, Bogenhausen
+QUELLE: https://de.wikipedia.org/wiki/München | Wikipedia
+EIGENSCHAFTEN:
+  angelegt: 1789/1790
+  auftraggeber: "Kurfürst Karl Theodor"
+  fläche: 3.75 [km²]
+  bedeutung: "überragt Central Park New York City"
+  durchzug_stadt: "vom Zentrum bis zur nördlichen Stadtgrenze"
+  ausstattung: "Rumfordhaus, Chinesischer Turm, später Monopteros"
+  nachbarschaft: "Finanzgarten nordöstlich, Hofgarten"
 GUELTIG_AB: 1789
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: brauch
+ENTITÄT: museum
+BEZEICHNUNG: Deutsches Museum
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Museumsinsel (Isar)
+QUELLE: https://de.wikipedia.org/wiki/München | Wikipedia
+EIGENSCHAFTEN:
+  standort: "Museumsinsel der Isar"
+  superlativ: "größtes technisch-naturwissenschaftliches Museum der Welt"
+  merkmale: "weltweit einmalige technische Exponate"
+  besucherzahlen: "über 1 Million pro Jahr"
+  superlativ_besuch: "zu meistbesuchten Museen Europas"
+  zweigstellen: "Flugwerft Schleißheim, Verkehrsmuseum (Mai 2003)"
+GUELTIG_AB:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: schaeftlertanz
 BEZEICHNUNG: Schäfflertanz
+FACETTE: KULTUR
+ORTSTEIL_BEZUG:
 QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erste_erwähnung: 1702
-  häufigkeit: alle sieben Jahre
-  jahreszeit: Faschingszeit
-  legende: soll seinen Ursprung einer Pestepidemie verdanken; Tanzende wollten Lebensfreude in die Straßen bringen
-  tatsächliche_herkunft: vermutlich alter Handwerksbrauch
-  herkunft_genauigkeit: vermutlich
+  erstmalige_erwaehnung: 1702
+  beschreibung: "öffentlicher Tanz der Fassmacher (Schäffler)"
+  haeufigkeit: "nur alle sieben Jahre während Faschingszeit"
+  ursprung_sage: "soll aus Pestepidemie stammen; Tanzende wollten Lebensfreude bringen"
+  tatsaechlicher_ursprung: "vermutlich alter Handwerksbrauch"
+  genauigkeit: "vermutlich"
 GUELTIG_AB: 1702
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Jörg von Halspach
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beruf: Baumeister
-  werk1: Frauenkirche (Baubeginn 1468)
-  werk2: Altes Rathaus (Erbauung 1462)
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Erasmus Grasser
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beruf: Künstler
-  hauptwerk: Moriskentänzer (künstlerischer Höhepunkt des Saals im Alten Rathaus)
-  aufenthaltsort_originale: Münchner Stadtmuseum
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Tobias Volckmer
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beruf: Kartograph
-  werk: erster Stadtplan von München
-  jahr: 1613
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Franz Anton Bustelli
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beruf: Modelleur
-  institution: Nymphenburger Porzellanmanufaktur
-  lebenszeit: 1723-1763
-  zeitraum_aktivität: Blütezeit der Nymphenburger Porzellanmanufaktur
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Ludwig der Bayer (Kaiser Ludwig)
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  titel_wahl: 1314 zum König gewählt
-  titel_kaiserliche_wahl: 1328 zum römisch-deutschen Kaiser gewählt
-  amtszeit: 1314-1347
-  herkunft: Sohn Ludwigs von Bayern-München
-  wirkung_münchen: München wird zu einer kaiserlichen Residenzstadt
-  stadtfarbenherkunft: Gebrauch der Farben Schwarz und Gelb (Gold) als Stadtfarben geht wohl auf diese Zeit zurück
-GUELTIG_AB: 1314
-GUELTIG_BIS: 1347
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Heinrich der Löwe
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  titel: Herzog von Sachsen und Bayern
-  beteiligung_konflikt: Streit mit Bischof Otto von Freising 1158 um "Munichen"
-  streitort: Augsburg (Kaiser und Reichstag)
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Bischof Otto von Freising
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  rolle: Bischof
-  beteiligung_konflikt: Streit mit Heinrich dem Löwen 1158 um "Munichen"
-  streitort: Augsburg (Kaiser und Reichstag)
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Herzog Wilhelm IV.
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erlass: erstes bayerisches Religionsmandat
-  erlass_jahr: 1522
-  inhalt: Zensur-Verordnung gegen Verbreitung und Lesen lutherischen Schrifttums unter Strafe
-  politische_wirkung: Bayern stellt sich offiziell auf die Seite der Gegner Luthers und anderer Reformatoren
-GUELTIG_AB: 1522
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Herzog Albrecht IV.
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erlass: neue Brauordnung für München
-  erlass_jahr: 1487
-  regelwerk_name: Reinheitsgebot
-GUELTIG_AB: 1487
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Kurfürst Maximilian
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  monumentales_werk: Errichtung der Mariensäule
-  monumentales_werk_jahr: 1638
-  gelübde: 1632
-  gelübde_grund: für die Verschonung seiner beiden Hauptstädte Landshut und München vor feindlicher Zerstörung
-  gelübde_kontext: Dreißigjähriger Krieg
-GUELTIG_AB: 1632
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Kurfürstin Henriette Adelaide
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gelöbnis: für die Geburt eines Thronfolgers
-  gelöbnis_erfüllung: St. Kajetan und Klosterkomplex der Theatiner
-  thronfolger: Erbprinz Max Emanuel
-  thronfolger_geburtsjahrgang: 1662
-  gelöbnis_kontext: lang ersehnte Geburt des Stammhalters
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Pfalzgraf Otto von Wittelsbach
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  titel_erhebung: 1180 Herzog von Bayern
-  династия_herrschaft: Mitglieder des Hauses Wittelsbach regieren als Herzöge, Kurfürsten und Könige von Bayern bis 1918
-  dynastien_dauer_ab: 1180
-  dynastien_dauer_bis: 1918
-GUELTIG_AB: 1180
-GUELTIG_BIS: 1918
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Herzog Albrecht (Kurfürst Albrecht)
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  akt_berufung_orden: 1559
-  orden_berufung: Jesuiten
-  grund_berufung: im Sinne der Gegenreformation wirken und Erziehung der Jugend nach katholischen Grundsätzen führen
-  gymnasium_gründung: 1560 (erstes Münchner Gymnasium, später Wilhelms-Gymnasium)
-GUELTIG_AB: 1559
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Kurfürst Karl Theodor
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erkenntnis: München kann keine Festung mehr sein
-  erkenntnis_jahr: 1791
-  folgehandlung: Öffnung des Mauerrings
-  folgehandlung_wirkung: Grundstein für endgültige Integration der St.Anna-Vorstadt beziehungsweise des Lehels
-GUELTIG_AB: 1791
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: kloster
-BEZEICHNUNG: Kloster Schäftlarn
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  schenkung: 782
-  schenkung_bezug: tatsächlicher Ursprung der Münchner Geschichte
-  empfänger: Kloster Schäftlarn
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.75
+VERTRAUEN_EXTRAKTION: 0.80
 
 ---
 
 ENTITÄT: porzellanmanufaktur
 BEZEICHNUNG: Nymphenburger Porzellanmanufaktur
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: Nymphenburg
 QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gründung: 1753
-  verlegung: 1761
-  verlegung_ort: Nymphenburg
-  blütezeit_modelleur: Franz Anton Bustelli (1723-1763)
+  grundung: 1753
+  standort_ursprung: München
+  verlagerung: 1761
+  verlagerungsort: Nymphenburg
+  bluete: "unter Modelleur Franz Anton Bustelli (1723-1763)"
+  betrieb: "heute Museum im Schloss Nymphenburg"
 GUELTIG_AB: 1753
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: ort
-BEZEICHNUNG: München
-QUELLE: https://stadt.muenchen.de/infos/stadtbezirke-geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ist_landeshauptstadt: true
-  fläche_mitte_12_jahrhundert: ca. 14 [hektar]
-  altstadt_viertel_seit: 14. Jahrhundert
-  altstadt_viertel_anzahl: vier
-  altstadt_viertel_struktur: durch kreuzförmige Straßenführung vorgegeben (Sendlinger Tor Süden - Schwabinger Tor Norden; Salzstraße Ost-West)
-  altstadt_viertel_seit_15_jh: Angerviertel, Graggenau, Hackenviertel, Kreuzviertel
-  status_festung_aufgabe_ca: 1791
-  stadtbezirke_anzahl: 25
-  verwaltungsgliederung: Stadtbezirke (seit Gemeindeordnung Artikel 60 unter Berücksichtigung historischer Zusammenhänge)
-  erste_bezirkseinteilung: 1818
-GUELTIG_AB: 1158
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.92
 
 ---
 
-ENTITÄT: ereignis
-BEZEICHNUNG: Ausschreitungen gegen Münchner Juden
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
+ENTITÄT: universitaet
+BEZEICHNUNG: Ludwig-Maximilians-Universität (LMU)
+FACETTE: BILDUNG | GESCHICHTE
+ORTSTEIL_BEZUG: Maxvorstadt, Großhadern, Martinsried
+QUELLE: https://de.wikipedia.org/wiki/München | Wikipedia
 EIGENSCHAFTEN:
-  jahr: 1280
-  folgen: zahlreiche Tote
-  zahlenverlässlichkeit: überlieferte Zahlen differieren allerdings stark
-GUELTIG_AB: 1280
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.7
+  gruendung: 1472
+  gruendungsort: Ingolstadt
+  verlagerung_1: 1800
+  verlagerungsort_1: Landshut
+  verlagerung_2: 1826
+  verlagerungsort_2: München
+  status: "Exzellenzuniversität (seit 2007)"
+  schwerpunkte: "Universitätsviertel (Maxvorstadt), Medizin/Biologie/Chemie (Großhadern, Martinsried)"
+  bedeutung: "bedeutende Forschungsuniversität"
+GUELTIG_AB: 1472
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: ereignis
-BEZEICHNUNG: Vertreibung der Juden aus München
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
+ENTITÄT: universitaet
+BEZEICHNUNG: Technische Universität München (TUM)
+FACETTE: BILDUNG | GESCHICHTE
+ORTSTEIL_BEZUG: Garching
+QUELLE: https://de.wikipedia.org/wiki/München | Wikipedia
 EIGENSCHAFTEN:
-  jahr: 1442
-  anordner: Landesherr (Herzog)
-  maßnahme: Vertreibung
-GUELTIG_AB: 1442
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  gruendung: 1868
+  gruendungsname: "Polytechnische Schule München"
+  erweiterungen: "1872 landwirtschaftliche Abteilung, 1877 Königlich Bayerische Technische Hochschule"
+  integration: 1930
+  integrierter_bereich: "Hochschule für Landwirtschaft und Brauerei Weihenstephan"
+  medizinische_fakultaet: "später hinzugefügt"
+  namenswechsel: 1970
+  status: "Exzellenzuniversität (seit 2007)"
+  standorte: "meiste Fakultäten im Forschungsgelände Garching"
+  forschung: "Forschungsreaktor (bis 2000), Forschungs-Neutronenquelle"
+GUELTIG_AB: 1868
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: ereignis
-BEZEICHNUNG: Sendlinger Mordweihnacht
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
+ENTITÄT: flughafen
+BEZEICHNUNG: Flughafen München
+FACETTE: INFRA
+ORTSTIEL_BEZUG: Erdinger Moos (29 km nordöstlich vom Zentrum)
+QUELLE: https://de.wikipedia.org/wiki/München | Wikipedia
 EIGENSCHAFTEN:
-  jahr: 1705
-  datum: Weihnachtstag
-  ort: vor den Toren Münchens
-  kontext: Bauernaufstände gegen österreichische Besatzer
-  charakterisierung: blutige Auseinandersetzung
-GUELTIG_AB: 1705
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
+  entfernung_zentrum: 29 [km]
+  passagiere_2019: 48000000
+  rang_deutschland: 2
+  rang_europa: 7
+  code_iata: MUC
+  code_icao: EDDM
+  anschluesse: "Lufthansa-Drehkreuz"
+  langstreckenflugzeuge: 25
+  verkehrsmittel: "S-Bahn S1, S8"
+  autobahn: A92
+GUELTIG_AB: 1992
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: ereignis
-BEZEICHNUNG: Zweiter Weltkrieg - Zerstörung Münchens
-QUELLE: https://stadt.muenchen.de/infos/stadtgeschichte.html | Gemeinde-Webseite
+ENTITÄT: sportverein
+BEZEICHNUNG: FC Bayern München
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Allach
+QUELLE: https://de.wikipedia.org/wiki/München | Wikipedia
 EIGENSCHAFTEN:
-  folgen: schwere Zerstörungen von Gebäuden (u.a. Altes Rathaus)
-  wiederaufbau_maßnahmen: Ausstattungen dem ursprünglichen Zustand weitestgehend angeglichen
-GUELTIG_AB: 1939
-GUELTIG_BIS: 1945
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  deutsche_meisterschaften: 33
+  uefa_champions_league: 6
+  weltpokal: 2
+  superlativ: "deutscher Rekordmeister im Herrenfußball"
+  bundesliga_eintritt: 1965
+  kontinuitaet: "seit 1965 ununterbrochen in Bundesliga"
+  heimstadion_fruehr: Olympiastadion
+  heimstadion_modern: "Allianz Arena (seit 2006, 75.000 Zuschauer)"
+  frauen_gruendung: 1970
+  frauen_meisterschaften: 6
+  bedeutung_fuer_ort: "größter Sportverein Münchens"
+GUELTIG_AB: 1965
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: vorstadtgebiet
+ENTITÄT: terroristische_anschlag
+BEZEICHNUNG: Attentat auf das Oktoberfest
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://de.wikipedia.org/wiki/München | Wikipedia
+EIGENSCHAFTEN:
+  datum: 26-09-1980
+  opfer: 13 [Personen]
+  tote_israelische_athleten: 11
+  tote_polizist: 1
+  tote_terroristen: 5
+  verletzte: etwa15000
+  konsequenz_deutschland: "Gründung der GSG 9"
+GUELTIG_AB: 1980
+GUELTIG_BIS: 1980
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: olympische_spiele
+BEZEICHNUNG: Olympische Spiele München 1972
+FACETTE: FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: Olympiapark
+QUELLE: https://de.wikipedia.org/wiki/München | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 1972
+  oberflaechenveraenderung: "Areal Oberwiesenfeld zum Olympiapark"
+  infrastruktur_expansion: "U- und S-Bahnen massiv ausgebaut"
+  stadion_merkmal: "Zeltdachkonstruktion"
+  schatten: "Geiselnahme und Ermordung israelischer Athleten durch palästinensische Terroristen"
+  tote: 13
+  konsequenzen: "Gründung der GSG 9 (Bundespolizei)"
+GUELTIG_AB: 1972
+GUELTIG_BIS: 1972
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: park
+BEZEICHNUNG: Olympiapark
+FACETTE: FREIZEIT | LAGE
+ORTSTEIL_BEZUG: Schwabing
+QUELLE: https://de.wikipedia.org/wiki/München | Wikipedia
+EIGENSCHAFTEN:
+  angelegt_fuer: "Olympische Spiele 1972"
+  merkmale: "Olympiastadion, Olympia-Schwimmhalle, Olympiahalle"
+  architektonische_besonderheit: "gewanzte Zeltdachkonstruktion, Integration in Hügellandschaft"
+  weltruf: "weltbekannt wegen Zeltdachkonstruktion"
+  ausstattung: "See, Blick über die Stadt vom Olympiahügel"
+  aquarium: "Sea Life München"
+  weitere: "Olympia-Eisstadion (1967), Regattastrecke Oberschleißheim"
+GUELTIG_AB: 1972
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: markt
+BEZEICHNUNG: Viktualienmarkt
+FACETTE: FREIZEIT | ALLTAG
+ORTSTEIL_BEZUG: Altstadt-Lehel
+QUELLE: https://stadt.muenchen.de/events/winterzauber-auf-dem-viktualienmarkt-.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "größte Auswahl frischer und regionaler Lebensmittel und Spezialitäten"
+  bedeutung_fuer_ort: "wichtiger Ort für Shopping und Kulinarik"
+  winter_veranstaltung: "Winterzauber (20.11.2026-05.01.2027)"
+  maerkte_jahr: "Maidult (Mai), Jacobidult (Juli), Kirchweihdult (Oktober)"
+  bruennen: "Brunnen für bekannte Volksschauspieler und Volkssänger"
+GUELTIG_AB:
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+
+---
+
+ENTITÄT: schwabing
 BEZEICHNUNG: Schwabing
+FACETTE: LAGE | KULTUR
+ORTSTEIL_BEZUG: Schwabing
 QUELLE: https://stadt.muenchen.de/infos/stadtbezirke-geschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  historischer_status: historisch alter Ort
-  status_ehemals: selbstständiges Pfarrdorf
+  beschreibung: "Pfarrdörfchen"
+  charakter_historisch: "historisch alter Ort"
+  zugang: "durch Englischen Garten, Königinstraße oder Nürnberger Landstraße"
+  architektur_alt: "altes Kirchlein mit Friedhof und ehemaliges Hospital Ambrosihaus"
   eingemeindung: 1890
-  erreichbarkeit_historisch: durch englischen Garten, Königinstraße oder Nürnberger Landstraße
-  historische_gebäude: altes Kirchlein mit Friedhof und ehemaligem Hospital (Ambrosihaus)
+  besonderheit_1900er: "Blüte als Künstlerviertel um die Jahrhundertwende"
+  kultur_1900er: "zahlreiche bedeutende Literaten und Maler"
+  nachtleben_1960er_70er: "Zentrum des Nachtlebens mit international bekannten Clubs"
+  entwicklung: "seit 1980er Gentrifizierung, gutbürgerlich, teuerste Stadtteile"
+  kunstzeitschrift: "Jugend (1896, namensgebend für Jugendstil)"
+  kunstvereinigung: "Der Blaue Reiter (1911 gegründet)"
 GUELTIG_AB: 1890
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.92
 
 ---
 
-ENTITÄT: stadtviertel
-BEZEICHNUNG: Angerviertel (Altstadt-Viertel)
-QUELLE: https://stadt.muenchen.de/infos/stadtbezirke-geschichte.html | Gemeinde-Webseite
+ENTITÄT: straße
+BEZEICHNUNG: Neuhauser Straße
+FACETTE: INFRA | ALLTAG
+ORTSTEIL_BEZUG: Altstadt
+QUELLE: https://de.wikipedia.org/wiki/München | Wikipedia
 EIGENSCHAFTEN:
-  bezeichnung_seit: 15. Jahrhundert
-  teil_von: Altstadt München
-  entstehung: kreuzförmige Straßenführung der Altstadt
-GUELTIG_AB: 1400
+  rang_besucherzahlen: "unter fünf meistbesuchten Einkaufsstraßen Deutschlands"
+  tagesfrequenz: "13.515 Passanten pro Stunde"
+  rang_deutschland: 2
+  kategorie: "preiswert bis mittlerer Preis"
+  bedeutung_fuer_ort: "wichtige Einkaufsstraße"
+GUELTIG_AB:
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.92
 
 ---
 
-ENTITÄT: stadtviertel
-BEZEICHNUNG: Graggenau (Altstadt-Viertel)
-QUELLE: https://stadt.muenchen.de/infos/stadtbezirke-geschichte.html | Gemeinde-Webseite
+ENTITÄT: straße
+BEZEICHNUNG: Kaufingerstraße
+FACETTE: INFRA | ALLTAG
+ORTSTEIL_BEZUG: Altstadt
+QUELLE: https://de.wikipedia.org/wiki/München | Wikipedia
 EIGENSCHAFTEN:
-  bezeichnung_seit: 15. Jahrhundert
-  teil_von: Altstadt München
-  entstehung: kreuzförmige Straßenführung der Altstadt
-GUELTIG_AB: 1400
-IST_VERMUTISMUS_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: stadtviertel
-BEZEICHNUNG: Hackenviertel (Altstadt-Viertel)
-QUELLE: https://stadt.muenchen.de/infos/stadtbezirke-geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  bezeichnung_seit: 15. Jahrhundert
-  teil_von: Altstadt München
-  entstehung: kreuzförmige Straßenführung der Altstadt
-GUELTIG_AB: 1400
+  rang_besucherzahlen: "unter fünf meistbesuchten Einkaufsstraßen Deutschlands"
+  tagesfrequenz: "12.975 Passanten pro Stunde"
+  rang_deutschland: 4
+  vergleich: "nach Zeil in Frankfurt am Main (13.035)"
+  kategorie: "preiswert bis mittlerer Preis"
+  bedeutung_fuer_ort: "wichtige Einkaufsstraße"
+GUELTIG_AB:
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.92
 
 ---
 
-ENTITÄT: stadtviertel
-BEZEICHNUNG: Kreuzviertel (Altstadt-Viertel)
-QUELLE: https://stadt.muenchen.de/infos/stadtbezirke-geschichte.html | Gemeinde-Webseite
+ENTITÄT: straße
+BEZEICHNUNG: Maximilianstraße
+FACETTE: INFRA | ALLTAG
+ORTSTEIL_BEZUG: Altstadt-Lehel
+QUELLE: https://de.wikipedia.org/wiki/München | Wikipedia
 EIGENSCHAFTEN:
-  bezeichnung_seit: 15. Jahrhundert
-  teil_von: Altstadt München
-  entstehung: kreuzförmige Straßenführung der Altstadt
-GUELTIG_AB: 1400
+  entstehung: "Mitte 19. Jahrhundert als Paradestraße"
+  architekturstil: "im neuen an englische Gotik erinnernden Maximilianstil"
+  verlauf: "von Altstadt nach Osten über Isar zum Maximilianeum"
+  nutzung_heute: "luxuriöse Einkaufsmeile"
+  rang_einkaufslage: "exklusivste und teuerste Einkaufsstraßen des Kontinents"
+  nachbarschaft: "Münchner Schauspielhaus, Regierung Oberbayern, Museum Fünf Kontinente, Friedensengel"
+GUELTIG_AB:
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.92
 
 ---
 
-ENTITÄT: vorstadtgebiet
-BEZEICHNUNG: St.Anna-Vorstadt / Lehel
-QUELLE: https://stadt.muenchen.de/infos/stadtbezirke-geschichte.html | Gemeinde-Webseite
+ENTITÄT: personendenimal
+BEZEICHNUNG: Georg Simon Ohm Denkmal
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: Witness record (OpenStreetMap)
 EIGENSCHAFTEN:
-  öffnung_mauerring: ca. 1791
-  grund_öffnung: Erkentnis, dass München keine Festung mehr sein kann
-  integration: endgültige Integration nach Öffnung des Mauerrings
-GUELTIG_AB: 1791
+  typ: "Burg/Denkmal"
+GUELTIG_AB:
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.5
 
 ---
 
-ENTITÄT: vorstadtgebiet
-BEZEICHNUNG: Schönfeldvorstadt
-QUELLE: https://stadt.muenchen.de/infos/stadtbezirke-geschichte.html | Gemeinde-Webseite
+ENTITÄT: personendenkmal
+BEZEICHNUNG: Richard Wagner Denkmal
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: Witness record (OpenStreetMap)
 EIGENSCHAFTEN:
-  entstehung: ca. 1789-1790
-  lage: am Rande des Englischen Gartens
-GUELTIG_AB: 1789
+  typ: "Burg/Denkmal"
+  datierung: "seit 1913"
+GUELTIG_AB: 1913
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
+VERTRAUEN_EXTRAKTION: 0.5
 
 ---
 
-ENTITÄT: vorstadtgebiet
-BEZEICHNUNG: Maximiliansvorstadt
-QUELLE: https://stadt.muenchen.de/infos/stadtbezirke-geschichte.html | Gemeinde-Webseite
+ENTITÄT: museum
+BEZEICHNUNG: Bayerisches Nationalmuseum
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Lehel
+QUELLE: Witness record (OpenStreetMap)
 EIGENSCHAFTEN:
-  planung: 1804 Baukommission mit Generalplänen zur Stadterweiterung
-  architektur_stil: klassizistisch
-  gestaltung_durch: Thronfolger und späterer König Ludwig I.
-  stilprägende_zeit: seit 1825
-  funktion: Zentrum von Kunst, Kultur und Bildung
-GUELTIG_AB: 1804
+  typ: "Museum"
+  bedeutung: "zu weltweit bedeutendsten Galerien gehörig"
+GUELTIG_AB:
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: vorstadtgebiet
-BEZEICHNUNG: Ludwigsvorstadt
-QUELLE: https://stadt.muenchen.de/infos/stadtbezirke-geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  planung: als modernes grünes Viertel geplant
-  entwicklung: von Industrialisierungsentwicklungen buchstäblich überrollt
-  industrialisierungsfaktoren: Entstehung des Hauptbahnhofs und verschiedener Arbeitersiedlungen
-GUELTIG_AB: 1804
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: vorstadtgebiet
-BEZEICHNUNG: Isarvorstadt
-QUELLE: https://stadt.muenchen.de/infos/stadtbezirke-geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  entstehung: ab 1861
-  grundeigentum: Grund der Bankiersfamilie von Eichthal
-  ort: am Heilig-Geist-Anger
-  enthält: Gärtnerplatzviertel
-GUELTIG_AB: 1861
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.5

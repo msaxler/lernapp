@@ -1,578 +1,598 @@
 ID: 266-karlsbad/001
 ENTITÄT: ort
 BEZEICHNUNG: Karlsbad
+FACETTE: GESCHICHTE | LAGE
 QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
-  lage: südlicher Landkreis Karlsruhe, Baden-Württemberg
-  naturraum: Nordrand des Schwarzwalds
-  plateau: Alb-Pfinz-Plateau
-  naturpark: Schwarzwald Mitte/Nord
-  gründungsdatum: 1. September 1971
-  gründungstyp: Gemeindereform
-  fusionsgemeinden: Auerbach, Ittersbach, Langensteinbach, Mutschelbach, Spielberg
-  nächste_städte: Karlsruhe, Ettlingen, Pforzheim
-  namensherkunft: bezieht sich auf 1719 errichtetes Fürstenbad in Langensteinbach, nicht auf böhmisches Karlsbad
-GUELTIG_AB: 1971
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  gründung: 1971
+  gueltig_ab: 1971
+  gründung_grund: Gemeindereform
+  zusammenschluss_orte: Auerbach, Ittersbach, Langensteinbach, Mutschelbach, Spielberg
+  gründungsdatum_genau: 1. September 1971
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/002
-ENTITÄT: ortsteil
-BEZEICHNUNG: Auerbach
+ENTITÄT: ort
+BEZEICHNUNG: Karlsbad
+FACETTE: LAGE
 QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
-  erste_urkundliche_erwähnung: 1278
-  erste_besitzer: Herren von Remchingen
-  weitere_besitzer: Kloster Herrenalb
-  übergang_zu_baden: 1603
-  übergang_grund: Tausch mit Markgraf Ernst Friedrich von Baden-Durlach
-GUELTIG_AB: 1278
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  lage: Alb-Pfinz-Plateau
+  region: nördlicher Schwarzwald
+  landkreis: Karlsruhe
+  bundesland: Baden-Württemberg
+  naturpark: Schwarzwald Mitte/Nord
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/003
-ENTITÄT: ortsteil
-BEZEICHNUNG: Ittersbach
-QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
+ENTITÄT: ort
+BEZEICHNUNG: Karlsbad
+FACETTE: GESCHICHTE | INFRA
+QUELLE: https://www.karlsbad.de/website/de/gemeinde-buerger/willkommen/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erste_urkundliche_erwähnung: 1232
-  ursprünglicher_name: Utilspur
-  namensentwicklung: wandelte sich zum heutigen Ortsnamen Ittersbach
-  herrschaften_früher: Herrenalb, Frauenalb, württembergisch, badisch
-  endgültig_badisch: nach dem Dreißigjährigen Krieg
-  administrativ_unterstellt: Amt Langensteinbach
-  industrieansiedlung: ca. 1854
-  wirtschaftliche_quellen: Kalksteinbrüche und Ziegelbrennereien
-  nachkrieg_entwicklung: wirtschaftlicher Aufschwung durch moderne Industrie
-GUELTIG_AB: 1232
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  beschreibung: Fünf Ortsteile, deren Dorfgeschichte fast durchweg bis ins 12. oder 13. Jahrhundert zurückreicht
+  geschichte_phasen: ebersteinisch, herrenalbisch, frauenalbisch, württembergisch, badisch (seit 1605)
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/004
-ENTITÄT: ortsteil
-BEZEICHNUNG: Langensteinbach
+ENTITÄT: ort_name_herkunft
+BEZEICHNUNG: Karlsbad
+FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
-  geschichte_zurück_bis: 1197
-  besonderheit_18_jh: im 18. Jahrhundert als Fürstenbad berühmt
-  fürstenbad_errichtet: 1719
-  fürstenbad_erbauer: Markgraf Karl Wilhelm von Baden-Durlach
-  fürstenbad_lage: unterhalb der Barbarakapelle
-  fürstenbad_funktion: Sommerresidenz für Fürstenhaus
-GUELTIG_AB: 1197
+  namensherkunft: Fürstenbad in Langensteinbach
+  benannt_nach: Markgraf Karl III. Wilhelm von Baden-Durlach (Gründer von Karlsruhe)
+  beschreibung: Der Name bezieht sich auf das 1719 errichtete Fürstenbad, nicht auf das bekannte böhmische Karlsbad
+  gueltig_ab: 1719
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/005
 ENTITÄT: ortsteil
-BEZEICHNUNG: Mutschelbach
+BEZEICHNUNG: Auerbach
+FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
-  geschichte_zurück_bis: 1278
-  strukturveränderung_1936: Gemeinde Mutschelbach gegründet aus drei Waldenserdörfern
-  waldenserdörfer: Ober-, Mittel-, Untermutschelbach
+  ersterwähnung: 1278
+  ersterwähnung_genauigkeit: urkundlich
+  initial_besitzer: Herren von Remchingen
+  nachfolgende_besitzer: Kloster Herrenalb, Herzog von Württemberg
+  übergang_baden: 1603
 GUELTIG_AB: 1278
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/006
 ENTITÄT: ortsteil
-BEZEICHNUNG: Spielberg
+BEZEICHNUNG: Ittersbach
+FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
-  erste_urkundliche_erwähnung: 1281
-  status_nach_reformation: württembergisch
-  übergang_zu_baden: 1603
-  übergang_zusammen_mit: Langensteinbach
-  zielterritorium: Markgrafschaft Baden-Durlach
-GUELTIG_AB: 1281
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  ersterwähnung: 1232
+  ersterwähnung_name: Utilspur
+  ersterwähnung_genauigkeit: urkundlich
+  herrschaften: Herrenalb, Frauenalb, Württemberg
+  endgueltig_badisch: nach Dreißigjähriger Krieg
+  amt_unterstellt: Langensteinbach
+GUELTIG_AB: 1232
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/007
-ENTITÄT: wappen
-QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
+ENTITÄT: ortsteil
+BEZEICHNUNG: Ittersbach
+FACETTE: WIRTSCHAFT | ALLTAG
+QUELLE: https://www.karlsbad.de/website/de/gemeinde-buerger/ortsteile/ittersbach | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  blasonierung: In Blau vorn bis zur Schildmitte am rechten Schildrand beginnend drei unten, nach hinten gebogene und in einem Punkt des linken Schildrandes auslaufende silberne (weiße) Pfähle, in der Schildmitte eine Schale in verwechselten Farben.
-  symbolik_schale: Erinnerung an ehemaliges Fürstenbad in Langensteinbach
-  symbolik_pfähle: Symbolisieren die fünf Ortsteile
+  industrieansiedlung: ca. 1854
+  industrietypen: Kalksteinbrüche, Ziegelbrennereien
+  wirtschaftlicher_aufschwung_post_ww2: moderne Industrie (deutscher und internationaler Markt)
+  industriegebiet_entfernung: 2 km vom Ort ausgelagert
+  infrastruktur: S-Bahn zu Industriegebiet und Innenort
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/008
-ENTITÄT: bürgermeister
-BEZEICHNUNG: Björn Kornmüller
+ENTITÄT: wüstung
+BEZEICHNUNG: Wolmersbur
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Ittersbach
 QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
-  partei: FDP
-  amtsantritt: 12. Juni 2023
-  wahl_ergebnis_prozent: 78
-GUELTIG_AB: 2023
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  beschreibung: Wüstung im Ortsteil Ittersbach
+  abgang: 15. Jahrhundert
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/009
-ENTITÄT: bürgermeister
-BEZEICHNUNG: Jens Timm
-QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
+ENTITÄT: ortsteil
+BEZEICHNUNG: Langensteinbach
+FACETTE: GESCHICHTE | LAGE
+QUELLE: https://www.karlsbad.de/website/de/gemeinde-buerger/ortsteile/langensteinbach | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  amtszeit_von: 2015
-  amtszeit_bis: 2023
-GUELTIG_AB: 2015
-GUELTIG_BIS: 2023
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  ersterwähnung: 1197
+  ersterwähnung_genauigkeit: geschichte zurückverfolgbar
+  ruf_18_jh: Fürstenbad (berühmt über Grenzen hinaus)
+GUELTIG_AB: 1197
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/010
-ENTITÄT: bürgermeister
-BEZEICHNUNG: Rudi Knodel
+ENTITÄT: bad
+BEZEICHNUNG: Fürstenbad Langensteinbach
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Langensteinbach
 QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
-  amtszeit_von: 1999
-  amtszeit_bis: 2015
-  zusatz: Ehrenbürger
-GUELTIG_AB: 1999
-GUELTIG_BIS: 2015
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  gründer: Markgraf Karl Wilhelm von Baden-Durlach
+  gründungsjahr: 1719
+  lage: unterhalb der Barbarakapelle
+  funktion: Sommerresidenz des Fürstenhauses
+  bedeutung_fuer_ort: entscheidender Aufschwung für Langensteinbach als Residenz des Markgrafen
+GUELTIG_AB: 1719
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/011
-ENTITÄT: gemeinderat
-QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
-EIGENSCHAFTEN:
-  größe_normal: 24 ehrenamtliche Mitglieder
-  amtszeit: 5 Jahre
-  besonderheit: Unechte Teilortswahl mit Mindestsitzgarantie pro Ortsteil
-  sitze_langensteinbach_min: 9
-  sitze_ittersbach_min: 5
-  sitze_spielberg_min: 4
-  sitze_auerbach_min: 3
-  sitze_mutschelbach_min: 3
-  größe_2024: 25 Sitze
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 266-karlsbad/012
 ENTITÄT: kirche
 BEZEICHNUNG: Ludwigskirche
+FACETTE: FREIZEIT | LAGE
 ORTSTEIL_BEZUG: Langensteinbach
 QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
   baustil: klassizistisch
-  bauzeit: 1826-1828
-  architekt: Friedrich Weinbrenner (Entwurf), August Schwarz (Ausführung)
-  besonderheit: kraftvoller Kirchturm auf Vorderseite aus Langhaus
+  baujahre: 1826–1828
+  entwurf: Friedrich Weinbrenner
+  ausfuehrung: August Schwarz (Schüler Weinbrenners)
+  merkmale: Kirchturm prominent auf Langhaus
 GUELTIG_AB: 1826
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 1
 ---
-ID: 266-karlsbad/013
-ENTITÄT: ruine
+ID: 266-karlsbad/012
+ENTITÄT: kapelle_ruine
 BEZEICHNUNG: St.-Barbara-Ruine
+FACETTE: FREIZEIT | GESCHICHTE
 ORTSTEIL_BEZUG: Langensteinbach
 QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
-  lage: im Wald von Langensteinbach
-  frühere_funktion: bekannter Wallfahrtsort und Fluchtkirche
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  beschreibung: bekannter Wallfahrtsort, Fluchtkirche
+  lage: Wald von Langensteinbach
+VERTRAUEN_EXTRAKTION: 1
 ---
-ID: 266-karlsbad/014
+ID: 266-karlsbad/013
 ENTITÄT: burg
 BEZEICHNUNG: Burg Langensteinbach
+FACETTE: FREIZEIT | LAGE
 ORTSTEIL_BEZUG: Langensteinbach
 QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
   alternativname: Römerturm
-  typ: Turmburg
+  beschreibung: Reste einer Turmburg
   lage: unweit der St.-Barbara-Ruine
-  status: nur Reste erhalten
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 1
+---
+ID: 266-karlsbad/014
+ENTITÄT: ortsteil
+BEZEICHNUNG: Mutschelbach
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  ersterwähnung: 1278
+  struktur_1936: drei Waldenserdörfer zusammengefasst (Obermutschelbach, Mittermutschelbach, Untermutschelbach)
+  gründung_gemeinde: 1936
+GUELTIG_AB: 1278
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/015
-ENTITÄT: brunnen
-BEZEICHNUNG: Röhrl-Brunnen
-ORTSTEIL_BEZUG: Ittersbach
-QUELLE: https://www.karlsbad.de/website/de/gemeinde-buerger/willkommen/heimatgeschichtliches | Gemeinde-Webseite
+ENTITÄT: ortsteil
+BEZEICHNUNG: Spielberg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
-  beschreibung: Heimatsymbol Ittersbachs
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.7
+  ersterwähnung: 1281
+  ersterwähnung_genauigkeit: urkundlich
+  post_reformation: württembergisch
+  uebergang_baden: 1603 (mit Langensteinbach)
+GUELTIG_AB: 1281
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/016
 ENTITÄT: wüstung
-BEZEICHNUNG: Wolmersbur
-ORTSTEIL_BEZUG: Ittersbach
-QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
-EIGENSCHAFTEN:
-  status: abgegangen im 15. Jahrhundert
-GUELTIG_BIS: 15
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 266-karlsbad/017
-ENTITÄT: wüstung
 BEZEICHNUNG: Vitzenloch
+FACETTE: GESCHICHTE | LAGE
 ORTSTEIL_BEZUG: Mutschelbach
 QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
-  erste_erwähnung: 1295
-  verkauf_1259: Rudolf von Roßwag verkaufte Dörfer Muschelenbach und Vitzenbach an Kloster Herrenalb
-  möglicherweise_identisch_mit: Mitteldorf
-  genaue_lage: unbekannt, vermutlich Nähe Mutschelbach und Wilferdingen
-  genauigkeit: vermutlich
-GUELTIG_AB: 1259
-GUELTIG_BIS: 1295
+  ersterwähnung: 1295
+  beschreibung: vermutlich identisch mit Mitteldorf
+  vermutete_lage: Nähe von Mutschelbach und Wilferdingen
+  urkundliche_info: 1259 verkauften Rudolf von Roßwag Muschelenbach und Vitzenbach an Kloster Herrenalb
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.75
+VERTRAUEN_EXTRAKTION: 0.5
+---
+ID: 266-karlsbad/017
+ENTITÄT: bürgermeister
+BEZEICHNUNG: Björn Kornmüller
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  amtsantritt: 12. Juni 2023
+  partei: FDP
+  wahlzustimmung: 78 Prozent
+  wahl_datum: 30. April 2023
+  vorgänger: Jens Timm
+GUELTIG_AB: 2023
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/018
-ENTITÄT: verein
-BEZEICHNUNG: Heimatverein Karlsbad
-QUELLE: https://www.karlsbad.de/website/de/gemeinde-buerger/willkommen/heimatgeschichtliches | Gemeinde-Webseite
+ENTITÄT: bürgermeister
+BEZEICHNUNG: Jens Timm
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
-  ursprung: aus ehemals "Ittersbacher" Heimatverein
-  schwerpunkt_ortsteil: Ittersbach
-  einrichtung: Heimatmuseum
-GUELTIG_AB: 2000
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
+  amtszeit: 2015–2023
+  vorgänger: Rudi Knodel
+GUELTIG_AB: 2015
+GUELTIG_BIS: 2023
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/019
-ENTITÄT: arbeitskreis
-BEZEICHNUNG: Arbeitskreis Heimatforschung Spielberg
-ORTSTEIL_BEZUG: Spielberg
-QUELLE: https://www.karlsbad.de/website/de/gemeinde-buerger/willkommen/heimatgeschichtliches | Gemeinde-Webseite
+ENTITÄT: bürgermeister
+BEZEICHNUNG: Rudi Knodel
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
-  beteiligung_projekt: Heimatgeschichte-Plattform im Internet
-  status_2004: aktiv
-GUELTIG_AB: 2003
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.7
+  amtszeit: 1999–2015
+  status: Ehrenbürger
+GUELTIG_AB: 1999
+GUELTIG_BIS: 2015
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/020
-ENTITÄT: arbeitskreis
-BEZEICHNUNG: Arbeitskreis Ortschronik Langensteinbach
-ORTSTEIL_BEZUG: Langensteinbach
-QUELLE: https://www.karlsbad.de/website/de/gemeinde-buerger/willkommen/heimatgeschichtliches | Gemeinde-Webseite
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen Karlsbad
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
-  beteiligung_projekt: Heimatgeschichte-Plattform im Internet
-  status_2004: aktiv
-GUELTIG_AB: 2003
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.7
+  blasonierung: In Blau vorn bis zur Schildmitte am rechten Schildrand beginnend drei unten nach hinten gebogene silberne Pfähle, in Schildmitte Schale in verwechselten Farben
+  bedeutung_schale: Trinkschale als Erinnerung an Fürstenbad in Langensteinbach
+  bedeutung_pfaehle: symbolisieren fünf Ortsteile
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/021
-ENTITÄT: verein
-BEZEICHNUNG: Förderverein Haus Conrath
-QUELLE: https://www.karlsbad.de/website/de/gemeinde-buerger/willkommen/heimatgeschichtliches | Gemeinde-Webseite
+ENTITÄT: partnergemeinde
+BEZEICHNUNG: Schernberg
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
-  beteiligung_projekt: Heimatgeschichte-Plattform im Internet
-  status_2004: aktiv
+  lage: Kyffhäuserkreis, Thüringen
+  partnerschaft_typ: partnerschaftliche Beziehung
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.7
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/022
-ENTITÄT: heimatforscher
-BEZEICHNUNG: Horst Sommer
-QUELLE: https://www.karlsbad.de/website/de/gemeinde-buerger/willkommen/heimatgeschichtliches | Gemeinde-Webseite
+ENTITÄT: partnergemeinde
+BEZEICHNUNG: Heldrungen
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
-  rolle: überörtlicher Heimatforscher
-  beteiligung_projekt: Heimatgeschichte-Plattform im Internet
-  status_2004: aktiv
+  lage: Kyffhäuserkreis, Thüringen
+  partnerschaft_typ: partnerschaftliche Beziehung
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.7
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/023
-ENTITÄT: schulzentrum
-BEZEICHNUNG: Schulzentrum Am Schelmenbusch
-ORTSTEIL_BEZUG: Langensteinbach
+ENTITÄT: partnergemeinde
+BEZEICHNUNG: Hüttau
+FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
-  gymnasium: Gymnasium Karlsbad
-  realschule: vorhanden
-  werkrealschule: vorhanden (ehem. Hauptschule)
-  sporthallen: 3 Hallen (Jahnhalle/Dreifeldhalle, Schelmenbuschhalle, Beckerhalle)
+  lage: Salzburger Land, Österreich
+  partnerschaft_typ: partnerschaftliche Beziehung
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/024
-ENTITÄT: schule
-BEZEICHNUNG: Ludwig-Guttmann-Schule
+ENTITÄT: klinik
+BEZEICHNUNG: SRH Klinikum Karlsbad-Langensteinbach
+FACETTE: INFRA | WIRTSCHAFT
 ORTSTEIL_BEZUG: Langensteinbach
 QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
-  ausrichtung: Schule für Körperbehinderte
-  träger: Landkreis
+  mitarbeiter: ca. 1000
+  bedeutung_fuer_ort: bedeutender Arbeitgeber
+CHARAKTERISTIKUM: true
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/025
-ENTITÄT: einrichtung
-BEZEICHNUNG: Gemeindebücherei Karlsbad
+ENTITÄT: schule
+BEZEICHNUNG: Gymnasium Karlsbad
+FACETTE: INFRA
 ORTSTEIL_BEZUG: Langensteinbach
 QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
-  medienangebot: Bildung, Kultur und Freizeit
+  lage: Schulzentrum Am Schelmenbusch
+  sporthallen: 3 (Jahnhalle Dreifeldhalle, Schelmenbuschhalle, Beckerhalle)
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/026
-ENTITÄT: klinikum
-BEZEICHNUNG: SRH Klinikum Karlsbad-Langensteinbach
+ENTITÄT: schule
+BEZEICHNUNG: Ludwig-Guttmann-Schule
+FACETTE: INFRA
 ORTSTEIL_BEZUG: Langensteinbach
 QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
-  mitarbeiter_ca: 1000
+  spezialbereich: Körperbehinderte
+  traeger: Landkreis Karlsruhe
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/027
-ENTITÄT: unternehmen
-BEZEICHNUNG: Nero AG
-QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
-EIGENSCHAFTEN:
-  branche: Software (CD/DVD-Brennersoftware)
-  ansässig_bis: 2014
-  heute: Karlsruhe
-GUELTIG_BIS: 2014
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+ENTITÄT: museum
+BEZEICHNUNG: Heimatmuseum Ittersbach
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Ittersbach
+QUELLE: https://www.karlsbad.de/website/de/freizeit-kultur/kultur | Gemeinde-Webseite
+CHARAKTERISTIKUM: true
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/028
+ENTITÄT: museum
+BEZEICHNUNG: Museumsscheune Ittersbach
+FACETTE: FREIZEIT | KULTUR
+ORTSTEIL_BEZUG: Ittersbach
+QUELLE: https://www.karlsbad.de/website/de/freizeit-kultur/kultur | Gemeinde-Webseite
+CHARAKTERISTIKUM: true
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1
+---
+ID: 266-karlsbad/029
+ENTITÄT: puppentheater
+BEZEICHNUNG: Himmelreicher Puppentheater
+FACETTE: KULTUR | FREIZEIT
+QUELLE: https://www.karlsbad.de/website/de/freizeit-kultur/kultur | Gemeinde-Webseite
+CHARAKTERISTIKUM: true
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1
+---
+ID: 266-karlsbad/030
+ENTITÄT: freizeitzentrum
+BEZEICHNUNG: Haus Conrath
+FACETTE: FREIZEIT | KULTUR
+QUELLE: https://www.karlsbad.de/website/de/gemeinde-buerger/willkommen/heimatgeschichtliches | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  funktion: Begegnungs- und Kulturzentrum
+  status: denkmalgeschützt
+  beschreibung: historisches Haus, für kulturelle Nutzung erhalten und gepflegt
+CHARAKTERISTIKUM: true
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1
+---
+ID: 266-karlsbad/031
+ENTITÄT: bad
+BEZEICHNUNG: Freibad Langensteinbach
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Langensteinbach
+QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
+CHARAKTERISTIKUM: true
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1
+---
+ID: 266-karlsbad/032
+ENTITÄT: wanderweg
+BEZEICHNUNG: Schwarzwald-Nordrandweg
+FACETTE: FREIZEIT
+QUELLE: https://www.karlsbad.de/website/de/freizeit-kultur/freizeittipps | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge: 58 km
+  beschreibung: Fernwanderweg im Schwarzwald
+CHARAKTERISTIKUM: true
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1
+---
+ID: 266-karlsbad/033
+ENTITÄT: wanderweg
+BEZEICHNUNG: Eichhörnchenweg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  laenge: 4.9 km
+CHARAKTERISTIKUM: true
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1
+---
+ID: 266-karlsbad/034
+ENTITÄT: wanderweg
+BEZEICHNUNG: Spielberger Waldkulturpfad
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Spielberg
+QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Waldkulturpfad, den Kinder lieben
+CHARAKTERISTIKUM: true
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1
+---
+ID: 266-karlsbad/035
+ENTITÄT: wanderweg
+BEZEICHNUNG: Fuchsweg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  laenge: 5.7 km
+CHARAKTERISTIKUM: true
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1
+---
+ID: 266-karlsbad/036
+ENTITÄT: brauerei
+BEZEICHNUNG: Brauerei Neye
+FACETTE: WIRTSCHAFT | ALLTAG
+QUELLE: https://www.karlsbad.de/website/de/wohnen-wirtschaft/firmenpark | Gemeinde-Webseite
+CHARAKTERISTIKUM: true
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1
+---
+ID: 266-karlsbad/037
+ENTITÄT: brennerei
+BEZEICHNUNG: Obstbrennerei Fränkle
+FACETTE: WIRTSCHAFT | ALLTAG
+QUELLE: https://www.karlsbad.de/website/de/wohnen-wirtschaft/firmenpark | Gemeinde-Webseite
+CHARAKTERISTIKUM: true
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1
+---
+ID: 266-karlsbad/038
+ENTITÄT: markt
+BEZEICHNUNG: Märzenmarkt
+FACETTE: KULTUR | FREIZEIT
+QUELLE: https://www.karlsbad.de/website/de/freizeit-kultur/unsere_maerkte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  periodizitaet: jährlich
+  termin_regel: 3. Donnerstag im März
+CHARAKTERISTIKUM: true
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1
+---
+ID: 266-karlsbad/039
+ENTITÄT: markt
+BEZEICHNUNG: Kirchweihmarkt
+FACETTE: KULTUR | FREIZEIT
+QUELLE: https://www.karlsbad.de/website/de/freizeit-kultur/unsere_maerkte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  periodizitaet: jährlich
+  termin_regel: Dienstag nach 3. Sonntag im Oktober
+CHARAKTERISTIKUM: true
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1
+---
+ID: 266-karlsbad/040
+ENTITÄT: markt
+BEZEICHNUNG: Weihnachtsmarkt
+FACETTE: KULTUR | FREIZEIT
+QUELLE: https://www.karlsbad.de/website/de/freizeit-kultur/unsere_maerkte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  periodizitaet: jährlich
+  termin_regel: 2. Adventswochenende
+CHARAKTERISTIKUM: true
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1
+---
+ID: 266-karlsbad/041
+ENTITÄT: naturpark
+BEZEICHNUNG: Naturpark Schwarzwald Mitte/Nord
+FACETTE: LAGE | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  karlsbad_lage: gehört dazu
+CHARAKTERISTIKUM: true
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1
+---
+ID: 266-karlsbad/042
+ENTITÄT: personengruppe
+BEZEICHNUNG: Friedrich Heck
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1865–1939
+  berufe: Schulvorsteher, Reichstag-Mitglied
+  herkunftsort: Obermutschelbach
+VERTRAUEN_EXTRAKTION: 1
+---
+ID: 266-karlsbad/043
+ENTITÄT: personengruppe
+BEZEICHNUNG: Fritz Rau
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1930–2013
+  berufe: Konzert- und Tournee-Veranstalter
+  bezug_karlsbad: in Ittersbach aufgewachsen
+VERTRAUEN_EXTRAKTION: 1
+---
+ID: 266-karlsbad/044
+ENTITÄT: personengruppe
+BEZEICHNUNG: Max Giesinger
+FACETTE: GESCHICHTE | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahr: 1988
+  beruf: deutscher Sänger
+  bezug_karlsbad: aus Karlsbad
+VERTRAUEN_EXTRAKTION: 1
+---
+ID: 266-karlsbad/045
+ENTITÄT: personengruppe
+BEZEICHNUNG: Jens Nowotny
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahr: 1974
+  berufe: Fußballspieler, Fußballnationalspieler (DFB)
+  bezug_karlsbad: bis 1985 bei SV Spielberg
+VERTRAUEN_EXTRAKTION: 1
+---
+ID: 266-karlsbad/046
 ENTITÄT: unternehmen
 BEZEICHNUNG: Harman/Becker Automotive Systems
+FACETTE: WIRTSCHAFT
 QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
   branche: Autoradio- und Navigationssysteme-Hersteller
+  bedeutung_fuer_ort: Sponsor Beckerhalle
+CHARAKTERISTIKUM: true
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 266-karlsbad/029
-ENTITÄT: unternehmen
-BEZEICHNUNG: Herrmann Ultraschalltechnik
-QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
-EIGENSCHAFTEN:
-  branche: Hersteller von Ultraschall-Schweißmaschinen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 266-karlsbad/030
-ENTITÄT: symbol
-BEZEICHNUNG: Traube
-ORTSTEIL_BEZUG: Langensteinbach
-QUELLE: https://www.karlsbad.de/website/de/gemeinde-buerger/willkommen/heimatgeschichtliches | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beschreibung: Heimatsymbol für die Vergangenheit
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.6
----
-ID: 266-karlsbad/031
-ENTITÄT: symbol
-BEZEICHNUNG: Kochschule
-ORTSTEIL_BEZUG: Ittersbach
-QUELLE: https://www.karlsbad.de/website/de/gemeinde-buerger/willkommen/heimatgeschichtliches | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beschreibung: Heimatsymbol für die Vergangenheit
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.6
----
-ID: 266-karlsbad/032
-ENTITÄT: symbol
-BEZEICHNUNG: Dorfplatz mit alter Brücke
-ORTSTEIL_BEZUG: Mutschelbach
-QUELLE: https://www.karlsbad.de/website/de/gemeinde-buerger/willkommen/heimatgeschichtliches | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beschreibung: Heimatsymbol für die Vergangenheit
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.7
----
-ID: 266-karlsbad/033
-ENTITÄT: gebäude
-BEZEICHNUNG: ehemaliges Rathaus
-ORTSTEIL_BEZUG: Spielberg
-QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
-EIGENSCHAFTEN:
-  status: sehenswert
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
----
-ID: 266-karlsbad/034
-ENTITÄT: jubiläum
-BEZEICHNUNG: 700 Jahre Auerbach und Mutschelbach
-QUELLE: https://www.karlsbad.de/website/de/gemeinde-buerger/willkommen/geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1978
-  ortsteile: Auerbach und Mutschelbach
-GUELTIG_AB: 1978
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 266-karlsbad/035
-ENTITÄT: jubiläum
-BEZEICHNUNG: 700 Jahre Spielberg
-QUELLE: https://www.karlsbad.de/website/de/gemeinde-buerger/willkommen/geschichte | Gemeinde-Webseite
-ORTSTEIL_BEZUG: Spielberg
-EIGENSCHAFTEN:
-  jahr: 1981
-GUELTIG_AB: 1981
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 266-karlsbad/036
-ENTITÄT: jubiläum
-BEZEICHNUNG: 750 Jahre Ittersbach
-QUELLE: https://www.karlsbad.de/website/de/gemeinde-buerger/willkommen/geschichte | Gemeinde-Webseite
-ORTSTEIL_BEZUG: Ittersbach
-EIGENSCHAFTEN:
-  jahr: 1982
-GUELTIG_AB: 1982
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 266-karlsbad/037
-ENTITÄT: jubiläum
-BEZEICHNUNG: 800 Jahre Langensteinbach
-QUELLE: https://www.karlsbad.de/website/de/gemeinde-buerger/willkommen/geschichte | Gemeinde-Webseite
-ORTSTEIL_BEZUG: Langensteinbach
-EIGENSCHAFTEN:
-  jahr: 1997
-GUELTIG_AB: 1997
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 266-karlsbad/038
-ENTITÄT: jubiläum
-BEZEICHNUNG: 40 Jahre Karlsbad
-QUELLE: https://www.karlsbad.de/website/de/gemeinde-buerger/willkommen/geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 2011
-  datum: 9. Oktober 2011
-  ort_feier: Talblickhalle (Auerbach)
-  anlass: 40-jähriges Bestehen der Gemeinde
-GUELTIG_AB: 2011
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 266-karlsbad/039
-ENTITÄT: partnerschaft
-BEZEICHNUNG: Schernberg
-QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
-EIGENSCHAFTEN:
-  ort: Schernberg
-  kreis: Kyffhäuserkreis
-  bundesland: Thüringen
-  land: Deutschland
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 266-karlsbad/040
-ENTITÄT: partnerschaft
-BEZEICHNUNG: Heldrungen
-QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
-EIGENSCHAFTEN:
-  ort: Heldrungen
-  kreis: Kyffhäuserkreis
-  bundesland: Thüringen
-  land: Deutschland
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 266-karlsbad/041
-ENTITÄT: partnerschaft
-BEZEICHNUNG: Hüttau
-QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
-EIGENSCHAFTEN:
-  ort: Hüttau
-  region: Salzburger Land
-  land: Österreich
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 266-karlsbad/042
-ENTITÄT: persönlichkeit
-BEZEICHNUNG: Friedrich Heck
-QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
-EIGENSCHAFTEN:
-  geboren: Obermutschelbach
-  beruf: Schulvorsteher
-  politik: Mitglied des Deutschen Reichstags
-  lebensdaten: 1865-1939
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 266-karlsbad/043
-ENTITÄT: persönlichkeit
-BEZEICHNUNG: Fritz Rau
-QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
-EIGENSCHAFTEN:
-  aufgewachsen_in: Ittersbach
-  beruf: Konzert- und Tourneeveranstalter
-  lebensdaten: 1930-2013
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 266-karlsbad/044
-ENTITÄT: persönlichkeit
-BEZEICHNUNG: Jens Nowotny
-QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
-EIGENSCHAFTEN:
-  geburtsjahr: 1974
-  verein: SV Spielberg bis 1985
-  karriere: DFB-Fußballnationalspieler
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 266-karlsbad/045
-ENTITÄT: persönlichkeit
-BEZEICHNUNG: Max Giesinger
-QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
-EIGENSCHAFTEN:
-  geburtsjahr: 1988
-  beruf: Sänger
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 266-karlsbad/046
-ENTITÄT: verkehrsverbindung
-BEZEICHNUNG: Stadtbahn S11
-QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
-EIGENSCHAFTEN:
-  betreiber: Karlsruher Verkehrsverbund (KVV)
-  strecke: Hochstetten – Karlsruhe – Ettlingen – Waldbronn – Langensteinbach – Spielberg – Ittersbach
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/047
-ENTITÄT: verkehrsverbindung
-BEZEICHNUNG: Stadtbahn S12
+ENTITÄT: unternehmen
+BEZEICHNUNG: Nero AG
+FACETTE: WIRTSCHAFT | GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
-  betreiber: Karlsruher Verkehrsverbund (KVV)
-  strecke: Karlsruhe-Rheinhafen – Ettlingen – Waldbronn – Langensteinbach – Spielberg – Ittersbach
-  besonderheit: Eilzug
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  branche: Softwareunternehmen
+  bekanntheit: CD/DVD-Brennersoftware
+  standortzeitraum: bis 2014
+  neuer_standort: Karlsruhe
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 2014
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/048
-ENTITÄT: gewerbesteuer
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Autobahn A8
+FACETTE: INFRA | LAGE
 QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
-  jahr: 2022
-  einnahmen_mio_euro: 8.91
-  hebesatz_prozent: 345
-  vergleich_deutschland: unter Durchschnitt (407 %)
+  strecke: Karlsruhe–München
+  bedeutung: überregionale Straßenanbindung
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 1
 ---
 ID: 266-karlsbad/049
-ENTITÄT: naturraum
-BEZEICHNUNG: Naturpark-Radweg Schwarzwald Mitte/Nord
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Stadtbahn S11
+FACETTE: INFRA | LAGE
 QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
 EIGENSCHAFTEN:
-  typ: Landes-Radfernweg
-  lage: Albtal
-  strecke: Malsch – Ettlingen – Albtal – Marxzell – Straubenhardt – Neuenbürg
+  linie: Hochstetten–Karlsruhe–Ettlingen–Waldbronn–Langensteinbach–Spielberg–Ittersbach
+  operator: Karlsruher Verkehrsverbund (KVV)
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 1
+---
+ID: 266-karlsbad/050
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Stadtbahn S12
+FACETTE: INFRA | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Karlsbad_(Baden) | Wikipedia
+EIGENSCHAFTEN:
+  linie: Karlsruhe-Rheinhafen–Ettlingen–Waldbronn–Langensteinbach–Spielberg–Ittersbach
+  verkehrstyp: Eilzug
+  operator: Karlsruher Verkehrsverbund (KVV)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1

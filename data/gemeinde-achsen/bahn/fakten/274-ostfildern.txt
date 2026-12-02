@@ -1,599 +1,937 @@
 ID: 274-ostfildern/001
 ENTITÄT: ort
-BEZEICHNUNG: Ostfildern
+FACETTE: LAGE
 QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohner: 40000
-  ist_große_kreisstadt: true
-  gueltig_ab_jahr: 1976
-  ist_stadt_seit: 1976
-  lage: Neckar- und Körschtal
+  einwohnerzahl: 40000
+  ist_kreisstadt: true
+  is_große_kreisstadt: true
+  gründung: 1975
+  gründung_vorläufergemeinden: Nellingen, Ruit, Kemnat, Scharnhausen
+  lage: Neckar- und Körschtal, südöstlich Stuttgart
   region: Stuttgart
-  verkehrsanbindung: Stadtbahnanbindung Stuttgart, Busverbindung Messe, nähe Flughafen
-  hochschulen_erreichbar: Stuttgart, Hohenheim, Tübingen, Esslingen (weniger als 30 Minuten)
+GUELTIG_AB: 1975
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 274-ostfildern/002
 ENTITÄT: ort
-QUELLE: https://www.ostfildern.de/stadtchronik | Gemeinde-Webseite
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
 EIGENSCHAFTEN:
   gründung_datum: 1. Januar 1975
-  gründung_aus_gemeinden: Kemnat, Nellingen, Ruit, Scharnhausen
-  grund_gründung: Kommunalreform
-  amtsverweser_1975: Richard Schall
-  gemeinderat_grösse_1975: 60 Mitglieder
-  stadt_ab: 1. Januar 1976
-  große_kreisstadt_ab: 1. Juli 1976
-GUELTIG_AB: 1975
-IST_VERMUTLICH_AKTUELL: false
+  gründung_grund: Gebietsreform
+  gemeinden_vor_fusion: Nellingen auf den Fildern, Ruit auf den Fildern, Kemnat, Scharnhausen
+  stadtrecht_verleihung: 1. Januar 1976
+  große_kreisstadt_seit: 1. Juli 1976
+  rang_einwohnerzahl: 6. größte Stadt Landkreis Esslingen
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 274-ostfildern/003
 ENTITÄT: stadtteil
 BEZEICHNUNG: Nellingen
+FACETTE: LAGE
 QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohner: 10500
-  superlativ: größter Stadtteil Ostfilderns
+  einwohnerzahl: 10500
+  rang_bevölkerung: bevölkerungsreichster Stadtteil
   zentrale_achse: Hindenburgstraße
-  historischer_kern: Klosterhof, romanischer Kirchturm, Propsteigebäude
-  infrastruktur: Schul- und Sportzentrum, Hallenbad, KuBinO (Stadthalle, Bibliothek, Bildungsangebote), Stadtbahnhaltestelle U7
-  kulturelles_zentrum: ehemaliges Straßenbahndepot mit Theater, Musikschule, Volkshochschule
-  geschichte: Arbeiterwohngemeinde ab 19. Jahrhundert
-  straßenbahn_verbindung: Neckartal (ab 19. Jahrhundert)
-  jährliches_ereignis: Nellinger Kirbe (Herbst)
+  beschreibung: historisch gewachsen um Klosterhof, romanischen Kirchturm, Propsteigebäude
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 274-ostfildern/004
 ENTITÄT: stadtteil
-BEZEICHNUNG: Parksiedlung
+BEZEICHNUNG: Nellingen
+FACETTE: INFRA
 QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohner: 3000
-  charakterisierung: jung, grün, gewachsen
-  gründung: nach Zweitem Weltkrieg
-  gründung_gelände: ehemaliges Königliches Privatgestüt Weil
-  gründung_zweck: Heimatvertriebene und Ausgebombte aufnehmen
-  gründer_initiator: Philipp Albrecht von Württemberg
-  schulen: Lindenschule
-  kirchen_anzahl: zwei
-  infrastruktur: aktives Vereinsleben, Quartiersplatz Herzog-Philipp-Platz
-  besonderheit: Panoramaplattform Breslauer Straße mit Blick ins Neckartal, Panoramaweg
-GUELTIG_AB: 1945
+  schulzentrum: vorhanden
+  hallenbad: vorhanden
+  kubino: vorhanden (Stadthalle, Bibliothek, Bildungsangebote)
+  stadtbahn_haltestelle: U7 (Endhaltepunkt)
+  kulturzentrum_standort: altes Straßenbahndepot
+  kulturzentrum_einrichtungen: Theater, Musikschule, Volkshochschule
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 274-ostfildern/005
 ENTITÄT: stadtteil
-BEZEICHNUNG: Scharnhauser Park
+BEZEICHNUNG: Nellingen
+FACETTE: GESCHICHTE
 QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohner: 8500
-  charakterisierung: Stadt des 21. Jahrhunderts, Modellcharakter
-  ursprung: ehemaliger US-Militärstandort
-  bauformen: Reihenhäuser, Geschosswohnungsbau, Einzelhandel, Gewerbe
-  architektur: preisgekrönt
-  zentrale_gestaltung: Landschaftstreppe (ca. 1 Kilometer)
-  grünflächen: Bürgergärten, Baumhain, angrenzend Landschaftsschutzgebiet
-  ökologie: Regenwassermanagement, Holzheizkraftwerk, kurze Wege
-  verkehrskonzept: Stadtbahnanbindung
-  familienfreundlichkeit: Kindertageseinrichtungen, Jugendtreff, Aktivwerkstatt, Spielmöglichkeiten
-  nahversorgung: Wochenmarkt zentraler Platz
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  beschreibung: Arbeiterwohngemeinde seit 19. Jahrhundert
+  verkehrsanbindung_historisch: Straßenbahnlinie END, Verbindung zu Fabriken Neckartal
+  entwicklung: von Arbeiterwohngemeinde zu urbanem Kern mit vielfältigem Angebot
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1850
+GUELTIG_BIS: 1978
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 274-ostfildern/006
-ENTITÄT: stadtteil
-BEZEICHNUNG: Ruit
+ENTITÄT: event
+BEZEICHNUNG: Nellinger Kirbe
+FACETTE: FREIZEIT
 QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
+ORTSTEIL_BEZUG: Nellingen
 EIGENSCHAFTEN:
-  einwohner: 8100
-  entwicklung: vom Straßendorf zur modernen Gemeinde mit hoher Lebensqualität
-  städtebau_fokus: Kronenplatz, Grüne Mitte
-  infrastruktur: Landessportschule (Zinsholz), Medius Klinik, Rathaus Ruit mit Bauverwaltung, Jugendhaus, Samariterstift
-  nahversorgung: Wochenmarkt
-  geschichte: bäuerliche Siedlung
-  ersterwähnung: 1173
-  historische_entwicklung: Arbeitergemeinde durch Nähe Neckartal und Stuttgart, starkes Wachstum nach Zweitem Weltkrieg
+  zeitpunkt: Herbst, jährlich
+  bestandteile: Markt, Musik, Bewirtung, Kirbelauf
+  bedeutung_fuer_ort: jährlicher Höhepunkt Stadtleben
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 274-ostfildern/007
 ENTITÄT: stadtteil
-BEZEICHNUNG: Kemnat
+BEZEICHNUNG: Parksiedlung
+FACETTE: LAGE
 QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohner: 5400
-  lage: Osten Ostfilderns
-  entwicklung: seit 1960er Jahren von kleinem Ort zu prosperierender Wohn- und Gewerbegemeinde
-  industrie_tradition: Druck- und Verlagswesen
-  hauptunternehmen: MairDumont (größter deutscher Reiseverlag)
-  geschichte: erstmals 1229 erwähnt
-  historische_bedeutung: Schafhof der Herrschaft Württemberg (überregionale Bekanntheit)
-  jährliches_ereignis: Kirbe
-  geplante_umgestaltung: Heumadener Straße (ab 2024) mit Einkaufsmöglichkeiten, Kindergarten, betreutes Wohnen
-GUELTIG_AB: 1229
+  alter: vergleichsweise jung
+  einwohnerzahl: 3000
+  entstehung: Nach Zweitem Weltkrieg
+  gelände_herkunft: ehemaliges Königliches Privatgestüt Weil
+  initial_bewohner: Heimatvertriebene, Ausgebombte
+  beschreibung: ruhig, familienfreundlich, hohe Wohnqualität
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 274-ostfildern/008
 ENTITÄT: stadtteil
-BEZEICHNUNG: Scharnhausen
+BEZEICHNUNG: Parksiedlung
+FACETTE: GESCHICHTE
 QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: idyllisch im Körschtal (landschaftlich abweichend von Filderebene)
-  charakterisierung: naturnahe Lage, beliebter Wohnstandort
-  geschichte: eng mit Haus Württemberg verbunden
-  bauwerke: Schlössle (Lustschloss), Gestütgebäude, Amortempel
-  berühmte_persönlichkeit: Geburtsort Philipp Matthäus Hahn (Pfarrer, Astronom, Ingenieur)
-  historischer_verlauf: lange Zeit bescheidenes Bauerndorf, Perspektiven ab Industrialisierung Neckartals
-  identität: naturnahe Lage, historischer Kern, gewachsene Identität
+  gründer_initiative: Philipp Albrecht von Württemberg
+  gründer_beitrag: Gelände großzügig zur Verfügung gestellt
+  entwicklung_phasen: demographischer Umbruch, später Generationenwechsel mit jungen Familien
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1945
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 274-ostfildern/009
+ENTITÄT: stadtteil
+BEZEICHNUNG: Parksiedlung
+FACETTE: INFRA
+QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  grundschule: Lindenschule vorhanden
+  kirchen: 2 vorhanden
+  platz: Quartiersplatz am Herzog-Philipp-Platz
+  vereinsleben: aktiv vorhanden
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 274-ostfildern/009
-ENTITÄT: person
-BEZEICHNUNG: Philipp Matthäus Hahn
-ORTSTEIL_BEZUG: Scharnhausen
-QUELLE: https://www.ostfildern.de/historisches | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  geburt_jahr: 1739
-  tod_jahr: 1790
-  superlativ: größter Sohn der Stadt
-  beruf: Pfarrer, Astronom, Ingenieur
-  vater: Scharnhauser Pfarrer
-  ausbildung_privat: Latein, Griechisch, Hebräisch
-  schulen: Lateinschulen Esslingen und Nürtingen
-  studium: Theologiestudium Tübingen (ab 1756, abgeschlossen mit 20 Jahren)
-  studium_nebengebiet: mechanische, astronomische, chemische und alchimistische Schriften
-  karriere: Pfarrer Onstmettingen, dann Kornwestheim, dann Echterdingen
-  berühmtheit: Konstrukteur astronomischer Uhren, Waagen
-  patron: Herzog Carl Eugen (Förderer, bekannt als "Uhrmacher Gottes")
-  bedeutung: Gründer Grundstock der Feinmechanikerindustrie
-  zitat: "mein Paradies bis ins fünfzehnte Jahr" (über Scharnhausen, 1781)
-GUELTIG_AB: 1739
-GUELTIG_BIS: 1790
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
----
 ID: 274-ostfildern/010
-ENTITÄT: person
-BEZEICHNUNG: Herzog Carl Eugen
-ORTSTEIL_BEZUG: Scharnhausen
-QUELLE: https://www.ostfildern.de/historisches | Gemeinde-Webseite
+ENTITÄT: freizeitanlage
+BEZEICHNUNG: Panoramaplattform Breslauer Straße
+FACETTE: FREIZEIT
+QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
+ORTSTEIL_BEZUG: Parksiedlung
 EIGENSCHAFTEN:
-  geburt_jahr: 1728
-  tod_jahr: 1793
-  titel: württembergischer Herzog
-  charakterisierung: schillernde Figur in Landesgeschichte
-  schloss_scharnhausen: frühklassizistisches Schlössle mit Säulenportikus
-  schloss_erbaut: 1784
-  lebensgefährtin: Franziska von Hohenheim
-  aufenthalte_scharnhausen: 1783-1788 mehr als 200 Mal
-  zweck_aufenthalte: Retraite (Rückzugsort), Jagdquartier
-  gartenanlage: Englischer Garten mit geschwungenen Wegen, Teichen, Gebäuden, Wildgehege
-  bedeutung: Keimzelle des späteren Königlichen Privatgestüts und heutigen Scharnhauser Parks
-  förderung: Unterstützer Philipp Matthäus Hahn
-GUELTIG_AB: 1728
-GUELTIG_BIS: 1793
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 274-ostfildern/011
-ENTITÄT: person
-BEZEICHNUNG: Charlotte Reihlen
-ORTSTEIL_BEZUG: Kemnat
-QUELLE: https://www.ostfildern.de/historisches | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  geburt_jahr: 1805
-  tod_jahr: 1868
-  superlativ: berühmteste Tochter Ostfilderns
-  vater: Wilhelm Mohl (Kemnater Pfarrer)
-  ehemann: Friedrich Reihlen (wohlhabender Stuttgarter Kaufmann)
-  wohnort_kindheit: Kemnat (erste drei Jahre), dann Weissach bei Böblingen
-  wendepunkt: früher Tod zweiter Sohn führte zu pietistischer Erweckung (1830)
-  lebensstil: fast ärmlich lebend trotz Wohlstand
-  wirken: Unterstützung Mädchen, Frauen, Arme
-  schule_gründung: Mörike-Gymnasium (ab 1856, ca. 500 Schülerinnen, heute Stuttgarter evangelisches Gymnasium)
-  publikationen: Armengesangbuch, günstige Bibel
-  initiierte_institution: Stuttgarter Diakonissenanstalt (gegründet 1854)
-  berühmtestes_werk: Neufassung Darstellung "Der breite und der schmale Weg" (Chromolithografie, weltweite Verbreitung in pietistischen Haushalten)
-GUELTIG_AB: 1805
-GUELTIG_BIS: 1868
-IST_VERMUTLICH_AKTUELL: false
+  blick: ins Neckartal
+  startpunkt: Panoramaweg
+  nutzung: beliebter Treffpunkt Jung und Alt
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 274-ostfildern/012
-ENTITÄT: person
-BEZEICHNUNG: Bernhard Krol
-ORTSTEIL_BEZUG: Kemnat
-QUELLE: https://www.ostfildern.de/historisches | Gemeinde-Webseite
+ID: 274-ostfildern/011
+ENTITÄT: stadtteil
+BEZEICHNUNG: Scharnhauser Park
+FACETTE: LAGE
+QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  geburt_ort_jahr: Berlin, 1920
-  tod_ort_jahr: Ostfildern-Kemnat, 2013
-  beruf: Komponist, Hornist
-  zugehörigkeit: Radio-Sinfonieorchester Stuttgart (langjähriges Mitglied)
-  werke: Orchesterwerke, Kammermusik, Kirchenmusik
-  wohnort: Ostfildern
-  engagement: katholische Kirchengemeinde Kemnat
-  anliegen: musikalische Förderung Jugend, zeitgenössische Musik
-  vermächtnis: Bernhard-Krol-Wettbewerb (zweijährlich, für zeitgenössische Musik, Landkreis Esslingen)
-GUELTIG_AB: 1920
-GUELTIG_BIS: 2013
-IST_VERMUTLICH_AKTUELL: false
+  einwohnerzahl: 8500
+  beschreibung: familienfreundlicher Stadtteil mit zukunftsweisender Architektur
+  charakter: preisgekröntes Stadtentwicklungsprojekt, Modellcharakter
+  herkunft_gelände: ehemaliger US-Militärstandort (Pferdekoppeln, Kasernen)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 274-ostfildern/012
+ENTITÄT: stadtteil
+BEZEICHNUNG: Scharnhauser Park
+FACETTE: FREIZEIT
+QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gestaltungselement_zentral: Landschaftstreppe (1 km über Stadtteil, 40 m breit, Stufen nach Süden)
+  grünflächen: Bürgergärten, Baumhain
+  schutzgebiet: angrenzend Landschaftsschutzgebiet
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 274-ostfildern/013
-ENTITÄT: person
-BEZEICHNUNG: Philipp Albrecht von Württemberg
+ENTITÄT: stadtteil
+BEZEICHNUNG: Scharnhauser Park
+FACETTE: INFRA
 QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  initiative: Gründung Parksiedlung
-  beitrag: Gelände des ehemaligen Königlichen Privatgestüts großzügig zur Verfügung gestellt
-  zweck: Aufnahme Heimatvertriebene und Ausgebombte nach Zweitem Weltkrieg
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.7
+  regenwassermanagement: vorhanden
+  energieversorgung: Holzheizkraftwerk
+  verkehrskonzept: Stadtbahnanbindung, kurze Wege
+  kindereinrichtungen: Kindertageseinrichtungen vorhanden
+  jugendtreff: vorhanden
+  aktivwerkstatt: vorhanden
+  wochenmarkt: auf zentralem Platz
+IST_VERMUTISCH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 274-ostfildern/014
-ENTITÄT: person
-BEZEICHNUNG: Gerhard Koch
-QUELLE: https://www.ostfildern.de/stadtchronik | Gemeinde-Webseite
+ENTITÄT: stadtteil
+BEZEICHNUNG: Ruit
+FACETTE: LAGE
+QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  position: Bürgermeister/Oberbürgermeister
-  wahl_datum: 8. Juni 1975
-  wahl_ergebnis: 69,23 Prozent
-  verpflichtung: 22. August 1975
-  wiederwahl_datum: 5. Juni 1983
-  wiederwahl_ergebnis: 90,75 Prozent
-GUELTIG_AB: 1975
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  einwohnerzahl: 8100
+  entwicklung: vom Straßendorf zur modernen Gemeinde mit hoher Lebensqualität
+  städtebauliche_erneuerung: Kronenplatz, "Grüne Mitte"
+  infrastruktur_stark: ja
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 274-ostfildern/015
-ENTITÄT: person
-BEZEICHNUNG: Herbert Rösch
-QUELLE: https://www.ostfildern.de/stadtchronik | Gemeinde-Webseite
+ENTITÄT: stadtteil
+BEZEICHNUNG: Ruit
+FACETTE: INFRA
+QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  position: Beigeordneter
-  wahl_datum: 17. Dezember 1975
-  wiederwahl_datum: Dezember 1983
-  wiederwahl_ergebnis: klare Mehrheit
-GUELTIG_AB: 1975
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
+  landessportschule: im Zinsholz vorhanden
+  medizinische_einrichtung: Medius Klinik Ruit
+  verwaltung: Rathaus Ruit mit Bauverwaltung
+  jugendhaus: vorhanden
+  altenheim: Samariterstift für Seniorinnen und Senioren
+  nahversorgung: gut
+  wochenmarkt: vorhanden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 274-ostfildern/016
-ENTITÄT: person
-BEZEICHNUNG: Gustav Bylow
-QUELLE: https://www.ostfildern.de/stadtchronik | Gemeinde-Webseite
+ENTITÄT: stadtteil
+BEZEICHNUNG: Ruit
+FACETTE: GESCHICHTE
+QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  position: Beigeordneter
-  wahl_datum: 17. Dezember 1975
-  wiederwahl_datum: Dezember 1983
-  wiederwahl_ergebnis: klare Mehrheit
-GUELTIG_AB: 1975
+  ersterwähnung: 1173
+  ursprung: bäuerliche Siedlung
+  industrialisierung: Wandlung zur Arbeitergemeinde durch Nähe Neckartal und Stuttgart
+  nachkriegszeit: starkes Wachstum
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
+GUELTIG_AB: 1173
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 274-ostfildern/017
-ENTITÄT: person
-BEZEICHNUNG: Sadri Berisha
-ORTSTEIL_BEZUG: Kemnat
-QUELLE: https://www.ostfildern.de/historisches | Gemeinde-Webseite
+ENTITÄT: stadtteil
+BEZEICHNUNG: Kemnat
+FACETTE: LAGE
+QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  nationalität: Kosovo-Albaner
-  alter_bei_tod: 55 Jahre
-  arbeit: Gastarbeiter, Tiefbaufirma Ostfildern
-  aufenthaltsdauer_deutschland: 21 Jahre
-  charakter: ruhig, fleißig, freundlich, gesellig
-  todesfalls: Opfer brutaler Angriff in Arbeiterwohnheim Kemnat
-  todesanlass: ausländerfeindliche Motivation
-  todestag: 8. Juli 1992
-  verletzter_mitbewohner: Sahit E.
-  gedächtnis: Traueranzeige über 1000 Unterschriften, Spenden 20000 Mark
-GUELTIG_AB: 1937
-GUELTIG_BIS: 1992
-IST_VERMUTLICH_AKTUELL: false
+  einwohnerzahl: 5400
+  lage: Osten Ostfilderns
+  entwicklung: seit 1960ern von kleinem Ort zu prosperierender Wohn- und Gewerbegemeinde
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 274-ostfildern/018
-ENTITÄT: person
-BEZEICHNUNG: Thomas W.
-ORTSTEIL_BEZUG: Kemnat
-QUELLE: https://www.ostfildern.de/historisches | Gemeinde-Webseite
+ENTITÄT: stadtteil
+BEZEICHNUNG: Kemnat
+FACETTE: ALLTAG
+QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  tatbeteiligung: Haupttäter Mord Sadri Berisha (1992)
-  bruder: Roland W. (mitangeklagt)
-  vorstrafen: mehrmals wegen Körperverletzung verurteilt
-  verein_verdacht: Verbindungen zu rechtsradikalem Gedankengut
-  wohnung_befund: fremdenfeindliche Parolen
-  behauptung: nicht politisch motiviert
-  verurteilung: lebenslange Freiheitsstrafe
-  grund_verurteilung: Mord und versuchter Mord
-GUELTIG_AB: 1992
-GUELTIG_BIS: 1992
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  wirtschaftszweig_prägend: Druck- und Verlagswesen (über Jahrzehnte)
+  unternehmen_ansässig: MairDumont (größter deutscher Reiseverlag)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 274-ostfildern/019
-ENTITÄT: strasse
-BEZEICHNUNG: Hindenburgstraße
-ORTSTEIL_BEZUG: Nellingen
-QUELLE: https://www.ostfildern.de/historisches | Gemeinde-Webseite
+ENTITÄT: stadtteil
+BEZEICHNUNG: Kemnat
+FACETTE: FREIZEIT
+QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
+ORTSTEIL_BEZUG: Kemnat
 EIGENSCHAFTEN:
-  benennung_datum: 2. Mai 1933
-  benannt_nach: Paul von Hindenburg
-  zeitlicher_kontext: zeitgleich Umbenennung Otto-Schuster-Straße in "Adolf Hitler-Straße"
-  bewertung_kritik: von Teil der Bevölkerung heute kritisch beurteilt (Rolle bei Hitlers Ernennung zum Reichskanzler 1933)
-GUELTIG_AB: 1933
+  event_jährlich: Kirbe
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 274-ostfildern/020
-ENTITÄT: schule
-BEZEICHNUNG: Heinrich-Heine-Gymnasium
-ORTSTEIL_BEZUG: Nellingen
-QUELLE: https://www.ostfildern.de/stadtchronik | Gemeinde-Webseite
+ENTITÄT: stadtteil
+BEZEICHNUNG: Kemnat
+FACETTE: GESCHICHTE
+QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  fertigstellung: 1976
-  unterrichtsbeginn: 13 Monate vor offizieller Einweihung
-  offizielle_einweihung: September 1977
-  gymnasium_beteiligung: zweites Gymnasium des Gymnasialen Schulverbands Ostfilder
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  ersterwähnung: 1229
+  überregionale_bekanntheit_historisch: Schafhof der Herrschaft Württemberg
+  geplante_umgestaltung_ab: 2024
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1229
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 274-ostfildern/021
-ENTITÄT: schule
-BEZEICHNUNG: Erich Kästner-Grundschule
-QUELLE: https://www.ostfildern.de/stadtchronik | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  fertigstellung: 1983
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 274-ostfildern/022
-ENTITÄT: schule
-BEZEICHNUNG: Justinus-Kerner-Schule
-ORTSTEIL_BEZUG: Ruit
-QUELLE: https://www.ostfildern.de/stadtchronik | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erweiterung_beginn: August 1980
-  erweiterung_inhalte: zwei neue Klassenzimmer Pavillon-Stil
-  erweiterung_einweihung: Juni 1980
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 274-ostfildern/023
-ENTITÄT: schule
-BEZEICHNUNG: Lindenschule
-ORTSTEIL_BEZUG: Parksiedlung
+ENTITÄT: stadtteil
+BEZEICHNUNG: Scharnhausen
+FACETTE: LAGE
 QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beschreibung: Grundschule
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.6
----
-ID: 274-ostfildern/024
-ENTITÄT: krankenhaus
-BEZEICHNUNG: Paracelsus-Krankenhaus
-QUELLE: https://www.ostfildern.de/stadtchronik | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  existenz_seit: 1969
-  status_1977: Lehrkrankenhaus
-GUELTIG_AB: 1969
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.7
----
-ID: 274-ostfildern/025
-ENTITÄT: klinik
-BEZEICHNUNG: Medius Klinik Ruit
-ORTSTEIL_BEZUG: Ruit
-QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.6
----
-ID: 274-ostfildern/026
-ENTITÄT: altenheim
-BEZEICHNUNG: Samariterstift
-ORTSTEIL_BEZUG: Ruit
-QUELLE: https://www.ostfildern.de/stadtchronik | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  träger: Samariterstiftung Nürtingen
-  grundsteinlegung: 3. Mai 1982
-  einweihung: 7. September 1984
-  zielgruppe: Seniorinnen und Senioren
-  besonderheit: Benefizessen-Tradition (seit 1985 mit Restaurantköchen)
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 274-ostfildern/027
-ENTITÄT: bauwerk
-BEZEICHNUNG: Schlössle
-ORTSTEIL_BEZUG: Scharnhausen
-QUELLE: https://www.ostfildern.de/historisches | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  alternative_bezeichnung: Lustschloss
-  erbaut: 1784
-  bauherr: Herzog Carl Eugen
-  stil: frühklassizistisch
-  architektur_merkmal: markanter Säulenportikus
-  umgebung: Englischer Garten mit geschwungenen Wegen, Teichen, Gebäuden, Wildgehege
-  status: heute in Privatbesitz
-  bedeutung: Keimzelle des späteren Königlichen Privatgestüts
-  funktion_historisch: Retraite, Jagdquartier
-GUELTIG_AB: 1784
+  lage: malerisch im Körschtal, landschaftlich abweichend von Filderebene
+  charakter: naturnahe, lebenswert
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 274-ostfildern/028
-ENTITÄT: bauwerk
-BEZEICHNUNG: Amortempel
-ORTSTEIL_BEZUG: Scharnhausen
-QUELLE: https://www.ostfildern.de/historisches | Gemeinde-Webseite
+ID: 274-ostfildern/022
+ENTITÄT: stadtteil
+BEZEICHNUNG: Scharnhausen
+FACETTE: FREIZEIT
+QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beschreibung: Rest des früheren Englischen Gartens
-  referenz_bauwerk: bei Scharnhauser Schlössle
-  renovierung: September 1984 abgeschlossen
-  status: beliebtes Ausflugsziel
-GUELTIG_AB: 1784
+  attraktion: beliebter Wohnstandort für Spaziergänger und Naturfreunde
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 274-ostfildern/023
+ENTITÄT: schloss
+BEZEICHNUNG: Schlösschen Scharnhausen
+FACETTE: GESCHICHTE
+QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
+ORTSTEIL_BEZUG: Scharnhausen
+EIGENSCHAFTEN:
+  erbaut_datum: 1784
+  auftraggeber: Herzog Carl Eugen
+  stil: Lustschloss
+  garten: Englischer Garten mit Teichen, Gebäuden, Wildgehege
+  entwicklung: Keimzelle Königliches Privatgestüt
+  nutzung_historisch: Rückzugsort und Jagdquartier des Herzogs
+  nutzung_heute: Ausflugsziel, Privatbesitz
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1784
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 274-ostfildern/024
+ENTITÄT: bauwerk
+BEZEICHNUNG: Gestütgebäude und Amortempel Scharnhausen
+FACETTE: GESCHICHTE
+QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
+ORTSTEIL_BEZUG: Scharnhausen
+EIGENSCHAFTEN:
+  beschreibung: Erinnerung an Zeit des Königlichen Gestüts
+  bedeutung_fuer_ort: prägen den Charakter des Stadtteils
+  nutzung: beliebte Ausflugsziele
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 274-ostfildern/025
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Philipp Matthäus Hahn
+FACETTE: GESCHICHTE
+QUELLE: https://www.ostfildern.de/historisches | Gemeinde-Webseite
+ORTSTEIL_BEZUG: Scharnhausen
+EIGENSCHAFTEN:
+  geboren: 25. November 1739 in Scharnhausen
+  gestorben: 1790
+  titel: größter Sohn der Stadt
+  berufe: Pfarrer, Astronom, Ingenieur, Mechaniker
+  vater: Pfarrer in Scharnhausen
+  ausbildung: Privatunterricht (Latein, Griechisch, Hebräisch)
+  fachinteresse: Naturwissenschaften (mit 8 Jahren begonnen)
+  studium: 1756 Theologiestudium Tübingen, mit 20 Jahren abgeschlossen
+  geistliche_werke: mechanische, astronomische, chemische, alchimistische Schriften
+  karriere_erste_pfarrei: Onstmettingen (Nachfolger Vater)
+  erfindung: astronomische Uhren, Waagen, Uhren
+  bedeutung_wirtschaft: Grundstock Feinmechanikerindustrie
+  förderer: Herzog Carl Eugen (nannte ihn "Uhrmacher Gottes")
+  karriere_weitere: Kornwestheim, Echterdingen (zu großem Ruhm)
+  zitat_heimat: 1781 "mein Paradies bis ins fünfzehnte Jahr" über Scharnhausen
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1739
+GUELTIG_BIS: 1790
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 274-ostfildern/026
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Herzog Carl Eugen
+FACETTE: GESCHICHTE
+QUELLE: https://www.ostfildern.de/historisches | Gemeinde-Webseite
+ORTSTEIL_BEZUG: Scharnhausen
+EIGENSCHAFTEN:
+  gelebt: 1728-1793
+  charakter_beschreibung: schillernde Figur Landesgeschichte
+  bauwerk_errichtet: Schlösschen Scharnhausen 1784 (frühklassizistisch)
+  still_schloss: Säulenportikus
+  garten_errichtet: Englischer Garten (geschwungene Wege, pittoreske Teiche, Gebäude, Wildgehege)
+  lebensgefährtin: Franziska von Hohenheim
+  aufenthalte_scharnhausen: 1783-1788 mehr als 200 Mal
+  gebäude_nutzung: Retraite (Rückzugsort) und Jagdquartier
+  ergebnis_bau: Keimzelle Königliches Privatgestüt
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1728
+GUELTIG_BIS: 1793
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 274-ostfildern/027
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Charlotte Reihlen
+FACETTE: GESCHICHTE
+QUELLE: https://www.ostfildern.de/historisches | Gemeinde-Webseite
+ORTSTEIL_BEZUG: Kemnat
+EIGENSCHAFTEN:
+  gelebt: 1805-1868
+  titel: berühmteste Tochter Ostfilderns
+  vater: Wilhelm Mohl (Kemnater Pfarrer)
+  geburtsort: Kemnat (Pfarrhaus)
+  frühes_leben: erste 3 Jahre in Kemnat, dann Weissach bei Böblingen
+  ehemann: Friedrich Reihlen (wohlhabender Stuttgarter Kaufmann)
+  frühjahre: sorglos
+  wendepunkt: früher Tod zweites Sohn, pietistische Erweckung 1830
+  lebensstil_später: fast ärmlich
+  engagement: für Mädchen, Frauen, Arme
+  gründung_bildung: Hausunterricht (seit 1856) → Stuttgarter evangelisches Mörike-Gymnasium (ca. 500 Schülerinnen)
+  veröffentlichungen: Armengesangbuch, günstige Bibel
+  initiative: Gründung Stuttgarter Diakonissenanstalt (1854 Arbeitsbeginn)
+  kunstwerk_initiiert: Neufassung "Der breite und der schmale Weg"
+  kunstwerk_beschreibung: Chromolitheografie, breiter Weg zu Hölle, schmaler Weg zu Paradies
+  kunstwerk_verbreitung: einfach, günstig, Massenproduktion, in jedem pietischen Haushalt
+  kunstwerk_reichweite: weltweite Bekanntheit
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1805
+GUELTIG_BIS: 1868
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 274-ostfildern/028
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Bernhard Krol
+FACETTE: ALLTAG
+QUELLE: https://www.ostfildern.de/historisches | Gemeinde-Webseite
+ORTSTEIL_BEZUG: Kemnat
+EIGENSCHAFTEN:
+  gelebt: 1920 Berlin - 2013 Ostfildern-Kemnat
+  beruf: deutscher Komponist, Hornist
+  orchester: Radio-Sinfonieorchester Stuttgart (langjähriges Mitglied)
+  werke: Orchesterwerke, Kammermusik, Kirchenmusik
+  wohnort: Ostfildern
+  engagement_kirche: katholische Kirchengemeinde Kemnat (aktiv)
+  anliegen: musikalische Förderung Jugend, zeitgenössische Musik
+  nachlass: Bernhard-Krol-Wettbewerb
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1920
+GUELTIG_BIS: 2013
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 274-ostfildern/029
-ENTITÄT: bauwerk
-BEZEICHNUNG: Nellingen Barracks
-ORTSTEIL_BEZUG: Scharnhauser Park
+ENTITÄT: wettbewerb
+BEZEICHNUNG: Bernhard-Krol-Wettbewerb
+FACETTE: FREIZEIT
 QUELLE: https://www.ostfildern.de/historisches | Gemeinde-Webseite
+ORTSTEIL_BEZUG: Kemnat
 EIGENSCHAFTEN:
-  bezeichnung_alt: US-Kaserne
-  geschichte_fliegerhorst: 1938-1945 Fliegerhorst Reichsluftwaffe
-  geschichte_beschlagnahme: 1947 von USA beschlagnahmt
-  kaserne_gründung: 1951
-  funktion_1951: Mannschaftsquartiere, Offizierswohnungen, Werkstatt- und Versorgungsgebäude
-  ausbau_1969: Hauptquartier Instandhaltung, Transport, Munition, medizinische Versorgung, Nachschub VII. US-Korps
-  nutzungsende: November 1992
-  grund_nutzungsende: Abzug nach weltpolitischen Veränderungen (Fall der Mauer)
-  nachnutzung: zivile Entwicklung Scharnhauser Park
-  erinnerung: Zaunrest bewusst erhalten
-GUELTIG_AB: 1938
-GUELTIG_BIS: 1992
-IST_VERMUTLICH_AKTUELL: false
+  gründer_idee: Bürgerstiftung Ostfildern, Stadtverwaltung, Städtische Musikschule
+  zeitpunkt: alle zwei Jahre
+  teilnehmer: ambitionierte junge Musikerinnen und Musiker aus Landkreis Esslingen
+  fokus: zeitgenössische Musik
+  andenken_an: Bernhard Krol
+  ziel: neue Generationen inspirieren, künstlerisches Erbe bewahren
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 274-ostfildern/030
-ENTITÄT: kultureinrichtung
-BEZEICHNUNG: Theater An der Halle
-QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  bedeutung: prägt Stadtleben
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.6
----
-ID: 274-ostfildern/031
-ENTITÄT: veranstaltung
-BEZEICHNUNG: Drachenfest
-QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  charakterisierung: traditionsreich
-  bedeutung: prägt Stadtleben
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.6
----
-ID: 274-ostfildern/032
-ENTITÄT: veranstaltung
-BEZEICHNUNG: Nellinger Kirbe
+ENTITÄT: straße
+BEZEICHNUNG: Hindenburgstraße
+FACETTE: GESCHICHTE
+QUELLE: https://www.ostfildern.de/historisches | Gemeinde-Webseite
 ORTSTEIL_BEZUG: Nellingen
-QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  jahreszeit: Herbst
-  frequenz: jährlich
-  charakterisierung: Höhepunkt im Stadtleben
-  bestandteile: Markt, Musik, Bewirtung, Kirbelauf
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.7
----
-ID: 274-ostfildern/033
-ENTITÄT: partnergemeinde
-BEZEICHNUNG: Montluel
-QUELLE: https://www.ostfildern.de/stadtchronik | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  schwesterstadt_von: Ostfildern
-  verschwisterungsurkunde: 9. September 1978
-  kontakte_seit: 1974
-  erste_feier: Mai 1978 in Montluel
-GUELTIG_AB: 1978
+  benennung_datum: 2. Mai 1933
+  benennung_kontext: zeitgleich mit Umbenennung Otto-Schuster-Str. in Adolf-Hitler-Str.
+  person_benannt_nach: Paul von Hindenburg
+  person_rolle: deutsches Staatsoberhaupt (von Volk direkt gewählt), militärisch
+  person_rolle_problematisch: ernannte 1933 Adolf Hitler zum Reichskanzler
+  bewertung_heute: von Teil Bevölkerung kritisch beurteilt
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 274-ostfildern/034
-ENTITÄT: gedenkort
-BEZEICHNUNG: Erinnerung Sadri Berisha
-ORTSTEIL_BEZUG: Kemnat
-QUELLE: https://www.ostfildern.de/historisches | Gemeinde-Webseite
+ID: 274-ostfildern/031
+ENTITÄT: kunstwerk
+BEZEICHNUNG: Kunstwerk Sol LeWitt
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
 EIGENSCHAFTEN:
-  anlass: Mord Kosovo-Albaner Sadri Berisha (ausländerfeindliche Motivation)
-  datum: 8. Juli 1992
-  spuren: tiefe Spuren im kollektiven Gedächtnis
-  gedenkveranstaltungen: ja
-  demonstrationen: drei Demonstrationen durchgeführt (erste 300 Personen, zweite Schweigemarsch, dritte mit Sachbeschädigungen)
-  traueranzeige: über 1000 Unterschriften
-  spenden: 20000 Mark für Familien Opfer
-GUELTIG_AB: 1992
+  künstler: Sol LeWitt (amerikanisch)
+  jahr: 1992
+  material: weiße Backsteinmauern
+  form: 4 Gruppierungen (1-4 Mauern pro Gruppierung)
+  symbolik: Zusammenwachsen der (damals noch) vier Stadtteile
+  standorte: Ruit (2: Richtung Kemnat, Scharnhausen), Nellingen, Scharnhausen
+  bewertung_bevölkerung: teilweise umstritten
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 274-ostfildern/035
-ENTITÄT: veranstaltung
-BEZEICHNUNG: Stadttag
-QUELLE: https://www.ostfildern.de/stadtchronik | Gemeinde-Webseite
+ID: 274-ostfildern/032
+ENTITÄT: denkmal
+BEZEICHNUNG: Zaunrest Nellingen Barracks
+FACETTE: GESCHICHTE
+QUELLE: https://www.ostfildern.de/historisches | Gemeinde-Webseite
+ORTSTEIL_BEZUG: Scharnhauser Park
 EIGENSCHAFTEN:
-  beschreibung: erstes Stadtfest
-  datum: 18. Juni 1976
-  dauer: viertägig
-  motto: "Lernen Sie Ihre Nachbarn kennen, besuchen Sie die anderen Stadtteile"
-GUELTIG_AB: 1976
+  beschreibung: Teil ehemaliges Zaun US-Kaserne Nellingen Barracks
+  erhalt_bewusst: ja
+  grund_erhalt: Erinnerung an Militärgeschichte
+  kasernen_geschichte_früh: 1938-1945 Fliegerhorst Reichsluftwaffe
+  kasernen_geschichte_usa: 1947 US-Streitkräfte beschlagnahmt, 1951 Kaserne "Nellingen Barracks"
+  kasernen_geschichte_expansion: 1969 zum Hauptquartier VII. US-Korps ausgebaut
+  kasernen_geschichte_ende: November 1992 Militärische Nutzung endete, US-Abzug
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 274-ostfildern/033
+ENTITÄT: verbrechen
+BEZEICHNUNG: Ermordung Sadri Berisha
+FACETTE: GESCHICHTE
+QUELLE: https://www.ostfildern.de/historisches | Gemeinde-Webseite
+ORTSTEIL_BEZUG: Kemnat
+EIGENSCHAFTEN:
+  opfer_name: Sadri Berisha
+  opfer_herkunft: Kosovo-Albaner
+  opfer_alter: 55 Jahre
+  opfer_alter_deutschland: 21 Jahre
+  opfer_charakter: ruhig, fleißig, freundlich, gesellig
+  opfer_arbeit: Tiefbaufirma Ostfildern
+  opfer_unterstützung_familie: Verdienst für Familie in Heimat
+  datum: 8. Juli 1992 (Nacht zum 8.7.)
+  ort: Arbeiterwohnheim Industriegebiet Kemnat
+  grund: ausländerfeindliches Motiv
+  täter_anzahl: 7 Tatverdächtige
+  täter_beschreibung: Brüderpaar lokal bekannt, Verbindungen zu Rechtsradikalismus
+  täter_opfer_zweite: Sahit E. (Zimmergenosse, schwer verletzt, überlebte)
+  ermittlungen: Polizeidirektion Esslingen (35-köpfige Sonderkommission)
+  ermittlungen_nebenführ: lokale rechtsradikale Szene zuerst ausgeschlossen (Alibis)
+  anklage_datum: Dezember 1992
+  anklage_vorwürfe: 2 Hauptangeklagte wegen Mord und versuchter Mord
+  anklage_hauptangeklagte: Brüderpaar Thomas und Roland W.
+  hauptangeklagte_hintergrund: schwierige Kindheit, Erziehungsheim, Thomas W. mehrfach Körperverletzung verurteilt
+  urteil_thomas_w: lebenslange Freiheitsstrafe
+  urteil_hauptangeklagter_2: 9 Jahre Jugendstrafe
+  urteil_mitangeklagte: 6 Monate bis 7 Jahre (Körperverletzung mit Todesfolge, Beihilfe)
+  reaktion_stadt: Demonstration, Traueranzeige (1000+ Unterschriften), Spenden (20.000 Mark)
+  bedeutung_stadt: tiefe Spuren Gedächtnis, Mahnung und Erinnerung
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1992
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 274-ostfildern/034
+ENTITÄT: verein
+BEZEICHNUNG: Verein Altenhilfe Ostfildern
+FACETTE: GESCHICHTE
+QUELLE: https://www.ostfildern.de/mitteilung/Verein-Altenhilfe-Ostfildern-loest-sich-auf-article7411 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung_ziel: Bau Samariterstift Ruit
+  gründung_leistung: Sammlung 1 Million DM
+  aktivitäten: Unterstützung ältere Menschen, Projekte Altenhilfe, Wohngemeinschaft "Zusammenhalt" Nellingen
+  aktivitäten_besonderes: Benefizessen (festes Bestandteil)
+  unterstützer: Liselotte Gradmann (Gradmann-Stiftung)
+  beschluss_auflösung: 11. November 2026
+  auflösung_datum: 31. März 2027
+  grund_auflösung: Mitgliederzahlen und Spenden rückläufig, Kosten steigen, schwierig neue Mitglieder
+  letztes_benefizessen: 19. Februar 2027
+  vermögen_verwendung_nach_auflösung: Hilfe ältere Menschen in Ostfildern
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 2027
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 274-ostfildern/035
+ENTITÄT: theater_kulturzentrum
+BEZEICHNUNG: An der Halle
+FACETTE: FREIZEIT
+QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
+ORTSTEIL_BEZUG: Nellingen
+EIGENSCHAFTEN:
+  beschreibung: traditionsreiche Einrichtung
+  lokation: Nellinger Ortsmitte
+  charakter: prägend für Stadtleben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 274-ostfildern/036
-ENTITÄT: stadtwappen
-QUELLE: https://www.ostfildern.de/stadtchronik | Gemeinde-Webseite
+ENTITÄT: event
+BEZEICHNUNG: Drachenfest
+FACETTE: FREIZEIT
+QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  verleihung_datum: 22. Dezember 1976
-  verleihung_durch: Regierungspräsident Roemer
-  bezug: Symbol der Stadtwerdung
-GUELTIG_AB: 1976
+  beschreibung: traditionsreiche Veranstaltung
+  charakter: prägend für Stadtleben
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 274-ostfildern/037
-ENTITÄT: infrastruktur
-BEZEICHNUNG: KuBinO
-ORTSTEIL_BEZUG: Nellingen
-QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
+ENTITÄT: event
+BEZEICHNUNG: Flammende Sterne
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
 EIGENSCHAFTEN:
-  bestandteile: Stadthalle, Bibliothek, Bildungsangebote
+  typ: internationales Feuerwerksfestival
+  dauer: 3 Tage
+  zeitpunkt: August
+  beginn: 2003
+  teilnehmer: weltbeste Pyrotechniker
+  bestandteile: Musikfeuerwerke, Rahmenprogramm
+  besucher: zehntausende jährlich
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.7
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 274-ostfildern/038
-ENTITÄT: sportanlage
-BEZEICHNUNG: Landessportschule Ruit
-ORTSTEIL_BEZUG: Ruit
-QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
+ENTITÄT: event
+BEZEICHNUNG: Nellinger Maitreff
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+ORTSTEIL_BEZUG: Nellingen
 EIGENSCHAFTEN:
-  lage: Zinsholz
-  bedeutung: trägt zu Sportangebot der Stadt bei
+  zeitpunkt: Mai
+  häufigkeit: jährlich
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.7
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 274-ostfildern/039
-ENTITÄT: sportanlage
-BEZEICHNUNG: Talwiesen
+ENTITÄT: event
+BEZEICHNUNG: Ruiter Kirbe
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
 ORTSTEIL_BEZUG: Ruit
-QUELLE: https://www.ostfildern.de/stadtchronik | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  eröffnung: 28. Juni 1975
+  zeitpunkt: Oktober
+  häufigkeit: jährlich
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 274-ostfildern/040
-ENTITÄT: einrichtung
-BEZEICHNUNG: Kleinkunstreihe Nachtstudio
-QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
+ENTITÄT: event
+BEZEICHNUNG: Kemnater Kirbe
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+ORTSTEIL_BEZUG: Kemnat
 EIGENSCHAFTEN:
-  beschreibung: prägt Stadtleben kulturell
+  zeitpunkt: Oktober
+  häufigkeit: jährlich
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.6
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 274-ostfildern/041
-ENTITÄT: garten
-BEZEICHNUNG: Gartentraum
-QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
+ENTITÄT: event
+BEZEICHNUNG: Weihnachtsmärkte
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
 EIGENSCHAFTEN:
-  lage: Bürgergärten
-  bedeutung: prägt Stadtleben
+  zeitpunkt: Dezember
+  häufigkeit: jährlich
+  standorte: Nellingen (seit 1981), Ruit (seit 1985), Scharnhausen (seit 1996)
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.6
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 274-ostfildern/042
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Stadtbahn Stuttgart
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+EIGENSCHAFTEN:
+  haltestellen_ostfildern: 7
+  linien: U6, U15
+  verbindung: Stuttgart
+  seit: 2000
+  strecke: Ruit, Scharnhauser Park, Nellingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 274-ostfildern/043
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Busverkehr Filderexpress
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+EIGENSCHAFTEN:
+  linien_früher: 119, 120, 122, 131 (END bis 2015)
+  linien_ssb: 35, 73
+  operator_früher: END Verkehrsgesellschaft (bis 2015)
+  operator_jetzt: GR Omnibus (seit 1. Januar 2016)
+  markenname: Filderexpress
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 274-ostfildern/044
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Körschtalviadukt
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+EIGENSCHAFTEN:
+  einweihung: 1995
+  funktion: Ortsumgehung Nellingen
+  überquert: Körsch-Tal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 274-ostfildern/045
+ENTITÄT: schule
+BEZEICHNUNG: Heinrich-Heine-Gymnasium
+FACETTE: INFRA
+QUELLE: https://www.ostfildern.de/stadtchronik | Gemeinde-Webseite
+ORTSTEIL_BEZUG: Nellingen
+EIGENSCHAFTEN:
+  fertigstellung: 1976
+  einweihung_offiziell: September 1977 (13 Monate nach Unterrichtsbeginn)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 274-ostfildern/046
+ENTITÄT: schule
+BEZEICHNUNG: Otto-Hahn-Gymnasium
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: zweites Gymnasium
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 274-ostfildern/047
+ENTITÄT: schule
+BEZEICHNUNG: Realschule Riegelhof
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+ORTSTEIL_BEZUG: Nellingen
+EIGENSCHAFTEN:
+  name_vollständig: Riegelhofschule Realschule Nellingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 274-ostfildern/048
+ENTITÄT: schule
+BEZEICHNUNG: Lindenschule
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+ORTSTEIL_BEZUG: Parksiedlung
+EIGENSCHAFTEN:
+  typ: Förderschule
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 274-ostfildern/049
+ENTITÄT: sporteinrichtung
+BEZEICHNUNG: Landessportschule Ruit / Sport- und Jugendleiterschule Nellingen/Ruit
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+ORTSTEIL_BEZUG: Ruit
+EIGENSCHAFTEN:
+  gründung: 1948
+  gründung_name_original: Jugend- und Sportleiterschule Ruit
+  name_heute: Sport- und Jugendleiterschule Nellingen/Ruit
+  zweck: Zentrum für Leistungs- und Spitzensport, Ausbildung, Talentförderung
+  schwerpunkt_besonderheit: nationaler und internationaler Fußball
+  nutzer: Nationalmannschaften, deutsche U-15- bis U-21-Mannschaften, Bundesligavereine
+  trainingslager: zahlreich durchgeführt
+  status: Bundesstützpunkt Trampolin, Außenstelle Olympiastützpunkt Stuttgart, Landesleistungszentrum Boxsport
+  training_weitere_sportarten: Gewichtheben, Basketball, Volleyball, Beach-Volleyball, American Football, Bogenschießen, Badminton
+  angebot_sonstiges: Turntalentschule, Lehrkräftezentrum, Fußball-Trainerlizenz-Kurse
+  gelände_größe: 16,5 Hektar
+  gelände_charakter: parkähnlich
+  bauten: Sporthallen, Außenanlagen (Rasenplätze, Kunstrasenplatz, Minispielfeld), Seminarräume, 4 Unterkunftshäuser
+  unterbringung: 110+ Ein- und Zweibettzimmer
+  partner: Deutscher Olympischer Sportbund, Deutscher Fußball-Bund, Auswärtiges Amt
+  kapazität_übernachtungen: 43000 pro Jahr
+  rang: eine der größten Sportschulen Deutschlands
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 274-ostfildern/050
+ENTITÄT: unternehmen
+BEZEICHNUNG: MairDumont
+FACETTE: ALLTAG
+QUELLE: https://www.ostfildern.de/stadtportrait | Gemeinde-Webseite
+ORTSTEIL_BEZUG: Kemnat
+EIGENSCHAFTEN:
+  branche: Druck- und Verlagswesen
+  status: größter deutscher Reiseverlag
+  tochterunternehmen: Baedeker-Verlag, Falk-Verlag
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 274-ostfildern/051
+ENTITÄT: unternehmen
+BEZEICHNUNG: Schwabenverlag
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+EIGENSCHAFTEN:
+  branche: Verlag
+  besonderheit: deutsche Ausgabe L'Osservatore Romano (vatikanische Zeitung)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 274-ostfildern/052
+ENTITÄT: unternehmen
+BEZEICHNUNG: Festo
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+ORTSTEIL_BEZUG: Scharnhausen
+EIGENSCHAFTEN:
+  branche: Automatisierungstechnik
+  bau_technologiefabrik: 2014
+  investition: 70 Millionen Euro
+  besonderheit: Lernfabrik
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 274-ostfildern/053
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesautobahn 8
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+EIGENSCHAFTEN:
+  route: Stuttgart-Ulm
+  lage_zu_ostfildern: südlich vorbei
+  anschlussstelle: Esslingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 274-ostfildern/054
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Flughafen Stuttgart
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+EIGENSCHAFTEN:
+  lage: südwestlich Ostfildern
+  landebahnlage: Osten teilweise auf Scharnhauser Gemarkung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 274-ostfildern/055
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Kläranlage Körschtal
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+ORTSTEIL_BEZUG: Nellingen
+EIGENSCHAFTEN:
+  funktion: Abwasserreinigung
+  lage: Körschtal bei Nellingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 274-ostfildern/056
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Kläranlage Plieningen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+ORTSTEIL_BEZUG: Kemnat
+EIGENSCHAFTEN:
+  funktion: Abwasserreinigung Kemnat
+  lage: auf Kemnater Gemarkung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 274-ostfildern/057
+ENTITÄT: event
+BEZEICHNUNG: Landesgartenschau 2002
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+ORTSTEIL_BEZUG: Scharnhauser Park
+EIGENSCHAFTEN:
+  jahr: 2002
+  region: Baden-Württemberg
+  bedeutung_fuer_ort: gastgeber, infrastruktur-impuls
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 2002
+GUELTIG_BIS: 2002
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 274-ostfildern/058
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Montluel
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+EIGENSCHAFTEN:
+  land: Frankreich
+  since: 1978
+  verschwisterungsurkunde: 9. September 1978
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 274-ostfildern/059
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Poltawa
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+EIGENSCHAFTEN:
+  land: Ukraine
+  seit: 1988
+  besonderheit: gemeinsame Partnerschaft mit Filderstadt und Leinfelden-Echterdingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 274-ostfildern/060
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Mirandola
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+EIGENSCHAFTEN:
+  land: Italien
+  seit_kontakt: 1987/88
+  seit_offiziell: 2002
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 274-ostfildern/061
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Hohenems
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+EIGENSCHAFTEN:
+  land: Österreich
+  seit_kontakt: 1988
+  seit_offiziell: 2009
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 274-ostfildern/062
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Reinach
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+EIGENSCHAFTEN:
+  land: Schweiz
+  typ: Freundschaft (nicht offizielle Partnerschaft)
+  seit: 1965
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 274-ostfildern/063
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Radebeul
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+EIGENSCHAFTEN:
+  land: Deutschland
+  typ: Freundschaft (nicht offizielle Partnerschaft)
+  seit: 1990
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 274-ostfildern/064
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Bierawa
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Ostfildern | Wikipedia
+EIGENSCHAFTEN:
+  land: Polen
+  typ: Freundschaft (nicht offizielle Partnerschaft)
+  seit: 1992
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 274-ostfildern/065
+ENTITÄT: kunstwerk
+BEZEICHNUNG: Der breite und der schmale Weg
+FACETTE: FREIZEIT
+QUELLE: https://www.ostfildern.de/historisches | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  initiator: Charlotte Reihlen
+  neufassung: von Reihlen
+  darstellung_motiv: breiter Weg zu Hölle, schmaler Weg zu Paradies
+  form: Chromolitheografie
+  herstellung: einfach, günstig, Massenproduktion
+  verbreitung: in jedem pietischen Haushalt
+  reichweite: weltweite Bekanntheit
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95

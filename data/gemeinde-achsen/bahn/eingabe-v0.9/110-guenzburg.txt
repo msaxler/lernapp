@@ -1,0 +1,925 @@
+ZIELORT: Günzburg (Stadt)
+LAGE: 21 km östlich von Ulm (Luftlinie, Ortsmitte zu Stadtmitte)
+ARTIKEL: Günzburg
+
+GRUNDDATEN:
+  landkreis: Günzburg  [dewiki Infobox]
+  bundesland: Bayern  [dewiki Infobox]
+  einwohner: 21.291  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 55,4  [Wikidata P2046; Altbestand staedte.json]
+  dichte_ew_km2: 384  [berechnet aus Einwohner und Fläche]
+  kfz: GZ (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 470 | 465  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json; Altbestand geo.sqlite (GeoNames 2913555)]
+  naechste_grossstadt: Ulm, 21 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  km_landeshauptstadt: München, 103 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json)]
+  bahnhof: Günzburg  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  plz: 89312  [Wikidata P281]
+  vorwahl: 08221  [Wikidata P473]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: CSU 35,6 %, AfD 22,9 %, SPD 12,3 %, GRÜNE 9 %, Die Linke 5,9 %; Wahlbeteiligung 78,5 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 84,3 % im Bundesland (Ort 78,5 %, Abstand 5,8 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+  buergermeister: Michael Jahn (SPD) — AKTUALITÄT NICHT GEPRÜFT  [dewiki Infobox, Stand 2026-10-08]
+  partnerstaedte: Neustadt in Sachsen, Lannion, Šternberk  [Wikidata P190]
+
+ZEUGEN (OpenStreetMap, Gemeindegrenze; belegt nur, dass es die Sache gibt):
+  Kultur: Pfarrzentrum Reisensburg
+  Kultur: BiiGZ
+  Kultur: 85: LEGO Studios
+  Freizeit: Miniland
+  Freizeit: Fidla
+  Freizeit: 15: Hyundai Legoland Fahrschule
+  Freizeit: 17: Power Builder
+  Freizeit: 12: Flughafen
+  Freizeit: 14: Hyundai Legoland Junior Fahrschule
+  Freizeit: 31: Legoland Express
+  Freizeit: 18: Lego Fabrik
+  Museum: Heimatmuseum und Stadtarchiv Günzburg
+  Museum: Besenwelten
+  Museum: Fliegerhorstmuseum Leipheim
+  Bildung: Berufsfachschule für Pflege
+  Burg/Denkmal: St. Ulrich
+  Burg/Denkmal: Gedenken an die Opfer des KZ-Arztes Josef Mengele
+  Burg/Denkmal: Station I
+  Burg/Denkmal: Station II
+  Burg/Denkmal: Station III
+  Burg/Denkmal: Station IV
+  Burg/Denkmal: Station V
+  Burg/Denkmal: Station VI
+  Bahnhof: Günzburg
+  Bahnhof: Wasserburg (Günz)
+  Natur: Wirts Weiher
+  Aussicht: 28: Lego Friends Fotopoint
+  Aussicht: 37: Burgbühne Fotopoint
+  Aussicht: 44: Aussichtsturm
+  Sportstätte: Legoland Bowling (10pin)
+  Sportstätte: Sportschule Gürel (taekwondo;jiu-jitsu;karate)
+  Sportstätte: Rebayhalle (multi)
+  Sportstätte: Bavaria Kart (karting)
+  Sportstätte: Bavaria Kart (Außenbahn) (karting)
+  Sportstätte: Waldbad (swimming)
+  Gewässer: Günz
+  Gewässer: Nau
+  Betrieb: ARKEMA GmbH
+  Betrieb: RIG Karkassen GmbH
+  Betrieb: Gewerbegebiet Donauried
+  Betrieb: Prinz-Eugen-Park
+  Betrieb: Deffingen West
+  Betrieb: Deffingen Ost
+  Betrieb: W.u.H. Küchle GmbH & Co. KG
+  Betrieb: Anton Baumann Gemüsesteigen
+  Brauerei/Winzer: Radbrauerei Gebr. Bucher GmbH & Co. KG
+  Klinik: Bezirkskrankenhaus Günzburg
+  Klinik: Kreiskrankenhaus Günzburg
+  Klinik: 46: Erste-Hilfe-Station mit Defibrillator/AED
+  Schutzgebiet: Gundelfinger Moos (seit 1983)
+  Schutzgebiet: Nauwald (seit 1982)
+  Schutzgebiet: Leipheimer Moos (seit 1992)
+  Schutzgebiet: Donauhänge und Auen zwischen Leipheim und Offingen (seit 2006)
+  Schutzgebiet: Topflet und Obere Aschau (seit 2013)
+  Radweg: Günztal-Radweg (88 km)
+  Wanderweg: DonAUwald-Premiumwanderweg (59 km)
+
+PLAN:
+  Karte 1: FACETTE FREIZEIT (Ersatz: ALLTAG), Geschichte, A, wahre Option an Stelle 2
+  Karte 2: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 3
+  Karte 3: FACETTE ALLTAG (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 4
+  Karte 4: FACETTE LAGE (Ersatz: GESCHICHTE), Geschichte, A, wahre Option an Stelle 1
+  Karte 5: FACETTE INFRA (Ersatz: LAGE), Geschichte, A, wahre Option an Stelle 2
+  Karte 6: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, B, Lüge an Stelle 1
+  Karte 7: FACETTE POLITIK, Klassiker, EIGENSCHAFT wahl_btw25: Wahlbeteiligung in Prozent – AUFFÄLLIG: 78,5 % gegen 84,3 % im Bundesland; als Vergleich fragen, Spannen um den Landeswert legen; C, wahre Spanne an Stelle 4
+  Zusatzkarten 8 bis 10 (nur wenn FAKTEN es hergeben): je ein weiteres Charakteristikum, Facette frei, Familie A, B oder D, auf einem bisher ungenutzten Fakt; Stelle der Lösung frei, aber anders als bei der Karte davor
+
+LETZTER_PIN: Leipheim (Stadt)
+  landkreis: Günzburg  [dewiki Infobox]
+  einwohner: 7385  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 32,15 | 32,16  [Wikidata P2046; Altbestand staedte.json]
+  kfz: GZ (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 470 | 471  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json; Altbestand geo.sqlite (GeoNames 2879150)]
+  naechste_grossstadt: Ulm, 18 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  bahnhof: Leipheim  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: CSU 30,1 %, AfD 29,5 %, SPD 11,8 %, GRÜNE 8,6 %, Die Linke 6,5 %; Wahlbeteiligung 81,5 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 84,3 % im Bundesland (Ort 81,5 %, Abstand 2,8 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+
+FAHRT: Wiehre, Waldsee, Altstadt, Stühlinger, Neuburg, Herdern, Zähringen, Brühl, Oberau, Haslach, Sankt Georgen, Vauban, Weingarten, Betzenhausen, Mooswald, Landwasser, Lehen, Rieselfeld, Dietenbach, Opfingen, Tiengen, Munzingen, Waltershofen, Ebnet, Littenweiler, Kappel, Merzhausen, Au, Horben, Günterstal, Ebringen, Schallstadt, Bad Krozingen, Staufen, Heitersheim, Müllheim, Waldkirch, Hochdorf, Gundelfingen, Denzlingen, Glottertal, March, Umkirch, Gottenheim, Merdingen, Bötzingen, Eichstetten, Vörstetten, Reute, Teningen, Bahlingen, Riegel, Endingen, Ihringen, Vogtsburg, Oberrotweil, Achkarren, Burkheim, Bischoffingen, Bickensohl, Oberbergen, Schelingen, Sasbach, Leiselheim, Wyhl, Forchheim, Breisach, Gündlingen, Niederrimsingen, Oberrimsingen, Kirchzarten, Stegen, St. Peter, St. Märgen, Oberried, Buchenbach, Höllental, Hinterzarten, Breitnau, Titisee, Titisee-Neustadt, Feldberg, Schluchsee, Lenzkirch, Eisenbach, Friedenweiler, Löffingen, Bräunlingen, Hüfingen, Donaueschingen, Bad Dürrheim, Villingen-Schwenningen, Tuningen, Rottweil, Oberndorf am Neckar, Sulz am Neckar, Empfingen, Horb am Neckar, Eutingen im Gäu, Bondorf, Gäufelden, Herrenberg, Kayh, Altingen, Breitenholz, Entringen, Pfäffingen, Poltringen, Reusten, Ammerbuch, Tübingen, Unterjesingen, Hagelloch, Weststadt, Waldhäuser Ost, Bebenhausen, Lustnau, Pfrondorf, Südstadt, Derendingen, Weilheim, Kilchberg, Bühl, Hirschau, Dettenhausen, Kirchentellinsfurt, Kusterdingen, Gomaringen, Dußlingen, Wurmlingen, Rottenburg am Neckar, Starzach, Emmendingen, Kenzingen, Herbolzheim, Ringsheim, Rust, Ettenheim, Mahlberg, Kippenheim, Lahr, Friesenheim, Hohberg, Offenburg, Appenweier, Renchen, Achern, Ottersweier, Bühl, Sinzheim, Baden-Baden, Rastatt, Muggensturm, Durmersheim, Ettlingen, Karlsruhe, Weingarten, Stutensee, Graben-Neudorf, Waghäusel, Hockenheim, Schwetzingen, Mannheim, Ladenburg, Weinheim, Laudenbach, Heppenheim, Bensheim, Zwingenberg, Seeheim-Jugenheim, Darmstadt, Langen, Neu-Isenburg, Frankfurt am Main, Rüsselsheim, Weiterstadt, Groß-Gerau, Bischofsheim, Mainz, Wiesbaden, Walluf, Eltville am Rhein, Oestrich-Winkel, Geisenheim, Rüdesheim am Rhein, Lorch, Kaub, St. Goarshausen, Kestert, Kamp-Bornhofen, Osterspai, Braubach, Lahnstein, Vallendar, Andernach, Weißenthurm, Koblenz, Rhens, Spay, Boppard, St. Goar, Oberwesel, Bacharach, Niederheimbach, Trechtingshausen, Bingen, Ingelheim, Alzey, Bodenheim, Nackenheim, Nierstein, Oppenheim, Guntersblum, Osthofen, Worms, Frankenthal, Ludwigshafen, Speyer, Landau, Bruchsal, Knittlingen, Maulbronn, Illingen, Vaihingen an der Enz, Ludwigsburg, Karlsbad, Remchingen, Pforzheim, Niefern-Öschelbronn, Wurmberg, Heimsheim, Rutesheim, Leonberg, Sindelfingen, Leinfelden-Echterdingen, Stuttgart, Esslingen am Neckar, Ostfildern, Denkendorf, Wendlingen am Neckar, Plochingen, Kirchheim unter Teck, Weilheim an der Teck, Aichelberg, Ebersbach an der Fils, Uhingen, Göppingen, Eislingen/Fils, Süßen, Gingen an der Fils, Kuchen, Gruibingen, Mühlhausen im Täle, Drackenstein, Geislingen an der Steige, Merklingen, Nellingen, Amstetten, Dornstadt, Ulm, Neu-Ulm, Elchingen, Nersingen, Leipheim, Günzburg, Offingen, Burgau, Jettingen-Scheppach, Zusmarshausen, Horgau, Dinkelscherben, Adelsried, Gessertshausen, Diedorf, Neusäß, Gersthofen, Augsburg, Friedberg, Kissing, Mering, Dasing, Adelzhausen, Odelzhausen, Althegnenberg, Mammendorf, Mammendorf, Maisach, Sulzemoos, Bergkirchen, Olching, Gröbenzell, Dachau, Karlsfeld, Pasing, München, Geisingen, Immendingen, Engen, Singen, Radolfzell am Bodensee, Stockach, Bodman-Ludwigshafen, Überlingen, Uhldingen-Mühlhofen, Meersburg, Friedrichshafen, Eriskirch, Langenargen, Kressbronn am Bodensee, Nonnenhorn, Wasserburg (Bodensee), Lindau, Sigmarszell, Hergatz, Wangen im Allgäu, Leutkirch im Allgäu, Aitrach, Memmingen, Mindelheim, Türkheim, Bad Wörishofen, Buchloe, Igling, Landsberg am Lech, Greifenberg, Inning am Ammersee, Wörthsee, Gilching, Germering, Eching, Neufahrn bei Freising, Hallbergmoos, Freising, Moosburg an der Isar, Allershausen, Kranzberg, Würzburg, Veitshöchheim, Thüngersheim, Zellingen, Himmelstadt, Karlstadt, Gemünden am Main, Lohr am Main, Partenstein, Heigenbrücken, Laufach, Hösbach, Goldbach, Aschaffenburg, Kahl am Main, Großkrotzenburg, Hanau, Maintal, Offenbach am Main, Kist, Helmstadt, Marktheidenfeld, Wertheim, Weibersbrunn, Stockstadt am Main, Seligenstadt, Obertshausen, Kelsterbach, Raunheim, Niedernhausen, Idstein, Hünfelden, Limburg an der Lahn, Elz, Diez, Montabaur, Heiligenroth, Ransbach-Baumbach, Höhr-Grenzhausen, Bad Breisig, Sinzig, Remagen, Bonn, Bornheim, Brühl, Hürth, Köln, Leverkusen, Langenfeld, Düsseldorf, Ratingen, Duisburg, Mülheim an der Ruhr, Essen, Gelsenkirchen, Bochum, Dortmund, Kamen, Hamm, Ahlen, Oelde, Rheda-Wiedenbrück, Gütersloh, Bielefeld, Herford, Löhne, Bad Oeynhausen, Porta Westfalica, Minden, Bückeburg, Stadthagen, Haste, Wunstorf, Seelze, Hannover, Lehrte, Uetze, Meinersen, Leiferde, Gifhorn, Calberlah, Wolfsburg, Oebisfelde-Weferlingen, Miesterhorst, Mieste, Solpke, Gardelegen, Jävenitz, Uchtspringe, Vinzelberg, Stendal, Staffelde, Tangermünde, Hämerten, Schönhausen, Großwudicke, Rathenow, Nennhausen, Wustermark, Dallgow-Döberitz, Falkensee, Berlin, Spandau, Moabit, Mitte, Friedrichshain, Runkel, Weilburg, Löhnberg, Leun, Solms, Wetzlar, Lahnau, Gießen, Reiskirchen, Grünberg, Homberg (Ohm), Alsfeld, Kirchheim, Niederaula, Bad Hersfeld, Friedewald, Wildeck, Gerstungen, Herleshausen, Eisenach, Waltershausen, Gotha, Nesse-Apfelstädt, Weimar, Jena, Stadtroda, Hermsdorf, Eisenberg, Weißenfels, Bad Dürrenberg, Schkeuditz, Landsberg, Dessau-Roßlau, Coswig (Anhalt), Niemegk, Beelitz, Michendorf, Potsdam, Werder (Havel), Groß Kreutz, Brandenburg an der Havel, Kirchmöser, Wusterwitz, Genthin, Güsen, Burg, Möser, Biederitz, Magdeburg, Niederndodeleben, Eilsleben, Marienborn, Helmstedt, Süpplingen, Königslutter am Elm, Braunschweig, Vechelde, Peine, Rheinbrohl, Leubsdorf, Unkel, Erpel, Bad Honnef, Königswinter, Troisdorf, Neustadt (Wied), Windhagen, Vettelschoß, Asbach, Hennef, Sankt Augustin, Siegburg, Lohmar, Rösrath, Leichlingen, Solingen, Hilden, Haan, Erkrath, Mettmann, Wülfrath, Wuppertal, Velbert, Heiligenhaus, Hattingen, Heisingen, Neuwied, Altwied, Rengsdorf, Niederbieber, Segendorf, Datzeroth, Niederbreitbach, Oberbieber, Melsbach, Hardert, Ehlscheid, Kurtscheid, Roßbach, Hausen (Wied), Bonefeld, Straßenhaus, Oberhonnefeld-Gierend, Willroth, Horhausen, Hümmerich, Krunkel, Breitscheid, Kloster Marienhaus, Wolfenacker, Kupferdreh, Überruhr, Bergerhausen, Rellinghausen, Stadtwald, Fischlaken, Werden, Burgaltendorf, Steele, Byfang, Rüttenscheid, Bredeney, Huttrop, Kettwig, Schuir, Heidhausen, Haarzopf, Margarethenhöhe, Südostviertel, Freisenbruch, Langenhagen, Isernhagen, Burgwedel, Adelheidsdorf, Celle, Hambühren, Winsen (Aller), Wietze, Nienhagen, Wathlingen, Wienhausen, Lachendorf, Eschede, Bergen, Südheide, Faßberg
+
+FAKTEN (Zielort Günzburg):
+ID: 110-guenzburg/001
+ENTITÄT: ort
+BEZEICHNUNG: Günzburg
+FACETTE: LAGE | GESCHICHTE | ALLTAG | FREIZEIT | INFRA | POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ist_kreisstadt: true
+  einwohner: 21526
+  einwohner_datum: 2026-06-30
+  status: Große Kreisstadt
+  lage_bundesland: Bayern
+  lage_regierungsbezirk: Schwaben
+  lage_landkreis: Günzburg
+  verkehrslage: an Autobahn A8 zwischen München und Stuttgart
+  entfernung_muenchen: ca. 30 Minuten Autofahrt
+  entfernung_augsburg: ca. 30 Minuten Autofahrt
+  entfernung_ulm: ca. 30 Minuten Autofahrt
+  entfernung_stuttgart: ca. 30 Minuten Autofahrt
+  hoehenlage_min: 440 m
+  hoehenlage_max: 517 m
+  flaechengroesse: 5541 ha
+  waldfläche: 822 ha
+  landwirtschaftsfläche: 2998 ha
+  wasserfläche: 377 ha
+  erholungsfläche: 174 ha
+  gemarkungen: 8
+  flurstücke: 16103
+  bedeutung_fuer_ort: Tourismus-Standort durch LEGOLAND, Oberzentrum der Region Donau-Iller
+  ist_fairtrade_stadt: true
+  gueltig_ab_fairtrade: 2014
+  namenherkunft: von indogermanisch *gheu (gießen, wasserreicher Fluss), römisch Gontia/Guntia, keltische Fluss-Göttin Gôntia
+  beschreibung: liegt an Mündungen von Günz und Nau in die Donau
+GUELTIG_AB: 1065
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 110-guenzburg/002
+ENTITÄT: freizeitpark
+BEZEICHNUNG: LEGOLAND
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eroeffnung: 2002-05-17
+  standort: weltweit vierter Park der Firma LEGO
+  besucher_jaehrlich: 1900000
+  besucher_datum: 2026
+  bedeutung_fuer_ort: Leitprojekt für Tourismus und Wirtschaftsentwicklung, Trendwende für Stadt, Grund für Statuswechsel zur Freizeitmetropole
+  nationen_der_besucher: über 120
+GUELTIG_AB: 2002
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 110-guenzburg/003
+ENTITÄT: ortsteil
+BEZEICHNUNG: Deffingen
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Deffingen
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: auf Günztalterasse an Autobahnausfahrt Günzburg und Bundesstraße B16
+  einwohner: 630
+  urkundlich_erwaehnt: 12.-13. Jahrhundert
+  urkundlich_erwaehnt_als: Besitztum der Herren „de Tafingen"
+  burg_erwähnung: Burg auf Schlossberg am nördlichen Ortsrand, 1839 abgetragen
+  eingemeindung: 1978
+  baudenkmale: Ulrichskirche (späte Gotik im Chor)
+GUELTIG_AB: 1978
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/004
+ENTITÄT: ortsteil
+BEZEICHNUNG: Denzingen
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Denzingen
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: südlich von Günzburg, vom Günztal bis zur Höhe des Günztalrandes
+  siedlungsgeschichte: neolithische und römische Spuren, ältestes Siedlungsgebiet in der Umgebung
+  urkundlich_erwaehnt: 12. Jahrhundert
+  urkundlich_erwaehnt_als: Kleriker Sigeboto schenkte Mühle „Tainzingen" an Kloster St. Ulrich und Afra
+  ereignis_kriegsschaeden: Bombenangriff 9. September 1944, 9 Tote, zahlreiche Verwundete
+  ereignis_datum: 1944-09-12
+  baudenkmale: Filialkirche St. Anna (spätes Mittelalter)
+  einwohner: 1500
+GUELTIG_AB: 1978
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/005
+ENTITÄT: ortsteil
+BEZEICHNUNG: Leinheim
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Leinheim
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Südhang des Ost-West-Einschnitts der Autobahn, zwischen Günz und Kammel
+  siedlungsstruktur: langgestreckter Ort aus mehreren Teilsiedlungen
+  mittelalterliche_herrschaft: vermutlich Herren von Roth (14. Jahrhundert)
+  erwerbung_durch_stadt: 1454
+  baudenkmale: Kirche St. Blasius (1715 erbaut, 1955 renoviert), Schulhaus (1820 errichtet, 1950 erweitert)
+  einwohner: 630
+GUELTIG_AB: 1978
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/006
+ENTITÄT: ortsteil
+BEZEICHNUNG: Nornheim
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Nornheim
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: auf fruchtbarer Höhe zwischen Günz und Kammel
+  urkundlich_erwaehnt: 1209
+  urkundlich_erwaehnt_als: päpstlicher Schutzbrief für Kloster Ursberg, Besitz eines Gutes „Nordrunhain"
+  baudenkmale: Filialkirche St. Erhard (1631 erbaut, ersetzt Vorgänger aus 12./13. Jahrhundert), Stuckaltar mit Gemälde von Franz Joseph Bernhard de la Pesterie (1738), spätgotische Muttergottesfigur (spätes 15. Jahrhundert)
+  kinderbetreuung: Montessori-Kinderhaus
+  einwohner: 666
+  eingemeindung: 1972
+GUELTIG_AB: 1972
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/007
+ENTITÄT: burg
+BEZEICHNUNG: Reisensburg
+FACETTE: LAGE | GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Reisensburg
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ersterwähnung: 6. Jahrhundert als Feste Rizinis
+  bedeutung: Wahrzeichen des Ortes und des ganzen Landkreises
+  bedeutung_fuer_ort: bedeutende Befestigung für die Alemannen
+  heutige_nutzung: Tagungs- und Wissenschaftszentrum der Universität Ulm
+GUELTIG_AB: 500
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 110-guenzburg/008
+ENTITÄT: ortsteil
+BEZEICHNUNG: Reisensburg
+FACETTE: LAGE | GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Reisensburg
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Talkessel am nordöstlichen Rand von Günzburg
+  eingemeindung: 1978
+  baudenkmale: Pfarrkirche St. Sixtus (18. Jahrhundert), Kreuzberg ehemals Kalvarienberg
+  ereignis_kreuzweg: offiziell errichtet und eingeweiht 1747, Kreuzbergkapelle 1828
+  ereignis_buergerpark: 1814 angelegt auf Anregung von Oberförster Gottlieb von Greyerz
+  ereignis_sanierung_buergerpark: Sanierung 2015 zum 200-jährigen Bestehen
+  infrastruktur: katholischer Kindergarten, Grundschule mit Turn- und Mehrzweckhalle
+  wissenschaft: Sitz des Tagungs- und Wissenschaftszentrums der Universität Ulm
+  einwohner: 2100
+GUELTIG_AB: 1978
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/009
+ENTITÄT: ortsteil
+BEZEICHNUNG: Riedhausen
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Riedhausen
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: 8,5 km nördlich von Günzburg nahe württembergischer Grenze, inmitten des Donaumooses
+  mittelalterliche_geschichte: Sitz eines ritterlichen Geschlechts
+  urkundlich_erwaehnt: 1219 Ritter Fredericus de Riethusen
+  ereignis_pachtverhaeltnis: seit 1675 wegen drückender Schuldenlast des 30-jährigen Krieges
+  ereignis_pachtverhaeltnis_ende: 1921
+  ereignis_zuwanderung: Siebenbürger Sachsen nach Zweitem Weltkrieg, Verdopplung der Einwohnerzahl
+  einwohner: 430
+  eingemeindung: 1978
+GUELTIG_AB: 1978
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/010
+ENTITÄT: ortsteil
+BEZEICHNUNG: Wasserburg
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Wasserburg
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtteile/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: zwischen Günz und westlichem Talrand, entlang des Kötzer Wegs
+  mittelalter_burg: (Wasser-)Burg zwischen zwei Armen der Günz errichtet
+  ereignis_zerstoerung: 1465 auf Befehl Kaiser Friedrichs III. angezündet
+  ereignis_umgestaltung: Oberstjägermeister Johann Josef Freiherr von Imhof (ab 1719) baute Mühle zu Ansitz aus
+  ereignis_gruendung_dorf: Grundstein für heutiges Dorf durch Häuser und Wohnhäuser
+  ereignis_besitztransfer: 1748 an Stadt Günzburg
+  infrastruktur: Kindergarten, Grund- und Mittelschule
+  einwohner: 940
+  eingemeindung: 1978
+GUELTIG_AB: 1978
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/011
+ENTITÄT: oberbuergermeister
+BEZEICHNUNG: Michael Jahn
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/grusswort-ob/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  amtsantritt: 2026-05-01
+  partei: SPD
+  amtswahlstimmen: 58.2 %
+  alter_bei_amtsantritt: 30
+  superlativ: jüngster Oberbürgermeister Bayerns
+GUELTIG_AB: 2026
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 110-guenzburg/012
+ENTITÄT: kirche
+BEZEICHNUNG: Frauenkirche
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit: 1736-1741
+  architekt: Dominikus Zimmermann
+  baustil: Rokoko
+  anlass_bau: Brand der Nordhälfte der Oberstadt 1735
+  kunsthistorische_bedeutung: zu den vornehmsten Leistungen des 18. Jahrhunderts gezählt (Georg Dehio)
+  vorgaenger: gotische Frauenkirche
+  superaltiv: Vorgängerin der Wieskirche des Architekten
+GUELTIG_AB: 1736
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/013
+ENTITÄT: schloss
+BEZEICHNUNG: Markgräfliches Schloss (Schloss Günzburg)
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bauzeit: 1577-1580
+  bauherr: Erzherzog Ferdinand II.
+  architektur: Renaissancestil mit Hofkirche
+  baumeister: Alberto Lucchese
+  bewohner_1609_1618: Markgraf Karl von Habsburg-Burgau (Residenz)
+  ereignis_brand_1703: brannte im Zuge des Spanischen Erbfolgekriegs mit 26 Häusern nieder
+  bedeutung_fuer_ort: einziges von Habsburgern erbautes Schloss in Deutschland
+GUELTIG_AB: 1577
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/014
+ENTITÄT: muenzstaette
+BEZEICHNUNG: Münzstätte Günzburg
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  betrieb_zeitraum: 1764-1805 (unter österreichischer Herrschaft)
+  gebaeude_heute: Rathaus (ehemaliges österreichisches Münzgebäude)
+  hauptprodukt: Maria-Theresia-Taler
+  taler_herkunft: bis heute in Wien geprägt mit Initialen der Günzburger Münzmeister „SF"
+  muenzmeister: Tobias Schöbl und Joseph Faby (Initialen SF)
+  taler_anzahl_gesamt: 389000 Stück (bis 2000)
+  anlass_errichtung: unter Kaiserin Maria Theresia
+GUELTIG_AB: 1764
+GUELTIG_BIS: 1805
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/015
+ENTITÄT: event
+BEZEICHNUNG: Guntiafest
+FACETTE: FREIZEIT | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/kultur-feste/feste-maerkte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erstmalig: 1977 (Stadtjubiläum)
+  zeitpunkt: letztes Wochenende im Juni (Samstag und Sonntag, beide im Juni)
+  terminal_2027: 2027-06-26 bis 2027-06-27
+  bedeutung_fuer_ort: Stadtfest, seit Jahrzehnten Teil des Jahreslaufs
+  charakter: Jung und frisch, wandelt sich mit Erwartungen der Gäste
+GUELTIG_AB: 1977
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/016
+ENTITÄT: event
+BEZEICHNUNG: Kultursommer
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/kultur-feste/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zeitpunkt: Sommer, zwei Monate
+  bekanntheit: überregional bekannt
+  charakter: Buntes Programm für alle Geschmäcker, meist im Freien
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 110-guenzburg/017
+ENTITÄT: event
+BEZEICHNUNG: Volksfest
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/kultur-feste/feste-maerkte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zeitpunkt: zehn Tage im August, in die das Fest Mariä Himmelfahrt (15. August) fällt
+  terminal_2027: 2027-08-06 bis 2027-08-15
+  charakter: Renommierte Vergnügungen Süddeutschlands
+  beschreibung: Fahrgeschäfte auf Festplatz am Donaustrand, Speisen und Getränke, Festzelt mit abwechslungsreichem Programm
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 110-guenzburg/018
+ENTITÄT: markt
+BEZEICHNUNG: Wochenmarkt Günzburg
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/kultur-feste/feste-maerkte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zeitpunkt: jeden Dienstag
+  verlegung_geschichte: 1397 von Unterstadt auf den Marktplatz der Oberstadt verlegt
+  standort_vorher: Nähe Spitalkirche (Unterstadt)
+  bedeutung_fuer_ort: seit alters her Markt für Versorgung mit Lebensmitteln und Alltag
+GUELTIG_AB: 1397
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/019
+ENTITÄT: event
+BEZEICHNUNG: Altstadtweihnacht
+FACETTE: FREIZEIT | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/kultur-feste/altstadtweihnacht/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zeitpunkt: vier Tage im Dezember
+  terminal_2026: 2026-12-02 bis 2026-12-05
+  standort: Dossenbergerhof in der Altstadt
+  charakter: Festlich erleuchtetes Weihnachtsdorf mit Kunsthandwerk, kulinarischen Spezialitäten, Bühnenprogramm
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 110-guenzburg/020
+ENTITÄT: event
+BEZEICHNUNG: Nikolausmarkt
+FACETTE: FREIZEIT | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/kultur-feste/altstadtweihnacht/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erstmalig: ausgehendes 19. Jahrhundert
+  zeitpunkt: 5. Dezember
+  standort: Marktplatz
+  charakter: Traditionell, festlich dekoriert, mit Ständen, Hobbykünstlern, Vereinen
+GUELTIG_AB: 1800
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 110-guenzburg/021
+ENTITÄT: museum
+BEZEICHNUNG: Heimatmuseum und Stadtarchiv Günzburg
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/kultur-feste/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  sammlung_roman: eines der größten ausgegrabenen römischen Gräberfelder nördlich der Alpen
+  sammlung_beschreibung: große frühgeschichtliche Sammlungen, mehrere tausend Bestattungen
+  muenzreihen: von Kaiser Augustus bis Anastasius
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 110-guenzburg/022
+ENTITÄT: museum
+BEZEICHNUNG: Besenwelten
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/kultur-feste/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: privates Besenmuseum präsentiert Überraschendes aus vier Kontinenten
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 110-guenzburg/023
+ENTITÄT: stadthalle
+BEZEICHNUNG: Forum am Hofgarten
+FACETTE: KULTUR | FREIZEIT | INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/kultur-feste/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eroeffnung: Anfang der 1990er Jahre
+  beschreibung: Veranstaltungs- und Tagungszentrum der Donaustadt
+  angebot: Tourneetheater, Musikproduktionen, Tagungen
+  kino: modernes Kinozentrum mit vier Sälen
+  kinotradition: bald 100 Jahre
+GUELTIG_AB: 1990
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/024
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Lannion
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/staedtepartnerschaften/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  land: Frankreich
+  region: Bretagne (Côte d'Armor)
+  einwohner: 20000
+  partnerschaft_seit: 1981
+GUELTIG_AB: 1981
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/025
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Sternberk (Šternberk)
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/staedtepartnerschaften/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  land: Tschechien
+  region: Mähren
+  partnerschaft_seit: 2011-09-16
+GUELTIG_AB: 2011
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/026
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Neustadt in Sachsen
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/staedtepartnerschaften/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  land: Deutschland
+  land_region: Sachsen
+  vertragstyp: Freundschaftsvertrag
+  vertragsabschluss: 1991
+GUELTIG_AB: 1990
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/027
+ENTITÄT: bad
+BEZEICHNUNG: Waldbad (Freibad Günzburg)
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: im Auwald an der Donau
+  bedeutung_fuer_ort: Freizeitmöglichkeit zum Baden und Entspannen
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 110-guenzburg/028
+ENTITÄT: brauerei
+BEZEICHNUNG: Radbrauerei Gebr. Bucher
+FACETTE: ALLTAG | WIRTSCHAFT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/wohnen-wirtschaft/zahlen-und-daten/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  produkt: Günzburger Weizen
+  regional_bekannt: true
+  beschreibung: regional bekanntes Bier
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 110-guenzburg/029
+ENTITÄT: klinik
+BEZEICHNUNG: Bezirkskrankenhaus Günzburg
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Günzburg | Wikipedia
+EIGENSCHAFTEN:
+  betten_und_behandlungsplaetze: über 700 (zusammen mit Kreiskrankenhaus)
+  mitarbeiter: ca. 1500 (zusammen mit Kreiskrankenhaus)
+  spezialisierung: ausschließlich Versorgung von Erkrankungen des zentralen und peripheren Nervensystems
+  superlativ: einziges Krankenhaus in Deutschland mit dieser Spezialisierung
+  kooperation: Universitätsklinikum Ulm
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 110-guenzburg/030
+ENTITÄT: klinik
+BEZEICHNUNG: Kreiskrankenhaus Günzburg
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Günzburg | Wikipedia
+EIGENSCHAFTEN:
+  betten_und_behandlungsplaetze: über 700 (zusammen mit Bezirkskrankenhaus)
+  mitarbeiter: ca. 1500 (zusammen mit Bezirkskrankenhaus)
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 110-guenzburg/031
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Josef Mengele
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburt: 1911
+  tod: 1979
+  herkunft_familie: Günzburger Industriellenfamilie (Mengele Agrartechnik)
+  rolle: KZ-Arzt
+  vergehen: grauenvolle Menschenversuche in Auschwitz
+  schicksal: Flucht nach Südamerika, Entzug von Verurteilung
+  bedeutung_fuer_ort: negativer Schatten auf Vaterstadt, Weltpresse-Skandal
+  denkmal: Mahnmal zum Gedenken an die Opfer Mengeles am 8. März 2005 enthüllt
+GUELTIG_AB: 1911
+GUELTIG_BIS: 1979
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/032
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Franz Xaver Schwarz
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburt: 1875
+  tod: 1947
+  rolle: NSDAP-Reichsschatzmeister
+  vergeben_aufgabe: verantwortlich für Finanzen der Partei Adolf Hitlers
+  bedeutung_fuer_ort: negativer Schatten auf Vaterstadt, weniger öffentlich bekannt als Mengele
+GUELTIG_AB: 1875
+GUELTIG_BIS: 1947
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 110-guenzburg/033
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Otto Geiselhart
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  rolle: Reichstagsabgeordneter, Gegner des NS-Systems
+  ereignis_tod: 1933 von Nazis in den Tod getrieben
+  bedeutung_fuer_ort: Widerstandskaempfer gegen NS-Regime
+GUELTIG_AB: 1933
+GUELTIG_BIS: 1933
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 110-guenzburg/034
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Adam Birner
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  rolle: Stadtpfarrer, Gegner des NS-Systems
+  ereignis_widerstand: mutig gegen Regime gepredigt
+  ereignis_verhaftung: 1941 verhaftet
+  ereignis_tod: Todesfälle unter ungeklärten Umständen im Augsburger Gestapo-Gefängnis
+  bedeutung_fuer_ort: Widerstandskämpfer gegen NS-Regime
+GUELTIG_AB: 1941
+GUELTIG_BIS: 1941
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 110-guenzburg/035
+ENTITÄT: event
+BEZEICHNUNG: Landesgartenschau 2029
+FACETTE: FREIZEIT | POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/grusswort-ob/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  jahr: 2029
+  zuschlag_entscheidung: August 2022
+  ziel: Meilenstein für langfristige städtebauliche Aufwertung
+  zielgruppen_prozess: im engen Austausch mit Bürgern
+GUELTIG_AB: 2029
+GUELTIG_BIS: 2029
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 110-guenzburg/036
+ENTITÄT: fl_gebiet
+BEZEICHNUNG: Donauried
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Naturraum von europäischem Rang
+  beschreibung: zahlreiche Seen zum Baden und Entspannen
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 110-guenzburg/037
+ENTITÄT: radweg
+BEZEICHNUNG: Donauradweg / EuroVelo Route EV6
+FACETTE: FREIZEIT | INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Günzburg | Wikipedia
+EIGENSCHAFTEN:
+  route_name: Donauradweg bzw. europäische Verlängerung EuroVelo Route EV6
+  strecke: Atlantik – Schwarzes Meer
+  bedeutung_fuer_ort: idealer Ausgangspunkt für Radwanderer
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 110-guenzburg/038
+ENTITÄT: wanderweg
+BEZEICHNUNG: DonAUwald-Premiumwanderweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge: 59 km
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 110-guenzburg/039
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Gundelfinger Moos
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  status: Naturschutzgebiet
+  schutz_seit: 1983
+GUELTIG_AB: 1983
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 110-guenzburg/040
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Nauwald
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  status: Naturschutzgebiet
+  schutz_seit: 1982
+GUELTIG_AB: 1982
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 110-guenzburg/041
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Leipheimer Moos
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  status: Naturschutzgebiet
+  schutz_seit: 1992
+GUELTIG_AB: 1992
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 110-guenzburg/042
+ENTITÄT: event
+BEZEICHNUNG: Jahrmarkt (Fastenmarkt, Maimarkt, Herbstmarkt, Kathreinmarkt)
+FACETTE: ALLTAG | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/kultur-feste/feste-maerkte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  tradition: seit frühem 16. Jahrhundert, bis 1841 weitere Markttage dazugekommen
+  zeitpunkte_2027: Fastenmarkt (2027-02-14), Maimarkt (2027-05-02), Herbstmarkt (2027-10-10), Kathreinmarkt (2027-11-21)
+  charakter: Zeichen von Kontinuität und Beliebtheit
+GUELTIG_AB: 1500
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 110-guenzburg/043
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Günzburg
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtportraet/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bahnstrecke: Paris – Karlsruhe – Stuttgart – München – Salzburg – Wien
+  verbindung_zuege: IC- und EC-Züge
+  bedeutung_fuer_ort: bindet Stadt an Hauptbahnstrecke
+  modernisierung_kosten: 8,3 Millionen Euro (2006-2009)
+  nebenbahnverbindung_1: Donautalbahn über Donauwörth und Ingolstadt nach Regensburg
+  nebenbahnverbindung_2: Mittelschwabenbahn über Krumbach nach Mindelheim
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 110-guenzburg/044
+ENTITÄT: event
+BEZEICHNUNG: Bauernmarkt
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/kultur-feste/feste-maerkte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zeitpunkt: jeden Samstagvormittag
+  zeit_oeffnung: 8:30 bis 12:00 Uhr
+  standort: Dossenbergerhof
+  beschreibung: reichhaltiges Angebot an frischen Produkten aus der Region
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 110-guenzburg/045
+ENTITÄT: kaserne
+BEZEICHNUNG: Prinz-Eugen-Kaserne
+FACETTE: GESCHICHTE | INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Günzburg | Wikipedia
+EIGENSCHAFTEN:
+  nutzung_nach_krieg: US-Army, später Bundeswehr
+  stilllegung: 2003
+  nachnutzung: Gewerbegebiet
+GUELTIG_AB: 1945
+GUELTIG_BIS: 2003
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 110-guenzburg/046
+ENTITÄT: branche
+BEZEICHNUNG: Lebensmittelindustrie (Günzburger Betriebe)
+FACETTE: WIRTSCHAFT | ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/wohnen-wirtschaft/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: große Produktionsstätten, überörtliche Bedeutung als Arbeitsstadt
+  beschreibung: Betriebe vom produzierenden Gewerbe bis Lebensmittelindustrie
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 110-guenzburg/047
+ENTITÄT: gewerbegebiet
+BEZEICHNUNG: Prinz-Eugen-Park
+FACETTE: INFRA | WIRTSCHAFT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/wohnen-wirtschaft/gewerbegebiete/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Gewerbegebiet Baugebiet 2.3
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 110-guenzburg/048
+ENTITÄT: pefrsonlichkeit
+BEZEICHNUNG: Dominikus Zimmermann
+FACETTE: KULTUR | GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  rolle: Wessobrunner Baumeister
+  werke: Frauenkirche in Günzburg, berühmter Baumeister der Wieskirche
+GUELTIG_AB: 1700
+GUELTIG_BIS: 1800
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 110-guenzburg/049
+ENTITÄT: freizeitpark
+BEZEICHNUNG: Peppa Pig Park
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Günzburg | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 2024
+  beschreibung: Erster Peppa Pig Themenpark Deutschlands
+  bedeutung_fuer_ort: neue Freizeitattraktion
+GUELTIG_AB: 2024
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+

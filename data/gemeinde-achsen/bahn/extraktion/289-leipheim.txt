@@ -1,37 +1,14 @@
 ENTITÄT: ort
 BEZEICHNUNG: Leipheim
-QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
+FACETTE: LAGE | GESCHICHTE | POLITIK
+QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/daten-zahlen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gründung: Alemannen
-  gründung_zeitraum: 500-550
-  burg_standort: nordöstlich des Dorfes
-  burg_funktion: Sicherung des Donauübergangs
-  burg_dokumentiert_ab: 1050
-  stadtrecht_verleihung: 17. November 1330
-  stadtrecht_verleihende_person: Kaiser Ludwig der Bayer
-  marktrecht_verleihung: 1327
-  marktrecht_verleihende_person: Kaiser Ludwig der Bayer
-  stadtrecht_bezugsort: Ulm
-  verkauf_an_ulm: 1453
-  verkauf_preis: 23.300 Rheinische Gulden
-  zugehörigkeit_ulm_dauer: 1453-1802
-  einwohner_1400er: 1000-1250
-  hauptberufe_mittelalter: Ackerbau, Handweberei, Flachs- und Hopfenanbau
-  einwohner_1725: 1500
-  bahnhof: 1853
-  bahnstrecke: Ulm-Augsburg
-  autobahn: 1937
-  autobahnbrücke_donau: 1937
-  fliegerhorst: 1937
-  flugzeugwerk: ab 1940
-  einwohner_heute: 7000
-  fläche: 32.15 [km²]
-  höhe: 470 [m ü.NN]
-  koordinaten: 48° 27' 0'' Nord - 10° 13' 14'' Ost
-  lage_geografisch: südliches Donauufer, Terrasse
-  lage_regional: Mitte zwischen Stuttgart und München
-  lage_regional2: zwischen Ulm und Augsburg
-  verkehrslage: an Bundesautobahn A 8
+  lage: "auf einer Terrasse am südlichen Donauufer"
+  naturraum: "Donauried an der Grenze der Iller-Lech-Schotterplatten und Schwäbischen Alb"
+  koordinaten: "48° 27' 0'' Nord - 10° 13' 14'' Ost"
+  flaeche: 32.15 km²
+  hoehe: "470 m ü. NN"
+  wahlspruch: "Leipheim – Stadt an der Donau"
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
@@ -39,542 +16,783 @@ VERTRAUEN_EXTRAKTION: 0.95
 
 ENTITÄT: ort
 BEZEICHNUNG: Leipheim
-QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/daten-zahlen | Gemeinde-Webseite
+FACETTE: GESCHICHTE
+QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  wappen_beschreibung: Blau mit goldenem, mit drei roten Sternen belegtem Schrägbalken
-  wappen_herkunft: Stammwappen des Adelsgeschlechts der Güssen
-  wappenfarben: rot-gelb-blau
-  naturraum_nord: Donauried mit Niedermoorkomplex
-  naturraum_zentral: Donautal mit Donau und Auwald
-  naturraum_topografie: Leite (Hangkante nach Norden zur Donau)
-  naturraum_sued: Hochterrasse
-  naturraum_großlandschaften: Iller-Lech-Schotterplatten und Schwäbische Alb
+  gründung: "zwischen 500 und 550 nach Christus durch Alemannen"
+  gründung_genauigkeit: "vermutlich"
+  erste_urkundliche_erwaehnung: 1063
+  erste_burg: "um 1063, nordöstlich des Dorfes, zur Sicherung des Donauübergangs"
+  pfarrkirche_st_veit_seit: 1143
+  pfarrkirche_besitzer: "Kloster Elchingen"
+  ortsadel_seit: 1267
+  marktrecht: 1327
+  marktrecht_erteilt_von: "Kaiser Ludwig der Bayer"
+  stadtrecht: 1330
+  stadtrecht_datum: "17. November 1330"
+  stadtrecht_erteilt_von: "Kaiser Ludwig der Bayer"
+  befestigung_oberstadt: "nach 1330"
+  wappen_ursprung: "Stammwappen des Adelsgeschlechts der Güssen"
+  wappen_beschreibung: "in Blau ein mit drei roten Sternen belegter goldener Schrägbalken"
+  wappen_ab_1404: "erstmals überliefert in dieser Form"
+GUELTIG_AB: 1330
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Leipheim
+FACETTE: GESCHICHTE
+QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  herrschaft_güssen: 1267-1373
+  verkauf_an_württemberg_beginn: 1373
+  verkauf_an_ulm: 1453
+  verkauf_an_ulm_preis: "23.300 Rheinische Gulden"
+  zugehörigkeit_ulm: 1453-1802
+  zugehörigkeit_ulm_dauer: "ca. 350 Jahre"
+  zugehörigkeit_bayern: "seit 1802/1803"
+  einwohner_1725: "ca. 1.500 (Pfarrer Diez)"
+  erwerbstätigkeit_1725: "Ackerbau, Handweberei, Flachs- und Hopfenanbau"
+  hungersnot: "1816/17"
+  hungersnot_grund: "Vulkanausbruch Tambora (April 1815) und globale Klimaveränderungen"
+  gemeindeedikt: 1818
+  bahnhof: 1853
+  bahnhof_errichtung: "1. August 1854"
+  brand_stadt: "12. Oktober 1855"
+  brand_folgen: "21 Familien obdachlos, Gründung der Feuerwehr beschlossen"
+GUELTIG_AB: 1250
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Leipheim
+FACETTE: LAGE | INFRA
+QUELLE: https://www.leipheim.de/de/stadtinfo/entdecken/stadtplan/lage | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  entfernung_ulm: "ca. 18 km östlich"
+  fahrtzeit_ulm_zug: "ca. 15 Minuten Stadtexpress"
+  entfernung_augsburg: "ca. 50 km westlich"
+  entfernung_münchen: "ca. 1 Stunde Fahrtzeit"
+  entfernung_stuttgart: "ca. 1 Stunde Fahrtzeit"
+  entfernung_a7: "weniger als 10 Minuten über Autobahnkreuz Ulm/Elchingen"
+  verkehrslage: "verkehrsgünstig in der Mitte zwischen Stuttgart und München"
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: pfarrkirche
-BEZEICHNUNG: St. Veit
+ENTITÄT: ort
+BEZEICHNUNG: Leipheim
+FACETTE: ALLTAG | INFRA
 QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  dokumentiert_seit: 1225
-  besitzer_seit: ca. 1143
-  besitzer: Kloster Elchingen
-  besitznachweise: Papst Honorius III. Bulle
-  beschreibung: gotisch
+  einwohner: 7000
+  einwohner_genauigkeit: "ca."
+  einwohner_1988: 5183
+  einwohner_2018: 7209
+  einwohner_wachstum_1988_2018: "2.026 Personen bzw. 39,1 %"
+  einwohnerverteilung_hauptort: 6808
+  einwohnerverteilung_riedheim: 720
+  einwohnerverteilung_weißingen: 72
+  ortsteile_seit: 1971
+  ortsteile: "Riedheim, Weißingen"
+  doppel_oberzentrum_mit: "Günzburg"
+  zuzug_nach_1945: "ca. 900 Heimatvertriebene"
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: adelsgeschlecht
-BEZEICHNUNG: Güssen
-QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
+ENTITÄT: ort
+BEZEICHNUNG: Leipheim
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Leipheim | Wikipedia
 EIGENSCHAFTEN:
-  rank: Niederadel
-  besitz_leipheim_von: 1267
-  besitz_leipheim_bis: 1373
-  erste_namentliche_nennung: 1267
-  erste_nennung_person: Gerwig I.
-  verleihung_marktrecht: 1327
-  verleihung_marktrecht_person: Kaiser Ludwig der Bayer
-  verleihung_stadtrecht: 1330
-  verleihung_stadtrecht_personen: Gebrüder Diepold und Gerwig III.
-  verleihung_stadtrecht_person_kaiser: Kaiser Ludwig der Bayer
-  verkauf_stadt_grund: wirtschaftliche Gründe
-  verkauf_stadt_empfänger: Grafen von Württemberg
-  verkauf_stadt_zeitraum: ab 1373 schrittweise
-IST_VERMUTLICH_AKTUELL: false
-GUELTIG_AB: 1267
-GUELTIG_BIS: 1373
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: stiftung
-BEZEICHNUNG: Hospitalstiftung zum Heiligen Geist
-QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gründer: Adelsgeschlecht Güssen
-  gründungsjahr: 1315
-  übertragung_stadt: 1368
+  bürgermeister_aktuell: "Raphael Gerhardt"
+  bürgermeister_partei: "parteilos"
+  bürgermeister_amtsantritt: 2026
+  bürgermeister_wahl_ergebnis: "52,1 % der gültigen Stimmen"
+  bürgermeister_vorgänger: "Christian Konrad"
+  bürgermeister_vorgänger_partei: "CSU"
+  stadtrat_sitze: 20
+  gemeindefinanzen_2017_steuereinnahmen: "9.541.000 €"
+  gemeindefinanzen_2017_gewerbesteuer: "4.624.000 €"
+  gemeindefinanzen_2017_verschuldung: "7.371.000 €"
+  verschuldung_pro_einwohner: "1.034 €"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: ereignis
-BEZEICHNUNG: Bauernkrieg
-QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  schlacht_datum: 4. April 1525
-  ort: Leipheim
-  teilnehmer_bauern: 4000-5000
-  tote_bauern: ca. 1000
-  todesfälle_art: erschlagen, erstochen, ertränkt in der Donau
-  rädelsführer_genannt: Pfarrer Jakob Wehe
-  rädelsführer_schicksal: geköpft
-  grund: Einkommenseinbuße der Weber (Webstühle-Restriktion ab 1512), Forderung nach guten alten Rechten
-  gegner: Schwäbischer Bund
-  resultat: Niederlage der Bauern
-IST_VERMUTLICH_AKTUELL: false
-GUELTIG_AB: 1525
-GUELTIG_BIS: 1525
-VERTRAUEN_EXTRAKTION: 0.93
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: Dreißigjähriger Krieg - Leicheim
-QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1634
-  auslöser: Schlacht bei Nördlingen
-  folge_einwohner: wenige verbliebene flohen nach Ulm
-  folge_stadt: Plünderung und Brandschatzung durch kaiserliche Truppen
-IST_VERMUTLICH_AKTUELL: false
-GUELTIG_AB: 1634
-GUELTIG_BIS: 1634
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: Kinderfest
-QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gründungsjahr: 1818
-  grund: Dankbarkeit für überstandene Hungersnot 1816/17
-  zweck: Erntedankfest, Hoffnungszeichen, Freudenfest für Kinder
-  termin: 2. Wochenende im Juli
-  erste_feier_nach_krieg: 1949
-  jubiläum_200_jahre: 2017
-  besonderheit: Kinder sind Hauptakteure
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: Hungersnot
-QUELLE: https://www.leipheim.de/de/stadtinfo/kinderfest/hintergrund | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ursache: Vulkanausbruch Tambora (April 1815)
-  vulkan_ort: indonesische Insel Sumbava
-  klimafolge: globale Klimaveränderungen in Nordamerika und Europa
-  bezeichnung: "Jahr ohne Sommer" (1816)
-  auswirkungen: Missernten, erhöhte Sterblichkeit Nutztiere, gestiegene Getreidepreise, Überschwemmungen bis 1817
-  superlativ: schlimmste Hungersnot des 19. Jahrhunderts
-  zeitraum: 1816-1817
-IST_VERMUTLICH_AKTUELL: false
-GUELTIG_AB: 1816
-GUELTIG_BIS: 1817
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: infrastruktur
-BEZEICHNUNG: Bahnhof Leipheim
-QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  eröffnung: 1853
-  strecke: Ulm-Augsburg
-  kategorie: Hauptstrecke
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: infrastruktur
-BEZEICHNUNG: Autobahn A 8
-QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  fertigstellung_abschnitt: 1937
-  bauwerk: Brücke über die Donau
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: flugplatz
-BEZEICHNUNG: Fliegerhorst Leipheim
-QUELLE: https://www.leipheim.de/de/stadtinfo/entdecken/fliegerhorst | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  baubeginn: 1936
-  baujahr: 1937
-  grund_bau: strategische Gründe, Nachschubsicherung per Eisenbahn und Autobahn
-  funktion_ab_1940: Zweigwerk Messerschmitt-Werke Augsburg
-  flugzeugwerk_produkte: Me 262, Me 321/323 "Giganten"
-  me_262_jungfernflug: 18. Juli 1942
-  beschreibung_me_262: erstes serienreifes Düsenflugzeug der Welt
-  beschreibung_me_321_323: größte Lastenflugzeuge jener Zeit
-  bombenschäden_1944: schwere Schäden, 53 Me 262 zerstört
-  luftangriffe: April, Juli, November 1944, April 1945
-  kämpfe: 25. April 1945
-  besetzung: US-Armee
-  verwendung_1946_1949: Lager für Displaced Persons
-  usa_rückkehr: Oktober 1950
-  ausbau_1954: 11 ha Landwirtschaftsfläche requiriert
-  usa_unterstützung: Schulbau, Rodelbahn, Donau-Hochwasserschutz-Arbeiten
-  fliegende_verbände: ab 1957 stationiert
-  bundeswehr_übernahme: 1959
-  nato_unterstellung: 1964
-  nato_status_1975: Reserveflugplatz
-  nato_status_1979: Einsatzplatz
-  alpha_jet_rolle: ab 1978/79 Übergabebereich zwischen Fertigung und Verbänden
-  flugbetrieb_ende: 1994
-  bundeswehr_präsenz_2005: nichtfliegende Einheiten
-  militärische_nutzung_ende: 31.12.2008
-  nachnutzung: Interkommunales Gewerbegebiet "AREAL Pro"
-IST_VERMUTLICH_AKTUELL: true
-GUELTIG_AB: 1937
-GUELTIG_BIS: 2008
-VERTRAUEN_EXTRAKTION: 0.93
-
----
-
-ENTITÄT: flugzeugtyp
-BEZEICHNUNG: Messerschmitt Me 262
-QUELLE: https://www.leipheim.de/de/stadtinfo/entdecken/fliegerhorst | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  klassifizierung: Düsenflugzeug
-  superlativ: erstes serienreifes Düsenflugzeug der Welt
-  jungfernflug: 18. Juli 1942
-  jungfernflug_ort: Fliegerhorst Leipheim
-  verwendung: Abwehrflugzeug gegen alliierte Bomberströme
-  produktion_ort: Fliegerhorst Leipheim
-  vulnerabilität: schwach bei Start und Landung (alliierte Jagdflugzeuge)
-  kampfschäden_1944: 53 Stück zerstört
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.93
-
----
-
-ENTITÄT: flugzeugtyp
-BEZEICHNUNG: Messerschmitt Me 321/323 "Giganten"
-QUELLE: https://www.leipheim.de/de/stadtinfo/entdecken/fliegerhorst | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  superlativ: größte Lastenflugzeuge jener Zeit
-  produktion_ort: Fliegerhorst Leipheim
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: unternehmen
-BEZEICHNUNG: Wanzl
-QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ansiedlung: nach 2. Weltkrieg
-  produkt: Einkaufswagen
-  produktion_jaehrlich: 1.4 Millionen
-  vertrieb: weltweit
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: building
+ENTITÄT: schloss
 BEZEICHNUNG: Schloss Leipheim
+FACETTE: LAGE | GESCHICHTE | FREIZEIT
 QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beschreibung: altehrwürdig, überragt den Schloßhof
-  restaurierung: Schloßhof renoviert und neu gestaltet
+  baubeginn: 1559
+  baustil: "klassisches Schloss"
+  standort: "westlicher Rand der Stadt"
+  bedeutung_fuer_ort: "überragt den renovierten und neu gestalteten Schlosshof"
+  nutzung_heute: "kulturelles Zentrum mit Zehntstadel"
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: building
-BEZEICHNUNG: Zehntstadel
+ENTITÄT: pfarrkirche
+BEZEICHNUNG: St. Veit-Kirche / St. Veitskirche
+FACETTE: GESCHICHTE | FREIZEIT
 QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  funktion: Kulturzentrum
-  ausstattung: Heimat- und Bauernkriegsmuseum "Blaue Ente"
+  baustil: "gotisch"
+  urkundliche_erwaehnung: 1225
+  besitzer_ab_1143: "Kloster Elchingen"
+  papst_bestaetigung: 1225
+  papst: "Honorius III."
+  orgel_neu: 1963
+  bedeutung_fuer_ort: "Sehenswürdigkeit im historischen Stadtrundweg"
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: ortschaft
+ENTITÄT: schlacht
+BEZEICHNUNG: Schlacht von Leipheim / Bauernkriegsschlacht
+FACETTE: GESCHICHTE
+QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  datum: "4. April 1525"
+  kontext: "Bauernkrieg / Deutscher Bauernkrieg"
+  beteiligte_leipheim: "Leipheimer Haufen, ca. 4.000-5.000 Bauern"
+  beteiligte_gegner: "Heer des Schwäbischen Bundes"
+  anführer_leipheim: "Pfarrer Jakob Wehe"
+  grund_aufstand: "wirtschaftliche Bedrängnis durch Einschränkung der Webstühle seit 1512, Steuerlast, Forderung nach Wiederherstellung alter Rechte"
+  verlauf: "Leipheimer Bauern geschlagen"
+  verluste_leipheim: "ca. 1.000 Bauern erschlagen, erstochen oder in der Donau ertränkt"
+  anführer_schicksal: "Rädelsführer geköpft, Pfarrer Jakob Wehe am 5. April enthauptet"
+  denkmal: "Bauernkriegsdenkmal an der B10 in Richtung Neu-Ulm"
+  bedeutung_fuer_ort: "prägende Ereignis der Stadtgeschichte, Grund für Heimat- und Bauernkriegsmuseum"
+GUELTIG_AB: 1525
+GUELTIG_BIS: 1525
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Heimat- und Bauernkriegsmuseum Blaue Ente
+FACETTE: FREIZEIT | GESCHICHTE
+QUELLE: https://www.leipheim.de/de/freizeit/kultur/museum | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: "Stadtberg 1, ehemaliges Gasthaus 'Blaue Ente'"
+  struktur: "Altbau (Stadtgeschichte) + Museumsstadel (Bauernkrieg)"
+  thema_altbau: "Güssen, Hospitalstiftung, Stadtwerdung, Fliegerhorst, alte Gaststube mit Hausbrauerei"
+  thema_stadel_oben: "Bauernkrieg im Überblick von Politik bis Detail, Diorama der Schlacht"
+  thema_stadel_oben_detail: "Skelette aus Bauernkriegszeit"
+  thema_stadel_dach: "Kriegsfolgen"
+  gegründet_durch: "Historischer Arbeitskreis (Freiwillige, handwerklich begabt)"
+  konzeption: "Ethnologin Susanne Fuder mit Historischem Arbeitskreis"
+  umsetzung: "Werkstatt für Gestaltung aus Augsburg"
+  mitgliedschaft: "Arbeitsgemeinschaft der deutschen Bauernkriegsmuseen"
+  museum_bier: "selbstgebrautes Museumsbier und Most in Gaststube"
+  bedeutung_fuer_ort: "wichtiges Kulturinstitut, Dokumentation der Ortsgeschichte"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Mühlentechnik
+FACETTE: FREIZEIT | GESCHICHTE
+QUELLE: https://www.leipheim.de/de/freizeit/kultur/museum | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: "Weinhof"
+  zugehörigkeit: "Teil des Heimat- und Bauernkriegsmuseum Blaue Ente"
+  thema: "Mühlentechnik, Leipheimer Wasserspuren, Obere und Untere Mühle"
+  antriebsenergie: "Wasser aus Hangquellen im oberen Mühlbach"
+  didaktik: "Schautafeln zur Mahltechnik"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Christophs Friseurmuseum
+FACETTE: FREIZEIT
+QUELLE: https://www.leipheim.de/de/freizeit/kultur/museum | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "in ZEUGEN belegt, keine Details im Text"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.3
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Fliegerhorstmuseum Leipheim
+FACETTE: FREIZEIT | GESCHICHTE
+QUELLE: https://www.leipheim.de/de/stadtinfo/entdecken/fliegerhorst | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung: 2005
+  standort_ab_2010: "Gebäude 361 des ehemaligen Fliegerhorstes Leipheim"
+  thema: "Geschichte des Fliegerhorsts und der Flugzeugwerft"
+  träger: "Soldatenverein + Fliegerhorstmuseum e.V."
+  mitglieder: "ca. 90"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: fest
+BEZEICHNUNG: Leipheimer Kinderfest
+FACETTE: FREIZEIT | GESCHICHTE
+QUELLE: https://www.leipheim.de/de/stadtinfo/kinderfest/hintergrund | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung: 1818
+  grund_gründung: "Dank für überstandene Hungersnot 1816/17, Zeichen der Hoffnung, Freudenfest für leidende Kinder"
+  hungersnot_ursache: "Vulkanausbruch Tambora (April 1815) mit globalen Klimaveränderungen, Missernten, Tierseuchen, Getreidepreisanstieg, Überschwemmungen"
+  hungersnot_rang: "schlimmste Hungersnot des 19. Jahrhunderts"
+  festort_früher: "unter und um den Alber (ca. 600 Jahre alter Baum) bis 1893"
+  alber_ende: "1893 gefällt nach Brandanschlag durch Kinder (1870er)"
+  zeitpunkt: "2. Wochenende im Juli (traditionell)"
+  pausen: "1940-1948 (kriegsbedingt)"
+  nachkrieg_erstes_fest: 1949
+  jubilaeum: "2017 (200. Mal gefeiert)"
+  charakter: "kein normales Volksfest, Fokus auf traditionelle Elemente und Kinder als Hauptakteure"
+  superlativ: "seit 1817 ältestes Erntedankfest dieser Art in Bayern"
+  bedeutung_fuer_ort: "Identitätsmerkmal, kulturelles Wahrzeichen der Stadt"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: baum
+BEZEICHNUNG: Alber (historischer Festbaum)
+FACETTE: GESCHICHTE | FREIZEIT
+QUELLE: https://www.leipheim.de/de/stadtinfo/kinderfest/hintergrund | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  alter_geschaetzt: "ca. 600 Jahre"
+  bedeutung: "Festort des Leipheimer Kinderfests bis 1893"
+  ende: "1893 gefällt"
+  grund_ende: "Brand durch zündelnde Kinder (1870er)"
+  bedeutung_fuer_ort: "historisches Symbol der Stadtgemeinschaft und Kontinuität"
+GUELTIG_AB: "ca. 1300"
+GUELTIG_BIS: 1893
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: baum
+BEZEICHNUNG: Leipheimer Linde
+FACETTE: LAGE | GESCHICHTE
+QUELLE: https://www.leipheim.de/de/stadtinfo/entdecken/leipheimer-linde | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  alter_geschaetzt: "ca. 600 Jahre"
+  standort: "Stadtrand in Richtung Bubesheim"
+  erste_erwaehnung: "in Kaufurkunde zwischen Graf Urlich von Württemberg und Freier Reichsstadt Ulm"
+  urkundliche_erwähnung_ab: 1675
+  urkundliche_erwähnung_bezeichnung: "'Auf der Linden' im Stadtbuch von Leipheim"
+  status: "Naturdenkmal"
+  ereignis_1979: "Brand (überstand)"
+  ereignis_1999: "Orkan Lothar (Dezember) mit mehrere Meter langem Riss im Stamm"
+  sanierungen: "wiederholte Investitionen der Stadt Leipheim"
+  massnahme_2007: "radikaler Sicherungsschnitt (November 2007)"
+  schnitt_vor: "30 Meter"
+  schnitt_nach: "8 Meter"
+  schnitt_grund: "Erhaltung des Baumes als Naturdenkmal"
+  regeneration: "Neuaustrieb nach Schnitt"
+  kunstwerk: "Teil der alten Krone zu Skulptur verarbeitet durch Bernhard Schmit (Künstler aus Rettenbachen), Holz-Skulptur im Rathaus"
+  bedeutung_fuer_ort: "Naturgenker und Symbol der Kontinuität"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Autobahnbrücke Donau (Teil A8)
+FACETTE: INFRA | GESCHICHTE
+QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eroeffnung: 1937
+  laenge: "359,22 Meter"
+  breite: "10,8 Meter"
+  material: "Stahlbeton"
+  bedeutung_fuer_ort: "wichtige Verkehrsanbindung, Symbol der Modernisierung"
+  architekten: "Willy Stöhr und Paul Bonatz"
+  verkehr_ab: "1937"
+  bedeutung_fuer_region: "überregionale Verkehrsanbindung nach München und Stuttgart"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Eisenbahnstrecke Ulm-Augsburg mit Bahnhof Leipheim
+FACETTE: INFRA | GESCHICHTE
+QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bahnhof_errichtung: 1853
+  bahnhof_eroeffnung: "1. August 1854"
+  bedeutung: "Anschluss an nationale Eisenbahnnetz"
+  zwei_gleisig: true
+  bedienung: "SPNV mit RE-Linie 9 und agilis-RB-Linie 15"
+  fahrtzeit_ulm: "ca. 15 Minuten"
+  empfangsgebaeude_abriss: 2018
+  nachnutzung_empfangsgebaeude: "Parkplatz der Firma Wanzl"
+  geplant: "S-Bahn-Halt im Regio-S-Bahn Donau-Iller-Verbund"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: militaer_gebaeude
+BEZEICHNUNG: Fliegerhorst Leipheim
+FACETTE: GESCHICHTE | INFRA
+QUELLE: https://www.leipheim.de/de/stadtinfo/entdecken/fliegerhorst | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung: 1936
+  gründungsmotiv: "strategische Gründe: Nachschub via Eisenbahn und Autobahn"
+  betrieb_ab: "September 1937"
+  flugzeugwerk_ab: 1940
+  flugzeugwerk_betreiber: "Messerschmitt-Werke Augsburg (Zweigwerk)"
+  jungfernflug_me262: "18. Juli 1942"
+  produktion_me262: "erstes serienreifes Düsenflugzeug der Welt"
+  produktion_me321_323: "'Giganten' - größte Lastenflugzeuge jener Zeit"
+  kriegsschaeden_1944: "schwere Bombenschäden, 53 Me 262 zerstört"
+  kampfhandlungen: "25. April 1945"
+  besetzer_1945: "US-Armee"
+  dp_camp: "1946-1949 Lager für Displaced Persons"
+  dp_camp_einwohner_1946: 3150
+  dp_camp_einwohner_1948: 1850
+  dp_camp_einrichtungen: "Talmud-Tora-Schule, Jeschiwa"
+  reaktivierung_us: "Oktober 1950"
+  ausbau_1954: "mit 11 Hektar requirierter Landwirtschaftsfläche"
+  us_unterstützung: "Bau Schule, Rodelbahn, Hochwasserschutzmaßnahmen"
+  fliegende_verbände_1957: true
+  übernahme_deutsche_luftwaffe: 1959
+  nato_unterstellung: 1964
+  nato_reserveflugplatz: "ab 1975"
+  nato_einsatzplatz: "ab 1979"
+  alpha_jet_schleuse: "1978/79 bis 1994"
+  flugbetrieb_ende: 1994
+  bundeswehr_nichtfliegende_einheiten: 2005
+  militaerische_nutzung_ende: "31. Dezember 2008"
+  nachnutzung: "Interkommunales Gewerbegebiet AREAL Pro (seit 2010)"
+  nachnutzung_flaeche: "256 Hektar"
+  nachnutzung_geplant: "90 Hektar Gewerbeflächen"
+  bedeutung_fuer_ort: "wichtiger Wirtschaftsfaktor in Nachkriegszeit, Grund für Bevölkerungswachstum"
+GUELTIG_AB: 1937
+GUELTIG_BIS: 2008
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: flugzeug
+BEZEICHNUNG: Messerschmitt Me 262
+FACETTE: GESCHICHTE
+QUELLE: https://www.leipheim.de/de/stadtinfo/entdecken/fliegerhorst | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  jungfernflug: "18. Juli 1942"
+  jungfernflug_standort: "Fliegerhorst Leipheim"
+  superlativ: "erstes serienreifes Düsenflugzeug der Welt"
+  typ: "Kriegsflugzeug"
+  zweck: "Abwehr alliierter Bomberströme"
+  bedrohung: "Verletzlichkeit bei Start und Landung"
+  schäden_1944: "53 Me 262 auf Fliegerhorst zerstört"
+  bedeutung_fuer_ort: "Symbol der Industrialisierung und Kriegstechnologie, prägend für Stadt"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: flugzeug
+BEZEICHNUNG: Messerschmitt Me 321/323 "Giganten"
+FACETTE: GESCHICHTE
+QUELLE: https://www.leipheim.de/de/stadtinfo/entdecken/fliegerhorst | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bau_ort: "Fliegerhorst Leipheim"
+  superlativ: "größte Lastenflugzeuge jener Zeit"
+  bedeutung: "Symbol der Industrialisierung in Leipheim"
+GUELTIG_AB: 1940
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: unternehmen
+BEZEICHNUNG: Wanzl Metallwarenfabrik
+FACETTE: ALLTAG | INFRA
+QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung: 1947
+  gründer: "Gottfried Wanzl (Heimatvertriebener)"
+  entwicklung: "von Handwerksbetrieb zu Weltmarktführer"
+  superlativ: "Weltmarktführer in Einkaufswagen"
+  produktion_einkaufswagen: "ca. 1,4 Millionen pro Jahr"
+  vertrieb: "weltweit"
+  kundengruppen: "Handel, Flughäfen, Hotels, Onlinehändler"
+  produkte_erweitert: "Gepäck- und Logistikwagen"
+  mitarbeiter_leipheim: "über 1.600"
+  status: "größter Arbeitgeber in Leipheim"
+  werke: "drei Werke am weltweiten Hauptsitz"
+  ausbau: "stetige Ausweitung in letzten Jahren"
+  bedeutung_fuer_ort: "Grund für Bevölkerungswachstum nach 1945, Motor der Wirtschaft, Wahrzeichen der Prosperität"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: unternehmen
+BEZEICHNUNG: Britax Römer
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Leipheim | Wikipedia
+EIGENSCHAFTEN:
+  ansiedlung_hauptsitz: "Ende 2016"
+  standort: "Leipheim"
+  produkte: "Kindersicherheitsprodukte"
+  markt: "weltweit"
+  bedeutung: "weitere Ansiedlung großer Firma in Leipheim"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: unternehmen
+BEZEICHNUNG: Oechsle System GmbH
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Leipheim | Wikipedia
+EIGENSCHAFTEN:
+  mitarbeiter: "ca. 160"
+  markt: "global"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: gebaeude
+BEZEICHNUNG: Zehntstadel
+FACETTE: FREIZEIT | GESCHICHTE
+QUELLE: https://www.leipheim.de/de/freizeit/kultur/zehntstadel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbauung: 1583
+  original_zweck: "Lagerstätte für landwirtschaftliche Güter (Zehntabgaben für Ulmer Vogt)"
+  restaurierung: "mehrere Jahre, eröffnet 2002"
+  zweck_heute: "Kulturzentrum für Kunst und kulturellen Austausch"
+  architektur: "wuchtige Holzsäulen, moderne Bauelemente"
+  raumausstattung: "Foyer (Erdgeschoss), Tagungsraum/Bürgersaal (324 qm, 240-156 Personen), zwei Künstlergarderoben, Sitzungssaal (4. Stock, 26-30 Plätze)"
+  programmsparten: "Klassik, Jazz, Weltmusik, Neue Musik, Folk, Blues, Theater, Kleinkunst, Kinderkultur"
+  events_regelmäßig: "Irish Spring Festival, TastenTage, Feierabend-Konzerte, Butterbrezel-Jazz, Christkindlesmarkt"
+  events_häufigkeit: "zweimal im Jahr ca. 20 Veranstaltungen"
+  nutzung_städtisch: "Neujahrsempfang, Bürgerinfotage, Stadtratssitzungen"
+  bedeutung_fuer_ort: "Kulturzentrum und Treffpunkt für Gemeinschaft"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: wochenmarkt
+BEZEICHNUNG: Leipheimer Wochenmarkt
+FACETTE: ALLTAG
+QUELLE: https://www.leipheim.de/de/wirtschaft/wochenmarkt | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  tag: "Freitag"
+  öffnungszeit: "07:30 bis 12:30 Uhr"
+  standort: "Von-Richthofen-Straße"
+  beschreibung: "regelmäßiger Markt mit lokalen Produkten"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: ortsteil
 BEZEICHNUNG: Riedheim
-ORTSTEIL_BEZUG: Riedheim
+FACETTE: LAGE | GESCHICHTE
 QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/ortsteile | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erste_urkundliche_erwähnung: 1292
   eingemeindung: 1971
-  zentrum: Dorfkirche
-  einrichtungen: Dorfzentrum mit Schützenheim Moosdeif´l, Kindergarten, Feuerwehrhaus
+  erste_urkundliche_erwaehnung: 1292
+  lage: "mitten im Donaumoos"
+  charakteristika: "ländlicher Reiz"
+  mittelpunkt: "Dorfkirche"
+  neugestaltung: "Dorfzentrum mit Schützenheim, Kindergarten, Feuerwehrhaus"
+  ortsgeschichte_buch: "1997, Texte von Siegfried Ortlieb"
+  einwohner_2026: 720
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: ortschaft
+ENTITÄT: ortsteil
 BEZEICHNUNG: Weißingen
-ORTSTEIL_BEZUG: Weißingen
+FACETTE: LAGE | GESCHICHTE
 QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/ortsteile | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gründung: alemannische Gründung, 5. Jahrhundert
-  name_erneuerung: nach Gründung Kloster Elchingen (Anfang 12. Jahrhundert)
-  kloster_zugehörigkeit: von altersher dem Kloster Elchingen zugehörig
-  erste_urkunde: Bulle des Papstes Honorius III. von 1225
-  urkunde_inhalt: Kloster im Besitz eines Hofes und zweier Pachtfischer
-  verkauf_1644: Benediktiner-Reichsabtei Elchingen verkauft Besitz an Ulmer Bürger
+  gründung: "alemannisch, 5. Jahrhundert"
+  gründung_genauigkeit: "vermutlich"
+  kloster_zugehörigkeit_ab: "12. Jahrhundert (Kloster Elchingen)"
+  urkundliche_erwaehnung: 1225
+  urkundliche_erwaehnung_quelle: "Bulle des Papstes Honorius III."
+  urkundliche_erwaehnung_inhalt: "Kloster im Besitz eines Hofes und zweier Pachtfischer"
+  verkauf_benediktiner: 1644
+  verkauf_ziel: "Ulmer Bürger"
   einwohner_1722: 41
   einwohner_1900: 67
-  einwohner_aktuell: ca. 90
+  einwohner_2026: "ca. 90"
   eingemeindung: 1971
-  wirtschaft: Landwirtschaft geprägt
-  tourismus: Donauradwanderweg führt durch den Ort
-  freizeit: "Radler-Tankstelle" (Biergarten) in Sommermonaten
+  prägung_heute: "Landwirtschaft"
+  radweg: "Donauradwanderweg durchführt den Ort"
+  freizeitanlage: "'Radler-Tankstelle' - Biergarten für Sommerfrischler"
+  charakter: "ländlich, Ziel für Radfahrer"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: persönlichkeit
 BEZEICHNUNG: Pfarrer Jakob Wehe
+FACETTE: GESCHICHTE
 QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  wirken_ab: 1523/24
-  reformatorische_ausrichtung: Sinne Dr. Martin Luthers
-  bauernkrieg_rolle: hielt zu den Aufständischen
-  hinrichtung: 5. April 1525
-  todesart: Enthauptung
-  rolle_bauernkrieg: Rädelsführer
-IST_VERMUTLICH_AKTUELL: false
+  tätigkeitszeit: "1523/24 (und bis 1525)"
+  tätigkeit: "Pfarrer in Leipheim"
+  glaubenszugehörigkeit: "predigte im Sinne Dr. Martin Luthers"
+  beteiligung_bauernkrieg: "1525 zu Aufständischen hältend"
+  schicksal: "am 5. April 1525 enthauptet"
+  bedeutung_fuer_ort: "Rädelsführer des Bauernaufstands, Symbol des Widerstands gegen Unterdrückung"
 GUELTIG_AB: 1523
 GUELTIG_BIS: 1525
-VERTRAUEN_EXTRAKTION: 0.93
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: persönlichkeit
-BEZEICHNUNG: Pfarrer Johann Wilhelm Diez
+BEZEICHNUNG: Gerwig I. Güssen
+FACETTE: GESCHICHTE
 QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  wirken_von: 1695
-  wirken_bis: 1727
-  beschreibung_werk: 73 Verse Lobrede, Schilderung Leipheim als Gemeinde mit 1500 Seelen
-  jahr_werk: 1725
-  zitat: "wovon man nicht eine betteln sieht und kein Kind der Hunger quält"
-IST_VERMUTLICH_AKTUELL: false
-GUELTIG_AB: 1695
-GUELTIG_BIS: 1727
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: persönlichkeit
-BEZEICHNUNG: Gerwig I.
-QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  geschlecht: Güssen
-  erste_nennung: 1267
-  besonderheit: erster Güsse mit Besitz Leipheim
-IST_VERMUTLICH_AKTUELL: false
-GUELTIG_AB: 1267
-VERTRAUEN_EXTRAKTION: 0.78
-
----
-
-ENTITÄT: persönlichkeit
-BEZEICHNUNG: Gebrüder Diepold und Gerwig III.
-QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/daten-zahlen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  geschlecht: Niederadelsgeschlecht Güssen von Güssenberg
-  erfolg: erwirkten Stadtrecht für Leipheim als Belohnung für Dienste auf Italienzügen
-  begünstiger: Kaiser Ludwig der Bayer
-  verleihung_jahr: 1330
-IST_VERMUTLICH_AKTUELL: false
-GUELTIG_AB: 1330
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: persönlichkeit
-BEZEICHNUNG: Erhard Schad
-QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/daten-zahlen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  herkunft: Ulmer Patrizier
-  amt: Vogt in Leipheim
-  amtszeit_von: 1631
-  amtszeit_bis: 1651
-  leistung: verteidigte Leipheim dreimal gegen kaiserliche Truppen
-IST_VERMUTLICH_AKTUELL: false
-GUELTIG_AB: 1631
-GUELTIG_BIS: 1651
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: persönlichkeit
-BEZEICHNUNG: Johann Martin Miller
-QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/daten-zahlen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  kindheit_ort: Leipheim
-  spätere_position: Dekan am Ulmer Münster
-  bekanntheit: Roman "Sieghard, eine Klostergeschichte"
+  amtzeit: "ab 1267"
+  bedeutung: "erster Güsse mit Leipheim im Besitz"
+  herkunft: "Adelsgeschlecht der Güssen"
+  entwicklung_unter_herrschaft: "Dorf wuchs beträchtlich"
+  nachlass: "Stadtwappen inspiriert vom Stammwappen der Güssen"
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: wappensymbol
-BEZEICHNUNG: Schrägbalken mit Sternen
-QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/daten-zahlen | Gemeinde-Webseite
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Kaiser Ludwig der Bayer (Ludwig IV.)
+FACETTE: GESCHICHTE
+QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  farbe_wappen: Blau
-  farbe_balken: Gold
-  farbe_sterne: Rot
-  anzahl_sterne: 3
-  herkunft: Stammwappen Adelsgeschlecht Güssen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+  verleihung_marktrecht: 1327
+  verleihung_stadtrecht: "17. November 1330"
+  stadt_verleihung: "Leipheim"
+  bedingung: "mit allen Rechten wie sie Ulm bereits hatte"
+  genehmigung_befestigung: "Erlaubnis zur Befestigung der Oberstadt mit Mauern"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: museum
-BEZEICHNUNG: Heimat- und Bauernkriegsmuseum "Blaue Ente"
-QUELLE: https://www.leipheim.de/de/freizeit/kultur/museum | Gemeinde-Webseite
+ENTITÄT: religion_institution
+BEZEICHNUNG: Kloster Elchingen
+FACETTE: GESCHICHTE
+QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  standort: ehemaliges Gasthaus "Blaue Ente" am Stadtberg
-  altbau_thema: Stadtgeschichte Leipheims
-  stadel_thema: Bauernkrieg
-  stadel_obergeschoss: Bauernkrieg vom Großen zum Kleinen mit stufenförmiger Wandübersicht
-  stadel_diorama: Bauernkriegsschlacht-Diorama
-  stadel_dachspitz: Kriegsfolgen mit Grab und Skeletten aus Bauernkriegszeit
-  altbau_inhalte: Güssen, Hospitalstiftung, Stadtwerdung, Fliegerhorst, alte Gaststube mit Hausbrauerei
-  selbstgebrautes_bier: Museumsbier
-  gründer: Historischer Arbeitskreis
-  konzeption: Ethnologin Susanne Fuder mit Historischem Arbeitskreis
-  umsetzung: Werkstatt für Gestaltung aus Augsburg
-  mitgliedschaft: Arbeitsgemeinschaft der deutschen Bauernkriegsmuseen
-  öffnungszeiten_sonntag: 14:00-17:00 Uhr
-  eintritt_erwachsene: 4 Euro
-  eintritt_ermäßigt: 3 Euro
-  eintritt_familie: 7 Euro
-  eintritt_gruppe_10plus: 3 Euro pro Person
-  eintritt_kinder_unter_10: frei
-  eintritt_schulklassen: frei
-  eintritt_kindergartengruppen: frei
-  führungen_dauer: ca. 1 Stunde
-  führungen_max_personen: 15
-  führungen_kosten: 30 Euro (zzgl. Eintritt)
-  angebot_mostprobe: nach Vereinbarung
-  angebot_bierprobe: nach Vereinbarung
-  angebot_brautag: mit Weißwurstfrühstück
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.93
+  besitztum_st_veit_kirche: "ab 1143 (Bestätigung 1225 durch Papst Honorius III.)"
+  besitztum_art: "Pfarrkirche St. Veit mit großem Grundbesitz"
+  besitztum_dauer: "bis Reformation"
+  besitztum_weißingen: "Hof und zwei Pachtfischer (urkundlich 1225)"
+  verkauf_weißingen: 1644
+  bedeutung_fuer_ort: "wichtige religiöse und wirtschaftliche Kraft in Mittelalter"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: gebäude
-BEZEICHNUNG: Ausstellungsgebäude "Mühlentechnik"
-ORTSTEIL_BEZUG: Weinhof
-QUELLE: https://www.leipheim.de/de/freizeit/kultur/museum | Gemeinde-Webseite
+ENTITÄT: wanderweg
+BEZEICHNUNG: Donauradweg
+FACETTE: FREIZEIT
+QUELLE: https://www.leipheim.de/de/freizeit | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  zugehörigkeit: Heimat- und Bauernkriegsmuseum Blaue Ente
-  thema: Mühlentechnik, Leipheimer Wasserspuren
-  mühlen: Obere und Untere Mühle
-  antriebsenergie: Mühlbach mit Wasser aus Hangquellen
-  ausstellung: Mahltechnik mit Schautafeln
+  bedeutung: "internationaler Fernradweg"
+  verbindung: "verbindet Leipheim mit Fernradwegenetz"
+  charakteristikum: "bedeutender Freizeitweg"
+  durchführung: "durch Weißingen und Ortsteil"
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: naturdenkmal
-BEZEICHNUNG: Leipheimer Linde
-QUELLE: https://www.leipheim.de/de/stadtinfo/entdecken/leipheimer-linde | Gemeinde-Webseite
+ENTITÄT: wanderweg
+BEZEICHNUNG: Wanderpfad "Natur erleben"
+FACETTE: FREIZEIT
+QUELLE: "ZEUGEN / OpenStreetMap"
 EIGENSCHAFTEN:
-  standort: Stadtrand in Richtung Bubesheim
-  alter_geschätzt: ca. 600 Jahre
-  erste_urkundliche_erwähnung_quelle: Kaufurkunde zwischen Graf Urlich von Württemberg und Freier Reichsstadt Ulm
-  stadtbuch_erwähnung_ab: 1675
-  stadtbuch_bezeichnung: "Auf der Linden"
-  brand_1979: überstand
-  sturm_dezember_1999: Orkan "Lothar" - mehrere Meter langer Riss im Stamm
-  sanierungen: wiederholte Investitionen der Stadt
-  radikalschnitt_november_2007: Reduktion von 30 Meter auf 8 Meter Höhe
-  radikalschnitt_grund: Erhaltung als Naturdenkmal
-  radikalschnitt_fachmann: Falk Dolze (Sachverständiger Baumpflege und Baumstatik)
-  prognose_nach_schnitt: Neuaustrieb der Krone
-  kunstwerk: Teil alte Krone von Bernhard Schmit (Rettenbacher Künstler) zu Holz-Skulptur verarbeitet
-  kunstwerk_ort: Leipheimer Rathaus, besichtigbar während Öffnungszeiten
+  laenge: "4,2 km"
+  thema: "Naturerlebnis"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.91
+VERTRAUEN_EXTRAKTION: 0.7
 
 ---
 
-ENTITÄT: stadt_partnerschaft
+ENTITÄT: wanderweg
+BEZEICHNUNG: Europäischer Radweg EuroVelo 6 "Flüsseroute"
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Leipheim | Wikipedia
+EIGENSCHAFTEN:
+  strecke: "vom Atlantik bis zum Schwarzen Meer"
+  verbindung: "Leipheim an EuroVelo 6 angeschlossen"
+  bedeutung: "überregionaler Fernradweg"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: verein
+BEZEICHNUNG: Stadtkapelle Leipheim
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Leipheim | Wikipedia
+EIGENSCHAFTEN:
+  gründung: 1913
+  musikeranzahl: "über 40"
+  musikstile: "Bigbandsound, traditionelle böhmische Blasmusik, Evergreens, Klassiker für Blasorchester"
+  bedeutung: "fester Bestandteil vieler kultureller Veranstaltungen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: verein
+BEZEICHNUNG: VfL Leipheim 1898
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Leipheim | Wikipedia
+EIGENSCHAFTEN:
+  gründung: 1898
+  mitglieder: "ca. 1.100"
+  abteilungen: "Boxen, Fußball, Handball, Leichtathletik, Schach, Tennis, Turnen, Volleyball"
+  superlativ: "größter Sportverein"
+  success_handball: "Aufstieg in 4. Liga 1977, Südbayerische Vizemeisterschaft 1979"
+  superlativ_spezifisch: "Schachzentrum mit überörtlicher Bekanntheit (in ZEUGEN belegt)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: institution
+BEZEICHNUNG: Freiwillige Feuerwehr Leipheim
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Leipheim | Wikipedia
+EIGENSCHAFTEN:
+  gründung: 1865
+  grund_gründung: "nach Großbrand 12. Oktober 1855"
+  mitglieder: "ca. 140"
+  jugendfeuerwehr: true
+  kinderfeuerwehr: true
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: institution
+BEZEICHNUNG: DLRG Leipheim/Günzburg
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Leipheim | Wikipedia
+EIGENSCHAFTEN:
+  gründung: 1970
+  ursprung: "Ortsgruppe Leipheim"
+  mitglieder: "ca. 450"
+  zuständigkeit: "Landkreise Günzburg und Neu-Ulm"
+  aufgaben: "Ausbildung, Rettung, Katastrophenschutz"
+  katastrophenschutz: "Tauchtrupp im KAT-Wasserrettungszug Schwaben Süd"
+  schulungszentrum: "eingeweiht 2008"
+  jugendteam: "JET-Team für Nachwuchssicherung"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: event
+BEZEICHNUNG: Stunde der Kirchenmusik (St. Veitskirche)
+FACETTE: FREIZEIT
+QUELLE: https://www.leipheim.de/de/freizeit/kultur/musik-stunden | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung: 1963
+  grund: "nach Einweihung der neuen Orgel in St. Veitskirche"
+  häufigkeit: "jährlich zwei bis drei Konzerte"
+  termintradition: "1. Adventssonntag"
+  frühjahrskonzert: "Teil der Reihe 'Musikalischer Frühling im Schwäbischen Barockwinkel'"
+  repertoire: "Barock bis Moderne"
+  interpreten: "Posaunenchor, St. Veitskantorei mit Orchester und namenhaften Solisten"
+  beispiele: "Der Messias (Händel), Weihnachtshistorie (Schütz)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: partnergemeinde
 BEZEICHNUNG: Fonyód
+FACETTE: POLITIK
 QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/partnergemeinde | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  partnerschaft_seit: 1993
-  grund_suche: Jugend-, Kultur- und Sport-Ausschuss Leipheim
-  grund_wahl: osteuropäische Partnerstadt an der Donau, Ungarn
-  initiator: Dr. Thomas Butkay, Leipheimer Zahnarzt aus Ungarn
-  fonyod_erste_erwähnung: 1082
-  fonyod_erwähnung_als: Siedlung "Fundoldo"
-  fonyod_dorf_erklaert: 1905
-  fonyod_stadtrang: 1989
-  fonyod_einwohner_permanent: 5300
-  fonyod_ferienwohnungen: 2100
-  fonyod_wochenendhäuser: 3500
-  fonyod_standort: am Balaton (Plattensee)
-  fonyod_dampfschiff: Kisfaludy, Mitte 19. Jahrhundert regelmäßig
-  fonyod_personenschiffverkehr: ab Jahrhundertwende
-  fonyod_badezug: 15. Juni 1900, erster
-  fonyod_fest: St. Stephanstag, ca. 20. August
-  delegation_leipheim: kommt jährlich zum Fest
+  land: "Ungarn"
+  partnersschaftsbeginn: 1993
+  grund_partnerschaft: "Suche nach Partnerstadt nach Grenzöffnung, Nähe zur Donau"
+  initiator: "Dr. Thomas Butkay (Zahnarzt, aus Ungarn stammend)"
+  standort_fonyód: "am Balaton (Plattensee)"
+  gründung_fonyód: "1082 erstmals schriftlich als 'Fundoldo'"
+  stadt_status: 1989
+  einwohner_fonyód: 5300
+  ferienwohnungen_fonyód: 2100
+  wochenendhäuser_fonyód: 3500
+  besonderheit_fonyód: "malerische Lage am Balaton, Dampfschiff Kisfaludy seit Mitte 19. Jahrhundert"
+  personenschiffverkehr: "Badezug am 15. Juni 1900 angelangt"
+  jährliche_tradition: "St. Stephanstag-Feier um 20. August mit Delegation aus Leipheim"
+  austausch_arten: "regelmäßige Besuche, kulturelle und sportliche Veranstaltungen"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: kulturveranstaltung
-BEZEICHNUNG: Alber
-QUELLE: https://www.leipheim.de/de/stadtinfo/kinderfest/hintergrund | Gemeinde-Webseite
+ENTITÄT: naturschutzgebiet
+BEZEICHNUNG: Nauwald
+FACETTE: LAGE
+QUELLE: "ZEUGEN / OpenStreetMap"
 EIGENSCHAFTEN:
-  baum_alter_geschätzt: ca. 600 Jahre
-  verwendung: Ort der Kinderfestfeier
-  verwendung_zeitraum: bis 1893
-  zerstörung_ursache: Zündelei durch Kinder
-  fällung: 1893
-IST_VERMUTLICH_AKTUELL: false
-GUELTIG_AB: 1300
-GUELTIG_BIS: 1893
-VERTRAUEN_EXTRAKTION: 0.85
+  status: "Schutzgebiet"
+  schutzstatus_seit: 1982
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
 
 ---
 
-ENTITÄT: katholische_kirche
-BEZEICHNUNG: Kirche am Fliegerhorst
-QUELLE: https://www.leipheim.de/de/stadtinfo/entdecken/fliegerhorst | Gemeinde-Webseite
+ENTITÄT: naturschutzgebiet
+BEZEICHNUNG: Leipheimer Moos
+FACETTE: LAGE
+QUELLE: "ZEUGEN / OpenStreetMap"
 EIGENSCHAFTEN:
-  bau: nach über 400 Jahren wieder Kirchenbau
-  grund_bau: Zuzug vieler Katholiken mit Bau- und Horstpersonal
-  größe: kleine Kirche
-GUELTIG_AB: 1936
+  status: "Schutzgebiet"
+  schutzstatus_seit: 1992
+  bedeutung: "Teil des Schwäbischen Donaumooses"
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.75
 
 ---
 
-ENTITÄT: krieg_ereignisse
-BEZEICHNUNG: Kriegsfolgen Leipheim 2. Weltkrieg
-QUELLE: https://www.leipheim.de/de/stadtinfo/entdecken/fliegerhorst | Gemeinde-Webseite
+ENTITÄT: landschaft
+BEZEICHNUNG: Donauauen
+FACETTE: LAGE | FREIZEIT
+QUELLE: https://www.leipheim.de/de/stadtinfo/unsere-stadt/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  kampfhandlungen: 25. April 1945
-  kampfhandlungen_grund: SS rückt von Günzburg an zur Donau-Verteidigung gegen US-Vormarsch
-  besetzung: US-Armee
-  gefallene_leipheimer: 137
-  vermisste_leipheimer: 65
-  zeitraum: 1940-1945
-IST_VERMUTLICH_AKTUELL: false
-GUELTIG_AB: 1945
-GUELTIG_BIS: 1945
-VERTRAUEN_EXTRAKTION: 0.90
+  beschreibung: "Auwald um die Donau"
+  bedeutung_fuer_ort: "Freizeitregion mit Rad- und Wanderwegen"
+  charakteristikum: "Reiz der Auwälder, Natur zum Seele-Baumeln-Lassen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8

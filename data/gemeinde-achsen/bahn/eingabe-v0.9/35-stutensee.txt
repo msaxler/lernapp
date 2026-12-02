@@ -1,0 +1,706 @@
+ZIELORT: Stutensee (Stadt)
+LAGE: 8 km nordöstlich von Karlsruhe (Luftlinie, Ortsmitte zu Stadtmitte)
+ARTIKEL: Stutensee
+
+GRUNDDATEN:
+  landkreis: Karlsruhe  [dewiki Infobox]
+  bundesland: Baden-Württemberg  [dewiki Infobox]
+  einwohner: 25.422  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 45,68  [Wikidata P2046; Altbestand staedte.json]
+  dichte_ew_km2: 557  [berechnet aus Einwohner und Fläche]
+  kfz: KA (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 114 | 111 | 110  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json]
+  naechste_grossstadt: Karlsruhe, 8 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  km_landeshauptstadt: Stuttgart, 60 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json)]
+  bahnhof: Bahnhof Blankenloch, Friedrichstal (Baden)  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  plz: 76297  [Wikidata P281]
+  vorwahl: 0721, 07244, 07249  [Wikidata P473]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: CDU 31,5 %, AfD 18,5 %, GRÜNE 15,2 %, SPD 14,9 %, Die Linke 6,1 %; Wahlbeteiligung 84,2 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 83,4 % im Bundesland (Ort 84,2 %, Abstand 0,8 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+  buergermeister: Frank Burkard (CDU) — AKTUALITÄT NICHT GEPRÜFT  [dewiki Infobox, Stand 2026-10-05]
+  partnerstaedte: Saint-Riquier, Tolna  [Wikidata P190]
+
+ZEUGEN (OpenStreetMap, Gemeindegrenze; belegt nur, dass es die Sache gibt):
+  Burg/Denkmal: Kriegsgräberstätte Schloss Stutensee
+  Burg/Denkmal: Kriegerdenkmal
+  Burg/Denkmal: Gefallenendenkmal
+  Burg/Denkmal: Das Monument
+  Burg/Denkmal: Sägegatter Sägewerk Rückert
+  Burg/Denkmal: Glockenturm der alten Kirche
+  Burg/Denkmal: Schloss Stutensee (seit 1749)
+  Burg/Denkmal: Hofjägerhaus (seit 1750)
+  Sportstätte: Sporthalle (multi)
+  Sportstätte: Sporthalle Schulzentrum (multi)
+  Sportstätte: Reithalle (equestrian)
+  Sportstätte: Sporthalle II Schulzentrum (multi)
+  Sportstätte: Sporthalle Friedrichstal (multi)
+  Sportstätte: Modellflugplatz Blankenloch (model aerodrome)
+  Bahnhof: Blankenloch
+  Bahnhof: Friedrichstal (Baden) (seit 2014)
+  Bahnhof: Richard-Hecht Schule
+  Bildung: Volkshochschule im Landkreis Karlsruhe e.V.
+  Betrieb: Thomas Schückle
+  Betrieb: meier-ballons
+  Betrieb: Avnet Embedded
+  Betrieb: Niemann Betonwerk
+  Betrieb: Rheintal Mühlen
+  Betrieb: Klärwerk Blankenloch
+  Betrieb: Gasverdichterstation Blankenloch
+  Betrieb: BOA Metal Solutions GmbH / IWK Verpackungstechnik GmbH
+  Brauerei/Winzer: Brennerei Reiter
+  Brauerei/Winzer: Brennerei Nagel
+  Brauerei/Winzer: Brennerei Heidt
+  Brauerei/Winzer: Gamerbräu
+  Freizeit: Mobile Bandsäge
+  Freizeit: Koppelsteinlapidarium
+  Freizeit: Vogelpark Heglachaue
+  Freizeit: Außensportanlage des Schulzentrums (athletics)
+  Freizeit: Verein der Vogelfreunde Blankenloch 1952 e.V.
+  Freizeit: Boulodrome am Vogelpark (seit 2013, boules)
+  Kultur: Märchenstube Sonnentor
+  Kultur: Charly's Kleinkunstbühne (seit 2021)
+  Museum: Heimat-und Hugenottenmuseum Friedrichstal
+  Museum: Kerns-Max-Haus (seit 1603)
+  Gewässer: Pfinz-Entlastungskanal
+  Gewässer: Pfinzüberleitung
+  Schutzgebiet: Wilhelmsäcker
+  Schutzgebiet: Kohlplattenschlag
+  Schutzgebiet: Heglachaue
+  Schutzgebiet: Weingartener Wiesental
+  Schutzgebiet: Bunkerruine auf dem Sohlweg
+  Schutzgebiet: Feldholzinsel beim Egelsee
+  Schutzgebiet: Blankenlocher Wiesen
+  Schutzgebiet: Vorsenz
+  Bad: Badezone
+  Wanderweg: Rundweg
+
+PLAN:
+  Karte 1: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 1
+  Karte 2: FACETTE FREIZEIT (Ersatz: ALLTAG), Geschichte, A, wahre Option an Stelle 2
+  Karte 3: FACETTE LAGE (Ersatz: GESCHICHTE), Geschichte, A, wahre Option an Stelle 3
+  Karte 4: FACETTE ALLTAG (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 4
+  Karte 5: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 1
+  Karte 6: FACETTE INFRA (Ersatz: LAGE), Geschichte, B, Lüge an Stelle 2
+  Karte 7: FACETTE LAGE, Klassiker, EIGENSCHAFT flaeche_km2: Fläche der Gemarkung (Ersatz: Höhe des Orts), C, wahre Spanne an Stelle 3
+  Zusatzkarten 8 bis 10 (nur wenn FAKTEN es hergeben): je ein weiteres Charakteristikum, Facette frei, Familie A, B oder D, auf einem bisher ungenutzten Fakt; Stelle der Lösung frei, aber anders als bei der Karte davor
+
+LETZTER_PIN: Weingarten (Gemeinde)
+  landkreis: Karlsruhe  [dewiki Infobox]
+  einwohner: 10.582  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 29,38  [Wikidata P2046]
+  kfz: KA (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 144 | 115 — MEHRERE WERTE  [Wikidata P2044; dewiki Infobox; Altbestand geo.sqlite (GeoNames 2812197)]
+  naechste_grossstadt: Karlsruhe, 10 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  bahnhof: Weingarten (Baden)  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: CDU 32,3 %, GRÜNE 18,1 %, SPD 15,4 %, AfD 14,5 %, FDP 6,3 %, Die Linke 5,8 %; Wahlbeteiligung 86,3 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 83,4 % im Bundesland (Ort 86,3 %, Abstand 2,9 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+
+FAHRT: Wiehre, Waldsee, Altstadt, Stühlinger, Neuburg, Herdern, Zähringen, Brühl, Oberau, Haslach, Sankt Georgen, Vauban, Weingarten, Betzenhausen, Mooswald, Landwasser, Lehen, Rieselfeld, Dietenbach, Opfingen, Tiengen, Munzingen, Waltershofen, Ebnet, Littenweiler, Kappel, Merzhausen, Au, Horben, Günterstal, Ebringen, Schallstadt, Bad Krozingen, Staufen, Heitersheim, Müllheim, Waldkirch, Hochdorf, Gundelfingen, Denzlingen, Glottertal, March, Umkirch, Gottenheim, Merdingen, Bötzingen, Eichstetten, Vörstetten, Reute, Teningen, Bahlingen, Riegel, Endingen, Ihringen, Vogtsburg, Oberrotweil, Achkarren, Burkheim, Bischoffingen, Bickensohl, Oberbergen, Schelingen, Sasbach, Leiselheim, Wyhl, Forchheim, Breisach, Gündlingen, Niederrimsingen, Oberrimsingen, Kirchzarten, Stegen, St. Peter, St. Märgen, Oberried, Buchenbach, Höllental, Hinterzarten, Breitnau, Titisee, Titisee-Neustadt, Feldberg, Schluchsee, Lenzkirch, Eisenbach, Friedenweiler, Löffingen, Bräunlingen, Hüfingen, Donaueschingen, Bad Dürrheim, Villingen-Schwenningen, Tuningen, Rottweil, Oberndorf am Neckar, Sulz am Neckar, Empfingen, Horb am Neckar, Eutingen im Gäu, Bondorf, Gäufelden, Herrenberg, Kayh, Altingen, Breitenholz, Entringen, Pfäffingen, Poltringen, Reusten, Ammerbuch, Tübingen, Unterjesingen, Hagelloch, Weststadt, Waldhäuser Ost, Bebenhausen, Lustnau, Pfrondorf, Südstadt, Derendingen, Weilheim, Kilchberg, Bühl, Hirschau, Dettenhausen, Kirchentellinsfurt, Kusterdingen, Gomaringen, Dußlingen, Wurmlingen, Rottenburg am Neckar, Starzach, Emmendingen, Kenzingen, Herbolzheim, Ringsheim, Rust, Ettenheim, Mahlberg, Kippenheim, Lahr, Friesenheim, Hohberg, Offenburg, Appenweier, Renchen, Achern, Ottersweier, Bühl, Sinzheim, Baden-Baden, Rastatt, Muggensturm, Durmersheim, Ettlingen, Karlsruhe, Weingarten, Stutensee, Graben-Neudorf, Waghäusel, Hockenheim, Schwetzingen, Mannheim, Ladenburg, Weinheim, Laudenbach, Heppenheim, Bensheim, Zwingenberg, Seeheim-Jugenheim, Darmstadt, Langen, Neu-Isenburg, Frankfurt am Main, Rüsselsheim, Weiterstadt, Groß-Gerau, Bischofsheim, Mainz, Wiesbaden, Walluf, Eltville am Rhein, Oestrich-Winkel, Geisenheim, Rüdesheim am Rhein, Lorch, Kaub, St. Goarshausen, Kestert, Kamp-Bornhofen, Osterspai, Braubach, Lahnstein, Vallendar, Andernach, Weißenthurm, Koblenz, Rhens, Spay, Boppard, St. Goar, Oberwesel, Bacharach, Niederheimbach, Trechtingshausen, Bingen, Ingelheim, Alzey, Bodenheim, Nackenheim, Nierstein, Oppenheim, Guntersblum, Osthofen, Worms, Frankenthal, Ludwigshafen, Speyer, Landau, Bruchsal, Knittlingen, Maulbronn, Illingen, Vaihingen an der Enz, Ludwigsburg, Karlsbad, Remchingen, Pforzheim, Niefern-Öschelbronn, Wurmberg, Heimsheim, Rutesheim, Leonberg, Sindelfingen, Leinfelden-Echterdingen, Stuttgart, Esslingen am Neckar, Ostfildern, Denkendorf, Wendlingen am Neckar, Plochingen, Kirchheim unter Teck, Weilheim an der Teck, Aichelberg, Ebersbach an der Fils, Uhingen, Göppingen, Eislingen/Fils, Süßen, Gingen an der Fils, Kuchen, Gruibingen, Mühlhausen im Täle, Drackenstein, Geislingen an der Steige, Merklingen, Nellingen, Amstetten, Dornstadt, Ulm, Neu-Ulm, Elchingen, Nersingen, Leipheim, Günzburg, Offingen, Burgau, Jettingen-Scheppach, Zusmarshausen, Horgau, Dinkelscherben, Adelsried, Gessertshausen, Diedorf, Neusäß, Gersthofen, Augsburg, Friedberg, Kissing, Mering, Dasing, Adelzhausen, Odelzhausen, Althegnenberg, Mammendorf, Mammendorf, Maisach, Sulzemoos, Bergkirchen, Olching, Gröbenzell, Dachau, Karlsfeld, Pasing, München, Geisingen, Immendingen, Engen, Singen, Radolfzell am Bodensee, Stockach, Bodman-Ludwigshafen, Überlingen, Uhldingen-Mühlhofen, Meersburg, Friedrichshafen, Eriskirch, Langenargen, Kressbronn am Bodensee, Nonnenhorn, Wasserburg (Bodensee), Lindau, Sigmarszell, Hergatz, Wangen im Allgäu, Leutkirch im Allgäu, Aitrach, Memmingen, Mindelheim, Türkheim, Bad Wörishofen, Buchloe, Igling, Landsberg am Lech, Greifenberg, Inning am Ammersee, Wörthsee, Gilching, Germering, Eching, Neufahrn bei Freising, Hallbergmoos, Freising, Moosburg an der Isar, Allershausen, Kranzberg, Würzburg, Veitshöchheim, Thüngersheim, Zellingen, Himmelstadt, Karlstadt, Gemünden am Main, Lohr am Main, Partenstein, Heigenbrücken, Laufach, Hösbach, Goldbach, Aschaffenburg, Kahl am Main, Großkrotzenburg, Hanau, Maintal, Offenbach am Main, Kist, Helmstadt, Marktheidenfeld, Wertheim, Weibersbrunn, Stockstadt am Main, Seligenstadt, Obertshausen, Kelsterbach, Raunheim, Niedernhausen, Idstein, Hünfelden, Limburg an der Lahn, Elz, Diez, Montabaur, Heiligenroth, Ransbach-Baumbach, Höhr-Grenzhausen, Bad Breisig, Sinzig, Remagen, Bonn, Bornheim, Brühl, Hürth, Köln, Leverkusen, Langenfeld, Düsseldorf, Ratingen, Duisburg, Mülheim an der Ruhr, Essen, Gelsenkirchen, Bochum, Dortmund, Kamen, Hamm, Ahlen, Oelde, Rheda-Wiedenbrück, Gütersloh, Bielefeld, Herford, Löhne, Bad Oeynhausen, Porta Westfalica, Minden, Bückeburg, Stadthagen, Haste, Wunstorf, Seelze, Hannover, Lehrte, Uetze, Meinersen, Leiferde, Gifhorn, Calberlah, Wolfsburg, Oebisfelde-Weferlingen, Miesterhorst, Mieste, Solpke, Gardelegen, Jävenitz, Uchtspringe, Vinzelberg, Stendal, Staffelde, Tangermünde, Hämerten, Schönhausen, Großwudicke, Rathenow, Nennhausen, Wustermark, Dallgow-Döberitz, Falkensee, Berlin, Spandau, Moabit, Mitte, Friedrichshain, Runkel, Weilburg, Löhnberg, Leun, Solms, Wetzlar, Lahnau, Gießen, Reiskirchen, Grünberg, Homberg (Ohm), Alsfeld, Kirchheim, Niederaula, Bad Hersfeld, Friedewald, Wildeck, Gerstungen, Herleshausen, Eisenach, Waltershausen, Gotha, Nesse-Apfelstädt, Weimar, Jena, Stadtroda, Hermsdorf, Eisenberg, Weißenfels, Bad Dürrenberg, Schkeuditz, Landsberg, Dessau-Roßlau, Coswig (Anhalt), Niemegk, Beelitz, Michendorf, Potsdam, Werder (Havel), Groß Kreutz, Brandenburg an der Havel, Kirchmöser, Wusterwitz, Genthin, Güsen, Burg, Möser, Biederitz, Magdeburg, Niederndodeleben, Eilsleben, Marienborn, Helmstedt, Süpplingen, Königslutter am Elm, Braunschweig, Vechelde, Peine, Rheinbrohl, Leubsdorf, Unkel, Erpel, Bad Honnef, Königswinter, Troisdorf, Neustadt (Wied), Windhagen, Vettelschoß, Asbach, Hennef, Sankt Augustin, Siegburg, Lohmar, Rösrath, Leichlingen, Solingen, Hilden, Haan, Erkrath, Mettmann, Wülfrath, Wuppertal, Velbert, Heiligenhaus, Hattingen, Heisingen, Neuwied, Altwied, Rengsdorf, Niederbieber, Segendorf, Datzeroth, Niederbreitbach, Oberbieber, Melsbach, Hardert, Ehlscheid, Kurtscheid, Roßbach, Hausen (Wied), Bonefeld, Straßenhaus, Oberhonnefeld-Gierend, Willroth, Horhausen, Hümmerich, Krunkel, Breitscheid, Kloster Marienhaus, Wolfenacker, Kupferdreh, Überruhr, Bergerhausen, Rellinghausen, Stadtwald, Fischlaken, Werden, Burgaltendorf, Steele, Byfang, Rüttenscheid, Bredeney, Huttrop, Kettwig, Schuir, Heidhausen, Haarzopf, Margarethenhöhe, Südostviertel, Freisenbruch, Langenhagen, Isernhagen, Burgwedel, Adelheidsdorf, Celle, Hambühren, Winsen (Aller), Wietze, Nienhagen, Wathlingen, Wienhausen, Lachendorf, Eschede, Bergen, Südheide, Faßberg
+
+FAKTEN (Zielort Stutensee):
+ID: 35-stutensee/001
+ENTITÄT: ort
+BEZEICHNUNG: Stutensee
+FACETTE: LAGE | GESCHICHTE | POLITIK
+QUELLE: https://www.stutensee.de/Zahlen,Daten,Fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  land: Baden-Württemberg
+  regierungsbezirk: Karlsruhe
+  landkreis: Karlsruhe
+  ist_kreisstadt: true
+  ist_große_kreisstadt: true
+  gueltig_ab: 1998
+  hoehe_ueber_nn: 112 m
+  gemarkungsflaeche: 45,68 km²
+  gemeindekennziffer: 08 2 15 109
+  verwaltungssitz: Blankenloch
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 35-stutensee/002
+ENTITÄT: ort
+BEZEICHNUNG: Stutensee
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Stutensee | Wikipedia
+EIGENSCHAFTEN:
+  gründung_durch_fusion: 1975
+  entstehung: "Zusammenlegung der vier Gemeinden Blankenloch, Friedrichstal, Spöck und Staffort"
+  gueltig_ab: 1975
+  einwohnerzahl_1990: 20064
+  einwohnerzahl_2020: 24897
+  beschreibung: "Erst 1975 im Rahmen der Gebietsreform aus ehemals selbstständigen Orten entstanden"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 35-stutensee/003
+ENTITÄT: stadtteil
+BEZEICHNUNG: Blankenloch mit Büchig
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Blankenloch
+QUELLE: https://www.stutensee.de/Stadtteile-Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 13195
+  bezeichnung_alt: Merowingerdorf
+  status: "größter Stadtteil"
+  ersterwähnung_blankenloch: 1337
+  ersterwähnung_bluechig: 1373
+  eingemeindung_buechiig_nach_blankenloch: 1936
+  beschreibung: "zentraler Stadtteil mit ausgewogener Wirtschaftsstruktur, großzügigen Gewerbe- und Industriegebieten"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 35-stutensee/004
+ENTITÄT: stadtteil
+BEZEICHNUNG: Friedrichstal
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Friedrichstal
+QUELLE: https://www.stutensee.de/Stadtteile-Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 5766
+  status: "jüngster Stadtteil"
+  gründung: 1699
+  gründer: "französische Emigranten, Hugenotten, Wallonen, Flamen"
+  grund_gründung: "Religionsflüchtlinge nach Widerrufung des Toleranzedikts von Nantes 1685"
+  gründer_markgraf: "Friedrich Magnus"
+  gründer_anzahl: 70
+  herkunft_siedler: "aus Picardie, vorher Pfalz, Billigheim, Mörlheim"
+  sprache_früher: "französisch"
+  zeitraum_französisch: "ca. 60 Jahre nach Gründung"
+  kirche_evangelisch_erbaut: 1830
+  kirche_vorgänger_erbaut: 1726
+  kirche_vorgänger_typ: "Holzkirchleins"
+  kirche_katholisch_erbaut: 1959
+  grund_bevölkerungswachstum: "Zustrom Heimatvertriebener und Flüchtlinge nach 2. Weltkrieg"
+  bahnanbindung_rheintalbahn: 1895
+  partnerschaft_mit: "Saint-Riquier (Frankreich)"
+  partnerschaft_seit: 1982
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 35-stutensee/005
+ENTITÄT: stadtteil
+BEZEICHNUNG: Spöck
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Spöck
+QUELLE: https://www.stutensee.de/Stadtteile-Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 4819
+  status: "ältester Stadtteil"
+  ersterwähnung: 865
+  namenserklärung: "spaha = Rute, spahahi/specki = Rutengeflecht bzw. Damm mit Rutenflechtwerk und Erde"
+  alter_schutzwerk: "vermutlich vor mehr als 2000 Jahren von Damm aus Rutengeflecht und Erde umgeben"
+  genauigkeit_alter: vermutlich
+  christianisierung_durch: "Benedektiner-Mönche"
+  aktivitäten_mönche: "Waldstücke rodeten, Ackerflächen bewirtschafteten, Obstbau betrieben"
+  bevölkerung_kriegsverluste: "reduziert auf 16 Bürger bis Ende 17. Jh."
+  pfarrer_bekannt: "Aloys Henhöfer"
+  pfarrer_amtsantritt: 1827
+  pfarrer_einfluss: "machte Spöck weit über die Grenzen Badens bekannt"
+  katholischer_gottesdienst_ab: 1946
+  jahrfeier_1150: 2015
+  jahrfeier_datum: "12. Juli 2015"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 35-stutensee/006
+ENTITÄT: stadtteil
+BEZEICHNUNG: Staffort
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Staffort
+QUELLE: https://www.stutensee.de/Stadtteile-Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 1948
+  status: "kleinster Stadtteil"
+  ersterwähnung: 1110
+  ersterwähnung_name: "Stafphort"
+  namenserklärung: "stete Furth = Übergang über die Pfinz"
+  römisches_castell: "vermutlich 25 n. Chr."
+  schlossbuckel: "Ruine Schloss Ende 14. Jh."
+  sehenswuerdigkeiten: "malerische Fachwerkhäuser, Gasthaus Zum Schwanen"
+  landwirtschaft_produkte: "Tabak- und Spargelanbau"
+  traditions_fest: "Holzschuhrennen über Region hinaus bekannt"
+  jahrfeier_900: 2010
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 35-stutensee/007
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Stutensee
+FACETTE: LAGE | GESCHICHTE
+QUELLE: https://www.stutensee.de/Stadtteile-Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbaut: 1749
+  auftraggeber: "Markgraf Karl Friedrich von Baden"
+  beschreibung: "Rokokoschlösschen"
+  bedeutung_fuer_ort: "Namensgeber der Stadt, zentral gelegen zwischen den vier Stadtteilen"
+  historischer_ereignis: "Am 20. Mai 1974 wurde hier der 'Stutensee-Vertrag' über die Bildung der neuen Gemeinde Stutensee geschlossen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 35-stutensee/008
+ENTITÄT: bad
+BEZEICHNUNG: STUTENSEEBAD
+FACETTE: FREIZEIT | INFRA
+ORTSTEIL_BEZUG: Blankenloch
+QUELLE: https://www.stutensee.de/Hallenbad | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Hallenbad
+  adresse: Erich-Kästner-Straße 4
+  nutzung: "öffentliches Bad, Schul- und Vereinsbad"
+  schwimmerbecken_laenge: 25 m
+  schwimmerbecken_bahnen: 4
+  schwimmerbecken_temperatur: 28.5 °C
+  schwimmerbecken_tiefe: 130-180 cm
+  schwimmerbecken_startbloecke: 4
+  nichtschwimmerbecken_tiefe: 1.20 m
+  nichtschwimmerbecken_temperatur: 30-31 °C
+  nichtschwimmerbecken_rutsche: 6 m
+  nichtschwimmerbecken_ausstattung: "Brodelbucht, Nackenschwaller, Massagedüsen"
+  kleinkindbereich_tiefe: 0.30 m
+  kleinkindbereich_temperatur: 31-32 °C
+  kleinkindbereich_ausstattung: "Rutsche, Wasserschlange"
+  bedeutung_fuer_ort: "Freizeitangebot für alle Altersklassen in Blankenloch"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 35-stutensee/009
+ENTITÄT: kirche
+BEZEICHNUNG: Michaeliskirche Blankenloch
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Blankenloch
+QUELLE: https://de.wikipedia.org/wiki/Stutensee | Wikipedia
+EIGENSCHAFTEN:
+  erbaut: 1857-1860
+  turm_alt_erbaut: 15. Jahrhundert
+  konfession: evangelisch
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/010
+ENTITÄT: kirche
+BEZEICHNUNG: Heilig-Geist Büchig
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Blankenloch
+QUELLE: https://de.wikipedia.org/wiki/Stutensee | Wikipedia
+EIGENSCHAFTEN:
+  erbaut: 1994-1996
+  typ: "ökumenisches Gemeindezentrum"
+  konfession: evangelisch-katholisch
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/011
+ENTITÄT: kirche
+BEZEICHNUNG: Evangelische Kirche Friedrichstal
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Friedrichstal
+QUELLE: https://de.wikipedia.org/wiki/Stutensee | Wikipedia
+EIGENSCHAFTEN:
+  erbaut: 1830
+  vorgaenger_erbaut: 1725
+  vorgaenger_typ: Kapelle
+  konfession: evangelisch
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/012
+ENTITÄT: kirche
+BEZEICHNUNG: Evangelische Pfarrkirche Spöck
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Spöck
+QUELLE: https://de.wikipedia.org/wiki/Stutensee | Wikipedia
+EIGENSCHAFTEN:
+  kern_typ: "gotische Kirche"
+  westturm_verbreiterung: 1671
+  langhaus_vergroesserung: 1865-1866
+  konfession: evangelisch
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/013
+ENTITÄT: kirche
+BEZEICHNUNG: Evangelische Kirche Staffort
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Staffort
+QUELLE: https://de.wikipedia.org/wiki/Stutensee | Wikipedia
+EIGENSCHAFTEN:
+  erbaut: 1899-1901
+  vorgaenger_typ: "mittelalterliche Kirche"
+  konfession: evangelisch
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/014
+ENTITÄT: kirche
+BEZEICHNUNG: St. Josef Blankenloch
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Blankenloch
+QUELLE: https://de.wikipedia.org/wiki/Stutensee | Wikipedia
+EIGENSCHAFTEN:
+  erbaut: 1953-1954
+  konfession: katholisch
+  grund_bau: "Zuzug von Katholiken, meist Flüchtlinge nach 2. Weltkrieg"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/015
+ENTITÄT: kirche
+BEZEICHNUNG: St. Elisabeth Friedrichstal
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Friedrichstal
+QUELLE: https://de.wikipedia.org/wiki/Stutensee | Wikipedia
+EIGENSCHAFTEN:
+  erbaut: 1958
+  einweihung: 1962-08-05
+  konfession: katholisch
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/016
+ENTITÄT: kirche
+BEZEICHNUNG: St. Georg Spöck
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Spöck
+QUELLE: https://de.wikipedia.org/wiki/Stutensee | Wikipedia
+EIGENSCHAFTEN:
+  erbaut: 1972-1975
+  einweihung: 1974-06-03
+  einweihung_ereignis: Pfingstmontag
+  konfession: katholisch
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/017
+ENTITÄT: kirche
+BEZEICHNUNG: St. Wolfgang Staffort
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Staffort
+QUELLE: https://de.wikipedia.org/wiki/Stutensee | Wikipedia
+EIGENSCHAFTEN:
+  umgenutzt_aus: "ehemaliges Tabaklager"
+  einbau_kirche: 1980er Jahre
+  einweihung: 1989-11-22
+  konfession: katholisch
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/018
+ENTITÄT: kirche
+BEZEICHNUNG: Heilig Geist Büchig
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Blankenloch
+QUELLE: https://de.wikipedia.org/wiki/Stutensee | Wikipedia
+EIGENSCHAFTEN:
+  erbaut: 1994-1996
+  typ: "ökumenisches Gemeindezentrum"
+  konfession: katholisch-evangelisch
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/019
+ENTITÄT: museum
+BEZEICHNUNG: Heimat- und Hugenottenmuseum Friedrichstal
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Friedrichstal
+QUELLE: https://de.wikipedia.org/wiki/Stutensee | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "Geschichte der Hugenotten und Heimatgeschichte"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 35-stutensee/020
+ENTITÄT: museum
+BEZEICHNUNG: Heimatmuseum Blankenloch/Büchig (Kerns-Max-Haus)
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Blankenloch
+QUELLE: https://de.wikipedia.org/wiki/Stutensee | Wikipedia
+EIGENSCHAFTEN:
+  ort: Kerns-Max-Haus
+  beschreibung: "Heimatmuseum in historischem Gebäude"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 35-stutensee/021
+ENTITÄT: sternwarte
+BEZEICHNUNG: Sternwarte Stutensee
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Blankenloch
+QUELLE: https://de.wikipedia.org/wiki/Stutensee | Wikipedia
+EIGENSCHAFTEN:
+  erbaut: 2014-2015
+  standort: "Dach des Thomas-Mann-Gymnasiums"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/022
+ENTITÄT: veranstaltungshalle
+BEZEICHNUNG: Festhalle Stutensee
+FACETTE: FREIZEIT | INFRA
+ORTSTEIL_BEZUG: Blankenloch
+QUELLE: https://www.stutensee.de/de/leben-lernen/Sport-Freizeit/Hallen-Raeume | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  adresse: Badstraße 7
+  nutzung: "Theatervorführungen, Veranstaltungen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/023
+ENTITÄT: veranstaltungshalle
+BEZEICHNUNG: Spechaahalle Spöck
+FACETTE: FREIZEIT | INFRA
+ORTSTEIL_BEZUG: Spöck
+QUELLE: https://www.stutensee.de/de/leben-lernen/Sport-Freizeit/Hallen-Raeume | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  adresse: Kirchstraße 21
+  sanierung: "frisch renoviert"
+  bedeutung_fuer_ort: "Zentrum des Vereinslebens"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/024
+ENTITÄT: veranstaltungshalle
+BEZEICHNUNG: Dreschhalle Staffort
+FACETTE: FREIZEIT | INFRA
+ORTSTEIL_BEZUG: Staffort
+QUELLE: https://www.stutensee.de/de/leben-lernen/Sport-Freizeit/Hallen-Raeume | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  adresse: "An der Nachtweide"
+  nutzung: Veranstaltungen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/025
+ENTITÄT: veranstaltungshalle
+BEZEICHNUNG: Drais-Halle Staffort
+FACETTE: FREIZEIT | INFRA
+ORTSTEIL_BEZUG: Staffort
+QUELLE: https://www.stutensee.de/de/leben-lernen/Sport-Freizeit/Hallen-Raeume | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  adresse: Draisstraße 2 b
+  nutzung: Veranstaltungen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/026
+ENTITÄT: veranstaltungshalle
+BEZEICHNUNG: Begegnungszentrum Regenbogen
+FACETTE: FREIZEIT | INFRA
+ORTSTEIL_BEZUG: Spöck
+QUELLE: https://www.stutensee.de/de/leben-lernen/Sport-Freizeit/Hallen-Raeume | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  adresse: Kirchstraße 22
+  nutzung: "Begegnungsstätte, Veranstaltungen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/027
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Aloys Henhöfer
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Spöck
+QUELLE: https://www.stutensee.de/Stadtteile-Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  amtsantritt_pfarrer: 1827
+  wirkungsort: Spöck
+  bedeutung: "machte Spöck weit über die Grenzen Badens bekannt durch seine Predigten"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 35-stutensee/028
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Markgraf Friedrich Magnus
+FACETTE: GESCHICHTE
+QUELLE: https://www.stutensee.de/Stadtteile-Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung: "ermöglichte Ansiedlung von 70 Hugenotten, Flamen und Wallonen in Friedrichstal 1699"
+  gründung: Friedrichstal
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/029
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Markgraf Karl Friedrich von Baden
+FACETTE: GESCHICHTE
+QUELLE: https://www.stutensee.de/Stadtteile-Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung: "Auftraggeber des Schlosses Stutensee 1749"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/030
+ENTITÄT: partnerschaft
+BEZEICHNUNG: Saint-Riquier (Frankreich)
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Friedrichstal
+QUELLE: https://www.stutensee.de/Stadtteile-Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  partnergemeinde_seit: 1982
+  bedeutung: "lebendige Brücke zur alten Heimat durch häufige Begegnungen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 35-stutensee/031
+ENTITÄT: partnerschaft
+BEZEICHNUNG: Tolna (Ungarn)
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Stutensee | Wikipedia
+EIGENSCHAFTEN:
+  partnergemeinde_seit: 1990
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/032
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bahnstrecke Mannheim–Rastatt
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Stutensee | Wikipedia
+EIGENSCHAFTEN:
+  bahnhoefe_stutensee: "Blankenloch, Friedrichstal"
+  bedeutung: "Verkehrsanbindung"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/033
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Stadtbahn S2 (Karlsruher Verkehrsverbund)
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Stutensee | Wikipedia
+EIGENSCHAFTEN:
+  verlaengerung_erstellung: 2006-06-24/25
+  haltestellen: "Büchig, Süd, Tolna-Platz, Kirche, Mühlenweg, Nord (Blankenloch), Saint-Riquier-Platz, Mitte, Nord (Friedrichstal), Hochhaus, Richard-Hecht-Schule (Spöck)"
+  auswirkung: "Staffort nicht an Stadtbahn angeschlossen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 35-stutensee/034
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesautobahn 5
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Stutensee | Wikipedia
+EIGENSCHAFTEN:
+  route: "Karlsruhe–Frankfurt"
+  anschlussstellen: "Karlsruhe-Durlach, Karlsruhe-Nord, Bruchsal"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 35-stutensee/035
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesstraße 36
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Stutensee | Wikipedia
+EIGENSCHAFTEN:
+  route: "Mannheim–Lahr/Schwarzwald"
+  verlauf: "im Osten bzw. Westen der Stadt Stutensee vorbei"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 35-stutensee/036
+ENTITÄT: schule
+BEZEICHNUNG: Thomas-Mann-Gymnasium
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Blankenloch
+QUELLE: https://de.wikipedia.org/wiki/Stutensee | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "hat Sternwarte auf dem Dach (erbaut 2014/2015)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/037
+ENTITÄT: fest
+BEZEICHNUNG: Reit- und Springturnier Spöck
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Spöck
+QUELLE: https://www.stutensee.de/Stadtteile-Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  haeufigkeit: jährlich
+  besonderheit: "Weltmeister anzutreffen"
+  bedeutung_fuer_ort: "Stadtteil macht sich dadurch bekannt"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/038
+ENTITÄT: fest
+BEZEICHNUNG: Holzschuhrennen Staffort
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Staffort
+QUELLE: https://www.stutensee.de/Stadtteile-Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bekanntheit: "über die Region hinaus bekannt"
+  tradition: Ja
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/039
+ENTITÄT: gemeinschaft
+BEZEICHNUNG: "Essen für Alle Stutensee e.V."
+FACETTE: ALLTAG | POLITIK
+QUELLE: https://www.stutensee.de/Kirchen-Glaubensgemeinschaft | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründer: "kath. Seelsorgeeinheit Stutensee, fünf evangelische Gemeinden, Stadt Stutensee"
+  ziel: "familienfreundliche Stadt"
+  aktivitaeten: "Zuschuss für warmes Mittagessen für bedürftige Kinder, Unterstützung Tafeladen, Zuschüsse Mittagstisch, Advents- und Weihnachtsaktionen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/040
+ENTITÄT: landwirtschaft
+BEZEICHNUNG: Tabakanbau
+FACETTE: ALLTAG | GESCHICHTE
+ORTSTEIL_BEZUG: Friedrichstal
+QUELLE: https://www.stutensee.de/Stadtteile-Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einfuehrung_durch: "französische Siedler (Hugenotten)"
+  zeit_einfuehrung: "nach Gründung Friedrichstals 1699"
+  beschreibung: "erfolgreich in der Region eingeführt"
+  entwicklung: "mit Industrialisierung zur Nebenerwerb"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/041
+ENTITÄT: landwirtschaft
+BEZEICHNUNG: Spargelanbau
+FACETTE: ALLTAG | GESCHICHTE
+ORTSTEIL_BEZUG: Staffort
+QUELLE: https://www.stutensee.de/Stadtteile-Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "über Jahrhunderte hinweg Haupterwerbsquelle in Staffort"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 35-stutensee/042
+ENTITÄT: oberbuergermeister
+BEZEICHNUNG: Frank Burkard
+FACETTE: POLITIK
+QUELLE: https://www.stutensee.de/Stadtteile-Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  amtsantritt: 2026
+  partei: CDU
+GUELTIG_AB: 2026
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 35-stutensee/043
+ENTITÄT: vereinsanzahl
+BEZEICHNUNG: Vereine Stutensee
+FACETTE: ALLTAG
+QUELLE: https://www.stutensee.de/Vereine | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  anzahl: "über 150"
+  bereiche: "kulturelle, musikalische und sportliche Vereine"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 35-stutensee/044
+ENTITÄT: wirtschaft
+BEZEICHNUNG: Wirtschaftsstandort Stutensee
+FACETTE: ALLTAG | INFRA | POLITIK
+QUELLE: https://www.stutensee.de/de/wohnenundarbeiten/Wirtschaftsstandort-Stutensee | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  struktur: "leistungsstarker Einzelhandel, Fachgeschäfte, traditionsverbundene Handwerksbetriebe, Start-ups, KMU, globale Player"
+  betriebsanzahl: "ca. 2.100 Betriebe und Firmen"
+  branchen_fokus: "Informationstechnologie (IT), Gesundheits- und Medizintechnik, Energie- und Pipelinesektor"
+  position: "wichtiger und prosperierender Wirtschaftsstandort in der TechnologieRegion Karlsruhe"
+  region: PAMINA
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+

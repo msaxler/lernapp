@@ -1,1130 +1,876 @@
 ENTITÄT: ort
 BEZEICHNUNG: Baden-Baden
+FACETTE: LAGE | GESCHICHTE | ALLTAG | FREIZEIT | INFRA | POLITIK
+ORTSTEIL_BEZUG: 
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
-  land: Baden-Württemberg
-  lage: Westen des Landes, Schwarzwald, Tal der Oos
-  fluss: Oos (mündet in Murg)
-  einwohner: 56952
-  einwohnerzahl_stand: 31. Dezember 2025
-  bevölkerungsstatistik: bevölkerungsärmste Stadtkreis Baden-Württembergs
-  charakterisierung: Kur- und Bäderstadt
-  charakterisierung: Medien-, Kunst- und Festspielstadt
-  höchster_berg: Badener Höhe
-  höchster_berg_höhe: 1002 [m]
-  waldanteil_prozent: 60,8
-  waldanteil_fläche: 85,26 [km²]
-  kulturelles_erbe: reich erhaltenes materielles und immaterielles Erbe aus Blütezeit 19. Jahrhundert
-  welterbe_status: UNESCO Weltkulturerbe
-  welterbe_datum: 24. Juli 2021
-  welterbe_kategorie: eine von elf europäischen Kurstädten
-  schaden_weltkrieg_prozent: 3,1
-  kriegstote: 125
-GUELTIG_AB: Antike (als Aquae)
+  lage_bundesland: Baden-Württemberg
+  lage_region: Westrand des nördlichen Schwarzwalds, Tal der Oos
+  lage_fluss: Oos
+  einwohner: 56952 [Stand 31. Dezember 2025]
+  status: bevölkerungsärmster Stadtkreis des Landes Baden-Württemberg
+  charakter: Kur- und Bäderstadt, Medien- und Kunststadt, internationale Festspielstadt
+  höchster_punkt: Badener Höhe, 1002 [m]
+  tiefster_punkt: Geggenau, 112 [m]
+  anzahl_stadtteile: 11
+  zentrale_funktion: Mittelzentrum mit Teilfunktionen eines Oberzentrums
+  bedeutung_fuer_ort: namensgebend für das Land Baden und damit Baden-Württemberg
+  gueltig_ab: 75
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: ort_historisch
-DESIGNATION: Aquae
+ENTITÄT: ort
+BEZEICHNUNG: Baden-Baden
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
-  antiker_name: Aquae
-  bedeutung_antiker_name: lateinisch für Wasser/Bad
-  civitas: Civitas Aurelia Aquensis
-  civitas_periode: 3. Jahrhundert
-  gründung_zeitpunkt: ca. 75 n.Chr.
-  gründer: Römer unter Kaiser Vespasian
-  charakterisierung: Militärlager und Militärkurbad
-  thermalquellen_temperatur_max: 68 [Grad Celsius]
-  eroberung: ca. 260 n.Chr. durch Alamannen
+  namensherkunft: römische Bezeichnung Aquae (lateinisch für Wasser/Bad)
+  funde_urzeit: Besiedlung aus Mittelsteinzeit um 8000-4000 v.Chr.
+  roemer_gruendung: ca. 75 n.Chr., Militärlager südlich der heutigen Altstadt
+  roemer_entdeckung: Thermalquellen bis zu 68 Grad Celsius
+  roemer_namen: Aquae, später Civitas Aquensis (ab 213/217 n.Chr.)
+  mittelalter_gruendung_burg: um 1100, Burg Hohenbaden
+  mittelalter_erste_erwaehnung_sicher: 987 n.Chr., als Badon, mit Kirche
+  mittelalter_stadtrecht: um 1250
+  mittelalter_residenzstadt: Markgrafschaft Baden
+  neuzeit_erstes_bad: 1306
+  neuzeit_erste_kurtaxe: 1507
+  stadtrollen_vor_1689: Residenzstadt der Markgrafschaft Baden
+  katastrophe: Stadtbrand 24. August 1689 durch französische Truppen
+  stadtrollen_nach_1689: Amtsstadt, Verlust des Residenzstatus an Rastatt
+  neuzeit_wiederentdeckung: Ende 18. Jahrhundert nach Rastatter Kongress
+  entwicklung_19_jahrhundert: "Sommerhauptstadt Europas", Luxusorte für Adlige und wohlhabende Bürger
+  welterbe_aufnahme: 24. Juli 2021, UNESCO Welterbe als eine von elf europäischen Kurstädten
 GUELTIG_AB: 75
-GUELTIG_BIS: 260
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: namensherkunft
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+ENTITÄT: bad
+BEZEICHNUNG: Lehrschwimmbad der Theodor-Heuss-Schule
+FACETTE: INFRA | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.baden-baden.de/lehrschwimmbad-der-theodor-heuss-schule-nimmt-wieder-betrieb-auf | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beschreibung: Der Ortsname ging vom Zähringer Markgrafen Hermann II. im 12. Jahrhundert aus, der sich zunächst Markgraf von Baden nannte. Im Mittelalter hieß die Stadt schlicht Baden. Zur Unterscheidung von anderen Baden-Städten wurde der Doppelname used. Der Name gab später dem Land Baden seinen Namen, das Teil von Baden-Württemberg ist.
-  benannt_nach: wahrscheinlich nach den Bädern
-GUELTIG_AB: Mittelalter
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: stadteil
-BEZEICHNUNG: Balg
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  eingemeindung: 1. April 1939
-  status_vorher: Landkreis Rastatt
-GUELTIG_AB: 1939
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: stadtteil
-BEZEICHNUNG: Ebersteinburg
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  eingemeindung: 1. Januar 1972
-  status_vorher: Landkreis Rastatt
-  ortsverwaltung: eigene Ortsverwaltung mit Ortsvorsteher
-GUELTIG_AB: 1972
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: stadtteil
-BEZEICHNUNG: Haueneberstein
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  eingemeindung: 1. Januar 1974
-  status_vorher: Landkreis Rastatt
-  ortsverwaltung: eigene Ortsverwaltung mit Ortsvorsteher
-GUELTIG_AB: 1974
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: stadtteil
-BEZEICHNUNG: Lichtental
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  eingemeindung: 1. Januar 1909
-  status_vorher: Bezirksamt Baden
-  teile: mit Oberbeuern und Geroldsau
-GUELTIG_AB: 1909
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: stadtteil
-BEZEICHNUNG: Neuweier
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  eingemeindung: 1. Juli 1972
-  status_vorher: Landkreis Bühl
-  gemeinsame_ortsverwaltung: Rebland (mit Steinbach und Varnhalt)
-GUELTIG_AB: 1972
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: stadtteil
-BEZEICHNUNG: Oos
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  eingemeindung: 1. April 1928
-  status_vorher: Bezirksamt Rastatt
-  bahnhof: Bahnhof Baden-Baden (ehemals Baden-Oos)
-GUELTIG_AB: 1928
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: stadtteil
-BEZEICHNUNG: Sandweier
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  eingemeindung: 1. Januar 1975
-  status_vorher: Landkreis Rastatt
-  autobahnkirche: St. Christophorus an der Raststätte Baden-Baden
-GUELTIG_AB: 1975
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: stadtteil
-BEZEICHNUNG: Steinbach
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  eingemeindung: 1. Juli 1972
-  status_vorher: Landkreis Bühl
-  gemeinsame_ortsverwaltung: Rebland (mit Neuweier und Varnhalt)
-  moschee: DİTİB-Moschee
-GUELTIG_AB: 1972
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: stadtteil
-BEZEICHNUNG: Varnhalt
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  eingemeindung: 1. Juli 1972
-  status_vorher: Landkreis Bühl
-  gemeinsame_ortsverwaltung: Rebland (mit Neuweier und Steinbach)
-GUELTIG_AB: 1972
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: burg
-BEZEICHNUNG: Hohenbaden
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  errichtung: um 1100
-  gründer: Graf Hermann II. (Zähringer)
-  bedeutung: Herrschaftssitz und Residenzstadt Markgrafschaft Baden
-  residenzfunktion_bis: 1479
-  nachfolger: Neues Schloss
-GUELTIG_AB: 1100
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: schloss
-BEZEICHNUNG: Neues Schloss
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  errichtung: Ende 14. Jahrhundert
-  kern: Burg auf dem Schlossberg
-  residenzverlegung_von: Burg Hohenbaden
-  residenzverlegung_datum: 1479
-  residenzfunktion_bis: 1705
-GUELTIG_AB: 1479
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: bauwerk
-BEZEICHNUNG: Kaisertherme
-ORTSTEIL_BEZUG: Altstadt
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  epoche: römisch
-  ausbauerische: Kaiser Marcus Aurelius Antoninus (Caracalla)
-  ausbaujahr: 213
-  charakterisierung: luxuriöse Ausstattung
-GUELTIG_AB: 213
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: spielbank
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  errichtung: 1810-1811
-  betriebzeiträume: 1810-1811; 1933-1943; ab 1950
-  pächter: Edouard Bénazet
-  finanzierungszweck: Pferderennen
-  stilllegung_1872_grund: Aus Einnahmen nicht mehr nötig
-GUELTIG_AB: 1810
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: gebäude
-BEZEICHNUNG: Kurhaus Baden-Baden
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  errichtung: 1821-1824
-  architekt: Friedrich Weinbrenner
-  bedeutung: architektonischer und gesellschaftlicher Mittelpunkt
-  bedeutung: Wahrzeichen der Stadt
-  casino: berühmtes Casino im Kurhaus
-  veranstaltungen: Konzerte, Bälle, Tanz-, Kinder-, Comedy-Veranstaltungen
-GUELTIG_AB: 1824
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Stiftskirche
-ORTSTEIL_BEZUG: Altstadt
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  umwandlung_jahr: 1453
-  umwandlung_von: Pfarrkirche
-  umwandlung_zu: Stiftskirche
-  funktion: Grablege der Markgrafen
-GUELTIG_AB: 1453
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: St. Bonifatius
-ORTSTEIL_BEZUG: Lichtental
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  konfession: römisch-katholisch
-  kriegsschaden: 11. März 1943 durch Luftangriff
-  schaden_art: schwer beschädigt und vollständig ausgebrannt
-GUELTIG_AB: unbekannt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Stadtkirche
-ORTSTEIL_BEZUG: Augustaplatz
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  errichtung: 1855
-  konfession: evangelisch
-  gemeindegründung_evangelisch: 1832
-GUELTIG_AB: 1855
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: kloster
-BEZEICHNUNG: Kloster Lichtenthal
-ORTSTEIL_BEZUG: Lichtental
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  gründung: 1245
-  orden: Zisterzienserinnen
-  funktion_grablege_bis: 1372
-  funktion_grablege_für: Markgrafen von Baden
-GUELTIG_AB: 1245
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: stadtbrand
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  datum: 24. August 1689
-  verursacher: französische Truppen
-  krieg: Pfälzischer Erbfolgekrieg
-  folge_residenz: Residenz nach Rastatt verlegt 1705
-  folge_kurbetrieb: Kurbetrieb kam zum Erliegen
-GUELTIG_AB: 1689
-IST_VERMUTLICH_AKTUELL: false
+  nutzung: Schwimmunterricht der Grundschulen
+  schliesszeit_grund: Lüftungsanlage fiel im Februar 2026 aus
+  sanierungsmassnahmen: Lüftungsanlage erneuert, Chlordosieranlage ausgetauscht, Sandfilter gereinigt und neu befüllt, Fliesen repariert
+  sanierungskosten: 200000 [Euro]
+  wiederinbetriebnahme: Anfang Januar 2027
+  bedeutung_fuer_ort: notwendig für verlässliche Schwimmausbildung der Grundschulen
+GUELTIG_AB: 2026
+IST_VERMUTUNG_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: kurtaxe
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  erstes_Jahr: 1507
-  grund: Aufstrebender Kurbetrieb
-GUELTIG_AB: 1507
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: event
-BEZEICHNUNG: Pferderennen Iffezheim
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  beginn: 1858
-  ort: Rennplatz Iffezheim
-  veranstalter_früher: Edouard Bénazet
-  veranstalter_ab_1872: Internationaler Club Baden-Baden
-  finanzierung_früher: Einnahmen aus Baden-Badener Spielbank
-GUELTIG_AB: 1858
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: eisenbahn
-BEZEICHNUNG: Badische Hauptbahn
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  anbindung_oos: 1844
-  anbindung_kurort: 1845
-  streckenart: Stichbahn zum Stadtbahnhof
-GUELTIG_AB: 1844
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: eisenbahn
-BEZEICHNUNG: Schwarzwaldbahn
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  strecke: Karlsruhe – Konstanz
-  haltefrequenz: stündlich am Bahnhof Baden-Baden
-GUELTIG_AB: unbekannt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: eisenbahn
-BEZEICHNUNG: Rheintalbahn
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  strecke: Mannheim – Basel
-  haltefrequenz_ice: Intercity-Express-Haltepunkt
-  regionalexpress: Karlsruhe – Basel
-GUELTIG_AB: unbekannt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: schienenverkehr
-BEZEICHNUNG: Bahnhof Baden-Baden
-ORTSTEIL_BEZUG: Oos
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  ehemaliger_name: Baden-Oos
-  namenswechsel_jahr: 1977
-  auszeichnung: Bahnhof des Jahres 2010 (Kategorie Kleinstadtbahnhof)
-  bahnhofstyp: Intercity-Express-Haltepunkt
-GUELTIG_AB: 1977
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: verkehrsmittel
-BEZEICHNUNG: Straßenbahn Baden-Baden
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  eröffnung: 24. Januar 1910
-  stilllegung: 28. Februar 1951
-  spurweite: metrisch
-  streckenlänge: ca. 15 [km]
-  nachfolger: Oberleitungsbus Baden-Baden
-GUELTIG_AB: 1910
-GUELTIG_BIS: 1951
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: verkehrsmittel
-BEZEICHNUNG: Oberleitungsbus Baden-Baden
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  betrieb_beginn: 26. Juni 1949
-  betrieb_ende: 31. Juli 1971
-  vorgänger: Straßenbahn Baden-Baden
-GUELTIG_AB: 1949
-GUELTIG_BIS: 1971
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: verkehrsmittel
+ENTITÄT: bergbahn
 BEZEICHNUNG: Merkurbergbahn
+FACETTE: FREIZEIT | INFRA
+ORTSTEIL_BEZUG: 
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
-  betrieb_beginn: 1913
-  fahrstrecke: 1192 [m]
-  höhenmeter: 370 [m]
-  ziel: Merkur (669 m)
-  infrastruktur: Aussichts- und Sendeturm
-GUELTIG_AB: 1913
+  gueltig_ab: 1913
+  fahrstrecke_laenge: 1192 [m]
+  hoehenmeter_ueberwindung: 370 [m]
+  zielpunkt: Merkur, 669 [m]
+  bedeutung_fuer_ort: beliebtes Ausflugsziel
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: musikveranstaltung
-BEZEICHNUNG: Musikpavillon Baden-Baden
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  errichtung: 1858
-  funktion: Kurkonzerte
-  betrieb_bis: 1912
-  nachfolger: Kurmuschel
-GUELTIG_AB: 1858
-GUELTIG_BIS: 1912
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: administrative_einheit
-BEZEICHNUNG: Kreis Baden
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  errichtung: 1863
-  bezirksämter: Achern, Baden, Bühl, Rastatt, Gernsbach
-  auflösung_bezirksamt_baden: 1924
-GUELTIG_AB: 1863
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: stadtstatus
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  stadtstatus_erklärung: 1939 zum Stadtkreis erklärt
-  früherer_status_1924: Bezirksamt Baden aufgelöst
-GUELTIG_AB: 1939
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: hexenverfolgung
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  zeitraum: 1570-1631
-  personen_prozesse: 134
-  personen_todesfälle: mindestens 102
-  letzte_hinrichtung_jahr: 1631
-  letzte_hinrichtung_person: Margaretha, Frau des Schlossers Jakob Dioniß
-GUELTIG_AB: 1570
-GUELTIG_BIS: 1631
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: luftangriff
-BEZEICHNUNG: Bombenabwurf auf Lichtental
-ORTSTEIL_BEZUG: Lichtental
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  datum: 11. März 1943
-  zerstörtes_objekt: St. Bonifatiuskirche
-  schadensart: schwer beschädigt, vollständig ausgebrannt
-GUELTIG_AB: 1943
-IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: luftangriff
-BEZEICHNUNG: Bombenabwurf auf Balg
-ORTSTEIL_BEZUG: Balg
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  datum: 17. Dezember 1944
-GUELTIG_AB: 1944
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: luftangriff
-BEZEICHNUNG: Bombenabwurf auf Oos
-ORTSTEIL_BEZUG: Oos
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  datum: 30. Dezember 1944
-  zerstörte_häuser: ca. 300 (ca. ein Drittel von Oos)
-  beschädigtes_objekt: Ooser Kirche
-GUELTIG_AB: 1944
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: luftangriff
-BEZEICHNUNG: Luftangriff auf Bahnhof Oos und Kasernen
-ORTSTEIL_BEZUG: Oos
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  datum: 2. Januar 1945
-  ziele: Bahnhof Oos, Kasernen an der Schwarzwaldstraße
-GUELTIG_AB: 1945
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: novemberpogrome
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  datum: 10. November 1938
-  objektzerstörung: Synagoge
-  synagoge_errichtung: 1899
-  synagoge_lage: Stephanienstraße 5
-  taten: Zerstörung, Brandstiftung, Plünderung
-GUELTIG_AB: 1938
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: deportation
-BEZEICHNUNG: Wagner-Bürckel-Aktion
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  datum: 22. Oktober 1940
-  ausgangsort: Baden-Baden
-  deportierte: 106 Juden
-  ziel: Camp de Gurs
-  todesfälle_auschwitz: mindestens 14
-  todesfälle_lublin_majdanek: 1
-  todesfälle_andere_lager: 22
-GUELTIG_AB: 1940
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: zwangsarbeit
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  zeitraum: Zweiter Weltkrieg
-  internierte_personen: 4365 NS-Zwangsarbeiter
-  lagerstätten: Baden-Baden, Steinbach, Malschbach, Sandweier
-  sowjetische_tote_malschbach: 235
-  gedenkstätte: Friedhof Lichtental
-GUELTIG_AB: 1939
-GUELTIG_BIS: 1945
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: stadt_status_nachkrieg
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  sitz_französische_zonen_regierung: nach 1945
-  hauptquartier_französische_streitkräfte: Deutschland nach 1945
-  spielbank_wiedereröffnung: 1950
-  abzug_französische_streitkräfte: bis 1999
-GUELTIG_AB: 1945
-GUELTIG_BIS: 1999
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: rundfunkanstalt
-BEZEICHNUNG: Südwestfunk
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  existenzperiode: 1946-1998
-  bezirk: ehemalige französische Besatzungszone
-  nachfolger: Südwestrundfunk (Zusammenschluss mit SDR)
-GUELTIG_AB: 1946
-GUELTIG_BIS: 1998
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: rundfunkanstalt
-BEZEICHNUNG: Südwestrundfunk
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  sitz_teil: Baden-Baden (neben Stuttgart und Mainz)
-  standort: Funkhauskomplex am Fremersberg
-  programmrichtung: SWR2, SWR3, Dasding, SWR Aktuell
-  fernsehproduktionen: ARD-Buffet, Die Fallers, Tatort
-  talkshows_studio_alt: Nachtcafé (2015-2024), Menschen der Woche (2000-2014)
-GUELTIG_AB: 1998
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: kunstmuseum
-BEZEICHNUNG: Museum Frieder Burda
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  architekt: Richard Meier
-  veranstaltungen: Kammermusikreihe des Orchesters (seit 2006)
-GUELTIG_AB: unbekannt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: kunstmuseum
-BEZEICHNUNG: Staatliche Kunsthalle Baden-Baden
-ORTSTEIL_BEZUG: Lichtentaler Allee
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  lage: Lichtentaler Allee
-GUELTIG_AB: unbekannt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.80
-
----
-
-ENTITÄT: museum
-BEZEICHNUNG: Stadtmuseum Baden-Baden
-QUELLE: https://www.baden-baden.de/kultur-und-engagement/stadtmuseum--stadtarchiv | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  funktion: Bewahrung des kulturellen Erbes
-  angebote: Ausstellungen, Sammlungen, Digitales Stadtarchiv
-GUELTIG_AB: unbekannt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: bibliothek
-BEZEICHNUNG: Stadtbibliothek Baden-Baden
-QUELLE: https://www.baden-baden.de/stadtbibliothek/startseite | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gründung: ca. 1901
-  jubiläum: 125 Jahre 2026
-  online_katalog: vorhanden
-  abteilungen: Erwachsenenmedien, Jugendmedien, Kindermedien, Digitale Medien
-  besondere_einrichtungen: Muße-Literaturmuseum, Bücherbus, Lesecafé mit Kaffeeautomat, Leseterrasse
-  veranstaltung_2026: Familientag zum Jubiläum 24. Oktober
-GUELTIG_AB: 1901
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: museum
-BEZEICHNUNG: Muße-Literaturmuseum
-QUELLE: https://www.baden-baden.de/stadtbibliothek/startseite | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  lage: Gebäude der Stadtbibliothek Baden-Baden
-  ausstellung_aktuelle: "Das besondere Objekt – Ingeborg Bachmann"
-  ausstellungsdauer: Juli 2026 – 7. Januar 2027
-GUELTIG_AB: Juli 2026
-GUELTIG_BIS: 7. Januar 2027
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: theater
-BEZEICHNUNG: Theater Baden-Baden
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  charakterisierung: Sprechbühne mit festem Ensemble
-  zusatzräume: Spiegelfoyer (kleinere Produktionen)
-  nebengebäude: TIK (Theater im Kulissenhaus) für Kinder- und Jugendtheaterstücke
-GUELTIG_AB: unbekannt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: konzerthaus
-BEZEICHNUNG: Festspielhaus Baden-Baden
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  entstehung: Umbau des ehemaligen Stadtbahnhofs
-  charakterisierung: zweitleimstes Konzerthaus Europas
-  veranstaltungstypen: Opern, Musicals, Konzerte
-GUELTIG_AB: 1977
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: musikorchester
-BEZEICHNUNG: Philharmonie Baden-Baden
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  gründung: 1460 (als Hofkapelle)
-  charakterisierung: eines der traditionsreichsten Klangkörper Deutschlands
-  orchestermusiker_1582_dirigent: Francesco Guami
-  berühmte_dirigenten: Hector Berlioz
-  konzerte_seit_19_jahrhundert: ca. 60.000
-  berühmte_gastsolisten: Johann Strauss, Johannes Brahms, Richard Strauss, Pietro Mascagni, Arthur Nikisch, Wilhelm Furtwängler, Bruno Walter, George Szell, Otto Klemperer, Franz Liszt, Pablo Casals, Plácido Domingo
-  meisterkurs: Carl Flesch Akademie (jährlich Sommer)
-GUELTIG_AB: 1460
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: sportverein
-BEZEICHNUNG: OSG Baden-Baden
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  sportart: Schach
-  liga: 1. Schachbundesliga
-  erfolge: mehrfacher deutscher Meister
-  schachzentrum: Träger des Bundesstützpunktes
-GUELTIG_AB: unbekannt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: sportverein
-BEZEICHNUNG: SC Baden-Baden
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  sportart: Fußball
-  charakterisierung: erfolgreichster Fußballverein Baden-Badens
-  spielort: Aumattstadion (Weststadt)
-  stadionkapazität: ca. 6000 Zuschauer
-  liga_zeit: 1970er-Jahre
-  liga_höhe: höchste deutsche Amateurligen
-GUELTIG_AB: unbekannt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: sportverein
-BEZEICHNUNG: Tennisclub "Rot-Weiss" Baden-Baden
-ORTSTEIL_BEZUG: Lichtentaler Allee
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  gründung: 1881
-  gründung_grund: ursprünglich für englische Kurgäste
-  superlativ: ältester Tennisclub Deutschlands
-  besonderheit: führten Golfsport ein
-GUELTIG_AB: 1881
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: sportverein
-BEZEICHNUNG: Golf Club Baden-Baden
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  gründung: 1901
-  lage: südlich des Fremersbergs, oberes Ende des Michelbachtals
-  golfplatz: 18 Löcher
-  superlativ: einer der ältesten Golfclubs in Deutschland
-GUELTIG_AB: 1901
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: klettergebiet
-BEZEICHNUNG: Battertfelsen
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  höhe: bis zu 60 [m]
-  schutzgebiet: Naturschutzgebiet am Battert
-  charakterisierung: bedeutendstes Klettergebiet im Nordschwarzwald
-GUELTIG_AB: unbekannt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
 
 ---
 
 ENTITÄT: berg
 BEZEICHNUNG: Merkur
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
-  höhe: 669 [m]
-  charakterisierung: Baden-Badener Hausberg
-  infrastruktur: Aussichts- und Sendeturm
-  standseilbahn: seit 1913
-  standseilbahn_fahrstrecke: 1192 [m]
-  standseilbahn_höhenmeter: 370 [m]
-  gleitschirmfluggebiete: 2 (westlich und nordöstlich)
-GUELTIG_AB: unbekannt
+  hoehe: 669 [m]
+  aussichtsturm: ja
+  sendeturm: ja
+  charakter: Baden-Badener Hausberg
+  erschliessung: Merkurbergbahn seit 1913
+  bedeutung_fuer_ort: Wahrzeichen und Ausflugsziel
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: berg
-BEZEICHNUNG: Badener Höhe
+ENTITÄT: konzerthaus
+BEZEICHNUNG: Festspielhaus Baden-Baden
+FACETTE: KULTUR | FREIZEIT
+ORTSTITEL_BEZUG: 
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
-  höhe: 1002 [m]
-  höhe_präzise: 1002,2 [m ü.NHN]
-  charakterisierung: höchster Berg des Stadtgebietes Baden-Baden
-  infrastruktur: 30 Meter hoher Aussichtsturm (Friedrichsturm)
-GUELTIG_AB: unbekannt
+  grundidee: Umbau des ehemaligen Stadtbahnhofs
+  rang: zweitgrößtes Konzerthaus Europas
+  programm: Opern, Musicals, Konzerte
+  bedeutung_fuer_ort: bedeutender Kulturveranstaltungsort
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: turm
-BEZEICHNUNG: Friedrichsturm
+ENTITÄT: bad
+BEZEICHNUNG: Friedrichsbad
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
-  höhe: 30 [m]
-  lage: Badener Höhe (höchster Punkt Baden-Badens)
-  funktion: Aussichtsturm
-GUELTIG_AB: unbekannt
+  epocha: 19. Jahrhundert
+  beschreibung: historisches Badhaus
+  nutzung: Badeanstalt
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: bad
+BEZEICHNUNG: Caracalla Therme
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  charakter: moderne Therme
+  lage: im Bäderviertel
+  bedeutung_fuer_ort: bedeutende moderne Badanlage der Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: kurhaus
+BEZEICHNUNG: Kurhaus Baden-Baden
+FACETTE: KULTUR | INFRA
+ORTSTITEL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1821-1824
+  architektur: klassizistisch, von Friedrich Weinbrenner entworfen
+  casino: ja
+  bedeutung_fuer_ort: architektonischer und gesellschaftlicher Mittelpunkt sowie Wahrzeichen der Stadt
+  nutzung: regelmäßig Konzerte, Bälle, Tanz-, Kinder- und Comedy-Veranstaltungen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: spielbank
+BEZEICHNUNG: Spielbank Baden-Baden
+FACETTE: ALLTAG | INFRA
+ORTSTITEL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1810-1811
+  schliessung: 1872
+  wiedereroeffnung: 1933
+  schliessungkrieg: 1943
+  neueroeffnung: 1950
+  bedeutung_fuer_ort: Finanzierungsquelle für Pferderennen, Symbol der Blütezeit Baden-Badens im 19. Jahrhundert
+GUELTIG_AB: 1810
+GUELTIG_BIS: 1872
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: spielbank
+BEZEICHNUNG: Spielbank Baden-Baden
+FACETTE: ALLTAG
+ORTSTITEL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  wiedereroeffnung: 1950
+  bedeutung_fuer_ort: wiedergegründeter Betrieb nach Weltkrieg
+GUELTIG_AB: 1950
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kloster
+BEZEICHNUNG: Kloster Lichtenthal
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: Lichtental
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1245
+  orden: Zisterzienserinnen
+  grablege_bis: 1372
+  grablege_besitzer: Markgrafen von Baden
+  bedeutung_fuer_ort: Zisterzienserinnenabtei, Grablege der Markgrafen
+  lage_parkanlage: Ausgangspunkt der Lichtentaler Allee
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: burg
+BEZEICHNUNG: Burg Hohenbaden
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  erbauung: um 1100
+  grunder: Graf Hermann II. aus dem Geschlecht der Zähringer
+  bedeutung_fuer_ort: Namensgeber für die Markgrafschaft Baden, historischer Herrschaftssitz, Ausflugsziel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: schloss
+BEZEICHNUNG: Neues Schloss
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  erbauung: Ende 14. Jahrhundert auf Schlossberg
+  residenzverlegung: 1479, unter Markgraf Christoph I.
+  kernbau: Kern des heutigen Neuen Schlosses
+  nutzung_historisch: Residenz der Markgrafen Baden
+  bedeutung_fuer_ort: Ausflugsziel, Wahrzeichen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: Stiftskirche
+FACETTE: GESCHICHTE | KULTUR
+ORTSTITEL_BEZUG: Altstadt
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  umwandlung: 1453 von Pfarrkirche in Stiftskirche
+  grablege: Markgrafen ab 1453
+  roemer_basis: Kaisertherme unter Marktplatz
+  roemer_kaiserliche_expansion: 213 n.Chr., Kaiser Caracalla ließ sie luxuriös ausbauen
+  grundriss_sichtbar: im Pflaster des heutigen Marktplatzes markiert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: orchester
+BEZEICHNUNG: Philharmonie Baden-Baden
+FACETTE: KULTUR | FREIZEIT
+ORTSTITEL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  gruendung_hofkapelle: 1460
+  ensemble_jaehrlich: seit frühen 19. Jahrhundert ganzjährig
+  konzertanzahl_historisch: ca. 60000 seit Mitte 19. Jahrhundert
+  repertoire_klassiker: Johann Strauss, Johannes Brahms, Richard Strauss, Pietro Mascagni, Wilhelm Furtwängler, Bruno Walter, George Szell, Otto Klemperer
+  bedeutung_fuer_ort: zu den traditionsreichsten Klangkörpern Deutschlands, Wahrzeichen der Musikstadt
+  konzertreihe: Carl Flesch Akademie im Sommer, Meisterkurse für Streichinstrumente (international renommiert)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: theater
+BEZEICHNUNG: Theater Baden-Baden
+FACETTE: KULTUR | FREIZEIT
+ORTSTITEL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  typ: Sprechbühne mit festem Ensemble
+  nebenraum: Spiegelfoyer mit kleineren Produktionen
+  nachbareinrichtung: TIK (Theater im Kulissenhaus) für Kinder- und Jugendtheaterstücke
+  bedeutung_fuer_ort: bedeutender Kulturveranstaltungsort
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Museum Frieder Burda
+FACETTE: KULTUR | FREIZEIT
+ORTSTITEL_BEZUG: Lichtental
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  architekt: Richard Meier
+  focus: Kunstsammlung
+  veranstaltungen: Kammermusikreihe seit 2006
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Staatliche Kunsthalle Baden-Baden
+FACETTE: KULTUR | FREIZEIT
+ORTSTITEL_BEZUG: Lichtental
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  lage: Lichtentaler Allee
+  bedeutung_fuer_ort: bedeutendes Kunstmuseum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Stadtmuseum Baden-Baden
+FACETTE: KULTUR | FREIZEIT
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.baden-baden.de/kultur-und-engagement/stadtmuseum--stadtarchiv | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  aufgabe: bewahrt das kulturelle Erbe der Stadt
+  angebot: Ausstellungen, Sammlungen, Digitales Stadtarchiv
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
 ENTITÄT: parkanlage
 BEZEICHNUNG: Lichtentaler Allee
+FACETTE: LAGE | FREIZEIT
+ORTSTITEL_BEZUG: Lichtental
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
-  charakterisierung: bekannteste Parkanlage Baden-Badens
-  länge: vom Kloster Lichtenthal bis zum Theater an der Oos
-  besonderer_bestand: Rosengarten (Gönneranlage)
-  flora: Hunderte exotische Bäume, darunter einige der dicksten Mammutbäume in Deutschland
-GUELTIG_AB: unbekannt
+  verlaeuft_von: vom Kloster Lichtenthal bis zum Theater an der Oos
+  ausstattung: Rosengarten in der Gönneranlage, Hunderte exotische Bäume
+  klima_beguenstigung: Oberrheinebene mit mildem Klima
+  baumbestand: einige der dicksten Mammutbäume in Deutschland
+  bedeutung_fuer_ort: bekannteste Parkanlage Baden-Badens, Symbol der Kurstadt
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: garten
-BEZEICHNUNG: Rosenneuheitengarten Beutig
-ORTSTEIL_BEZUG: Beutig
+ENTITÄT: nationalpark
+BEZEICHNUNG: Nationalpark Schwarzwald
+FACETTE: LAGE
+ORTSTITEL_BEZUG: 
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
-  veranstaltung: Rosenneuheitenwettbewerb findet jährlich statt
-GUELTIG_AB: unbekannt
+  anteil_baden_baden: ja, Bereich zwischen Badener Höhe und Schwarzwaldhochstraße
+  bedeutung_fuer_ort: bedeutendes Naturschutzgebiet im Stadtgebiet
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: naturdenkmal
-BEZEICHNUNG: Geroldsauer Wasserfall
+ENTITÄT: waldbestand
+BEZEICHNUNG: Baden-Badener Stadtwald
+FACETTE: LAGE | ALLTAG
+ORTSTITEL_BEZUG: 
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
-  status: flächenhaftes Naturdenkmal
-  status_zusatz: eines von sechs in Baden-Baden
-GUELTIG_AB: unbekannt
+  flaeche_gesamt: ca. 60.8 Prozent der Stadtfläche (85.26 Quadratkilometer)
+  kommunaler_besitz: ca. 75 Quadratkilometer
+  rang_deutschland: einer der größten Stadtwälder in Deutschland
+  walddichte_vergleich: Landesdurchschnitt Baden-Württemberg 37,8 Prozent
+  bedeutung_fuer_ort: höchster Gemeindewaldbesitz, wichtiger Wirtschaftsfaktor historisch
+GUELTIG_AB: 1952
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: naturdenkmal
-BEZEICHNUNG: Wolfsschlucht
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  status: flächenhaftes Naturdenkmal
-  status_zusatz: eines von sechs in Baden-Baden
-GUELTIG_AB: unbekannt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: wanderweg
-BEZEICHNUNG: Panoramaweg Baden-Baden
+BEZEICHNUNG: Panoramaweg
+FACETTE: FREIZEIT
+ORTSTITEL_BEZUG: 
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
-  länge: ca. 45 [km]
-  etappen: 5 ausgewiesene Etappen
-  neugestaltung_jahr: 1997
-  auszeichnung: 2004 "schönster Wanderweg" (Deutscher Tourismusverband)
-  zertifikat: Premium-Wanderweg
-GUELTIG_AB: 1997
+  laenge: ca. 45 [km]
+  streckenführung: fünf ausgewiesene Etappen um die Stadt
+  gestaltung_jahr: 1997
+  auszeichnung: 2004 vom Deutschen Tourismusverband als "schönster Wanderweg" ausgezeichnet
+  zertifizierung: Premium-Wanderweg
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: wanderweg
 BEZEICHNUNG: Ebersteinburg-Rundweg
+FACETTE: FREIZEIT
+ORTSTITEL_BEZUG: Ebersteinburg
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
-  länge: 9,4 [km]
-  zertifikat: Premium-Wanderweg
-GUELTIG_AB: unbekannt
+  laenge: 9.4 [km]
+  zertifizierung: Premium-Wanderweg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Wildnispfad
+FACETTE: FREIZEIT
+ORTSTITEL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  typ: Themenweg
+  lage: Nationalpark Schwarzwald
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: stadtertschaft
-BEZEICHNUNG: Cité
+ENTITÄT: wanderweg
+BEZEICHNUNG: Luchspfad
+FACETTE: FREIZEIT
+ORTSTITEL_BEZUG: 
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
-  entstehung: nach Abzug französischer Streitkräfte
-  quelle_grundstücke: ehemalige französische Militär-Liegenschaften
-  zeitraum_entstehung: seit 1999
-GUELTIG_AB: 1999
+  typ: Themenweg
+  lage: Nationalpark Schwarzwald
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: veranstaltung
-BEZEICHNUNG: Deutscher Medienpreis
+ENTITÄT: fernwanderweg
+BEZEICHNUNG: Westweg
+FACETTE: FREIZEIT
+ORTSTITEL_BEZUG: 
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
-  beginn: 1992
-  ort: Baden-Baden
-  veranstaltungsort: Kongresshaus am Augustaplatz
-GUELTIG_AB: 1992
+  verband: Schwarzwaldverein
+  verlaeuft_ueber: Badener Höhe, höchster Punkt Baden-Badens
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: veranstaltung
-BEZEICHNUNG: IOC-Session
+ENTITÄT: fernwanderweg
+BEZEICHNUNG: Ortenauer Weinpfad
+FACETTE: FREIZEIT
+ORTSTITEL_BEZUG: 
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
-  jahr: 1963
-  ort: Baden-Baden
-  besonderheit: ungeheure Probleme auf der Tagesordnung, die Fortbestand Olympischer Spiele sicherten
-GUELTIG_AB: 1963
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: veranstaltung
-BEZEICHNUNG: Olympischer Kongress
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  nummer: elfter Olympischer Kongress
-  jahr: 1981
-  ort: Baden-Baden
-  besonderheit: nominiert Calgary und Seoul für Olympische Spiele 1988
-GUELTIG_AB: 1981
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: ehrung
-BEZEICHNUNG: Olympische Stadt (Titel)
-QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
-EIGENSCHAFTEN:
-  verleihung_jahr: 1996
-  verleihende_organisation: Internationales Olympisches Komitee
-  grund: Verdienste um die Olympische Bewegung
-  übergabe_symbol: Olympic Cup (von Pierre de Coubertin)
-  übergabe_datum: 1997
-  übergabe_person: Juan Antonio Samaranch
-  platz_weltweit: neunte Stadt weltweit mit diesem Titel
-GUELTIG_AB: 1996
+  strecke: von Gernsbach kommend durch Baden-Baden ins Rebland und weiter durch badische Weinbaugebiete am Rand des Schwarzwalds
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: veranstaltung
-BEZEICHNUNG: Landesgartenschau Baden-Württemberg
+ENTITÄT: praedikatswanderweg
+BEZEICHNUNG: Murgleiter
+FACETTE: FREIZEIT
+ORTSTITEL_BEZUG: Merkur/Ebersteinburg
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
-  jahr: 1981
-  ort: Baden-Baden
-  nummer: zweite Landesgartenschau Baden-Württembergs
-GUELTIG_AB: 1981
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  lage: Bereich Merkur
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: veranstaltung
-BEZEICHNUNG: NATO-Gipfel
+ENTITÄT: praedikatswanderweg
+BEZEICHNUNG: Gernsbacher Runde
+FACETTE: FREIZEIT
+ORTSTITEL_BEZUG: Ebersteinburg
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
-  datum: 3.-4. April 2009
-  anlass: 60. Jubiläum der NATO
-  ort: Baden-Baden
-  veranstaltungsort: Kurhaus
-  besonderheit: Arbeitsessen der Staats- und Regierungschefs
-GUELTIG_AB: 2009
-IST_VERMUTLICH_AKTUELL: false
+  lage: Bereich Ebersteinburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: schachverein
+BEZEICHNUNG: OSG Baden-Baden
+FACETTE: ALLTAG | FREIZEIT
+ORTSTITEL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  liga: 1. Schachbundesliga
+  erfolg: mehrfacher deutscher Meister
+  standort: Schachzentrum Baden-Baden als Bundesstützpunkt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: fussballverein
+BEZEICHNUNG: SC Baden-Baden
+FACETTE: FREIZEIT
+ORTSTITEL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  erfolg_periode: 1970er-Jahre in höchsten deutschen Amateurligen
+  spielort: Aumattstadion in der Weststadt, ca. 6000 Zuschauer
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: tennisclub
+BEZEICHNUNG: Tennisclub Rot-Weiss Baden-Baden
+FACETTE: FREIZEIT
+ORTSTITEL_BEZUG: Lichtental
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  rang: ältester Tennisclub Deutschlands
+  gruendung: 1881
+  urspruenglicher_name: Baden-Baden Lawn Tennis Club
+  gruender_zielgruppe: englische Kurgäste
+  nebenrolle: Einführung des Golfsports in Baden-Baden
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: veranstaltung
-BEZEICHNUNG: G20-Treffen
+ENTITÄT: golfclub
+BEZEICHNUNG: Golf Club Baden-Baden
+FACETTE: FREIZEIT
+ORTSTITEL_BEZUG: 
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
-  datum: 17.-18. März 2017
-  teilnehmer: Finanzminister und Notenbankgouverneure der G20-Staaten
-  ort: Baden-Baden
-GUELTIG_AB: 2017
-IST_VERMUTLICH_AKTUELL: false
+  gruendung: 1901
+  rang: zu den ältesten Golfclubs in Deutschland
+  golfplatz: 18 Löcher, südlich des Fremersbergs am oberen Ende des Michelbachtals
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: klettergebiet
+BEZEICHNUNG: Battertfelsen
+FACETTE: FREIZEIT
+ORTSTITEL_BEZUG: Battert
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  hoehe: bis zu 60 [m]
+  lage: Naturschutzgebiet am Battert
+  rang: bedeutendstes Klettergebiet im Nordschwarzwald
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kletterhalle
+BEZEICHNUNG: Kletterhalle Baden-Oos
+FACETTE: FREIZEIT | INFRA
+ORTSTITEL_BEZUG: Oos
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  betreiber: Deutscher Alpenverein Sektion Baden-Baden/Murgtal
+  eroeffnung: 2011
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: gleitschirmfluggebiet
+BEZEICHNUNG: Gleitschirmfluggebiet Merkur (westlich)
+FACETTE: FREIZEIT
+ORTSTITEL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  betreiber: Gleitschirmverein Baden e.V. "Die Schwarzwaldgeier"
+  lage: westliche Richtung direkt an der Bergstation der Merkurbergbahn
+  landeplaetze: Wiesen unterhalb der Talstation
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: gleitschirmfluggebiet
+BEZEICHNUNG: Gleitschirmfluggebiet Merkur (nordöstlich)
+FACETTE: FREIZEIT
+ORTSTITEL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  betreiber: Gleitschirmverein Baden e.V. "Die Schwarzwaldgeier"
+  lage: nordöstliche Richtung
+  landeplaetze: oberhalb von Gernsbach-Staufenberg an der Bushaltestelle Neuhaus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Baden-Baden
+FACETTE: INFRA
+ORTSTITEL_BEZUG: Oos
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  alter_name: Baden-Oos
+  bahn_ice: Intercity-Express-Haltepunkt
+  strecke_hauptlinie: Rheintalbahn Mannheim-Basel
+  bahn_schwarzwaldbahn: Schwarzwaldbahn Karlsruhe-Konstanz, stündlich
+  bahn_regionalexpress: Regionalexpress Karlsruhe-Basel, Hauptverkehrszeiten
+  stadtbahn: S 7 und S 71 der Stadtbahn Karlsruhe nach Bühl, Rastatt, Ettlingen, Karlsruhe
+  auszeichnung: 2010 "Bahnhof des Jahres" in der Kategorie Kleinstadtbahnhof
+  bauwerk_vorher: Kopfbahnhof (1845-1977), seit 1998 Eingang des Festspielhauses
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: partnergemeinde
+ENTITÄT: strassenbahn
+BEZEICHNUNG: Straßenbahn Baden-Baden
+FACETTE: INFRA
+ORTSTITEL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 24. Januar 1910
+  stilllegung: 28. Februar 1951
+  spurweite: meterspurig
+  streckenlange: ca. 15 [km]
+  nachfolger: Oberleitungsbus Baden-Baden
+GUELTIG_AB: 1910
+GUELTIG_BIS: 1951
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: oberleitungsbus
+BEZEICHNUNG: Oberleitungsbus Baden-Baden
+FACETTE: INFRA
+ORTSTITEL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  betrieb_start: 26. Juni 1949
+  betrieb_ende: 31. Juli 1971
+  nachfolger_der: Straßenbahn Baden-Baden
+  strecke: parallele Trasse der früheren Straßenbahn
+GUELTIG_AB: 1949
+GUELTIG_BIS: 1971
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: luftverkehr
+BEZEICHNUNG: Flughafen Karlsruhe/Baden-Baden
+FACETTE: INFRA
+ORTSTITEL_BEZUG: Rheinmünster-Söllingen
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  passagiere_jaehrlich: ca. 1000000
+  rang: zweitgrößter Verkehrsflughafen Baden-Württembergs
+  lage_entfernung: ca. 10 [km] westlich des Baden-Badener Stadtzentrums
+  vornutzung: ehemalige kanadische Luftwaffenbasis
+  airlines_hauptnutzer: Ryanair
+  ziele: Städte- und Urlaubsziele in Europa und rund ums Mittelmeer
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: luftschiffanlage
+BEZEICHNUNG: Zeppelinlandeplatz Baden-Oos
+FACETTE: INFRA | GESCHICHTE
+ORTSTITEL_BEZUG: Oos
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 22. August 1910
+  rang_historisch: erster deutscher Zeppelinlandeplatz außerhalb Friedrichshafens
+  nutzung_heute: Sonderlandeplatz, Heimat des Aero-Clubs Baden-Baden e.V., Fliegergruppe Gaggenau e.V.
+GUELTIG_AB: 1910
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: rundfunkanstalt
+BEZEICHNUNG: Südwestrundfunk (SWR)
+FACETTE: INFRA | ALLTAG
+ORTSTITEL_BEZUG: Fremersberg
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  grundung: Nachfolger des Südwestfunks (1946-1998)
+  standort_rang: neben Stuttgart und Mainz einer der drei Hauptstandorte
+  programmdirektionen: Information, Kultur, Technik und Produktion
+  hoerfunk_programme: SWR2, SWR3, Dasding, SWR Aktuell
+  fernsehen_produktionen: ARD-Buffet (bis 2024), Die Fallers, Tatort, Nachtcafé
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kunstanstalt
+BEZEICHNUNG: ARTE Deutschland TV GmbH
+FACETTE: INFRA
+ORTSTITEL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  sitz: seit 2024 im SWR-Funkhaus
+  frueherer_sitz: Innenstadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: rechtsanstalt
+BEZEICHNUNG: Landgericht Baden-Baden
+FACETTE: POLITIK | INFRA
+ORTSTITEL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  oberlandesgericht: Oberlandesgericht Karlsruhe
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: rechtsanstalt
+BEZEICHNUNG: Amtsgericht Baden-Baden
+FACETTE: POLITIK | INFRA
+ORTSTITEL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  oberlandesgericht: Oberlandesgericht Karlsruhe
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: partnerstadt
 BEZEICHNUNG: Menton
+FACETTE: POLITIK
+ORTSTITEL_BEZUG: 
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
   land: Frankreich
   partnerschaft_seit: 1961
-GUELTIG_AB: 1961
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: partnergemeinde
+ENTITÄT: partnerstadt
 BEZEICHNUNG: Moncalieri
+FACETTE: POLITIK
+ORTSTITEL_BEZUG: 
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
   land: Italien
   partnerschaft_seit: 1990
-GUELTIG_AB: 1990
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: partnergemeinde
+ENTITÄT: partnerstadt
 BEZEICHNUNG: Freital
+FACETTE: POLITIK
+ORTSTITEL_BEZUG: 
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
   land: Deutschland
+  typ: Verwaltungspartnerschaft
   partnerschaft_seit: 1990
-  partnerschaft_typ: Verwaltungspartnerschaft
-GUELTIG_AB: 1990
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: partnergemeinde
+ENTITÄT: partnerstadt
 BEZEICHNUNG: Karlsbad
+FACETTE: POLITIK
+ORTSTITEL_BEZUG: 
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
   land: Tschechien
-  name_tschechisch: Karlovy Vary
+  ortsname_tschechisch: Karlovy Vary
   partnerschaft_seit: 1998
-GUELTIG_AB: 1998
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: partnergemeinde
+ENTITÄT: partnerstadt
 BEZEICHNUNG: Jalta
+FACETTE: POLITIK
+ORTSTITEL_BEZUG: 
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
   land: Ukraine
   partnerschaft_seit: 2000
-GUELTIG_AB: 2000
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: partnergemeinde
+ENTITÄT: partnerstadt
 BEZEICHNUNG: Sotschi
+FACETTE: POLITIK
+ORTSTITEL_BEZUG: 
 QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
 EIGENSCHAFTEN:
   land: Russland
   partnerschaft_seit: 2012
-  partnerschaft_status: ruht seit 28. Februar 2022
-  grund_ruhemodus: russischer Überfall auf Ukraine
-GUELTIG_AB: 2012
-GUELTIG_BIS: 28. Februar 2022
+  partnerschaft_status: ruht seit 28. Februar 2022 aufgrund des russischen Überfalls auf die Ukraine
+GUELTIG_BIS: 2022
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: oberbuergermeister
+BEZEICHNUNG: Thomas Jung
+FACETTE: POLITIK
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.baden-baden.de/lehrschwimmbad-der-theodor-heuss-schule-nimmt-wieder-betrieb-auf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  amtsanfang: 2026
+  partei: parteilos
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Ebersteinburg
+FACETTE: LAGE
+ORTSTITEL_BEZUG: Ebersteinburg
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung: 1. Januar 1972
+  ortsverwaltung: ja
+  ortsvorsteher: ja
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Lichtental
+FACETTE: LAGE
+ORTSTITEL_BEZUG: Lichtental
+QUELLE: https://de.wikipedia.org/wiki/Baden-Baden | Wikipedia
+EIGENSCHAFTEN:
+  eingemeindung: 1. Januar 1909
+  wohnplaetze: Oberbeuern, Geroldsau
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Muße-Literaturmuseum
+FACETTE: KULTUR | FREIZEIT
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.baden-baden.de/stadtbibliothek/startseite | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Literaturmuseum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: bibliothek
+BEZEICHNUNG: Stadtbibliothek Baden-Baden
+FACETTE: KULTUR | INFRA
+ORTSTITEL_BEZUG: 
+QUELLE: https://www.baden-baden.de/stadtbibliothek/startseite | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  abteilungen: Erwachsenenmediothek, Jugendbibliothek, Kinderbibliothek, Musikbibliothek
+  ausstattung: Lesecafé, Leseterrasse (Sommermonaten), Online-Katalog, Bücherbus
+  besonderheit: BibliothekPlus mit Zugang außerhalb Öffnungszeiten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85

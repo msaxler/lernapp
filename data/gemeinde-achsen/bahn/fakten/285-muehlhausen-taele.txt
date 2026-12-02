@@ -1,307 +1,1194 @@
 ID: 285-muehlhausen-taele/001
 ENTITÄT: ort
 BEZEICHNUNG: Mühlhausen im Täle
-QUELLE: https://www.muehlhausen-taele.de/gemeinde-muehlhausen/geschichte-wappen/geschichte | Gemeinde-Webseite
+FACETTE: LAGE | GESCHICHTE | POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
 EIGENSCHAFTEN:
-  erstnennung: 861 (als "Mulenhuson" in Gründungsurkunde Kloster Wiesensteig)
-  postleitzahl: 73347
-  gesamtfläche: 633 [ha]
-  wald_anteil: 287 [ha]
-  landwirtschaftsfläche: 244 [ha]
-  siedlungs_verkehrsfläche: 99 [ha]
-  gewässerfläche: 3 [ha]
+  lage: Oberlauf der Fils, Landkreis Göppingen, Baden-Württemberg
+  entfernung_goeppingen: 14 km südlich
+  entfernung_ulm: 32 km nordwestlich
+  entfernung_stuttgart: 42 km ostsüdöstlich
+  meereshoehe_hauptort: 544 m ü. NN
+  meereshoehe_minimum: 531 m ü. NN
+  meereshoehe_maximum: 820.6 m ü. NN
+  hoehe_betrag: 289.6 m
+  nachbargemeinden: Gruibingen (NNW), Bad Ditzenbach (SO), Drackenstein (S), Wiesensteig (WSW)
+  gemeindegliederung: Dorf Mühlhausen, Ortsteil Eselhöfe, Haus Todtsburg, abgegangene Ortschaft Tiufental
   kreis: Göppingen
-  landratsamt: Göppingen
-  regierungspräsidium: Stuttgart
-  länder: Baden-Württemberg
-  einwohner_30_9_2021: 1.136
-  einwohner_30_6_2020: 1.113
-  einwohner_30_6_2019: 1.114
-  einwohner_31_12_2017: 1.069
-  verwaltungszugehörigkeit_ab: 1806
-  verbandsgemeinde: GVV Oberes Filstal
-GUELTIG_AB: 861
+  bundesland: Baden-Württemberg
+GUELTIG_AB: 
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 285-muehlhausen-taele/002
 ENTITÄT: ort
-ORTSTEIL_BEZUG: Eselhöfe
-QUELLE: https://www.muehlhausen-taele.de/gemeinde-muehlhausen/zahlen-daten | Gemeinde-Webseite
+BEZEICHNUNG: Mühlhausen im Täle
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/gemeinde-muehlhausen/geschichte-wappen/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  postleitzahl: 73349
-IST_VERMUTLICH_AKTUELL: true
+  erstnennung_quelle: Gründungsurkunde Kloster Wiesensteig
+  erstnennung_jahr: 861
+  erstnennung_name: Mulenhuson
+  frueheste_erwaehnungsmöglichkeit: 812
+  frueheste_erwaehnungsmöglichkeit_quelle: Lorscher Codex (vermutlich)
+  namensherkunft_althochdeutsch: muli (Mühle)
+  namensherkunft_ursprung: mul (Zerstoßenes)
+  namensendung_hausen: deutet auf Besiedlung 7. Jahrhundert
+  siedlung_ursprung: eine oder mehrere Mühlen an der Fils
+  gueltig_ab_namensendung: 700
+  genauigkeit_namensendung: vermutlich
+GUELTIG_AB: 861
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 285-muehlhausen-taele/003
-ENTITÄT: wappen
-BEZEICHNUNG: Gemeindewappen Mühlhausen im Täle
-QUELLE: https://www.muehlhausen-taele.de/gemeinde-muehlhausen/geschichte-wappen/wappen | Gemeinde-Webseite
+ENTITÄT: ort
+BEZEICHNUNG: Mühlhausen im Täle
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/gemeinde-muehlhausen/geschichte-wappen/archaeologie | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  blasonierung: In Rot auf silbernem Zweig ein silberner Kuckuck
-  ortsfarben: Weiß-Rot
-  annahme_jetzige_form: 1930
-  benannt_nach: Kuckuck ist der Neckname der umliegenden Ortschaften für die Einwohner Mühlhausens
-  grund_symbolik: Der Kuckuck ist ein "schöner und kluger Vogel"
-  farbenherkunft: Rot-Weiß sind die Farben des Hauses Rechberg
-  verleihung_datum: 19. Februar 1959
-  verliehen_von: Innenministerium
-GUELTIG_AB: 1930
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  archaeologische_perioden: Bronzezeit, Keltenzeit, Römerzeit, Alamannische Periode, Mittelalter
+  bronzezeit_jüngere: Urnenfelderkultur (1000–800 v.Chr.), Tongefäße gefunden
+  keltenzeit_älter: um 700 v.Chr., Gefäßbruchstücke
+  keltenzeit_jünger: um 100 v.Chr., Gefäßbruchstücke
+  roemische_periode: Gutshof wohl 2./3. Jahrhundert n.Chr.
+  roemische_periode_quellen: einzelne Scherben römischer Gefäße
+  alamannische_einwanderung: 4. Jahrhundert n.Chr.
+  reihengräberfeld_1: Parkstraße, 6.–7. Jahrhundert
+  reihengräberfeld_2: Flur Warmen, 6.–7. Jahrhundert, gehörte Siedlung Tiufental
+  siedlung_tiufental: abgegangen, südwestlich Hohlbach
+  neufunde_sänder: Gefäße und Feuerböcke spätbronzezeitlich und frühe Keltenzeit
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 285-muehlhausen-taele/004
-ENTITÄT: flagge
-BEZEICHNUNG: Gemeinedeflagge Mühlhausen im Täle
-QUELLE: https://www.muehlhausen-taele.de/gemeinde-muehlhausen/geschichte-wappen/wappen | Gemeinde-Webseite
+ENTITÄT: ort
+BEZEICHNUNG: Mühlhausen im Täle
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
 EIGENSCHAFTEN:
-  verleihung_datum: 19. Februar 1959
-  verliehen_von: Innenministerium
+  namenänderung_jahr: 1959
+  namenänderung_datum: 24. November 1959
+  namenänderung_alt: Mühlhausen
+  namenänderung_neu: Mühlhausen im Täle
+  namenänderung_grund: Unterscheidung von anderen Orten gleichen Namens
+  albaufstieg_bundesautobahn_8_jahr: 1957
+  gemeindename_änderung_zustimmung: Landesregierung
+GUELTIG_AB: 1959
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 285-muehlhausen-taele/005
-ENTITÄT: mühle
-BEZEICHNUNG: Esso's Mühle
+ENTITÄT: wappen
+BEZEICHNUNG: Gemeindewappen Mühlhausen im Täle
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/gemeinde-muehlhausen/geschichte-wappen/wappen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  blasonierung: In Rot auf silbernem Zweig ein silberner Kuckuck
+  ortsfarben: Weiß-Rot
+  herkunft_farben: Haus Rechberg
+  herkunft_tier: Neckname Einwohner durch umliegende Ortschaften
+  herkunft_tier_deutung: Kuckuck ein schöner und kluger Vogel
+  adoption_jahr: 1930
+  verleihung_jahr: 1959
+  verleihung_datum: 19. Februar 1959
+  verleihung_behoerde: Innenministerium
+  gemeindesiegel_frueheres_symbol: Spange (wahrscheinlich Fleckenzeichen)
+GUELTIG_AB: 1930
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 285-muehlhausen-taele/006
+ENTITÄT: flagge
+BEZEICHNUNG: Gemeindeflagge Mühlhausen im Täle
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/gemeinde-muehlhausen/geschichte-wappen/wappen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  farben: Weiß-Rot
+  verleihung_jahr: 1959
+  verleihung_datum: 19. Februar 1959
+  verleihung_behoerde: Innenministerium
+  verleihung_gemeinsam_mit: Wappen
+GUELTIG_AB: 1959
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 285-muehlhausen-taele/007
+ENTITÄT: kloster
+BEZEICHNUNG: Kloster Wiesensteig
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.muehlhausen-taele.de/gemeinde-muehlhausen/geschichte-wappen/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  später_namen: Exen- oder Hexenmühle
-  lage: Fils
-  eigenschaft_zeitperiode: staufische Zeit
-  eigentuemer_stauferzeit: Esso
-GUELTIG_AB: Mittelalter
+  gruendung_jahr: 861
+  gruender: Rudolf und Sohn
+  gruender_beschreibung: mächtige, im Oberen Filstal reich begüterte Adelige
+  gruender_zustimmung: König Ludwig der Deutsche
+  beschreibung: Gruendungsurkunde nennt Mühlhausen
+  besitztum_muelhausen: Zehnte in Mulenhuson
+GUELTIG_AB: 861
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 285-muehlhausen-taele/008
+ENTITÄT: herrschaft
+BEZEICHNUNG: Grafen von Helfenstein
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/gemeinde-muehlhausen/geschichte-wappen/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  herrschafgebiet: Oberes und Mittleres Filstal
+  herrschaft_ab_jh: Mitte 12. Jahrhundert
+  bedeutung_barbarossa_zeit: eines der mächtigsten und angesehensten schwäbischen Adelsgeschlechter
+  gebiet_nach_anderungen: Oberes Filstal
+  aussterben_jahr: 1627
+  superlativ: mächtigstes und angesehendstes schwäbisches Adelsgeschlecht zur Zeit Barbarossas im Herzogtum Schwaben
+GUELTIG_AB: 1150
+GUELTIG_BIS: 1627
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 285-muehlhausen-taele/009
+ENTITÄT: herrschaft
+BEZEICHNUNG: Herrschaft Wiesensteig nach Aussterben Helfenstein
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/gemeinde-muehlhausen/geschichte-wappen/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  aufteilung_jahr: 1627
+  teil_kurbayern: 2/3
+  teil_fuerstenberg: 1/3
+  konsolidierung_kurbayern_jahr: 1752
+GUELTIG_AB: 1627
+GUELTIG_BIS: 1806
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 285-muehlhausen-taele/010
+ENTITÄT: burg
+BEZEICHNUNG: Burg Mühlhausen
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/gemeinde-muehlhausen/geschichte-wappen/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  benoetigung_staufische_zeit: urkundlich belegt
+  besitzer_staufische_zeit: Berthold von Mühlhausen
+  nachträgliche_bezeichnung_1566: Burgstall im Grundbuch
+  nachnutzung: Helfensteiner erbauten Schloss auf diesem Platz
+GUELTIG_AB: 1150
+GUELTIG_BIS: 1566
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 285-muehlhausen-taele/006
+ID: 285-muehlhausen-taele/011
 ENTITÄT: schloss
+BEZEICHNUNG: Schloss Mühlhausen (Helfensteiner Bau)
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.muehlhausen-taele.de/gemeinde-muehlhausen/geschichte-wappen/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
   erbauer: Grafen von Helfenstein
-  vorgänger: Burg des Berthold von Mühlhausen
+  standort: Platz der früheren Burg Mühlhausen, neben der Kirche
   bewohner_18_jh: kaiserlicher Notar
-  abgerissen: 1780
-  ursprünglicher_platz: frühere Burgstelle
-GUELTIG_AB: Mittelalter
+  abriss_jahr: 1780
+  beschreibung: moderne Überbauung halbe Zerstörung Burgstall (20./21. Jh.)
+GUELTIG_AB: 1200
 GUELTIG_BIS: 1780
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 285-muehlhausen-taele/007
-ENTITÄT: burg
-BEZEICHNUNG: Burg des Berthold von Mühlhausen
-QUELLE: https://www.muehlhausen-taele.de/gemeinde-muehlhausen/geschichte-wappen/geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  eigentümer: Berthold von Mühlhausen
-  zeitperiode: Stauferzeit
-  dokumentation_grundbuch: 1566 als Burgstall geführt
-  nachfolgebau: Schloss der Helfensteiner
-GUELTIG_AB: Stauferzeit
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 285-muehlhausen-taele/008
-ENTITÄT: gräberfeld
-BEZEICHNUNG: Reihergräberfeld Parkstraße
-QUELLE: https://www.muehlhausen-taele.de/gemeinde-muehlhausen/geschichte-wappen/geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zeitperiode: Merowinger-Zeit (6./7. Jahrhundert)
-  lage: Parkstraße
-GUELTIG_AB: 500
-GUELTIG_BIS: 700
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 285-muehlhausen-taele/009
-ENTITÄT: friedhof
-BEZEICHNUNG: Alamannischer Friedhof Warmen
+ID: 285-muehlhausen-taele/012
+ENTITÄT: muehle
+BEZEICHNUNG: Exen- oder Hexenmühle
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.muehlhausen-taele.de/gemeinde-muehlhausen/geschichte-wappen/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: ehemalige Flur "Warmen", südwestlich des Hohlbachs, jenseits der Fils
-  zeitperiode: 6./7. Jahrhundert (alamannisch)
-  zugehörige_siedlung: vermutlich Tiufental (später aufgegeben)
-GUELTIG_AB: 500
-GUELTIG_BIS: 700
+  benoetigung_staufische_zeit: urkundlich überliefert
+  besitzer_original: Esso
+  original_bezeichnung: Essens Mühle
+  spaeteren_bezeichnung: Exen- oder Hexenmühle
+  standort: Fils (vermutlich)
+  bedeutung_fuer_ort: Namensgeber der Ortschaft Mühlhausen
+GUELTIG_AB: 1150
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.75
+VERTRAUEN_EXTRAKTION: 0.8
 ---
-ID: 285-muehlhausen-taele/010
-ENTITÄT: siedlung
-BEZEICHNUNG: Tiufental
-QUELLE: https://www.muehlhausen-taele.de/gemeinde-muehlhausen/geschichte-wappen/archaeologie | Gemeinde-Webseite
+ID: 285-muehlhausen-taele/013
+ENTITÄT: muehle
+BEZEICHNUNG: Wasserrad der unteren Mühle (OSM)
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
 EIGENSCHAFTEN:
-  lage: süd des Hohlbachs (ehemalige Flur "Warmen")
-  zeitperiode: alamannische Zeit
-  status: längst aufgegeben
-GUELTIG_BIS: Mittelalter
-IST_VERMUTLICH_AKTUELL: false
+  beschreibung: historisches Wasserrad an der unteren Mühle, Freizeitziel
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.7
 ---
-ID: 285-muehlhausen-taele/011
-ENTITÄT: person
-BEZEICHNUNG: Hermann Allmendinger
+ID: 285-muehlhausen-taele/014
+ENTITÄT: friedhof
+BEZEICHNUNG: Friedhof Mühlhausen
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.muehlhausen-taele.de/gemeinde-muehlhausen/geschichte-wappen/bedeutende-persoenlichkeiten | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beruf: Kirchenmaler, Bildmaler, Fotograf
-  geboren_datum: 10. Oktober 1871
-  geboren_ort: Mühlhausen im Täle
-  gestorben_datum: 16. Mai 1926
-  gestorben_ort: auf dem Weg von Oggelsbeuren nach Biberach
-  beerdigung_ort: Friedhof Mühlhausen
-  eltern: alte Familie Mühlhausens, Vater früh verstorben
-  erstausbildung: Bäcker (Lehrzeit abgebrochen)
-  ausbildung_gipser: Nürnberg, dann Gruppe Mühlhäuser Gipser
-  ausbildung_maler_ab: ca. 1891 bei Onkel in Deggingen
-  ausbildung_schule: Malschule Siebenrock in Stuttgart
-  meisterbrief: 1898
-  akademie: Kunstakademie Stuttgart
-  heirat_datum: 1901
-  heirat_partner: Johanna Alt
-  heirat_partner_ort: Gosbach
-  kinder: sieben
-  hauptwerke: Kirchenmalerei, Fresken, Landschaftsmaler, Dorfansichten, Personen, Darstellungen aus der Geschichte der Helfensteiner
-  kriegsdienst: Erster Weltkrieg (unbeschadet)
-  letzte_arbeit: Fresken in der Kirche Oggelsbeuren
-  gedenkstein: am Todesort
+  begruebnis_hermann_allmendinger: 16. Mai 1926
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 285-muehlhausen-taele/015
+ENTITÄT: personenlichkeit
+BEZEICHNUNG: Hermann Allmendinger
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/gemeinde-muehlhausen/geschichte-wappen/bedeutende-persoenlichkeiten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburt_datum: 10. Oktober 1871
+  geburt_ort: Mühlhausen im Täle
+  tod_datum: 16. Mai 1926
+  tod_ort: Weg von Oggelsbeuren nach Biberach
+  berufsausbildung_1: Bäcker
+  berufsausbildung_2: Gipser (Nürnberg)
+  berufsausbildung_3: Maler (Onkel in Deggingen um 1891)
+  schulung_kunstschule: Malschule Siebenrock Stuttgart
+  meisterbrief_jahr: 1898
+  hochschule: Kunstakademie Stuttgart
+  eheschließung_jahr: 1901
+  ehepartnerin: Johanna Alt aus Gosbach
+  kinder: 7
+  tätigkeit_hauptsächlich: Kirchenmalerei (Täle und Umgebung), Fresken in Gebäuden Mühlhausen und Umgebung
+  tätigkeit_nebenbereich: Fotografie (eigenes Atelier)
+  militär_weltkrieg_1: Militäreinsatz ohne Schaden
+  tätigkeit_spät: Bildmalerei (Dorfansichten, Landschaften, Personen, Helfensteiner-Geschichte)
+  letzte_werke: große Fresken in Kirche Oggelsbeuren
+  wirkung_heute: Werke in Kirchen und Wohnstuben bewunderbar
+  gedenkstein: ja
+  bedeutung_fuer_ort: prägte kulturelles Leben, hinterließ künstlerische Werke im Ort
 GUELTIG_AB: 1871
 GUELTIG_BIS: 1926
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 285-muehlhausen-taele/012
-ENTITÄT: feuerwehr
-BEZEICHNUNG: Freiwillige Feuerwehr Mühlhausen
-QUELLE: https://www.muehlhausen-taele.de/gemeinde-muehlhausen/freiwillige-feuerwehr/geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ersterwähnung: 1848
-  initial_ausrüstung: kleine Spritze mit zwei Pumpen
-  spritze_1861: Firma Heinrich Kurtz Cannstatt mit Saugrohr und Heronsball
-  spritze_1861_bedienung: 8 Männer
-  einsatzfahrzeuge_bis_1960: Spritze und Hydrantenwagen mit Standrohr
-  ts8_schaffung: 1960
-  lf8_schaffung: 23. März 1974
-  lf8_baujahr: 1959
-  lf8_marke: Faun
-  lf8_verkehrszug: 1979 durch TÜV
-  lf16ts_schaffung: 22. November 1980
-  lf16ts_hersteller: Magirus
-  lf20kat_s_schaffung: Juli 2018
-  lf16ts_außerbetrieb: Oktober 2018
-  feuerwehrmagazin_antrag: 2006
-  feuerwehrmagazin_fertigstellung: 2008
-  feuerwehrmagazin_adresse: Gosbacher Straße
-  bürgersaal: angebaut an Feuerwehrmagazin
-  fahne_weihe: 8./9. Oktober 1983
-  fahne_patenwehren: Gruibingen und Wiesensteig
-  kreisfeuerwehrtag_1966: 22.-24. Juli 1966
-  kreisfeuerwehrtag_1980: 13.-15. Juli 1980
-  kommandanten_seit_1945: Nille Berthold, Veit Paul sen., Jakob Eugen, Hanold Josef, Seibold Paul, Schefthaler Erich, Rieker Alois, Wahl Werner, Axmann Ulrich, Farion Steven
-GUELTIG_AB: 1848
-IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 285-muehlhausen-taele/013
-ENTITÄT: kindergarten
-BEZEICHNUNG: Kindergarten Pusteblume
-QUELLE: https://www.muehlhausen-taele.de/leben-wohnen/bildung-erziehung/kindergarten-pusteblume/ueber-uns | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  trägerschaft: Katholische Kirchengemeinde
-  adresse: Brühlstraße 6
-  postleitzahl: 73347
-  altersgruppe_ab: 3 Jahren
-  gruppen: zwei altersgemischte
-  leitung: Luisa Vögele
-  telefon: 07335 6547
-  registrierung: KIBEO-BW
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 285-muehlhausen-taele/014
-ENTITÄT: kirche
-BEZEICHNUNG: St. Margaretha
-QUELLE: https://www.muehlhausen-taele.de/leben-wohnen/kirchen-pfarraemter/katholische-kirchengemeinde | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  konfession: katholisch
-  ersterwähnung: 1467
-  turm_erneuerung: 1715 (fast vollständig)
-  hochaltarbild_motiv: Christus und Margaretha
-  hochaltarbild_künstler: Johann Georg Bergmüller
-  hochaltarbild_künstler_herkunft: Augsburg
-  hochaltarbild_entstehung: kurz vor Weihe (ca. 1724)
-  weihe_jahr: ca. 1724
-  pfarrer: Ralf Baumgartner
-  pfarrbüro_adresse: Kirchstraße 17
-  pfarrbüro_postleitzahl: 73347
-  pfarrbüro_telefon: 07335 6481
-  vorsitzender_kgr: Ralf Baumgartner
-  stellvertreter_kgr: z.Z. vakant
-GUELTIG_AB: 1467
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 285-muehlhausen-taele/015
-ENTITÄT: kirchengemeinde
-BEZEICHNUNG: Evangelische Kirchengemeinde
-QUELLE: https://www.muehlhausen-taele.de/leben-wohnen/kirchen-pfarraemter/evangelische-kirchengemeinde | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  konfession: evangelisch
-  pfarrerin: Angelika Schoblocher
-  adresse: Hauptstraße 63
-  ortschaft: Wiesensteig
-  postleitzahl: 73349
-  telefon: 07335 7197
-  fax: 07335 921932
-  vorsitzender_kgr: Pfarrerin Angelika Schoblocher
-  stellvertreterin_kgr: Helga Frank
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 285-muehlhausen-taele/016
-ENTITÄT: höhle
-BEZEICHNUNG: Todtsburger Höhle
-QUELLE: https://www.muehlhausen-taele.de/freizeit-tourismus/freizeittipps-ausflugsziele/todtsburger-hoehle | Gemeinde-Webseite
+ENTITÄT: personenlichkeit
+BEZEICHNUNG: Felix Nabor
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
 EIGENSCHAFTEN:
-  lage: südlich von Mühlhausen, Waldparkplatz an der Eselsteige, Richtung Eselhöfe
-  erschlossung_publikum: 1895
-  erschliessungsmethode: Sprengungen, Bretter über Wasserstellen, Wegbau
-  vorhöhle_bodenfläche: ca. 120 [m²]
-  vorhöhle_höhe: ca. 2 [m]
-  gang_breite_nach_vorhöhle: 6 [m]
-  sinter_beschaffenheit: bedeutende Mächtigkeit, dunkle Farbtönung, kreis- und stufenförmig
-  spalt_osten: 3,5 [m] hoch mit Tropfsteinsäule
-  gang_nach_12m_verengung: 12 [m]
-  halle_3_besonderheit: Nymphenbad
-  schönste_stelle: dritter Raum mit Sinterbecken und Tropfsteinsäulen, Farbtönungen vom Milchweiß bis Schwarzblau
-  tropfsteinkaskade_entfernung_eingang: 110 [m]
-  neuentdeckter_teil_1961: 5 [m] vor Kaskade, Schluf nach rechts, ca. 20 [m] parallel zur alten Höhle
-  alter_schätzung: ca. 8.300 [Jahre]
-IST_VERMUTLICH_AKTUELL: true
+  geburt_jahr: 1863
+  tod_jahr: 1946
+  berufe: Lehrer, Volksschriftsteller, Komponist
+GUELTIG_AB: 1863
+GUELTIG_BIS: 1946
+IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 285-muehlhausen-taele/017
-ENTITÄT: höhle
+ENTITÄT: buergermeister
+BEZEICHNUNG: Bernd Schaefer
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  amtsantritt: 2010
+  position: Bürgermeister
+  vorgaenger: Gebhard Tritschler
+  vorgaenger_naechste_tätigkeit: Bürgermeister Wiesensteig
+GUELTIG_AB: 2010
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 285-muehlhausen-taele/018
+ENTITÄT: gemeinderat
+BEZEICHNUNG: Gemeinderat Mühlhausen im Täle
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  mitgliederzahl: 8
+  wahl_jahr: 2024
+  wahl_datum: 9. Juni 2024
+  wahlsystem: Mehrheitswahl
+  zusammensetzung: ehrenamtliche Gemeinderäte und Bürgermeister (Vorsitzender, stimmberechtigt)
+GUELTIG_AB: 2024
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 285-muehlhausen-taele/019
+ENTITÄT: gemeindename
+BEZEICHNUNG: Mühlhausen / Mühlhausen im Täle
+FACETTE: GESCHICHTE | POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  namenänderung_alt: Mühlhausen
+  namenänderung_neu: Mühlhausen im Täle
+  namenänderung_jahr: 1959
+  namenänderung_datum: 24. November 1959
+  namenänderung_zustimmung: Landesregierung
+  grund_namenänderung: Unterscheidung von gleichnamigen Orten
+GUELTIG_AB: 1959
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 285-muehlhausen-taele/020
+ENTITÄT: ortsteil
+BEZEICHNUNG: Eselhöfe
+FACETTE: LAGE | ALLTAG
+ORTSTEIL_BEZUG: Eselhöfe
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Ortsteil der Gemeinde Mühlhausen im Täle
+  lage_relativ: auf Albhochfläche, mehr als 200 Meter über Gemeinde Mühlhausen
+  merkmale: Wälder, Feldwege, Felsformationen, Ausblicke Oberes Filstal
+  historische_austausch: früher Getreide mit Wasser getauscht via Esel-/Ochsengespanne über Steige
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 285-muehlhausen-taele/021
+ENTITÄT: ortsteil
+BEZEICHNUNG: Todtsburg
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Haus Todtsburg
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Haus/Weiler im Gemeindegebiet
+  flurname_hisotirsch: Flur Warmen südwestlich Hohlbach (ehemals Siedlung Tiufental)
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 285-muehlhausen-taele/022
+ENTITÄT: ortsteil_abgegangen
+BEZEICHNUNG: Tiufental
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/gemeinde-muehlhausen/geschichte-wappen/archaeologie | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: flur Warmen, südwestlich Hohlbach, Gemeindegrenze weit entfernt vom alten Mühlhausen
+  zeit_besiedlung: 6.–7. Jahrhundert n.Chr. (alamannisch)
+  zeit_aufgabe: später aufgegeben (ab Frühmittelalter)
+  archaeologie: Friedhof mit Beigaben 6.–7. Jahrhundert
+GUELTIG_AB: 600
+GUELTIG_BIS: 800
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 285-muehlhausen-taele/023
+ENTITÄT: kirche
+BEZEICHNUNG: Pfarrkirche St. Margaretha
+FACETTE: KULTUR | RELIGION
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  baustil: Barock
+  bauzeit_jahr: 1715
+  seelsorgeeinheit: Oberes Filstal
+  dekanat: Dekanat Göppingen-Geislingen
+  dioezese: Diözese Rottenburg-Stuttgart
+  konfession: katholisch
+  bedeutung_fuer_ort: religiöses Zentrum katholisch geprägter Gemeinde, künstlerische Werke Hermann Almendingers
+GUELTIG_AB: 1715
+GUELTIG_BIS: 
+IST_VERMUTISCH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 285-muehlhausen-taele/024
+ENTITÄT: wanderweg
+BEZEICHNUNG: Buchweg
+FACETTE: FREIZEIT | LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/freizeit-tourismus/wandern/buchweg | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  startpunkt: Parkplatz Höhenblick
+  zielgebiet: Hochfläche Buch
+  route: Rundwanderweg
+  merkmale_wegcharakter: malerische Hochfläche, freie Wiesen, Heckenlandschaft
+  merkmale_landschaft: Hutewald mit Wacholderheide (prägt Landschaftsbild Albtrauf)
+  aussichtspunkte: Ausblick auf Ortschaft Mühlhausen, Autobahn-A8-Aufstiegstraße
+  besonderheit_bauwerke: imposante Bauwerke Neubaustrecke Wendlingen-Ulm, Portal Buch, Eisenbahntunnel, Filstalbrücken
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 285-muehlhausen-taele/025
+ENTITÄT: wanderweg
+BEZEICHNUNG: Eselhöfe-Tour
+FACETTE: FREIZEIT | LAGE | KULTUR
+ORTSTEIL_BEZUG: Eselhöfe
+QUELLE: https://www.muehlhausen-taele.de/freizeit-tourismus/wandern/eselhoefe-tour | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  route: verbindet Wälder und Feldwege mit Todtsburger Höhle und Todtsburger Schacht
+  ausgangspunkt: Gemeinde Mühlhausen im Täle (auf Albhochfläche 200+ m Höhendifferenz)
+  zielgebiet: Eselhöfe, Todtsburger Höhle, Todtsburger Schacht, Steinernes Weib (oberhalb Wiesensteig)
+  merkmale: freie Wälder, Felsformationen, herrliche Ausblicke Oberes Filstal
+  historischer_hintergrund: früher Getreide-Wasser-Austausch via Esel-/Ochsengespanne über Steige
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 285-muehlhausen-taele/026
+ENTITÄT: wanderweg
+BEZEICHNUNG: Schönbachrunde / Nordic-Walking-Weg
+FACETTE: FREIZEIT | LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/freizeit-tourismus/wandern/schoenbachrunde | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  startpunkt: Parkplatz Schönbachtal (an Autobahnbrücke A8)
+  route: durchs Tal entlang Schönbach zu Hängen Rufsteins
+  merkmale_naturraum: Wacholderheiden, Magerrasen (durch Ziegen-/Schafbeweidung freigehalten)
+  merkmale_bewirtschaftung: Ziegen- und Schafbeweidung hält Wiesen und Weiden frei
+  aussichtspunkte: Kreuzkapelle mit Blick auf Gosbach und Mühlhausen
+  route_detail: Wald auf Anhöhe Kreuzkapelle, durch Buchenmischwald, Schönbachtal mit Blumenwiesen
+  nordische_sportarten: Nordic Walking
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 285-muehlhausen-taele/027
+ENTITÄT: wanderweg_charakteristikum
+BEZEICHNUNG: Verbindungsweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Wanderweg im Gemeindegebiet
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ID: 285-muehlhausen-taele/028
+ENTITÄT: radweg
+BEZEICHNUNG: Filstalroute
+FACETTE: FREIZEIT | INFRASTRUKTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/freizeit-tourismus/radfahren | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  route: Filsursprung bis Flussmündung Plochingen
+  schwierigkeitsgrad: einfach
+  zielgruppe: ungeübte, Familien mit Kindern, Personen mit Bewegungseinschränkungen
+  merkmale: Natur, Ortschaften, Fils erlebbar
+  etappenmöglichkeit: können in Etappen oder am Stück gefahren werden
+  besonderheit_untergrund: auf ehemaliger Bahntrasse
+  bedeutung_fuer_ort: wichtige Freizeitinfrastruktur
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 285-muehlhausen-taele/029
+ENTITÄT: radweg
+BEZEICHNUNG: Albtäler-Radweg
+FACETTE: FREIZEIT | INFRASTRUKTUR | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/freizeit-tourismus/radfahren | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge: 186 km
+  qualitaet_adfc: 4 Sterne (★★★★)
+  route_beschreibung: durch schönste Täler GeoPark Schwäbische Alb
+  route_durchmerkmal: Flüsse, Bäche, stille Trockentäler, Wacholderheiden, bizarre Felsenlandschaften, geheimnisvolle Höhlen
+  sehenswuerdigkeiten: ursprüngliche Albdörfer, reizende Städtchen, urige Einkehrmöglichkeiten
+  durchmuelhausen: ja (Landes-Fernradweg)
+  route_form: Rundkurs Römerstein - Sontheim an der Brenz
+  bedeutung_fuer_ort: überregional bekannte Route, wichtiger Freizeitfaktor
+  superlativ: erster ADFC-Qualitätsradweg mit 4 Sternen in dieser Region
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 285-muehlhausen-taele/030
+ENTITÄT: radweg
+BEZEICHNUNG: Albtrauf-Route
+FACETTE: FREIZEIT | INFRASTRUKTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Radweg im Gemeindegebiet
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+---
+ID: 285-muehlhausen-taele/031
+ENTITÄT: hoehle
+BEZEICHNUNG: Todtsburger Höhle
+FACETTE: FREIZEIT | NATUR | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/freizeit-tourismus/freizeittipps-ausflugsziele/todtsburger-hoehle | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  alter_geologisch: ca. 8.300 Jahre
+  zugang_route: Waldparkplatz Eselsteige → Eselhöfe
+  erschließung_jahr: 1895
+  erschließung_massnahmen: Sprengungen, Bretter über Wasserstellen, gangbare Wege geschaffen
+  begehbarkeit: frei begehbar
+  vorhöhle_bodenflaeche: 120 m²
+  vorhöhle_hoehe: unter 2 m
+  merkmale_natur: Sinterbelag (bedeutende Mächtigkeit, dunkle Färbung), Montmilch, Tropfsteine
+  merkmale_wasser: Nymphenbad, Sinterbecken mit glasklarem Wasser, Wassertümpel
+  schoenste_stelle: dritter Raum mit großen Sinterbecken und Tropfsteinsäulen
+  farbtoenungen: Milchweiß bis Schwarzblau
+  laenge_bis_kaskade: 110 m vom Eingang
+  neuentdeckung_1961: neuer Höhlenteilt 5 m vor Ende unter Fels, 20 m Länge parallel, endet in Spalten
+  neuentdeckung_tropfstein: unberührter Tropfsteinreichtum zeigt frühere Einzigartigkeit
+  beeintraechtigung: Tropfsteinschmuck beraubt, viele Sinterbecken zerbrochen/abgetreten/zerschlagen
+  bedeutung_fuer_ort: bedeutende geologische Höhle, Freizeitziel, Touristenattraktion
+GUELTIG_AB: 1895
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 285-muehlhausen-taele/032
+ENTITÄT: hoehle
 BEZEICHNUNG: Todtsburger Schacht
+FACETTE: FREIZEIT | NATUR | KULTUR
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.muehlhausen-taele.de/freizeit-tourismus/freizeittipps-ausflugsziele/todtsburger-schacht | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: südlich von Mühlhausen, Hochhalde zwischen Todtsburger Höhle und Ulmer Felsen
-  eingang_meereshöhe: 772 [m]
-  eingang_grösse: gerade noch durchzwängen möglich
-  eingangshalle_tiefe: 12 [m]
-  eingangshalle_dimension: ca. 8 x 8 [m], Höhe 15 [m]
-  schächte_ostseite: zwei Schächte in der Tiefe
-  schlucht_süd: südliche Richtung, bis 20 [m] Tiefe
-  seeigelhalle_tiefe: 44 [m]
-  seeigelhalle_dimension: 18 [m] Länge, 7 [m] Breite, 12 [m] Höhe
-  versturzhalle_länge: 12 [m]
-  versturzhalle_höhe: 11 [m]
-  kameradenschacht_tiefe: 28 [m]
-  tropfsteingalerie_tiefe: 12 [m]
-  untere_halle_tiefe: 72 [m]
-  untere_halle_dimension: 28 [m] Länge, 15 [m] Breite, 26 [m] Höhe
-  untere_halle_größe_bedeutung: zu den größten Hallen in den Höhlen der Alb
-  wassertümpel_tiefe: 72 [m]
-  wassertümpel_fläche: ca. 25 [m²]
-  wassertümpel_wassertief_schneeschmelze: 4 [m]
-  zweiter_zugang: enger Schacht von Schlucht aus, von Schlucht südlich der Eingangshalle
+  lage: südlich Mühlhausen, Hochhalde zwischen Todtsburger Höhle und Ulmer Fels
+  eingangshoehe: 772 m ü. NN
+  eingang_beschreibung: winzig, nur so groß dass sich ein Mensch gerade hindurchzwängen kann
+  begehbarkeit_anforderung: ausreichende Bergsteiger- und Kletterkenntnisse und Material nötig
+  tiefe_gesamt_max: 72 m unter Einstieg (82 m unter Hochfläche)
+  erste_halle: 12 m Tiefe, 8x8 m Größe, 15 m Höhe
+  seeigelhalle: 44 m Tiefe, 18x7 m, 12 m Höhe
+  versturzhalle: teilweise über Seeigelhalle
+  kameradenschacht: 28 m Tiefe
+  tropfsteingalerie: 12 m Tiefe, schönste Sinterbildungen, gefährlicher Versturz
+  untere_halle_groesste: 28x15 m, 26 m Höhe, dürfte zu größten Hallen der Alb zählen
+  wassertümpel: tiefster Punkt, 25 m² Größe, Schneeschmelze verbreitet sich auf westlichen Hallenraum, bis 4 m Tiefe
+  zweiter_zugang: enger Schacht von Schlucht aus südlich Eingangshalle (nicht vermessen)
+  bedeutung_fuer_ort: bedeutende geologische Höhle, Freizeitziel, wissenschaftliche Bedeutung
+  superlativ: Untere Halle zu größten Hallen Alb-Höhlen zählend
+GUELTIG_AB: 
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 285-muehlhausen-taele/033
+ENTITÄT: hoehle
+BEZEICHNUNG: Tuffstein-Höhle
+FACETTE: NATUR | KULTUR
+ORTSTEIL_BEZUG: Todtsburg
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  lage: neben Weiler Todtsburg
+  begehbarkeit: nicht mehr begehbar
+  geologische_bedeutung: bedeutsam
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 285-muehlhausen-taele/034
+ENTITÄT: gipfel
+BEZEICHNUNG: Ulmer Fels
+FACETTE: LAGE | NATUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Gipfel/Felsformation im Gemeindegebiet
+  bedeutung: Bezugspunkt für Ausflüge (zwischen Todtsburger Höhle und Todtsburger Schacht)
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 285-muehlhausen-taele/035
+ENTITÄT: gipfel
+BEZEICHNUNG: Todtsburger Schacht (Höhe)
+FACETTE: LAGE | NATUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  meereshoehe: 772 m ü. NN
+  beschreibung: Gipfel/Höhe im Gemeindegebiet
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 285-muehlhausen-taele/036
+ENTITÄT: gipfel
+BEZEICHNUNG: Todtsburger Höhle (Höhe)
+FACETTE: LAGE | NATUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  meereshoehe: 740 m ü. NN
+  beschreibung: Höhe mit Höhle im Gemeindegebiet
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 285-muehlhausen-taele/037
+ENTITÄT: gewaesser
+BEZEICHNUNG: Fils
+FACETTE: LAGE | INFRASTRUKTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  flusstyp: Oberlauf, linker Zufluss des Hollbachs/Hohlbachs
+  lage: fließt durchs Filstal
+  bedeutung_fuer_ort: Namensgeber der Region, Wasserkraft für Mühlen, historischer Handelsweg
+  schutzbauwerk_angrenzend: Wasserversorgung albtal-Entsorgung, 150-jähriges Jubiläum 2026
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 285-muehlhausen-taele/038
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Sterneck
+FACETTE: NATUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Schutzgebiet im Gemeindegebiet
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.65
+---
+ID: 285-muehlhausen-taele/039
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Rufsteinhänge und Umgebung
+FACETTE: NATUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  schutzgebiet_typ: Naturschutzgebiet
+  festlegung_jahr: 2004
+  merkmale_natur: Hänge mit Wacholderheiden, Magerrasen
+GUELTIG_AB: 2004
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 285-muehlhausen-taele/040
+ENTITÄT: wallfahrt
+BEZEICHNUNG: Wallfahrt zur Dotzburg
+FACETTE: KULTUR | RELIGION | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  ziel: Dotzburg (Burg/Denkmal)
+  anfang_jahr: 2003
+  bedeutung: religiöses und kulturelles Freizeitereignis
+GUELTIG_AB: 2003
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 285-muehlhausen-taele/041
+ENTITÄT: fest
+BEZEICHNUNG: Kuckucksfest
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/freizeit-tourismus/feste-maerkte/kuckucksfest | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  festtyp: traditionelles Dorffest
+  zeitpunkt: Juli (jedes Jahr)
+  organisierung: wechselnder Verein (jedes Jahr andere)
+  charakter: variabel, keine festen Strukturen
+  merkmale_ziele: Verbindung Vereine mit Bürgern, geselliges Zusammensein über reine Feier hinaus
+  hauptelement: Kuckucksspiele (spaßiger Wettkampf)
+  wettbewerb: Mannschaftswettkämpfe und lustige Spiele (nach Vorbild "Spiele ohne Grenzen")
+  gewinn: Wanderpokal
+  teilnehmer: Teams aus Bürgerschaft und Vereinen
+  bedeutung_fuer_ort: Wahrzeichen der Gemeinde (Kuckuck-Spitzname), hohe Bedeutung für Gemeinschaftsgefühl
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 285-muehlhausen-taele/042
+ENTITÄT: fest
+BEZEICHNUNG: Flegga Feschd
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/freizeit-tourismus/feste-maerkte/flegga-feschd-2026 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  festtyp: Fest für Jung und Alt
+  erstdurchführung_jahr: 2026
+  schwerpunkte: Gemeinschaft, Unterhaltung, Vereinsleben
+  programme: Live-Musik, kulinarische Angebote, Getränke, Flohmarkt, Verkaufs- und Informationsstände
+  teilnehmer_institutionen: Vereine präsentieren sich, Feuerwehr, THW, Intensivkrankenwagen des BWK
+  aktivitaeten: Wettbewerbe, Mitmachaktionen für ganze Familie
+  highlight: 150-jähriges Jubiläum Albwasserversorgung mit Führungen Pumpwerk
+  bedeutung_fuer_ort: neues jährliches Fest zur Stärkung von Gemeinschaft und Vereinsleben
+GUELTIG_AB: 2026
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 285-muehlhausen-taele/043
+ENTITÄT: verein
+BEZEICHNUNG: Freiwillige Feuerwehr Mühlhausen i.T.
+FACETTE: INFRASTRUKTUR | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/gemeinde-muehlhausen/freiwillige-feuerwehr/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung_erste_erwähnung: 1848
+  gruendung_quelle: Gemeinderatsprotokoll
+  erste_ausruestung: kleine Spritze mit 2 Pumpen, hölzerner Kasten
+  entwicklung_1861: größere Feuerspritze Cannstatter Firma Heinrich Kurtz mit Saugrohr, 8 Männer
+  funktionsweise_früher: Heronsball (Luftdruckbehälter)
+  betriebszeit_alte_spritze: 1861 bis 1960 (99 Jahre!)
+  grund_lange_betriebszeit: gute Druckverhältnisse im Leitungsnetz
+  modernisierung_1960: TS 8 Tragkraftspritze mit Anhänger
+  erste_fahrzeug_1974: LF 8 (Faun 1959), gekauft von WMF Geislingen
+  fahrzeug_lf8_außerbetrieb: 1979 (TÜV)
+  fahrzeug_lf16ts: 1980 (Magirus), offiziell 22.11.1980 erhalten
+  fahrzeug_lf16ts_außerbetrieb: Oktober 2018
+  fahrzeug_lf20kat_s: Juli 2018 beschafft
+  gebäude_alt: altes Feuerwehrmagazin
+  gebäude_neu: 2008 neues Feuerwehrmagazin Gosbacher Str. mit angebautem Bürgersaal
+  bedeutende_eveents_1966: Abhaltung Kreisfeuerwehrtag 22.–24. Juli 1966
+  bedeutende_events_1980: Kreisfeuerwehrtag 13.–15. Juli 1980
+  fahne_new: 1983 (8.–9. Oktober Fahnenweihe)
+  bedeutung_fuer_ort: wichtiger Dienst in Gemeinde, lange Geschichte, moderne Ausrüstung, Bürgersaal für Gemeinde
+GUELTIG_AB: 1848
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 285-muehlhausen-taele/044
+ENTITÄT: verein
+BEZEICHNUNG: Heimatverein e.V.
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/freizeit-tourismus/vereine/seite-1/suche-none | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Verein für Heimatkunde und Brauchtum
+  bedeutung_fuer_ort: Bewahrung von Ortsgeschichte und Identität
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 285-muehlhausen-taele/045
+ENTITÄT: verein
+BEZEICHNUNG: Musik-Gruppe Mühlhausen e.V.
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/freizeit-tourismus/vereine/seite-1/suche-none | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Verein für Musikpflege und Brauchtum
+  bedeutung_fuer_ort: kulturelle Bereicherung, musikalische Traditionen
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 285-muehlhausen-taele/046
+ENTITÄT: verein
+BEZEICHNUNG: Schalmeienkapelle Mühlhausen i.T. e.V.
+FACETTE: KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/freizeit-tourismus/vereine/seite-1/suche-none | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Verein für Blasmusik/Schalmei-Musik
+  bedeutung_fuer_ort: Erhalt von Musikbrauch und Festtradition
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 285-muehlhausen-taele/047
+ENTITÄT: verein
+BEZEICHNUNG: Mühlenhexen Mühlhausen 1998 e.V.
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Hohenstadt
+QUELLE: https://www.muehlhausen-taele.de/freizeit-tourismus/vereine/seite-1/suche-none | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Kulturverein mit Bezug zum Namen "Hexenmühle"
+  gruendung_jahr: 1998
+  bedeutung_fuer_ort: Kultur- und Festbrauch
+GUELTIG_AB: 1998
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 285-muehlhausen-taele/048
+ENTITÄT: verein
+BEZEICHNUNG: Wanderfreunde Mühlhausen 1969 e.V.
+FACETTE: FREIZEIT | SPORT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/freizeit-tourismus/vereine/seite-1/suche-none | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung_jahr: 1969
+  tätigkeit: Wanderungen, Naturerlebnis
+  vereinshütte: Vereinshütte der Wanderfreunde mit Grillstelle (mietbar)
+  bedeutung_fuer_ort: Förderung von Naturbrauch, Wanderlust, Gemeinschaftsgefühl
+GUELTIG_AB: 1969
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 285-muehlhausen-taele/049
+ENTITÄT: verein
+BEZEICHNUNG: TSV Obere Fils e.V.
+FACETTE: SPORT | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  gruendung_jahr: 1972
+  gruendung_datum: 24. Juni 1972
+  gruendung_voraussetzung: Zusammenschluss TSV Wiesensteig & TSV Mühlhausen
+  gemeinden_mitglieder: Mühlhausen und Wiesensteig
+  angebot: Vielzahl Aktivitäten rund um Sport
+  spielstaetten: Sportplätze Mühlhausen (Trainings/Veranstaltungen) und Wiesensteig (Spielbetrieb)
+  vereinsheimat: Wiesensteig (neuer Sportplatz)
+  nebenaktivitäten: Laienspielgruppe (Auftritte in Mühlhausen und Schloss Wiesensteig 1x/Jahr)
+  bedeutung_fuer_ort: bedeutender Sportanbieter und Kulturträger
+GUELTIG_AB: 1972
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 285-muehlhausen-taele/050
+ENTITÄT: verein
+BEZEICHNUNG: Obst- und Gartenbauverein e.V.
+FACETTE: ALLTAG | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/freizeit-tourismus/vereine/seite-1/suche-none | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  tätigkeit: Obst- und Gartenbau
+  einrichtung: Mustergarten mit Grillstelle
+  bedeutung_fuer_ort: Pflege von Gartenkultur, Naturverbindung
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 285-muehlhausen-taele/051
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Bundesautobahn 8 (Ausfahrt 59)
+FACETTE: INFRASTRUKTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_verbindung: überregionale Anbindung an Straßennetz
+  ausfahrt_nummer: 59
+  zeitpunkt_fertigstellung: 1957 (Albaufstieg)
+  bedeutung_fuer_ort: wirtschaftlicher Faktor, Gastronomiebetriebe, Zu- und Abfahrten
+GUELTIG_AB: 1957
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 285-muehlhausen-taele/052
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Bundesstraße 466
+FACETTE: INFRASTRUKTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Landesstraße verbindet Mühlhausen
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 285-muehlhausen-taele/053
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Landesstraße 1200
+FACETTE: INFRASTRUKTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Landesstraße verbindet Mühlhausen
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 285-muehlhausen-taele/054
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Landesstraße 1217
+FACETTE: INFRASTRUKTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Landesstraße verbindet Mühlhausen
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 285-muehlhausen-taele/055
+ENTITÄT: bahnstrecke
+BEZEICHNUNG: Bahnstrecke Geislingen (Steige)–Wiesensteig (Tälesbahn)
+FACETTE: INFRASTRUKTUR | GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  volkstümlicher_name: Tälesbahn
+  bahnstation: Mühlhausen-Gruibingen
+  bahnstation_typ: Einheitsbahnhof Typ IIa
+  erbauer: Königlich Württembergische Staats-Eisenbahnen
+  betriebszeitraum: 1903–1968
+  nachnutzung: Filstalradweg auf ehemaliger Bahntrasse
+  bedeutung_fuer_ort: historisches Verkehrsmittel, heute Freizeitinfrastruktur
+GUELTIG_AB: 1903
+GUELTIG_BIS: 1968
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 285-muehlhausen-taele/056
+ENTITÄT: infrastruktur_bahn
+BEZEICHNUNG: Schnellfahrstrecke Wendlingen–Ulm
+FACETTE: INFRASTRUKTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  lage: westlich der Gemeinde
+  merkmale: moderne Infrastruktur mit Neubaustrecke, Tunnel, Brücken
+  bedeutung_sichtbar: beeindruckende Bauwerke (Portal Buch, Eisenbahntunnel, Filstalbrücken)
+GUELTIG_AB: 2025
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 285-muehlhausen-taele/057
+ENTITÄT: infrastruktur_bahnwerk
+BEZEICHNUNG: Filstalbrücke
+FACETTE: INFRASTRUKTUR | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Eisenbahnbrücke
+  position_rang: dritthöchste Eisenbahnbrücke Deutschlands
+  funktion: verbindet zwei lange doppelröhrige Eisenbahntunnel des Albaufstiegs
+  bedeutung_fuer_ort: Wahrzeichen, beeindruckende Infrastruktur, Ausblickspunkt
+  sichtbar_von: Wanderwegen (Buchweg, Ausblicke aus Hochfläche Buch)
+GUELTIG_AB: 2025
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 285-muehlhausen-taele/058
+ENTITÄT: bikepark
+BEZEICHNUNG: Bikepark Gruibingen-Mühlhausen i.T.
+FACETTE: FREIZEIT | INFRASTRUKTUR | SPORT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/freizeit-tourismus/bikepark | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: zwischen Gruibingen und Mühlhausen, neben Autobahn A8
+  beteiligte_gemeinden: Gruibingen und Mühlhausen im Täle (gemeinsames Projekt)
+  foerderung: Region Stuttgart
+  status_erstellung: Fahrspuren fertiggestellt
+  zugang: frei zugänglich, frei nutzbar
+  einweihung: offizielle Einweihung folgt noch
+  zielgruppe: Biker aus Oberen Filstal und darüber hinaus
+  nutzung_training: als Trainingsgelände für Sportgruppen
+  community_beteiligung: Mitarbeit in Unterhalt und Pflege gesucht
+  bedeutung_fuer_ort: neuer Freizeits- und Sportfaktor, regionale Bedeutung
+GUELTIG_AB: 2024
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 285-muehlhausen-taele/059
+ENTITÄT: infrastruktur_wasser
+BEZEICHNUNG: Albwasserversorgung
+FACETTE: INFRASTRUKTUR | GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/freizeit-tourismus/feste-maerkte/flegga-feschd-2026 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  jubilaeum_jahr: 2026
+  jubilaeum_betrag: 150 Jahre
+  merkmale_infrastruktur: Pumpwerk mit Führungen möglich
+  bedeutung_fuer_ort: Grundversorgung Wasser, historische Infrastruktur, Jubiläum würdigt wichtige Einrichtung
+GUELTIG_AB: 1876
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 285-muehlhausen-taele/060
+ENTITÄT: gemeindeverwaltungsverbund
+BEZEICHNUNG: Gemeindeverwaltungsverband Oberes Filstal
+FACETTE: POLITIK | INFRASTRUKTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  gruendung_jahr: 1972
+  mitglieder: Mühlhausen im Täle, Wiesensteig, Drackenstein, Gruibingen, Hohenstadt
+  funktion: gemeinsame Verwaltung und Angelegenheiten
+  bestandteile: Schulverband Oberes Filstal, Abwasserverband Oberes Filstal, Zweckverband IZ (Mühlhausen und Gruibingen)
+GUELTIG_AB: 1972
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 285-muehlhausen-taele/061
+ENTITÄT: partnergemeinde
+BEZEICHNUNG: Geierswalde
+FACETTE: POLITIK | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/freizeit-tourismus/tourismus/fotoalbum | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beziehung: Partnergemeinde/Partnerstadt
+  aktivitaeten: Partnerschaftstage (2019, 2022)
+  aktivitaeten_2019: 30.05.–02.06.2019 Delegation aus Mühlhausen in Geierswalde (Kegelmeisterschaft, Gartennacht, Bauernolympiade, Maibaumversteigerung)
+  aktivitaeten_2022: 29.10.–31.10.2022 Partnerschaftstage in Mühlhausen
+  bedeutung_fuer_ort: internationale/regionale Freundschaft und Kulturaustauch
+GUELTIG_AB: 1972
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 285-muehlhausen-taele/062
+ENTITÄT: markevent
+BEZEICHNUNG: Gruibinger Albtrauf-Marathon
+FACETTE: SPORT | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/freizeit-tourismus/radfahren | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  event_region: Gruibingen, Oberes Filstal (Mühlhausen Durchfahrtsort)
+  eventtyp: Mountain-Bike-Marathon
+  schwierigkeitsgrade: Kurz-, Mittel-, Langdistanz
+  wegcharakter: hauptsächlich Singletrails (Schotter- und Waldwege, sehr schmal)
+  merkmale_strecke: Stock und Stein, kräftezehrende Aufstiege, Stock und Stein
+  popularitaet: wächst Jahr für Jahr, hunderte Teilnehmer
+  bedeutung_region: großes Moutainbike-Highlight der Region
+  bedeutung_fuer_ort: beliebtes Freizeitevent, Tourismusfaktor
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 285-muehlhausen-taele/063
+ENTITÄT: markevent
+BEZEICHNUNG: Alb-Extrem
+FACETTE: SPORT | KULTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/freizeit-tourismus/radfahren | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  event_region: Schwäbische Alb (Mühlhausen Durchfahrtsort)
+  eventtyp: Radsportevent (Extremvariante)
+  streckenlaenge_hauptstrecke: 300 km
+  streckenlaenge_variante_1: 90 km-Schleife (ca. 1/3 der Hauptstrecke)
+  streckenlaenge_varianten: weitere zwei Streckenoptionen
+  merkmale_schwierigkeit: unzählige Anstiege, herausfordernde Streckenlänge
+  organisierung: über 300 Helfer
+  startveranstaltung: Kinderfestumzug
+  bedeutung_region: einzigartiges Radsport-Event
+  bedeutung_fuer_ort: beliebtes Event mit überregionaler Ausstrahlung
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 285-muehlhausen-taele/064
+ENTITÄT: industrie_unternehmen_historisch
+BEZEICHNUNG: Kodak-Werk Mühlhausen
+FACETTE: WIRTSCHAFT | GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  betriebszeit: 1970–2003
+  beschaeftigte_maximum: bis zu 900
+  lage: Ortsrand Mühlhausen/Gemarkung Gruibingen
+  nachnutzer: Heidelberger Druckmaschinen AG (am Ende)
+  folgenutzer: Betriebe aus Automotive-Bereich
+  bedeutung_fuer_ort: bedeutender Arbeitgeber Jahrzehnte, danach Umstrukturierung zur Automotive-Region
+GUELTIG_AB: 1970
+GUELTIG_BIS: 2003
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 285-muehlhausen-taele/065
+ENTITÄT: infrastruktur_gastro
+BEZEICHNUNG: Gastronomische Betriebe Mühlhausen
+FACETTE: WIRTSCHAFT | INFRASTRUKTUR
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: mehrere gastronomische Betriebe an der Autobahn A8
+  grund: verkehrsgünstige Lage
+  bedeutung_fuer_ort: wirtschaftlicher Faktor, Gastronomiebetriebe verdienen Verkehr A8
+GUELTIG_AB: 1957
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 285-muehlhausen-taele/066
+ENTITÄT: infrastruktur_touristisch
+BEZEICHNUNG: Hotel Höhenblick
+FACETTE: INFRASTRUKTUR | FREIZEIT | TOURISMUS
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.muehlhausen-taele.de/freizeit-tourismus/radfahren | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  tätigkeit_hotel: Hotel Restaurant
+  tätigkeit_fahrrad: Pedelec-Verleihstation (Hotel-Höhenblick)
+  bedeutung_fuer_ort: Übernachtung, Gastronomie, Fahrrad-Tourismus
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 285-muehlhausen-taele/067
+ENTITÄT: landkreis
+BEZEICHNUNG: Landkreis Göppingen
+FACETTE: POLITIK | LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  gehörigkeit_ab: 1938
+  grund_zuteilung: Kreisreform während NS-Zeit
+  vorherige_zugehörigkeit: Oberamt Geislingen
+  status_fahrradfreundlich: Prädikatsverleihung "fahrradfreundlicher Landkreis"
+  bedeutung_fuer_ort: administrative Einordnung, regionale Zugehörigkeit
+GUELTIG_AB: 1938
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 285-muehlhausen-taele/068
+ENTITÄT: administrativer_gebilde
+BEZEICHNUNG: Württemberg-Baden
+FACETTE: GESCHICHTE | POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Mühlhausen_im_Täle | Wikipedia
+EIGENSCHAFTEN:
+  zeitraum: 1945–1952
+  gruendung: nach Zweitem Weltkrieg (Amerikanische Besatzungszone)
+  umwandlung: 1952 aufgegangen in Baden-Württemberg
+  bedeutung_fuer_ort: Zugehörigkeit, territoriale Geschichte
+GUELTIG_AB: 1945
+GUELTIG_BIS: 1952
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9

@@ -1,1528 +1,1062 @@
 ENTITÄT: ort
 BEZEICHNUNG: Remchingen
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
+FACETTE: LAGE
+QUELLE: https://www.remchingen.de/zahlen/remchingen-in-zahlen-id_242/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohnerzahl: 11994
-  einwohnerzahl_stand: 30.09.2026
-  funktion: Unterzentrum
-  lage: zwischen Karlsruhe und Pforzheim
-  ist_gemeinde: true
+  kreis: Enzkreis
   bundesland: Baden-Württemberg
-  anzahl_ortsteile: 4
-  status_kinderfreundliche_kommune: true
-  gueltig_ab_kinderfreundlich: 2017
-  fairtrade_status: true
-GUELTIG_AB: 1973
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  lage_beschreibung: westlicher Enzkreis, zwischen Karlsruhe und Pforzheim
+  entfernung_zu_pforzheim: ca. 15 km nordwestlich
+  entfernung_zu_karlsruhe: ca. 17 km südöstlich
+  hoehe_mittelpunkt: 160 m über Meereshöhe
+  hoehe_maximum: 286 m über Meereshöhe (Nöttinger Oberwald)
+  flaeche_gesamt: 2405.6350 ha (24.06 km²)
+  flaeche_landwirtschaft: 966.53 ha
+  flaeche_wald: 953.63 ha
+  flaeche_verkehr: 141.78 ha
+  flaeche_gewaesser: 12.62 ha
+  ortsteile_anzahl: 4
+  ortsteile: Wilferdingen, Singen, Nöttingen, Darmsbach
+  einwohnerzahl: 11990
+  gueltig_ab: 2026
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.95
 
 ---
 
 ENTITÄT: ort
-BEZEICHNUNG: Remchingen
-QUELLE: https://www.remchingen.de/zahlen/remchingen-in-zahlen-id_242/?cb=1791905176 | Gemeinde-Webseite
+FACETTE: ALLTAG
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  hoehe_meter: 160
-  hoehe_max_punkt: 286
-  hoehe_max_ort: Nöttinger Oberwald
-  entfernung_pforzheim_km: 15
-  entfernung_karlsruhe_km: 17
-  gesamtflaeche_ha: 2405.6350
-  gesamtflaeche_km2: 24.06
-  landwirtschaftliche_flaeche_ha: 966.53
-  waldflaeche_ha: 953.63
-  verkehrsflaeche_ha: 141.78
-  gewaesser_ha: 12.62
-  einwohnerzahl_2023: 12049
-  lage: westlicher Enzkreis
-GUELTIG_AB: 1973
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  funktion_regional: Unterzentrum zwischen Karlsruhe und Pforzheim
+  charakterisierung: Gemeinde mit Kleinstadtcharakter
+  arbeitsplaetze: ca. 3000
+  bedeutung_fuer_ort: wirtschaftliches Zentrum der Region
+  einwohnerzahl_ca: 12000
+ist_vermutlich_aktuell: true
+vertrauen_extraktion: 0.9
 
 ---
 
 ENTITÄT: ort
-ORTSTEIL_BEZUG: Wilferdingen
-BEZEICHNUNG: Wilferdingen
-QUELLE: https://www.remchingen.de/zahlen/remchingen-in-zahlen-id_242/?cb=1791905176 | Gemeinde-Webseite
+FACETTE: GESCHICHTE
+QUELLE: https://www.remchingen.de/geschichte/eine-gemeinde-mit-geschichte-id_232/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohnerzahl: 5249
-  einwohnerzahl_stand: 30.09.2026
-  gemarkungsflaeche_ha: 734.488
-GUELTIG_AB: 1973
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  erstbesiedlung_kelten: Kelten präsent, Grabfunde aus 3./4. Jh. v. Chr.
+  roemer_besiedlung_start: 80-90 n. Chr.
+  roemer_abzug: ca. 260 n. Chr.
+  alemannen_ansiedlung: nach 260 n. Chr.
+  franken_kampf: 496 n. Chr. (Schlacht gegen Alemannen)
+  gründung_singen_erstwähnung: 769
+  gründung_wilferdingen_erstwähnung: 888-893
+  gründung_noettingen_erwähnung_erste: ca. 827-830
+  gründung_darmsbach: 1278
+  fusion_singen_wilferdingen: 1.1.1973
+  fusion_noettingen_darmsbach: 1.1.1975
+  fusion_sperlingshof: 1.1.1977
+  gueltig_ab: 500
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.95
 
 ---
 
 ENTITÄT: ort
-ORTSTEIL_BEZUG: Singen
-BEZEICHNUNG: Singen
-QUELLE: https://www.remchingen.de/zahlen/remchingen-in-zahlen-id_242/?cb=1791905176 | Gemeinde-Webseite
+FACETTE: GESCHICHTE
+QUELLE: https://www.remchingen.de/geschichte/remchinger-wappen-id_238/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohnerzahl: 3677
-  einwohnerzahl_stand: 30.09.2026
-  gemarkungsflaeche_ha: 704.638
-GUELTIG_AB: 1973
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ort
-ORTSTEIL_BEZUG: Nöttingen
-BEZEICHNUNG: Nöttingen
-QUELLE: https://www.remchingen.de/zahlen/remchingen-in-zahlen-id_242/?cb=1791905176 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohnerzahl: 2450
-  einwohnerzahl_stand: 30.09.2026
-  gemarkungsflaeche_ha: 966.509
-GUELTIG_AB: 1975
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ort
-ORTSTEIL_BEZUG: Darmsbach
-BEZEICHNUNG: Darmsbach
-QUELLE: https://www.remchingen.de/zahlen/remchingen-in-zahlen-id_242/?cb=1791905176 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohnerzahl: 618
-  einwohnerzahl_stand: 30.09.2026
-  superlativ: kleinster Ortsteil
-GUELTIG_AB: 1935
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  namensherkunft: Familie von Remchingen (Adelsgeschlecht)
+  namensherkunft_detail: 1973 zur Fusion der drei Gemeinden wiederbelebt
+  familiengruendung: 1165 (Wolfhard von Remchingen)
+  familienende: 1777 (Tod von Freiherr Franz Christoph Christian Sebastian von Remchingen)
+  stammsitz: Burg Remchingen an der Pfinz
+  gueltig_ab: 1165
+  gueltig_bis: 1777
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.95
 
 ---
 
 ENTITÄT: wappen
-BEZEICHNUNG: Remchinger Wappen
+FACETTE: ALLTAG
 QUELLE: https://www.remchingen.de/geschichte/remchinger-wappen-id_238/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
   beschreibung: in Rot zwei gekreuzte silberne Lilienstäbe, davor in silbernen Herzschild eine blaubesamte rote Rose mit grünen Kelchblättern
-  herkunft: früheres Gemeindewappen von Wilferdingen
-  bedeutung_lilienstaeube: erinnert an mittelalterliche Herrschaftsverhältnisse der Herren von Remchingen
-  bedeutung_rose: erinnert an mittelalterliche Herrschaftsverhältnisse der Grafen von Eberstein
-GUELTIG_AB: 1976
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  genehmigt: 23. September 1976
+  genehmigt_durch: Gemeinderat von Remchingen
+  herkunft: früheres Gemeindewappen von Wilferdingen (fortgeführt)
+  symbolik_lilienstäbe: erinnern an Herren von Remchingen (Besitz- und Herrschaftsverhältnisse Mittelalter)
+  symbolik_rose: erinnert an Grafen von Eberstein und Herren von Roßwag
+  gueltig_ab: 1976
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.95
 
 ---
 
-ENTITÄT: adelsgeschlecht
-BEZEICHNUNG: Herren von Remchingen
-QUELLE: https://www.remchingen.de/geschichte/remchinger-wappen-id_238/ | Gemeinde-Webseite
+ENTITÄT: ortsteil
+BEZEICHNUNG: Wilferdingen
+FACETTE: LAGE
+QUELLE: https://www.remchingen.de/wilferdingen-ortsportrait/wilferdingen-tradition-und-moderne-id_2425/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  stammvater: Wolfhard von Remchingen
-  stammsitz: Burg Remchingen an der Pfinz
-  erste_erwaehnung_jahr: 1165
-  aussterben_jahr: 1777
-  letzter_vertreter: Freiherr Franz Christoph Christian Sebastian von Remchingen
-  region: Schwaben
-  wappen_beschreibung: in Rot zwei gekreuzte Lilienstäbe
-  besitz_wilferdingen: bis 1454
-  besitz_singen: vorhanden
-GUELTIG_BIS: 1777
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  rang_nach_groesse: 1 (größter Ortsteil)
+  einwohnerzahl: 5250
+  einwohnerzahl_anteil: ca. 50 Prozent aller Remchinger
+  grenze_nord: Bundesstraße 10
+  grenze_sued: Bahnhof
+  verkehrslage: von allen Richtungen gut erreichbar
+  gueltig_ab: 2026
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: burg
-BEZEICHNUNG: Burg Remchingen
-QUELLE: https://www.remchingen.de/geschichte/remchinger-wappen-id_238/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  standort: Pfinz
-  standort_gemarkung: Wilferdingen
-  besitzer_original: Herren von Remchingen
-  verkauft: kurz nach 1300
-  teile_ruerckgekauft: ja
-  endgueltiger_verkauf: 1562
-  verkaeufer: Herren von Remchingen
-  kaeufer: Markgrafen von Baden-Durlach
-  abbrand: 1692 (Franzosenkrieg)
-  nachnutzung_abbrand: Steinbruch
-GUELTIG_BIS: 1692
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: burg
-BEZEICHNUNG: Wasserburg (Freibad-Gelände)
-QUELLE: https://www.remchingen.de/geschichte/eine-gemeinde-mit-geschichte-id_232/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  standort_heute: Freibad Remchingen
-  erbauer: Herren von Remchingen
-  beschreibung: Rasenhügel im Schlossbad zeigt einstige Lage
-GUELTIG_BIS: 1562
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: zentrum_heilpaedagogisches
-BEZEICHNUNG: Sperlingshof
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  aufgabe: Heilpädagogisches Kinder- und Jugendhilfezentrum
-  fokus: traumatisierte junge Menschen
-  lage: außerhalb von Wilferdingen
-ORTSTEIL_BEZUG: Wilferdingen
-GUELTIG_AB: 1977
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: zentrum_heilpaedagogisches
-BEZEICHNUNG: Sperlingshof
-QUELLE: https://www.remchingen.de/sperlingshof-ortsportrait/der-sperlingshof-id_2509/?cb=1791906873 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  offizielle_zugehoerigkeitserklaerung_remchingen: 1977
-  status_fünfter_ortsteil: true
-  kloster_frueherer_standort: 1460-1568
-  kloster_funktion: Wallfahrtskirche, Station auf Pilgerweg nach Rom
-  sperlhof_erbauer: Albert Sperl
-  sperlhof_errichtung: 1773
-  nachnutzungen_geschichte: Gaststättenbetrieb, Vorspannstation für Fuhrwerke, Falschmünzerei
-  gegruendung_waisenhaus: 1922
-  gegruender: Evangelisch-Lutherische Freikirche (Kinderfreundgesellschaft)
-  hundertjaehriges_jubilaeum: 2022
-  bewohner_kinder_jugendliche: 50
-  wohnhaeuser: 7
-  wohngemeinschaft_standort: Königsbach
-  eigene_schule: ja
-  schulschwerpunkt: emotionale und soziale Entwicklung
-  therapeutische_angebote: Gruppentherapie, Einzeltherapien, Familienhilfe, Prävention
-GUELTIG_AB: 1922
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: schule
-BEZEICHNUNG: Peter-Härtling-Grundschule
-ORTSTEIL_BEZUG: Wilferdingen
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  schultyp: Grundschule
-  teil_kinder_jugendcampus: true
-GUELTIG_AB: 2017
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: schule
-BEZEICHNUNG: Carl-Dittler-Realschule
-ORTSTEIL_BEZUG: Wilferdingen
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  schultyp: Realschule
-  teil_kinder_jugendcampus: true
-GUELTIG_AB: 2017
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: schule
-BEZEICHNUNG: Bergschule Singen
-ORTSTEIL_BEZUG: Singen
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  schultyp: Grund- und Werkrealschule
-  sporthalle_errichtung: 1971
-  schwimmhalle_errichtung: 1971
-  sanierung_beginn: Herbst 2024
-  sanierungsdauer_jahre: 2
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: schule
-BEZEICHNUNG: Gymnasium Remchingen
-ORTSTEIL_BEZUG: Singen (Dajasstraße)
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  schultyp: Gymnasium
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: schule
-BEZEICHNUNG: Bertha-Benz-Grundschule
-ORTSTEIL_BEZUG: Nöttingen
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  schultyp: Grundschule
-  gebaeude_ursprung: Schulhausneubau
-  schulhausneubau_jahr: 1900
-  lage_frueher: Fachwerk des ersten Schulhauses
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: schule
-BEZEICHNUNG: Alte Schule Singen
-ORTSTEIL_BEZUG: Singen
-QUELLE: https://www.remchingen.de/singen-ortsportrait/singen-alt-aber-nicht-altmodisch-id_2444/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erbauungsjahr: 1793
-  nachnutzung: Rathaus der Ortsverwaltung bis 2020
-  status_heute: leer
-GUELTIG_BIS: 2020
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: schule
-BEZEICHNUNG: Erste Schule Singen
-ORTSTEIL_BEZUG: Singen
+ENTITÄT: ortsteil
+BEZEICHNUNG: Singen
+FACETTE: LAGE
 QUELLE: https://www.remchingen.de/singen-ortsgeschichte/singener-geschichte-id_240/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erbauungsjahr: 1793
-GUELTIG_BIS: 1793
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  rang_nach_groesse: 2 (zweitgrößter Ortsteil)
+  einwohnerzahl: 3663
+  superlativ: zweitältester Ort im Enzkreis
+  erstwähnung: 769
+  grenze_nord: Wilferdingen
+  gueltig_ab: 2026
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: freibad
-BEZEICHNUNG: Freibad Remchingen
-ORTSTEIL_BEZUG: Wilferdingen
-QUELLE: https://www.remchingen.de/geschichte/eine-gemeinde-mit-geschichte-id_232/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  eroeffnung: 1976
-  standort: Gelände der ehemaligen Burg Remchingen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: kulturhalle
-BEZEICHNUNG: Kulturhalle Remchingen
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  eroeffnung: 1990
-  funktion: Mittelpunkt kulturellen Lebens
-  nutzer: Unterhalts- und Kulturevents, Vereinsveranstaltungen, Unternehmensveranstaltungen
-  bedeutung_region: wichtige Institution für die Region
-  kuenstlerbesuch: überregional bekannte Künstler regelmäßig zu Gast
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: rathaus
-BEZEICHNUNG: Neues Rathaus Remchingen
-QUELLE: https://www.remchingen.de/geschichte/eine-gemeinde-mit-geschichte-id_232/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  eroeffnung: 2020
-  standort: neue Ortsmitte
-  architektur_besonderheit: fuenf Ecken für fünf Ortsteile (Wilferdingen, Singen, Nöttingen, Darmsbach, Sperlingshof)
-  besonderheit_zusammenlegung: Zusammenschluss der Rathäuser aus einzelnen Ortsteilen
-GUELTIG_AB: 2020
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: rathaus
-BEZEICHNUNG: Altes Rathaus Nöttingen
-ORTSTEIL_BEZUG: Nöttingen
+ENTITÄT: ortsteil
+BEZEICHNUNG: Nöttingen
+FACETTE: LAGE
 QUELLE: https://www.remchingen.de/noettingen-ortsgeschichte/noettinger-geschichte-id_241/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erbauung: 1757
-  standort: Plänlein (Ortsmittelpunkt)
-  in_gebrauch_bis: 1924
-  nachnutzung: Rathaus bis 1967
-  letzter_standort_rathaus: Frauenwaldstraße (1967)
-GUELTIG_BIS: 2020
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  rang_nach_groesse: 3 (drittgrößter Ortsteil)
+  einwohnerzahl: 2459
+  position: südlichster Ortsteil, oberes Pfinztal
+  landschaftsregion: Kraichgau mit Ausläufern des Nordschwarzwaldes
+  grenzlandschaft: Schnittstelle zwischen Kraichgau und Schwarzwald
+  hoehe_maximum: 286 m (höchster Punkt von Remchingen, Oberwald bei Saupfützen)
+  gueltig_ab: 2026
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: rathaus
-BEZEICHNUNG: Singener Rathaus
-ORTSTEIL_BEZUG: Singen
-QUELLE: https://www.remchingen.de/singen-ortsportrait/singen-alt-aber-nicht-altmodisch-id_2444/ | Gemeinde-Webseite
+ENTITÄT: ortsteil
+BEZEICHNUNG: Darmsbach
+FACETTE: LAGE
+QUELLE: https://www.remchingen.de/darmsbach-ortsportrait/darmsbach-der-kleinste-ortsteil-id_2443/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  standort_ortsportraet: Ortsmitte
-  nachnutzung: leer seit 2020
-GUELTIG_BIS: 2020
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  rang_nach_groesse: 4 (kleinster Ortsteil)
+  einwohnerzahl: 622
+  einwohnerzahl_max: unter 1000
+  lage: Südwesten, direkt an BAB 8
+  erstwähnung: 1278
+  gebaeude_denkmal: Dreiseithof (erbaut ca. 1745)
+  gueltig_ab: 2026
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Kirche Wilferdingen
-ORTSTEIL_BEZUG: Wilferdingen
-QUELLE: https://www.remchingen.de/wilferdingen-ortsgeschichte/wilferdinger-geschichte-id_239/ | Gemeinde-Webseite
+ENTITÄT: einrichtung
+BEZEICHNUNG: Sperlingshof
+FACETTE: GESCHICHTE
+QUELLE: https://www.remchingen.de/sperlingshof-ortsportrait/der-sperlingshof-id_2509/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beschreibung: im Wohngebiet Grund-Rück
-  erbauung: 1975
-  vorgaenger_erbauerung: 1784-1786 (Oberdorf)
-  vorgaenger_material_quelle: teilweise aus Abbruchmaterial alte Remchinger Kirche
-  vorgaenger_abbruch_brand: 19.11.1973
-  vorgaenger_zerstoerung: Rohbau brannte ab, musste teilweise wieder abgetragen werden
-  vorgaenger_name: Alte Kirche
-GUELTIG_AB: 1975
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  typ: Heilpädagogisches Kinder- und Jugendhilfezentrum
+  status: fünfter Ortsteil der Gemeinde
+  lage: außerhalb von Wilferdingen
+  schwerpunkt: Betreuung traumatisierter junger Menschen
+  gemeindezugehoerigkeit: 1.1.1977
+  kloster_frueh: 1460-1568 (Wallfahrtskapelle)
+  sperlhof_gruendung: 1773 (Albert Sperl)
+  waisenhaus_ab: 1922
+  gruender_modern: Evangelisch-Lutherische Freikirche (Kinderfreundgesellschaft)
+  jubilaeum_100_jahre: 2022
+  bewohner: 50 Kinder und Jugendliche
+  wohnhaeuser: 7
+  schule: eigene Schule mit Schwerpunkt emotionale und soziale Entwicklung
+  bedeutung_fuer_ort: repräsentiert fünfte Ecke des neuen Rathauses
+  gueltig_ab: 1460
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
 ENTITÄT: kirche
 BEZEICHNUNG: Alte Kirche Wilferdingen
-ORTSTEIL_BEZUG: Wilferdingen
-QUELLE: https://www.remchingen.de/wilferdingen-ortsgeschichte/wilferdinger-geschichte-id_239/ | Gemeinde-Webseite
+FACETTE: FREIZEIT
+QUELLE: https://www.remchingen.de/freizeiteinrichtungen/foerder-und-traegerverein-alte-kirche-id_403/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erbauerung: 1784-1786
-  standort_frueherer_kirchenstandort: beim heutigen Bahnhof (Fundamente)
-  erbauer_material: teilweise Abbruchmaterial der alten Remchinger Kirche
-  in_gebrauch_evangelische_gemeinde: bis 1975
-  verfall_und_abriss: geplant
-  rettung_durch_verein: Förder- und Trägerverein Alte Kirche Wilferdingen gegründet
-  erwerb_durch_verein: 1984
-  instandsetzung: ja
-  nutzung_heute: Vereins- und Veranstaltungsraum
-GUELTIG_BIS: 1975
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Kreuzkirche Singen
-ORTSTEIL_BEZUG: Singen
-QUELLE: https://www.remchingen.de/singen-ortsportrait/singen-alt-aber-nicht-altmodisch-id_2444/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  standort: Ortsmitte Singen
-  blick: auf Marktstraße
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Nöttinger Kirche
-ORTSTEIL_BEZUG: Nöttingen
-QUELLE: https://www.remchingen.de/noettingen-ortsgeschichte/noettinger-geschichte_id_241/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  bedeutung_mittelalter: bedeutende Pfarrei, 1272 Sitz eines Dekanats
-  steinrelief_fund: bei Umbau 1971/72 gefunden
-  steinrelief_datierung: 950-1000 n. Chr.
-  steinrelief_bedeutung: Beleg für Kirche vor Jahrtausendwende
-  steinrelief_motiv: Symbole aus den Evangelien
-  steinrelief_standort_heute: nördliche Kirchenwand
-  aelteste_bauteile: östlicher Chorturm und Sakristei an Nordseite
-  bauteile_sandstein_jahreszahl: 1609
-  eichentuere: vorhanden, kunstvoll verzierte Eisenbeschläge
-  umbau: 1971/1972
-  renovation_nach_krieg: mehrere Phasen nach Dreißigjährigem Krieg
-GUELTIG_AB: 1609
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Kirchengemeinde Nöttingen
-ORTSTEIL_BEZUG: Nöttingen
-QUELLE: https://www.remchingen.de/kirchen/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  adresse: Scheffelstr. 10
-  telefon: 07232 71047
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Kirchengemeinde Singen
-ORTSTEIL_BEZUG: Singen
-QUELLE: https://www.remchingen.de/kirchen/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  adresse: Paul-Gerhardt-Str. 1
-  telefon: 07232 71048
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Kirchengemeinde Wilferdingen
-ORTSTEIL_BEZUG: Wilferdingen
-QUELLE: https://www.remchingen.de/kirchen/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  adresse: Im Grund 3
-  telefon: 07232 71040
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Christus-Gemeinde Remchingen-Pfinztal e.V.
-QUELLE: https://www.remchingen.de/kirchen/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  konfession: Evangelische Freikirche
-  adresse: Marktstr. 5
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Selbst. Evang.-Luth. Dreieinigkeitsgemeinde Sperlingshof
-ORTSTEIL_BEZUG: Sperlingshof
-QUELLE: https://www.remchingen.de/kirchen/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  adresse: Sperlingshof
-  telefon: 07232 311640
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: mühle
-BEZEICHNUNG: Köber-Mühle
-ORTSTEIL_BEZUG: Singen
-QUELLE: https://www.remchingen.de/singen-ortsportrait/singen-alt-aber-nicht-altmodisch-id_2444/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  status_heute: noch in Betrieb
-  standort: Mühlstraße
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: mühle
-BEZEICHNUNG: Mühle (Singener Mühle)
-ORTSTEIL_BEZUG: Singen
-QUELLE: https://www.remchingen.de/singen-ortsgeschichte/singener-geschichte_id_240/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  wasserpumpwerk_standort: neben der Singener Mühle
-  wasserpumpwerk_errichtung: 1892
-  wasserpumpwerk_funktion: erste Wasserversorgungsanlage für Hügelland zwischen Alb und Pfinz
-GUELTIG_AB: 1892
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: wasserwerk
-BEZEICHNUNG: Wasserwerk Singen
-ORTSTEIL_BEZUG: Singen
-QUELLE: https://www.remchingen.de/singen-ortsportrait/singen-alt-aber-nicht-altmodisch-id_2444/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  standort: an der Köber-Mühle
-  eroeffnung: 1892
-GUELTIG_AB: 1892
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  baujahr: 1784-1786
+  baustil: Früiklassizistisch
+  beschreibung: Saalbau mit eingeschossigem Sakristeianbau und teilweise integr. Turm
+  material_ursprung: Teile aus Remchinger Peter und Paul Kirche
+  ortsbildpraegend: ja
+  nutzung_modem: Ausstellungen, Konzerte, Autorenlesungen, Trauungen
+  glockengießerei: Heidelberg Speck
+  glocken_anzahl: 2 (1787)
+  glocken_gewicht: 380 und 280 kg
+  glocken_standort_ab_1973: Christuskirche Turm
+  orgel_jahr: 1788
+  orgel_register: 6
+  einweihung: 8. Oktober 1786
+  baukosten: 3000 Gulden
+  stilllegung_als_gotteshaus: 1975
+  sanierung_verein_jahr: 1984
+  kaufpreis: 40000 DM
+  bedeutung_fuer_ort: Wahrzeichen, Bürgerzentrum
+  gueltig_ab: 1784
+  gueltig_bis: 1975
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.95
 
 ---
 
 ENTITÄT: museum
 BEZEICHNUNG: Römermuseum
-QUELLE: https://www.remchingen.de/geschichte/eine-gemeinde-mit-geschichte_id_232/ | Gemeinde-Webseite
+FACETTE: FREIZEIT
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  eroeffnung: 2009
-  inhalt: wechselnde Sonderausstellungen zu archäologischer Geschichte des Enzkreises
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  lage: Wilferdingen, Niemandsberg
+  fokus: römische Geschichte
+  glaabdeckung_seit: 2009
+  bedeutung_fuer_ort: zeigt archäologische Geschichte des Ortes und der Region
+  wechselsonderausstellungen: seit 2009
+  gueltig_ab: 2009
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
 ENTITÄT: museum
-BEZEICHNUNG: Telefonmuseum
-QUELLE: https://www.remchingen.de/geschichte/eine-gemeinde-mit-geschichte_id_232/ | Gemeinde-Webseite
+BEZEICHNUNG: Telefonmuseum (Michas Telefonmuseum)
+FACETTE: FREIZEIT
+QUELLE: https://www.remchingen.de/wilferdingen-ortsportrait/wilferdingen-tradition-und-moderne-id_2425/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beschreibung: eines der Museen Remchingens
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  lage: Wilferdingen, an Bahngleisen (altes Stellwerk 1)
+  schwerpunkt: Telefonzellen, Fernmeldetechnik, Telefone aus verschiedenen Zeiten
+  bedeutung_fuer_ort: Kultureinrichtung
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
 ENTITÄT: museum
-BEZEICHNUNG: Puppenmuseum
-QUELLE: https://www.remchingen.de/geschichte/eine-gemeinde-mit-geschichte_id_232/ | Gemeinde-Webseite
+BEZEICHNUNG: Puppenmuseum (Helene's Puppenstube)
+FACETTE: FREIZEIT
+QUELLE: https://www.remchingen.de/wilferdingen-ortsportrait/wilferdingen-tradition-und-moderne-id_2425/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beschreibung: eines der Museen Remchingens
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  lage: Wilferdingen
+  bedeutung_fuer_ort: Kultureinrichtung
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.8
 
 ---
 
-ENTITÄT: museum
-BEZEICHNUNG: Heimatmuseum Remchingen
-QUELLE: https://www.remchingen.de/geschichte/eine-gemeinde-mit-geschichte_id_232/ | Gemeinde-Webseite
+ENTITÄT: bad_freibad
+BEZEICHNUNG: Schlossbad Remchingen
+FACETTE: FREIZEIT
+QUELLE: https://www.remchingen.de/schwimmbaeder/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  betreiber: Heimatverein
-  projekt: digitales Archiv im Aufbau
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  typ: Freibad
+  lage: Wilferdingen
+  gruendung: 1976
+  standort_besonderheit: auf Gelände ehemaliger Burg Remchingen
+  becken: Sportbecken, Nichtschwimmerbecken, Kleinkindbereich
+  temperatur_wasser: ca. 26 Grad
+  attraktion: Hüpfkissen, Volleyballfeld, Tischkicker
+  bedeutung_fuer_ort: Anziehungspunkt, Freizeiteinrichtung
+  kooperation: Freibäder Karlsbad und Waldbronn (Saisonkartenverbund)
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: platz
-BEZEICHNUNG: San-Biagio-Platani-Platz
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
+ENTITÄT: bad_hallenbad
+BEZEICHNUNG: Hallenbad Singen
+FACETTE: FREIZEIT
+QUELLE: https://www.remchingen.de/hallenbad/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  standort: neue Ortsmitte
-  benannt_nach: San Biagio Platani (italienische Partnergemeinde)
-  ausstattung: Wasserspiel
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  typ: Hallenbad
+  lage: Singen, Bergstraße 21 (Bergschule)
+  beckenlaenge: 20 m
+  beckentiefe: 2.60 m
+  becken_boden: höhenverstellbar
+  sanierung_abschluss: Herbst 2026
+  schließung_dauer: 2 Jahre
+  nutzer: Schulen, Vereine, Privatpersonen
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: gemeinde_partnergemeinde
-BEZEICHNUNG: San Biagio Platani
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
+ENTITÄT: gebaeude_kulturell
+BEZEICHNUNG: Kulturhalle Remchingen
+FACETTE: FREIZEIT
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  land: Italien
-  status: Partnergemeinde von Remchingen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  lage: Wilferdingen, neue Ortsmitte
+  kapazitaet: ca. 1500 Personen
+  nutzungen: Konzerte, Messen, Vorträge, Filmvorführungen, Theaterauftritte
+  bauzeit: 1990 (eröffnet trotz Widerstand)
+  bedeutung_fuer_ort: Mittelpunkt des kulturellen Lebens, überregional wichtig
+  region_bedeutung: Wichtige Institution für die Region
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.95
 
 ---
 
-ENTITÄT: jugendeinrichtung
-BEZEICHNUNG: Jugendtreff Remchingen
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
+ENTITÄT: rathaus
+BEZEICHNUNG: Rathaus Remchingen
+FACETTE: INFRA
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  betreiber: Gemeinde Remchingen
-  zielgruppe: Jugendliche
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: sozialeinrichtung
-BEZEICHNUNG: Tafelladen
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  betreiber: Diakoniestation
-  funktion: Unterstützungsangebot für Bürger
-ORTSTEIL_BEZUG: Singen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: sozialeinrichtung
-BEZEICHNUNG: Kleiderstube
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  funktion: Unterstützungsangebot für Bürger
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: bibliothek
-BEZEICHNUNG: Gemeindebibliothek
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  standort: neue Ortsmitte
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  lage: Wilferdingen, neue Ortsmitte
+  zusammenlegung: Rathäuser aus vier Ortsteilen
+  baujahr: 2020
+  architektur_besonderheit: fünf Ecken (repräsentieren fünf Ortsteile)
+  nutzungen: Verwaltung, Polizeiposten, Bibliothek, Musikschule
+  is_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
 ENTITÄT: schule
-BEZEICHNUNG: Ballett-, Musik- und Kunstschule
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
+BEZEICHNUNG: Gymnasium Remchingen
+FACETTE: ALLTAG
+QUELLE: https://www.remchingen.de/wilferdingen-ortsportrait/wilferdingen-tradition-und-moderne-id_2425/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  standort: neue Ortsmitte
-  unterrichtsgebiete: Ballett, Musik, Kunst
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  lage: Wilferdingen
+  schulart: Gymnasium
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: altenpflegeheim
-BEZEICHNUNG: Altenpflegeheim
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
+ENTITÄT: schule
+BEZEICHNUNG: Carl-Dittler-Realschule
+FACETTE: ALLTAG
+QUELLE: https://www.remchingen.de/wilferdingen-ortsportrait/wilferdingen-tradition-und-moderne-id_2425/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  standort: neue Ortsmitte
-  eroeffnung: 1990
-GUELTIG_AB: 1990
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  lage: Wilferdingen
+  schulart: Realschule
+  campus: Kinder- und Jugendcampus
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: sozialeinrichtung
-BEZEICHNUNG: Diakoniestation
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
+ENTITÄT: schule
+BEZEICHNUNG: Peter-Härtling-Grundschule
+FACETTE: ALLTAG
+QUELLE: https://www.remchingen.de/wilferdingen-ortsportrait/wilferdingen-tradition-und-moderne-id_2425/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  standort: neue Ortsmitte
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  lage: Wilferdingen
+  schulart: Grundschule
+  campus: Kinder- und Jugendcampus
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: wohnanlage_betreutes_wohnen
-BEZEICHNUNG: Haus Pfinzaue / Betreutes Wohnen
-QUELLE: https://www.remchingen.de/geschichte/eine-gemeinde-mit-geschichte_id_232/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  funktion: Betreutes Wohnen für ältere Menschen
-  eroeffnung_nach: 1990
-GUELTIG_AB: 1990
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: wohnanlage_betreutes_wohnen
-BEZEICHNUNG: Betreutes Wohnen
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  standort: neue Ortsmitte
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: feuerwehr
-BEZEICHNUNG: Freiwillige Feuerwehr Remchingen
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  anzahl_abteilungen: 2
-  standorte_wachen: Wilferdingen und Nöttingen
-GUELTIG_AB: 1928
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: feuerwehr
-BEZEICHNUNG: Freiwillige Feuerwehr Singen
+ENTITÄT: schule
+BEZEICHNUNG: Bergschule Singen
+FACETTE: ALLTAG
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 ORTSTEIL_BEZUG: Singen
-QUELLE: https://www.remchingen.de/singen-ortsportrait/singen-alt-aber-nicht-altmodisch-id_2444/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  eroeffnung: 1928
-  feuerwehrhaus: in der Ortsmitte
-  feuerwehrhaus_nachnutzung: vielfältig genutzt nach Zusammenschluss 1973
-  aufgeloest: 1973
-GUELTIG_BIS: 1973
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  schulart: Grund- und Werkrealschule
+  lage: Singen, Bergstraße
+  einweihung: Mai 1969
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: feuerwehrhaus
-BEZEICHNUNG: Feuerwehrhaus Nöttingen
+ENTITÄT: schule
+BEZEICHNUNG: Bertha-Benz-Grundschule
+FACETTE: ALLTAG
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 ORTSTEIL_BEZUG: Nöttingen
-QUELLE: https://www.remchingen.de/noettingen-ortsgeschichte/noettinger-geschichte_id_241/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erbauung: 1953
-  funktion_urspruenglich: Unterbringung Ausrüstung, Busse für Linienbetrieb
-GUELTIG_AB: 1953
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  schulart: Grundschule
+  lage: Nöttingen
+  gebäude_ursprung: Schulhausneubau von 1900
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: polizeiposten
-BEZEICHNUNG: Polizeiposten Remchingen
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
+ENTITÄT: infrastruktur_kindheit
+BEZEICHNUNG: Kinder- und Jugendcampus
+FACETTE: ALLTAG
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  funktion: Sicherheit der Bevölkerung
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  lage: Wilferdingen
+  investition: ca. 14 Millionen Euro
+  komponenten: Kita (100 Betreuungsplätze), Mensa, Grundschule, Realschule
+  bedeutung_fuer_ort: Großprojekt, Zeichen der Kinderfreundlichkeit
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: fluss
+ENTITÄT: ort_eigenschaft
+FACETTE: ALLTAG
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  siegel_kinderfreundliche_kommune: seit 2017
+  kinderbetreuung_einrichtungen: 10 Kindertagesstätten und Krippen plus 1 neue Kita
+  kinderfreundlichkeit_ziel: Umsetzung der Kinderrechte
+  beschreibung: Kinder und Jugendliche spielen übergeordnete Rolle
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
+
+---
+
+ENTITÄT: infrastruktur_sozial
+BEZEICHNUNG: Ortsmitte
+FACETTE: INFRA
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  platznname: San-Biagio-Platani-Platz
+  komponenten: Rathaus, Bibliothek, Kulturhalle, Ballett- Musik- Kunstschule, Altenpflegeheim, Diakoniestation, betreutes Wohnen, Gastronomie, Spielplatz
+  wasserspiel: ja
+  bedeutung_fuer_ort: neue Ortsmitte mit hoher Aufenthaltsqualität für alle Altersgruppen
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
+
+---
+
+ENTITÄT: gewaesser
 BEZEICHNUNG: Pfinz
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
+FACETTE: LAGE
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  durchfließt: Ortsteile Nöttingen, Wilferdingen und Singen
-  ursprung_flussname: keltischen Ursprungs
-  flussname_bedeutung: träge fließendes Wasser
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  flusstyp: Fluss
+  durchfließt: Ortsteile Nöttingen, Wilferdingen, Singen
+  spazierweg_entlang: ja
+  bedeutung_historisch: schon zur Römerzeit wichtige Verkehrs- und Handelsstraße durch Pfinztal
+  bedeutung_fuer_ort: Strukturelement der Landschaft
+  gueltig_ab: 1
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.95
 
 ---
 
-ENTITÄT: fluss
+ENTITÄT: gewaesser
 BEZEICHNUNG: Kämpfelbach
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
+FACETTE: LAGE
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  muendung: in die Pfinz in Singen
-IST_VERMUTISMUS_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  flusstyp: Bach
+  maendung: mündet in Pfinz in Singen
+  spazierweg_entlang: ja
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: naturanlage
+ENTITÄT: landschaft_natur
 BEZEICHNUNG: Seewiesenquellen
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
+FACETTE: FREIZEIT
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beschreibung: Naherholung am Wasser
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  beschreibung: Quelle am Wasser mit Erholungsmöglichkeit
+  bedeutung_fuer_ort: Naherholungsort
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: naturanlage
-BEZEICHNUNG: Baumartenlehrpfad
-ORTSTEIL_BEZUG: Singen
-QUELLE: https://www.remchingen.de/singen-ortsportrait/singen-alt-aber-nicht-altmodisch-id_2444/ | Gemeinde-Webseite
+ENTITÄT: wald_gebiet
+FACETTE: LAGE
+QUELLE: https://www.remchingen.de/wald-forst/wald-und-forstwirtschaft-in-remchingen-id_2404/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  standort: Distrikt Hegenach
-  beschreibung: Zeigt verschiedene heimische und nicht-heimische Baumarten
-  zweck: Aufzeigung zukunftsicherer Arten für Trockenheit und Hitze
-  ausstattung: Picknickplatz mit Spielgerät
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  flaeche: ca. 550 Hektar
+  ortsteile: Wilferdingen, Nöttingen, Singen
+  waldtyp: Laub- und Mischwälder
+  flaeche_bannwald_baerengrund: Bannwald seit 2001 (keine Bewirtschaftung)
+  flaeche_stilllegung_total: 20 Hektar
+  habitatbaeume: über 5000
+  baumart_haendflaeche_1: Buche (ca. 50 Prozent)
+  baumart_haendflaeche_2: Eiche (ca. 15 Prozent)
+  baumart_laubholz: Ahorn, Kirsche, Linde
+  baumart_nadelholz: Douglasie, Lärche, Kiefer, Fichte
+  bewirtschaftung_ziel: nachhaltiger Standard (ökologisch, ökonomisch, sozial)
+  jährliche_holzeinschlag: ca. 4000 Festmeter
+  zertifizierung: PEFC
+  revierleiterin: Sarah Zwerenz
+  forstwirte: 3 (Gemeinde)
+  bedeutung_fuer_ort: wertvoller Bestandteil Landschaft, Erholung, Natur- und Umweltschutz
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: naturanlage
-BEZEICHNUNG: Bärenhütte
-ORTSTEIL_BEZUG: Singen
-QUELLE: https://www.remchingen.de/singen-ortsportrait/singen-alt-aber-nicht-altmodisch-id_2444/ | Gemeinde-Webseite
+ENTITÄT: wanderweg
+BEZEICHNUNG: Schwarzwald-Nordrandweg
+FACETTE: FREIZEIT
+QUELLE: Zeugen OpenStreetMap | (als Charakteristikum gelistet)
 EIGENSCHAFTEN:
-  standort: am Waldrand
-  beschreibung: Feieranlage mit Grill und Grillplatz im Freien
-  nutzung: Feiern in grüner Umgebung
-  ausstattung: Grillmöglichkeiten in der Hütte und auf der Wiese
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  laenge: 58 km
+  beschreibung: Fernwanderweg
+  bedeutung_fuer_ort: Wandermöglichkeit durch/an Gemeinde
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.8
 
 ---
 
-ENTITÄT: brunnen
-BEZEICHNUNG: Bärenbrunnen
-ORTSTEIL_BEZUG: Singen
-QUELLE: https://www.remchingen.de/singen-ortsportrait/singen-alt-aber-nicht-altmodisch-id_2444/ | Gemeinde-Webseite
+ENTITÄT: radweg
+BEZEICHNUNG: Stromberg-Murrtal-Radweg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Remchingen | Wikipedia
 EIGENSCHAFTEN:
-  standort: Ortsmitte Singen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  laenge: 166 km
+  startpunkt: Karlsruhe
+  endpunkt: Gaildorf
+  kategorie: Landes-Radfernweg
+  verbindung: verbindet Rheinradweg mit Kocher-Jagst-Radweg
+  verlauf_remchingen: kommt über Pfinztal nach Remchingen, verläuft durch beide Ortsteile
+  fortsetzung: Königsbach-Stein, Neulingen, Maulbronn
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: brunnen
-BEZEICHNUNG: Waschweiberbrunnen
-ORTSTEIL_BEZUG: Wilferdingen
-QUELLE: https://www.remchingen.de/wilferdingen-ortsgeschichte/wilferdinger-geschichte_id_239/ | Gemeinde-Webseite
+ENTITÄT: radweg
+BEZEICHNUNG: Remchingen Panoramaroute
+FACETTE: FREIZEIT
+QUELLE: Zeugen OpenStreetMap | (als Charakteristikum gelistet)
 EIGENSCHAFTEN:
-  standort: Wilferdingen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  fokus: attraktive Landschaft
+  beschreibung: Naherholungs-Route
+  konzentration: Erkundung des Ortes und der Ortsteile
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.8
 
 ---
 
-ENTITÄT: baum_naturdenkmal
-BEZEICHNUNG: Friedenslinde
-ORTSTEIL_BEZUG: Darmsbach
-QUELLE: https://www.remchingen.de/darmsbach-ortsgeschichte/darmsbacher-geschichte_id_507/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Bahnhof Wilferdingen-Singen
+FACETTE: INFRA
+QUELLE: https://www.remchingen.de/zahlen/remchingen-in-zahlen-id_242/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gepflanzt_von: Heinrich Freyburger
-  pflanzung_grund: Friede zwischen Deutschland und Frankreich
-  pflanzung_jahr: 1872
-  standort_damals: Garten
-  bestand_dauer_jahre: 101
-  abgang_grund: Straßenbau
-  erinnerung: Lindenstraße erinnert an diesen Baum
-GUELTIG_BIS: 1973
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  bahn_linien: Stadtbahn S5 (KVV), Regional-Express RE 1
+  takt_stadtbahn: 2x pro Stunde
+  takt_regionalexpress: stündlich
+  verbindung: zwischen Karlsruhe und Stuttgart
+  bedeutung_fuer_ort: wichtiger Verkehrsknotenpunkt, 2000+ Fahrgäste täglich
+  park_ride_anlage: groß
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.95
 
 ---
 
-ENTITÄT: historisches_gebaeude
-BEZEICHNUNG: Dreiseithof Darmsbach
-ORTSTEIL_BEZUG: Darmsbach
-QUELLE: https://www.remchingen.de/darmsbach-ortsportrait/darmsbach-der-kleinste-ortsteil_id_2443/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Bundesstraße 10
+FACETTE: INFRA
+QUELLE: https://www.remchingen.de/wilferdingen-ortsportrait/wilferdingen-tradition-und-moderne-id_2425/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erbauung: ca. 1745
-  baustil: für die Region typische Bauform
-  denkmalschutz: ja (Denkmalschutz gestellt im letzten Jahrhundert, weil letzter mit allen Baukörpern in guter Substanz erhaltener Hof)
-  eigentuemer_1745_bis_2017: Familie Daub
-  sanierer: Oriana und Wolfgang Stock
-  sanierung: 2017
-  sanierung_art: denkmalgerecht
-  nutzung_heute: Ferienwohnung und Besichtigungen nach Voranmeldung
-  standort: Lindenstraße
-GUELTIG_AB: 1745
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  verlauf: durch Wilferdingen, nach Pforzheim und Karlsruhe
+  bedeutung: teilt Ortsteil Wilferdingen
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: kloster
-BEZEICHNUNG: Kloster Sperlingshof
-ORTSTEIL_BEZUG: Sperlingshof/Wilferdingen
-QUELLE: https://www.remchingen.de/sperlingshof-ortsportrait/der-sperlingshof_id_2509/?cb=1791906873 | Gemeinde-Webseite
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Autobahnanbindung
+FACETTE: INFRA
+QUELLE: https://www.remchingen.de/zahlen/remchingen-in-zahlen-id_242/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  zeitraum: 1460-1568
-  funktion: Wallfahrtskirche
-  bedeutung: eine der wichtigsten Wallfahrtskirchen der Region
-  pilgerweg: Station auf dem Pilgerweg nach Rom
-GUELTIG_AB: 1460
-GUELTIG_BIS: 1568
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  autobahn_hauptstrecke: A8 (Karlsruhe-Stuttgart) verläuft über Gemeindegebiet
+  anschluss_1: Karlsbad (BAB 8, 10 min)
+  anschluss_2: Pforzheim-West (BAB 8, 10 min)
+  anschluss_3: Karlsruhe-Durlach (A5)
+  bedeutung: günstige Erreichbarkeit überregional
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Franzosenkrieg / Pfälzischer Erbfolgekrieg
-QUELLE: https://www.remchingen.de/wilferdingen-ortsgeschichte/wilferdinger-geschichte_id_239/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Pfinztalbrücke
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Remchingen | Wikipedia
 EIGENSCHAFTEN:
-  zeitraum: 1690-1693
-  auswirkung: Schloss und Dorf Remchingen nahezu vollständig zerstört, Wilferdingen stark beschädigt
-  beschreibung: Während der Franzosenkriege wurden mehrere Orte gravierend zerstört
-GUELTIG_AB: 1690
-GUELTIG_BIS: 1693
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  laenge: 470 m
+  lage: verläuft durch Remchinger Ortsteil Nöttingen
+  autobahn: A8
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Orleans'scher Erbfolgekrieg
-QUELLE: https://www.remchingen.de/geschichte/eine-gemeinde-mit-geschichte_id_232/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Gemeindebibliothek Remchingen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Remchingen | Wikipedia
 EIGENSCHAFTEN:
-  zeitraum: 1688-1698
-  beschreibung: Großes Unheil für die Region
-  brandzerstoerung_1692: Franzosen brannten alte Wasserburg auf Remchinger Boden ab
-GUELTIG_AB: 1688
-GUELTIG_BIS: 1698
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  typ: Zentralbibliothek (seit 2020)
+  lage: Rathaus, 2. Obergeschoss (barrierefrei)
+  fusion: 2020 (drei Ortsbibliotheken zusammengelegt)
+  bestandteile: Bücherei Wilferdingen, Singen, Nöttingen
+  bestand: 11000 Buchtitel
+  verfuegbar_staendig: 8500 Buchtitel
+  medien_zusatz: DVDs, Hörbücher
+  mitarbeitende: 10 ehrenamtliche Mitarbeiter
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: bahn_infrastruktur
-BEZEICHNUNG: Eisenbahnstrecke Durlach - Pforzheim
-QUELLE: https://www.remchingen.de/geschichte/eine-gemeinde-mit-geschichte_id_232/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_sicherheit
+BEZEICHNUNG: Freiwillige Feuerwehr Remchingen
+FACETTE: INFRA
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  fertigstellung: 1861
-  bedeutung: Lichtblick für Pfinztal, entscheidende Verbesserungen
-  wirkung: Wandlung Singens zur Arbeiterwohngemeinde
-GUELTIG_AB: 1861
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  abteilungen: 2 (eine Nord)
+  lage_nord: Industriegebiet Billäcker (Wilferdingen)
+  taetigkeiten: Notfälle in Gemeinde und Unfälle auf Autobahn
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: bahn_infrastruktur
-BEZEICHNUNG: Bahnhof Remchingen
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
+ENTITÄT: infrastruktur_sicherheit
+BEZEICHNUNG: Polizeiposten Remchingen
+FACETTE: INFRA
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ausstattung: großer Park und Ride Anlage
-  verkehrsmittel: Stadtbahn und Regionalexpress
-  tägliche_nutzer: über 2000 Menschen
-  erreichbarkeit: Stuttgarter Raum
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  lage: Rathaus
+  bedeutung_fuer_ort: Sicherheitsversorgung
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: autobahnanbindung
-BEZEICHNUNG: A8 Karlsruhe - Stuttgart
-QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/?cb=1791905723 | Gemeinde-Webseite
+ENTITÄT: infrastruktur_sozial
+BEZEICHNUNG: Diakoniestation
+FACETTE: INFRA
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  verlauf: über Gemeindegebiet Remchingen
-  anschlussmoeglichkeiten: Karlsbad und Pforzheim-West
-  weitere_anbindung: A5 in Karlsruhe-Durlach nicht weit entfernt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  lage: neue Ortsmitte
+  beschreibung: Pflegestation
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: autobahnausbau
-BEZEICHNUNG: A8 Ausbau
-QUELLE: https://www.remchingen.de/noettingen-ortsgeschichte/noettinger-geschichte_id_241/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_sozial
+BEZEICHNUNG: Altenpflegeheim
+FACETTE: INFRA
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  zeitraum: 2009-2015
-  auswirkung: Reduktion von Wald und landwirtschaftlichen Flächen
-GUELTIG_AB: 2009
-GUELTIG_BIS: 2015
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  lage: neue Ortsmitte
+  gruendung: seit 1990
+  bedeutung_fuer_ort: Versorgung älterer Menschen
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Gemeindereform Remchingen
-QUELLE: https://www.remchingen.de/geschichte/eine-gemeinde-mit-geschichte_id_232/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_sozial
+BEZEICHNUNG: Betreutes Wohnen (Haus Pfinzaue)
+FACETTE: INFRA
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  zeitraum_durchfuehrung: 1971-1975
-  fusion_wilferdingen_singen: 01.01.1973
-  eingemeindung_noettingen: 01.01.1975
-  eingemeindung_sperlingshof: 01.01.1977
-GUELTIG_AB: 1971
-GUELTIG_BIS: 1977
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  lage: neue Ortsmitte
+  bewohnergruppe: ältere Menschen
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Eingemeindung Darmsbach nach Nöttingen
-QUELLE: https://www.remchingen.de/geschichte/eine-gemeinde-mit-geschichte_id_232/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_sozial
+BEZEICHNUNG: Tafelladen
+FACETTE: INFRA
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  jahr: 1935
-  grund: Verwaltungsreform
-GUELTIG_AB: 1935
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  beschreibung: Lebensmittelversorgung für sozial Schwache
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.8
 
 ---
 
-ENTITÄT: historische_person
+ENTITÄT: infrastruktur_sozial
+BEZEICHNUNG: Kleiderstube
+FACETTE: INFRA
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Kleiderkammer
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.8
+
+---
+
+ENTITÄT: sport_verein
+BEZEICHNUNG: FC Nöttingen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Remchingen | Wikipedia
+EIGENSCHAFTEN:
+  ortsteil: Nöttingen
+  gebiet_sportlich: Fußball
+  liga_aktuell: Oberliga Baden-Württemberg
+  liga_frueh: 2004/05 Regionalliga Süd
+  superlativ: bekanntester Fußballverein der Region
+  aufmerksamkeit_national: Spiele gegen FC Bayern München
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
+
+---
+
+ENTITÄT: persoenlichkeit
 BEZEICHNUNG: Bertha Benz
-QUELLE: https://www.remchingen.de/singen-ortsgeschichte/singener-geschichte_id_240/ | Gemeinde-Webseite
+FACETTE: GESCHICHTE
+QUELLE: https://www.remchingen.de/singen-ortsgeschichte/singener-geschichte-id_240/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ereignis: Fahrt mit Motorwagen durch Singen
-  ziel_fahrt: Pforzheim
-  jahr: 1888
-  fahrzeug: von ihrem Mann erfundener Motorwagen
-  beziehung_zu_ort: Durchfahrt Singen
-GUELTIG_AB: 1888
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  ereignis: Fahrt durch Singen 1888 mit erfundenem Motorwagen
+  begleiter: Ehemann (Erfinder)
+  route: auf dem Weg nach Pforzheim
+  bedeutung_fuer_ort: historisches Ereignis, Tourist-Route benannt nach ihr
+  gueltig_ab: 1888
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Erstmalige Erwähnung Singens
-QUELLE: https://www.remchingen.de/singen-ortsgeschichte/singener-geschichte_id_240/ | Gemeinde-Webseite
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Johann Gottfried Tulla
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Remchingen | Wikipedia
 EIGENSCHAFTEN:
-  datum: 01.06.769
-  quelle_dokument: Codex des Klosters Lorsch bei Worms
-  schenkung: Richgert aus Sigincheim stiftete Kloster Grundstücke, Wiese, Wald
-  historische_alte_ortsname: Sigincheim
-GUELTIG_AB: 769
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  lebensjahre: 1770-1828
+  beruf: Ingenieur
+  bekanntheit: Rheinbegradigung
+  ortsbezug: wuchs in Nöttingen auf
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Ersterwähnung Wilferdingen
-QUELLE: https://www.remchingen.de/geschichte/eine-gemeinde-mit-geschichte_id_232/ | Gemeinde-Webseite
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Max Giesinger
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Remchingen | Wikipedia
 EIGENSCHAFTEN:
-  zeitraum: 888-893
-  quelle: Kloster Lorsch-Archiv
-  kontext: Tausch von Klosterbesitz
-  historischer_ortsname: Vulvirincha
-GUELTIG_AB: 888
-GUELTIG_BIS: 893
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  beruf: Popsänger, Songwriter, Musikproduzent
+  geburtsjahr: 1988
+  ortsbezug: wuchs teilweise in Remchingen auf
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Ersterwähnung Nöttingens (vermutlich)
-QUELLE: https://www.remchingen.de/noettingen-ortsgeschichte/noettinger-geschichte_id_241/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_wasser
+FACETTE: INFRA
+QUELLE: https://www.remchingen.de/singen-ortsgeschichte/singener-geschichte-id_240/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  zeitraum_vermutlich: 827-830
-  dokumentart: Schenkungsurkunde
-  urheber: Bischof Not(h)ing (Bischof in Verona, Italien)
-  empfaenger: Inselkloster Reichenau
-  beteiligt_orte: Hirsau, Nettingen, Singen, Dietenhausen, Ellmendingen, Eisingen
-  unsicherheit_grund: nur in 16. Jahrhundert niedergeschriebene Chronik erhalten
-  genauigkeit: vermutlich
-GUELTIG_AB: 827
-GUELTIG_BIS: 830
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.75
+  wasserversorgung_gruendung: 1892 (Zweckverband)
+  wasserversorgung_beteiligt: Gemeinden des Hügellandes zwischen Alb und Pfinz
+  pumpwerk_lage: neben Singener Mühle
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Ersterwähnung Darmsbach
-QUELLE: https://www.remchingen.de/geschichte/eine-gemeinde-mit-geschichte_id_232/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_stroem
+FACETTE: INFRA
+QUELLE: https://www.remchingen.de/singen-ortsgeschichte/singener-geschichte-id_240/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  jahr: 1278
-  siedlungstyp: Ausbausiedlung (Hochmittelalter)
-  gemarkungsabgabe: benachbartes Dorf (wahrscheinlich Nöttingen) trat Teil seiner Gemarkung ab
-GUELTIG_AB: 1278
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  stromversorgung_ab: 1919
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Ersterwähnung Remchingen (Adelsfamilie)
-QUELLE: https://www.remchingen.de/geschichte/eine-gemeinde-mit-geschichte_id_232/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_telekommunikation
+FACETTE: INFRA
+QUELLE: https://www.remchingen.de/singen-ortsgeschichte/singener-geschichte-id_240/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  jahr: 1160
-  anlage: Gründung des Klosters Maulbronn
-  person: Konrad (später als Stammvater der Familie von Remchingen identifiziert)
-  funktion_anlage: Zeuge
-GUELTIG_AB: 1160
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  telefonnetzanschluss_ab: 1909
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Brand der neuen Kirche Wilferdingen
-ORTSTEIL_BEZUG: Wilferdingen
-QUELLE: https://www.remchingen.de/wilferdingen-ortsgeschichte/wilferdinger-geschichte_id_239/ | Gemeinde-Webseite
+ENTITÄT: partnerstadt
+BEZEICHNUNG: San Biagio Platani
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Remchingen | Wikipedia
 EIGENSCHAFTEN:
-  datum: 19.11.1973
-  beschreibung: Rohbau der neuen Kirche brannte ab
-  folge: Teilweise Rückbau notwendig
-GUELTIG_AB: 1973
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  land: Italien
+  region: Sizilien
+  bewohner_von_partnergemeinde_in_remchingen: ca. 300
+  bewohner_von_remchingen_in_partnergemeinde: ca. 100 ehemalige
+  platzbenennung: San-Biagio-Platani-Platz in Remchingen
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Kirchencampus / Kinder- und Jugendcampus Errichtung
-ORTSTEIL_BEZUG: Wilferdingen
-QUELLE: https://www.remchingen.de/geschichte/eine-gemeinde-mit-geschichte_id_232/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Musikschule Remchingen
+FACETTE: FREIZEIT
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  jahr_errichtung: 2017
-  investition_millionen: ca. 14
-  infrastruktur: neue Kita mit bis zu 100 Betreuungsplätzen, Mensa mit Kernzeit
-  schulen_integriert: Peter-Härtling-Grundschule, Carl-Dittler-Realschule
-GUELTIG_AB: 2017
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  lage: alte Rathausgebäude (Wetteplatz, Wilferdingen)
+  nutzung: Musikunterricht, Kunstschule
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: fluss_historisches_ereignis
-BEZEICHNUNG: Römische Siedlung Senota / Vicus Senotensis
-QUELLE: https://www.remchingen.de/geschichte/eine-gemeinde-mit-geschichte_id_232/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Ballettschule Remchingen
+FACETTE: FREIZEIT
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  zeitraum: ca. 80-90 n.Chr.
-  fund: römische Weihe-Steinplatte mit Inschrift auf Wilferdinger Gemarkung
-  beschreibung: Hinweis auf hier liegenden römischen Ort
-  alternative_namensform: Senota oder Vicus Senotensis
-  fundort: Wilferdingen
-GUELTIG_AB: 80
-GUELTIG_BIS: 90
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  lage: neue Ortsmitte
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.8
 
 ---
 
-ENTITÄT: historisches_artefakt
-BEZEICHNUNG: Leugensäulen von Nöttingen
-ORTSTEIL_BEZUG: Nöttingen
-QUELLE: https://www.remchingen.de/geschichte/eine-gemeinde-mit-geschichte_id_232/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_kulturell
+BEZEICHNUNG: Kunstschule Remchingen
+FACETTE: FREIZEIT
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  anzahl: zwei
-  fundzeit: 18. Jahrhundert
-  quelle_fund: auf Nöttinger Gemarkung
-  funktion: zeigen Abstand vom römischen Truppenstandort Baden-Baden auf römischer Straße
-  einheit: Leugen
-GUELTIG_BIS: 1800
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  lage: neue Ortsmitte
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.8
 
 ---
 
-ENTITÄT: historisches_artefakt
-BEZEICHNUNG: Viergöttersteine
-QUELLE: https://www.remchingen.de/geschichte/eine-gemeinde-mit-geschichte_id_232/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  anzahl: zwei
-  einmauerung: in Kirchen Nöttingen und Remchingen
-  zeitpunkt_einmauerung: vor Jahrhunderten
-  herkunft: römische Zeit
-GUELTIG_BIS: 1900
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: historisches_artefakt
-BEZEICHNUNG: Weiherelief Merkur und Rosmerta
-ORTSTEIL_BEZUG: Nöttingen
-QUELLE: https://www.remchingen.de/noettingen-ortsgeschichte/noettinger-geschichte_id_241/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  fundort: Nöttingen
-  material: roter Sandstein
-  darstelling_figuren: Merkur (röm. Gott des Handels) und Rosmerta (keltische Göttin der Fruchtbarkeit)
-  aufbewahrung: Landesmuseum Karlsruhe
-GUELTIG_BIS: 222
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: historisches_artefakt
-BEZEICHNUNG: Meilenstein Nöttingen
-ORTSTEIL_BEZUG: Nöttingen
-QUELLE: https://www.remchingen.de/noettingen-ortsgeschichte/noettinger-geschichte_id_241/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahreszahl: 222 n. Chr.
-  material: Marmor, quadratisch
-  groesse: 1,90 m hoch
-  inschrift: Entfernung von „Aurelia Aquensis" (Baden-Baden) mit 17 Leugen (= 37 km)
-  aufbewahrung: Landesmuseum Karlsruhe
-GUELTIG_AB: 222
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: historisches_artefakt
-BEZEICHNUNG: Steinrelief Merkur und Juno
-ORTSTEIL_BEZUG: Nöttingen
-QUELLE: https://www.remchingen.de/noettingen-ortsgeschichte/noettinger-geschichte_id_241/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  fund: zu Beginn 20. Jahrhunderts
-  fundort: Gemeindesteinbruch (bei Jagdhütte, Richtung große Eiche, inzwischen aufgefüllt)
-  darstelling: Merkur und Juno
-  herkunft: römische Zeit
-GUELTIG_BIS: 1920
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: historisches_artefakt
-BESCHREIBUNG: Steinrelief in Nöttinger Kirche
-ORTSTEIL_BEZUG: Nöttingen
-QUELLE: https://www.remchingen.de/noettingen-ortsgeschichte/noettinger-geschichte_id_241/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  fundzeit: Umbau der Dorfkirche 1971/72
-  datierung: 950-1000 n. Chr.
-  darstellung: Symbole aus den Evangelien
-  bedeutung: Beleg dass Kirche vor Jahrtausendwende existierte
-  standort_heute: nördliche Kirchenwand des Gottesdienstraums
-  funktion_heute: Schmuck der nördlichen Kirchenwand
-GUELTIG_AB: 950
-GUELTIG_BIS: 1000
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Jubiläum Singen 1250 Jahre
+ENTITÄT: ortsrundgang
+BEZEICHNUNG: Historischer Ortsrundgang Singen
+FACETTE: FREIZEIT
+QUELLE: https://www.remchingen.de/freizeiteinrichtungen/historischer-ortsrundgang-singen-id_617/ | Gemeinde-Webseite
 ORTSTEIL_BEZUG: Singen
-QUELLE: https://www.remchingen.de/singen-ortsportrait/singen-alt-aber-nicht-altmodisch-id_2444/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  jahr: 2019
-  anlass: 1250-jähriges Jubiläum seit Ersterwähnung
-  projektentwicklung: Historischer Rundgang mit 19 Stationen
-  projektentwicklung_jahr: 2019
+  stationen: 19
+  entwicklung_jahr: 2019
+  anlass: 1250-jähriges Jubiläum des Ortsteils
   startpunkt: Narrenplätzle
-  online_ressource: www.singen1250.de
-GUELTIG_AB: 2019
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  online_route: www.singen1250.de
+  bedeutung_fuer_ort: Geschichte lebendig gemacht durch Freiwilligenengagement
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: spielplatz
-BEZEICHNUNG: Spielplatz Darmsbach
-ORTSTEIL_BEZUG: Darmsbach
-QUELLE: https://www.remchingen.de/darmsbach-ortsportrait/darmsbach-der-kleinste-ortsteil_id_2443/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Jugendtreff Remchingen
+FACETTE: FREIZEIT
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  standort: Feldbergstraße (Ortsmitte)
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  bewohnergruppe: Jugendliche
+  betreiber: Gemeinde
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.8
 
 ---
 
-ENTITÄT: kindergarten
-BEZEICHNUNG: Kindergarten Darmsbach
-ORTSTEIL_BEZUG: Darmsbach
-QUELLE: https://www.remchingen.de/darmsbach-ortsportrait/darmsbach-der-kleinste-ortsteil_id_2443/ | Gemeinde-Webseite
+ENTITÄT: sport_einrichtung
+BEZEICHNUNG: Kleiner Arena
+FACETTE: FREIZEIT
+QUELLE: Zeugen OpenStreetMap | (Fußballplatz)
 EIGENSCHAFTEN:
-  standort: Feldbergstraße (Ortsmitte)
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  nutzung: Fußball (Sportplatz)
+  nutzer: FC Alemannia Wilferdingen und FC Germania Singen
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.8
 
 ---
 
-ENTITÄT: buergerhaus
-BEZEICHNUNG: Bürgerhaus Darmsbach
-ORTSTEIL_BEZUG: Darmsbach
-QUELLE: https://www.remchingen.de/darmsbach-ortsportrait/darmsbach-der-kleinste-ortsteil_id_2443/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_lage
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Remchingen | Wikipedia
 EIGENSCHAFTEN:
-  standort: Feldbergstraße (Ortsmitte)
-  funktion: zentraler Treffpunkt der Gemeinde
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  beschreibung: Lage zwischen Kraichgau und Nordschwarzwald
+  klima: relativ mild
+  beeinflussung: durch Pfinztal und Rheintal (Nähe Karlsruhe)
+  weinanbau: möglich (auf wenigen Parzellen praktiziert)
+  landschaftsschutzgebiet: 3 Flächen
+  gruender_grund: landschaftliche Schönheit, typischer Streuobstbestand, seltene Pflanzen
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: sportverein
-BEZEICHNUNG: FC Baden Darmsbach
-ORTSTEIL_BEZUG: Darmsbach
-QUELLE: https://www.remchingen.de/darmsbach-ortsportrait/darmsbach-der-kleinste-ortsteil_id_2443/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_umwelt
+FACETTE: LAGE
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  mitglieder: ca. 100
-  eigenschaft: keinen eigenen Sportplatz
-  eigenschaft_teamgeist: stark
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  bannwald_schowald: ja (ausgewiesen)
+  biotopverbundplanung: laufend
+  status_fairtrade_gemeinde: ja
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: bürgerverein
-BEZEICHNUNG: Bürgerverein Darmsbach
-ORTSTEIL_BEZUG: Darmsbach
-QUELLE: https://www.remchingen.de/darmsbach-ortsportrait/darmsbach-der-kleinste-ortsteil_id_2443/ | Gemeinde-Webseite
+ENTITÄT: sport_verein
+BEZEICHNUNG: TB Wilferdingen (TBW)
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Remchingen | Wikipedia
 EIGENSCHAFTEN:
-  veranstaltung: Schaschlik-Fest
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  gruendung: 1896
+  breitensportverein: ja
+  spezialgebiet: Rhönradsport
+  erfolg_regional: Turner landesweit bekannt
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: faschingsumzug
-BEZEICHNUNG: Faschingsumzug Singen
-ORTSTEIL_BEZUG: Singen
-QUELLE: https://www.remchingen.de/singen-ortsportrait/singen-alt-aber-nicht-altmodisch-id_2444/ | Gemeinde-Webseite
+ENTITÄT: sport_verein
+BEZEICHNUNG: TV Singen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Remchingen | Wikipedia
 EIGENSCHAFTEN:
-  bekanntheitsgrad: jährlich, regional bekannt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  gruendung: 1898
+  breitensportverein: ja
+  ortsteil: Singen
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: strassenfest
-BEZEICHNUNG: Straßenfest Singen
-ORTSTEIL_BEZUG: Singen
-QUELLE: https://www.remchingen.de/singen-ortsportrait/singen-alt-aber-nicht-altmodisch-id_2444/ | Gemeinde-Webseite
+ENTITÄT: sport_verein
+BEZEICHNUNG: TV Nöttingen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Remchingen | Wikipedia
 EIGENSCHAFTEN:
-  haeufigkeit: alle zwei Jahre
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  breitensportverein: ja
+  ortsteil: Nöttingen
+  spezialgebiet: Trampolin
+  liga: Trampolin-Bundesliga
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: historisches_ereignis
-BESCHREIBUNG: Überfall während des Dreißigjährigen Kriegs in Darmsbach
-ORTSTEIL_BEZUG: Darmsbach
-QUELLE: https://www.remchingen.de/darmsbach-ortsgeschichte/darmsbacher-geschichte_id_507/ | Gemeinde-Webseite
+ENTITÄT: sport_team
+BEZEICHNUNG: HCB Rutronik Racing
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Remchingen | Wikipedia
 EIGENSCHAFTEN:
-  zeitraum: 1618-1648
-  auswirkung_ort: nur eine Familie (Hans Michael Kröner mit Ehefrau und drei Kindern) 1696 registriert
-  hintergrund: Der Dreißigjährige Krieg forderte viele Opfer
-GUELTIG_AB: 1618
-GUELTIG_BIS: 1648
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  gruendung: 2010
+  sportart: Motorsport (GT-Rennsport)
+  hersteller: Audi
+  debuet_meisterschaft: 2018 (Audi Sport Team Rutronik, FIA GT World Cup)
+  liga_aktuell: 2019+ ADAC GT Masters
+  fahrzeuge: 10 GT3-Fahrzeuge Audi
+  fahrer_beispiel: Kelvin van der Linde (Südafrika), Patric Niederhauser (Schweiz), Carrie Schreiner (Deutschland), Dennis Marschall (Deutschland)
+  bedeutung_fuer_ort: überörtlich bekanntes Motorsport-Team
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: historisches_ereignis
-BESCHREIBUNG: Bevölkerungszahl Darmsbach 1875/76
-ORTSTEIL_BEZUG: Darmsbach
-QUELLE: https://www.remchingen.de/darmsbach-ortsgeschichte/darmsbacher-geschichte_id_507/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Spielplaetze
+FACETTE: FREIZEIT
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  jahr: 1875/1876
-  einwohnerzahl: 130
-  landwirte: 14
-  handwerker: 9
-  ohne_gewerbe: 19
-GUELTIG_AB: 1875
-GUELTIG_BIS: 1876
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  beschreibung: zahlreiche Spielplätze
+  bedeutung_fuer_ort: Kinderfreundlichkeit
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.8
 
 ---
 
-ENTITÄT: historisches_ereignis
-BESCHREIBUNG: Viehzählung Darmsbach 1858
-ORTSTEIL_BEZUG: Darmsbach
-QUELLE: https://www.remchingen.de/darmsbach-ortsgeschichte/darmsbacher-geschichte_id_507/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Sportanlagen
+FACETTE: FREIZEIT
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  jahr: 1858
-  pferde: 4
-  ochsen: 11
-  rindviech: 84
-GUELTIG_AB: 1858
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  beschreibung: zahlreiche Sportanlagen
+  bedeutung_fuer_ort: Freizeitangebot
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.8
 
 ---
 
-ENTITÄT: historische_person
-BEZEICHNUNG: Georg Martin Armbruster
-ORTSTEIL_BEZUG: Nöttingen
-QUELLE: https://www.remchingen.de/noettingen-ortsgeschichte/noettinger-geschichte_id_241/ | Gemeinde-Webseite
+ENTITÄT: sport_verein_anzahl
+FACETTE: ALLTAG
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  funktion: Bürgermeister
-  amtszeit: 1804-1839
-  beschreibung: tüchtiger Bürgermeister mit außerordentlichen Leistungen
-  nachfolgende_funktion: Abgeordneter der Badischen Ständekammer
-GUELTIG_AB: 1804
-GUELTIG_BIS: 1839
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  vereine: fast 100 aktive Vereine
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: historische_person
-BESCHREIBUNG: Adam Spengler
-ORTSTEIL_BEZUG: Nöttingen
-QUELLE: https://www.remchingen.de/noettingen-ortsgeschichte/noettinger-geschichte_id_241/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_lage_anbindung
+FACETTE: INFRA
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  funktion: Ortspfarrer
-  werk: erste Ortsgeschichte Nöttingens (1895)
-  beschreibung_fokus: Aktuelle Lebensverhältnisse und Auswirkungen der Industrialisierung
-GUELTIG_AB: 1895
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  beschreibung: zentrale verkehrsgünstige Lage zwischen Pforzheim und Karlsruhe
+  erreichbarkeit_auto: gut
+  erreichbarkeit_oepnv: gut
+  bedeutung_historisch: schon zur Zeit der Römer wichtige Verkehrs- und Handelsstraße durch Pfinztal
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.95
 
 ---
 
-ENTITÄT: historisches_ereignis
-BESCHREIBUNG: Telefonnetzanbindung Singen
-ORTSTEIL_BEZUG: Singen
-QUELLE: https://www.remchingen.de/singen-ortsgeschichte/singener-geschichte_id_240/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_wirtschaft
+FACETTE: ALLTAG
+QUELLE: https://www.remchingen.de/portrait/remchingen-eine-gemeinde-mit-kleinstadtcharakter-id_233/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  jahr: 1909
-GUELTIG_AB: 1909
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: historisches_ereignis
-BESCHREIBUNG: Stromversorgungsnetzanbindung Singen
-ORTSTEIL_BEZUG: Singen
-QUELLE: https://www.remchingen.de/singen-ortsgeschichte/singener-geschichte_id_240/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1919
-GUELTIG_AB: 1919
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: historisches_ereignis
-BESCHREIBUNG: Umgehungsstraße Singen fertiggestellt
-ORTSTEIL_BEZUG: Singen
-QUELLE: https://www.remchingen.de/singen-ortsgeschichte/singener-geschichte_id_240/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1934
-  zweck: Entlastung der Marktstraße
-GUELTIG_AB: 1934
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: historisches_ereignis
-BESCHREIBUNG: Hallenbad Singen Inbetriebnahme
-ORTSTEIL_BEZUG: Singen
-QUELLE: https://www.remchingen.de/singen-ortsgeschichte/singener-geschichte_id_240/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1971
-  folgeausstattung: dazugehörige Turnhalle für Vereinsnutzung
-GUELTIG_AB: 1971
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: historisches_ereignis
-BESCHREIBUNG: Buslinie nach Pforzheim Nöttingen
-ORTSTEIL_BEZUG: Nöttingen
-QUELLE: https://www.remchingen.de/noettingen-ortsgeschichte/noettinger-geschichte_id_241/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr_inbetriebnahme: ab 1955
-  bedeutung: wichtige Infrastrukturmaßnahme
-GUELTIG_AB: 1955
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: historisches_ereignis
-BESCHREIBUNG: Arbeitsplätze Nöttingen Nachkriegszeit
-ORTSTEIL_BEZUG: Nöttingen
-QUELLE: https://www.remchingen.de/noettingen-ortsgeschichte/noettinger-geschichte_id_241/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1960er Jahre
-  arbeitsplaetze: über 500
-  ziel: Schaffung durch Ansiedlung neuer Betriebe
-GUELTIG_AB: 1960
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: ort
-BESCHREIBUNG: Bevölkerungsentwicklung Nöttingen und Darmsbach
-ORTSTEIL_BEZUG: Nöttingen, Darmsbach
-QUELLE: https://www.remchingen.de/noettingen-ortsgeschichte/noettinger-geschichte_id_241/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  vorkriegszahl_einwohner: 858
-  einwohner_1964: 1500
-  einwohner_1973: 2000
-  einwohner_aktuell: ueber 3000
-GUELTIG_AB: 1935
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: historisches_ereignis
-BESCHREIBUNG: Kriegsopfer Nöttingen und Darmsbach
-ORTSTEIL_BEZUG: Nöttingen, Darmsbach
-QUELLE: https://www.remchingen.de/noettingen-ortsgeschichte/noettinger-geschichte_id_241/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erster_weltkrieg_opfer: 48
-  zweiter_weltkrieg_opfer: 82
-  gedenkstaette: Ehrenmal vor der Kirche
-GUELTIG_AB: 1914
-GUELTIG_BIS: 1945
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: historisches_ereignis
-BESCHREIBUNG: Wiederaufbau nach Kriegszerstörungen Nöttingen
-ORTSTEIL_BEZUG: Nöttingen
-QUELLE: https://www.remchingen.de/noettingen-ortsgeschichte/noettinger-geschichte_id_241/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zeitraum: 18. Jahrhundert nach Orleanschem Krieg
-  baustil: zahlreiche Fachwerkhäuser neu errichtet
-  besonderheit: teilweise auf Fundamenten nach Brandschatzungen
-  handelswerkersymbole_inschriften: vorhanden
-GUELTIG_AB: 1700
-GUELTIG_BIS: 1800
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  charakterisierung: gute wirtschaftliche Infrastruktur
+  komponenten: leistungsfähige Industrie, breit gefächerte Gewerbebetriebe, Handwerks- und Dienstleistungsbetriebe, Gaststätten, Einkaufsmöglichkeiten
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
 ENTITÄT: bürgermeister
-BESCHREIBUNG: Nachkriegsbürgermeister Nöttingen
-ORTSTEIL_BEZUG: Nöttingen
-QUELLE: https://www.remchingen.de/noettingen-ortsgeschichte/noettinger-geschichte_id_241/ | Gemeinde-Webseite
+DESIGNUNG: Julia Wieland
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Remchingen | Wikipedia
 EIGENSCHAFTEN:
-  gustav_frey: Nachkriegsbürgermeister
-  hermann_kindler: Nachkriegsbürgermeister
-  ziele: Schaffung Arbeitsplätze, vertretbare Einwohnerzahlsteigerung
-  bauplatzerschliessung: ueber 600 Bauplätze
-GUELTIG_AB: 1945
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  amtsanfang: 18. September 2023
+  wahl_erfolg: 69.9 Prozent
+  wahl_datum: 18. Juni 2023
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.95
+
+---
+
+ENTITÄT: bürgermeister_frueh
+DESIGNATION: Luca Wilhelm Prayon
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Remchingen | Wikipedia
+EIGENSCHAFTEN:
+  amtszeit: 2010-2023
+  partei: CDU
+  nachfolger_position: seit Juni 2023 Landrat des Bodenseekreises
+  gueltig_ab: 2010
+  gueltig_bis: 2023
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.95
+
+---
+
+ENTITÄT: bürgermeister_frueh
+DESIGNATION: Wolfgang Oechsle
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Remchingen | Wikipedia
+EIGENSCHAFTEN:
+  amtszeit: 1973-2010
+  amtszeit_jahre: 37 Jahre
+  gueltig_ab: 1973
+  gueltig_bis: 2010
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.95

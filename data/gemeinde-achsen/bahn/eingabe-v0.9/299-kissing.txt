@@ -1,0 +1,640 @@
+ZIELORT: Kissing (Gemeinde)
+LAGE: 10 km südöstlich von Augsburg (Luftlinie, Ortsmitte zu Stadtmitte)
+ARTIKEL: Kissing
+
+GRUNDDATEN:
+  landkreis: Aichach-Friedberg  [dewiki Infobox]
+  bundesland: Bayern  [dewiki Infobox]
+  einwohner: 11.671  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 23,12  [Wikidata P2046]
+  dichte_ew_km2: 505  [berechnet aus Einwohner und Fläche]
+  kfz: AIC (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 523 | 501  [Wikidata P2044; dewiki Infobox; Altbestand geo.sqlite (GeoNames 2890202)]
+  naechste_grossstadt: Augsburg, 10 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  km_landeshauptstadt: München, 47 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json)]
+  bahnhof: Bahnhof Kissing  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  plz: 86438  [Wikidata P281]
+  vorwahl: 08233  [Wikidata P473]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: CSU 38,3 %, AfD 19,6 %, SPD 12,3 %, GRÜNE 11,3 %, Die Linke 5,1 %; Wahlbeteiligung 87,4 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 84,3 % im Bundesland (Ort 87,4 %, Abstand 3,1 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+  buergermeister: Reinhard Gürtner (CSU) — AKTUALITÄT NICHT GEPRÜFT  [dewiki Infobox, Stand 2026-10-13]
+
+ZEUGEN (OpenStreetMap, Gemeindegrenze; belegt nur, dass es die Sache gibt):
+  Bahnhof: Kissing
+  Burg/Denkmal: Bayerischer Hiasl
+  Burg/Denkmal: Ringwall im Ottmaringer Holz
+  Burg/Denkmal: Kriegerdenkmal
+  Sportstätte: Billard & Snooker Club Kissing (billiards)
+  Sportstätte: Paartalhalle (multi)
+  Sportstätte: Mehrzweckhalle (multi)
+  Gewässer: Hagenbach
+  Gewässer: Paar
+  Schutzgebiet: Kissinger Heide (seit 1964)
+  Schutzgebiet: Stadtwald Augsburg (seit 1994)
+  Schutzgebiet: Kissinger Bahngruben (seit 1974)
+  Betrieb: Erdgas-Station Kissing
+  Betrieb: Bauhof Kissing
+
+PLAN:
+  Karte 1: FACETTE ALLTAG (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 4
+  Karte 2: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 1
+  Karte 3: FACETTE FREIZEIT (Ersatz: ALLTAG), Geschichte, A, wahre Option an Stelle 2
+  Karte 4: FACETTE INFRA (Ersatz: LAGE), Geschichte, D, wahre Option an Stelle 3
+  Karte 5: FACETTE LAGE (Ersatz: GESCHICHTE), Geschichte, A, wahre Option an Stelle 4
+  Karte 6: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, B, Lüge an Stelle 3
+  Karte 7: FACETTE LAGE, Klassiker, EIGENSCHAFT hoehe_m: Höhe des Orts (Ersatz: Einwohner je Quadratkilometer), C, wahre Spanne an Stelle 2
+  Zusatzkarten 8 bis 10 (nur wenn FAKTEN es hergeben): je ein weiteres Charakteristikum, Facette frei, Familie A, B oder D, auf einem bisher ungenutzten Fakt; Stelle der Lösung frei, aber anders als bei der Karte davor
+
+LETZTER_PIN: Friedberg (Stadt)
+  landkreis: Aichach-Friedberg  [dewiki Infobox]
+  einwohner: 29.980  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 81,25  [Wikidata P2046; Altbestand staedte.json]
+  hoehe_m: 516 | 514 | 517  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json; Altbestand geo.sqlite (GeoNames 2924803)]
+  naechste_grossstadt: Augsburg, 7 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  ersterwaehnung: 1264  [Wikidata P1249]
+  bahnhof: Bahnhof Friedberg (b Augsburg)  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: CSU 43 %, AfD 15,7 %, GRÜNE 13,1 %, SPD 10,8 %; Wahlbeteiligung 87,4 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 84,3 % im Bundesland (Ort 87,4 %, Abstand 3,1 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+  kfz: FDB (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Altbestand staedte.json]
+
+FAHRT: Wiehre, Waldsee, Altstadt, Stühlinger, Neuburg, Herdern, Zähringen, Brühl, Oberau, Haslach, Sankt Georgen, Vauban, Weingarten, Betzenhausen, Mooswald, Landwasser, Lehen, Rieselfeld, Dietenbach, Opfingen, Tiengen, Munzingen, Waltershofen, Ebnet, Littenweiler, Kappel, Merzhausen, Au, Horben, Günterstal, Ebringen, Schallstadt, Bad Krozingen, Staufen, Heitersheim, Müllheim, Waldkirch, Hochdorf, Gundelfingen, Denzlingen, Glottertal, March, Umkirch, Gottenheim, Merdingen, Bötzingen, Eichstetten, Vörstetten, Reute, Teningen, Bahlingen, Riegel, Endingen, Ihringen, Vogtsburg, Oberrotweil, Achkarren, Burkheim, Bischoffingen, Bickensohl, Oberbergen, Schelingen, Sasbach, Leiselheim, Wyhl, Forchheim, Breisach, Gündlingen, Niederrimsingen, Oberrimsingen, Kirchzarten, Stegen, St. Peter, St. Märgen, Oberried, Buchenbach, Höllental, Hinterzarten, Breitnau, Titisee, Titisee-Neustadt, Feldberg, Schluchsee, Lenzkirch, Eisenbach, Friedenweiler, Löffingen, Bräunlingen, Hüfingen, Donaueschingen, Bad Dürrheim, Villingen-Schwenningen, Tuningen, Rottweil, Oberndorf am Neckar, Sulz am Neckar, Empfingen, Horb am Neckar, Eutingen im Gäu, Bondorf, Gäufelden, Herrenberg, Kayh, Altingen, Breitenholz, Entringen, Pfäffingen, Poltringen, Reusten, Ammerbuch, Tübingen, Unterjesingen, Hagelloch, Weststadt, Waldhäuser Ost, Bebenhausen, Lustnau, Pfrondorf, Südstadt, Derendingen, Weilheim, Kilchberg, Bühl, Hirschau, Dettenhausen, Kirchentellinsfurt, Kusterdingen, Gomaringen, Dußlingen, Wurmlingen, Rottenburg am Neckar, Starzach, Emmendingen, Kenzingen, Herbolzheim, Ringsheim, Rust, Ettenheim, Mahlberg, Kippenheim, Lahr, Friesenheim, Hohberg, Offenburg, Appenweier, Renchen, Achern, Ottersweier, Bühl, Sinzheim, Baden-Baden, Rastatt, Muggensturm, Durmersheim, Ettlingen, Karlsruhe, Weingarten, Stutensee, Graben-Neudorf, Waghäusel, Hockenheim, Schwetzingen, Mannheim, Ladenburg, Weinheim, Laudenbach, Heppenheim, Bensheim, Zwingenberg, Seeheim-Jugenheim, Darmstadt, Langen, Neu-Isenburg, Frankfurt am Main, Rüsselsheim, Weiterstadt, Groß-Gerau, Bischofsheim, Mainz, Wiesbaden, Walluf, Eltville am Rhein, Oestrich-Winkel, Geisenheim, Rüdesheim am Rhein, Lorch, Kaub, St. Goarshausen, Kestert, Kamp-Bornhofen, Osterspai, Braubach, Lahnstein, Vallendar, Andernach, Weißenthurm, Koblenz, Rhens, Spay, Boppard, St. Goar, Oberwesel, Bacharach, Niederheimbach, Trechtingshausen, Bingen, Ingelheim, Alzey, Bodenheim, Nackenheim, Nierstein, Oppenheim, Guntersblum, Osthofen, Worms, Frankenthal, Ludwigshafen, Speyer, Landau, Bruchsal, Knittlingen, Maulbronn, Illingen, Vaihingen an der Enz, Ludwigsburg, Karlsbad, Remchingen, Pforzheim, Niefern-Öschelbronn, Wurmberg, Heimsheim, Rutesheim, Leonberg, Sindelfingen, Leinfelden-Echterdingen, Stuttgart, Esslingen am Neckar, Ostfildern, Denkendorf, Wendlingen am Neckar, Plochingen, Kirchheim unter Teck, Weilheim an der Teck, Aichelberg, Ebersbach an der Fils, Uhingen, Göppingen, Eislingen/Fils, Süßen, Gingen an der Fils, Kuchen, Gruibingen, Mühlhausen im Täle, Drackenstein, Geislingen an der Steige, Merklingen, Nellingen, Amstetten, Dornstadt, Ulm, Neu-Ulm, Elchingen, Nersingen, Leipheim, Günzburg, Offingen, Burgau, Jettingen-Scheppach, Zusmarshausen, Horgau, Dinkelscherben, Adelsried, Gessertshausen, Diedorf, Neusäß, Gersthofen, Augsburg, Friedberg, Kissing, Mering, Dasing, Adelzhausen, Odelzhausen, Althegnenberg, Mammendorf, Mammendorf, Maisach, Sulzemoos, Bergkirchen, Olching, Gröbenzell, Dachau, Karlsfeld, Pasing, München, Geisingen, Immendingen, Engen, Singen, Radolfzell am Bodensee, Stockach, Bodman-Ludwigshafen, Überlingen, Uhldingen-Mühlhofen, Meersburg, Friedrichshafen, Eriskirch, Langenargen, Kressbronn am Bodensee, Nonnenhorn, Wasserburg (Bodensee), Lindau, Sigmarszell, Hergatz, Wangen im Allgäu, Leutkirch im Allgäu, Aitrach, Memmingen, Mindelheim, Türkheim, Bad Wörishofen, Buchloe, Igling, Landsberg am Lech, Greifenberg, Inning am Ammersee, Wörthsee, Gilching, Germering, Eching, Neufahrn bei Freising, Hallbergmoos, Freising, Moosburg an der Isar, Allershausen, Kranzberg, Würzburg, Veitshöchheim, Thüngersheim, Zellingen, Himmelstadt, Karlstadt, Gemünden am Main, Lohr am Main, Partenstein, Heigenbrücken, Laufach, Hösbach, Goldbach, Aschaffenburg, Kahl am Main, Großkrotzenburg, Hanau, Maintal, Offenbach am Main, Kist, Helmstadt, Marktheidenfeld, Wertheim, Weibersbrunn, Stockstadt am Main, Seligenstadt, Obertshausen, Kelsterbach, Raunheim, Niedernhausen, Idstein, Hünfelden, Limburg an der Lahn, Elz, Diez, Montabaur, Heiligenroth, Ransbach-Baumbach, Höhr-Grenzhausen, Bad Breisig, Sinzig, Remagen, Bonn, Bornheim, Brühl, Hürth, Köln, Leverkusen, Langenfeld, Düsseldorf, Ratingen, Duisburg, Mülheim an der Ruhr, Essen, Gelsenkirchen, Bochum, Dortmund, Kamen, Hamm, Ahlen, Oelde, Rheda-Wiedenbrück, Gütersloh, Bielefeld, Herford, Löhne, Bad Oeynhausen, Porta Westfalica, Minden, Bückeburg, Stadthagen, Haste, Wunstorf, Seelze, Hannover, Lehrte, Uetze, Meinersen, Leiferde, Gifhorn, Calberlah, Wolfsburg, Oebisfelde-Weferlingen, Miesterhorst, Mieste, Solpke, Gardelegen, Jävenitz, Uchtspringe, Vinzelberg, Stendal, Staffelde, Tangermünde, Hämerten, Schönhausen, Großwudicke, Rathenow, Nennhausen, Wustermark, Dallgow-Döberitz, Falkensee, Berlin, Spandau, Moabit, Mitte, Friedrichshain, Runkel, Weilburg, Löhnberg, Leun, Solms, Wetzlar, Lahnau, Gießen, Reiskirchen, Grünberg, Homberg (Ohm), Alsfeld, Kirchheim, Niederaula, Bad Hersfeld, Friedewald, Wildeck, Gerstungen, Herleshausen, Eisenach, Waltershausen, Gotha, Nesse-Apfelstädt, Weimar, Jena, Stadtroda, Hermsdorf, Eisenberg, Weißenfels, Bad Dürrenberg, Schkeuditz, Landsberg, Dessau-Roßlau, Coswig (Anhalt), Niemegk, Beelitz, Michendorf, Potsdam, Werder (Havel), Groß Kreutz, Brandenburg an der Havel, Kirchmöser, Wusterwitz, Genthin, Güsen, Burg, Möser, Biederitz, Magdeburg, Niederndodeleben, Eilsleben, Marienborn, Helmstedt, Süpplingen, Königslutter am Elm, Braunschweig, Vechelde, Peine, Rheinbrohl, Leubsdorf, Unkel, Erpel, Bad Honnef, Königswinter, Troisdorf, Neustadt (Wied), Windhagen, Vettelschoß, Asbach, Hennef, Sankt Augustin, Siegburg, Lohmar, Rösrath, Leichlingen, Solingen, Hilden, Haan, Erkrath, Mettmann, Wülfrath, Wuppertal, Velbert, Heiligenhaus, Hattingen, Heisingen, Neuwied, Altwied, Rengsdorf, Niederbieber, Segendorf, Datzeroth, Niederbreitbach, Oberbieber, Melsbach, Hardert, Ehlscheid, Kurtscheid, Roßbach, Hausen (Wied), Bonefeld, Straßenhaus, Oberhonnefeld-Gierend, Willroth, Horhausen, Hümmerich, Krunkel, Breitscheid, Kloster Marienhaus, Wolfenacker, Kupferdreh, Überruhr, Bergerhausen, Rellinghausen, Stadtwald, Fischlaken, Werden, Burgaltendorf, Steele, Byfang, Rüttenscheid, Bredeney, Huttrop, Kettwig, Schuir, Heidhausen, Haarzopf, Margarethenhöhe, Südostviertel, Freisenbruch, Langenhagen, Isernhagen, Burgwedel, Adelheidsdorf, Celle, Hambühren, Winsen (Aller), Wietze, Nienhagen, Wathlingen, Wienhausen, Lachendorf, Eschede, Bergen, Südheide, Faßberg
+
+FAKTEN (Zielort Kissing):
+ID: 299-kissing/001
+ENTITÄT: ort
+BEZEICHNUNG: Kissing
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  lage: Gemeinde im schwäbischen Landkreis Aichach-Friedberg, rund fünf Kilometer südlich der Stadtgrenze von Augsburg
+  bundesland: Bayern
+  region: Schwaben
+  nachbarstadt: Augsburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 299-kissing/002
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  erste_urkundliche_erwaehnung: 763
+  erste_erwaehnung_kontext: Freisinger Traditionsbuch, Güter des Klosters Scharnitz
+  erste_sichere_erwaehnung: 935
+  erste_sichere_erwaehnung_schreibweise: Chissingun
+  namensherkunft: althochdeutscher Männername Kiso/Cisso mit -ing
+GUELTIG_AB: 763
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 299-kissing/003
+ENTITÄT: kirche
+BEZEICHNUNG: St. Peter
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Kissing
+QUELLE: https://www.kissing.de/leben-wohnen/ortsgeschichte/kissing-und-sein-beruehmter-und-umstrittener-held-der-deutsche-robin-hood/robin-hood-das-vorbild-spaeterer-legenden | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  patrozinium: Petrus
+  bedeutung_alter: Gründungskirche, gehört zu den ältesten Kirchen Kissings
+  lage: auf Petersberg
+  bauzeit_vermutung: Frühmittelalter
+  grund_standort: An heidnischen Kultstätten wurden christliche Kapellen geweiht
+GUELTIG_AB: 700
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 299-kissing/004
+ENTITÄT: kirche
+BEZEICHNUNG: St. Stephan
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Kissing
+QUELLE: https://www.kissing.de/leben-wohnen/ortsgeschichte/kirchen-in-kissing-die-augsburger-bischoefe-und-die-kirche-st-stephan | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Wehrkirche
+  architekturstil_urspruenglich: romanisch
+  bauzeit_original: um 1200
+  baumerkmale: dicke Mauern, Lichtschlitze, Schießfenster, Turm im Norden
+  zerstoerung_und_wiederaufbau: zerstört Ende 13./14. Jahrhundert, um 1400 gotische Wehrkirche neu aufgerichtet
+  grund_zerstoerung: bairisch-augsburgische Fehde-Kriege
+  renovierung: 1868 unter Pfarrer Grimm
+GUELTIG_AB: 1200
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 299-kissing/005
+ENTITÄT: kapelle
+BEZEICHNUNG: Burgstallkapelle
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Kissing
+QUELLE: https://www.kissing.de/leben-wohnen/ortsgeschichte/das-kissing-der-jesuiten/das-grosse-erbe-der-jesuiten-in-kissing-die-burgstallkapelle | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  andere_bezeichnung: Marienkapelle, Kapelle zur Schmerzhaften Muttergottes
+  architekturstil: Barock, erste Barockbauten dieser Gegend
+  grundriss: griechisches Kreuz auf achteckigem Unterbau mit großer Kuppel
+  grundsteinlegung: 1681
+  weihe: 26. September 1685
+  standort: Burgstallhügel, künstlich aus dem Lechrain modelliert, umgeben von Graben
+  bedeutung_fuer_ort: beliebiger Wallfahrtsort der näheren und weiteren Umgebung
+  beschreibung: einzigartiger Kirchenbau mit Kreuz-Kuppel-Komposition, bayerische Barockkunst
+  bauliche_probleme_1982: auf äußerste Einsturzgefährdet
+  sanierung: 1984 erfolgreich abgeschlossen
+  restaurierung_fassade: 2017, von madonnenblau zu Ockergelb
+  wallfahrtstradition_modern: Gelübdeprozessionen monatlich vom Mai bis Oktober seit 1945
+GUELTIG_AB: 1685
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 299-kissing/006
+ENTITÄT: person
+BEZEICHNUNG: Matthias Klostermayr (Bayerischer Hiasl)
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Kissing
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  geburt: 3. September 1736
+  tod: 6. September 1771
+  hinrichtungsstätte: Dillingen
+  hinrichtungsmethode: mit dem Rad vom Leben zum Tode gerichtet, danach Kopf abgeschlagen, Körper in vier Stücke zerhaut
+  status: Wilderer, Freischütze, Anführer einer Räuberbande, Volksheld
+  bedeutung_fuer_ort: bayrischer Nationalheld, Legende, Ausgangspunkt für Räuberlegenden in Bayern und Deutschland
+  superlativ: bekannteste von vielen Wildschützen-Figuren
+GUELTIG_AB: 1736
+GUELTIG_BIS: 1771
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 299-kissing/007
+ENTITÄT: person
+BEZEICHNUNG: Josef Zimmermann
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Kissing
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  geburt: 19. März 1901
+  tod: 29. Dezember 1976
+  position: Weihbischof von Augsburg 1953-1976
+  pfarrer_kissing_zeitraum: 1941-1946
+  ehrenbuerger: 1952, für besondere Verdienste und mutiges Eintreten für die Gemeinde beim Einmarsch der US-Truppen im April 1945
+  handlung_kriegsende: überzeugte SS-Truppen zum Stellungswechsel, läutete Glocke als Signal, hisste weiße Flagge
+GUELTIG_AB: 1901
+GUELTIG_BIS: 1976
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 299-kissing/008
+ENTITÄT: burg
+BEZEICHNUNG: Mergenthau
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Mergenthau
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  vorherige_herren: Welfen
+  archäologisches_merkmal: ausgedehnte Erdwerke
+  bauwerk_renaissance: barockes Tusculum (Landhaus) 1713-1715
+  beschreibung_tusculum: Lochhaus mit Architekturgliederung
+  verwüstung_1710er: während Spanischen Erbfolgekrieg
+  weiteres_gebaeude: Schlösschen unter der Pfarrkirche als Sitz des Landrichters
+GUELTIG_AB: 1200
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 299-kissing/009
+ENTITÄT: burg
+BEZEICHNUNG: Ringwall im Ottmaringer Holz
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Kissing
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  typ: Ungarnschutzburg
+  standort: neben Schlossgut Mergenthau auf dem Lechfeld
+  datierung: 955
+  kontext: möglicherweise Kampfhandlungen der Schlacht auf dem Lechfeld
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 299-kissing/010
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bahnstrecke Augsburg-München
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  baubeginn: 1837
+  eroeffnung: 1840
+  bedeutung: eine der ersten bayerischen Eisenbahnverbindungen
+  verlauf_kissing: westlich am Altort vorbeiführend
+  modernisierung: viergleisiger Ausbau
+  alter_bahnhof_schliessung: November 2001
+  neuer_haltepunkt: errichtet südlich des alten, seit Ende 2008
+  taktung_augsburg_mering: viertelstündlich zu Hauptverkehrszeiten
+  taktung_muenchen: Halb-Stunden-Takt
+GUELTIG_AB: 1840
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 299-kissing/011
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Kissinger Heide
+FACETTE: LAGE
+QUELLE: Zeugen OpenStreetMap
+EIGENSCHAFTEN:
+  typ: Naturschutzgebiet
+  festlegung: seit 1964
+  beschreibung: Lechtalheiden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 299-kissing/012
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Stadtwald Augsburg
+FACETTE: LAGE
+QUELLE: Zeugen OpenStreetMap
+EIGENSCHAFTEN:
+  festlegung: seit 1994
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 299-kissing/013
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Kissinger Bahngruben
+FACETTE: LAGE
+QUELLE: Zeugen OpenStreetMap
+EIGENSCHAFTEN:
+  festlegung: seit 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 299-kissing/014
+ENTITÄT: gewaesser
+BEZEICHNUNG: Weitmannsee
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  herkunft: aus alten Kiesgruben hervorgegangen
+  beschreibung: aus Industriestätte zu Naturgebiet geworden
+  nutzung: Ausflugsziel, großer Beliebtheit bei Kissinger Bevölkerung
+  kontext: zur Zeit der Weitmann´schen Kiesgruben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 299-kissing/015
+ENTITÄT: gewaesser
+BEZEICHNUNG: Auensee
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Badesee, Naherholungsgebiet
+  entstehung: aus ehemaligen Kiesgruben in Lechnähe umgestaltet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 299-kissing/016
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Paartalhalle
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  typ: Mehrzweckhalle
+  errichtung: 1986
+  bedeutung: stark frequentiertes Sport- und Veranstaltungszentrum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 299-kissing/017
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Mehrzweckhalle
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  errichtung: 1972
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 299-kissing/018
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Sportplatz
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  neuer_sportplatz: 1986
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 299-kissing/019
+ENTITÄT: schule
+BEZEICHNUNG: Volksschule Kissing
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  errichtung: 1957
+  standort: zwischen den beiden Ortsteilen (Alt- und Neukissing)
+GUELTIG_AB: 1957
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 299-kissing/020
+ENTITÄT: kirche
+BEZEICHNUNG: St. Bernhardskirche
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Neukissing
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  typ: katholische Kirche
+  weihe: 1957
+  ortsteil: Neukissing
+GUELTIG_AB: 1957
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 299-kissing/021
+ENTITÄT: rathaus
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  neubau: entstanden im Zeitraum nach 1972
+GUELTIG_AB: 1972
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 299-kissing/022
+ENTITÄT: unternehmen
+BEZEICHNUNG: Weka Group
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  typ: Versicherungsgruppe
+  standort: Hauptsitz in Kissing
+  bedeutung_fuer_ort: Firmensitz der bekannten WEKA-Versicherungsgruppe
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 299-kissing/023
+ENTITÄT: unternehmen
+BEZEICHNUNG: Hasit
+FACETTE: ALLTAG
+QUELLE: https://www.kissing.de/leben-wohnen/ortsgeschichte/die-kissinger-bevoelkerung-heute/kissing-als-gewerbe-und-industriestandort-heute | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  branche: Trockenmörtelhersteller
+  bekanntheit: überregional bekannt
+  standorte: mehrere in Deutschland, Tschechische Republik, Slowakei
+  bedeutung_fuer_ort: prägt Gewerbestruktur mit
+GUELTIG_AB: 1945
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 299-kissing/024
+ENTITÄT: unternehmen
+BEZEICHNUNG: Frisch (Firma)
+FACETTE: ALLTAG
+QUELLE: https://www.kissing.de/leben-wohnen/ortsgeschichte/der-wandel-im-20-jahrhundert/das-bevoelkerungswachstum-und-die-wirtschaftliche-entwicklung-der-gemeinde | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  branche: Maschinenbau, Baumaschinen
+  bedeutung_fuer_ort: großer Arbeitgeber, führender deutscher Baumaschinenherstellerer in den 1960er Jahren
+  status_1960er: zu den führenden deutschen Baumaschinenherstellern gehörig
+  übernahme: 1977 Mehrheitsbeteiligung durch Faun-Werke
+  verlegung: 1986 Produktion nach Berlin, Ende einer Ära
+  bedeutung_fuer_vertriebene: wichtiger Arbeitgeber für Sudetendeutsche Vertriebene
+GUELTIG_AB: 1945
+GUELTIG_BIS: 1986
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 299-kissing/025
+ENTITÄT: sport_verein
+BEZEICHNUNG: Kissinger SC
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  typ: Mehrspartensportverein
+  abteilungen: 14
+  bekanntheit_handball: Männer- und Frauenhandballer gehörten mehrere Jahre der Handball-Bayernliga an
+  heimstätte: Kissinger Paartal-Halle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 299-kissing/026
+ENTITÄT: straßenbahn
+BEZEICHNUNG: Bundesstraße 2
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: Nord-Süd-Richtung durch Neukissing
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 299-kissing/027
+ENTITÄT: museum
+BEZEICHNUNG: Erlebniswelt Bayerischer Hiasl
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  standort: Gut Mergenthau (zwischen Friedberg und Kissing)
+  errichtung: 2006
+  thema: Bayerischer Hiasl, Matthäus Klostermayr
+  typ: Gedenkstätte und Museum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 299-kissing/028
+ENTITÄT: ortsteil
+BEZEICHNUNG: Mergenthau
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  typ: Dorf
+  gemeinde: Kissing
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 299-kissing/029
+ENTITÄT: ortsteil
+BEZEICHNUNG: Ottomühl
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  typ: Weiler
+  gemeinde: Kissing
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 299-kissing/030
+ENTITÄT: ortsteil
+BEZEICHNUNG: Neukissing
+FACETTE: LAGE
+QUELLE: https://www.kissing.de/leben-wohnen/ortsgeschichte/der-wandel-im-20-jahrhundert/das-bevoelkerungswachstum-und-die-wirtschaftliche-entwicklung-der-gemeinde | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  entstehung: nach 1945
+  charakter: vorstädtisch geprägt
+  gründung: Neubaugebiete durch Heimatvertriebene und Flüchtlinge aus dem Osten
+  merkmale: vorstädtischer Charakter, Industriegebiete, westlich der Paar
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 299-kissing/031
+ENTITÄT: ortsteil
+BEZEICHNUNG: Altort / Altkissing
+FACETTE: LAGE
+QUELLE: https://www.kissing.de/leben-wohnen/ortsgeschichte/der-wandel-im-20-jahrhundert/das-bevoelkerungswachstum-und-die-wirtschaftliche-entwicklung-der-gemeinde | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  charakter: landwirtschaftlich geprägt
+  kerncharakter: schwäbisch-bayrisches Dorfbild beibehalten
+  standort: unter der Kirche und dem Burgstall
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 299-kissing/032
+ENTITÄT: straße
+BEZEICHNUNG: Via Julia
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: bedeutende Fernstraße der Römerzeit
+  verlauf_richtung: von Norden nach Süden
+  verlauf_ort: durch Kissing
+  startpunkt: Provinzhauptstadt Augusta Vindelicorum (Augsburg)
+  endpunkt: Iuvavum (Salzburg)
+  nutzung_modern: in nachrömischer Zeit weitergenutzter Überlandweg
+GUELTIG_AB: -100
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 299-kissing/033
+ENTITÄT: straße
+BEZEICHNUNG: Via Raetia
+FACETTE: GESCHICHTE
+QUELLE: https://www.kissing.de/leben-wohnen/ortsgeschichte/kissing-und-sein-beruehmter-und-umstrittener-held-der-deutsche-robin-hood/robin-hood-das-vorbild-spaeterer-legenden | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Römerstraße
+  verlauf_start: von Augsburg
+  verlauf_ende: nach Mittenwald
+  verlauf_durch: Kissing
+GUELTIG_AB: -100
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 299-kissing/034
+ENTITÄT: schlacht
+BEZEICHNUNG: Schlacht auf dem Lechfeld
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 955
+  ort: Lechfeld, möglicherweise auf Kissinger Gemeindegebiet
+  ereignis: Kampfhandlungen der Schlacht
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 299-kissing/035
+ENTITÄT: wanderweg
+BEZEICHNUNG: Hiaslweg
+FACETTE: FREIZEIT
+QUELLE: https://www.kissing.de/leben-wohnen/ortsgeschichte/kissing-und-sein-beruehmter-und-umstrittener-held-der-deutsche-robin-hood | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Wanderweg durch die Natur
+  startpunkt: Jesuitenweg bei Kissing
+  route: von Kissing aus in Richtung Norden, im Ortsteil Mergenthau nach rechts abbiegen
+  verlauf: südöstlich in den Wald
+  thema: erinnert an Bayerischen Hiasl
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 299-kissing/036
+ENTITÄT: waldgebiet
+BESCHREIBUNG: bedeutende Waldbestände am Lechrain ermöglichen ausgedehnte Wanderungen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  nutzung: Wanderungen
+  größe: ausgedehnte Bestände
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 299-kissing/037
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Lechstaustufe 23
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  standort: bei Merching
+  beschreibung: ergänzt Freizeitangebot
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 299-kissing/038
+ENTITÄT: denkmal
+BEZEICHNUNG: Kriegerdenkmal
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  standort: auf der Vorburg des hochmittelalterlichen Burgstalles
+  anlass: erinnert an gefallene Gemeindeglieder in Deutsch-Französischem Krieg und Erstem Weltkrieg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 299-kissing/039
+ENTITÄT: denkmal
+BEZEICHNUNG: Hiasldenkmal
+FACETTE: GESCHICHTE
+QUELLE: https://www.kissing.de/leben-wohnen/ortsgeschichte/kissing-und-sein-beruehmter-und-umstrittener-held-der-deutsche-robin-hood | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  errichtung: 1986
+  standort: vor der Alten Schule in der Bachernstraße
+  beschreibung: große Nase des Räubers und Wilderen
+  anlass: 250. Geburtstag des Wildschützen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 299-kissing/040
+ENTITÄT: gebaeude
+BEZEICHNUNG: Alte Schule
+FACETTE: GESCHICHTE
+QUELLE: https://www.kissing.de/leben-wohnen/ortsgeschichte/kissing-und-sein-beruehmter-und-umstrittener-held-der-deutsche-robin-hood | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: Bachernstraße
+  charakter: historisches altes Schulgebäude
+  nutzung_modern: Denkmalschutzgebäude
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 299-kissing/041
+ENTITÄT: ort
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  buergermeister_alt: Manfred Wolf (1996-2019)
+  buergermeister_neu: Reinhard Gürtner (seit 2019)
+  gemeinderat_sitze: 1 Erster Bürgermeister + 24 Gemeinderatsmitglieder = 25 Sitze total
+  einwohnerentwicklung_1988_2019: von 8.737 auf 11.621 Einwohner (Wachstum um 33,0%)
+GUELTIG_AB: 2019
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 299-kissing/042
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://www.kissing.de/leben-wohnen/ortsgeschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  besiedelung_urgeschichte: Spuren von Sammlern und Jägern der Altsteinzeit um 10.000 v. Chr., Siedlungen ab ca. 5.000 v. Chr.
+  bevorzugter_durchzugsraum: seit Altsteinzeit Jagd- und Siedlungsraum
+  wirtschaftliche_bedeutung: in Jungsteinzeit bereits Transitbereich
+  groeßte_wende: nach Ende Zweiter Weltkrieg mit Ankunft der Vertriebenen
+  transformation: von Agrarort zu Industrie- und Gewerbestandort
+  integration_vertriebene: Paradebeispiel für gelungene Integration
+  neusiedlung: Neukissing als Flüchtlingssiedlung
+  zusammenwachsen: Alt- und Neukissing wuchsen zu Gesamtgemeinde zusammen
+  einwohner_1840: 915 (fast ausschließlich von Landwirtschaft lebend)
+  einwohner_1939: 1665
+  einwohner_modern: über 11.600
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 299-kissing/043
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Henry Kissinger
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Kissing | Wikipedia
+EIGENSCHAFTEN:
+  beruf: ehemaliger US-Außenminister
+  namenherkunft_falsch: Name ist NOT vom altbayerischen Kissing abgeleitet, sondern vom fränkischen Kissingen (heute Bad Kissingen)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+

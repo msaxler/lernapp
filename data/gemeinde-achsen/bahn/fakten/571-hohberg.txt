@@ -1,0 +1,708 @@
+ID: 571-hohberg/001
+ENTITÄT: ort
+BEZEICHNUNG: Hohberg
+FACETTE: LAGE | GESCHICHTE | POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  lage_region: Ortenaukreis, Baden-Württemberg
+  lage_detail: Westhang des Schwarzwalds am Rand der Oberrheinischen Tiefebene
+  entfernung_zu_offenburg: ca. 8 km südlich
+  ortsteile: Diersburg, Hofweier, Niederschopfheim
+  grenzend_an: Offenburg (nördlich/nordöstlich), Berghaupten (östlich), Oberschopfheim und Friesenheim (südlich), Höfen, Schutterwald, Ichenheim, Neuried (westlich)
+  gegründet: 1973-01-01
+  gemeindeform: Einheitsgemeinde ohne Ortschaftsverfassung
+  verwaltungssitz: Hofweier
+  verwaltungsgemeinschaft_seit: 1974-06-19 mit Offenburg, Durbach, Ortenberg
+  namensherkunft: Nach kleiner Erhebung zwischen den drei Ortsteilen, von allen sichtbar
+  einwohner_2024: 8465
+  einwohner_2022: 8331
+  einwohner_2011: 7892
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 571-hohberg/002
+ENTITÄT: ortsteil
+BEZEICHNUNG: Diersburg
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Diersburg
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  lage: Zwischen ersten Bergen des Schwarzwalds
+  zinken: Beim Schloss, Burggraben, Molkensumpf, Ruhbühl
+  hoefen: Meierhof, Schucken- und Fegerhof
+  einwohner_2024: 1642
+  erstmals_erwaehnt: 1257 als Tiersperg in Straßburger Urkunde
+  burg_urkundlich_erstmals: 1197 als "Stein zu Tiersperg"
+  fruehe_herrscher: Ritter von Geroldseck
+  herrscher_ab_1279: Ritter von Schwarzenberg
+  herrscher_ab_14_jh: Markgrafschaft Baden
+  wasserschloss_erwaehnt: 1393
+  wasserschloss_zerstoert: nach 1488
+  herrscher_ab_1455: Roeder (Familie; später Roeder von Diersburg)
+  brand_datum: 2022-08-02
+  brand_schaeden: 6 Häuser zerstört im historischen Ortskern
+  brand_beschreibung: Verheerender Großbrand
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/003
+ENTITÄT: ortsteil
+BEZEICHNUNG: Hofweier
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Hofweier
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  lage: Vorgebirgszone der Oberrheinischen Tiefebene
+  gehoefte: Marienhof
+  wohnplaetze: Schwatterloch
+  einwohner_2024: 3631
+  erstmals_erwaehnt: 1101 in Kloster-Alpirsbach-Urkunde
+  fruehe_herrscher: Zähringer (Grafen der Ortenau)
+  herrscher_ab_1218: Ritter von Geroldseck (nach Aussterben Zähringer)
+  herrscher_ab_1423: Hummel von Stauffenberg
+  wasserschloesser: Wasserschloss Hofweier (Obere Burg), Wasserschloss Binzburg
+  herrscher_ab_1530: Ritter von Bach (Badener Markgrafen untertänig)
+  verwaltungssitz: Gemeinde Hohberg
+  umbenannt: 1972-05-03 (von Hofweier zu Hohberg)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/004
+ENTITÄT: ortsteil
+BEZEICHNUNG: Niederschopfheim
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Niederschopfheim
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  lage: Vorgebirgszone der Oberrheinischen Tiefebene
+  gehoefte: Hexenmühle (Deckersche Mühle)
+  einwohner_2024: 3192
+  erstmals_erwaehnt_als: 777 als Scofhaim im Testament Fulrads, Abt Saint-Denis
+  anmerkung_scofhaim: Scofhaim damals auch Oberschopfheim
+  separation_oberschopfheim: 1289 (Niderenschopfheim dann bezeugt)
+  fruehe_besitzer: Widonen (schenkten an Fulrad), Saint-Denis, Kloster Honau, Ettenheimmünster, Hohenburg
+  ortsherrschaft_12_13_jh: Bischöfe von Straßburg
+  herrscher_1479_1538: Ritter von Bach
+  georg_von_bach_† : 1538, hielt Ort bei Katholizismus in Reformationszeit
+  georg_von_bach_grabmal: außen Heilig-Kreuz-Kirche Offenburg (Christoph von Urach)
+  letzte_adelsfamilie: Herren von Frankenstein
+  bahnhof_vorhanden: Ja, aber kein Personenverkehr aktuell
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/005
+ENTITÄT: betrieb
+BEZEICHNUNG: Huber-Mühle
+FACETTE: WIRTSCHAFT | ALLTAG
+QUELLE: https://hohberg.de/mitteilung/Buergermeister-besucht-Huber-Muehle-Tradition-modernste-Technik-und-regionale-Wertschoepfung-article2441 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  betriebsart: Mühle mit Nudelproduktion, Flammkuchenherstellung, Müsliproduktion, Mehlherstellung
+  geschaeftsfuehrung: Josef Löffel, Ilona Bürgi
+  charakter: Traditionsreicher Familienbetrieb
+  flammkuchen_tagesproduktion: 10000 (Zwei-Schicht-Betrieb)
+  flammkuchen_personal_pro_schicht: 2-3 Personen zur Überwachung
+  glutenfreie_produkte: Ja (eigenständige Anlage)
+  muesli_produktion_art: Vertikal über mehrere Stockwerke
+  muesli_tagesproduktion: bis zu 800 Beutel pro Durchgang
+  mehlerzeugung_durchgaenge: 16 Durchgänge (Getreide zu Mehl)
+  getreidesilos: 21
+  qualitaetsstandards: IFS, Bio-Zertifizierung, FSC-Zertifizierung
+  qualitaetskontrolle: Digitales Überwachungssystem
+  muehlenladen: Ja (beliebt trotz Kaufzurückhaltung)
+  spezialprodukte: Proteinmehl mit langer Frische
+  beschaeftigte_festangestellte: 22
+  beschaeftigte_insgesamt: ca. 30 (mit Aushilfskräften)
+  foodtruck: Ja, Flammkuchen-Catering "Flammkuchen satt"
+  muehlenfuehrungen: Individuell möglich
+  rohstoffphilosophie: "Alles regional – wissen, was auf den Löffel kommt"
+  rohstoffbeschaffung: Von regionalen Landwirten
+  kapazitaetsprobleme: Silokapazität ausgeschöpft, Außenlager nötig
+  saisonale_engpaesse: Juli (Getreideernte), Kapazitätsgrenzen lokaler Landwirte
+  bedeutung_fuer_ort: Prägender Betrieb mit regionaler Wertschöpfung, Innovations- und Gestaltungskraft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 571-hohberg/006
+ENTITÄT: museum
+BEZEICHNUNG: Hohberger Heimatmuseum
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Niederschopfheim
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  untergebracht_in: Ehemalige Zigarrenfabrik
+  fokus: Heimatgeschichte
+  bedeutung_fuer_ort: Charakteristisches Merkmal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/007
+ENTITÄT: museum
+BEZEICHNUNG: Hohberger Bienenmuseum
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Diersburg
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  fokus: Geschichte der Imkerei
+  bedeutung_fuer_ort: Charakteristisches Merkmal, Bezug zu Ludwig Huber ("Vater der badischen Imker")
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/008
+ENTITÄT: museum
+BEZEICHNUNG: Museum (Weingut Roeder von Diersburg)
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Diersburg
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  fokus: Weinbau und Freiherren Roeder von Diersburg
+  ort: Im Weingut Roeder von Diersburg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/009
+ENTITÄT: weingut
+BEZEICHNUNG: Weingut Freiherr Roeder von Diersburg
+FACETTE: WIRTSCHAFT | FREIZEIT
+ORTSTEIL_BEZUG: Diersburg
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  betreiber: Familie Roeder von Diersburg
+  bewirtschaftet_seit: 1455 (Erwerb "Stein zu Diersburg")
+  betrieb_auch: Forstgut Philippshof
+  noch_heute_ansaessig: Ja
+  museum_vorhanden: Ja
+  bedeutung_fuer_ort: Charakteristisches Merkmal, historisches Weingut
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/010
+ENTITÄT: burg
+BEZEICHNUNG: Ruine Diersburg
+FACETTE: GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Diersburg
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  erbaut: 12./13. Jahrhundert
+  urspruengliche_besitzer: Seitenlinie der Herren von Geroldseck (Tiersberger)
+  herrscher_ab_14_jh: Geschlecht der Roeder von Diersburg (noch heute ansässig)
+  status: Erhalten (Ruine)
+  bedeutung_fuer_ort: Ausflugsziel, charakteristisches Merkmal des Ortes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/011
+ENTITÄT: wasserschloss
+BEZEICHNUNG: Wasserschloss Diersburg
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Diersburg
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  erstmals_erwaehnt: 1393
+  zerstoert_nach: 1488
+  status: Abgegangen (nicht mehr vorhanden)
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 1488
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/012
+ENTITÄT: kirche
+BEZEICHNUNG: St. Karl Borromäus
+FACETTE: RELIGION | KULTUR
+ORTSTEIL_BEZUG: Diersburg
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  pfarrgemeinde: Ja, ehemals eigenständig
+  konfession: Römisch-katholisch
+  seelsorgeeinheit: Mit Neuried und Schutterwald zusammengefasst
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/013
+ENTITÄT: kirche
+BEZEICHNUNG: St. Gallus
+FACETTE: RELIGION | KULTUR
+ORTSTEIL_BEZUG: Hofweier
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  pfarrgemeinde: Ja, ehemals eigenständig
+  konfession: Römisch-katholisch
+  reformationszeit: Reformation ging vorbei
+  seelsorgeeinheit: Mit Diersburg, Niederschopfheim, Neuried und Schutterwald
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/014
+ENTITÄT: kirche
+BEZEICHNUNG: St. Brigitta
+FACETTE: RELIGION | KULTUR
+ORTSTEIL_BEZUG: Niederschopfheim
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  pfarrgemeinde: Ja, ehemals eigenständig
+  konfession: Römisch-katholisch
+  reformationszeit: Reformation ging vorbei
+  seelsorgeeinheit: Mit Diersburg, Hofweier, Neuried und Schutterwald
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/015
+ENTITÄT: kirche
+BEZEICHNUNG: Des guten Hirten
+FACETTE: RELIGION | KULTUR
+ORTSTEIL_BEZUG: Diersburg
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  konfession: Evangelisch
+  zustaendig_fuer: Diersburg, Oberschopfheim, Zunsweier
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/016
+ENTITÄT: friedhof
+BEZEICHNUNG: Friedhof der jüdischen Gemeinde
+FACETTE: RELIGION | GESCHICHTE
+ORTSTEIL_BEZUG: Diersburg
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  grundung_friedhof: 1773
+  juedische_gemeinde_gegründet: 1738
+  gemeinde_ende_19_jh: 190 Mitglieder
+  synagoge_schaendung: 1938-11-09
+  gemeinde_deportation: Oktober 1940 (letzte jüdische Bürger)
+  gedenkstaetten: Hebräischer Inschriftenstein (Synagoge-Standort), ehemaliges Judenbad
+  status_heute: Friedhof existiert noch
+  bedeutung: Erinnerung an historische jüdische Präsenz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/017
+ENTITÄT: handballverein
+BEZEICHNUNG: TuS Hofweier
+FACETTE: FREIZEIT | KULTUR
+ORTSTEIL_BEZUG: Hofweier
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung: Bundesweit bekannt
+  bundesliga_dauer: 1974-1989 ununterbrochen
+  bedeutung_fuer_ort: Überörtliche Bekanntheit, Charakteristikum des Ortes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/018
+ENTITÄT: radsportverein
+BEZEICHNUNG: Radsportverein Hofweier
+FACETTE: FREIZEIT | KULTUR
+ORTSTEIL_BEZUG: Hofweier
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  veranstalter: "Rund um den Kirchberg" (Rennen)
+  event_seit: 1961 erstmals, danach jährlich
+  ueberregionale_beliebtheit: Ja
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/019
+ENTITÄT: sportverein
+BEZEICHNUNG: Sportverein Niederschopfheim
+FACETTE: FREIZEIT | KULTUR
+ORTSTEIL_BEZUG: Niederschopfheim
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  veranstalter: "Hohberger Hallenmaster" (Sportereignis)
+  event_seit: 1975 erstmals, danach jährlich
+  event_bedeutung: Fester Bestandteil Kalender Sportereignisse Ortenau und darüber hinaus
+  ueberregionale_beliebtheit: Ja
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/020
+ENTITÄT: sportereignis
+BEZEICHNUNG: Rund um den Kirchberg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Hofweier
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  veranstalter: Radsportverein Hofweier
+  seit: 1961 erstmals, danach jährlich
+  ueberregionale_beliebtheit: Ja
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/021
+ENTITÄT: sportereignis
+BEZEICHNUNG: Hohberger Hallenmaster
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Niederschopfheim
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  veranstalter: Sportverein Niederschopfheim
+  seit: 1975 erstmals, danach jährlich
+  bedeutung: Fester Bestandteil Kalender Sportereignisse Ortenau und darüber hinaus
+  ueberregionale_beliebtheit: Ja
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/022
+ENTITÄT: buergermeister
+BEZEICHNUNG: Andreas Heck
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  amtsantrittsjahr: 2021
+  partei: CDU
+  amtszeit: seit 2021
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 571-hohberg/023
+ENTITÄT: buergermeister
+BEZEICHNUNG: Klaus Jehle
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  amtsjahre: 1997-2021
+  ehrenbürgerschaft: 2021
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1997
+GUELTIG_BIS: 2021
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 571-hohberg/024
+ENTITÄT: buergermeister
+BEZEICHNUNG: Hermann Löffler
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  amtsjahre: 1981-1997
+  ehrenbürgerschaft: 1997
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1981
+GUELTIG_BIS: 1997
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 571-hohberg/025
+ENTITÄT: buergermeister
+BEZEICHNUNG: Michael Bayer
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  amtsjahre: 1973-1981
+  ehrenbürgerschaft: 1981
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1973
+GUELTIG_BIS: 1981
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 571-hohberg/026
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Christina Obergföll
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  berufsfeld: Sport (Speerwurf)
+  titel: Ehemalige Speerwurf-Weltmeisterin
+  wohnort: Gemeinde Hohberg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/027
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Lucia Morelli
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  berufsfeld: Sport (Boxen)
+  titel: Ehemalige Box-Weltmeisterin
+  wohnort: Gemeinde Hohberg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/028
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Friederike Brion
+FACETTE: GESCHICHTE | KULTUR
+ORTSTEIL_BEZUG: Diersburg
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung: Goethes Sessenheimer Jugendliebe
+  verbindung_diersburg: Hielt sich für einige Monate in Familie von Pfarrer Marx auf
+  pfarrer_marx_verbindung: Schwester Salome verheiratet mit Pfarrer Marx (Diersburger Pfarre, später Meißenheim)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/029
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Ludwig Huber
+FACETTE: GESCHICHTE | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1814-1887
+  titel: "Vater der badischen Imker"
+  verbindung_hohberg: Aus Hohberg
+  bedeutung_fuer_ort: Charakteristisches Merkmal mit historischer Bedeutung (Bienenmuseum)
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1814
+GUELTIG_BIS: 1887
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/030
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Eduard Riehm
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1830-1888
+  beruf: Evangelischer Theologe
+  verbindung_hohberg: Aus Hohberg
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1830
+GUELTIG_BIS: 1888
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/031
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Isaak Blum
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1833-1903
+  beruf: Pädagoge und Naturwissenschaftler
+  verbindung_hohberg: Aus Hohberg
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1833
+GUELTIG_BIS: 1903
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/032
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Hermann Ehrhardt
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1881-1971
+  beruf: Deutscher Marineoffizier und Freikorpsführer
+  verbindung_hohberg: Aus Hohberg
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1881
+GUELTIG_BIS: 1971
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/033
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Niederschopfheim
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Niederschopfheim
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  bahnstrecke: Mannheim-Basel
+  kurzbezeichnung: RNS (DB Netz AG, Richtlinie 100)
+  nebengleise_laenge: ca. 800 m
+  ausweichmöglichkeit: Eine der wenigen Ausweich-/Überholmöglichkeiten zwischen Offenburg und Freiburg
+  personenverkehr_aktuell: Nein (aktuell kein Personenverkehr)
+  altes_bahnhofsgebäude: 1994 abgetragen, Baustoffe recycelt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/034
+ENTITÄT: fernwanderweg
+BEZEICHNUNG: Badischer Weinradweg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: Landes-Radfernweg
+  verlauf: Grenzach-Wyhlen (Hochrhein) bis Laudenbach (Norden Baden-Württemberg)
+  bedeutung_weingebiete: Sieben von neun badischen Weinanbaugebieten untereinander verbunden
+  route_hohberg: Von Oberschopfheim an Diersburg vorbei, über Zunsweier nach Gengenbach
+  bedeutung_fuer_ort: Charakteristisches Merkmal, Fernwanderweg durch den Ort
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/035
+ENTITÄT: wanderweg
+BEZEICHNUNG: Ortenauer Weinpfad
+FACETTE: FREIZEIT
+QUELLE: (aus ZEUGEN, kein Quellentext)
+EIGENSCHAFTEN:
+  typ: Wanderweg
+  thema: Wein
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+---
+ID: 571-hohberg/036
+ENTITÄT: wanderweg
+BEZEICHNUNG: Breisgauer Weinweg
+FACETTE: FREIZEIT
+QUELLE: (aus ZEUGEN, kein Quellentext)
+EIGENSCHAFTEN:
+  typ: Wanderweg
+  thema: Wein
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+---
+ID: 571-hohberg/037
+ENTITÄT: wanderweg
+BEZEICHNUNG: Sagenrundweg Steinfirst
+FACETTE: FREIZEIT
+QUELLE: (aus ZEUGEN, kein Quellentext)
+EIGENSCHAFTEN:
+  laenge: 19.6 km
+  typ: Themenweg
+  thema: Sagen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+---
+ID: 571-hohberg/038
+ENTITÄT: radweg
+BEZEICHNUNG: Oberrhein Römerradweg
+FACETTE: FREIZEIT
+QUELLE: (aus ZEUGEN, kein Quellentext)
+EIGENSCHAFTEN:
+  laenge: 200 km
+  thema: Römer/Geschichte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.5
+---
+ID: 571-hohberg/039
+ENTITÄT: see
+BEZEICHNUNG: Baggersee
+FACETTE: FREIZEIT | LAGE
+ORTSTEIL_BEZUG: Niederschopfheim
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  beliebtheit: Überregional bekannt
+  wasserqualität_messung_2014: Note "ausgezeichnet" (EU-Prüfung)
+  bedeutung_fuer_ort: Charakteristisches Merkmal, Ausflugsziel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/040
+ENTITÄT: antike_stätte
+BEZEICHNUNG: Römische Straßenstation
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG: Niederschopfheim
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  lage: Auf Niederschopfheimer Gemarkung ostwärts der Bundesautobahn A5
+  beschreibung: Reste einer römischen Straßenstation
+  zeitraum: Antike (C2.., 2. Jahrhundert)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 571-hohberg/041
+ENTITÄT: brand
+BEZEICHNUNG: Diersburger Großbrand 2022
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Diersburg
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  datum: 2022-08-02
+  verursachte_schaeden: 6 Häuser zerstört
+  ort: Historischer Ortskern Diersburg
+  beschreibung: Verheerender Großbrand
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/042
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen Hohberg
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  blasonierung: "In Grün eine goldene, gestürzte Triquetra"
+  motiv_herkunft: Kapitell einer in Niederschopfheim gefundenen Säule
+  symbolik: Symbolisiert die drei Ortsteile
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 571-hohberg/043
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Duppigheim
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  land: Frankreich (Elsass)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 571-hohberg/044
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Eschau
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  land: Frankreich (Elsass)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 571-hohberg/045
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Goxwiller
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  land: Frankreich (Elsass)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 571-hohberg/046
+ENTITÄT: sporthalle
+BEZEICHNUNG: Sporthalle Niederschopfheim
+FACETTE: INFRA | FREIZEIT
+ORTSTEIL_BEZUG: Niederschopfheim
+QUELLE: https://hohberg.de/mitteilung/Zukunft-gestalten-Herausforderungen-annehmen-4-Hohberger-Unternehmenstreffen-staerkt-den-Dialog-zwischen-Wirtschaft-und-Politik-article2466 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  neubau: Ja
+  eroeffnung: Vor wenigen Wochen (November 2026)
+  bedeutung: Elementare Investition in die Zukunft der Gemeinde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/047
+ENTITÄT: kindertagesstaette
+BEZEICHNUNG: Kindertagesstätte Vogelsang
+FACETTE: INFRA
+QUELLE: https://hohberg.de/mitteilung/Zukunft-gestalten-Herausforderungen-annehmen-4-Hohberger-Unternehmenstreffen-staerkt-den-Dialog-zwischen-Wirtschaft-und-Politik-article2466 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  neubau: Ja
+  gruppen: 6
+  beschreibung: Modern und bedarfsgerecht gestaltete Räumlichkeiten
+  bedeutung: Elementare Investition in die Zukunft der Gemeinde, Unterstützung Familien und Fachkräfte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/048
+ENTITÄT: sportkomplex
+BEZEICHNUNG: Sportcampus Niederschopfheim
+FACETTE: FREIZEIT | INFRA
+ORTSTEIL_BEZUG: Niederschopfheim
+QUELLE: https://hohberg.de/mitteilung/Zukunft-gestalten-Herausforderungen-annehmen-4-Hohberger-Unternehmenstreffen-staerkt-den-Dialog-zwischen-Wirtschaft-und-Politik-article2466 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ausstattung: Sporthalle, Foyer für Veranstaltungen
+  funktion: Veranstaltungsort für kommunale Treffen, Netzwerken
+  bedeutung: Zentrale Sporteinrichtung der Gemeinde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 571-hohberg/049
+ENTITÄT: bundesstraße
+BEZEICHNUNG: Bundesstraße 3
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  verlauf: Buxtehude–Weil am Rhein
+  bedeutung: Anbindung an überregionales Straßennetz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 571-hohberg/050
+ENTITÄT: gebäude
+BEZEICHNUNG: Goethehaus
+FACETTE: KULTUR | GESCHICHTE
+ORTSTEIL_BEZUG: Diersburg
+QUELLE: https://de.wikipedia.org/wiki/Hohberg | Wikipedia
+EIGENSCHAFTEN:
+  bemerkung: Obwohl Goethe nie selbst in Diersburg war
+  verbindung_zu_goethe: Friederike Brion (Goethes Sessenheimer Jugendliebe) hielt sich hier auf
+  verbindung_pfarrer: Familie von Pfarrer Marx (Schwester Salome mit Marx verheiratet; Marx betreute Diersburger Pfarre)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8

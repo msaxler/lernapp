@@ -1,984 +1,1035 @@
 ENTITÄT: ort
-BEZEICHNUNG: Bruchsal
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+FACETTE: LAGE | LANDSCHAFT
 EIGENSCHAFTEN:
-  erste_urkundliche_erwahnung: Bruohsella
-  erste_urkundliche_erwahnung_jahr: 976
-  bedeutung_name: Herrenhof im Sumpf
-  erste_nennung_als_stadt_oppidum: 1248
-  gehoert_zum_hochstift_speyer: 1056-1803
-  zerstoerung_pfaelzischer_erbfolgekrieg: 1689
-  badischer_besitz_ab: 1803
-  grosse_kreisstadt_ab: 1956
-  bombenangriff_1945_zerstoerung_prozent: 80
-  bombenangriff_1945_tote: über 1000
-  wiederaufbau_abgeschlossen: 1975
-  ueberschreitet_40000_einwohner: 1994
-  archaeologische_besiedlung: Michelsberger Kulturkreis (mehrere tausend Jahre)
-GUELTIG_AB: 976
+  lage: westlicher Rand des Kraichgaus
+  entfernung_zu_karlsruhe: "ca. 20 km nördlich"
+  gewässer: Saalbach (Nebenfluss des Rheins)
+  nachbarregion: Oberrheinische Tiefebene
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: ortsteil
-BEZEICHNUNG: Helmsheim
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+ENTITÄT: ort
+FACETTE: GESCHICHTE | IDENTITÄT
 EIGENSCHAFTEN:
-  erste_urkundliche_erwahnung: 769, 770
-  alter_ab_2019: 1250 Jahre
-GUELTIG_AB: 769
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  erste_urkundliche_erwahnung: 976
+  name_bei_erwahnung: "Bruohsella (=Herrenhof im Sumpf)"
+  anlass_erwahnung: Kaiser Otto II. stellte im Königshof eine Urkunde zugunsten des Klosters St. Bavo in Gent aus
+  erste_erwahnung_als_stadt: 1248
+  gründung_als_stadt_beschreibung: "in einer Urkunde erstmals als oppidum (=Stadt) bezeichnet"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 976
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.98
 
 ---
 
-ENTITÄT: ortsteil
-BEZEICHNUNG: Heidelsheim
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+ENTITÄT: ort
+FACETTE: GESCHICHTE | IDENTITÄT
 EIGENSCHAFTEN:
-  erste_urkundliche_erwahnung: 769, 770
-GUELTIG_AB: 769
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  bedeutendes_historisches_ereignis: "Friede von Bruchsal"
+  jahr: 1002
+  ereignis_beschreibung: "Am Remigiustag (1. Oktober) nimmt Kaiser Heinrich II. hier die Unterwerfung seines Rivalen Hermann von Schwaben entgegen"
+  niederschlag_in_geschichtsbuechern: true
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1002
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.98
 
 ---
 
-ENTITÄT: ortsteil
-BEZEICHNUNG: Obergrombach
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+ENTITÄT: ort
+FACETTE: GESCHICHTE | IDENTITÄT
 EIGENSCHAFTEN:
-  erste_urkundliche_erwahnung_vor_jahren_ab_2014: 1225
-  eingemeindung: 1971-1974
-GUELTIG_AB: 789
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: ortsteil
-BEZEICHNUNG: Untergrombach
+  gehörte_zu: "Hochstift Speyer"
+  zeitraum_zugehörigkeit: "1056-1803"
+  grund_zugehörigkeit: "Heinrich III. schenkt seine Besitzungen im Bruhrain samt dem Bruchsaler Königshof dem Speyerer Bischof Konrad I."
+  bedeutung_fuer_ort: "Bis zum Jahre 1803 gehört Bruchsal zum Hochstift Speyer, 1716 wird Residenzstadt"
 QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erste_urkundliche_erwahnung_vor_jahren_ab_2014: 1225
-  eingemeindung: 1971-1974
-  bauernfuehrer: Joß Fritz
-GUELTIG_AB: 789
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: ortsteil
-BEZEICHNUNG: Büchenau
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  eingemeindung: 1971-1974
-GUELTIG_AB: 1971
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+GUELTIG_AB: 1056
+GUELTIG_BIS: 1803
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.98
 
 ---
 
 ENTITÄT: bauwerk
+FACETTE: GESCHICHTE
 BEZEICHNUNG: Bergfried
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erbaut_jahr: 1358
-  erbaut_unter: Bischof Gerhard von Ehrenberg
-  superlativ: ältestes noch erhaltenes Bauwerk der Stadt
-  geburtstag_650jahre_gefeiert: 2008
+  baujahr: 1358
+  grund_bau: "unter Bischof Gerhard von Ehrenberg erbaut"
+  superlativ: "ältestes noch erhaltenes Bauwerk der Stadt"
+  beschreibung: "hat sich mit Eckbuckelquadern erhalten"
+  nutzung_heute: "seit 1987 in das moderne Bürgerzentrum eingebunden"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
 GUELTIG_AB: 1358
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Stadtkirche Unsere Liebe Frau
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  chor_grundsteinlegung: 1447
-  erste_urkundliche_erwahnung_vor_jahren_ab_2018: 750
-GUELTIG_AB: 1447
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Barockkirche St. Peter
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  bau_beginn_jahr: 1742
-  bau_plaene: Balthasar Neumann
-  vollendung_unter: Franz Christoph von Hutten
-  vollendung_jahr: 1743
-  superlativ: einziges Bruchsaler Gotteshaus, das Zweiten Weltkrieg unbeschadet überstanden hat
-GUELTIG_AB: 1742
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: kapelle
-BEZEICHNUNG: St. Lazaruskapelle
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/bilderraetsel+zur+stadtgeschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erbaut_jahr: 1780
-  funktion: Spitalkapelle
-  anlass: Bezug des danebenliegenden Krankenspitals
-GUELTIG_AB: 1780
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: schloss
-BEZEICHNUNG: Bruchsaler Schloss
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  residenz_plan: 1720
-  residenz_planer: Damian Hugo von Schönborn
-  grundsteinlegung: 1722
-  zerstoerung: 1689 (Pfälzischer Erbfolgekrieg)
-  renovierung_ab: 1904
-  renovierung_leiter: Fritz Hirsch
-  renovierung_beendigung: 1910
-  witwensitz_ab: 1806 (Markgräfin Amalie von Baden)
-  wiederaufbau_abgeschlossen: 1975
-  beletage_wiederoeffnung: 2017 (nach 14 Jahren)
-  sammlung_jan_brauer_seit: 1984
-  verwaltungssitz_seit: 2009 (Staatliche Schlösser und Gärten Baden-Württemberg)
-GUELTIG_AB: 1722
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: brunnen
-BEZEICHNUNG: Brunnen Ferdinand Keller
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/bilderraetsel+zur+stadtgeschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ort: Belvedere
-  errichtet_jahr: 1912
-  benannt_nach: Ferdinand Keller
-  anlass: Erinnerung an Wirken Ferdinand Kellers, der Bruchsaler Tradition wieder zum Leben erweckte
-GUELTIG_AB: 1912
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.98
 
 ---
 
 ENTITÄT: bauwerk
-BEZEICHNUNG: Wasserburg mit Reservoir
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+FACETTE: GESCHICHTE
+BEZEICHNUNG: Stadtkirche Unsere Liebe Frau
 EIGENSCHAFTEN:
-  erbaut_jahr: 1750
-  funktion: zentrale Wasserversorgung Schlossbereich
-  ort: heutiger Stadtgarten
-GUELTIG_AB: 1750
+  grundsteinlegung_chor: 1447
+  erste_urkundliche_erwahnung_als_kirche: 1768
+  anlass_erwahnung: "Erste urkundliche Erwähnung vor 750 Jahren"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1447
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: personlichkeit
+FACETTE: GESCHICHTE | IDENTITÄT
+BEZEICHNUNG: Joß Fritz
+EIGENSCHAFTEN:
+  beruf: "Untergrombacher Bauernführer"
+  tätigkeit: "Anführer des Bundschuh-Aufstandes"
+  aufstand_jahr: 1502
+  ergebnis_aufstand: "gescheitert"
+  bekanntheit: "Erste Bauernerhebung vor 500 Jahren"
+  bedeutung_fuer_ort: "nach Joß Fritz benannte Schule (Joß-Fritz-Schule)"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1502
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.98
+
+---
+
+ENTITÄT: bauwerk
+FACETTE: LAGE | LANDSCHAFT
+BEZEICHNUNG: Schloss Bruchsal
+EIGENSCHAFTEN:
+  baustil: Barock
+  grundsteinlegung: 1722
+  initiator: "Damian Hugo von Schönborn"
+  beschluss_zum_bau: 1720
+  planer_treppenhaus: "Balthasar Neumann (seit 1731 Bauleitung)"
+  superlativ: "eines der schönsten Barockschlösser Deutschlands"
+  beschreibung_treppenhaus: "gilt gemeinhin als eine der gelungensten Lösungen einer barocken Treppenanlage"
+  zerstörung_zweiter_weltkrieg: 1945
+  wiederaufbau_abschluss: 1975
+  nutzung_heute: "Museumsanlage"
+  bedeutung_fuer_ort: "Publikumsmagnet für zahlreiche Museumsbesucher und Kunstfreunde"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 1722
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+
+---
+
+ENTITÄT: bauwerk
+FACETTE: GESCHICHTE
+BEZEICHNUNG: St. Peter (Pfarrkirche)
+EIGENSCHAFTEN:
+  baustil: Barock
+  bauzeit: "1742-1744"
+  planer: "Balthasar Neumann nach Johann Georg Stahl"
+  architektur: "barocker Zentralbau mit Doppelturmfassade"
+  bedeutendste_kirche: true
+  superlativ: "beherrscht einen Hügel am südlichen Stadtrand"
+  besonderheit: "als einziges Bruchsaler Gotteshaus hat sie den Zweiten Weltkrieg unbeschadet überstanden"
+  nutzung: "Grablege der letzten Fürstbischöfe von Speyer"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 1742
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
 
 ---
 
 ENTITÄT: schule
+FACETTE: ALLTAG
 BEZEICHNUNG: Schönborn-Gymnasium
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gruendung_jahr: 1757
-  gruender: Franz Christoph von Hutten
-  250jaehriges_bestand_ab: 2005
-  besonderheit: gehört zu ältesten Schulen Baden-Württembergs
+  gründung: 1757
+  grund_gründung: "gegründet durch Fürstbischof Franz Christoph von Hutten"
+  gründer_information: true
+  beschreibung: "gehört zu den ältesten Schulen Baden-Württembergs"
+  jubilaeum_250_jahre: 2005
+  nutzung_gebäude: "ehemaliges fürstbischöfliches Wasserreservoir von 1750"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
 GUELTIG_AB: 1757
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+
+---
+
+ENTITÄT: klinik
+FACETTE: INFRA
+BEZEICHNUNG: Fürst-Stirum-Klinik
+EIGENSCHAFTEN:
+  gründung: 1777
+  grund_gründung: "Spitalgründung durch Damian August von Limburg-Stirum"
+  beschreibung: "originally eine Spitalanlage"
+  bedeutung_fuer_ort: "wichtige Gesundheitseinrichtung"
+  jubilaeum_100_jahre_a_bau: 2006
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1777
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: krankenhaus
-BEZEICHNUNG: Fürst-Stirum-Klinik
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+FACETTE: INFRA
+BEZEICHNUNG: Bahnlinie Heidelberg-Bruchsal-Karlsruhe
 EIGENSCHAFTEN:
-  gruendung_jahr: 1777
-  gruender: Damian August von Limburg-Stirum
-  a_bau_100jahre_ab: 2006
-GUELTIG_AB: 1777
+  eröffnung: 1843
+  bedeutung_fuer_ort: "Bruchsal erhält einen Bahnhof und ist somit an das sich ausbreitende Schienennetz angeschlossen"
+  verkehrsknotenpunkt: true
+  schnellfahrstrecke: "Verbindungskurve zur Schnellfahrstrecke Mannheim–Stuttgart"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1843
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.98
 
 ---
 
-ENTITÄT: gefaengnis
-BEZEICHNUNG: Neue Männerzuchthaus zu Bruchsal
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+ENTITÄT: bauwerk
+FACETTE: INFRA | GESCHICHTE
+BEZEICHNUNG: Justizvollzugsanstalt Bruchsal
 EIGENSCHAFTEN:
-  fertigstellung_jahr: 1848
-  baummeister: Heinrich Hübsch
-  erste_insassen: Revolutionäre der Jahre 1848/49
+  name_original: "Neues Männerzuchthaus zu Bruchsal"
+  fertigstellung: 1848
+  architekt: "Heinrich Hübsch (bekannter Baumeister)"
+  vorbild: "englisches Gefängnis in Pentonville"
+  erste_insassen: "zahlreiche Revolutionäre der Jahre 1848/49"
+  architekturliche_besonderheit: "Anstaltskirche in der Kuppel des Zentralbaus (renoviert 1989)"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
 GUELTIG_AB: 1848
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: bibliothek
-BEZEICHNUNG: Stadtbibliothek
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+FACETTE: GESCHICHTE | ALLTAG
+BEZEICHNUNG: Städtische Volksbücherei (Stadtbibliothek)
 EIGENSCHAFTEN:
-  gruendung_als_volksbuecherei: 1884
-  geschichte_125jahre_ab: 2009
+  gründung: 1884
+  beschreibung: "kann auf eine 125jährige Geschichte zurückblicken (Stand 2009)"
+  bedeutung_fuer_ort: "wichtige Bildungseinrichtung"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
 GUELTIG_AB: 1884
 IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  telekommunikation_einführung: 1889
+  beschreibung: "Nach der Erfindung des Telefons werden auch in Bruchsal die ersten Fernsprecher installiert"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1889
+IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: museum
-BEZEICHNUNG: Städtisches Museum
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+FACETTE: KULTUR
+BEZEICHNUNG: Städtisches Museum Bruchsal
 EIGENSCHAFTEN:
-  eroeffnung_jahr: 1902
+  eröffnung: 1902
+  inhalt: "dokumentiert die Historie des Bruchsaler Raumes von der Steinzeit (Michelsberger Kultur) bis zum Luftangriff vom 1. März 1945"
+  standort: "Bruchsaler Schloss"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
 GUELTIG_AB: 1902
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE | IDENTITÄT
+BEZEICHNUNG: Bombenangriff Bruchsal
+EIGENSCHAFTEN:
+  datum: "1. März 1945"
+  grund: "Zweiter Weltkrieg"
+  zerstörung_prozentsatz: "80 % der Innenstadt"
+  zerstörung_beschreibung: "nahezu vollständig zerstört"
+  todesfälle: "über 1.000 Menschen"
+  auslöser: "Feuersturm ausgelöst durch Bombardement"
+  bedeutung_fuer_ortsgeschichte: "prägende Katastrophe"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.98
+
+---
+
+ENTITÄT: ort
+FACETTE: POLITIK
+EIGENSCHAFTEN:
+  status_ernennung: "Große Kreisstadt"
+  jahr_ernennung: 1956
+  grund_ernennung: "Nach einem Jahrzehnt Wiederaufbau"
+  bedingung_vorher: "Einwohnerzahl überschritt 1955 die Grenze von 20.000"
+  gueltig_ab: "1. April 1956 (mit Inkrafttreten der baden-württembergischen Gemeindeordnung)"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1956
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
+
+---
+
+ENTITÄT: schule
+FACETTE: KULTUR
+BEZEICHNUNG: Musik- und Kunstschule Bruchsal
+EIGENSCHAFTEN:
+  gründung: 1969
+  name_original: "Jugendmusikschule"
+  jubilaeum_50_jahre: 2019
+  beschreibung: "aus der eine Vielzahl bekannter Musiker und Ensembles hervorgegangen sind"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1969
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+FACETTE: LAGE | LANDSCHAFT
+EIGENSCHAFTEN:
+  eingemeindungen: "Obergrombach, Untergrombach, Büchenau, Helmsheim, Heidelsheim"
+  eingemeindung_zeitraum: "1971-1974"
+  folge_eingemeindung: "Verfünffachung der Einwohnerzahl und Fläche"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1971
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
 ENTITÄT: museum
+FACETTE: KULTUR
 BEZEICHNUNG: Deutsches Musikautomaten-Museum
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bestand: Titanic-Orgel
-  ausstellung_2012: Untergang des Kreuzfahrtschiffes vor 100 Jahren
+  sammlung: "Jan Brauers - einzigartige Kollektion mechanischer Musikinstrumente"
+  unterkunft: "Bruchsaler Schloss"
+  jahr_eröffnung: 1984
+  bedeutung_fuer_ort: "Publikumsmagnet"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
 GUELTIG_AB: 1984
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: institution
-BEZEICHNUNG: Landesfeuerwehrschule Baden-Württemberg
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+ENTITÄT: bauwerk
+FACETTE: KULTUR
+BEZEICHNUNG: Bürgerzentrum Bruchsal
 EIGENSCHAFTEN:
-  ansaessig_ab: 1952
-  trainingszentrums_inbetriebnahme: 2000
+  einweihung: 1987
+  bauzeit: "3 Jahre"
+  standort: "Stadtmitte"
+  gelande: "ehemaliges Psycha-Frauengefängnis"
+  bedeutung_fuer_ort: "Kulturzentrum mit Theater und Veranstaltungsraum"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1987
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur
+FACETTE: BILDUNG
+BEZEICHNUNG: Landesfeuerwehrschule Baden-Württemberg
+EIGENSCHAFTEN:
+  bestand_seit: 1952
+  trainings_zentrum_inbetriebnahme: 2000
+  bauzeit_trainings_zentrum: "3 Jahre"
+  beschreibung_trainings_zentrum: "hochmodern"
+  standort: "Bruchsal"
+  bedeutung_fuer_ort: "wichtige Einrichtung für Aus- und Fortbildung"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
 GUELTIG_AB: 1952
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+FACETTE: LAGE | LANDSCHAFT
+EIGENSCHAFTEN:
+  bevölkerung: "mehr als 46.000 Einwohner"
+  rang_im_landkreis: "bevölkerungsreichste Stadt des Landkreises Karlsruhe"
+  status: "Mittelzentrum für die umliegenden Gemeinden"
+  grenzenwert_überschritten_1994: 40000
+QUELLE: https://www.bruchsal.de/informieren/stadt-bruchsal/die+stadt+bruchsal | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: brauchtum
+FACETTE: KULTUR
+BEZEICHNUNG: Bruchsaler Fasnacht
+EIGENSCHAFTEN:
+  beschreibung: "internationale Fasnachtsumzug bereitet tausenden Menschen Jahr für Jahr eine riesige Freude"
+  teilnehmer: "aus Nah und Fern zahlreiche Gruppen"
+  charakter: "5. Jahreszeit"
+  tradition: "etabliertes Brauchtum seit vielen Jahren"
+  umzuege_anzahl_2025: "57. Umzug mit ca. 85 Zugnummern"
+QUELLE: https://www.bruchsal.de/erleben/freizeit/feste+_+brauchtum | Gemeinde-Webseite
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: universitaet
-BEZEICHNUNG: International University in Germany
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+ENTITÄT: brauchtum
+FACETTE: KULTUR
+BEZEICHNUNG: Sommertagszug
 EIGENSCHAFTEN:
-  gruendung_jahr: 1998
-  standort: Gelände der ehemaligen Dragonerkaserne
-GUELTIG_AB: 1998
+  beschreibung: "traditionelles Fest und Brauch in Bruchsal"
+  termin_2026: "26. April 2026"
+QUELLE: https://www.bruchsal.de/erleben/freizeit/feste+_+brauchtum | Gemeinde-Webseite
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: schwimmbad
-BEZEICHNUNG: Erstes Bruchsaler Schwimmbad
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/bilderraetsel+zur+stadtgeschichte | Gemeinde-Webseite
+ENTITÄT: brauchtum
+FACETTE: KULTUR
+BEZEICHNUNG: Joß Fritz Fest (Untergrombach)
 EIGENSCHAFTEN:
-  erbaut_jahr: 1891
-  frauenbadbassin_hinzugefuegt_jahr: 1897
-  nachfolger_auf_gelaende: Stirumschule
-GUELTIG_AB: 1891
+  beschreibung: "Fest zu Ehren der Bauernerhebung des Joß Fritz"
+  termin_2025: "2. bis 4. August 2025"
+  ortsteil: "Untergrombach"
+QUELLE: https://www.bruchsal.de/erleben/freizeit/feste+_+brauchtum | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: brauchtum
+FACETTE: KULTUR
+BEZEICHNUNG: Reichsstadtfest (Heidelsheim)
+EIGENSCHAFTEN:
+  termin_2025: "19. bis 21. Juli 2025"
+  ortsteił: "Heidelsheim"
+  beschreibung: "Fest im historischen Ortskern"
+QUELLE: https://www.bruchsal.de/erleben/freizeit/feste+_+brauchtum | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: theater
+FACETTE: KULTUR
+BEZEICHNUNG: Badische Landesbühne
+EIGENSCHAFTEN:
+  beschreibung: "Theater mit Ensemble in Bruchsal"
+  spielort: "Bürgerzentrum (auf dem Gelände der ehemaligen Psycha)"
+  bedeutung_fuer_ort: "wichtige Kultureinrichtung"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: theater
+FACETTE: KULTUR
+BEZEICHNUNG: Exil Theater
+EIGENSCHAFTEN:
+  gründung: 2007
+  spielort_vorher: "Aula der Handelslehranstalt"
+  spielort_seit_2011: "Bahnstadt am Güterbahnhof 5"
+  platzangebot: "ca. 90 bis 189 Sitze (variabel)"
+  spielplan: "4 bis 6 Stücke jährlich"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 2007
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: theater
+FACETTE: KULTUR
+BEZEICHNUNG: Die Koralle
+EIGENSCHAFTEN:
+  gründung: 1965
+  beschreibung: "Theatergruppe führt jährlich zwei bis drei klassische und moderne Stücke auf"
+  spielstätte: "das Riff im Eggerten 47"
+  tradition: "Sommerstück als Freilichtspiel am Belvedere"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 1965
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: veranstaltungsreihe
+FACETTE: KULTUR
+BEZEICHNUNG: Bruchsaler Schlosskonzerte
+EIGENSCHAFTEN:
+  gründung: 1955
+  grund: "teilweiser Wiederaufbau des Residenzschlosses"
+  zeitraum: "September bis Mai"
+  veranstalter: "Kulturring Bruchsal e. V. (teilweise in Zusammenarbeit mit SWR)"
+  auftretende: "renommierte Musiker und hochbegabte Nachwuchskünstler der internationalen Kammermusikszene"
+  spielort: "Louis-Seize-Ambiente des Kammermusiksaals"
+  beschreibung: "seit 50 Jahren veranstaltet der Kulturring Bruchsal zusammen mit dem heutigen SWR die international renommierte Kammermusikreihe"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1955
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: orchester
+FACETTE: KULTUR
+BEZEICHNUNG: Sinfonieorchester 1837
+EIGENSCHAFTEN:
+  gründung: 1837
+  jubilaeum_175_jahre: 2012
+  bedeutung_fuer_ort: "wichtige Musikeinrichtung"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+GUELTIG_AB: 1837
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: museum
+FACETTE: KULTUR
+BEZEICHNUNG: Heimatmuseum Untergrombach
+EIGENSCHAFTEN:
+  beschreibung: "zeigt Heimatgeschichte"
+  bauwerk: "Firstsäulenständerbau aus dem 15. Jahrhundert"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: museum
+FACETTE: KULTUR
+BEZEICHNUNG: Heimatmuseum Heidelsheim
+EIGENSCHAFTEN:
+  ortsteil: "Heidelsheim"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: museum
+FACETTE: KULTUR
+BEZEICHNUNG: Graf-Kuno-Museum (Wingerthäusle)
+EIGENSCHAFTEN:
+  thema: "Graf Kuno und Bruchsaler Fasnacht"
+  bedeutung_fuer_ort: "zeigt Fasnachtstradition"
+QUELLE: https://www.bruchsal.de/erleben/freizeit/feste+_+brauchtum | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: brauchtum
+FACETTE: KULTUR
+BEZEICHNUNG: "Der Brusler Dorscht"
+EIGENSCHAFTEN:
+  beschreibung: "Lied des Bruchsalers Otto Oppenheimer"
+  charakter: "gilt als heimliche Hymne der Stadt"
+  erste_aufführung: 1901
+  verbindung_graf_kuno: "das Lied erzählt vom erfundenen Grafen Kuno"
+  stammlokal_graf_kuno: "offizielles Stammlokal des erfundenen Grafen Kuno ist der Rappen"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/bilderraetsel+zur+stadtgeschichte | Gemeinde-Webseite
+GUELTIG_AB: 1901
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: personlichkeit
+FACETTE: KULTUR
+BEZEICHNUNG: Otto Oppenheimer
+EIGENSCHAFTEN:
+  tätigkeit: "Bruchsaler Liedermacher"
+  bekanntheit: "Autor von 'Der Brusler Dorscht'"
+  lebenszeit: "1900-1978 (laut Publikation)"
+  bedeutung_fuer_ort: "kulturelle Persönlichkeit mit lokalem Einfluss"
+QUELLE: https://www.bruchsal.de/erleben/kultur/kommission-fuer-stadtgeschichte | Gemeinde-Webseite
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: platz
-BEZEICHNUNG: Otto-Oppenheimer-Platz
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/bilderraetsel+zur+stadtgeschichte | Gemeinde-Webseite
+ENTITÄT: personlichkeit
+FACETTE: GESCHICHTE
+BEZEICHNUNG: Marianne Kirchgessner
 EIGENSCHAFTEN:
-  frueherer_volksmund_name: Klein-Venedig
-  errichtung: 2011
-GUELTIG_AB: 2011
+  bekanntheit: "Bruchsaler Glasharmonikavirtuosin"
+  geburtsjubilaeum: "250. Jahrestag in 2019"
+  bedeutung_fuer_ort: "wichtige historische Persönlichkeit"
+QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+FACETTE: LAGE | LANDSCHAFT
+EIGENSCHAFTEN:
+  flugplatz: "Sonderlandeplatz"
+  standort: "westlich der Innenstadt"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: platz
-BEZEICHNUNG: Friedrichsplatz
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+ENTITÄT: wanderweg
+FACETTE: FREIZEIT
+BEZEICHNUNG: Badischer Jakobusweg
 EIGENSCHAFTEN:
-  neugestaltung_durch: Jürgen Goertz
-  einweihung_jahr: 2008
-GUELTIG_AB: 2008
+  teil: "nördlicher Teil"
+  beschreibung: "pilgerweg"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia (Zeugen)
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: platz
-BEZEICHNUNG: Europaplatzes
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+ENTITÄT: wanderweg
+FACETTE: FREIZEIT
+BEZEICHNUNG: Weinpfad Kraichgau
 EIGENSCHAFTEN:
-  lage: Bahnhof
-  neugestaltung_einweihung: 2010
-GUELTIG_AB: 2010
+  thema: "Weinbau im Kraichgau"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia (Zeugen)
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: gebaude
-BEZEICHNUNG: Friedrichspalais
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+ENTITÄT: radweg
+FACETTE: FREIZEIT
+BEZEICHNUNG: Heidelberg-Schwarzwald-Bodensee-Radweg
 EIGENSCHAFTEN:
-  erbaeuung: 2007
-  lage: Stadtmitte
-GUELTIG_AB: 2007
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: buergerzentrum
-BEZEICHNUNG: Bürgerzentrum
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einweihung_jahr: 1987
-  bauzeit_jahre: 3
-GUELTIG_AB: 1987
+  länge: 307.8
+  einheit: km
+  startpunkt: Heidelberg
+  endpunkt: Radolfzell
+  verlauf_bruchsal: "von St. Leon, Kronau und Ubstadt kommend durch Bruchsal und weiter über Gondelsheim nach Bretten"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: einkaufszentrum
-BEZEICHNUNG: Rathausgalerie
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+ENTITÄT: radweg
+FACETTE: FREIZEIT
+BEZEICHNUNG: Badische Weinradweg
 EIGENSCHAFTEN:
-  eroeffnung_jahr: 2011
-  lage: Stadtmitte
-GUELTIG_AB: 2011
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: kraftwerk
-BEZEICHNUNG: Bruchsaler Geothermiekraftwerk
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  grundsteinlegung_jahr: 2008
-  grundsteinlegung_durch: Umweltministerin Tanja Gönner
-GUELTIG_AB: 2008
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: musikschule
-BEZEICHNUNG: Musik- und Kunstschule
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gruendung_jahr: 1969
-  50jaehriges_bestand_ab: 2019
-GUELTIG_AB: 1969
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: bahnhof
-BEZEICHNUNG: Bruchsaler Bahnhof
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  eroeffnung_jahr: 1843
-  bahnlinie: Heidelberg-Bruchsal-Karlsruhe
-GUELTIG_AB: 1843
+  startpunkt: "Grenzach-Wyhlen am Hochrhein"
+  endpunkt: "Laudenbach im Rhein-Neckar-Kreis"
+  länge: 355
+  einheit: km
+  beschreibung: "verbindet sieben der neun badischen Weinanbaugebiete"
+  verlauf_bruchsal: "in großen Schleifen durch die Weinanbaugebiete von Weingarten (Baden) über die Stadtteile Obergrombach, Helmsheim und Heidelsheim nach Bruchsal und weiter über Kraichtal, Oberderdingen, Sulzfeld und Östringen"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: infrastruktur
-BEZEICHNUNG: Telefonnetz
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+FACETTE: INFRA
+BEZEICHNUNG: Bruchsal als Verkehrsknotenpunkt
 EIGENSCHAFTEN:
-  erste_fernsprecher_installation: 1889
-GUELTIG_AB: 1889
+  bahnlinien: "Mannheim–Basel (Rheintalbahn), Westbahn, Bruhrainbahn"
+  fernverkehr: "Verschiedene ICE- und IC-Züge halten in Bruchsal"
+  bundesautobahn: "Bundesautobahn 5 (Karlsruhe–Frankfurt) mit Anschlussstelle Bruchsal"
+  bundesstrassen: "Bundesstraßen 3 (Karlsruhe–Heidelberg) und 35 (Bretten–Germersheim)"
+  bedeutung_fuer_ort: "wichtiger Verkehrsknotenpunkt mit großer Innovations- und Wirtschaftskraft"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: wassertum
-BEZEICHNUNG: Spatzenturm
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/bilderraetsel+zur+stadtgeschichte | Gemeinde-Webseite
+ENTITÄT: partnerstadt
+FACETTE: POLITIK
+BEZEICHNUNG: Sainte-Menehould
 EIGENSCHAFTEN:
-  erbaut_jahr: 1721
-  ort: nördlich der Saalbach am Ostende der Viktoriastraße
-  funktion: Wassertum für Bauhofversorgung
-  zerstoerung: nach Ende des Zweiten Weltkriegs bis auf Erdgeschoss
-GUELTIG_AB: 1721
-GUELTIG_BIS: 1945
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  land: Frankreich
+  partnerschaft_seit: 1965
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 1965
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: gebaude
-BEZEICHNUNG: Bahnschlitten
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/bilderraetsel+zur+stadtgeschichte | Gemeinde-Webseite
+ENTITÄT: partnerstadt
+FACETTE: POLITIK
+BEZEICHNUNG: Cwmbran
 EIGENSCHAFTEN:
-  besonderheit: ungewöhnliche Gebäudeform
-  frueherer_standort: zwischen Rathausstraße und Oppenloch
-GUELTIG_AB: ?
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.65
+  land: Wales, Vereinigtes Königreich
+  region: "County Borough Torfaen"
+  partnerschaft_seit: 1979
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 1979
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: partnerschaft
-BEZEICHNUNG: Partnerschaft Helmsheim-Gornja Radgona
+ENTITÄT: partnerstadt
+FACETTE: POLITIK
+BEZEICHNUNG: Sainte-Marie-aux-Mines
+EIGENSCHAFTEN:
+  land: Frankreich
+  partnerschaft_seit: 1989
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 1989
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: partnerstadt
+FACETTE: POLITIK
+BEZEICHNUNG: Gornja Radgona
+EIGENSCHAFTEN:
+  land: Slowenien
+  partnerschaft_seit: 2006
 QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ortsteil_bruchsal: Helmsheim
-  partnerort: Gornja Radgona
-  partnerland: Slowenien
-  bestand_10jahre_ab: 2016
 GUELTIG_AB: 2006
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: person_historisch
-BEZEICHNUNG: Damian Hugo von Schönborn
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+ENTITÄT: partnerstadt
+FACETTE: POLITIK
+BEZEICHNUNG: Volterra
 EIGENSCHAFTEN:
-  titel: Fürstbischof
-  aktivitaet: plant und ließ neue Residenz bauen
-  planung_residenz: 1720
-  grundsteinlegung_schloss: 1722
-  todesjahr: 1743
-  alter_at_death: 66 Jahre
-GUELTIG_AB: 1720
-GUELTIG_BIS: 1743
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: person_historisch
-BEZEICHNUNG: Balthasar Neumann
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beruf: Architekt
-  werk: Plaene für Barockkirche St. Peter
-  baubeginn: 1742
-GUELTIG_AB: 1742
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: person_historisch
-BEZEICHNUNG: Franz Christoph von Hutten
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  titel: Fürstbischof
-  aktivitaet: Vollendung Schlossanlage und Peterskirche
-  gruendung: Schönborn-Gymnasium
-  gruendung_jahr: 1757
-GUELTIG_AB: 1743
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: person_historisch
-BEZEICHNUNG: Damian August von Limburg-Stirum
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  titel: Fürstbischof
-  gruendung: Spital (heute Fürst-Stirum-Klinik)
-  gruendung_jahr: 1777
-GUELTIG_AB: 1777
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: person_historisch
-BEZEICHNUNG: Markgräfin Amalie von Baden
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  aktivitaet: macht Bruchsaler Schloss zu Witwensitz
-  jahr_aktivitaet: 1806
-GUELTIG_AB: 1806
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: person_historisch
-BEZEICHNUNG: Heinrich Hübsch
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beruf: Baumeister
-  werk: Neue Männerzuchthaus zu Bruchsal
-  fertigstellung: 1848
-GUELTIG_AB: 1848
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Fritz Hirsch
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/bilderraetsel+zur+stadtgeschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  status: Ehrenbürger der Stadt Bruchsal
-  ehrung_grund: Bauleistung
-  position: Vorstand der Bezirksbauinspektion 1905-1910
-  aktivitaet: leitete Renovierung des Schlosses und der Peterskirche ab 1904
-  ehrenbuerger_ab: 1922
-GUELTIG_AB: 1905
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Ferdinand Keller
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/bilderraetsel+zur+stadtgeschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  aktivitaet: erweckte beliebte Bruchsaler Tradition wieder zum Leben
-  denkmal: Brunnen am Belvedere 1912 errichtet
-GUELTIG_AB: 1912
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: person_historisch
-BEZEICHNUNG: Joß Fritz
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beruf: Bauernführer
-  herkunft: Untergrombach
-  aktivitaet: Anführer des Bundschuh-Aufstands
-  aufstand_jahr: 1502
-  ausgang: gescheitert
-  bewegung: Bundschuhbewegung und Bauernkrieg am Oberrhein im frühen 16. Jahrhundert
-GUELTIG_AB: 1502
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Otto Oppenheimer
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/bilderraetsel+zur+stadtgeschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  werk: Der Brusler Dorscht
-  werk_status: heimliche Hymne der Stadt Bruchsal
-  werk_erstaufführung: 1901
-  erfundener_charakter: Graf Kuno
-  stammlokal_des_charakters: Der Rappen (offizielles Stammlokal)
-GUELTIG_AB: 1901
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Otto Härdle
-QUELLE: https://www.bruchsal.de/erleben/kultur/kommission-fuer-stadtgeschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  geborenheit_jahr: 1900
-  todesjahr: 1978
-  beruf: Heimatforscher
-  titel: Ehrenbürger Bruchsal
-  weitere_funktion: Karlsruher Schulrektor
-  wirkungsort: Heidelsheim
-GUELTIG_AB: 1900
-GUELTIG_BIS: 1978
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Cornelia Petzold-Schick
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  position: Oberbürgermeisterin
-  wahl_jahr: 2009
-  besonderheit: erste Frau als Oberbürgermeisterin in Bruchsals Geschichte
-GUELTIG_AB: 2009
+  land: Italien
+  partnerschaft_seit: 2008
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 2008
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: person
-BEZEICHNUNG: Marianne Kirchgessner
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+FACETTE: KULTUR
+BEZEICHNUNG: efeuCampus (Forschungsprojekt)
 EIGENSCHAFTEN:
-  beruf: Glasharmonikavirtuosin
-  ortsbezeichnung: Bruchsaler
-  geburtstag_250jahre_ab: 2019
-GUELTIG_AB: 1769
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Dr. Ute Obhof
-QUELLE: https://www.bruchsal.de/erleben/kultur/kommission-fuer-stadtgeschichte/dr-ute-obhof | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  promotion_fach: Mediävistik, Germanistik
-  universitaetsbibliothek_freiburg_taetig: 1993-1997
-  position_freiburg: Leiterin der Rara-Abteilung
-  badische_landesbibliothek_karlsruhe_taetig: bis 2025
-  position_karlsruhe: Leiterin der Handschriftenabteilung
-  spezialisierung: mittelalterliche Handschriften, Inkunabeln, wertvolle und seltene Drucke
-GUELTIG_AB: 1993
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Dr. Jürgen Treffeisen
-QUELLE: https://www.bruchsal.de/erleben/kultur/kommission-fuer-stadtgeschichte/dr-juergen-treffeisen-vorsitzender | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  position: Vorsitzender der Kommission für Stadtgeschichte
-  promotion_jahr: 1988
-  promotion_fach: mittelalterliche Geschichte
-  generallandesarchiv_karlsruhe_taetig_bis: 2025
-  position_archiv: stellvertretender Leiter
-  weitere_mitgliedschaften: Alemannisches Institut, Kommission für Geschichtliche Landeskunde Baden-Württemberg
-  lehrtaetigkeit: Universität Freiburg Historisches Seminar (Abteilung Landesgeschichte)
-GUELTIG_AB: 1988
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Prof. Dr. Konrad Dussel
-QUELLE: https://www.bruchsal.de/erleben/kultur/kommission-fuer-stadtgeschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  position: stellvertretender Vorsitzender der Kommission für Stadtgeschichte
+  gründung: 2019
+  gelande: "ehemalige Dragonerkaserne"
+  beschreibung: "Forschungsprojekt für urbane und autonome Güterlogistik mit autonomen Lieferrobotern"
+  beschreibung_ziel: "erprobt Gütertransport der Zukunft 'auf der letzten Meile'"
+  förderung: "Europäische Union und Land Baden-Württemberg"
+  bedeutung_fuer_ort: "innovatives Vorzeigeprojekt"
+QUELLE: https://www.bruchsal.de/informieren/stadt-bruchsal/die+stadt+bruchsal | Gemeinde-Webseite
 GUELTIG_AB: 2019
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: person
-BEZEICHNUNG: Steffen Maisch
-QUELLE: https://www.bruchsal.de/erleben/kultur/kommission-fuer-stadtgeschichte/steffen-maisch-stellv-vorsitzender | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+FACETTE: INFRA
+BEZEICHNUNG: Digital-Hub
 EIGENSCHAFTEN:
-  position: stellvertretender Vorsitzender der Kommission für Stadtgeschichte
-  beruf: Lehrer
-  schule: Käthe-Kollwitz-Schule in Bruchsal
-  lehrfaecher: Deutsch, Geschichte mit Gemeinschaftskunde, Ethik
-  weitere_funktion: Fachberater Regionalstelle Karlsruhe des Zentrums für Schulqualität und Lehrerbildung
-  historische_schwerpunkte: Geschichte Heidelsheims, Nationalsozialismus und Jüdische Geschichte
-GUELTIG_AB: 2019
+  standort: "Triwo-Technopark (auf dem ehemaligen Siemens-Areal)"
+  beschreibung: "eines der Zentren in Baden-Württemberg, die die Digitalisierung in Wirtschaft und Gesellschaft vorantreiben sollen"
+  bedeutung_fuer_ort: "Vorzeigeprojekt für Innovation"
+QUELLE: https://www.bruchsal.de/informieren/stadt-bruchsal/die+stadt+bruchsal | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: unternehmen
+FACETTE: ALLTAG
+BEZEICHNUNG: Volocopter
+EIGENSCHAFTEN:
+  beschreibung: "Start-up im Bereich Luftfahrt"
+  tätigkeit: "entwickelt zukunftsweisende Fluggeräte für den Personen- und Lastentransport"
+  bedeutung_fuer_ort: "innovatives Unternehmen"
+QUELLE: https://www.bruchsal.de/informieren/stadt-bruchsal/die+stadt+bruchsal | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: unternehmen
+FACETTE: ALLTAG
+BEZEICHNUNG: Durst Malz (Malzfabrik)
+EIGENSCHAFTEN:
+  tätigkeit: "produziert Malz für die Brauereiindustrie"
+  bedeutung_fuer_ort: "wichtiger Betrieb"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: person
-BEZEICHNUNG: Prof. Dr. Werner Schnatterbeck
-QUELLE: https://www.bruchsal.de/erleben/kultur/kommission-fuer-stadtgeschichte | Gemeinde-Webseite
+ENTITÄT: unternehmen
+FACETTE: ALLTAG
+BEZEICHNUNG: Weingut Klumpp
 EIGENSCHAFTEN:
-  position: Stadtrat
-  initiative: Gründung Kommission für Stadtgeschichte
-  vorsitzender_bis: 2025
-  gründung_jahr: 2019
-GUELTIG_AB: 2019
-GUELTIG_BIS: 2025
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Rainer Kaufmann
-QUELLE: https://www.bruchsal.de/erleben/kultur/kommission-fuer-stadtgeschichte/rainer-kaufmann | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beruf: Journalist
-  medienbereich: Zeitung, TV, Bücher
-  historische_schwerpunkte: Demokratiegeschichte in Bruchsal, Badische Revolution 1848/49, NS-Zeit, Nachkriegszeit
-  funktion_verein: Vorsitzender Förderverein Demokratiegeschichte in Bruchsal
-  weitere_aktivitaeten: historische Stadt- und Friedhofsführungen, Heimatkunde-TV (Geschichte und Geschichten)
-GUELTIG_AB: 2019
+  beschreibung: "Bioweinbaubetrieb mit zahlreichen Auszeichnungen"
+  bedeutung_fuer_ort: "Charakteristikum für Bruchsal"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: person
-BEZEICHNUNG: Prof. Dr. Jürgen Wacker
-QUELLE: https://www.bruchsal.de/erleben/kultur/kommission-fuer-stadtgeschichte/prof-dr-juergen-wacker | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beruf_ehemals: Chefarzt der Frauenklinik Bruchsal
-  beruf_aktuell: Gynäkologische Praxis in Bruchsal
-  weitere_funktionen: Stadtrat, Kreisrat
-  historische_schwerpunkte: Jugendzentrumsbewegung Edingen-Neckarhausen, Dr. Johann Peter Frank, historische Erklärung von Genitaler Verstümmelung
-GUELTIG_AB: 2019
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: organisation
+ENTITÄT: gremium
+FACETTE: POLITIK
 BEZEICHNUNG: Kommission für Stadtgeschichte Bruchsal
-QUELLE: https://www.bruchsal.de/erleben/kultur/kommission-fuer-stadtgeschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gruendung_jahr: 2019
-  gruender_initiator: Prof. Dr. Werner Schnatterbeck
-  vorsitzender_ab_2019: Dr. Jürgen Treffeisen
-  tradition: Nachfolger der Historischen Kommission der Stadt Bruchsal (1980-2005)
-  gremium_typ: fachliches und beratendes Gremium
-  arbeitsbereich: historische Fragestellungen und Beurteilungen für Stadt Bruchsal
-  leitung: Vorsitzender und zwei Stellvertreter
-  sitzungstyp: mehrmals im Jahr nichtöffentlich
-  oeffentlichkeitsarbeit: Vorträge und Publikationen
-  publikationsreihe: Bausteine zur Geschichte der Stadt Bruchsal und ihres Umlandes
-  zusammenarbeit: Fotofreunde Heidelsheim
+  gründung: 2019
+  grund: "Initiative des Stadtrates Prof. Dr. Werner Schnatterbeck"
+  vorsitzender_bis_2025: "Prof. Dr. Werner Schnatterbeck"
+  vorsitzender_seit_2026: "Dr. Jürgen Treffeisen"
+  stellv_vorsitzende: "Prof. Dr. Konrad Dussel, Steffen Maisch"
+  aufgabe: "fachliches und beratendes Gremium für die Stadt Bruchsal in historischen Fragen"
+  aktivitäten: "Vorträge, regelmäßige Publikationen ('Bausteine zur Geschichte der Stadt Bruchsal')"
+  kooperationen: "Fotofreunde Heidelsheim"
+QUELLE: https://www.bruchsal.de/erleben/kultur/kommission-fuer-stadtgeschichte | Gemeinde-Webseite
 GUELTIG_AB: 2019
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: organisation
+ENTITÄT: gremium
+FACETTE: POLITIK
 BEZEICHNUNG: Historische Kommission der Stadt Bruchsal
-QUELLE: https://www.bruchsal.de/erleben/kultur/kommission-fuer-stadtgeschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bestand: 1980-2005
-  nachfolger_organisation: Kommission für Stadtgeschichte Bruchsal (gegründet 2019)
+  bestand_zeitraum: "1980-2005"
+  beschreibung: "Vorgänger der heutigen Kommission für Stadtgeschichte"
+  tätigkeit: "veröffentlichte 27 Bände zu Bruchsaler Geschichte"
+QUELLE: https://www.bruchsal.de/erleben/kultur/kommission-fuer-stadtgeschichte | Gemeinde-Webseite
 GUELTIG_AB: 1980
 GUELTIG_BIS: 2005
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: veranstaltung
-BEZEICHNUNG: Sommertagszug
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/bilderraetsel+zur+stadtgeschichte | Gemeinde-Webseite
+ENTITÄT: oberbürgermeister
+FACETTE: POLITIK
+BEZEICHNUNG: Cornelia Petzold-Schick
 EIGENSCHAFTEN:
-  erwahnt_jahr: 1925
-GUELTIG_AB: 1925
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
-
----
-
-ENTITÄT: veranstaltung
-BEZEICHNUNG: Historische Schlosskonzerte
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/bilderraetsel+zur+stadtgeschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  wiederbelebung_jahr: 1922
-  wiederbelebung_anlass: 200-Jahr Feier
-  besonderheit: Musiker, Platzanweiser und Pagen treten in Rokokokostümen auf
-GUELTIG_AB: 1922
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: veranstaltung
-BEZEICHNUNG: Kammermusikreihe
+  amtszeit: "2009-2025"
+  bedeutung_fuer_ort: "erste Frau an der Verwaltungsspitze Bruchsals"
+  parteiverbindung_ab_2023: "Bündnis 90/Die Grünen"
 QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  veranstalter: Kulturring Bruchsal zusammen mit SWR
-  dauer_Jahre: 50
-  dauer_gerechnet_ab: ca. 1955
-  renommee: international renommiert
-GUELTIG_AB: 1955
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: veranstaltung
-BEZEICHNUNG: Europäischer Tag der jüdischen Kultur 2026
-QUELLE: https://www.bruchsal.de/erleben/kultur/kommission-fuer-stadtgeschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  datum: 6. September 2026
-  ort: Vinzentiussaal
-  podiumsgespräch: Prof. Johannes Ehmann und Alt-OB Bernd Doll
-  moderator: Dr. Alexander Lang
-  thema: Wo Menschen nicht mehr mahnen können, mahnen die Steine
-GUELTIG_AB: 2026
-GUELTIG_BIS: 2026
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: veranstaltung
-BEZEICHNUNG: Heimattage Baden-Württemberg
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gastgeber: Bruchsal
-  jahr: 2015
-  veranstaltungsanzahl: ca. 300
-  dauer: Januar-Dezember
-  orte: Bruchsal und Stadtteile
-GUELTIG_AB: 2015
-GUELTIG_BIS: 2015
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: veranstaltung
-BEZEICHNUNG: Landesjamboree der Pfadfinder
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 2007
-  ort: Eichelberg
-  teilnehmer: ca. 6000
-GUELTIG_AB: 2007
-GUELTIG_BIS: 2007
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: historischer_event
-BEZEICHNUNG: Friede von Bruchsal
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ereignis: Unterwerfung Hermann von Schwabens durch Heinrich II.
-  datum: 1. Oktober 1002 (Remigiustag)
-  historische_bedeutung: bedeutender geschichtlicher Ereignis
-GUELTIG_AB: 1002
-GUELTIG_BIS: 1002
+GUELTIG_AB: 2009
+GUELTIG_BIS: 2025
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: historischer_event
-BEZEICHNUNG: Zerstörung Bruchsals 1689
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
+ENTITÄT: oberbürgermeister
+FACETTE: POLITIK
+BEZEICHNUNG: Sven Weigt
 EIGENSCHAFTEN:
-  grund: Pfälzischer Erbfolgekrieg
-  zerstoerung: Stadt wird zerstört
-GUELTIG_AB: 1689
-GUELTIG_BIS: 1689
-IST_VERMUTLICH_AKTUELL: false
+  amtszeit_start: 2025
+  parteiverbindung: CDU
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 2025
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: historischer_event
-BEZEICHNUNG: Hochwasser
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/bilderraetsel+zur+stadtgeschichte | Gemeinde-Webseite
+ENTITÄT: garten
+FACETTE: FREIZEIT
+BEZEICHNUNG: Stadtgarten
 EIGENSCHAFTEN:
-  datum: 7. Mai 1931
-  ort: Prinz-Wilhelm-Straße
-GUELTIG_AB: 1931
-GUELTIG_BIS: 1931
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: historischer_event
-BEZEICHNUNG: Bombenangriff 1945
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zerstoerung_prozent: 80
-  tote: über 1000
-  bereich: Innenstadt
-GUELTIG_AB: 1945
-GUELTIG_BIS: 1945
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: historischer_event
-BEZEICHNUNG: Bundschuh-Aufstand
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel+zur+Bruchsaler+Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  fuehrer: Joß Fritz
-  herkunft_fuehrer: Untergrombach
-  datum: 1502
-  ausgang: gescheitert
-  bewegung: Bundschuhbewegung am Oberrhein im frühen 16. Jahrhundert
-GUELTIG_AB: 1502
-GUELTIG_BIS: 1502
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: musikwerk
-BEZEICHNUNG: Der Brusler Dorscht
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/bilderraetsel+zur+stadtgeschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  autor: Otto Oppenheimer
-  status: heimliche Hymne der Stadt Bruchsal
-  erste_aufführung: 1901
-  erfundener_charakter: Graf Kuno
-  stammlokal_charakter: Der Rappen
+  größe: 3
+  einheit: ha
+  gelande: "Bruchsaler Steinsberg"
+  stadt_besitzübernahme: 1877
+  gründung_als_öffentlicher_garten: 1901
+  inhalt: "seltene Bäume und Sträucher"
+  gebäude_im_garten: "Belvedere (1756 im chinesischen Stil erbaut), Reservegebäude (1750 als Wasserreservoir)"
+  denkmal: "Ferdinand-Keller-Brunnen (1912)"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
 GUELTIG_AB: 1901
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: gaststaette
-BEZEICHNUNG: Gasthaus zum Zähringer Hof / Gasthaus zum Krokodil
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/bilderraetsel+zur+stadtgeschichte | Gemeinde-Webseite
+ENTITÄT: garten
+FACETTE: FREIZEIT
+BEZEICHNUNG: Bürgerpark
 EIGENSCHAFTEN:
-  frueherer_name: Gasthaus zum Zähringer Hof
-  umbenennung_jahr: 1888
-  neuer_name: Gasthaus zum Krokodil
-  verwendung_wwi: Kriegerheim des Roten Kreuzes
-  lage_historisch: Kaiserstraße rechts neben der Stadtkirche
-  nachfolger_heute: Schuhgeschäft
-GUELTIG_AB: 1888
-IST_VERMUTLICH_AKTUELL: false
+  größe: 1.5
+  einheit: ha
+  standort: "Zentrum von Bruchsal"
+  gründung: "Ende der 1980er Jahre beim Bau des städtischen Bürgerzentrums"
+  gelande: "Areal des Alten Schlosses und der alten Strafanstalten"
+  besitz_vorher: "Land Baden-Württemberg"
+  zerstörung_geschichte: "während der Bombardierung Bruchsals am 1. März 1945 fast vollständig zerstört"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 1987
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: naturschutzgebiet
+FACETTE: LAGE | LANDSCHAFT
+BEZEICHNUNG: Ungeheuerklamm
+EIGENSCHAFTEN:
+  tiefe: "bis zu 100 m"
+  beschreibung: "Schlucht, die vom Kraichgau in den Rhein herabströmende Flüsse gegraben haben"
+  tiefe_des_durchbruchs: "bis zu 15 m in den Muschelkalk"
+  etymologie: "Bezeichnung 'ungeheuer' ist von 'groß' beziehungsweise 'tief' abgeleitet"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: naturschutzgebiet
+FACETTE: LAGE | LANDSCHAFT
+BEZEICHNUNG: Kaiserberg
+EIGENSCHAFTEN:
+  beschreibung: "Naturschutzgebiet neben dem Michaelsberg"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: gaststaette
-BEZEICHNUNG: Der Rappen
-QUELLE: https://www.bruchsal.de/erleben/kultur/stadtarchiv/bilderraetsel+zur+stadtgeschichte | Gemeinde-Webseite
+ENTITÄT: naturdenkmal
+FACETTE: LAGE | LANDSCHAFT
+BEZEICHNUNG: Kreuzhohle
 EIGENSCHAFTEN:
-  status: offizielles Stammlokal des Charakters Graf Kuno
-  referenzwerk: Der Brusler Dorscht
-GUELTIG_AB: 1901
+  bestandteil: "alte Ortsverbindung 'Alter Unteröwisheimer Weg'"
+  status_schutz: "flächenhaftes Naturdenkmal seit 2. Mai 1986"
+  vegetation: "dichter Heckenbestand, artenreiche Trockenrasen"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+GUELTIG_AB: 1986
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: schule
-BEZEICHNUNG: Käthe-Kollwitz-Schule
-QUELLE: https://www.bruchsal.de/erleben/kultur/kommission-fuer-stadtgeschichte/steffen-maisch-stellv-vorsitzender | Gemeinde-Webseite
+ENTITÄT: gipfel
+FACETTE: LAGE | LANDSCHAFT
+BEZEICHNUNG: Michaelsberg
 EIGENSCHAFTEN:
-  ort: Bruchsal
-  lehrfaecher_deutsch_geschichte_ethik: vertreten durch Steffen Maisch
-GUELTIG_AB: ?
+  höhe: 268
+  einheit: m
+  bedeutung: "Wallfahrtsort mit Michaelskapelle"
+  kultur: "Michelsberger Kultur (archäologische Funde)"
+  kirche_name: "Wallfahrtskirche"
+  kirche_erbauer: "Hensel Frosch"
+  kirche_baujahr: "15. Jahrhundert"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.7
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: gipfel
+FACETTE: LAGE | LANDSCHAFT
+BEZEICHNUNG: Rotenberg
+EIGENSCHAFTEN:
+  höhe: 215
+  einheit: m
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia (Zeugen)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: gipfel
+FACETTE: LAGE | LANDSCHAFT
+BEZEICHNUNG: Pfadberg
+EIGENSCHAFTEN:
+  höhe: 251
+  einheit: m
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia (Zeugen)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: bad
+FACETTE: FREIZEIT
+BEZEICHNUNG: Freibad Obergrombach
+EIGENSCHAFTEN:
+  beschreibung: "beliebte und viel besuchte Freizeiteinrichtung"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: bad
+FACETTE: FREIZEIT
+BEZEICHNUNG: Freibad Heidelsheim
+EIGENSCHAFTEN:
+  beschreibung: "beliebte und viel besuchte Freizeiteinrichtung"
+QUELLE: https://de.wikipedia.org/wiki/Bruchsal | Wikipedia
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  hallenbäder: true
+  beschreibung: "Frei- und Hallenbäder der Stadtwerke Bruchsal sind beliebte und viel besuchte Freizeiteinrichtungen"
+QUELLE: https://www.bruchsal.de/informieren/stadt-bruchsal/die+stadt+bruchsal | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+FACETTE: FREIZEIT
+EIGENSCHAFTEN:
+  baggerseen: true
+  beschreibung: "Baggerseen sind beliebte und viel besuchte Freizeiteinrichtungen"
+QUELLE: https://www.bruchsal.de/informieren/stadt-bruchsal/die+stadt+bruchsal | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+FACETTE: ALLTAG
+EIGENSCHAFTEN:
+  vereine_und_initiativen: 350
+  beschreibung: "mehr als 350 Vereine und Initiativen ermöglichen Freizeitgestaltung und Engagement"
+QUELLE: https://www.bruchsal.de/informieren/stadt-bruchsal/die+stadt+bruchsal | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+FACETTE: POLITIK
+EIGENSCHAFTEN:
+  fair_trade_stadt: true
+  familienfreundliche_kommune: true
+  european_energy_award: "mehrfach zertifiziert und rezertifiziert"
+QUELLE: https://www.bruchsal.de/informieren/stadt-bruchsal/die+stadt+bruchsal | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9

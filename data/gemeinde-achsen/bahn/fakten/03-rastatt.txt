@@ -1,609 +1,723 @@
 ID: 03-rastatt/001
 ENTITÄT: ort
 BEZEICHNUNG: Rastatt
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2909196 | Gemeinde-Webseite
+FACETTE: LAGE | LANDSCHAFT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  name_historisch: Rastetten
-  erste_urkundliche_erwähnung: 1084
-  erste_urkundliche_erwähnung_quelle: Handschrift des Klosters Hirsau
+  lage: Oberrheinische Tiefebene, etwa 22 km südwestlich von Karlsruhe, etwa 12 km nördlich von Baden-Baden
+  region: Baden-Württemberg
+  gewässer: Murg fließt durch Stadtgebiet, Rhein bildet Westgrenze
+  einwohner: 50195
+  einwohner_jahr: 2020
   ist_kreisstadt: true
-  grosse_kreisstadt_seit: 1956
-  lage: Herz Badens, zwischen Karlsruhe und Offenburg
-  einwohner_anzahl: über 50000, genauigkeit: "über"
-  herkunftsländer_count: 127
-  architektur_charakter: Barockstadt
-  ortsteile_count: 5
-  ortsteile: Wintersdorf, Plittersdorf, Ottersdorf, Niederbühl/Förch, Rauental
-  wahrzeichen: zwei Schlösser aus Zeit der Markgrafen von Baden-Baden
-  superlativ: größte Stadt im Landkreis Rastatt
-GUELTIG_AB: 1084
+  ist_große_kreisstadt: true
+  gueltig_ab: 1956
+GUELTIG_AB: 1956
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 03-rastatt/002
 ENTITÄT: ort
-BEZEICHNUNG: Rastatt
-QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/stadtwappen | Gemeinde-Webseite
+FACETTE: GESCHICHTE | IDENTITÄT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  name_historisch: Rastetten
-  marktrecht_jahr: 1404
-  marktrecht_verleiher: König Ruprecht von der Pfalz
-  grund_marktentwicklung: verkehrsgünstige Lage und Marktprivileg
-  markt_spezialisierung: Elsässer Wein
-GUELTIG_AB: 1404
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+  erstmalige_erwaehnung: 1084
+  erstmalige_erwaehnung_name: Rastetten
+  erstmalige_erwaehnung_quelle: Handschrift des Klosters Hirsau
+  marktrecht_verleihung: 1404
+  marktrecht_verleiher: König Ruprecht
+  beschreibung: Rastatt wurde im 18. Jahrhundert zur barocken Residenzstadt der Markgrafschaft Baden-Baden ausgebaut, war im 19. Jahrhundert eine Bundesfestung und bis ins ausgehende 20. Jahrhundert Garnisonsstadt
+GUELTIG_AB: 1084
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 03-rastatt/003
-ENTITÄT: stadtwappen
-BEZEICHNUNG: Rastatter Stadtwappen
+ENTITÄT: wappen
+BEZEICHNUNG: Stadtwappen Rastatt
+FACETTE: GESCHICHTE | IDENTITÄT
 QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/stadtwappen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  form: Schild, gespalten
-  vorderer_teil: Badisches Wappen (roter Schrägbalken auf goldenem Hintergrund)
-  vorderer_teil_bedeutung: Zugehörigkeit Rastatts zu Baden
-  hinterer_teil: Weinleiter
-  hinterer_teil_bedeutung: Verweiss auf Marktflecken Rastetten und Weinhandel
-  mundartlicher_name_weinleiter: Raste
-  funktion_weinleiter: Abseilen der Fässer vom Wagen in Weinkeller
+  beschreibung: gespalten, vorne badischer roter Schrägbalken auf goldenem Hintergrund, hinten goldene Weinleiter auf rotem Hintergrund
   genehmigung_jahr: 1895
-  unterbrochen_periode: Drittes Reich und Gleichschaltung der Länder
-  ersatz_periode: Wappenbild nur Weinleiter (ohne offizielle Genehmigung)
-  wiedereinführung_entscheidung_jahr: 1995
-  wiedereinführung_entscheidung_datum: 18. Dezember 1995
-  wiedereinführung_abstimmung: einstimmig beschlossen Gemeinderat
-  grund_wiedereinführung: Erinnerung an demokratische Verpflichtung der Stadt Rastatt
+  neubestätigung_jahr: 1995
+  namensherkunft: Weinleiter wird mundartlich "Raste" genannt, spielt auf Marktflecken Rastetten an
+  bedeutung_fuer_ort: verweist auf Rastatts historische Rolle als Umschlagplatz im oberrheinischen Weinhandel und auf Zugehörigkeit zu Baden
 GUELTIG_AB: 1895
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 03-rastatt/004
-ENTITÄT: kirche
-BEZEICHNUNG: St. Alexander (Katholische Stadtpfarrkirche)
-ORTSTEIL_BEZUG: Rastatt
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2910324 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  grundsteinlegung_jahr: 1702
-  grundsteinlegung_auftraggeber: Markgraf Ludwig Wilhelm
-  baubeginn: 1756
-  grund_bauverzögerung: Spanischer Erbfolgekrieg (1701-1714)
-  bauverzögerung_periode: 1702-1756
-  fertigstellung_jahr: 1764
-  fertigstellung_weihe_jahr: 1764
-  weihe_markgraf: August Georg
-  besonderheit: Grabstein Baubauer Johann Peter Ernst Rohrer in Vorhalle
-GUELTIG_AB: 1702
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 03-rastatt/005
-ENTITÄT: kirche
-BEZEICHNUNG: St. Bernharduskirche
-ORTSTEIL_BEZUG: Rastatt
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2911002 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erste_urkundliche_erwähnung: 1207
-  superlativ: älteste, urkundlich erwähnte Pfarrkirche Rastatts
-  architektur_stil: hochgotischer Chor
-  beschädigungen_kriege: stark beschädigt durch Kriege des 17. Jahrhunderts
-  brand_jahr: 1689
-  brand_ereignis: überstanden Chormauern mit Resten Wandmalereien
-  umgestaltung_jahr: 1771
-  weihe_jahr: 1771
-  weihe_heiliger: Seliger Markgraf Bernhard von Baden
-  friedhofskapelle_nutzung: bis Mitte des 19. Jahrhunderts
-  friedhof_besonderheit: französische Gesandte von 1799 (ermordet) begraben
-  heute_gotteshaus: true
-  lage_grund: auf Anhöhe erbaut wegen Hochwassergefahr der Murg
-GUELTIG_AB: 1207
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 03-rastatt/006
-ENTITÄT: kirche
-BEZEICHNUNG: Klosterkirche der Franziskaner (Kirche der Unbefleckten Empfängnis Mariae)
-ORTSTEIL_BEZUG: Rastatt
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2911341 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  grundsteinlegung_jahr: 1702
-  planer: Lorenzo de Sale
-  hofbaumeister: Domenico Egidio Rossi
-  entwurf_zugeschrieben: Domenico Egidio Rossi
-  auftraggeber: Markgraf Ludwig Wilhelm von Baden
-  bauverzögerung_grund: Spanischer Erbfolgekrieg
-  weihe_jahr: 1717
-  weihe_name: Unbefleckten Empfängnis Mariae
-  verstaatlichung_jahr: 1805
-  inventar_versteigert: 1805
-  nutzung_seit_1807: evangelische Pfarrkirche
-  kloster_funktion_historisch: Wohnung für Franziskanermönche
-  mönche_herkunft: Kloster Fremersberg in Baden-Baden
-  mönche_bestimmung: von Markgraf Ludwig Wilhelm bestimmt
-  klostergebäude_historisch: Oberamt, später Landratsamt Rastatt
-  klostergebäude_heute: Pestalozzi-Schule Rastatt
-GUELTIG_AB: 1702
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 03-rastatt/007
-ENTITÄT: kirche
-BEZEICHNUNG: Schlosskirche (Hofkirche "Zum Heiligen Kreuz")
-ORTSTEIL_BEZUG: Rastatt
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2911932 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erbaut_zeitraum: 1719-1723
-  erbaut_jahr_beginn: 1719
-  erbaut_jahr_ende: 1723
-  baumeister: Johann Michael Ludwig Rohrer
-  baumeister_herkunft: Böhmen
-  baumeister_funktion: Hofbaumeister
-  auftraggeber: Markgräfin Sibylla Augusta
-  baustart_date: Februar 1720
-  baustart_ereignis: Reliquienprozession
-  wunsch_auftraggeberin: Extra schön, keineswegs schlechter als Schlosszimmer
-  bedeutung: Zeugnis barocker Frömmigkeit
-  teil_von: Zyklus von Heiligen Stätten (1717-1723, Rastatt und Förch)
-  ausstattung: original erhaltene Ausstattung und Kirchenschatz
-  grablege: Markgräfin Sibylla Augusta
-  grabstein_inschrift: BETTET / FÜR / DIE / GROSE / SÜNDERIN / AUGUSTA / MDCCXXXIII
-  grabstein_besonderheit: von Sibylla Augusta selbst gewählte Inschrift
-  nutzung_seit_1771: Piaristenschule, später Lyzeum (Gymnasiumskirche)
-  heutige_nutzung: Führungen, digitale Besuche nach Restaurierung
-GUELTIG_AB: 1719
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 03-rastatt/008
 ENTITÄT: schloss
-BEZEICHNUNG: Rastatter Residenzschloss
-ORTSTEIL_BEZUG: Rastatt
+BEZEICHNUNG: Residenzschloss Rastatt
+FACETTE: LAGE | LANDSCHAFT
+ORTSTEIL_BEZUG: Kernstadt
 QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2909196 | Gemeinde-Webseite
 EIGENSCHAFTEN:
+  ort: Kernstadt Rastatt
+  architektur_stil: Barock
+  bedeutung_fuer_ort: Wahrzeichen der Stadt, bedeutendstes Baudenkmal
   superlativ: älteste Barockresidenz am Oberrhein
-  baumeister: Domenico Egidio Rossi
-  baumeister_herkunft: Italien
-  auftraggeber: Markgraf Ludwig Wilhelm von Baden
-  auftraggeber_lebensdaten: 1655-1707
-  planung_achse: zwischen Fort Saint Louis (Elsass) und Schloss Ettlingen
-  vorbilder: Palast Ludwigs XIV. in Versailles, Stadtschloss Wiener Adel
-  ursprüngliche_zweckbestimmung: Jagdschloss
-  entscheidung_umwandlung_jahr: 1700
-  entscheidung_umwandlung_akteur: Markgraf Ludwig Wilhelm
-  entscheidung_umwandlung_beschreibung: Jagdschloss als moderne barocke Residenz ausgebaut
-  bau_jahr_beginn: 1700
-  einzug_markgraf_zeit: Herbst 1705
-  familieneinzug: Markgraf Ludwig Wilhelm mit Familie in Seitenflügel
-  tod_markgraf: Januar 1707
-  fortführung_bauarbeiten: Markgräfin Sibylla Augusta (als Regentin 20 Jahre)
-  baumeister_fortführung: Johann Michael Ludwig Rohrer
-  friedensvertrag: Rastatter Frieden (6. März 1714)
-  friedensvertrag_unterzeichner: Prinz Eugen von Savoyen, Marschall Villars
-  friedensvertrag_bedeutung: Ende Spanischer Erbfolgekrieg
-  nachfolger_markgraf: Ludwig Georg (fügte Rokoko-Elemente hinzu)
-  aussterben_baden_badener_linie: 1771
-  neue_eigentümer: Markgrafen von Baden-Durlach
-  status_nach_1771: Nebenresidenz
-  nutzung_19_jahrhundert: Festungshauptquartier
-  raum_anzahl: über 300
-  raumgröße_vergleich: größtes und schönstes Gebäude der Stadt
-  symbol: Goldener Mann (Jupiter-Statue auf Dach)
-  symbol_beschreibung: vergoldete Statue des römischen Gottes Jupiter, schleudert Blitzbündel in Richtung Feinde
-  nutzung_untergeschoss: Gedenkstätten Freiheitsbewegungen Deutschland, Militärhistorisches Museum, Amtsgericht
-  nutzung_obergeschoss: Prunkräume nach Renovierung
-  ausstattung_details: Deckenfresken italienischer Künstler, barocke Stuckaturen, Ahnensaal
-  ahnensaal_besonderheit: Stuckfiguren türkische Gefangene (Siege über Osmanen), Gemälde Vorfahren markgräfliche Familie
-  unterhalt: Land Baden-Württemberg
-  besichtigbar: Prunkräume und zwei weitere Museen
+GUELTIG_AB: 1705
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/005
+ENTITÄT: schloss
+BEZEICHNUNG: Residenzschloss Rastatt
+FACETTE: GESCHICHTE | IDENTITÄT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  grundsteinlegung: 1698
+  grundstein_leger: Markgraf Ludwig Wilhelm
+  bauzeit: 1698-1705
+  architekt: Domenico Egidio Rossi
+  einzug_erste_bewohner: Oktober 1705
+  einzug_erste_bewohner_person: Markgraf Ludwig Wilhelm von Baden-Baden
+  einzug_weiterer_bewohner_1705_mai_6: Markgraf Ludwig Wilhelm zog mit Familie in Seitenflügel
+  entwurf: Jagdschloss ab 1700 zur Residenz ausgebaut
+  vorbilder: Versailles, Wiener Adelsschloss
+  todesjahr_ludwig_wilhelm: 1707
+  nachfolgerin: Markgräfin Sibylla Augusta
+  bedeutung_ereignis_1714: Rastatter Frieden unterzeichnet (Beendigung Spanischer Erbfolgekrieg)
+  residenz_bis: 1771
+  ende_residenzprivilegien: 1771 beim Aussterben Baden-Badener Linie
+  nutzung_19jhd: Festungshauptquartier
+  raeume_gegenwart: Gedenkstätten Freiheitsbewegungen, Militärhistorisches Museum, Amtsgericht
+  erhaltung: beide Schlösser im Zweiten Weltkrieg nicht zerstört, im Original erhalten
+  sanierung_renovierung: umfangreiche Renovierungsarbeiten durchgeführt
 GUELTIG_AB: 1700
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/006
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Favorite
+FACETTE: LAGE | LANDSCHAFT
+ORTSTEIL_BEZUG: Rastatt-Förch
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Lustschloss
+  ort_stadtteil: Rastatt-Förch
+  bauzeit: 1710-1714
+  bauherrin: Markgräfin Sibylla Augusta
+  baumeister: Johann Michael Ludwig Rohrer
+GUELTIG_AB: 1710
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/007
+ENTITÄT: museum
+BEZEICHNUNG: Stadtmuseum Rastatt
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://www.rastatt.de/kultur-und-freizeit/museen-bibliotheken-und-archiv/stadtmuseum | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 1895
+  gruendung_name: Städtische Sammlungen
+  gruendung_typ: ehrenamtliche Archivkommission
+  gebäude: Vogelsches Haus (barockes Stadtpalais)
+  gebäude_ort_adresse: Herrenstraße 11
+  umzug_jahr: 1973
+  umzug_sanierung: umfassend saniert
+  modernisierung: 2003/04
+  ausstellung_dauerausstellung_1: Stadtgeschichte (barocke Stadtgründung bis Gegenwart)
+  ausstellung_dauerausstellung_2: Ur- und Frühgeschichte
+  ausstellung_besonderheit: Mammutzähne aus Röttererberg, Iffezheimer Reiter (römische Bronzestatuette)
+  bedeutung_fuer_ort: dokumentiert barocke Stadtgründung Rastatts
+GUELTIG_AB: 1895
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/008
+ENTITÄT: museum
+BEZEICHNUNG: Riedmuseum
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Ottersdorf
+QUELLE: https://www.rastatt.de/kultur-und-freizeit/museen-bibliotheken-und-archiv/riedmuseum/geschichte-des-hauses | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung_idee: 1963
+  gründung_idee_initiator: Josef Seitz (Baden-Badener Architekt)
+  grundstein_ankauf_land: 1986
+  eröffnung: 1994
+  schwerpunkt: Rheinkorrektion durch Johann Gottfried Tulla im 19. Jahrhundert
+  exposition_mittelpunkt: 6 x 2,5 Meter großes Rheinauenmodell Maßstab 1:2000
+  exposition_exponat: Einbaum aus merowingischer Zeit (Jahr 927), Schiffsbug
+  gebäude_besonderheit: historische Ölmühle, Scheune, Schweinestall, Wohnhaus
+  bauteile_eröffnung: Scheune 1994, Ölmühle 1994, Wohnhaus 2001
+GUELTIG_AB: 1994
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 03-rastatt/009
-ENTITÄT: schloss
-BEZEICHNUNG: Schloss Favorite (Lustschloss Favorite)
-ORTSTEIL_BEZUG: Rastatt-Förch
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2909196 | Gemeinde-Webseite
+ENTITÄT: museum
+BEZEICHNUNG: Kantorenhaus (Dokumentationsraum jüdische Geschichte)
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://www.rastatt.de/kultur-und-freizeit/museen-bibliotheken-und-archiv/stadtmuseum/kantorenhaus | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erbaut_zeitraum: 1710-1714
-  erbaut_von: Markgräfin Sibylla Augusta
-  baumeister: Johann Michael Ludwig Rohrer
-  baumeister_funktion: Hofbaumeister
-GUELTIG_AB: 1710
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  erbauung: 1906
+  erbauung_zusammenhang: zusammen mit benachbarter Synagoge
+  architekt: Ludwig Levi
+  nutzung_original: Wohnhaus des jüdischen Kantors und Lehrers
+  nutzung_gegenwart: Dokumentationsraum zur jüdischen Geschichte, Außenstelle Stadtmuseum
+  sanierung: 2010 aufwendig saniert
+  erhaltung_1938: im Gegensatz zur Synagoge 1938 von Zerstörungen verschont
+GUELTIG_AB: 1906
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 03-rastatt/010
-ENTITÄT: friedensvertrag
-BEZEICHNUNG: Rastatter Frieden
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2909196 | Gemeinde-Webseite
+ENTITÄT: gotteshaus
+BEZEICHNUNG: Synagoge Rastatt (erste)
+FACETTE: GESCHICHTE | IDENTITÄT
+ORTSTEIL_BEZUG: Ottersdorf
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/juedisches-leben-in-rastatt | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  jahr: 1714
-  datum: 6. März 1714
-  ort: Schloss Rastatt
-  unterzeichner_kaiser: Prinz Eugen von Savoyen
-  unterzeichner_frankreich: Marschall Villars
-  bedeutung: Ende Spanischer Erbfolgekrieg
-  beteiligte_mächte: alle europäischen Großmächte
-  dauer_konflikt_jahre: 1701-1714
-  friedenskontext: zusammen mit Friedensverträgen Utrecht (1713) und Baden (1714) Ende Spanischer Erbfolgekrieg
-  dauer_verhandlungen: viermonatig
-GUELTIG_AB: 1714
+  erbauung: 1827-1829
+  lage: Ottersdorfer Straße
+  grund_zunahme: jüdische Gemeinde wuchs nach Festungsabbau
+  nachfolgerin: 1906 neue Synagoge errichtet
+  baufälligkeit: um 1906 baufällig und zu klein
+GUELTIG_AB: 1827
+GUELTIG_BIS: 1906
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 03-rastatt/011
+ENTITÄT: gotteshaus
+BEZEICHNUNG: Synagoge Rastatt (zweite)
+FACETTE: GESCHICHTE | IDENTITÄT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/juedisches-leben-in-rastatt | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbauung: 1906
+  grundsteinlegung: 14. September 1905
+  architekt: Ludwig Levy (Karlsruhe, auch Synagogen in Baden-Baden, Kaiserslautern, Straßburg)
+  lage: Ottersdorfer Tor
+  stadt_unterstützung: Stadt stellte Grundstück zur Verfügung
+  zerstörung_datum: 10. November 1938
+  zerstörung_ereignis: Novemberpogrome
+  zerstörung_detail: von SS- und SA-Männern verwüstet und in Brand gesetzt
+GUELTIG_AB: 1906
+GUELTIG_BIS: 1938
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/012
+ENTITÄT: friedhof
+BEZEICHNUNG: Jüdischer Friedhof Rastatt
+FACETTE: GESCHICHTE | IDENTITÄT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/juedisches-leben-in-rastatt | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  anlage: 1881
+  lage_modern: Karlsruher Straße/Ecke Gerwigstraße
+  letzte_beisetzung: August 1939
+  existenz_gegenwart: noch heute erhalten
+GUELTIG_AB: 1881
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/013
+ENTITÄT: gemeinde
+BEZEICHNUNG: Jüdische Gemeinde Rastatt
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/juedisches-leben-in-rastatt | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  maessige_besiedlung: Mittelalter bis frühe Neuzeit
+  neuzeit_gruendung_welle: 16./17. Jahrhundert
+  wachstum_18jhd_grund: nach Kriegen durften sich jüdische Familien in entvölkerter Markgrafschaft niederlassen
+  wachstum_18jhd_grund_weiterer: Steuern für Landesherren
+  aktivität_18jhd_initiative: Initiative Markgräfin Sibylla Augusta
+  aktivität_18jhd_aufgabe: Finanzierung der Straßenpflasterung der Residenzstadt
+  einwohner_1829: über 60
+  einwohner_1890: ca. 250 (nach Festungsabbau)
+  mitgliedschaft_1877: Josef Altschul erstmals Bürgerausschuss
+  gremientätigkeit: bis 1933 als Bürgerausschussmitglieder und Vereinsmitglieder tätig
+  vereine: Israelitischer Kranken- und Unterstützungsverein, Jüdischer Jugendbund, jüdischer Kegelverein
+  unternehmer_1920: Kartonagenfabrik Dreyfuss & Roos, Badische Polierscheiben- und Putzwollenfabrik Groener & Bloch, Krepp- und Buntpapierfabrik Werola
+  integration: bis Ende 1920er Jahre gutes Zusammenleben
+  antisemitismus_beginn: zu Beginn 1930er Jahre Übergriffe und Hetzkampagnen
+  emigration_1930er: Emigration nach Frankreich, USA, Palästina
+  rückkehr_1940: 30 noch in Rastatt lebende Juden
+  deportation_datum: 22. Oktober 1940
+  deportation_ziel: Konzentrationslager Gurs (Südfrankreich)
+  überlebende: nur 3 von 30
+  ende: Ende der jüdischen Gemeinde 1940
+GUELTIG_AB: 1200
+GUELTIG_BIS: 1940
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/014
+ENTITÄT: ereignis
+BEZEICHNUNG: Rastatter Frieden
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  datum: 6. März 1714
+  verhandlungsdauer_monat: 4
+  krieg_beendigung: Spanischer Erbfolgekrieg
+  krieg_beteiligung: alle europäischen Großmächte seit 1701 involviert
+  ort_unterzeichnung: Rastatter Residenzschloss
+  unterzeichner_1: Prinz Eugen von Savoyen (für Kaiser)
+  unterzeichner_2: Marschall Villars (für Ludwig XIV.)
+  bedeutung_geschichte: europäische Geschichte geschrieben
+  folgefrieden_verbindung: zusammen mit Friedensverträgen von Utrecht 1713 und Baden 1714
+GUELTIG_AB: 1714
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/015
 ENTITÄT: ereignis
 BEZEICHNUNG: Rastatter Kongress
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2909196 | Gemeinde-Webseite
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
   zeitraum: 1797-1799
-  ort: Schloss Rastatt
-  zweck: Friedensverhandlungen
-  initiator: Markgraf Karl Friedrich
-  kontext: Wirtschaftsförderung Rastatt
+  verhandlungszweck: Ausführung der Beschlüsse des Friedens von Campo Formio
+  beteiligung_hauptpersonen: Napoléon Bonaparte (Frankreich), Kaiser Franz II. (Österreich)
+  verhandlungsort: Rastatter Schloss
+  tagungen_anzahl: 97
+  beteiligung: Frankreich, Preußen unter Beteiligung von Österreich
+  endegrund: Rastatter Gesandtenmord 29. April 1799
 GUELTIG_AB: 1797
 GUELTIG_BIS: 1799
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.95
 ---
-ID: 03-rastatt/012
+ID: 03-rastatt/016
 ENTITÄT: ereignis
-BEZEICHNUNG: Zerstörung Rastatts
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2909196 | Gemeinde-Webseite
+BEZEICHNUNG: Rastatter Gesandtenmord
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://de.wikipedia.org/wiki/Rastatt | Wikipedia
 EIGENSCHAFTEN:
-  jahr: 1689
-  kriegsereignis: Pfälzischer Erbfolgekrieg
-  akteur: französische Truppen
-  grad_zerstörung: fast vollständig niedergebrannt und zerstört
-  wiederaufbau: Rastatt zur Modellstadt
-  wiederaufbau_funktionalität: Residenz Markgraf Ludwig Wilhelm von Baden-Baden
+  datum: 29. April 1799 (Nachtstunden)
+  folge: Beendigung der Friedensbemühungen zwischen Frankreich und Österreich
+  beteiligung: Frankreich, Österreich
+GUELTIG_AB: 1799
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/017
+ENTITÄT: ereignis
+BEZEICHNUNG: Pfälzischer Erbfolgekrieg
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  datum: 24. August 1689
+  ereignis: Rastatt niedergebrannt von französischen Truppen
+  auswirkung: fast vollständige Zerstörung
+  folge: Wiederaufbau ab 1697
+  folge_stadtwandel: Rastatt zur Modellstadt und Residenz von Markgraf Ludwig Wilhelm von Baden-Baden
 GUELTIG_AB: 1689
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.95
 ---
-ID: 03-rastatt/013
+ID: 03-rastatt/018
 ENTITÄT: ereignis
-BEZEICHNUNG: Badische Revolution in Rastatt
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2909196 | Gemeinde-Webseite
+BEZEICHNUNG: Badische Revolution
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  jahr: 1849
-  rolle_ort: zentraler Schauplatz
-  zeitraum_ereignis: 1. bis 23. Juli 1849
-  truppenstärke: 5.500 Mann revolutionäre Truppen
-  belagerungsbefestigung: Bundesfestung Rastatt
-  gegner: Preußen
-  ausgang: Kapitulation Revolutionäre vor Preußen am 23. Juli
+  datum: 1849
+  jahr_monat: 1. bis 23. Juli 1849
+  ort_schauplatz: Bundesfestung Rastatt (zentraler Schauplatz)
+  revolutionäre_anzahl: 5.500 Mann
+  revolutionäre_einschluss: 1. bis 23. Juli
+  gegner: preußische Belagerer
+  endeweise: Kapitulation der Revolutionäre
+  bedeutung: dritten Aufstand der Badischen Revolution
+  bedeutung_symbolisierung: Bundesfestung Rastatt besonderes Symbol (für Preußen Triumpf, für badische Demokraten Ort der Niederschlagung)
+  maertyrer: 19 standrechtlich erschossene Freiheitskämpfer
 GUELTIG_AB: 1849
-GUELTIG_BIS: 1849
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.95
 ---
-ID: 03-rastatt/014
-ENTITÄT: infrastruktur
-BEZEICHNUNG: Rastatter Bundesfestung
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2909196 | Gemeinde-Webseite
+ID: 03-rastatt/019
+ENTITÄT: ereignis
+BEZEICHNUNG: Rastatter Prozesse
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zeitraum: 1946-1954
+  tribunal: Tribunal Général der französischen Militärverwaltung
+  grundlage: Kontrollratsgesetz Nr. 10
+  region_verfahren: Südwestdeutschland
+  verfahren_anzahl: etwa 20 große Strafverfahren
+  angeklagte_gesamt: zusammen mehr als 2000
+  grund: Verbrechen an Fremdarbeitern und Gefangenen in kleineren Lagern des NS-Lagersystems
+  prozesse_bis_1949: 235 Verfahren bis 1949
+  revisionsverfahren: 1949-1954 Revisionsverfahren vor Tribunal supérieur
+GUELTIG_AB: 1946
+GUELTIG_BIS: 1954
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/020
+ENTITÄT: festung
+BEZEICHNUNG: Bundesfestung Rastatt
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
   baubeginn: 1842
-  auswirkung_stadt: tiefer Einschnitt in Stadtentwicklung
-  folgen: grundlegende Veränderung Stadtbild und Stadtleben
-  folgen_behörden: Behörden ziehen weg
-  folgen_wirtschaft: wirtschaftliche Entwicklung stark eingeschränkt, stark abhängig von Militär
-  aufgabe_jahr: 1890
-  nachnutzung: größtenteils abgerissen
-  entfestigung_bedeutung: Rastatt wieder offene Stadt
-  folgen_entfestigung: Neue Industrieunternehmen, Wohlstand
+  auswirkung_stadtentwicklung: tiefgreifender Einschnitt
+  auswirkung_stadtbild: grundlegend verändert
+  auswirkung_wirtschaft: stark eingeschränkt, abhängig vom Militär
+  behördenabzug: Behörden zogen weg
+  belagerungszustand_ereignis: 1849 Revolutionsheer
+  aufgabe_entfestigung: 1890
+  nachnutzung: Rastatt wieder offene Stadt
+  folge_entfestigung: neue Industrieunternehmen siedelten sich an
 GUELTIG_AB: 1842
 GUELTIG_BIS: 1890
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 03-rastatt/015
-ENTITÄT: bahnlinie
-BEZEICHNUNG: Bahnlinie Karlsruhe-Rastatt
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2909196 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  eröffnung_datum: 1. Mai 1844
-GUELTIG_AB: 1844
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 03-rastatt/016
-ENTITÄT: bahnlinie
-BEZEICHNUNG: Bahnlinie Rastatt-Oos
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2909196 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  eröffnung_datum: 6. Mai 1844
-GUELTIG_AB: 1844
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 03-rastatt/017
-ENTITÄT: personengruppe
-BEZEICHNUNG: Mathias Schweitzer
-QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/juedisches-leben-in-rastatt | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  funktion: Hofjude, Judenschultheiß
-  gedenktafel_jahr: 1703
-  gedenktafel_ort: Innenhof Stadtmuseum
-  zeit: Mittelalter bis frühe Neuzeit
-GUELTIG_AB: 1700
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.75
----
-ID: 03-rastatt/018
-ENTITÄT: gemeinde
-BEZEICHNUNG: Jüdische Gemeinde Rastatt
-ORTSTEIL_BEZUG: Rastatt
-QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/juedisches-leben-in-rastatt | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zeit_frühe_neuzeit: vereinzelte Nachrichten jüdischer Bürger
-  zeit_18_jahrhundertwende: weniger als 10 jüdische Familien
-  grund_ansiedlung_18_jahrhundert: Entvölkerung Markgrafschaft nach verheerenden Kriegen, Steuereinkünfte für Landesherr
-  initiative_18_jahrhundert: Markgräfin Sibylla Augusta
-  aufgabe_18_jahrhundert: finanzieren Straßenpflasterung junge Residenzstadt
-  erste_synagoge_zeitraum: 1827-1829
-  erste_synagoge_adresse: Ottersdorfer Straße
-  erste_synagoge_einwohner: über 60 jüdische Einwohner (um 1827-1829)
-  josef_altschul_jahr: 1877
-  josef_altschul_besonderheit: erster jüdischer Bürger in Bürgerausschuss
-  jüdische_partizipation_bis: 1933 (Bürgerausschussmitglieder, Vereinsmitglieder)
-  jüdische_vereine: Israelitischer Kranken- und Unterstützungsverein, Jüdischer Jugendbund, Jüdischer Kegelverein
-  jüdischer_friedhof_jahr: 1881
-  jüdischer_friedhof_ort: in Nähe Rastatter Bahnhof
-  jüdischer_friedhof_letzte_beisetzung: August 1939
-  jüdischer_friedhof_existiert: heute
-  einwohner_nach_entfestigung_1890: ca. 250
-  genauigkeit_einwohner_1890: "ca."
-  neue_synagoge_jahr: 1906
-  neue_synagoge_adresse: beim Ottersdorfer Tor
-  neue_synagoge_grundsteinlegung: 14. September 1905
-  neue_synagoge_architekt: Ludwig Levy (Karlsruhe)
-  neue_synagoge_architekt_werke: auch Synagogen Baden-Baden, Kaiserslautern, Straßburg
-  neue_synagoge_grundstück_stifter: Stadt Rastatt
-  neue_synagoge_erbaut_jahr: 1906
-  unternehmen_dreyfuss_roos: Kartonagenfabrik (Muggensturm und Rastatt)
-  unternehmen_dreyfuss_roos_person: Julius Roos
-  unternehmen_groener_bloch: Badische Polierscheiben- und Putzwollenfabrik
-  unternehmen_werola: Krepp- und Buntpapierfabrik (frühe 1920er Jahre)
-  bildungsbürgerschicht: Rechtsanwälte, Ärzte (Kinder Ludwig-Wilhelm-Gymnasium)
-  handel_handwerk: jüdische Händler und Handwerker (um 1900)
-  zusammenleben_christlich_jüdisch: gut funktioniert bis Ende 1920er Jahre
-  misstöne: ab Erste-Weltkrieg-Niederlage und Weimarer Republik wirtschaftlich angespannt
-  machtergreifung_ns: März 1933
-  verschlechterung: rapide
-  judenboykott: April 1933
-  maßnahmen: antijüdische Gesetze, Verdrängung aus öffentlichem und wirtschaftlichem Leben
-  emigration: viele jüdische Familien gezwungen
-  emigration_hindernis: nicht allen offengestanden, Alte und Familiengründe
-  synagogenzerstörung_datum: 10. November 1938
-  synagogenzerstörung_ereignis: Novemberpogrome
-  synagogenzerstörung_grad: vollständig zerstört
-  synagogenzerstörung_akteur: SS- und SA-Männer
-  synagogenzerstörung_vorgehen: zunächst verwüstet, dann in Brand gesteckt
-  deportation_datum: 22. Oktober 1940
-  deportation_aktion: Deportation südwestdeutscher Juden
-  deportation_ziel: Gurs (Frankreich)
-  deportation_person_count: 30 Rastatter Juden
-  deportation_überlebende: 3 von 30
-  gemeinde_ende: 1940
-GUELTIG_AB: 1400
-GUELTIG_BIS: 1940
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 03-rastatt/019
-ENTITÄT: gebäude
-BEZEICHNUNG: Kantorenhaus
-ORTSTEIL_BEZUG: Rastatt
-QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/juedisches-leben-in-rastatt | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  historische_funktion: Wohnung Kantor jüdische Gemeinde
-  zustand_reichspogromnacht: weitgehend unbeschadet
-  heutige_nutzung: Dokumentationsraum zur jüdischen Geschichte Rastatts
-  gedenkstätte: Tafel erinnert an zerstörte Synagoge
-GUELTIG_AB: 1900
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 03-rastatt/020
-ENTITÄT: gebäude
-BEZEICHNUNG: Vogelsche Haus (Stadtmuseum)
-ORTSTEIL_BEZUG: Rastatt
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2910286 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erbaut_jahr: um 1705
-  architekt_planer: Domenico Egidio Rossi
-  frühere_nutzung: Kavaliershaus
-  museum_eröffnung_jahr: 1973
-  inhalt: barocke Stadtgründung vom ausgehenden 18. Jahrhundert bis Gegenwart
-  dauerausstellung: Stadtgeschichte (Rastatts Historie der letzten 300 Jahre)
-  sonderausstellungen: jährlich wechselnd zu stadt- und kulturgeschichtlichen Themen
-  ausstellungsstück_besonderheit: Mammutstoßzahn (aus Baggersee, viele Tausend Jahre alt)
-GUELTIG_AB: 1705
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 03-rastatt/021
-ENTITÄT: garten
-BEZEICHNUNG: Rastatter Schlossgarten (Hofgarten)
+ENTITÄT: betrieb
+BEZEICHNUNG: Mercedes-Benz AG Werk Rastatt
+FACETTE: WIRTSCHAFT | ALLTAG
 ORTSTEIL_BEZUG: Rastatt
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2911973 | Gemeinde-Webseite
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/rastatt-im-portraet | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  garten_planung_jahr: 1697
-  garten_planer: Domenico Egidio Rossi
-  garten_größe_original: relativ kleiner Ziergarten
-  erste_veränderungen: 1699/1700
-  entwurf_le_maire: nicht vollendet bis Tod Markgraf 1707
-  orangerie_neu: 1738
-  gartenerneuerung_versuch: mehrere gescheiterte Anläufe
-  gartenerneuerung_erfolg_jahr: 1772
-  gartenerneuerung_jahr_komplett: 1772
-  gartenbetrieb_einstellung: 1783
-  grund_einstellung: zu hohe Zuschüsse
-  nutzung_1783_1843: Nutz- und Ackerland
-  umbau_exerzierplatz: 1843
-  volkspark_zeitraum: 1920-1926
-  volkspark_planer: Max Laeuger (Reformarchitekt)
-  volkspark_elemente: verschiedene Gartenebenen, Heckeneinfassung, Blumenbeete, zwei Springbrunnen vor Schlossfassade
-  volkspark_bestand: vorhandene seitliche Alleen einbezogen
-  heutige_gestaltung_jahr: 1989
-  heutige_gestaltung_planer: Gunnar Martinsson (schwedischer Gartenarchitekt, Professor Technische Hochschule Karlsruhe)
-  heutige_gestaltung_elemente: Barockgarten-Elemente, Laeuger-Volkspark-Elemente, Schlossterrasse mit Springbrunnen, Rasenfläche mit seitlichen Hecken, Rosenmuseum, achteckiger Teich, baumbestandener Teil
-  historische_ausdehnung: erstreckte sich bis zur Bahnhofsanlage
-  schlossterrasse_sanierung: Mai 2014
-  schlossterrasse_veränderung: Ligusterhecken entfernt, Rundbrunnen saniert, Ruhigwasser-Zone erweitert
-  unterhalt_träger: Land Baden-Württemberg
-  zweck_historisch: Größe und Ausstattung zeigten Reichtum und Bedeutung Markgrafen
-GUELTIG_AB: 1697
+  eröffnung: 1992
+  bedeutung_fuer_ort: bedeutender Wirtschaftsstandort, wichtigster Arbeitgeber
+  produktion_start: E-Klasse (1992-1996 Erstes Modell)
+  produktion_a_klasse: 1997 in Serie, 1,1 Mio. Fahrzeuge bis 2004
+  produktion_a_klasse_generation_2: über 1 Mio. Fahrzeuge produziert
+  produktion_b_klasse: 2005 hinzugekommen
+  produktion_modelle: 3 der 5 Modelle beider Klassen in Rastatt
+  meilenstein: 16. November 2012 dreimilliontes Kompaktfahrzeug
+  spezialisierung: Kompetenzzentrum für Kompaktfahrzeuge
+GUELTIG_AB: 1992
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 03-rastatt/022
-ENTITÄT: bauwerk
-BEZEICHNUNG: Museumstor
+ENTITÄT: betrieb
+BEZEICHNUNG: Siemens Building Technologies HVAC Products
+FACETTE: WIRTSCHAFT | ALLTAG
 ORTSTEIL_BEZUG: Rastatt
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2912017 | Gemeinde-Webseite
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/rastatt-im-portraet | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erbaut_jahr: um 1705
-  funktion: trennte Schlosspark von bürgerlicher Stadt
-  ursprüngliche_zweckbestimmung: Museum für Türkenbeute des Markgrafen Ludwig Wilhelm
-  lage: am Ende der Poststraße, Eingang zum Schlossgarten
-  historische_ausstattung: großes eisernes Gitter, möglicherweise Torwache
-  kunstwerk_vor_tor: Hommage an Picasso (Brunnen)
-  kunstwerk_künstler: Jürgen Goertz (Bildhauer)
-  kunstwerk_seit: 1981
-  symbolik: trennte geladene von nicht-geladenen Besuchern
-GUELTIG_AB: 1705
+  typ: Entwicklungs- und Produktionsstandort
+  produkte: Heizungs-, Lüftungs- und Klimatechnik
+GUELTIG_AB: 2026
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 03-rastatt/023
-ENTITÄT: bauwerk
-BEZEICHNUNG: Pagodenburg
-ORTSTEIL_BEZUG: Rastatt-Förch
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2987379 | Gemeinde-Webseite
+ENTITÄT: betrieb
+BEZEICHNUNG: Getinge Deutschland GmbH (ehemals Maquet)
+FACETTE: WIRTSCHAFT | ALLTAG
+ORTSTEIL_BEZUG: Rastatt
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/rastatt-im-portraet | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  funktion: ehemaliges Teehaus der markgräflichen Familie
-  erbaut_jahr: 1722
-  baumeister: Johann Michael Ludwig Rohrer
-  baumeister_funktion: Hofbaumeister
-  lage: auf Hochterrasse der Murg
-  vorbild: Bauwerk im Park des Nymphenburger Schlosses München
-  zweck: Spielhaus für Hofkinder
-  integration: in Lust- und Nutzgarten
-  bauzeit_kommentar: mehr als sieben Jahre bis Fertigstellung
-  einweihung: Markgräfin lud Freunde und Gäste zu Gartenfesten
-  besonderheit_getränk: erste heiße Schokolade-Service (rare und kostbare Getränk)
-  veranstaltung: Wettlauf der Hofdamen
-  heutige_nutzung: Ausstellungen nationaler und internationaler Künstler in Sommermonaten
-  veranstalter: Rastatter Kunstverein
-GUELTIG_AB: 1722
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 03-rastatt/024
-ENTITÄT: unternehmen
-BEZEICHNUNG: Wagenfabrik Rastatt
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2909196 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gründung_zeitraum: 1797-1799
-  kontext: Rastatter Kongress und Wirtschaftsförderung Markgraf Karl Friedrich
-GUELTIG_AB: 1797
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.70
----
-ID: 03-rastatt/025
-ENTITÄT: unternehmen
-BEZEICHNUNG: Daimler AG Werk Rastatt
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2909196 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  eröffnung_jahr: 1997
-  bedeutung: Rastatt wurde bedeutender Standort der Automobilindustrie
-GUELTIG_AB: 1997
+  unternehmen_zugehörigkeit: Tochter des schwedischen Konzerns Getinge AB
+  tätigkeitsfeld: Medizintechnik, weltweit führend
+  gründung_rastatt: Unternehmenssitz Maquet
+  status_integration: Maquet aufgelöst, vollständig in Getinge-Konzern eingegliedert
+  markenname: Maquet dient weiterhin als Produktmarke
+GUELTIG_AB: 2026
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 03-rastatt/026
-ENTITÄT: festival
-BEZEICHNUNG: Internationale Straßentheaterfestival "tête-à-tête"
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2909196 | Gemeinde-Webseite
+ID: 03-rastatt/024
+ENTITÄT: brauerei
+BEZEICHNUNG: Brauerei Franz
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://www.rastatt.de/mein-rastatt/wohnen/wohnungsmarkt/franz-areal | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gründung_jahr: 1993
-  anlass: Abschiedsgeschenk an abziehende französische Soldaten
-  häufigkeit: jährlich (bis heute)
-  bedeutung: Highlight im Kulturkalender der Stadt
-  charakterisierung: international, Straßentheater
-GUELTIG_AB: 1993
+  gründung: 1842
+  gründung_zugehörigkeit: Pforzheimer Scheidtweiler-Gruppe
+  gebäude: historisch, unter Denkmalschutz
+  lage: an der Murg
+  bedeutung_fuer_ort: stadtbildprägend
+  nachnutzung_datum: 2025
+  nachnutzung_plan: Übergabe an REATIS Planen und Bauen GmbH & CO. KG
+GUELTIG_AB: 1842
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 03-rastatt/025
+ENTITÄT: theater
+BEZEICHNUNG: BadnerHalle
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://de.wikipedia.org/wiki/Rastatt | Wikipedia
+EIGENSCHAFTEN:
+  eröffnung: 1990
+  nutzung: Kulturveranstaltungszentrum, Theaterdarbietungen
+GUELTIG_AB: 1990
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 03-rastatt/026
+ENTITÄT: theater
+BEZEICHNUNG: Kellertheater
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://de.wikipedia.org/wiki/Rastatt | Wikipedia
+EIGENSCHAFTEN:
+  lage: Kulturforum
+GUELTIG_AB: 2026
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 03-rastatt/027
-ENTITÄT: partnerschaft
-BEZEICHNUNG: Städtepartnerschaft Orange
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2909196 | Gemeinde-Webseite
+ENTITÄT: theater
+BEZEICHNUNG: Theater in der Reithalle
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://de.wikipedia.org/wiki/Rastatt | Wikipedia
 EIGENSCHAFTEN:
-  partnerstadtland: Frankreich
-  partnerstadt_region: Provence
-  beginn_jahr: 1965
-GUELTIG_AB: 1965
+  nutzung: Theaterdarbietungen
+GUELTIG_AB: 2026
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 03-rastatt/028
-ENTITÄT: partnerschaft
-BEZEICHNUNG: Städtepartnerschaft New Britain
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2909196 | Gemeinde-Webseite
+ENTITÄT: fest
+BEZEICHNUNG: tête-à-tête (Straßentheaterfestival)
+FACETTE: KULTUR | FREIZEIT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  partnerstadtland: USA
-  partnerstadtregion: Staat/Region (unspezifiziert)
-  beginn_jahr: 1984
-GUELTIG_AB: 1984
+  erstaufführung: 1993
+  anlass: Abschiedsgeschenk an abziehende französische Soldaten
+  rhythmus: alle zwei Jahre im Frühjahr
+  nebenformat_rhythmus: Rendezvous tête-à-tête in den dazwischenliegenden Jahren im Herbst
+  bedeutung_fuer_ort: Highlight im Kulturkalender der Stadt
+GUELTIG_AB: 1993
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 03-rastatt/029
-ENTITÄT: partnerschaft
-BEZEICHNUNG: Städtepartnerschaft Fano
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2909196 | Gemeinde-Webseite
+ENTITÄT: bahnhof
+BEZEICHNUNG: Bahnhof Rastatt
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://de.wikipedia.org/wiki/Rastatt | Wikipedia
 EIGENSCHAFTEN:
-  partnerstadtland: Italien
-  beginn_jahr: 1986
-GUELTIG_AB: 1986
+  eröffnung: 1. Mai 1844
+  eröffnung_linie: Karlsruhe-Rastatt
+  nachfolgende_linie: 6. Mai 1844 Teilstrecke Rastatt-Oos
+  typ: Knotenbahnhof
+  bahnstrecken: Mannheim–Basel, Mannheim–Rastatt, Rastatt–Freudenstadt, Wintersdorf–Rastatt
+  bedeutung: Startpunkt Murgtalbahn nach Freudenstadt
+GUELTIG_AB: 1844
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 03-rastatt/030
-ENTITÄT: partnerschaft
-BEZEICHNUNG: Patenschaft Entre Rios
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2909196 | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Tunnel Rastatt
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://de.wikipedia.org/wiki/Rastatt | Wikipedia
 EIGENSCHAFTEN:
-  partnerstadtland: Brasilien
-  partnerschaftstyp: Patenschaft
-  beginn_jahr: 1988
-GUELTIG_AB: 1988
+  länge: 4270 Meter
+  röhren_anzahl: 2
+  zweck: Durchgangsverkehr Rheintalstrecke
+  anstich_baubeginn: 2016
+  ereignis_absackung: 12. August 2017 Gleisbett über fertiggestelltem östlichen Tunnel senkte sich
+  folge_absackung: mehrwöchige Streckensperrung
+  geplante_fertigstellung_original: 2022
+  geplante_fertigstellung_verzögert: voraussichtlich 2026
+GUELTIG_AB: 2016
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 03-rastatt/031
-ENTITÄT: partnerschaft
-BEZEICHNUNG: Städtepartnerschaft Ostrov
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2909196 | Gemeinde-Webseite
+ENTITÄT: ortsteil
+BEZEICHNUNG: Plittersdorf
+FACETTE: LAGE | LANDSCHAFT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  partnerstadtland: Tschechien
-  partnerstadtname_historisch: Schlackenwerth
-  beginn_jahr: 1991
-GUELTIG_AB: 1991
+  eingemeindung: 1. April 1972
+  charakteristikum_lage: rheinnahe, Teil des Ried
+  rheinübergang: Rheinfähre Plittersdorf–Seltz
+  schiffsanlegestelle: am Rhein
+GUELTIG_AB: 1972
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 03-rastatt/032
-ENTITÄT: partnerschaft
-BEZEICHNUNG: Städtepartnerschaft Woking
-QUELLE: https://www.rastatt.de/2704641_2713070_2787922_2999648_2909196 | Gemeinde-Webseite
+ENTITÄT: ortsteil
+BEZEICHNUNG: Ottersdorf
+FACETTE: LAGE | LANDSCHAFT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  partnerstadtland: England
-  rangfolge_partnerschaft: fünfte Partnerstadt
-  beginn_jahr: 2001
+  eingemeindung: 1. Dezember 1971
+  charakteristikum_lage: rheinnahe, Teil des Ried
+GUELTIG_AB: 1971
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 03-rastatt/033
+ENTITÄT: ortsteil
+BEZEICHNUNG: Wintersdorf
+FACETTE: LAGE | LANDSCHAFT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eingemeindung: 31. März 1974
+  charakteristikum_lage: rheinnahe, Teil des Ried
+GUELTIG_AB: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 03-rastatt/034
+ENTITÄT: ortsteil
+BEZEICHNUNG: Rauental
+FACETTE: LAGE | LANDSCHAFT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eingemeindung: 1. Mai 1972
+GUELTIG_AB: 1972
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 03-rastatt/035
+ENTITÄT: ortsteil
+BEZEICHNUNG: Niederbühl/Förch
+FACETTE: LAGE | LANDSCHAFT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eingemeindung: 1. Mai 1972
+  bestandteile: Dörfer Niederbühl und Förch, Schloss Favorite
+GUELTIG_AB: 1972
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 03-rastatt/036
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Orange (Frankreich)
+FACETTE: POLITIK
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung_partnerschaft: 1965
+GUELTIG_AB: 1965
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/037
+ENTITÄT: partnerstadt
+BEZEICHNUNG: New Britain (USA)
+FACETTE: POLITIK
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung_partnerschaft: 1984
+  grund: Verbindung zu Carl Schurz (Freiheitskämpfer 1848, Innenminister USA 1877-1881)
+GUELTIG_AB: 1984
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/038
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Fano (Italien)
+FACETTE: POLITIK
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung_partnerschaft: 1986
+GUELTIG_AB: 1986
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/039
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Ostrov (Tschechien, ehemals Schlackenwerth)
+FACETTE: POLITIK
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung_partnerschaft: 1991
+  gründung_patenschaft: 1969
+  grund: Markgräfin Sibylla Augusta stammte aus Schlackenwerth, heiratete 1690 Markgraf Ludwig Wilhelm
+GUELTIG_AB: 1991
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/040
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Woking (Großbritannien)
+FACETTE: POLITIK
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung_partnerschaft: 2001
 GUELTIG_AB: 2001
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/041
+ENTITÄT: patenschaft
+BEZEICHNUNG: Entre Rios (Brasilien)
+FACETTE: POLITIK
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung_patenschaft: 1988
+GUELTIG_AB: 1988
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/042
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Markgraf Ludwig Wilhelm von Baden (Türkenlouis)
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lebensjahre: 1655-1707
+  titel: Markgraf von Baden-Baden
+  herrschaft_jahre: 1677-1707
+  epitheton: Türkenlouis
+  epitheton_grund: Erfolge im Großen Türkenkrieg als kaiserlicher Feldherr
+  tätigkeit_rastatt: begründer Residenz Rastatt
+  grundsteinlegung_jagdschloss: 1698
+  umwandlung_jagdschloss_residenz: 1700 Entscheidung
+  todesjahr: Januar 1707
+  todesjahr_ort: Rastatt
+GUELTIG_AB: 1655
+GUELTIG_BIS: 1707
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/043
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Markgräfin Sibylla Augusta
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://www.rastatt.de/mein-rastatt/stadtportraet/stadtgeschichte/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  herkunftsort: Schlackenwerth (Böhmen, heute Ostrov)
+  hochzeit: 1690 mit Markgraf Ludwig Wilhelm von Baden-Baden
+  regentschaft: 1707-1727 (20 Jahre als Regentin)
+  regentschaft_grund: für noch unmündigen Sohn Ludwig Georg
+  tätigkeit_schloss_vollendung: Inneneinrichtung Residenzschloss
+  tätigkeit_schloss_erweiterung: Ergänzung Residenz durch weitere Bauten
+  tätigkeit_kunstgeschmack: außergewöhnlicher Kunstgeschmack
+  bautätigkeit: Lustschloss Favorite 1710-1714
+  kapelle_errichtung: Nachbau Kapelle Einsiedeln 1715
+  bedeutung_kulturelle_prägung: kulturell entscheidend Barockstadt geprägt
+GUELTIG_AB: 1707
+GUELTIG_BIS: 1727
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 03-rastatt/044
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Carl Schurz
+FACETTE: GESCHICHTE | IDENTITÄT
+QUELLE: https://de.wikipedia.org/wiki/Rastatt | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1829-1906
+  tätigkeit_1848: Freiheitskämpfer, führender Revolutionär bei Badisch-Pfälzischen Revolutionsarmee
+  festung_rastatt_belagerung: von Preußen belagert in Rastatt
+  festung_rastatt_flucht: Flucht aus Festung Rastatt gelang
+  emigration_ziel: Vereinigte Staaten
+  tätigkeit_usa: 1877-1881 Innenminister der USA
+GUELTIG_AB: 1829
+GUELTIG_BIS: 1906
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95

@@ -1,622 +1,542 @@
 ENTITÄT: ort
 BEZEICHNUNG: Niefern-Öschelbronn
+FACETTE: LAGE
+QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/zahlen-fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage_beschreibung: an der Pforte des nördlichen Schwarzwaldes
+  entfernung_pforzheim_km: 7
+  entfernung_stuttgart_km: 40
+  entfernung_karlsruhe_km: 30
+  bundesautobahn: A8
+  autobahn_ausfahrt: Pforzheim Ost/Niefern-Öschelbronn
+  bundesstrasse: B10
+  bahnstrecke: Karlsruhe-Stuttgart
+  landesentwicklungsachse: Karlsruhe-Pforzheim-Mühlacker
+  flughafen_stuttgart_km: 40
+  flughafen_frankfurt_km: 160
+  flughafen_rheinnuenster_soellingen_km: 60
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+FACETTE: LAGE
+QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/zahlen-fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gemarkungsflaeche_ha: 2202
+  waldflaeche_ha: 525
+  hoehe_min_m: 230
+  hoehe_max_m: 432
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+FACETTE: POLITIK
 QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/zahlen-fakten | Gemeinde-Webseite
 EIGENSCHAFTEN:
   einwohner: 12401
+  einwohner_datum: 2025-06-30
   einwohner_maennlich: 6134
   einwohner_weiblich: 6267
-  gemarkungsflaeche: 2202 ha
-  waldflaeche: 525 ha
-  hoehe_min: 230 m
-  hoehe_max: 432 m
-  haushalte: 5225
-  entfernung_pforzheim: 7 km
-  entfernung_stuttgart: 40 km
-  entfernung_karlsruhe: 30 km
-  entfernung_flughafen_stuttgart: 40 km
-  entfernung_flughafen_frankfurt: 160 km
-  entfernung_flughafen_rheinnuenster: 60 km
-  verkehrsanbindung: A8 mit Ausfahrt Pforzheim Ost, B10
-  bahnhof: ja, Strecke Karlsruhe-Stuttgart
-  beschreibung: liegt an Pforte des Nordschwarzwaldes, Landesentwicklungsachse Karlsruhe-Pforzheim-Mühlacker
-GUELTIG_AB: 2025
-IST_VERMUTLICH_AKTUELL: true
+  haushalte_gesamt: 5225
+  haushalte_niefern: 3491
+  haushalte_oeschelbronn: 1734
+IST_VERMUTUNG_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
 ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ortsgeschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  fusion_datum: 1971-08-01
+  fusion_beschreibung: freiwillige Zusammenlegung der Gemeinden Niefern und Öschelbronn
+  umbenennung_datum: 1971-11-18
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+FACETTE: ALLTAG
+QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ueber-uns | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  arbeitsplaetze: 4000
+  entwicklung_seit: 1945
+  grund_entwicklung: günstige Verkehrslage an B10, Autobahnanschluss, Bahnverbindung
+  bedeutung_fuer_ort: Industrieort mit weltgeltender Industrie
+  industriezweige: Maschinenbau, Biotechnologie, Sendetechnik, Elektrotechnik, Räumwerkzeuge, Automaten-Drehteile, Schmuckwaren
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteil
 BEZEICHNUNG: Niefern
-ORTSTEIL_BEZUG: Niefern
-QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ortsgeschichte | Gemeinde-Webseite
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Niefern-%C3%96schelbronn | Wikipedia
 EIGENSCHAFTEN:
-  erste_schriftliche_erwaehnung: 1082-1091
-  erste_erwaehnung_kontext: Schenkungsbücher Kloster Hirsau
-  namensherkunft_alt: Neuefähre (ahd. niu fara)
-  namensherkunft_neuer: keltischer Ursprung
-  besiedlung_vorgeschichte: ja
-  besiedlung_roemisch: ja
-  besiedlung_fraenkisch: ja
-  entwicklung_nach_wwii: Industrieort mit ca. 4000 Arbeitsplaetzen
-  grund_industrialisierung: guenstige Verkehrslage an B10 und Autobahnanschluss
-GUELTIG_AB: 1082
-IST_VERMUTLICH_AKTUELL: false
+  lage: im Tal der Enz
+  bevoelkerung_vorbereitung: im Vorort
+IST_VERMUTUNG_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: ort
+ENTITÄT: ortsteil
 BEZEICHNUNG: Öschelbronn
-ORTSTEIL_BEZUG: Öschelbronn
-QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ortsgeschichte | Gemeinde-Webseite
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Niefern-%C3%96schelbronn | Wikipedia
 EIGENSCHAFTEN:
-  erste_erwaehnung: 835
-  erste_erwaehnung_quelle: Lorscher Codex
-  ursprungsname: Nessenbrunn
-  ursprungsname_deutung: alemannische Sippensiedlung eines Nesso
-  spaeterer_name: Eschenbronn
-  bedeutung_name: Brunnen bei den Eschen
-  rom_gutshof: ja
-  rom_gutshof_fund_jahr: 1933
-  rom_gutshof_verbindung: mit Pforzheim und Furt bei Dürrmenz
-  kloster_besitz: Kloster Maulbronn
-  zu_wuerttemberg: 1504
-  zu_baden: 1810
-  grund_baden: napoleonische Gebietsreform
-  brueande: 1609, 1852, 1909, 1911, 1933
-  brand_1933_haeuser: 203
-  brand_1852_kirche_zerstoert: ja
-  wiederaufbau_stil: fraenkisch-alemannischer Fachwerkstil
-  krämermarkt: vierteljährlich
-GUELTIG_AB: 835
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: gemeinde_fusion
-BEZEICHNUNG: Zusammenschluss Niefern und Öschelbronn
-QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ortsgeschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  datum_fusion: 1. August 1971
-  art: freiwillig
-  umbenennungsdatum: 18. November 1971
-  neuer_name: Niefern-Öschelbronn
-GUELTIG_AB: 1971
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.98
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Kirche Niefern
-ORTSTEIL_BEZUG: Niefern
-QUELLE: https://www.niefern-oeschelbronn.de/leben-wohnen/kirchen/evangelische-kirchen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  baustil: gotisch
-  entstehung: 13. und 14. Jahrhundert
-  patronin: Maria
-  kulturdenkmalstatus: ja
-  rang_enzkreis: dritter Platz nach Kloster Maulbronn und Pfarrkirche Tiefenbronn
-  besonderheit_tonnengeweolbe: ja
-  ausstattung_lettner: ja
-  reformation_funktion: Stifts- oder Chorherrenkirche, vermutlich Filiale Pforzheimer Schlosskirche
-  malereien_chor_entdeckung: um 1900
-  malereien_thema: Ringen des Menschen um Erloesung
-  malereien_motive: Jesus mit Aposteln, Propheten AT, Martyrium Bartholomaeus, Heilstreppe, Drachenkampf Georg, Wurzel Jesse
-  sondermalerei: Schutzmantel-Madonna an Südwand
-GUELTIG_AB: 1300
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Kirche Öschelbronn (St. Georg)
-ORTSTEIL_BEZUG: Öschelbronn
-QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ortsgeschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ursprung: 1609 erbaut
-  brand_1852: ja
-  wiederaufbau: nach Brand 1852
-  gegenwart: heutige Form nach Brand
-GUELTIG_AB: 1609
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Katholische Kirche Niefern-Öschelbronn
-QUELLE: https://www.niefern-oeschelbronn.de/leben-wohnen/kirchen/katholische-kirche | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gemeinde: Herz Jesu Pforzheim
-  pfarrbüro_adresse: Birkenstr. 19, 75223 Niefern-Öschelbronn
-  pfarrbüro_telefon: 07233-3924
-  pfarrbüro_oeffnungszeiten: Montag und Donnerstag 09:00-12:00
-IST_VERMUTLICH_AKTUELL: true
+  lage: südöstlich von Niefern am Ortsbach
+IST_VERMUTUNG_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelisch-methodistische Kirche
-ORTSTEIL_BEZUG: Niefern-Öschelbronn
-QUELLE: https://www.niefern-oeschelbronn.de/leben-wohnen/kirchen/evangelische-kirchen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gottesdienstraum_adresse: Uhlandstr. 1
-  postadresse: Marktplatz 11, 75223 Niefern-Öschelbronn
-  telefon: 07233/9438690
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: glaubensgemeinschaft
-BEZEICHNUNG: Christengemeinschaft im Johanneshaus
-ORTSTEIL_BEZUG: Öschelbronn
-QUELLE: https://www.niefern-oeschelbronn.de/leben-wohnen/kirchen/sonstige-glaubensgemeinschaften | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  adresse: Am Eichhof, 75223 Öschelbronn
-  telefon: 07233 67-0
-  fax: 07233 67-100
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: glaubensgemeinschaft
-BEZEICHNUNG: Neuapostolische Kirche
+ENTITÄT: wappenbrunnen
+BEZEICHNUNG: Wappenbrunnen
+FACETTE: FREIZEIT
 ORTSTEIL_BEZUG: Niefern
-QUELLE: https://www.niefern-oeschelbronn.de/leben-wohnen/kirchen/sonstige-glaubensgemeinschaften | Gemeinde-Webseite
+QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/sehenswertes/die-brunnengemeinde | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  kirchenbezirk: Pforzheim
-  adresse: Tannenbergstraße 32/1, 75223 Niefern
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: glaubensgemeinschaft
-BEZEICHNUNG: Zeugen Jehovas
-ORTSTEIL_BEZUG: Niefern-Öschelbronn
-QUELLE: https://www.niefern-oeschelbronn.de/leben-wohnen/kirchen/sonstige-glaubensgemeinschaften | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  königreichssaal_adresse: Schloßstraße 72, 75223 Niefern-Öschelbronn
-  telefon: 07233 5540
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: schloss
-BEZEICHNUNG: Niefernburg
-ORTSTEIL_BEZUG: Niefern
-QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/sehenswertes/die-niefernburg | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erste_spuren: 12. Jahrhundert
-  ursprung: Stadel
-  umwandlung_schloss_jahr: 1555
-  umwandlung_schloss_durch: Markgraf Karl II. schenkte an Martin Amelius (Achtsynit)
-  umbau: von Grund auf
-  ausstattung: Wirtschaftsgebäude, Säge- und Mahlmühle
-  papiermuehle_einrichtung: 1672
-  funktion_ab_1856: Rettungshaus fuer Waisenkinder
-  funktion_1935: Maedchenheim unter Leitung Diakonissenhaus Nonnenweiher
-  leiterin_1935: Oberschwester Lina Gilbert
-  leitungswechsel_1971: Christel und Adolf Glanz (36 Maedchen)
-  erweiterung_1991: unter Rainer Kohl
-  geburtstag_jubilaeum: 24.-25. Juni 2006 (150 Jahre Rettungshaus)
-  bewohner_2006: über 50 junge Menschen
-  mitarbeiter_2006: über 50 Paedagogen und Mitarbeiter
-GUELTIG_AB: 1200
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Martin Amelius (Achtsynit)
-QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ortsgeschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  titel: Kanzler von Markgraf Karl II.
-  geschenk_jahr: 1555
-  geschenk: Ort Niefern mit altem Burgstadel an der Enz
-  grund_geschenk: Verdienste um die Reformation
-  bautaetigkeit: Niefernburg von Grund auf erbaut und erweitert
-  bauten: Wirtschaftsgebäude, Säge- und Mahlmühle
-  wappe: 3 goldene sechsstrahlige Sterne
-  wappen_verwendung: im aktuellen Wappen Niefern-Öschelbronn über Brunnen
-  denkmal: Ameliussaal in der Kirnbachhalle benannt nach ihm
-  grabmal: in Schloss- und Stiftskirche St. Michael Pforzheim
-  lebensdaten: 1523-1592
-GUELTIG_AB: 1523
-GUELTIG_BIS: 1592
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: wappensymbol
-BEZEICHNUNG: Wappen Niefern-Öschelbronn (aktuell)
-QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/wappen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beschreibung: In Blau ein goldener Brunnen mit zwei Röhren, aus denen ein silberner Wasserstrahl fließt, darüber drei goldene sechsstrahlige Sterne
-  brunnen_symbolik: Wasserversorgung aus Brunnen, Lebensträger
-  sterne_symbolik: aus Wappen Martin Amelius (Achtsynit)
-  farben_bedeutung: Blau und Gold erinnern an ursprüngliches Ortsgeschlecht Herren von Niefern
-  hauptmotiv: Brunnen
-  grund_aenderung: Vereinheitlichung der beiden Ortsteile, nicht mehr Betonung der Landesteile
-GUELTIG_AB: 1971
-IST_VERMUTLICH_AKTUELL: true
+  standort: Kirchplatz Niefern
+  aufbau_jahr: 1986
+  schaffer: Karl-Helmut Wagner (Ortschronist)
+  bedeutung_fuer_ort: erinnert an Kreativität und ist Teil der Brunnengemeinde-Identität
+GUELTIG_AB: 1986
+IST_VERMUTUNG_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: wappensymbol
-BEZEICHNUNG: Historisches Wappen Niefern (1564)
-QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/wappen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beschreibung: gespalten, links Badisches Wappen, rechts Fischreiherfuß in Klaue einen Fisch haltend
-  entstehung_jahr: 1564
-  grund_entstehung: Markgrafen von Baden erwarben 1529 letztes Viertel Niefern
-  verwendung_gänsefuß: seit 1580 auf Grenzsteinen, ab ca. 1750 auf Ortsfahne, ab 19. Jahrhundert im Ortssiegel
-  erneuerung: um 1910 auf Vorschlag Generallandesarchiv Karlsruhe
-GUELTIG_AB: 1564
-GUELTIG_BIS: 1910
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: wappensymbol
-BEZEICHNUNG: Historisches Wappen Öschelbronn
-QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/wappen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beschreibung: Brunnen mit Brunnenstock um ein Wasserrohr, links und rechts ein Hufeisen, darüber eine Geweihstange
-  ursprung: Schlussstein von Chor 1609 erbauter Kirche oder 1852 zerstoerter Kirche
-  brunnentrog_form: Sechseck-Gestalt mit 2 Röhren
-  buchstaben_trog: e.b. = Eschenbronn
-  siegel_jahr: 1755
-  siegel_motive: Brunnen und zwei Hufeisen
-  stempel_motiv_geweihstange: ja
-  aenderung_1810: Öschelbronn kam zu Baden
-  erneuerung_1907: auf Anregung Generallandesarchiv
-  geweihstange_1907: auf Wunsch des Gemeinderates hinzugefügt (württembergisch)
-  fleckenzeichen: Hufeisen
-GUELTIG_AB: 1609
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.87
 
 ---
 
 ENTITÄT: museum
 BEZEICHNUNG: Kirnbachmuseum
+FACETTE: FREIZEIT
 ORTSTEIL_BEZUG: Niefern
 QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/kultur/museum | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ort: Bürgerhaus Niefern, Hauptstraße 25
-  ort_geschichte: früheres Rathaus und Schulhaus
-  ort_wiederaufbau: nach Brand 1822
-  ort_renovierung: 1994-1997
-  gruendung: 1984
-  initiative: Kulturkreis (gegründet 1982)
-  ursprung: zwei Räume der ehemaligen Polizeistation im alten Rathaus
-  einweihung: Mai 1984
-  erweiterung: mehrfach nach 1984
-  oeffnungszeiten: Sonntag 10:30-12:00 Uhr und erster Sonntag 14:30-16:30 Uhr, sowie nach Vereinbarung
-  traegerschaft: ehrenamtlich
-  bezeichnung: Heimatmuseum, Heimstube
-  alternativname: Nieferns Gute Stube
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+  gruendung_kulturkreis: 1982
+  einweihung_museum: 1984-05
+  standort: Bürgerhaus Niefern, Hauptstraße 25
+  standort_geschichte: ehemaliges Rathaus und Schulhaus, 1822 nach Brand wiederaufgebaut
+  charakter: Heimatmuseum
+  traeger: ehrenamtlich
+  beschreibung: Blick in die „gute Stube" des Ortes
+GUELTIG_AB: 1984
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: brunnen
-BEZEICHNUNG: Wappenbrunnen
+ENTITÄT: schloss
+BEZEICHNUNG: Niefernburg
+FACETTE: GESCHICHTE
 ORTSTEIL_BEZUG: Niefern
-QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/sehenswertes/die-brunnengemeinde | Gemeinde-Webseite
+QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/sehenswertes/die-niefernburg | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  standort: Kirchplatz Niefern
-  aufstellung: seit 1986
-  initiative: Karl-Helmut Wagner (Ortschronist)
-GUELTIG_AB: 1986
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  vorlaeufername: Talburg
+  erbauung_vorgaenger: um 1185
+  erbauer_vorgaenger: Herren von Niefern
+  grundstein_umbau: 1555
+  auftrags_geber: Markgraf Karl II.
+  auftrags_grund: Geschenk an Kanzler Martin Amelius (Achtsynit) für Verdienste um Reformation
+  schaffer_umbau: Martin Amelius
+  bauweise: von Grund auf neu erbaut
+  ausstattung_ursprung: Wirtschaftsgebäude, Säge- und Mahlmühle
+  bedeutung_fuer_ort: bedeutender Nieferner Ort, später Rettungshaus und sozialpädagogische Einrichtung
+  funktion_1856: Rettungshaus für Waisenkinder
+  funktion_1935: Mädchenheim
+  funktion_aktuell: sozialpädagogische Einrichtung der inneren Mission
+  treppenturm_hoehe_m: 27
+  treppenturm_form: achteckig
+GUELTIG_AB: 1555
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: brunnen
-BEZEICHNUNG: Pferdebrunnen
+ENTITÄT: kirche
+BEZEICHNUNG: St. Marien
+FACETTE: GESCHICHTE
 ORTSTEIL_BEZUG: Niefern
-QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/sehenswertes/die-brunnengemeinde | Gemeinde-Webseite
+QUELLE: https://de.wikipedia.org/wiki/Niefern-%C3%96schelbronn | Wikipedia
 EIGENSCHAFTEN:
-  standort: Hauptstraße, Niefern
-  einweihung: 30. November 2013
-  idea_beschaffung: Ulrich Kollmar
-  kuenstler: Bärbel Dieckmann (Berlin)
-  motiv: Reiterin mit Pferd
-GUELTIG_AB: 2013
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+  baustil: gotisch
+  chor_entstehung: um 1350
+  hauptschiff_fertigstellung: 1480-1490
+  bedeutung_vor_reformation: Stifts- oder Chorherren-Kirche, wahrscheinlich Filiale Pforzheimer Schlosskirche
+  architekturelement_besonderheit: hohes Tonnengewölbe, Lettner (Brücke zwischen Schiff und Chor)
+  superlativ: einer der wenigen erhaltenen Exemplare des Lettners in Südwestdeutschland
+  ausstattung_seccomalereien: Innenwände Chor
+  ausstattung_holzschnitzkunst: Heiligenfiguren (Ottilia?, Johannes der Täufer), Kruzifix, heilige Anna selbdritt
+  patronin: Maria
+  kulinarische_bedeutung: bedeutendstes Kulturdenkmal nach Kloster Maulbronn und Pfarrkirche Tiefenbronn im Enzkreis
+  brand_schutz: in 500 Jahren vor Bränden verschont geblieben
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: brunnen
-BEZEICHNUNG: Brunnen Öschelbronn (Alte Brunnentrog)
+ENTITÄT: kirche
+BEZEICHNUNG: St. Georg
+FACETTE: GESCHICHTE
 ORTSTEIL_BEZUG: Öschelbronn
-QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/sehenswertes/die-brunnengemeinde | Gemeinde-Webseite
+QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ortsgeschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  standort_ursprung: Pfarrstraße
-  standort_neu: Allmendplatz bei Linde
-  umsetzung: 2004
-  ausstattung: gusseiserner Einlauf
-GUELTIG_AB: 2004
-IST_VERMUTLICH_AKTUELL: true
+  vorlaeuferin: ursprüngliche Kirche
+  brand_1852: die ursprüngliche Kirche brannte ab
+  wiederaufbau_jahr: 1852
+  baustil: evangelisches Gotteshaus (heutige Form nach Brand)
+  gottehaus_bereits_1609: erste Kirche seit 1609 erbaut
+IST_VERMUTUNG_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: brunnen
-BEZEICHNUNG: Rathausbrunnen Öschelbronn
-ORTSTEIL_BEZUG: Öschelbronn
-QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/sehenswertes/die-brunnengemeinde | Gemeinde-Webseite
+ENTITÄT: wehranlage
+BEZEICHNUNG: Eppinger Linie / Schanzengraben
+FACETTE: GESCHICHTE
+QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/sehenswertes/eppinger-linie-mit-chartaque-und-schanzgraben | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  jahr_erstellung: 1910
-  grund_jahr: 100-jähriges Jubiläum Badisches Öschelbronn (1810)
-  standort: St. Georgskirche
-  aufstellung: 2004
-GUELTIG_AB: 1910
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+  baujahre: 1695-1697
+  grund: Schutz gegen französische Truppen unter Ludwig XIV.
+  auftraggeber: Markgraf Ludwig Wilhelm von Baden (Türkenlouis)
+  laenge_gesamt_km: 86
+  verlauf: von Neckar-Gemünd über Sinzheim, Eppingen, Sternenfels, Mühlacker bis Pforzheim
+  bauweise: Fronarbeit
+  befestigungselemente: Schanzen (Redouten, Sternschanzen), Verhack (Waldschneisen), Charaquen (Wachtürme)
+  bestand_niefern_oeschelbronn: im Abschnitt Niefern-Öschelbronn noch sehr gut erhalten
+  verlauf_abschnitt: von Waldschanze (Gemarkung Niefern) über Tannenberg zum Wald Steckhof (Gemarkung Öschelbronn) in Richtung Mühlacker und Eppingen
+  beschuetzung_abschnitt: Verschanzungen im Bereich Pforzheim/Enzkreis haben sich bewährt, nicht angegriffen
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: brunnen
-BEZEICHNUNG: Fero-Freymark-Brunnen
-ORTSTEIL_BEZUG: Öschelbronn
-QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/sehenswertes/die-brunnengemeinde | Gemeinde-Webseite
+ENTITÄT: wachturm
+BEZEICHNUNG: Chartaque
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Niefern
+QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/sehenswertes/eppinger-linie-mit-chartaque-und-schanzgraben | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  standort: Marktplatz Öschelbronn, bei Linde
-  aufstellung: 2004
-  kuben: 3
-  wasserstrahlen: 3
-  symbolik: Erinnerung an Trümmer der Brandkatastrophe 10. September 1933
-GUELTIG_AB: 2004
-IST_VERMUTLICH_AKTUELL: true
+  standort: Nieferner Waldschanze an den Eppinger Linien
+  standort_beschreibung: Blick hinüber nach Eutingen, Kieselbronn, Enzberg und Öschelbronn
+  nachbau_jahr: 1987-1988
+  anreger: Oberforstrat Alfons Dürr
+  bauweise: historischer Nachbau
+  material: Holz
+  hoehe_m: 12.1
+  annahme_bevoelkerung: mit Begeisterung angenommen
+  brand_1990er: Raub der Flammen Mitte der 1990er Jahre
+  wiederaufbau_1998: zweite Chartaque
+  wiederaufbau_finanzierung: Feuerversicherung
+  bedeutung_fuer_ort: schöner hölzerner Aussichtsturm mit touristischem Wert
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: waldsee
+BEZEICHNUNG: Bruchtalsee
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Öschelbronn
+QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/sehenswertes/sehenswuerdigkeiten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bestand_seit: 1982
+  charakter: Anglersee
+  lage: mittleres Bruchtal
+  biotop_beschreibung: echtes Biotop mit Fischen, Lurchen, Fröschen, Krebsen, Insekten und Kleinlebewesen
+  fauna: Stockenten (Bruten), Greifvögel
+  anfangsumstrittenheit: ja, später zu Besuchermagnet
+  bedeutung_fuer_ort: Naherholung, Besuchermagnet auch für auswärtige
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsbild
+BEZEICHNUNG: Öschelbronn - Fachwerkdorf
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Öschelbronn
+QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/sehenswertes/sehenswuerdigkeiten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: eines der schönsten Dörfer des Enzkreises
+  entstehung_grund: Wiederaufbau nach verheerenden Brand 10.09.1933
+  brand_gebaeude_zerstoert: ca. 200 Gebäude
+  wiederaufbau_baustil: fränkisch-alemannischer Fachwerkstil
+  wiederaufbau_jahre: 1934-1935
+  wiederaufbau_auftraggeber: Regierung des Dritten Reiches (Musterdorf)
+  schoenste_fachwerkhaeuser: Gartenstraße, Untere Bachstraße, Brühlstraße
+  bedeutung_fuer_ort: prägt Ortsbild bis heute
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: event
+BEZEICHNUNG: Brand in Öschelbronn
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Öschelbronn
+QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ortsgeschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  datum: 1933-09-10
+  gebaeude_komplett_zerstoert: 203
+  gebaeude_teilweise_zerstoert: 111
+  grund_erschwernis: Schlauchkupplungen badischer und württembergischer Feuerwehren nicht kompatibel
+  folge: Beginn der Normierung der Feuerwehrausrüstung
+  bedeutung_fuer_ort: letzte große Brandkatastrophe, löste Wiederaufbau im Fachwerkstil aus
+GUELTIG_AB: 1933
+GUELTIG_BIS: 1933
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: bad
+BEZEICHNUNG: Erhard Fahlbusch-Bad
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Niefern
+QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ueber-uns | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bad_typ: Freibad
+  beheizung: ja
+  liegewiese: groß
+  bedeutung_fuer_ort: Freizeitgestaltung der Bevölkerung
+IST_VERMUTUNG_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: brunnen
-BEZEICHNUNG: Brunnen-Gesamtkunstwerk Eichhofpark
-ORTSTEIL_BEZUG: Öschelbronn
-QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/sehenswertes/die-brunnengemeinde | Gemeinde-Webseite
+ENTITÄT: bad
+BEZEICHNUNG: Hallenbad
+FACETTE: FREIZEIT
+QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ueber-uns | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  standort: Eichhofpark, Anlage Johanneshaus und Klink
-  funktion: Quelltrichter mit gepflanztem Wasser
-  form: Schleifen von Schale zu Schale bis Großtrog bei Johanneshauspforte
-  ausstattung: Blumenmeere, Biotope mit Seerosen, Algen und Fischen
-GUELTIG_AB: 2004
-IST_VERMUTLICH_AKTUELL: true
+  bad_typ: Hallenbad
+  barrierefreiheit: ja, familiengerecht und behindertengerecht
+  bedeutung_fuer_ort: Freizeitgestaltung der Bevölkerung
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Stromberg-Schwäbischer-Wald-Weg
+FACETTE: FREIZEIT
+QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/ausflugsziele/wanderer | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge_km: 170
+  netz: Schwarzwaldverein
+  verbindung: Pforzheim bis Alpenrand
+IST_VERMUTUNG_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Schwarzwald-Nordrandweg
+FACETTE: FREIZEIT
+QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/ausflugsziele/wanderer | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge_km: 58
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Eppinger-Linien-Weg
+FACETTE: FREIZEIT
+QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/ausflugsziele/wanderer | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge_km: 75
+  verlauf: entlang Eppinger Linien (Kulturhistorischer Wanderweg von Eppingen nach Pforzheim)
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: radweg
+BEZEICHNUNG: Enztalradweg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Niefern-%C3%96schelbronn | Wikipedia
+EIGENSCHAFTEN:
+  laenge_km: 115
+  verbindung: Niefern mit Pforzheim und Mühlacker
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Martin Amelius (Achtsynit)
+FACETTE: GESCHICHTE
+QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/wappen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lebensjahre: 1523-1592
+  position: Kanzler des Markgrafen Karl II. von Baden
+  verdienste: um die Reformation
+  schenkung_1555: Niefernburg (altes Schloss/Burgstadel) vom Markgrafen
+  bauaktivitaeten: Niefernburg von Grund auf neu erbaut, versah sie mit Wirtschaftsgebäuden, Säge- und Mahlmühle
+  bedeutung_fuer_ort: initiierte Papiermühle (1670), Wiege der Nieferner Industrie
+  wappenmotiv: drei goldene Sterne aus seinem Wappen im neuen Gemeindewappen
+  denkmal: Ameliussaal in der Kirnbachhalle
+GUELTIG_AB: 1555
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: industrie
+BEZEICHNUNG: Papiermühle
+FACETTE: GESCHICHTE
+QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ortsgeschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: 1672
+  standort: Sägemühle der Niefernburg an der Enz
+  auftraggeber: Markgraf von Baden
+  grund: Hilfe für armes, grenzgeplagtes Niefern
+  bedeutung_fuer_ort: Wiege der Nieferner Industrie
+  nachfolge: 1670 Sägemühle mit Mahlmühle vereinigt, Papiermühle in freigewordener Sägemühle
+  gebauede_geschichte: 1823 erbautes Herrenhaus (Verwaltungsgebäude), 2009 abgerissen
+  nachnutzung_2011: Schul-, Kultur- und Sportzentrum mit Leichtathletikanlage und Rasenspielfeld
+GUELTIG_AB: 1672
+IST_VERMUTUNG_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: gipfel
+BEZEICHNUNG: Tannenberg
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Niefern
+QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/sehenswertes/eppinger-linie-mit-chartaque-und-schanzgraben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hoehe_m: 400
+  verlauf_eppinger_linie: über Tannenberg
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: waldgebiet
+BEZEICHNUNG: Steckhof
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Öschelbronn
+QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/sehenswertes/eppinger-linie-mit-chartaque-und-schanzgraben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hoehe_m: 406
+  charakter: Waldgebiet
+  verlauf_eppinger_linie: über Steckhof zum Wald
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: gewaesser
-BEZEICHNUNG: Bruchtalsee
-ORTSTEIL_BEZUG: Öschelbronn
+BEZEICHNUNG: Enz
+FACETTE: LAGE
+QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ortsgeschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  namensherkunft: vermutlich keltischen Ursprungs
+  bedeutung_fuer_ort: definiert Lage des Ortsteils Niefern im Tal
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Enztal zwischen Niefern und Mühlacker
+FACETTE: LAGE
 QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/sehenswertes/sehenswuerdigkeiten | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  entdeckung: seit 1982
-  standort: mittleres Bruchtal, Öschelbronn
-  typ: Anglersee
-  bedeutung: Besuchermagnet für Naherholung
-  biotop: ja
-  fauna: Stockenten, Greifvögel
-  gewässerfauna: Fische, Lurche, Frösche, Krebse, Insekten, Kleinlebewesen
-GUELTIG_AB: 1982
-IST_VERMUTLICH_AKTUELL: true
+  beschreibung: Natur in praller Schönheit und Vielfalt
+  enzauen_gaisberg_bruchtal: Auen und Flure mit hohem Erholungswert
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: veranstaltungsort
+BEZEICHNUNG: Kulturbahnhof
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Niefern
+QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/kultur-bahnhof | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  sanierung_abschluss: 2018-07
+  einweihung: 2018-07
+  nutzung: Veranstaltungsgebäude mit monatlichem Kulturprogramm, Proberaum für Vereine und Gruppen
+  saalflaeche_m2: 68
+  nebenraeume_anzahl: 3
+  nebenraeume_flaeche_m2: 15
+  barrierefreiheit: Erdgeschoss rollstuhlgerecht mit Behindertentoilette
+  ausstattung: Bühnenpodeste, Mikrofonanlage, Beamer, Leinwand
+  kulturprogramm_rhythmus: Winterhalbjahr jeden dritten Sonntag im Monat
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: schmiede
+BEZEICHNUNG: Alte Schmiede
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Öschelbronn
+QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/kultur/alte-schmiede | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  vollname: Schöpf'sche Schmiede
+  traeger: Alter Schmiede-Verein zum Erhalt und zur Entwicklung
+  standort: Marktplatz 5
+  aufgabe: historische Werkstatt zu Kulturdenkmal entwickeln
+  kooperation: mit Gemeinde Niefern-Öschelbronn
+  status: in Entwicklung
+IST_VERMUTUNG_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: befestigung
-BEZEICHNUNG: Schanzengraben (Eppinger Linie)
+ENTITÄT: buergermeister
+BEZEICHNUNG: Uwe Engelsberger
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Niefern-%C3%96schelbronn | Wikipedia
+EIGENSCHAFTEN:
+  amtsanfang: 2024-07-01
+  wahl_ergebnis_prozent: 51.9
+  wahl_datum: 2024-04-14
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: markt
+BEZEICHNUNG: Krämermarkt
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Öschelbronn
 QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ortsgeschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  jahr_bau: 1695-1697
-  bauherr: Markgraf Ludwig von Baden (Türkenlouis)
-  grund: Schutz gegen die Franzosen
-  strecke: von Waldschanze (Gemarkung Niefern) über Tannenberg zum Wald Steckhof (Gemarkung Öschelbronn) in Richtung Mühlacker und bis Eppingen
-  erhaltenszustand: im Abschnitt Niefern-Öschelbronn sehr gut erhalten
-GUELTIG_AB: 1695
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+  rhythmus: vierteljährlich
+  charakter: klassischer Krämermarkt (Tradition)
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
 ENTITÄT: grenzstein
-BEZEICHNUNG: Ältester Landesgrenzstein (1579)
+BEZEICHNUNG: Landesgrenzstein (ältester)
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Niefern
 QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ortsgeschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
   jahr: 1579
-  standort: alte Badische Grenze, Grenzabschnitt am unteren Enzberg, Lattenwald hinunter zur Enz
-  finder: Mathias Rosbund (HAV-Mühlacker)
-  jahreszahl_bearbeitung: herausgearbeitet
-  buchstabe_baden: B
-  buchstabe_wuerttemberg: W
-  nieferner_zeichen: Enten-/Gänsefuß mit Sporn
-  steinnummer: 188
-  rueckseite_zeichen: Fleckenzeichen Enzberg (seltene Variante), zwei konzentrische Kreise
-  beschreibung: Stein fasziniert durch Ursprünglichkeit
+  lage: alte Badische Grenze, Grenzabschnitt am unteren Enzberg
+  beschreibung: Ursprünglichkeit, herausgearbeitete Jahreszahl 1579, Buchstabe B für Baden, Nieferner Enten-/Gänsefuß mit Sporn, Steinnummer 188
+  rueckseite: Fleckenzeichen von Enzberg, zwei konzentrische Kreise, W für Württemberg, Steinnummer 188
+  forscher: Mathias Rosbund (HAV-Mühlacker)
+  bedeutung_fuer_ort: Zeuge der Landesgrenze
 GUELTIG_AB: 1579
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: grenzstein
-BEZEICHNUNG: Landesgrenzstein 1588
-QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ortsgeschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1588
-  standort_ursprung: Grenzabschnitt Bräuningsmühle bis Lärchenweg (Badische Grenze vor 1810)
-  status_2017: restauriert, im Rathaus Niefern ausgestellt
-  ersatz: topographischer Grenzpunkt seit März 2017
-GUELTIG_AB: 1588
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: grenzstein
-BEZEICHNUNG: Ältester Grenzstein
-QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ortsgeschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1478
-  superlativ: ältester Grenzstein auf Gemarkung Niefern-Öschelbronn
-GUELTIG_AB: 1478
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
-
----
-
-ENTITÄT: kulturdenkmal
-BEZEICHNUNG: Fachwerkdorf Öschelbronn
-ORTSTEIL_BEZUG: Öschelbronn
-QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/sehenswertes/sehenswuerdigkeiten | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  grund: Brand 10. September 1933 zerstörte ca. 200 Gebäude
-  wiederaufbau_jahre: 1934-1935
-  wiederaufbau_stil: fränkisch-alemannischer Fachwerkstil
-  wiederaufbau_regie: Drittes Reich
-  qualitaet_beurteilung: eines der schönsten Dörfer des Enzkreises
-  besonderheit_straßen: Gartenstraße, Untere Bachstraße, Brühlstraße mit schönsten Fachwerkfassaden
-GUELTIG_AB: 1934
-IST_VERMUTLICH_AKTUELL: true
+IST_VERMUTUNG_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: brandkatastrophe
-BEZEICHNUNG: Brand Öschelbronn 1933
-ORTSTEIL_BEZUG: Öschelbronn
-QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ortsgeschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  datum: 10. September 1933
-  zerstoerte_haeuser: 203
-  funde_danach: Spuren römischen Gutshofes
-  grund_haeufigkeit_braende: Schüssellage des Ortes
-GUELTIG_AB: 1933
-GUELTIG_BIS: 1933
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.93
-
----
-
-ENTITÄT: muehle
-BEZEICHNUNG: Papiermühle
-ORTSTEIL_BEZUG: Niefern
-QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ortsgeschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1672
-  standort: Sägemühle der Niefernburg
-  gruender: Markgraf von Baden
-  grund_gruendung: helfend eingreifend, Niefern war sehr arm
-  anlass_helfung: Grenzlage zu Württemberg
-  bedeutung: Wiege der Nieferner Industrie
-GUELTIG_AB: 1672
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.87
-
----
-
-ENTITÄT: infrastruktur
-BEZEICHNUNG: Hallenbad
-ORTSTEIL_BEZUG: Niefern-Öschelbronn
-QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ueber-uns | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beschreibung: Freizeitanlage für Bevölkerung
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: infrastruktur
-BEZEICHNUNG: Erhard Fahlbusch-Freibad
-ORTSTEIL_BEZUG: Niefern-Öschelbronn
-QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ueber-uns | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  besonderheit: beheiztes Freibad mit großer Liegewiese
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: infrastruktur
-BEZEICHNUNG: Sportstadion
-ORTSTEIL_BEZUG: Niefern-Öschelbronn
-QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ueber-uns | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beschreibung: Sportanlage für Bevölkerung
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: infrastruktur
-BEZEICHNUNG: Großsporthalle
-ORTSTEIL_BEZUG: Niefern-Öschelbronn
-QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ueber-uns | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beschreibung: Sporthalle
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: infrastruktur
-BEZEICHNUNG: Ameliussaal
-ORTSTEIL_BEZUG: Niefern
-QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ueber-uns | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  typ: Kultursaal
-  benannt_nach: Martin Amelius (Achtsynit)
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: infrastruktur
-BEZEICHNUNG: Kulturbahnhof
-ORTSTEIL_BEZUG: Niefern-Öschelbronn
-QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ueber-uns | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  typ: Kultursaal
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: infrastruktur
-BEZEICHNUNG: Steighalle
-ORTSTEIL_BEZUG: Öschelbronn
-QUELLE: https://www.niefern-oeschelbronn.de/unsere-gemeinde/gemeindeportrait/ueber-uns | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  typ: Mehrzweckhalle
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: koerperschaft
-BEZEICHNUNG: Kulturkreis
-QUELLE: https://www.niefern-oeschelbronn.de/freizeit-gaeste/kultur/museum | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gruendung: 1982
-  initiative: Heimatmuseum (1984)
-  angebot_erster: Heimstube
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85

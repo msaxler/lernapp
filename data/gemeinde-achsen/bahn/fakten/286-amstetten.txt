@@ -1,253 +1,687 @@
 ID: 286-amstetten/001
 ENTITÄT: ort
 BEZEICHNUNG: Amstetten
-QUELLE: http://www.amstetten.de/geschichte.html | Gemeinde-Webseite
+FACETTE: LAGE | GESCHICHTE | ALLTAG | INFRA | POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
 EIGENSCHAFTEN:
-  gruendung_zeitraum: 7./8. Jahrhundert
-  gruendung_grund: Besiedlung durch Alamannen im Zuge des frühmittelalterlichen Siedlungsausbaus
-  erste_urkundliche_erwaehnung: 1275
-  erste_urkundliche_erwaehnung_kontext: mit eigener Pfarrkirche in Zehntbuch des Bistums Konstanz
-  roemer_verkehrsweg_durchquerung: ja, verlief nach Süden zu Augsburg und nach Norden an den Rhein
-  grundherrschaft_älteste: Herren von Stubersheim
-  grundherrschaft_älteste_ab: Ende 11. Jahrhundert
-  herrschaft_grafen_helfenstein: ja, Nachkommen der Herren von Stubersheim
-  herrschaft_helfenstein_bis: 1396
-  herrschaft_grund_ende: hohe Schulden und mehrfache andere Gründe
-  herrschaft_ulm: 1396–1803
-  herrschaft_württemberg_ab: 1810
-  state_württemberg: Königreich Württemberg
-  verwaltung_oberamt: Geislingen (bis 1938)
-  verwaltung_landkreis_ab: 1938, Landkreis Ulm
-  verwaltung_landkreis_aktuell: Alb-Donau-Kreis
-  gemeindereform: 1972–1975
-  gemeindereform_gebiete: Amstetten, Bräunisheim, Hofstett-Emerbuch, Reutti, Schalkstetten, Stubersheim
-  einwohner_oberamtsbeschreibung_1842: ca. 300
-  einwohner_1842_charakterisierung: wohlhabend, in meist strohgedeckten Häusern
-  wappen_beschreibung: schwarze Schäferschippe auf weißem Grund mit fünfspeichigem weißem Rad
-  wappen_symbolik_schafzucht: Schafzucht, früher in dieser Gegend verbreitet
-  wappen_symbolik_rad: Zeichen für Verkehr und Industrie, steht für Ortsteil Bahnhof
-  wappen_farben: schwarz und weiß von der Stadt Ulm (früheres Territorium)
-GUELTIG_AB: 700
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 286-amstetten/002
-ENTITÄT: kirche
-BEZEICHNUNG: Laurentiuskirche
-ORTSTEIL_BEZUG: Dorf
-QUELLE: http://www.amstetten.de/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  konfession: evangelisch
-  typ: ehemalige Wehrkirche
-  status_ort: Wahrzeichen des Dorfes
-  turm_älteste_bauteile: Jahr 1000
-  urspruenglicher_stil: romanisch
-  umbau_jahr: 1499
-  umbau_stil: gotisch
-  umbau_architekt: Bernhard Winkler, Ulmer Münsterbaumeister
-  wandmalereien: ja, aus 14. und 17. Jahrhundert
-  superlativ: Wahrzeichen des Dorfes, bedeutsames Sakralbauwerk
-GUELTIG_AB: 1000
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 286-amstetten/003
-ENTITÄT: ortsteil
-BEZEICHNUNG: Bahnhof
-QUELLE: http://www.amstetten.de/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  entstehung: Keimzelle eines neuen Ortsteils nach Bahnhoferöffnung 1850
-  bedeutung: hat das alte Dorf von der Einwohnerzahl her weit überflügelt
-  infrastruktur_vielfaeltig: ja, Neubaugebiete mit Infrastruktur, Kultur und Vereinsleben
-GUELTIG_AB: 1850
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 286-amstetten/004
-ENTITÄT: gebaeude
-BEZEICHNUNG: Rathaus
-ORTSTEIL_BEZUG: Bahnhof
-QUELLE: http://www.amstetten.de/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  fertigstellung: 1990
-GUELTIG_AB: 1990
-GUELTIG_BIS:
+  lage: auf der nördlichen Schwäbischen Alb am Kopf der Geislinger Steige
+  entfernung_ulm: ca. 25 km nordwestlich
+  bundesland: Baden-Württemberg
+  kreis: Alb-Donau-Kreis
+  kreis_früher: Landkreis Ulm (seit 1973 Alb-Donau-Kreis)
+  region: Schwäbische Alb
+  gliederung: 7 Ortsteile (Amstetten-Bahnhof, Amstetten-Dorf, Bräunisheim, Hofstett-Emerbuch, Reutti, Schalkstetten, Stubersheim)
+  gründung: 7./8. Jahrhundert (alamannisch, Siedlungsausbaus)
+  grund_gründung: Siedlungsausbau nach alamannischer Besiedlung
+  erste_urkundliche_erwähnung: 1275 (Zehntbuch Bistum Konstanz)
+  gemeindereform: 1972-1975 Zusammenschluss mit Bräunisheim, Hofstett-Emerbuch, Reutti, Schalkstetten, Stubersheim
+  einwohner_2024: 4257
+  einwohner_2023: 4248
+  einwohner_2022: 4197
+  einwohner_2020: 4098
+  einwohner_2019: 4086
+  einwohner_2018: 4064
+  einwohner_2017: 3990
+  einwohner_2016: 4068
+  einwohner_2010: 3945
+  einwohner_2000: 3943
+  einwohner_1990: 3513
+  einwohner_1980: 3211
+  einwohner_1970: 2870
+  einwohner_1961: 2673
+  einwohner_1939: 613
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
-ID: 286-amstetten/005
-ENTITÄT: schule
-BEZEICHNUNG: Aurainschule
-ORTSTEIL_BEZUG: Bahnhof
-QUELLE: http://www.amstetten.de/geschichte.html | Gemeinde-Webseite
+ID: 286-amstetten/002
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Römerstraße
+FACETTE: LAGE | GESCHICHTE
+QUELLE: https://www.amstetten.de/amstetten/ueber-amstetten/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  fertigstellung: 1978
-GUELTIG_AB: 1978
-GUELTIG_BIS:
+  beschreibung: bedeutende Römerstraße verlief durch heutige Markung Amstetten
+  richtung: von Norden (Rhein) nach Süden (Augsburg, Provinzhauptstadt)
+  bedeutung: erste bekannte verkehrsgeographische Verbindung
+  spuren: Römische Straßenstation am Kopf der Geislinger Steige
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 286-amstetten/003
+ENTITÄT: adelsgeschlecht
+BEZEICHNUNG: Herren von Stubersheim
+FACETTE: GESCHICHTE
+QUELLE: https://www.amstetten.de/amstetten/ueber-amstetten/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  grundherrschaft: älteste Grundherrschaft in Amstetten
+  urkundlich_seit: Ende 11. Jahrhundert
+  territorium: Amstetten
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 286-amstetten/004
+ENTITÄT: adelsgeschlecht
+BEZEICHNUNG: Grafen von Helfenstein
+FACETTE: GESCHICHTE
+QUELLE: https://www.amstetten.de/amstetten/ueber-amstetten/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Nachkommen und Erben der Herren von Stubersheim
+  stammburg: Felsen hoch über Geislingen
+  territorium: von Heidenheim bis Blaubeuren
+  blütezeit: wichtige Ämter im Dienst von Kaiser und Reich
+  grund_verkauf_1396: mehrfache Gründe, insbesondere hohe Schulden
+  verkauf_empfänger: Reichsstadt Ulm
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 286-amstetten/005
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Eisenbahn, Eisenbahnbau
+FACETTE: INFRA | GESCHICHTE
+QUELLE: https://www.amstetten.de/amstetten/ueber-amstetten/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1850
+  bedeutung_fuer_ort: "einschneidendste Entwicklung, ermöglichte Bahnhof als Keimzelle neuer Ortsteil Bahnhof"
+  folge: Industriebetriebe und Arbeitskräfte siedelten sich an
+  grund_bahnhof: Bau der Eisenbahn ermöglichte den Bahnhof
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 286-amstetten/006
-ENTITÄT: sporthalle
-BEZEICHNUNG: Aurainhalle
-ORTSTEIL_BEZUG: Bahnhof
-QUELLE: http://www.amstetten.de/geschichte.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Geislinger Steige
+FACETTE: INFRA | GESCHICHTE | LAGE
+QUELLE: https://www.amstetten.de/amstetten/ueber-amstetten/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  fertigstellung: 1982
-GUELTIG_AB: 1982
-GUELTIG_BIS:
+  strecke: zwischen Geislingen und Amstetten
+  länge: 5.6 km
+  höhenunterschied: 112 m
+  maximales_steigungsverhältnis: 1:44.5
+  planer: Oberbaurat Etzel
+  ingenieur: Michael Knoll (aus Geislingen)
+  inbetriebnahme: 1850
+  bedeutung: "technische Meisterleistung ihrer Zeit"
+  superlativ: "technische Meisterleistung ihrer Zeit"
+  lage_amstetten: Amstetten liegt am Scheitelpunkt
+  verkehr: schwere Güterzüge werden ab Geislingen-West hinauf geschoben
+  bedeutung_fuer_ort: "nachhaltige Folgen für den Ort, Grund für Entwicklung"
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 286-amstetten/007
-ENTITÄT: kirche
-BEZEICHNUNG: Friedenskirche
-ORTSTEIL_BEZUG: Bahnhof
-QUELLE: http://www.amstetten.de/geschichte.html | Gemeinde-Webseite
+ENTITÄT: ortsteil
+BEZEICHNUNG: Amstetten-Bahnhof
+FACETTE: LAGE | ALLTAG | GESCHICHTE
+QUELLE: https://www.amstetten.de/amstetten/ueber-amstetten/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  konfession: evangelisch
-  fertigstellung: 1966
-GUELTIG_AB: 1966
-GUELTIG_BIS:
+  entstehung: 1850, folge des Eisenbahnbaus
+  grund_entstehung: "wurde zur Keimzelle eines neuen Ortsteils nach Eisenbahnbau"
+  einwohner: 2841 (stand 31.12.2024), weit mehr als Amstetten-Dorf
+  entwicklung: "Industriebetriebe und Arbeitskräfte siedelten sich an"
+  neubaugebiete: ausgedehnte Neubaugebiete mit vielfältiger Infrastruktur
+  kulturelles_angebot: "reichhaltiges kulturelles Angebot und reges Vereinsleben"
+GUELTIG_AB: 1850
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 286-amstetten/008
-ENTITÄT: kirche
-BEZEICHNUNG: Erlöserkirche
-ORTSTEIL_BEZUG: Bahnhof
-QUELLE: http://www.amstetten.de/geschichte.html | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Rathaus Amstetten
+FACETTE: INFRA | POLITIK
+ORTSTEIL_BEZUG: Amstetten-Bahnhof
+QUELLE: https://www.amstetten.de/amstetten/ueber-amstetten/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
+  baujahr: 1990
+  lage: Amstetten-Bahnhof
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 286-amstetten/009
+ENTITÄT: schule
+BEZEICHNUNG: Aurainschule
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Amstetten-Bahnhof
+QUELLE: https://www.amstetten.de/amstetten/ueber-amstetten/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1978
+  lage: Amstetten-Bahnhof
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 286-amstetten/010
+ENTITÄT: sporthalle
+BEZEICHNUNG: Aurainhalle
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Amstetten-Bahnhof
+QUELLE: https://www.amstetten.de/amstetten/ueber-amstetten/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1982
+  lage: Amstetten-Bahnhof
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 286-amstetten/011
+ENTITÄT: kirche
+BEZEICHNUNG: Friedenskirche (evangelisch)
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Amstetten-Bahnhof
+QUELLE: https://www.amstetten.de/amstetten/ueber-amstetten/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1966
+  konfession: evangelisch
+  lage: Amstetten-Bahnhof
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 286-amstetten/012
+ENTITÄT: kirche
+BEZEICHNUNG: Erlöserkirche (katholisch)
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Amstetten-Bahnhof
+QUELLE: https://www.amstetten.de/amstetten/ueber-amstetten/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1966
   konfession: katholisch
-  fertigstellung: 1966
-GUELTIG_AB: 1966
-GUELTIG_BIS:
+  lage: Amstetten-Bahnhof
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 286-amstetten/013
+ENTITÄT: kirche
+BEZEICHNUNG: Laurentiuskirche
+FACETTE: LAGE | GESCHICHTE | FREIZEIT
+ORTSTEIL_BEZUG: Amstetten-Dorf
+QUELLE: https://www.amstetten.de/amstetten/ueber-amstetten/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Wahrzeichen des Dorfes, weithin sichtbar"
+  bedeutung_fuer_ort: "prägt den alten Ortskern"
+  bauart: ehemalige Wehrkirche
+  älteste_bauteile: Turm, datiert auf Jahr 1000
+  baustil_ursprünglich: romanisch
+  umbau_baujahr: 1499
+  umbau_architekt: Bernhard Winkler (Ulmer Münsterbaumeister)
+  umbau_baustil: gotisch
+  ausstattung: wertvolle Wandmalereien aus 14. und 17. Jahrhundert
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
-ID: 286-amstetten/009
-ENTITÄT: verkehrsbauwerk
-BEZEICHNUNG: Geislinger Steige
-QUELLE: http://www.amstetten.de/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  typ: Eisenbahnstrecke
-  inbetriebnahme: 1850
-  laenge_km: 5,6
-  hoehe_m: 112
-  steigungsverhaeltnis_maximal: 1:44,5
-  planer: Oberbaurat Etzel, Ingenieur Michael Knoll (aus Geislingen)
-  bedeutung: technische Meisterleistung ihrer Zeit
-  funktion: Albaufstieg
-  superlativ: technische Meisterleistung ihrer Zeit
-GUELTIG_AB: 1850
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 286-amstetten/010
-ENTITÄT: adeliges_geschlecht
-BEZEICHNUNG: Herren von Stubersheim
-QUELLE: http://www.amstetten.de/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  rolle_amstetten: älteste fassbare Grundherrschaft
-  erwaehnung_ab: Ende 11. Jahrhundert
-  urkunden_status: erscheinen in Urkunden
-GUELTIG_AB: 1100
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 286-amstetten/011
-ENTITÄT: adeliges_geschlecht
-BEZEICHNUNG: Grafen von Helfenstein
-QUELLE: http://www.amstetten.de/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  verhaeltnis_stubersheim: Nachkommen und Erben
-  stammburg_ort: Felsen hoch über der Stadt Geislingen
-  herrschaftsgebiet_von: Heidenheim
-  herrschaftsgebiet_bis: Blaubeuren
-  herrschaftsgebiet_umfang: weites Gebiet
-  politische_rolle: besetzte wichtige Ämter im Dienst von Kaiser und Reich
-  verkauf_grafschaft: Großteil an Reichsstadt Ulm
-  verkauf_jahr: 1396
-  verkauf_grund: hohe Schulden und mehrfache andere Gründe
-GUELTIG_AB: 1100
-GUELTIG_BIS: 1396
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 286-amstetten/012
-ENTITÄT: ortsteil
-BEZEICHNUNG: Schalkstetten
-QUELLE: http://www.amstetten.de/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gemeindereform_eingliderung: ja
-  gemeindereform_zeitraum: 1972–1975
-GUELTIG_AB:
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 286-amstetten/013
-ENTITÄT: ortsteil
-BEZEICHNUNG: Bräunisheim
-QUELLE: http://www.amstetten.de/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gemeindereform_eingliederung: ja
-  gemeindereform_zeitraum: 1972–1975
-GUELTIG_AB:
-GUELTIG_BIS:
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
----
 ID: 286-amstetten/014
-ENTITÄT: ortsteil
-BEZEICHNUNG: Hofstett-Emerbuch
-QUELLE: http://www.amstetten.de/geschichte.html | Gemeinde-Webseite
+ENTITÄT: wappen
+BEZEICHNUNG: Amstetter Wappen
+FACETTE: ALLTAG
+QUELLE: https://www.amstetten.de/amstetten/ueber-amstetten/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gemeindereform_eingliederung: ja
-  gemeindereform_zeitraum: 1972–1975
-GUELTIG_AB:
-GUELTIG_BIS:
+  beschreibung: schwarze Schäferschippe mit fünfspeichigem weißem Rad auf weißem Grund
+  symbolik_schäferschippe: "früher in dieser Gegend weit verbreitete Schafzucht"
+  symbolik_rad: "Zeichen für Verkehr, Industrie und die an der Bahnline entstandene Entwicklung"
+  symbolik_farben: "schwarz und weiß = Farben der Stadt Ulm, zu deren Territorium Amstetten früher gehörte"
+  verleihung: 1958
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 286-amstetten/015
-ENTITÄT: ortsteil
-BEZEICHNUNG: Reutti
-QUELLE: http://www.amstetten.de/geschichte.html | Gemeinde-Webseite
+ENTITÄT: gemeindeflagge
+BEZEICHNUNG: Amstetter Gemeindeflagge
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
 EIGENSCHAFTEN:
-  gemeindereform_eingliederung: ja
-  gemeindereform_zeitraum: 1972–1975
-GUELTIG_AB:
-GUELTIG_BIS:
+  farben: schwarz-weiß
+  entsprechung: entspricht dem Wappen
+  verleihung: 1958
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 286-amstetten/016
 ENTITÄT: ortsteil
-BEZEICHNUNG: Stubersheim
-QUELLE: http://www.amstetten.de/geschichte.html | Gemeinde-Webseite
+BEZEICHNUNG: Amstetten-Dorf
+FACETTE: LAGE | ALLTAG | GESCHICHTE
+QUELLE: https://www.amstetten.de/amstetten/ueber-amstetten/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gemeindereform_eingliederung: ja
-  gemeindereform_zeitraum: 1972–1975
-GUELTIG_AB:
-GUELTIG_BIS:
+  beschreibung: "das alte Dorf, ruhender Pol"
+  charakter: "schmuckes Ortsbild, bäuerlicher Charakter weitgehend bewahrt"
+  strukturen: "dörfliche Strukturen erhielten sich bis heute bemerkenswert stabil"
+  einwohner: 2841 (stand 31.12.2024)
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 286-amstetten/017
-ENTITÄT: partnergemeinde
-BEZEICHNUNG: Celles-sur-Belle
-QUELLE: http://www.amstetten.de/sehenswuerdigkeiten-in-celles-sur-belle.html | Gemeinde-Webseite
+ENTITÄT: ortsteil
+BEZEICHNUNG: Bräunisheim
+FACETTE: LAGE
+QUELLE: https://www.amstetten.de/amstetten/ueber-amstetten/ortsteile | Gemeinde-Webseite
 EIGENSCHAFTEN:
+  einwohner: 201 (stand 31.12.2024)
+  status_vor_1972: selbstständige Gemeinde
+  eingliederung: 1. Dezember 1973
+GUELTIG_AB: 1973
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 286-amstetten/018
+ENTITÄT: ortsteil
+BEZEICHNUNG: Hofstett-Emerbuch
+FACETTE: LAGE
+QUELLE: https://www.amstetten.de/amstetten/ueber-amstetten/ortsteile | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 285 (stand 31.12.2024)
+  status_vor_1972: selbstständige Gemeinde
+  eingliederung: 1. März 1972
+GUELTIG_AB: 1972
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 286-amstetten/019
+ENTITÄT: ortsteil
+BEZEICHNUNG: Reutti
+FACETTE: LAGE
+QUELLE: https://www.amstetten.de/amstetten/ueber-amstetten/ortsteile | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 173 (stand 31.12.2024)
+  status_vor_1972: selbstständige Gemeinde
+  eingliederung: 1. Januar 1975
+GUELTIG_AB: 1975
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 286-amstetten/020
+ENTITÄT: ortsteil
+BEZEICHNUNG: Schalkstetten
+FACETTE: LAGE
+QUELLE: https://www.amstetten.de/amstetten/ueber-amstetten/ortsteile | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 392 (stand 31.12.2024)
+  status_vor_1972: selbstständige Gemeinde
+  eingliederung: 1. Januar 1975
+GUELTIG_AB: 1975
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 286-amstetten/021
+ENTITÄT: ortsteil
+BEZEICHNUNG: Stubersheim
+FACETTE: LAGE
+QUELLE: https://www.amstetten.de/amstetten/ueber-amstetten/ortsteile | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 365 (stand 31.12.2024)
+  status_vor_1972: selbstständige Gemeinde
+  eingliederung: 1. März 1972
+GUELTIG_AB: 1972
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 286-amstetten/022
+ENTITÄT: museum
+BEZEICHNUNG: Brauchtums-Museum Schalkstetten
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Schalkstetten
+QUELLE: https://www.amstetten.de/leben-und-kultur/tourismus-freizeit/brauchtum | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  träger: Verein zur Pflege des ländlichen Brauchtums
+  schwerpunkt: "Maschinen und Geräte aus der beginnenden Mechanisierung der Landwirtschaft"
+  beschreibung: "zeigt Leben auf dem Lande in dieser Zeit"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 286-amstetten/023
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Filstalbahn
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  strecke: Stuttgart nach Neu-Ulm
+  verlauf: führt durch Amstetten
+  bedeutung: Hauptlinie mit zwei Nebenbahnen in Amstetten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 286-amstetten/024
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bahnstrecke Amstetten-Gerstetten
+FACETTE: INFRA | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  spurweite: 1435 mm
+  länge: 20 km
+  status: historische Züge fahren zeitweise
+  nebenbahnverbindung: Nebenbahn von Amstetten nach Gerstetten
+  verkehr: "regelmäßige Dampfzugfahren und Fahrten mit dem historischen Dieseltriebwagen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 286-amstetten/025
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Albbähnle (Bahnstrecke Amstetten-Laichingen)
+FACETTE: INFRA | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  spurweite: 1000 mm (Schmalspurbahn)
+  länge_ehemaliger_abschnitt: 6 km Teilabschnitt bis Oppingen
+  original_ziel: früher nach Laichingen
+  neuer_ziel: Oppingen
+  stilllegung: 1985
+  rettung: "Abbau des Teilabschnitts bis Oppingen wurde verhindert"
+  beschreibung: "das sogenannte Albbähnle"
+  verkehr: "regelmäßige Dampfzugfahren und Fahrten mit dem historischen Dieseltriebwagen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 286-amstetten/026
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesstraße B 10
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  strecke: Stuttgart–Ulm
+  verlauf: führt durch Amstetten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 286-amstetten/027
+ENTITÄT: betrieb
+BEZEICHNUNG: Heidelberger Druckmaschinen AG (Gießerei Amstetten)
+FACETTE: ALLTAG | INFRA
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  sparte: Gießerei
+  mitarbeiter: ca. 870
+  bedeutung_fuer_ort: "bedeutender Arbeitgeber der Gemeinde"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 286-amstetten/028
+ENTITÄT: landschaftsschutzgebiet
+BEZEICHNUNG: Naturschutzgebiet Heiden in Lonsee und Amstetten
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  teilgebiete: fünf Teilgebiete in Amstetten
+GUELTIG_AB: 1996
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 286-amstetten/029
+ENTITÄT: landschaftsschutzgebiet
+BEZEICHNUNG: Landschaftsschutzgebiet Amstetten
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "Großteil der Gemeindefläche"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 286-amstetten/030
+ENTITÄT: landschaftsschutzgebiet
+BEZEICHNUNG: FFH-Gebiet Kuppenalb bei Laichingen
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  anteil: Gemeinde Amstetten hat Anteil
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 286-amstetten/031
+ENTITÄT: landschaftsschutzgebiet
+BEZEICHNUNG: FFH-Gebiet Lonetal und Hungerbrunnen-, Sacken- und Lonetal
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  anteil: Gemeinde Amstetten hat Anteil
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 286-amstetten/032
+ENTITÄT: regional_beziehung
+BEZEICHNUNG: Erlebnisregion Schwäbischer Albtrauf
+FACETTE: FREIZEIT
+QUELLE: https://www.amstetten.de/leben-und-kultur/tourismus-freizeit/erlebnisregion-albtrauf | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  mitglieder: "Städte und Gemeinden aus Filstal und Schwäbischer Alb"
+  angebot: "Wacholderheiden, Orchideenwiesen, Höhlen, Felsformationen, sanfte Bergkuppen und Täler, Burgen und Ruinen, Kirchen, Kunst, kulinarische Köstlichkeiten, Museumseisenbahnen"
+  beschreibung_erlebnis: "kann man auf und am Rande der Schwäbischen Alb erleben, erfühlen und schmecken"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 286-amstetten/033
+ENTITÄT: radweg
+BEZEICHNUNG: Albtäler-Radweg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  typ: "Landes-Fernradweg"
+  struktur: Rundkurs zwischen Römerstein und Giengen an der Brenz
+  verlauf: "von Laichingen über Merklingen und Nellingen kommend nach Amstetten und weiter ins Lonetal"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 286-amstetten/034
+ENTITÄT: sportverein
+BEZEICHNUNG: SV Amstetten 1946 e.V.
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  gründung: 1946
+  sparten: "Fußball, Tennis, Turnen"
+  einrichtungen: "zwei große Sportplätze, Vereinsheim, Tennishalle mit Außenanlagen"
+  bedeutung_fuer_ort: "örtlicher Sportverein"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 286-amstetten/035
+ENTITÄT: gemeindepartnerschaft
+BEZEICHNUNG: Partnergemeinde Celles-sur-Belle
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  stadt: Celles-sur-Belle
   land: Frankreich
-  bedeutendstes_bauwerk: Abtei
-  abtei_zeitlicher_ursprung: romanische Zeit
-GUELTIG_AB:
-GUELTIG_BIS:
+  seit: 1989
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 286-amstetten/036
+ENTITÄT: bürgermeister
+BEZEICHNUNG: Thomas Schultheiß
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  amtsantritt: 2026
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 286-amstetten/037
+ENTITÄT: bürgermeister
+BEZEICHNUNG: Jochen Grothe
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  amtszeit: 1995-2017
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 286-amstetten/038
+ENTITÄT: bürgermeister
+BEZEICHNUNG: Johannes Raab
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  amtszeit: 2018-2026
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 286-amstetten/039
+ENTITÄT: gemeinderat
+BEZEICHNUNG: Gemeinderat Amstetten
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  mitglieder: 21 (nach Wahl 2024)
+  mitglieder_früher: 20 (2009)
+  wahlverfahren: "unechte Teilortswahl"
+  kommunalwahl: 9. Juni 2024
+  wahlbeteiligung_2024: 65.2%
+  wahlbeteiligung_2019: 62.1%
+GUELTIG_AB: 2024
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 286-amstetten/040
+ENTITÄT: personlichkeit
+BEZEICHNUNG: Benedictus Ducis
+FACETTE: GESCHICHTE | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  geboren: "ca. 1492 in Konstanz"
+  gestorben: "Ende 1544 bei Ulm"
+  tätigkeit_ab_1533: Pfarrer in Stubersheim
+  tätigkeit_ab_1535: Pfarrer in Schalkstetten
+  berufe: "Pfarrer, Humanist und Komponist der Renaissance"
+  genauigkeit_geburt: "ca."
+ORTSTEIL_BEZUG: Stubersheim; Schalkstetten
+GUELTIG_AB: 1533
+GUELTIG_BIS: 1544
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 286-amstetten/041
+ENTITÄT: personlichkeit
+BEZEICHNUNG: Jakob Stoller
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  geboren: "21. April 1873 in Amstetten"
+  gestorben: "15. November 1930 in Weimar"
+  profession: "Geologe und Hochschullehrer"
+GUELTIG_AB: 1873
+GUELTIG_BIS: 1930
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 286-amstetten/042
+ENTITÄT: personlichkeit
+BEZEICHNUNG: Wilhelm Stoller
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  geboren: "8. April 1884 in Amstetten"
+  gestorben: "4. November 1970 in Ludwigsburg"
+  profession: "Diplomat und Generalkonsul"
+GUELTIG_AB: 1884
+GUELTIG_BIS: 1970
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 286-amstetten/043
+ENTITÄT: nachbargemeinde
+BEZEICHNUNG: Geislingen an der Steige
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  lage: Norden
+  kreis: Landkreis Göppingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 286-amstetten/044
+ENTITÄT: nachbargemeinde
+BEZEICHNUNG: Gerstetten
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  lage: Osten
+  kreis: Landkreis Heidenheim
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 286-amstetten/045
+ENTITÄT: nachbargemeinde
+BEZEICHNUNG: Altheim (Alb)
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  lage: Osten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 286-amstetten/046
+ENTITÄT: nachbargemeinde
+BEZEICHNUNG: Weidenstetten
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  lage: Osten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 286-amstetten/047
+ENTITÄT: nachbargemeinde
+BEZEICHNUNG: Lonsee
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  lage: Süden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 286-amstetten/048
+ENTITÄT: nachbargemeinde
+BEZEICHNUNG: Nellingen
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Amstetten_(Württemberg) | Wikipedia
+EIGENSCHAFTEN:
+  lage: Westen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 286-amstetten/049
+ENTITÄT: landschaft
+BEZEICHNUNG: Schwäbische Alb
+FACETTE: LAGE | FREIZEIT
+QUELLE: https://www.amstetten.de/leben-und-kultur/tourismus-freizeit/schwaebische-alb-tourismus | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "beliebtes Urlaubs- und Naherholungsziel"
+  charakteristika: "Unberührte Landschaft"
+  bedeutung_fuer_amstetten: "Amstetten bietet Nähe zu Zentren Geislingen und Ulm"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 286-amstetten/050
+ENTITÄT: badebetrieb
+BEZEICHNUNG: Bad Überkingen
+FACETTE: FREIZEIT
+QUELLE: https://www.amstetten.de/leben-und-kultur/tourismus-freizeit/schwaebische-alb-tourismus | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Thermalbad
+  beschreibung: "in der Nähe von Amstetten, bietet nach ausgedehnter Wanderung die richtige Entspannung"
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 286-amstetten/051
+ENTITÄT: badebetrieb
+BEZEICHNUNG: Bad Ditzenbach
+FACETTE: FREIZEIT
+QUELLE: https://www.amstetten.de/leben-und-kultur/tourismus-freizeit/schwaebische-alb-tourismus | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Thermalbad
+  beschreibung: "in der Nähe von Amstetten"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 286-amstetten/052
+ENTITÄT: badebetrieb
+BEZEICHNUNG: Bad Boll
+FACETTE: FREIZEIT
+QUELLE: https://www.amstetten.de/leben-und-kultur/tourismus-freizeit/schwaebische-alb-tourismus | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Thermalbad
+  beschreibung: "in der Nähe von Amstetten"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 286-amstetten/053
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Solarpark Amstetten
+FACETTE: INFRA
+QUELLE: Zeugen / OSM
+EIGENSCHAFTEN:
+  gueltig_ab: 2024
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.6

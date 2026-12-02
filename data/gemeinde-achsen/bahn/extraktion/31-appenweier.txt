@@ -1,102 +1,107 @@
 ENTITÄT: ort
 BEZEICHNUNG: Appenweier
+FACETTE: LAGE | INFRASTRUKTUR
 QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait/zahlen-und-fakten.php | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohnerzahl: 10308
-  einwohnerzahl_stand: 31.10.2024
-  gemarkungsfläche: 38.08 [km²]
-  höhenlage: 147-392 [m ü.M.]
+  einwohnerzahl_insgesamt: 10.308
+  gueltig_ab: 2024
+  einwohnerzahl_kernort_appenweier: 4.401
+  lage_zum_oberland: ca. 7 km nördlich von Offenburg
   landkreis: Ortenaukreis
-  kfz_kennzeichen: OG
+  bundesland: Baden-Württemberg
   postleitzahl: 77767
-  vorwahl_telefon: 07805
-  region: Ortenau, Baden, Mittlerer Schwarzwald
-  regierungsbezirk: Freiburg
-  wasserhärtebereich: dH 12.0 (mittel)
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: verkehrsanbindung
-QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait/zahlen-und-fakten.php | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  bundesautobahn: A 5 (Nord-Süd)
-  bundesstraße: B 3 (Karlsruhe-Basel)
-  bundesstraße: B 28 (Freudenstadt-Straßburg)
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: partnerschaft
-BEZEICHNUNG: Montlouis-sur-Loire
-QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait/zahlen-und-fakten.php | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  partner_land: Frankreich
-  partner_region: Weinanbaugebiet Loiretal
-GUELTIG_AB: 1975
+  kfz_kennzeichen: OG
+  region: Ortenau / Baden / Mittlerer Schwarzwald
+  gemarkungsflaeche: 38.08 [km²]
+  hoehenlage: 147–392 [m ü.M.]
+  verkehrsanbindung: Bundesautobahn A 5, Bundesstraße 3 (Karlsruhe–Basel), Bundesstraße 28 (Freudenstadt–Straßburg)
+  wasserharte: dH 12,0 (Härtebereich mittel)
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
 ENTITÄT: ortsteil
-BEZEICHNUNG: Kernort Appenweier
-QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait/zahlen-und-fakten.php | Gemeinde-Webseite
+BEZEICHNUNG: Urloffen
+FACETTE: LAGE | ALLTAG | GESCHICHTE
+ORTSTEIL_BEZUG: Urloffen
+QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait/urloffen.php | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohnerzahl: 4401
-  einwohnerzahl_stand: 31.10.2024
+  einwohnerzahl: 4.497
+  gueltig_ab: 2024
+  lage_zu_appenweier: ca. 2 km nördlich
+  eingemeindung_jahr: 1975
+  siedlung_seit_mindestalter: fränkisch, 7. Jahrhundert n.Chr., ca. 1.350 Jahre
+  beleg_archaeologie: Gräberfeld 1980 bei Bauarbeiten, merowingerzeitliche Siedlung
+  wirtschaft_historisch: Hanf- und Tabakanbau, später Meerrettichanbau
+  bedeutung_fuer_ort: "Meerrettichort Urloffen" – weit über die Grenzen Deutschlands hinaus bekannt
+  verarbeitende_betriebe_meerrettich: 3 Betriebe vorhanden
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: ortsteil
 BEZEICHNUNG: Nesselried
-QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait/zahlen-und-fakten.php | Gemeinde-Webseite
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Nesselried
+QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait/nesselried.php | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohnerzahl: 1410
-  einwohnerzahl_stand: 31.10.2024
+  einwohnerzahl: ca. 1.450
+  gueltig_ab: 2024
+  entstehung: aus Gutshöfen im Mittelalter
+  erste_urkundliche_erwaehnung: 1120
+  jubilaeum: 900 Jahre (2020)
+  vereinigung_unternesselried_obernesselried: 1871
+  eingemeindung: 1971-12-01
+  bestandteile: Dorf Nesselried, Weiler Illental, Weiler Kohlstatt
+  lage: Wannenbachtal, zwischen Reben, Wald und Obstbäumen, Vorbergzone Schwarzwald
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: ortsteil
-BEZEICHNUNG: Urloffen
-QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait/zahlen-und-fakten.php | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohnerzahl: 4497
-  einwohnerzahl_stand: 31.10.2024
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ortsteil
-BEZEICHNUNG: Urloffen
+ENTITÄT: charakteristikum_meerrettich
+BEZEICHNUNG: Meerrettichanbau und -verarbeitung Urloffen
+FACETTE: ALLTAG
 ORTSTEIL_BEZUG: Urloffen
 QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait/urloffen.php | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: ca. 2 km nördlich von Appenweier
-  genauigkeit: ca.
-  beiname: Meerrettichort
-  besiedlung_erste_erwähnung: merowingerzeitliche Siedlung
-  besiedlung_gräberfund_entdeckung_jahr: 1980
-  fränkische_siedlung_zeitraum: erste Hälfte 7. Jahrhundert n. Chr.
-  alter_vermutlich: über 1350 Jahre
-  genauigkeit: vermutlich
-  frühere_anbauprodukte: Hanf, Tabak
-  anbauprodukt_meerrettich_ab: Anfang 20. Jahrhundert
-  aktuelle_sonderkulturen: Erdbeeren, Johannisbeeren, Himbeeren, Apfelkulturen
-  meerrettich_verarbeitende_betriebe: 3
-  eingemeindung_datum: 1975
-  eingemeindung_beschreibung: Teil der Gesamtgemeinde Appenweier seit 1975
-  infrastruktur_kindergarten: Neubau eines zweiten Kindergartens
-  infrastruktur_bahnlinie: Neubau und Ausbau Bahnlinie Karlsruhe-Offenburg, ersetzt beschrankte Bahnübergänge durch Über- und Unterführungen
-  infrastruktur_landesstraße: Verlegung Landesstraße 95
-GUELTIG_AB: 1975
+  anbau_seit: Anfang des 20. Jahrhunderts hinzugekommen
+  bedeutung_fuer_ort: dem Ort große Bekanntheit im gesamten badischen Raum verliehen
+  ruf_ueberregional: "weit über die Grenzen Deutschlands hinaus bekannt"
+  verarbeitende_betriebe: 3 Betriebe
+  status_heute: Anbau zurückgegangen, findet heute eher in benachbarten Gemeinden statt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum_brennerei
+BEZEICHNUNG: Nesselried Brennerdorf
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Nesselried
+QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait/nesselried.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hausbrennereien: über 110
+  produkte: Obstschnäpse, Brände
+  fest: "Nesselried brennt"
+  fest_frequenz: 2× jährlich
+  bekanntheit_fest: weit über die Grenzen der Region hinaus bekannt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum_weinanbau
+BEZEICHNUNG: Nesselried Weine
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Nesselried
+QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait.php?navid=577735577735 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: sonnenreiche Vorbergzone von Nesselried
+  sorten: Müller-Thurgau, Ruländer, Traminer, Spätburgunder, besonders Riesling
+  riesling_charakteristik: "rassiger, eleganter Wein mit fruchtiger Säure und hochfeiner Blume"
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
@@ -104,290 +109,375 @@ VERTRAUEN_EXTRAKTION: 0.85
 
 ENTITÄT: kirche
 BEZEICHNUNG: St. Michael
+FACETTE: GESCHICHTE
 ORTSTEIL_BEZUG: Appenweier
-QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait/appenweier.php | Gemeinde-Webseite
+QUELLE: https://de.wikipedia.org/wiki/Appenweier | Wikipedia
 EIGENSCHAFTEN:
-  gründung_agenturen: Honauer Mönche
-  gründung_wahrscheinlich: true
-  bestätigung_kaiser: Karl III. (839-888)
-  bestätigung_objekt: Kloster Honau
-  benannt_nach: Michael
-GUELTIG_AB: 884
+  baustil: Rokokostil
+  bauzeit: 1748–1750
+  entwurf: Ignaz Krohmer, Hofbaumeister der Markgrafschaft Baden-Baden
+  ausstattung_kunstler: Kirchenmaler Benedikt Gambs; Stuckaturen von Johannes Schütz
+  beschreibung: Barockkirche mit überdurchschnittlich reicher Auszierung der Außenarchitektur und stärker der Innenarchitektur
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: ort
-BEZEICHNUNG: Appenweier (historisch)
-QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait/appenweier.php | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erste_schriftliche_erwähnung: 884
-  erste_erwähnung_form: abbunvileri (bei Kloster Honau)
-  verwaltungsverbund_periode: 1364-1805
-  verwaltungsverbund_form: Landvogtei Ortenau, Gerichtsbezirk Appenweier
-  verwaltungsverbund_ortsteile: Appenweier, Nesselried, Urloffen, Bottenau, Nußbach, Unternesselried, Zimmern, Zusenhofen
-  kriegszerstörungen: Dreißigjähriger Krieg (1618-1648), Eroberungskriege Ludwigs XIV (1688-1697)
-  architektur_18_jahrhundert: Fachwerkhäuser im alemannischen Stil
-  eisenbahnknotenpunkt_periode: 1844-1876
-  eisenbahnverbindungen: Kehl/Straßburg, Oberkirch, Bad Peterstal-Griesbach
-  revolution_beteiligung: Badische Revolution 1848/1849
-  gesamtgemeinde_gründung: 1971/1975
-GUELTIG_BIS: 1805
-IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: gebäude
-BEZEICHNUNG: Rathaus I
-ORTSTEIL_BEZUG: Appenweier
-QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait/appenweier.php | Gemeinde-Webseite
+ENTITÄT: kirche
+BEZEICHNUNG: Sankt Martinskirche
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Urloffen
+QUELLE: https://de.wikipedia.org/wiki/Appenweier | Wikipedia
 EIGENSCHAFTEN:
-  stil: Barock
-  früherer_zweck: Gerichtsgebäude
-  kunstgeschichte_bedeutung: kunstgeschichtlich interessant
+  baustil: Klassizistisch, Weinbrenner-Stil
+  entwurf_und_ausfuehrung: Hans Voß
+  charakteristikum: spätes Beispiel des für Baden typischen Klassizismus
+  hochaltar_baldachin: 1915, von den Gebrüdern Moroder geschaffen
+  superlativ: zu den schönsten Kirchen im Stil des Klassizismus in Baden
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
 ENTITÄT: kirche
-BEZEICHNUNG: Pfarrkirche Appenweier
-ORTSTEIL_BEZUG: Appenweier
-QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait/appenweier.php | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  stil: Rokoko
-  beschreibung: Kleinod im Rokokostil
-  kunstgeschichte_bedeutung: kunstgeschichtlich interessant
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Wallfahrtskirche
+BEZEICHNUNG: Wallfahrtskirche Zimmern
+FACETTE: GESCHICHTE
 ORTSTEIL_BEZUG: Zimmern
 QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait/appenweier.php | Gemeinde-Webseite
 EIGENSCHAFTEN:
   superlativ: ältestes religiöses Bauwerk in der Gemeinde
-  kunstgeschichte_bedeutung: kunstgeschichtlich interessant
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Wallfahrtskirche
-ORTSTEIL_BEZUG: Nesselried
-QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait/appenweier.php | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  kunstwerk_altarbilder: 3 Altarbilder
-  kunstgeschichte_bedeutung: kunstgeschichtlich interessant
+  bedeutung_kunstgeschichtlich: historisch und kunstgeschichtlich interessant
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
-ENTITÄT: ortsteil
-BEZEICHNUNG: Nesselried
-ORTSTEIL_BEZUG: Nesselried
-QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait/nesselried.php | Gemeinde-Webseite
+ENTITÄT: charakteristikum_see
+BEZEICHNUNG: Max-Jordan-See
+FACETTE: FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: Urloffen
+QUELLE: https://www.appenweier.de/de/freizeit-tourismus/aktivitaeten/max-jordan-see.php | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  entstehung: Mittelalter (herrschaftliche Gutshöfe)
-  erste_urkundliche_erwähnung: 1120
-  jubiläum_900_jahre: 2020
-  einwohnerzahl: ca. 1450
-  genauigkeit: ca.
-  verwaltungsgeschichte_bis_1871: getrennt in Unternesselried und Durbacher Ortsteil Obernesselried
-  zusammenschluss_zur_gemeinde: 1871
-  eingemeindung_nach_appenweier: 1.12.1971
-  beiname: Brennerdorf
-  hausbrennereien: über 110
-  dorffest: Nesselried brennt
-  dorffest_bekanntheit: weit über die Region hinaus bekannt
-  wanderwege: Höhen- und Talwanderweg, Sagenwanderweg, Höfe- und Historienweg
-  waldlehrpfad: für Kinder vorhanden
-GUELTIG_AB: 1120
+  namensgeber: Bauunternehmer Max Jordan
+  grund_benennung: Max Jordan baute Autobahn A 5 Achern–Offenburg und stellte sie 1960 fertig
+  benennung_wann: nach seinem Tod
+  charakteristikum: wunderschöner Baumbestand, Erholung und Treffpunkt seit Jahrzehnten
+  nutzung: Menschen aller Altersgruppen zur Erholung, als Treffpunkt und Sportmöglichkeit
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: ereignis
-BEZEICHNUNG: 900-Jahr-Jubiläum Nesselried
-ORTSTEIL_BEZUG: Nesselried
-QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait/nesselried.php | Gemeinde-Webseite
+ENTITÄT: charakteristikum_golfplatz
+BEZEICHNUNG: Golfclub Urloffen
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Urloffen
+QUELLE: https://www.appenweier.de/de/freizeit-tourismus/aktivitaeten/golfplatz.php | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  grund: 900 Jahre seit erste urkundliche Erwähnung 1120
-  jahr: 2020
-  vorbereitung_dauer: mehrere Jahre
-  beeinträchtigung: Corona-Pandemie (nur wenige Aktivitäten möglich)
-  publikation: Buch zur 900-jährigen Geschichte von Ortsvorsteher Klaus Sauer
-GUELTIG_AB: 2020
-GUELTIG_BIS: 2020
+  bahnen: 27 (18-Loch Meisterschaftsplatz, 9-Loch öffentlicher Platz)
+  range: 300 m
+  lage: oberrheinische Tiefebene zwischen Rhein und Schwarzwald
+  topographie: flach, sehr gut zu Fuß bespielbar
+  restaurant: Golfrestaurant mit großzügiger Gartenterasse
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum_kartbahn
+BEZEICHNUNG: Ortenauring (Kartbahn)
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Urloffen
+QUELLE: https://www.appenweier.de/de/freizeit-tourismus/aktivitaeten/ortenauring-kartsport.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  begruendung: von radsportbegeisterten Mitgliedern des Rad- und Motorsportverein (RMSV) Urloffen erbaut
+  betrieb: Eigen- und Leihkartbetrieb
+  wettbewerbe: Meisterschaftsläufe BW Cup und Landesmeisterschaften
+  bedeutung_national: Michael Schumacher, Nick Heidfeld haben sich hier ihre ersten Sporen im Kartsport verdient
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: charakteristikum_skateplatz
+BEZEICHNUNG: Skaterplatz
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Urloffen
+QUELLE: https://de.wikipedia.org/wiki/Appenweier | Wikipedia
+EIGENSCHAFTEN:
+  szene_seit: seit 1990er Jahren
+  lage: Gewerbestraße Urloffen
+  aktivitaeten: Skateboarding, Inlineskating, BMX
+  investitionen: 2012–2013 neue Rampen aus Beton und Erweiterung um Miniramp
+  einzugsgebiet_erweiterung: Bühl, Offenburg, Achern, Oberkirch
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum_wanderweg
+BEZEICHNUNG: Nesselrieder Höhenrundweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Nesselried
+QUELLE: https://www.appenweier.de/de/freizeit-tourismus/aktivitaeten/wanderwege.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge: ca. 10 km
+  hoehenmeter: ca. 190
+  schwierigkeit: mittel
+  startpunkt: Rebstockhalle oder Waldparkplatz
+  aussichten: Hornisgrinde (>1100 m), Moosturm, Durbacher Schloss Staufenberg, Straßburg mit Münster, Elsass
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum_wanderweg
+BEZEICHNUNG: Nesselrieder Talrundweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Nesselried
+QUELLE: https://www.appenweier.de/de/freizeit-tourismus/aktivitaeten/wanderwege.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge: ca. 5,5 km
+  hoehenmeter: ca. 80
+  schwierigkeit: leicht
+  startpunkt: Rebstockhalle oder Waldparkplatz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum_wanderweg
+BEZEICHNUNG: Nesselrieder Sagenrundweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Nesselried
+QUELLE: https://www.appenweier.de/de/freizeit-tourismus/aktivitaeten/wanderwege.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge: ca. 10 km
+  hoehenmeter: ca. 190
+  startpunkt: Rebstockhalle
+  sagentafeln: 9 Sagentafeln mit Nesselrieder Sagenwelt
+  begleitbroschüre: mit allen Sagen auf Sagenweg und weiteren Sagen aus Nesselried und Umgebung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum_wanderweg
+BEZEICHNUNG: Höfe- und Historienweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Nesselried
+QUELLE: https://www.appenweier.de/de/freizeit-tourismus/aktivitaeten/wanderwege.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge_varianten: ca. 2 km oder 4+ km
+  konzeption_jahr: 2020 (Jubiläumsjahr)
+  konzeption: von Heimatverein und Team Wandern
+  fokus: Geschichte des Dorfes, historische Gebäude, wichtige Persönlichkeiten
+  begleitbroschüre: mit Informationen und Geschichten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum_waldlehrpfad
+BEZEICHNUNG: Waldlehrpfad für Kinder
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Nesselried
+QUELLE: https://www.appenweier.de/de/freizeit-tourismus/aktivitaeten/wanderwege.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge: ca. 1 km
+  konzeption: BUND (8 Tafeln), KLJB Nesselried 72-Stunden-Aktion
+  startpunkt: Waldparkplatz mit großem Spielplatz
+  inhalte: kindgerechte Informationen zu Flora und Fauna des Waldes
+  nutzung: gerne genutzt von Schulen und Kindergärten für ihre Waldtage
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum_huette
+BEZEICHNUNG: Fuchslochhütte
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Nesselried
+QUELLE: https://www.appenweier.de/de/freizeit-tourismus/aktivitaeten/wanderwege.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  funktion: Rastplatz, Schutz vor Unwettern
+  aussichten: herrliche Ausblicke
+IST_VERMUTUNG: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: charakteristikum_huette
+BEZEICHNUNG: Festhütte am Waldparkplatz
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Nesselried
+QUELLE: https://www.appenweier.de/de/freizeit-tourismus/aktivitaeten/wanderwege.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Waldparkplatz
+  funktion: Rastplatz, Schutz vor Unwettern
+  aussichten: herrliche Ausblicke
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: charakteristikum_huette
+BEZEICHNUNG: Brennerhütte
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Nesselried
+QUELLE: https://www.appenweier.de/de/freizeit-tourismus/aktivitaeten/wanderwege.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Finstertal
+  funktion: Rastplatz, Schutz vor Unwettern
+  aussichten: herrliche Ausblicke
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: charakteristikum_kulturveranstaltung
+BEZEICHNUNG: ARTappenweier / KABARETTnacht
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Verschiedene Orte (Urloffen, Nesselried, Appenweier)
+QUELLE: https://www.appenweier.de/de/freizeit-tourismus/artappenweier.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  reihe_seit: 2002
+  reihenname: KULTURreihe, "ARTappenweier"
+  veranstaltungen_format: Kabarettisten und Comedians
+  veranstaltungen_pro_jahr: ca. 3 jährlich geplant
+  herkunft_künstler: Deutschland, deutschsprachiger Raum, Italien, USA, TV
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: charakteristikum_buecherei
+BEZEICHNUNG: Bücherei Salamander
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Urloffen
+QUELLE: https://www.appenweier.de/de/freizeit-tourismus/buecherei-salamander.php?navid=771270771270 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung: Sommer 1996
+  anlass: keine Bücherei vor Ort und näherer Umgebung, die Kinder selbstständig erreichen konnten
+  eroeffnung: 1996-11-10 (im Keller des alten Grundschulgebäudes)
+  umzuege_geschichte: 1998 Grundschulpavillon; 2001 Erweiterung um Erwachsenenliteratur; 2007 1. Stock altes Schulhaus
+  adresse: Schulstraße 17, 77767 Appenweier
+  mitglieder_aktiv: ca. 150 junge Leser, 50 erwachsene
+  betrieb: 10 ehrenamtliche Mitarbeiter
+  ziele: Kinder zum Lesen animieren, geistige und soziale Kompetenzen fördern
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum_betrieb
+BEZEICHNUNG: Weiss Automotiv GmbH
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Gemeinde
+QUELLE: https://de.wikipedia.org/wiki/Appenweier | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: größter Arbeitgeber der Gemeinde
+  mitarbeiterzahl: über 500
+  spezialisierung: Systemlieferant der Automobilindustrie, Herstellung, Lackierung, Montage und Logistik von Kunststoffanbauteilen Exterieurbereich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum_betrieb
+BEZEICHNUNG: Klocke Pharma-Service
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Urloffen
+QUELLE: https://de.wikipedia.org/wiki/Appenweier | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: 2. größter Arbeitgeber der Gemeinde
+  mitarbeiterzahl: über 300
+  konzernzugehoerigkeit: Klocke-Gruppe
+  spezialisierung: Auftragsherstellung und Verpackung von Arzneimitteln, Impfstoffen und kosmetischen Produkten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: charakteristikum_partnerstadt
+BEZEICHNUNG: Montlouis-sur-Loire
+FACETTE: POLITIK
+QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait/zahlen-und-fakten.php | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  land: Frankreich
+  region: Centre-Val de Loire, Loiretal
+  beschreibung: Weinanbaugebiet des Loiretals
+  partnerschaft_seit: 1975
+GUELTIG_AB: 1975
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: event_historisch
+BEZEICHNUNG: Hexenverfolgungen Appenweier
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Appenweier
+QUELLE: https://de.wikipedia.org/wiki/Appenweier | Wikipedia
+EIGENSCHAFTEN:
+  zeitraum: 1575–1630
+  opferzahl: 35 Frauen und Männer
+  schicksal: hingerichtet
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: autobahnraststätte
-BEZEICHNUNG: Renchtal-West
-QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait.php?navid=577735577735 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  bundesautobahn: A 5
-  lage: auf Gemarkung Appenweier
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: autobahnraststätte
-BEZEICHNUNG: Renchtal-Ost
-QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait.php?navid=577735577735 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  bundesautobahn: A 5
-  lage: auf Gemarkung Appenweier
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: bahnstation
-BEZEICHNUNG: Zugstation Appenweier
+ENTITÄT: event_historisch
+BEZEICHNUNG: Dreißigjähriger Krieg in Appenweier
+FACETTE: GESCHICHTE
 ORTSTEIL_BEZUG: Appenweier
-QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait.php?navid=577735577735 | Gemeinde-Webseite
+QUELLE: https://de.wikipedia.org/wiki/Appenweier | Wikipedia
 EIGENSCHAFTEN:
-  bahnlinien_knotenpunkt: Rheintalstrecke, Renchtalbahn, Europabahn
-  nahverkehrsnetz: Baden-Baden / Offenburg
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  zeitraum: 1618–1648
+  ereignis_1632: Niederbrennungschwedische Truppen
+  folge: "schlimmste Verwüstungen"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: schule
-BEZEICHNUNG: Schwarzwaldschule
+ENTITÄT: event_historisch
+BEZEICHNUNG: Französische Eroberungskriege Appenweier
+FACETTE: GESCHICHTE
 ORTSTEIL_BEZUG: Appenweier
-QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait.php?navid=577735577735 | Gemeinde-Webseite
+QUELLE: https://de.wikipedia.org/wiki/Appenweier | Wikipedia
 EIGENSCHAFTEN:
-  schultyp: Gemeinschaftsschule
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  zeitraum: 1688–1697
+  ereignis_1689: Brandschatzung durch französische Truppen Ludwigs XIV
+  folge: Zerstörungen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: spezialkultur
-BEZEICHNUNG: Urloffer Meerrettich
-QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait.php?navid=577735577735 | Gemeinde-Webseite
+ENTITÄT: event_historisch
+BEZEICHNUNG: Badische Revolution
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Appenweier
+QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait/appenweier.php | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bekanntheitsgrad: weit über die Grenzen Deutschlands hinaus bekannt
-  anbauregion: Urloffen, benachbarte Gemeinden
-  verarbeitung: 3 Betriebe am Ort
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: spezialkultur
-BEZEICHNUNG: Obstschnäpse
-QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait.php?navid=577735577735 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  herkunftsregion: besonders Nesselried
-  anbauprodukte: Kern- und Steinobst
-  bekanntheitsgrad: besondere Gegend dafür berühmt
-  tradition: Kleinbrenner-Arbeit
-IST_VERMUTLICH_AKTUELL: true
+  zeitraum: 1848–1849
+  beteiligung: Bürger aus Appenweier beteiligt maßgeblich
+IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
-ENTITÄT: spezialkultur
-BEZEICHNUNG: Wein
-ORTSTEIL_BEZUG: Nesselried
+ENTITÄT: infrastruktur_bahnhof
+BEZEICHNUNG: Bahnhof Appenweier
+FACETTE: INFRA
 QUELLE: https://www.appenweier.de/de/gemeindeleben/gemeindeportrait.php?navid=577735577735 | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  region: Vorbergzone von Nesselried (sonnenreich)
-  sorten: Müller-Thurgau, Ruländer, Traminer, Spätburgunder, Riesling
-  charakteristik_riesling: rassiger, eleganter Wein mit fruchtiger Säure und hochfeiner Blume
+  funktion: Eisenbahnknoten
+  bahnen: Rheintalbahn, Renchtalbahn, Europabahn
+  verbindungen: Mannheim (via Karlsruhe), Basel (via Offenburg und Freiburg), Straßburg (via Kehl), Bad Griesbach (via Renchtal)
+  status: "bekannte Zugstation" an Knotenpunkt "Rheintalstrecke-Renchtalbahn-Europabahn"
+  nahverkehrsnetz: Baden-Baden/Offenburg
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: St. Michael
-ORTSTEIL_BEZUG: Appenweier
-QUELLE: https://www.appenweier.de/de/gemeindeleben/kirchen.php | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  konfession: Römisch-katholisch
-  kirchengemeinde: Römisch-katholische Kirchengemeinde Acher-Renchtal
-  adresse: Am Kirchplatz 13, 77767 Appenweier
-  telefon: 07805-9184 0
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: St. Martin
-ORTSTEIL_BEZUG: Urloffen
-QUELLE: https://www.appenweier.de/de/gemeindeleben/kirchen.php | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  konfession: Römisch-katholisch
-  kirchengemeinde: Römisch-katholische Kirchengemeinde Acher-Renchtal
-  adresse: Am Kirchplatz 13, 77767 Appenweier (Pfarrbüro)
-  telefon: 07805-9184 0
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Zimmerner Kirche
-ORTSTEIL_BEZUG: Zimmern
-QUELLE: https://www.appenweier.de/de/gemeindeleben/kirchen.php | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  konfession: Römisch-katholisch
-  kirchengemeinde: Römisch-katholische Kirchengemeinde Acher-Renchtal
-  adresse: Am Kirchplatz 13, 77767 Appenweier (Pfarrbüro)
-  telefon: 07805-9184 0
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Mariä Himmelfahrt
-QUELLE: https://www.appenweier.de/de/gemeindeleben/kirchen.php | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  konfession: Römisch-katholisch
-  kirchengemeinde: Römisch-katholische Kirchengemeinde Acher-Renchtal
-  adresse: Am Kirchplatz 13, 77767 Appenweier (Pfarrbüro)
-  telefon: 07805-9184 0
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: kirchengemeinde
-BEZEICHNUNG: Evangelische Kirchengemeinde Appenweier
-QUELLE: https://www.appenweier.de/de/gemeindeleben/kirchen.php | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  konfession: Evangelisch
-  ortsteile: Appenweier, Urloffen, Nesselried
-  adresse: Jakobstraße 1, 77767 Appenweier
-  telefon: 07805 97153
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: freikirche
-BEZEICHNUNG: Christliches Zentrum Agape e.V.
-ORTSTEIL_BEZUG: Appenweier
-QUELLE: https://www.appenweier.de/de/gemeindeleben/kirchen.php | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  adresse: Bahnhofstraße 59, 77767 Appenweier
-  telefon: 07802 703819
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.95

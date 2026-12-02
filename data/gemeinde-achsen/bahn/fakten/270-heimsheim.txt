@@ -1,583 +1,665 @@
 ID: 270-heimsheim/001
 ENTITÄT: ort
 BEZEICHNUNG: Heimsheim
+FACETTE: LAGE
 ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/wappen | Gemeinde-Webseite
+QUELLE: https://www.heimsheim.de/unsere-stadt/zahlen-daten | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  wappen: zwei schräggekreuzte goldene Ähren
-  wappenbedeutung: "redende" Wappen, bezug zu heimsen (ernten)
-  siegel_ab: 1481
-  wappenzeichnung_ab: 1535
+  lage_beschreibung: "südöstlich von Pforzheim im Heckengäu"
+  entfernung_zu_pforzheim: "ca. 15 km"
+  landkreis: "Enzkreis"
+  bundesland: "Baden-Württemberg"
+  region: "Nordschwarzwald, europäische Metropolregion Stuttgart"
+  hoehe_rathaus: "403,40 m über NN"
+  hoehe_niedrigster_punkt: "392,3 m über NN"
+  hoehe_hoechster_punkt: "510,5 m über NN"
+  gesamtflaeche: "1.432 ha"
+  flaeche_landwirtschaft: "822,4 ha"
+  flaeche_wald: "389,9 ha"
+  flaeche_siedlung: "85,9 ha"
+  autobahn_anbindung: "A8 Stuttgart-Karlsruhe"
+  nachbargemeinden: "Rutesheim, Renningen, Tiefenbronn, Mönsheim, Friolzheim, Weil der Stadt, Weissach"
+GUELTIG_AB: 2024
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 270-heimsheim/002
 ENTITÄT: ort
 BEZEICHNUNG: Heimsheim
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/stadtgeschichtlicher-ueberblick | Gemeinde-Webseite
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-19-jahrhundert | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: ca. 15 km südöstlich von Pforzheim
-  region: Heckengäu, Vorlandschaft Nordschwarzwaldes
-  erste_urkundliche_erwahnung: "Heimbodesheim", 965, anlässlich Treffen Kaiser Otto der Große mit seinen Söhnen
-  alteste_siedlungsspuren: Jungsteinzeit, ca. 2400 v.Chr.
-  romerstrasse: Ettlingen-Pforzheim-Cannstatt, ca. 80-100 n.Chr., noch erkennbar
-  markungsfläche: 1450, genauigkeit: "ca.", einheit: "ha"
-  hoehe_stadtlage: 413, einheit: "m NN"
-  tiefster_punkt: 390, einheit: "m NN"
-  hoechster_punkt: 515, einheit: "m NN"
-  stadtrechte: 1295 erstmals als Stadt erwähnt; 1456 Erneuerung durch Kaiser Friedrich III.
-  landkreis: Enzkreis, GUELTIG_AB: 1973
-  zerstoerung_dreissigjähriger_krieg: 1634, 18.9., völlige Zerstörung durch kroatische kaiserliche Truppen
-  zerstoerung_zweiter_weltkrieg: 1945, 18.4., 75% zerstört durch alliierte Flugzeuge
-  wiederaufbau_unter_bürgermeistern: Friedrich Klingel, Hugo Heuscher, Karl Schuler (1948-1973)
-  charakterisierung_vor_1945: enggedrängte Bebauung auf mittelalterlichem Grundriss
-  einwohner_1961: 1899
-  einwohner_1950: 1214
-  einwohner_vor_wwii: 1153
-  fluechtlingsaufnahme: 1949-1951 verdreifachung, 1963 insgesamt 347 Vertriebene; Gesamteinwohner 1949: 1154, 1963: 2087
+  ersterwahnung_jahr: 965
+  ersterwahnung_name: "Heimbodesheim"
+  ersterwahnung_grund: "Kaiser Otto der Große traf sich dort mit seinen Söhnen Otto II. und Erzbischof Wilhelm von Mainz"
+  aelteste_siedlungsspuren_zeit: "Jungsteinzeit"
+  aelteste_siedlungsspuren_fundort: "Gewann Ziegelhütte"
+  roemetische_bauten: "Römerstraße"
+  roemetische_bauten_route: "Ettlingen - Pforzheim - Cannstatt"
+  roemetische_bauten_datum: "ca. 80-100 n. Chr."
+  alemanneneinfall: "um 260"
+  ortschaft_vor_1456: "Heimbodesheim"
+  stadtrechte_ersterwahnung: 1295
+  stadtrechte_bestaetigung: 1456
+  zerstoerung_1395_datum: "24.9.1395"
+  zerstoerung_1395_grund: "Gefangennahme der Schlegler durch Graf Eberhard den Milden"
+  zerstoerung_30jaehriger_krieg_datum: "18.9.1634"
+  zerstoerung_30jaehriger_krieg_grund: "Tieffliegerangriff durch kroatische kaiserliche Truppen, völlige Zerstörung"
+  zerstoerung_ww2_datum: "18.4.1945"
+  zerstoerung_ww2_prozentual: "75% Zerstörung"
+  reformation_einfuehrung: 1554
+  wechsel_zu_enzkreis: 1973
+  stadt_geschichte_charakter: "geschichtsträchtigster Ort im Enzkreis"
+  stadtkern_charakter: "enggedrängte Bebauung auf mittelalterlichem Grundriss"
+  bedeutung_fuer_ort: "untrennbar mit Schleglergeschichte verbunden"
+  zusatzbezeichnung_seit: "1.10.2023"
+  zusatzbezeichnung: "Schleglerstadt"
 GUELTIG_AB: 965
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 270-heimsheim/003
 ENTITÄT: ort
 BEZEICHNUNG: Heimsheim
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/zahlen-daten | Gemeinde-Webseite
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/stadtgeschichtlicher-ueberblick | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohner: 5623, GUELTIG_AB: 2024
-  einwohner: 5244, GUELTIG_AB: 2020
-  einwohner: 5439, GUELTIG_AB: 2010
-  einwohner: 5138, GUELTIG_AB: 2000
-  einwohner: 4730, GUELTIG_AB: 1990
-  einwohner: 4224, GUELTIG_AB: 1980
-  einwohner: 2757, GUELTIG_AB: 1970
-  gesamtfläche: 1432, einheit: "ha"
-  landwirtschaftliche_nutzung: 822.4, einheit: "ha"
-  wald: 389.9, einheit: "ha"
-  siedlungsflächen: 85.9, einheit: "ha"
-  verkehrsflächen: 96.9, einheit: "ha"
-  erholungsflächen: 4.2, einheit: "ha"
-  gewässer: 3.3, einheit: "ha"
-  hoehe_altes_rathaus: 403.40, einheit: "m"
-  hoehe_hoechster_punkt: 510.5, einheit: "m"
-  hoehe_tiefster_punkt: 392.3, einheit: "m"
+  einwohner_2024: 5623
+  einwohner_2020: 5244
+  einwohner_2010: 5439
+  einwohner_2000: 5138
+  einwohner_1990: 4730
+  einwohner_1961: 1899
+  charakter_bis_frueh_20_jh: "Landstädtchen mit Betonung der Landwirtschaft"
+  entwicklung_industrieansiedlungen: "Erst zu Beginn des 20. Jh. erste Industrieansiedlungen"
+  industrietypen: "Filialen einer Strumpfwarenfabrik und einer Pforzheimer Bijouteriefabrik"
+  heimarbeiter: "Etliche als Heimarbeiter für Pforzheimer Schmuckwarenindustrie tätig"
+  entwicklung_nach_ww2: "Wohngemeinde mit Gewerbebesatz, Industriebetriebe Großraum Stuttgart hauptsächliche Arbeitgeber"
+GUELTIG_AB: 1961
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.98
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 270-heimsheim/004
-ENTITÄT: kirche
-BEZEICHNUNG: erste Heimsheimer Kirche
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-19-jahrhundert | Gemeinde-Webseite
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen der Stadt Heimsheim
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/wappen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erbauung: um 1050
-GUELTIG_AB: 1050
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
+  blasonierung: "In Grün zwei schräggekreuzte goldene (gelbe) Ähren"
+  redend_wappen: true
+  redend_wappen_deutung: "heimsen = ernten"
+  aeltestes_siegel_ab: 1481
+  aelteste_wappenzeichnung: 1535
+  bedeutung_fuer_ort: "Seit mindestens 1481 und 1535 geführt"
+GUELTIG_AB: 1481
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 270-heimsheim/005
-ENTITÄT: kirche
-BEZEICHNUNG: Maria
-ORTSTEIL_BEZUG: 
+ENTITÄT: schleglerbund
+BEZEICHNUNG: Schleglerbund
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
 QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-19-jahrhundert | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erbauung: um 1282
-  beschreibung: erste eindeutig nachzuweisende Kirche am Ort, gegen Ende 13. Jahrhundert
-  patrozinium: Maria
-GUELTIG_AB: 1282
+  gruendung_als_martinsvogel_datum: "11.11.1366"
+  gruendung_als_martinsvogel_gruender: "Truchsess von Höflingen, Wolf von Steinegg, Georg von Enzberg u.a."
+  grund_gruendung: "Verteidigung alter Ritterrechte gegen aufkommende Vormacht Württembergs und freie Städte"
+  umbildung_zu_schlegler: "1380er Jahre"
+  schlegler_abzeichen: "Schlegel (Dreschflegel)"
+  hauptereignis_heimsheim_datum: "September 1395"
+  hauptereignis_heimsheim_grund: "Versammlung der Schlegler überrascht und gefangen genommen durch Graf Eberhard den Milden"
+  hauptereignis_heimsheim_folge: "Stadt niedergebrannt"
+  aufloesung_jahr: 1396
+  dauer: "ca. 30 Jahre der Unruhen (Schleglerkrieg)"
+  bedeutung_fuer_ort: "untrennbar mit Geschichte Heimsheims verbunden"
+  literarische_verarbeitung: "Gedicht 'Die drei Könige zu Heimsen' von Ludwig Uhland"
+  superlativ: "Episode in Heimsheim bedeutsam für Popularität der Schleglergeschichte"
+GUELTIG_AB: 1366
+GUELTIG_BIS: 1396
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 270-heimsheim/006
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Kirchengemeinde Heimsheim
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/leben-wohnen/kirchen | Gemeinde-Webseite
+ENTITÄT: schloss
+BEZEICHNUNG: Schleglerkasten (auch Schleglerschloss, Steinhaus)
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/freizeit-kultur/freizeitangebote/sehenswertes | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  konfession: evangelisch
-  reformation_heimsheim: 1554, später als rein württembergische Gebiete wegen Gemmingen-Einfluss
-  pfarrer: Jan-Hendrik Schweizer
-GUELTIG_AB: 1554
+  erbauungszeit: "um 1415"
+  erbauungszeit_dendro: "älteste Hölzer 1413 gefällt"
+  erbauer: "Herren von Gemmingen"
+  grund_erbauung: "Nach Brand 1395 auf unbebautem Gelände, da Herren von Stein nicht in der Lage waren, Burg und Stadt wiederaufzubauen"
+  bautyp: "Turmburg"
+  urspruengliche_funktion: "Wohnturm"
+  nutzung_1811_1956: "Fruchtkasten"
+  nutzung_1933_1945: "Hitlerjugend"
+  nutzung_ww2: "Ausweichlokal für Archivalien Hauptstaatsarchivs Stuttgart, Materiallager für Düsenjäger-Fertigung"
+  gruendung_kuratorium: "1956: Kuratorium Schleglerschloss Heimsheim e.V. gegründet"
+  sanierung_1956_1995: "grundlegende Sanierung"
+  erkenntnisse_sanierung: "Nachweis dass Turmburg erst Jahrzehnte nach Gefangennahme der Schlegler erbaut wurde"
+  nutzung_heute: "Vereins- und Festräume, Bürgerhaus, Vereinsnutzung Wochentage, private Feiern Wochenende"
+  wahrzeichen: true
+  bedeutung_fuer_ort: "Wahrzeichen überstand Zerstörungen des 30-jährigen Kriegs, mehrere Brände, Kriegszerstörungen"
+  sanierung_aktuell: "intensive Sanierungsarbeiten wegen Brandschutzmängel"
+  besitzer_seit_2020: "Stadt Heimsheim"
+GUELTIG_AB: 1415
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 270-heimsheim/007
-ENTITÄT: kirche
-BEZEICHNUNG: Katholische Pfarrei Heilig Geist
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-20-jahrhundert | Gemeinde-Webseite
+ENTITÄT: schloss
+BEZEICHNUNG: Graevenitz'sches Schloss
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/freizeit-kultur/freizeitangebote/sehenswertes | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  konfession: katholisch
-  gruendung: 1977
-  patrozinium: Heilig Geist
-GUELTIG_AB: 1977
+  erbauungszeit: "1729-1730"
+  erbauer: "Reichsgraf Friedrich Wilhelm von Graevenitz"
+  baumeister: "Paolo Retti (italienisch)"
+  standort_grund: "Reste einer alten Burg"
+  baustil: "Barockbau"
+  grund_erbauung: "Graevenitz erhielt Heimsheim als Lehen vom württembergischen Herzog Eberhard Ludwig"
+  verlust_lehen: 1733
+  lehen_neue_besitzer: "1734 Herzogin Maria Augusta"
+  nutzung_herzogin: "Witwensitz"
+  verkauf_stadt: 1812
+  nutzung_als_schulhaus: "1812-1974"
+  sanierung: "1982-1983"
+  nutzung_heute: "Rathaus"
+  prunkstueck: "Festsaal mit Stuckmarmorwänden und Deckengemälde 'Herakles am Scheideweg' von Carlo Carlone"
+  architektur_bedeutung: "architektonisches Schmuckstück des Rokokostils"
+  wahrzeichen: true
+  bedeutung_fuer_ort: "Teil des Schlosshof-Ensembles mit Schleglerkasten, weithin sichtbar"
+GUELTIG_AB: 1729
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 270-heimsheim/008
+ENTITÄT: gebaeude
+BEZEICHNUNG: Zehntscheune
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/freizeit-kultur/kultur/zehntscheune | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "architektonisches Schmuckstück"
+  mittelpunkt_kulturelles_leben: true
+  sanierung_jahr: "um 2006"
+  nutzung: "Stadtbibliothek, Seniorencafé, Familientreff"
+  veranstaltungen: "Lesungen, Theater, Ausstellungen, oft mehrere pro Woche für Erwachsene und Kinder"
+  bedeutung_fuer_ort: "Zentrum für Kulturveranstaltungen und Gemeinschaftsleben"
+GUELTIG_AB: 2006
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 270-heimsheim/008
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelisch-methodistische Kirche
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-19-jahrhundert | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  konfession: evangelisch-methodistisch
-  kapelle_erbauung: 1875
-  gemeindezentrumneubau: 1980 an Stelle der ehemaligen Kapelle
-GUELTIG_AB: 1875
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
 ID: 270-heimsheim/009
 ENTITÄT: kirche
-BEZEICHNUNG: Neuapostolische Kirche
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-20-jahrhundert | Gemeinde-Webseite
+BEZEICHNUNG: Evangelische Kirche Maria Heimsheim
+FACETTE: LAGE
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/stadtgeschichtlicher-ueberblick | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  konfession: neuapostolisch
-  einweihung: 1969
-GUELTIG_AB: 1969
+  patronin: "Maria"
+  erbauung_erste_kirche: "um 1050"
+  erbauung_zweite_kirche: "um 1282"
+  erbauung_nachweis: "Ende 13. Jahrhundert, zweite am Ort"
+  reformation: 1554
+  grund_spaete_reformation: "Pfarrei in Händen v. Gemmingen, die neue Religion ablehnten; nach wiederholtem Drängen reformiert"
+  wiederaufbau_nach_ww2: "Ostern 1950 wiederaufgebaute Kirche eingeweiht"
+  zerstoerung_1945: "Bei Tieffliegerangriff 18.4.1945"
+GUELTIG_AB: 1050
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 270-heimsheim/010
 ENTITÄT: kirche
-BEZEICHNUNG: Liebenzeller Gemeinschaft
-ORTSTEIL_BEZUG: 
+BEZEICHNUNG: Katholische Pfarrei Heilig Geist
+FACETTE: LAGE
+ORTSTEIL_BEZUG:
 QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-20-jahrhundert | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  event: Einweihung des Gemeinschaftshauses der Liebenzeller Mission, 1972
+  erbauung_kirche: 1972
+  gruendung_pfarrei: 1977
 GUELTIG_AB: 1972
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 270-heimsheim/011
-ENTITÄT: schloss
-BEZEICHNUNG: Schleglerschloss
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/freizeit-kultur/freizeitangebote/sehenswertes | Gemeinde-Webseite
+ENTITÄT: kirche
+BEZEICHNUNG: Evangelisch-methodistische Kirche
+FACETTE: LAGE
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-20-jahrhundert | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bauzeit: um 1415
-  dendrochronologie: älteste Hölzer 1413 gefällt
-  erbauer: Herren von Gemmingen
-  ursprung: Wohnturm
-  umbau: 1578 zum Herrschaftlichen Fruchtkasten durch Herren von Württemberg
-  nutzung_fruchtkasten: mehrere Jahrhunderte
-  wiederentdeckung_geschichte: 1956 Kuratorium gegründet, ab 1995 nach Sanierung wieder eröffnet
-  archäologische_erkenntnis: Erbauung erst nach Gefangennahme der Schleglerkönige 1395, nicht davor
-  eigentuemer_ab_2020: Stadt Heimsheim
-  aktuelle_sanierung: intensive Arbeiten wegen Brandschutzmängel mit 3D-Scanner-Vermessung
-  wahrer_wahrzeichen: "Der Schleglerkasten ist das eigentliche Wahrzeichen"
-GUELTIG_AB: 1415
+  erbauung_kapelle: 1875
+  kapelle_bezeichnung: "Methodisten-Kapelle"
+  neubau_gemeindehaus: 1980
+GUELTIG_AB: 1875
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 270-heimsheim/012
-ENTITÄT: schloss
-BEZEICHNUNG: Graevenitz'sches Schloss
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/freizeit-kultur/freizeitangebote/sehenswertes | Gemeinde-Webseite
+ENTITÄT: kirche
+BEZEICHNUNG: Neuapostolische Kirche
+FACETTE: LAGE
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-20-jahrhundert | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bauherr: Reichsgraf Friedrich Wilhelm von Graevenitz
-  baumeister: Paolo Retti (italienischer Baumeister)
-  bauzeit: 1729/30
-  stil: Barock
-  vorgaenger: alte Burg
-  lehensverhältnis_von: Herzog Eberhard Ludwig von Württemberg
-  lehen_verlust: 1733
-  uebereignung: 1734 an Herzogin Maria Augusta als Witwensitz
-  erwerb_stadt: 1812
-  nutzung_schulhaus: 1812-1974
-  umbau_rathaus: 1982/83 grundlegende Renovierung
-  nutzung_rathaus: seit 1982
-  besonderheit: Festsaal mit Stuckmarmorwänden und Deckengemälde "Herakles am Scheideweg" von Carlo Carlone
-GUELTIG_AB: 1729
+  einweihung: 1969
+GUELTIG_AB: 1969
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 270-heimsheim/013
-ENTITÄT: schleglerbund
-BEZEICHNUNG: 
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/freizeit-kultur/kultur/schleglerbund-schleglerschloss | Gemeinde-Webseite
+ENTITÄT: ortschaft
+BEZEICHNUNG: Perouse
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-19-jahrhundert | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  vorgaenger_name: Martinsvögel
-  gruendung_martinsvogel: 1366, 11.11. (Martinstag)
-  gruender: Truchsess von Höflingen, Wolf von Steinegg, Georg von Enzberg u.a.
-  zweck: Verteidigung alter Ritterrechte gegen Württemberg und freie Städte
-  erster_ueberfall: 1367 Wildbad, misslungen
-  konfliktzeitraum: ca. 30 Jahre, "Schleglerkrieg"
-  umbenennung: späte 1380er Jahre zu Schlegler
-  abzeichen: Schlegel (Dreschflegel)
-  heimat: Heimsheim Versammlungsort der Schleglerkönige
-  auflösung: 1396
-GUELTIG_AB: 1366
-GUELTIG_BIS: 1396
-IST_VERMUTLICH_AKTUELL: false
+  gruendung: "13.6.1699"
+  grund_gruendung: "Waldenser, reformierte Glaubensflüchtlinge aus Piemont, angesiedelt auf herzoglichen Befehl"
+  initial_lage: "auf Heimsheimer Markung"
+  selbstaendigkeit: 1839
+  grund_selbstaendigkeit: "Markungsgerechtigkeit gekauft"
+  kreis_heutig: "Kreis Böblingen"
+  verhaeltnis_heimsheim: "wiederholte heftigen Auseinandersetzungen bis 1950er Jahre"
+GUELTIG_AB: 1699
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 270-heimsheim/014
-ENTITÄT: ereignis
-BEZEICHNUNG: Gefangennahme der Schleglerkönige
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-19-jahrhundert | Gemeinde-Webseite
+ENTITÄT: person
+BEZEICHNUNG: Friedrich Wilhelm von Graevenitz
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/freizeit-kultur/freizeitangebote/sehenswertes | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  datum: 1395, 24. September
-  kontext: Versammlung der Schleglerkönige in Heimsheim
-  akteur: Graf Eberhard der Milde von Württemberg
-  folgen: Gefangennahme Anführer, Zerstörung Burg und Stadt, Brand
-  beschreibung_brandursache: Strohhaufen an Stadtmauer in Brand geschossen, Feuer trägt sich in enggedrängte Stadt
-  literarische_rezeption: Gedicht "Die drei Könige zu Heimsen" von Ludwig Uhland, später populär
-GUELTIG_AB: 1395
+  titel: "Reichsgraf"
+  position: "württembergischer Premierminister"
+  belehnung_jahr: 1724
+  belehnung: "Stadt und Herrschaft Heimsheim"
+  bedeutung_fuer_ort: "Bauherr Graevenitz'sches Schloss, Miniaturresidenz"
+  lehen_verlust: 1733
+GUELTIG_AB: 1724
+GUELTIG_BIS: 1733
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 270-heimsheim/015
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Ludwig Uhland
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/stadtgeschichtlicher-ueberblick | Gemeinde-Webseite
+ENTITÄT: schule
+BEZEICHNUNG: Ludwig-Uhland-Schule
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-20-jahrhundert | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  werk: Gedicht "Die drei Könige zu Heimsen"
-  beschreibung: Gedicht über Schleglerkönige, erlangte später Popularität
-GUELTIG_AB: 
-IST_VERMUTLICH_AKTUELL: false
+  schultyp: "Grund-, Haupt- und Realschule"
+  gründung_realschule: 1862
+  schulmeister_erwaehnung_erstmals: 1456
+  realschule_genehmigung: 1872
+  bauabschnitt_1_bezug: 1964
+  schulbau_aufbau: "ab 1962 Aufbau einer Realschule im Verbund mit Grund- und Hauptschule"
+  gebaeude_umbau_grund: "Umbau Graevenitz'sches Schloss zum Schulhaus 1812, Nutzung bis 1974"
+  bedeutung_fuer_ort: "Schulzentrum für umliegende Gemeinden, guter Ruf erhalten"
+GUELTIG_AB: 1862
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 270-heimsheim/016
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Friedrich Wilhelm von Graevenitz
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-19-jahrhundert | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesautobahn 8
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/unsere-stadt/zahlen-daten | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  titel: Reichsgraf, württembergischer Premierminister
-  belehnung: 1724 mit Stadt und Herrschaft Heimsheim
-  lehen: von Herzog Eberhard Ludwig
-  schloss_neubau: 1729/30 Graevenitz'sches Schloss
-  miniaturresidenz: Umbau Heimsheims zu Miniaturresidenz
-  lehensverlust: 1733
-GUELTIG_AB: 1724
-GUELTIG_BIS: 1733
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  route: "Stuttgart - Karlsruhe"
+  anschlussstelle: "Anschlussstelle 46 Heimsheim"
+  verlauf: "über Heimsheimer Markung führend"
+  bau_als_reichsautobahn: "1936-1939"
+  bedeutung_fuer_ort: "überregionale Verkehrsanbindung, ersetzt fehlende Bahnverbindung"
+  gewerbevorteil: "Gewerbe profitiert von bequemer Anbindung"
+GUELTIG_AB: 1936
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 270-heimsheim/017
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Kaiser Otto der Große
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/stadtgeschichtlicher-ueberblick | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Justizvollzugsanstalt Heimsheim
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-20-jahrhundert | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ereignis_heimsheim: 965 Treffen mit Söhnen in Heimbodesheim
-  kontext: kurz zuvor in Rom zum Kaiser gekrönt
-  teilnehmer: König Otto II., Erzbischof Wilhelm von Mainz
-  bedeutung: erste urkundliche Erwähnung Heimsheims
-GUELTIG_AB: 965
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  grundstueck_erwerb: 1978
+  grundstueck_ehemaliger_nutzer: "Betonwerk Wolfer & Goebel"
+  bauzeit: "1986-1990"
+  inbetriebnahme: 1990
+  lage: "nordwestlich von Heimsheim, rund 500 Meter westlich Autobahnauffahrt"
+  modernität: "modernes Gefängnis"
+  beschluss_widerstand: "Ähnliche Widerstände wie gegen Waldenser-Ansiedlung"
+GUELTIG_AB: 1990
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 270-heimsheim/018
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Eberhard der Milde
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-19-jahrhundert | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Stadthalle
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-20-jahrhundert | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  titel: Graf von Württemberg
-  handlung: Gefangennahme Schleglerkönige 1395, Zerstörung Heimsheim
-  gegner: Schleglerbund
-GUELTIG_AB: 1395
-IST_VERMUTLICH_AKTUELL: false
+  fertigstellung: 1982
+  bautyp: "multi-Sport facility"
+  ausstattung_kleinspielfeld: "1985: Kleinspielfeld bei der Stadthalle gebaut"
+GUELTIG_AB: 1982
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 270-heimsheim/019
-ENTITÄT: friedhof
-BEZEICHNUNG: Friedhof Heimsheim
-ORTSTEIL_BEZUG: 
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Freiwillige Feuerwehr Heimsheim
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
 QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-19-jahrhundert | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  anlage: 1588 außerhalb der Stadt
-  erweiterungen: 1796, 1873, 1966, 1986/87
-  kriegerdenkmal: 1923
-GUELTIG_AB: 1588
+  gruendung: 1860
+  feuerwehrgeraetehaus_1949: "1949: Übergabe des Feuerwehrgerätehauses an der Graf-Eberhard-Straße"
+  feuerwehrhaus_neubau: "1993: Fertigstellung des neuen Feuerwehrhauses an der Steinstraße"
+GUELTIG_AB: 1860
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 270-heimsheim/020
-ENTITÄT: brunnen
-BEZEICHNUNG: Großer Brunnen
-ORTSTEIL_BEZUG: 
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Wasserversorgung
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
 QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-19-jahrhundert | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: Marktplatz
-  errichtung: 1769
+  bruennen_1769: "Großer Brunnen am Marktplatz errichtet"
+  brunnen_bestand_1852: "5 Laufbrunnen und 3 Pumpbrunnen"
+  hauswasserleitung_bau: 1906
+  gemeinsame_versorgung_perouse: 1905
+  seequellen_neufassung: 1876
+  hochbehaelter_stecheraecker_1937: "1937 gebaut"
+  hochbehaelter_stecheraecker_1980: "1980 neuer Hochbehälter inbetriebnahme"
+  bodenseewasser_versorgung: 1991
+  mischwasser_versorgung: "1998: Mischwasser aus Bodenseewasser und Eigenwasser"
 GUELTIG_AB: 1769
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 270-heimsheim/021
-ENTITÄT: rathaus
-BEZEICHNUNG: Rathaus Heimsheim
-ORTSTEIL_BEZUG: 
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Telekommunikation
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
 QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-19-jahrhundert | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bau_erstes: 1679
-  neubau: 1781
-  zerstörung_wwii: 1945 mit historischen Unterlagen
-  wiederaufbau: 1949/50
-  vergangenheit: später Sitz im Graevenitz'schen Schloss
-GUELTIG_AB: 1679
+  poststelle: 1862
+  telefonzelle_erste: 1886
+  telefon_rathaus: 1905
+  elektrisches_licht_erste: 1911
+  elektrische_beleuchtung_oeffentlich: 1915
+GUELTIG_AB: 1862
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 270-heimsheim/022
-ENTITÄT: schule
-BEZEICHNUNG: Realschule Heimsheim
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-20-jahrhundert | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Friedhof
+FACETTE: LAGE
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-19-jahrhundert | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  errichtung: 1862
-  genehmigung: 1872
-  schulmeister_ersterwähnung: 1456
-  auflösung: 1958 einklassiges Progymnasium
-GUELTIG_AB: 1872
-GUELTIG_BIS: 1958
-IST_VERMUTLICH_AKTUELL: false
+  anlage_ausserhalb_stadt: 1588
+  kriegerdenkmal: 1923
+  erweiterungen_jahre: "1796, 1873, 1966, 1986/87"
+  leichenhalle_bau: 1966
+  aussegnungshalle_einweihung: 1985
+  sanierung_friedhofstürmle: 1999
+GUELTIG_AB: 1588
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 270-heimsheim/023
-ENTITÄT: schule
-BEZEICHNUNG: Ludwig-Uhland-Schule
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-20-jahrhundert | Gemeinde-Webseite
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Heckengäu
+FACETTE: LAGE
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/freizeit-kultur/freizeitangebote/heckengaeu | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  aufbau: ab 1962 Grund-, Haupt- und Realschule
-  erster_bauabschnitt: 1964
-  erweiterungen: 1974, 1989
-  schulzentrum: für umliegende Gemeinden
-  ruf: guter Ruf erhalten
-GUELTIG_AB: 1962
+  beschreibung: "Natur- und Erholungslandschaft"
+  lage: "zwischen Nordschwarzwald und Stuttgart, zwischen Karlsruhe und Pforzheim"
+  charakteristische_vegetation: "Weißdorn- und Schlehenhecken, Wacholderheiden, Streuobstwiesen"
+  kulturlandschaft: "kleingliederige Kulturlandschaft"
+  naturmerkmale: "reiche Fauna und Flora, fantastische Panoramaaussichten, Erholung"
+  bedeutung_fuer_ort: "Heimsheim liegt im landschaftlich reizvollen Heckengäu"
+  naturschutzprojekt: "PLENUM im Heckengäu - Naturschutzprojekt des Landes Baden-Württemberg"
+GUELTIG_AB: 
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 270-heimsheim/024
-ENTITÄT: wasserversorgung
-BEZEICHNUNG: Wasserversorgung Heimsheim
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-19-jahrhundert | Gemeinde-Webseite
+ENTITÄT: naturschutzgebiet
+BEZEICHNUNG: Betzenbuckel
+FACETTE: LAGE
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/stadtgeschichtlicher-ueberblick | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  brunnen_1852: 5 Laufbrunnen und 3 Pumpbrunnen
-  hausanschlüsse: ab 1906
-  gemeinsame_versorgung_perouse: 1905
-  seequellen: 1937 erschlossen
-  hochbehaelter_stecheraecker: 1937, erneuert 1980
-  bodenseewasser: ab 1991 völlige Versorgung
-  mischwasser: ab 1998 aus Bodenseewasser und Eigenwasser
-GUELTIG_AB: 1852
+  gipfel_hoehe: "507 m"
+  status: "Natur- und Landschaftsschutzgebiet"
+  lage: "westlich von Heimsheim"
+  beschluss_rechtsverbindlichkeit: 1996
+GUELTIG_AB: 1996
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 270-heimsheim/025
-ENTITÄT: elektrizitaet
-BEZEICHNUNG: Elektrifizierung Heimsheim
-ORTSTEIL_BEZUG: 
+ENTITÄT: charakteristikum
+BEZEICHNUNG: SchlossHOFspiele
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
 QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-20-jahrhundert | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erstes_elektrisches_licht: 1911, 29. Mai
-  kirche_und_öffentliche_gebäude: 1915
-GUELTIG_AB: 1911
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 270-heimsheim/026
-ENTITÄT: telekommunikation
-BEZEICHNUNG: Telekommunikation Heimsheim
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-19-jahrhundert | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erste_poststelle: 1862
-  erste_telefonzelle: 1886 in Poststelle
-  telefon_rathaus: 1905
-GUELTIG_AB: 1862
+  erstaufführung: 1951
+  erstaufführung_titel: "Schleglerspiele"
+  zweite_aufführung: 1965
+  dritte_aufführung: 2000
+  titel_2000: "Die Könige zu Heimsheim"
+  neuaufführung_2006: "Die Verschwörung der Schlegler – Ritter zwischen Raub und Ruhm"
+  umbenennung_2006: "Umbenennung von Schleglerspielen zu SchlossHOFspiele"
+  aufführung_2014: "Die Stadt, der Graf und die Waldenser"
+  kulisse_2014: "Schleglerschloss und Graevenitz'sches Schloss"
+  ereignis_2014: "Heimsheimer Barockmarkt mit zeitgenössischer Bewirtung"
+  haeufigkeit: "Alle fünf Jahre unter Mithilfe aller Vereine"
+  bedeutung_fuer_ort: "Freilichttheater mit Rahmenprogramm"
+GUELTIG_AB: 1951
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 270-heimsheim/027
-ENTITÄT: feuerwehr
-BEZEICHNUNG: Freiwillige Feuerwehr Heimsheim
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-19-jahrhundert | Gemeinde-Webseite
+ID: 270-heimsheim/026
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Schlosskonzerte Heimsheim
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/freizeit-kultur/kultur/schlosskonzerte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gruendung: 1860
-GUELTIG_AB: 1860
+  veranstalter: "Stadt Heimsheim"
+  spielort: "Graevenitz'sches Schloss, Schlosssaal"
+  ambience: "barockes Ambiente"
+  haeufigkeit: "zweimal jährlich - Frühjahr und Herbst"
+  repertoire: "Alte Musik, Klassik bis Grenzgebiete der Kunstmusik"
+  schwerpunkt: "Außergewöhnliches und selten Gehörtes"
+  bedeutung_fuer_ort: "bereichert kulturelles Leben in der Region"
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 270-heimsheim/027
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Stadtbibliothek Heimsheim
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/freizeit-kultur/freizeitangebote/stadtbibliothek | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bestandsgroesse_buecher: "23.000 Bücher"
+  bestandsgroesse_non_book: "4.000 Non-Book-Medien"
+  neuerwerbungen_jaehrlich: "ca. 2.500"
+  fernleihe: true
+  veranstaltungen: "Lesungen, Theater, Ausstellungen"
+  standort_seit_2006: "Zehntscheune"
+GUELTIG_AB: 2006
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 270-heimsheim/028
-ENTITÄT: feuerwehr_gebäude
-BEZEICHNUNG: Feuerwehrgerätehaus Graf-Eberhard-Straße
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-20-jahrhundert | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Jugendhaus Heimsheim
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/freizeit-kultur/kinder-jugend/jugendhaus | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  uebergabe: 1949
-GUELTIG_AB: 1949
+  beschreibung: "Treffpunkt für Kinder und Jugendliche"
+  einrichtungen: "Billard, Darts, Tischtennis, Tischfußball"
+  brettspiele_ausleihbar: true
+  aktivitaeten: "Ausflüge, Workshops"
+  bekanntmachung_events: "Gemeindeblatt, Aushang, Facebook, Instagram"
+GUELTIG_AB: 
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 270-heimsheim/029
-ENTITÄT: feuerwehr_gebäude
-BEZEICHNUNG: Feuerwehrhaus Steinstraße
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-20-jahrhundert | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Kinderbaustelle Heimsheim
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/freizeit-kultur/kinder-jugend/kinderbaustelle | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  fertigstellung: 1993
-GUELTIG_AB: 1993
+  beschreibung: "Ferienangebot für Kinder und Jugendliche"
+  altersgruppe: "8 bis 14 Jahre"
+  durchführer: "Stadtjugendreferat Heimsheim"
+  zeitraum: "drei Wochen in Sommerferien, Montag bis Freitag 09:00-16:00 Uhr"
+  lage: "neben dem Feuerwehrhaus"
+  aktivitaeten: "Hütten bauen, Schnitzen, Fußball, Grillieren"
+  anmeldung: "FeriPro Seite der Stadt Heimsheim"
+  konzeption: "freies Angebot für abenteuerlustige, selbstständige Kinder"
+GUELTIG_AB: 
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 270-heimsheim/030
-ENTITÄT: stadthalle
-BEZEICHNUNG: Stadthalle Heimsheim
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-20-jahrhundert | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+BEZEICHNUNG: VHS Familientreff Heimsheim
+FACETTE: INFRA
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/freizeit-kultur/freizeitangebote/volkshochschule | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  fertigstellung: 1982
-GUELTIG_AB: 1982
+  traeger: "Volkshochschule Pforzheim Enzkreis"
+  beschreibung: "Ort der Begegnung der Generationen"
+  schwerpunkt: "Kurse und Gruppen rund um die Familie"
+  standort: "Zehntscheune"
+  beratungsstelle: "kostenfreie vertrauliche Beratung für Eltern, Kinder, Jugendliche"
+GUELTIG_AB: 
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 270-heimsheim/031
-ENTITÄT: veranstaltungsreihe
-BEZEICHNUNG: Schlosskonzerte Heimsheim
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/freizeit-kultur/kultur/schlosskonzerte | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Nah.Tour.Radweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/freizeit-kultur/wandern-radfahren | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  frequenz: zweimal jährlich (Frühjahr und Herbst)
-  ort: Graevenitz'sches Schloss, barocker Schlosssaal
-  musik: Alte Musik, Klassik bis Kunstmusik
-  schwerpunkt: Außergewöhnliches und selten Gehörtes
+  laenge: "47 km"
+  beschreibung: "Radweg, Themenweg"
+GUELTIG_AB: 
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.8
 ---
 ID: 270-heimsheim/032
-ENTITÄT: veranstaltungsreihe
-BEZEICHNUNG: Schleglerspiele
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-20-jahrhundert | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erstaufführung: 1951
-  weitere_aufführungen: 1965, 2000 ("Die Könige zu Heimsheim"), 2006, 2014
-  ort: vor historischer Kulisse beider Schlösser
-  regie: Kuratorium Schleglerschloss
-GUELTIG_AB: 1951
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 270-heimsheim/033
-ENTITÄT: gemeinde_organisation
-BEZEICHNUNG: Kuratorium Schleglerschloss
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-20-jahrhundert | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gruendung: 1956 durch Zusammenschluss Heimsheimer Bürger, Vereine, Organisationen
-  ziel: Schleglerschloss als historischen Mittelpunkt restaurieren und erhalten, Heimstatt bürgerlichen Gemeinschaftslebens
-  auszeichnung: 1982 "Vorbildliche kommunale Bürgeraktion" durch Landesregierung
-GUELTIG_AB: 1956
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 270-heimsheim/034
-ENTITÄT: waldenser_siedlung
-BEZEICHNUNG: Perouse
-ORTSTEIL_BEZUG: Perouse
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-19-jahrhundert | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gruendung: 1699, 13. Juni
-  grund: herzoglicher Befehl, reformierte Glaubensflüchtlinge aus Piemont (Waldenser)
-  initial_konflikt: einheimische Bevölkerung ungern, wiederholte Auseinandersetzungen bis 1950er Jahre
-GUELTIG_AB: 1699
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 270-heimsheim/035
-ENTITÄT: justizvollzugsanstalt
-BEZEICHNUNG: Justizvollzugsanstalt Heimsheim-Umgebung
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-20-jahrhundert | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  land_erwerb: 1978 (Betonwerk Wolfer & Goebel)
-  bauzeit: 1986/90 durch Land Baden-Württemberg
-  betriebsaufnahme: 1990
-  initial_widerstand: Ähnliche Skepsis wie gegen Waldenser-Ansiedlung
-GUELTIG_AB: 1990
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 270-heimsheim/036
-ENTITÄT: infrastruktur_verkehr
-BEZEICHNUNG: Bundesautobahn A 8
-ORTSTEIL_BEZUG: 
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Reitturniergelände Heimsheim
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
 QUELLE: https://www.heimsheim.de/unsere-stadt/zahlen-daten | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  strecke: Stuttgart-Karlsruhe
-  bau_beginn: 1930er Jahre (Reichsautobahn)
-  merkmal: eigene Ausfahrt Heimsheim
-GUELTIG_AB: 1936
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 270-heimsheim/037
-ENTITÄT: infrastruktur_verkehr
-BEZEICHNUNG: fehlender Bahnanschluss
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/stadtgeschichtlicher-ueberblick | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beschreibung: Heimsheim erhielt nie Bahnanschluss
-  konsequenz: begrenzte wirtschaftliche Entwicklung
-  ersatz: Nähe zur Autobahnausfahrt mit eigener Ausfahrt bietet Ersatz
+  nutzung: "Reitturnier, Reit- und Fahrvereinsveranstaltungen"
+  veranstaltung_sommer: "Reitturnier des Ländlichen Reit- und Fahrvereins Heimsheim"
 GUELTIG_AB: 
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 270-heimsheim/038
-ENTITÄT: kindergarten
-BEZEICHNUNG: Kindergarten Lerchenrain
-ORTSTEIL_BEZUG: 
+ID: 270-heimsheim/033
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Sportzentrum Wanne
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
 QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-20-jahrhundert | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  uebergabe: 1956
-GUELTIG_AB: 1956
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 270-heimsheim/039
-ENTITÄT: kindergarten
-BEZEICHNUNG: Kindergarten Bloßenberg
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-20-jahrhundert | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  eroffnung: 1973
-GUELTIG_AB: 1973
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 270-heimsheim/040
-ENTITÄT: kindergarten
-BEZEICHNUNG: Kindergarten Lailberg
-ORTSTEIL_BEZUG: 
-QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-20-jahrhundert | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  fertigstellung: 1978
+  erschließung: "1978: Stadt erschließt die Vereinssportstätten Wanne"
 GUELTIG_AB: 1978
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 270-heimsheim/041
-ENTITÄT: kindergarten
-BEZEICHNUNG: Kindergarten Heerstraße
-ORTSTEIL_BEZUG: 
+ID: 270-heimsheim/034
+ENTITÄT: infrastruktur
+BEZEICHNUNG: TSV-Turnhalle
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
 QUELLE: https://www.heimsheim.de/unsere-stadt/geschichte/zeittafel-bis-20-jahrhundert | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  fertigstellung: 1997
-GUELTIG_AB: 1997
+  bau: 1925
+  standort: "beim See"
+GUELTIG_AB: 1925
+GUELTIG_BIS: 
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 270-heimsheim/035
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Trimt-Dich-Pfad
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG:
+QUELLE: https://www.heimsheim.de/freizeit-kultur/wandern-radfahren | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Heimsheimer Trimm-Dich-Pfad lädt zur Bewegung ein"
+  homepage_informationen: "TSV Heimsheim"
+GUELTIG_AB: 
+GUELTIG_BIS: 
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8

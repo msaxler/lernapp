@@ -1,484 +1,537 @@
 ID: 280-eislingen/001
 ENTITÄT: ort
 BEZEICHNUNG: Eislingen/Fils
+FACETTE: LAGE
 QUELLE: https://www.eislingen.de/de/Leben-in-Eislingen/Unsere-Stadt/Zahlen-Fakten | Gemeinde-Webseite
 EIGENSCHAFTEN:
   bundesland: Baden-Württemberg
   regierungsbezirk: Stuttgart
   landkreis: Göppingen
-  fläche: 16,4 [Quadratkilometer]
+  flaehe: 16,4 km2
   postleitzahl: 73054
   vorwahl: 07161
-  gemeindeschlüssel: 08 11 70 19
-  website: www.eislingen.de
-  höhe_stadtmitte: 336 [Meter über Meeresspiegel]
-  höchster_punkt: 480 [Meter, Hof Etzberg]
-  tiefster_punkt: 320 [Meter, westliche Markungsgrenze]
-  geografische_länge: 9°42' östlich
-  geografische_breite: 48°42' nördlich
-  einwohner_gesamt: 22132
-  einwohner_maennlich: 11015
-  einwohner_weiblich: 11117
-  einwohner_auslaendisch: 5688
-  oberbuergermeister: Oliver Marzian
-GUELTIG_AB: 1933
+  kfz_kennzeichen: GP
+  einwohner: 22132
+  einwohner_datum: 30.06.2026
+  maennlich: 11015
+  weiblich: 11117
+  auslander: 5688
+  stadt_mitte_hoehe: 336 m
+  tiefster_punkt: 320 m
+  hoechster_punkt: 480 m
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 280-eislingen/002
 ENTITÄT: ort
-BEZEICHNUNG: Eislingen
-QUELLE: https://www.eislingen.de/historisches | Gemeinde-Webseite
+BEZEICHNUNG: Eislingen/Fils
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Eislingen/Fils | Wikipedia
 EIGENSCHAFTEN:
-  urkundliche_ersterwähnung: Isininga
-  urkundliche_ersterwähnung_jahr: 861
-  urkundliche_quelle: Stiftungsurkunde des Klosters Wiesenstein
-  gehört_zu: alte Urmarkungen des Filstals
-  erste_besiedlung_epoche: Alemannische Einwanderung im frühen Mittelalter
-  markungsgröße: 1642 [Hektar]
-  besiedlung_roman: um 125 nach Christus, Römisches Kastel, Verlegung Limes um 159 nach Christus
-  besiedlung_alemannisch_spuren: um 500 nach Christus
-  stadt_status_seit: 24.09.1933
-  gründung_grund: Vereinigung von Großeislingen (Nordstadt) und Kleineislingen (Südstadt)
-GUELTIG_AB: 500
+  lage: Im Filstal an der Mündung der Krumm
+  nachbarstaedte: Göppingen, Ottenbach, Salach, Süßen, Göppingen-Holzheim
+  region: Innere Region Stuttgart
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 280-eislingen/003
-ENTITÄT: ortsteil
-BEZEICHNUNG: Krummwälden
-ORTSTEIL_BEZUG: Eislingen/Fils
+ENTITÄT: ort
+BEZEICHNUNG: Eislingen/Fils
+FACETTE: GESCHICHTE
 QUELLE: https://www.eislingen.de/historisches | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  urkundliche_ersterwähnung_jahr: 1275
-  verbundung_mit_eislingen: oft mit Entwicklung von Eislingen verbunden
-GUELTIG_AB: 1275
+  erstmalige_erwaehnung: 861
+  erstmalige_erwaehnung_als: Isininga
+  erstmalige_erwaehnung_quelle: Stiftungsurkunde des Klosters Wiesensteig
+  status_ab: 2012
+  status: Große Kreisstadt
+  vereinigung_groß_kleineisl_datum: 24.09.1933
+  vereinigung_groß_kleineisl_beschreibung: Vereinigung Großeislingen und Kleineislingen zur Stadt
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 280-eislingen/004
-ENTITÄT: ortsteil
-BEZEICHNUNG: Großeislingen
-ORTSTEIL_BEZUG: Eislingen/Fils
-QUELLE: https://www.eislingen.de/historisches | Gemeinde-Webseite
+ENTITÄT: ort
+BEZEICHNUNG: Eislingen/Fils
+FACETTE: POLITIK
+QUELLE: https://www.eislingen.de/de/Leben-in-Eislingen/Unsere-Stadt/Zahlen-Fakten | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  historischer_status: Dorf
-  status_bis_1933: Großeislingen
-  neuer_name_ab_1933: Eislingen Nord (Nordstadt)
-  herrschaft_bis_1803: zu zwei Dritteln unter Würzburg, zu einem Drittel unter Württemberg
-  herbschaft_vor_1803: mehrfach wechselnde und aufteilende Herrschaften
-GUELTIG_BIS: 1933
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  oberbuergermeister: Oliver Marzian
+  oberbuergermeister_ab: 2026
+  oberbuergermeister_partei: parteilos
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 280-eislingen/005
-ENTITÄT: ortsteil
-BEZEICHNUNG: Kleineislingen
-ORTSTEIL_BEZUG: Eislingen/Fils
+ENTITÄT: punkt_der_geschichte
+BEZEICHNUNG: Römisches Kastell Eislingen
+FACETTE: GESCHICHTE
 QUELLE: https://www.eislingen.de/historisches | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  historischer_status: Dorf
-  status_bis_1933: Kleineislingen
-  neuer_name_ab_1933: Eislingen Süd (Südstadt)
-  herrschaft_ab_1492: Württemberg
-  zustand_heute: nahezu spurlos verschwunden
-GUELTIG_BIS: 1933
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 280-eislingen/006
-ENTITÄT: hoffsiedlung
-BEZEICHNUNG: Etzberg
-ORTSTEIL_BEZUG: Eislingen/Fils
-QUELLE: https://www.eislingen.de/historisches | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  lage_hoehe: 480 [Meter über Meeresspiegel, höchster Punkt der Markung]
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 280-eislingen/007
-ENTITÄT: hoffsiedlung
-BEZEICHNUNG: Stumpenhof
-ORTSTEIL_BEZUG: Eislingen/Fils
-QUELLE: https://www.eislingen.de/historisches | Gemeinde-Webseite
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 280-eislingen/008
-ENTITÄT: hoffsiedlung
-BEZEICHNUNG: Näherhof
-ORTSTEIL_BEZUG: Eislingen/Fils
-QUELLE: https://www.eislingen.de/historisches | Gemeinde-Webseite
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 280-eislingen/009
-ENTITÄT: weiler
-BEZEICHNUNG: Eschenbäche
-ORTSTEIL_BEZUG: Eislingen/Fils
-QUELLE: https://www.eislingen.de/historisches | Gemeinde-Webseite
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 280-eislingen/010
-ENTITÄT: roemisches_kastel
-ORTSTEIL_BEZUG: Eislingen/Fils
-QUELLE: https://www.eislingen.de/historisches | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zeitraum: um 125 nach Christus
-  lage: heutiges Eislingen
-  bestand_bis: ca. 159 nach Christus (Verlegung des Limes ins Remstal)
-  genauigkeit_name_garnison: unbekannt
-  moegliche_funktion: markierte die Grenze der römischen Provinzen Raetien und Obergermanien
+  zeitpunkt_errichtung: Um 125 n. Chr.
+  beschreibung: Römisches Holz-Erde-Kastell
+  dauer_bis_vermutlich: 159 n. Chr.
+  grund_aufgabe: Verlegung des Limes vom Filstal in das Remstal
+  bedeutung: Markierte möglicherweise die Grenze zwischen den römischen Provinzen Rätien und Obergermanien
 GUELTIG_AB: 125
 GUELTIG_BIS: 159
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 ---
+ID: 280-eislingen/006
+ENTITÄT: punkt_der_geschichte
+BEZEICHNUNG: Alemannische Besiedlung
+FACETTE: GESCHICHTE
+QUELLE: https://www.eislingen.de/historisches | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zeitpunkt_erste_spuren: Um 500
+  kultur: Alamannen
+  ortssprachlicher_name_der_siedlung: Isininga
+GUELTIG_AB: 500
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 280-eislingen/007
+ENTITÄT: ortsteil
+BEZEICHNUNG: Krummwälden
+FACETTE: LAGE
+QUELLE: https://www.eislingen.de/historisches | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erstmalige_erwaehnung: 1275
+  beschreibung: Stadtteil und Weiler der Gemeinde
+  status_bei_vereinigung: Verblieb mit Großeislingen bei Vereinigung 1933
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 280-eislingen/008
+ENTITÄT: ortsteil
+BEZEICHNUNG: Eschenbäche
+FACETTE: LAGE
+QUELLE: https://www.eislingen.de/historisches | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Weiler
+  erschliessung: Mit Radwegen zum Stadtzentrum verbunden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 280-eislingen/009
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Eislinger Schloss
+FACETTE: LAGE
+QUELLE: https://www.eislingen.de/de/Freizeit-Kultur/Sehen-Staunen/Geschichtspfad | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  baujahr: 1769
+  erbauer: Freiherr Constantin Adolph von Welden
+  urspmalich_zweck: Sommerresidenz
+  nutzung_ab_1989: Stadtbücherei
+  beschreibung_bedeutung: Prägt das Stadtbild von Eislingen mit seinem herrschaftlichen Äußeren
+  bedeutung_fuer_ort: Zentraler Ort und kulturelles Zentrum der Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 280-eislingen/010
+ENTITÄT: charakteristikum
+BEZEICHNUNG: St.-Anna-Kapelle
+FACETTE: GESCHICHTE
+QUELLE: https://www.eislingen.de/de/Freizeit-Kultur/Sehen-Staunen/Geschichtspfad | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbauung_ende: Ende des 15. Jahrhunderts
+  weihe_datum: 15.08.1513
+  superlativ: älteste noch als Ganze bestehende kirchliche Einrichtung Eislingens
+  nutzung: Nur noch zu besonderen Anlässen geöffnet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
 ID: 280-eislingen/011
-ENTITÄT: kirche
-BEZEICHNUNG: Christuskirche
-ORTSTEIL_BEZUG: Eislingen/Fils
+ENTITÄT: charakteristikum
+BEZEICHNUNG: St.-Markus-Kirche
+FACETTE: GESCHICHTE
 QUELLE: https://www.eislingen.de/kirchen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  konfession: evangelisch
-  adresse: Königstraße 17, 73054 Eislingen
-  gemeinde: Evangelische Kirchengemeinde Eislingen-Ottenbach
+  grundmauern_des_turmes: Älter als St.-Anna-Kapelle
+  grundmauern_datum_schaetzung: Vermutlich älter als 1350
+  fresken_datum: Um 1350
+  konfession: Katholisch
+  superlativ: Pfarrkirche seit 1348 (älteste Pfarrei in Groß-Eislingen)
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 280-eislingen/012
-ENTITÄT: kirche
-BEZEICHNUNG: Lutherkirche
-ORTSTEIL_BEZUG: Eislingen Süd
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Christuskirche
+FACETTE: FREIZEIT
 QUELLE: https://www.eislingen.de/kirchen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  konfession: evangelisch
-  adresse: Schulstraße 25, 73054 Eislingen
-  gemeinde: Evangelische Kirchengemeinde Eislingen-Ottenbach
-  historischer_bezug: im alten Dorf Kleineislingen
+  baujahr: 1906
+  architekturstil: Jugendstil
+  architekt: Richard Böklen (Stuttgart)
+  konfession: Evangelisch
+  besonderheit: Leinwandgemälde „Bergpredigt" von Friedrich von Keller im Chor
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 280-eislingen/013
-ENTITÄT: kirche
-BEZEICHNUNG: Sankt Markus-Kirche
-ORTSTEIL_BEZUG: Eislingen Nord
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Lutherkirche
+FACETTE: FREIZEIT
 QUELLE: https://www.eislingen.de/kirchen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  konfession: katholisch
-  adresse: Kirchstraße 33, 73054 Eislingen
-  gemeinde: Katholische Kirchengemeinde St. Markus-Liebfrauen
-  superlativ: ältester Kirchplatz der Stadt
+  vorgaenger: Bernhardskapelle (erwähnt 1530)
+  neubau_nach_abriss: 1698
+  umgestaltung: 1912/13
+  umgestalter: Martin Elsaesser
+  architekturstil: Jugendstil
+  konfession: Evangelisch
+  orgel_einbau: 2001
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 280-eislingen/014
-ENTITÄT: kirche
-BEZEICHNUNG: Liebfrauenkirche
-ORTSTEIL_BEZUG: Eislingen Nord
-QUELLE: https://www.eislingen.de/kirchen | Gemeinde-Webseite
+ENTITÄT: charakteristikum
+BEZEICHNUNG: St. Jakobus
+ORTSTEIL_BEZUG: Krummwälden
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Eislingen/Fils | Wikipedia
 EIGENSCHAFTEN:
-  konfession: katholisch
-  adresse: Eberhardstraße 30, 73054 Eislingen
-  gemeinde: Katholische Kirchengemeinde St. Markus-Liebfrauen
+  erstmalige_erwaehnung: 1275
+  architektur: Gotische Dorfkirche, flachgedeckter Saalbau mit Chor und Dachreiter
+  konfession: Katholisch mit evangelischer Mitnutzung seit 1592
+  fluegelal: Datiert 1510/20
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 280-eislingen/015
-ENTITÄT: kapelle
-BEZEICHNUNG: Sankt Anna-Kapelle
-ORTSTEIL_BEZUG: Eislingen Nord
-QUELLE: https://www.eislingen.de/de/Freizeit-Kultur/Sehen-Staunen/Geschichtspfad | Gemeinde-Webseite
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Hallenbad Eislingen
+FACETTE: FREIZEIT
+QUELLE: https://www.eislingen.de/hallenbad | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  adresse: Salacher Straße, 73054 Eislingen
-  erbaut: Ende 15. Jahrhundert
-  superlativ: ältestes Gebäude auf Eislinger Markung
-  zustand: äußerlich nahezu unverändert bis heute
-GUELTIG_AB: 1475
+  schwimmbecken_laenge: 25 m
+  schwimmbecken_breite: 12,5 m
+  schwimmbecken_tiefe: 1,80-3,80 m
+  lehrschwimmbecken_laenge: 12,5 m
+  lehrschwimmbecken_breite: 10 m
+  lehrschwimmbecken_tiefe: 0,60-1,20 m
+  sprungplattformen: 1-Meter-Brett, 3-Meter-Brett/Plattform
+  sauna_bereich: ja
+  bedeutung_fuer_ort: Zentrale Freizeitstätte für Bürger
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 280-eislingen/016
-ENTITÄT: bauwerk
-BEZEICHNUNG: Schloss
-ORTSTEIL_BEZUG: Eislingen Nord
-QUELLE: https://www.eislingen.de/de/Freizeit-Kultur/Sehen-Staunen/Geschichtspfad | Gemeinde-Webseite
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Eislinger Weihnachtsmarkt
+FACETTE: FREIZEIT
+QUELLE: https://www.eislingen.de/weihnachtsmarkt | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  adresse: Schlossplatz, 73054 Eislingen
-  charakterisierung: herrschaftliches Äußeres prägt Stadtbild
-  funktion_historisch_1: Sommerresidenz für Adel
-  funktion_historisch_2: Bürogebäude
-  funktion_aktuell: Stadtbücherei
-  umnutzung_zur_buecherei_jahr: 1989
-GUELTIG_AB: 1500
+  zeitpunkt: Jährlich am ersten Advent
+  ort: Rund um Stadthalle und Kronenplatz
+  beschreibung: Mit festlich geschmückten Hütten und Ständen
+  special_feature_weihnachtsbaumallee: Bahnhofstraße mit von Schulen, Kindergärten und Vereinen gestalteten Weihnachtsbäumen
+  kinderangebote: Kinderkarussell, Nikolaus, Weihnachtsgeschichten, Basteltische
+  bedeutung_fuer_ort: Traditioneller Jahresmarkt mit breitem Angebot und hoher Besucherfrequenz
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 280-eislingen/017
-ENTITÄT: seilbahn
-ORTSTEIL_BEZUG: Eislingen Nord
-QUELLE: https://www.eislingen.de/de/Freizeit-Kultur/Sehen-Staunen/Geschichtspfad | Gemeinde-Webseite
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Stadtbücherei Eislingen
+FACETTE: FREIZEIT
+QUELLE: https://www.eislingen.de/stadtbuecherei | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ort: Schlossstraße
-  betreiber: Unternehmen Zeller+Gmelin
-  inbetriebnahme: 1916
-  laenge: 1350 [Meter]
-  zweck: Transport von Schiefer zur Ölgewinnung
-  kontext: Schmierstoffe knapp und teuer während Ersten Weltkriegs
-GUELTIG_AB: 1916
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  lage: Im Schloss im Herzen der Stadt
+  gebaeude: Ehemaliges Schloss der Freiherrn von Welden
+  in_nutzung_seit: 1989
+  medienbestand_physisch: 24000 auf drei Stockwerken
+  medienbestand_digital: Über 50000 digitale Medien
+  angebot_besonderheit: Zeitschriften-Abos über 30, CDs, Hörbücher, DVDs
+  spezialveranstaltungen: Geschichtenschloss (Vorlesezeiten), Kamishibai-Termine, Autorenlesungen
+  bedeutung_fuer_ort: Kulturelles Zentrum mit Medienangebot und Veranstaltungsprogramm
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 280-eislingen/018
-ENTITÄT: industrie_betrieb
-BEZEICHNUNG: Textilfabrik Jung & Sixt
-ORTSTEIL_BEZUG: Eislingen Süd
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Geschichtspfad Eislingen
+FACETTE: FREIZEIT
 QUELLE: https://www.eislingen.de/de/Freizeit-Kultur/Sehen-Staunen/Geschichtspfad | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  adresse: Mühlbachstraße (heute Firma Mahle-Süko)
-  gruender: Wilhelm Jung
-  grundung_jahr: 1846
-  ausgangsanlage: Wassermühle an der Fils
-  umfunktionierung: Baumwollweberei
-  bedeutung: einer der ersten Industriebetriebe Eislingens
-GUELTIG_AB: 1846
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  stationen: 23
+  thema: Stadtgeschichte von Römern und Germanen bis heute
+  startpunkt: Schlossplatz vor dem Rathaus
+  struktur: Zwei etwa gleich lange Schleifen durch Süden und Norden
+  markierungen: Farbmarkierungen für Themenbereiche (Blau = Historisches, Rot = Neuzeitliches, Schwarz = NS-Zeit)
+  sprachen: Deutsch und Englisch (QR-Code-Zugang)
+  bedeutung_fuer_ort: Wichtiger historischer Themenweg zur Vermittlung der Stadtgeschichte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 280-eislingen/019
-ENTITÄT: bruecke
-ORTSTEIL_BEZUG: Eislingen/Fils
-QUELLE: https://www.eislingen.de/de/Freizeit-Kultur/Sehen-Staunen/Geschichtspfad | Gemeinde-Webseite
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Route der Industriekultur
+FACETTE: FREIZEIT
+QUELLE: https://www.eislingen.de/de/Freizeit-Kultur/Sehen-Staunen/Route-der-Industriekultur | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  standort: Bahnhofstraße
-  eroeffnung: 1950
-  benennung_durch: Bürgermeister Erwin Maier
-  name: Die Brücke des guten Einvernehmens
-  bedeutung: Zusammenwachsen des katholischen Nordens und evangelischen Südens zu gemeinsamer Stadt
-GUELTIG_AB: 1950
+  typ: Radroute
+  projektumfang: 16 Gemeinden des Filstals
+  beschreibung: Verknüpft wichtige und interessante Orte der Industriekultur im Filstal
+  feature: Ankerpunkte und Infos zur Industriegeschichte
+  bedeutung_fuer_ort: Themenroute zur Industriegeschichte des Filstals
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 280-eislingen/020
-ENTITÄT: muehle
-BEZEICHNUNG: Obere Mühle
-ORTSTEIL_BEZUG: Eislingen Nord
-QUELLE: https://www.eislingen.de/de/Freizeit-Kultur/Sehen-Staunen/Geschichtspfad | Gemeinde-Webseite
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Fischsaurierfriedhof von Eislingen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Eislingen/Fils | Wikipedia
 EIGENSCHAFTEN:
-  adresse: Mühlesgässle
-  zeitraum_nutzung: Mittelalter bis Industrialisierung 19. Jahrhundert
-  funktion_1: Energiequelle für Handwerksbetriebe
-  funktion_2: beschreibung: "möglicherweise auch spirituelle/religiöse Bedeutung für Seelenheil nach dem Tod"
-GUELTIG_AB: 1300
+  entdeckung_jahr: 2002
+  anlass: Bau der neuen Trasse der Bundesstraße B10 südlich von Eislingen
+  fossilien: Fischsaurier
+  alter: 180 Millionen Jahre
+  ausstellung: 2006 in der Stadthalle von Eislingen
+  beschreibung: Spektakulärer Fund von überwiegend regionaler Bedeutung
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 280-eislingen/021
-ENTITÄT: gasthaus
-BEZEICHNUNG: Adler
-ORTSTEIL_BEZUG: Eislingen Nord
-QUELLE: https://www.eislichen.de/de/Freizeit-Kultur/Sehen-Staunen/Geschichtspfad | Gemeinde-Webseite
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Eislinger Kreiselkunst
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Eislingen/Fils | Wikipedia
 EIGENSCHAFTEN:
-  adresse: Hauptstraße
-  betrieb: Bierbrauerei
-  funktion_gesellschaftlich: Zentrum gesellschaftlichen und politischen Lebens
-  besonderheit: Adler-Saal als Mittelpunkt des Geschehens
+  anzahl_kreisverkehre: 9
+  status: Regional bekannt
+  zeitraum: 2000 bis 2024
+  bedeutung_fuer_ort: Kunstwerke prägen das Stadtbild und Verkehrserlebnis
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 280-eislingen/022
-ENTITÄT: buergermeister
-BEZEICHNUNG: Erwin Maier
-ORTSTEIL_BEZUG: Eislingen/Fils
-QUELLE: https://www.eislingen.de/de/Freizeit-Kultur/Sehen-Staunen/Geschichtspfad | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Filstalbahn
+FACETTE: INFRA
+QUELLE: https://www.eislingen.de/historisches | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  titel: Bürgermeister
-GUELTIG_AB: 1948
-GUELTIG_BIS: 1978
-IST_VERMUTLICH_AKTUELL: false
+  strecke: Von Stuttgart nach Neu-Ulm
+  bahnhof_erbauung: 1847
+  auswirkung_auf_ort: Aufschwung in der Industrialisierung im 19. Jahrhundert
+  bedeutung_fuer_ort: Industrielle Entwicklung ermöglicht durch Bahnanbindung
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 280-eislingen/023
-ENTITÄT: buergermeister
-BEZEICHNUNG: Oliver Marzian
-ORTSTEIL_BEZUG: Eislingen/Fils
-QUELLE: https://www.eislingen.de/de/Leben-in-Eislingen/Unsere-Stadt/Zahlen-Fakten | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Radwegenetz Eislingen
+FACETTE: INFRA
+QUELLE: https://www.eislingen.de/de/Leben-in-Eislingen/Mobilitaet-Verkehr/Radfahren/Radwegenetz | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  titel: Oberbürgermeister
+  beschreibung: Gut ausgebautes innerörtliches Radwegenetz
+  verbindung_stadtzentrum_zu_oerteln: Ortsteile Krummwälden und Eschenbäche mit Radwegen verbunden
+  spezial_schulverbindungen: Radwege abseits des Autoverkehrs für Schüler und unsichere Radfahrer
+  ueberregionale_verbindung: Radfernverbindung zwischen Stuttgart und Ulm über Fils (Filstalrouten Nord und Süd)
+  bedeutung_fuer_ort: Nachhaltige Mobilität und Freizeitangebote
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 280-eislingen/024
-ENTITÄT: pfarrer
-BEZEICHNUNG: Ursula Pelkner
-ORTSTEIL_BEZUG: Eislingen/Fils
-QUELLE: https://www.eislingen.de/kirchen | Gemeinde-Webseite
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesstraße 10
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Eislingen/Fils | Wikipedia
 EIGENSCHAFTEN:
-  titel: Pfarrerin
-  kirche: Christuskirche
-  gemeinde: Evangelische Kirchengemeinde Eislingen-Ottenbach
-  funktion: Geschäftsführung
+  strecke: Lebach–Neusäß
+  ausbau_vierspurig_abschluss: 07.06.2006
+  ausbau_bereich: Eislingen
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 280-eislingen/025
-ENTITÄT: pfarrer
-BEZEICHNUNG: Rainer Kittel
-ORTSTEIL_BEZUG: Eislingen/Fils
-QUELLE: https://www.eislingen.de/kirchen | Gemeinde-Webseite
+ENTITÄT: brunnenwasser
+BEZEICHNUNG: Barbarossa-Brunnen
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Eislingen/Fils | Wikipedia
 EIGENSCHAFTEN:
-  titel: Pfarrer
-  kirche: Christuskirche
-  gemeinde: Evangelische Kirchengemeinde Eislingen-Ottenbach
+  baujahr: 1931
+  lage: Südstadt
+  typ: Sauerbrunn
+  nutzung: Kostenfrei für Anwohner
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 280-eislingen/026
-ENTITÄT: pfarrer
-BEZEICHNUNG: Julia Glock
-ORTSTEIL_BEZUG: Eislingen/Fils
-QUELLE: https://www.eislingen.de/kirchen | Gemeinde-Webseite
+ENTITÄT: brunnenwasser
+BEZEICHNUNG: Uhland-Brunnen
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Eislingen/Fils | Wikipedia
 EIGENSCHAFTEN:
-  titel: Pfarrerin
-  kirche: Lutherkirche
-  gemeinde: Evangelische Kirchengemeinde Eislingen-Ottenbach
+  baujahr: 1982
+  lage: Nordstadt am Krummufer
+  typ: Sauerbrunn
+  nutzung: Kostenfrei für Anwohner
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 280-eislingen/027
-ENTITÄT: pfarrer
-BEZEICHNUNG: Ambros Tungel
-ORTSTEIL_BEZUG: Eislingen/Fils
-QUELLE: https://www.eislingen.de/kirchen | Gemeinde-Webseite
+ENTITÄT: verein
+BEZEICHNUNG: TSG 1873 Eislingen e.V.
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Eislingen/Fils | Wikipedia
 EIGENSCHAFTEN:
-  titel: Pfarrer
-  kirchen: Sankt Markus-Kirche, Liebfrauenkirche
-  gemeinde: Katholische Kirchengemeinde St. Markus-Liebfrauen
+  gruendung: 1873
+  mitglieder: ca. 2600
+  status: Größter Sportverein im Landkreis Göppingen
+  bedeutung_fuer_ort: Überörtliche Bedeutung für Sport und Breitensport
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 280-eislingen/028
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Ernst Mühlhäuser
-ORTSTEIL_BEZUG: Eislingen/Fils
-QUELLE: https://www.eislingen.de/historisches | Gemeinde-Webseite
+ENTITÄT: kunstgruppe
+BEZEICHNUNG: Itchy
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Eislingen/Fils | Wikipedia
 EIGENSCHAFTEN:
-  beruf: Fotograf
+  typ: Punkrock-Band
+  gruendung: 2000
   herkunft: Eislingen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 280-eislingen/029
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Eislinger Manisch
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Eislingen/Fils | Wikipedia
+EIGENSCHAFTEN:
+  typ: Geheimsprache/Rotwelschsprache
+  zeitraum: 1940-1950
+  herkunft_vermutung: Von fahrenden Händlern aus Nordhessen (ursprünglich)
+  sprachentwicklung: Aus Jenisch entwickelt
+  zweck: Kommunikation ohne Verständnis durch Eltern und Nachbarstadt Göppingen
+  vokabular_themen: Zigaretten, Bier, Tändeleien, Polizei
+  ende: Zu Ende der 1960er Jahre von nachrückender Jugend nicht mehr gesprochen
+  besonderheit: Nur in dieser jugendlichen Generation dieser Zeit verbreitet
+  superlativ: Einzigartige Jugendgeheimsprache in der Region
+GUELTIG_AB: 1940
+GUELTIG_BIS: 1960
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 280-eislingen/029
-ENTITÄT: sprache
-BEZEICHNUNG: Eislinger Manisch
-ORTSTEIL_BEZUG: Eislingen Süd
-QUELLE: https://www.eislingen.de/de/Freizeit-Kultur/Sehen-Staunen/Geschichtspfad | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zeitraum_verbreitung: 1945-1955
-  sprachgruppe: junge Generation
-  verstaendnis: nur von Einheimischen verstanden
-  etymologie_hinweis: Name deutet auf Nähe zur Sprache der Sinti und Roma hin
-GUELTIG_AB: 1945
-GUELTIG_BIS: 1955
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
----
 ID: 280-eislingen/030
-ENTITÄT: ereignis
-BEZEICHNUNG: Vereinigung Großeislingens und Kleineislingens
-ORTSTEIL_BEZUG: Eislingen/Fils
-QUELLE: https://www.eislingen.de/historisches | Gemeinde-Webseite
+ENTITÄT: schwestrerstadt
+BEZEICHNUNG: Villány
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Eislingen/Fils | Wikipedia
 EIGENSCHAFTEN:
-  datum: 24.09.1933
-  teil_1: Großeislingen (zukünftig Nordstadt)
-  teil_2: Kleineislingen (zukünftig Südstadt)
-  folge: Erhebung zur Stadt Eislingen/Fils
-GUELTIG_AB: 1933
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  land: Ungarn
+  region: Süden Ungarns
+  partnerschaft_ab: 1989
+  bemerkung: Ebenfalls von deutschen Donauschwaben besiedelt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 280-eislingen/031
-ENTITÄT: ereignis
-BEZEICHNUNG: Einmarsch amerikanischer Soldaten
-ORTSTEIL_BEZUG: Eislingen/Fils
-QUELLE: https://www.eislingen.de/de/Freizeit-Kultur/Sehen-Staunen/Geschichtspfad | Gemeinde-Webseite
+ENTITÄT: schwestrerstadt
+BEZEICHNUNG: Oyonnax
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Eislingen/Fils | Wikipedia
 EIGENSCHAFTEN:
-  datum: 20.04.1945
-  kontext: Ende der NS-Herrschaft
-GUELTIG_AB: 1945
-IST_VERMUTLICH_AKTUELL: false
+  land: Frankreich
+  lage: Südlicher Rand des Juragebirges
+  partnerschaft_ab: 2001
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 280-eislingen/032
-ENTITÄT: auszeichnung
-BEZEICHNUNG: Ort der Vielfalt
-ORTSTEIL_BEZUG: Eislingen/Fils
-QUELLE: https://www.eislingen.de/de/Freizeit-Kultur/Sehen-Staunen/Geschichtspfad | Gemeinde-Webseite
+ENTITÄT: unternehmen
+BEZEICHNUNG: Zeller+Gmelin
+FACETTE: ALLTAG
+QUELLE: https://www.eislingen.de/unternehmen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  verleihung_jahr: 2010
-  grund: erfolgreiches Konzept zur Integration
-  kontext: Bürger aus mehr als 80 Nationen leben und arbeiten in Eislingen
-  integrationsausschuss: vertritt Interessen der Bürger ausländischer Herkunft
-GUELTIG_AB: 2010
+  branche: Schmierstoff- und Druckfarbenhersteller
+  gruendung: 1897
+  bedeutung_fuer_ort: Traditionelles Unternehmen von Bedeutung für wirtschaftliche Entwicklung
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 280-eislingen/033
-ENTITÄT: verkehrstrasse
-BEZEICHNUNG: Filstalbahn
-ORTSTEIL_BEZUG: Eislingen/Fils
-QUELLE: https://www.eislingen.de/historisches | Gemeinde-Webseite
+ENTITÄT: unternehmen
+BEZEICHNUNG: Continental Eislingen/Fils
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Eislingen/Fils | Wikipedia
 EIGENSCHAFTEN:
-  strecke: Stuttgart durch das Filstal nach Ulm
-  auswirkung_auf_eislingen: Aufcschwung in der Industrialisierung in der Neuzeit
-  effekt_transport: Kürzere Zeiten für Rohstoffe und fertige Waren
-GUELTIG_AB: 1800
+  typ: Industrial Solutions (Produktion von Reinigung, Wartung, Reparatur, Kleben, Schmieren)
+  mutterkonzern: Illinois Tool Works (ITW)
+  ansiedlung: Seit 2022
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 280-eislingen/034
-ENTITÄT: historisches_dokument
-BEZEICHNUNG: Filstalpanorama
-ORTSTEIL_BEZUG: Eislingen/Fils
-QUELLE: https://www.eislingen.de/de/Freizeit-Kultur/Sehen-Staunen/Geschichtspfad | Gemeinde-Webseite
+ENTITÄT: unternehmen
+BEZEICHNUNG: Salvia Gebäudetechnik
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Eislingen/Fils | Wikipedia
 EIGENSCHAFTEN:
-  typ: Karte
-  zeitraum: um 1535
-  inhalt_bedeutung: erster Nachweis von Weinkelterung in Großeislingen seit frühem Mittelalter
-GUELTIG_AB: 1535
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  bereich: Technische Gebäudeausrüstung
+  hauptsitz: Ehemaliges Buntweberei-Areal
+  mitarbeiter_bundesweit: Mehr als 2000
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 280-eislingen/035
-ENTITÄT: wappen
-BEZEICHNUNG: Wappen Kleineislingens
-ORTSTEIL_BEZUG: Eislingen Süd
-QUELLE: https://www.eislingen.de/de/Leben-in-Eislingen/Unsere-Stadt/Zahlen-Fakten/Wappen | Gemeinde-Webseite
+ENTITÄT: punkt_der_geschichte
+BEZEICHNUNG: Industrialisierung Eislingens - Firma Jung & Sixt
+FACETTE: GESCHICHTE
+QUELLE: https://www.eislingen.de/de/Freizeit-Kultur/Sehen-Staunen/Geschichtspfad | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beschreibung: In Blau schräg-gekreuzt eine silberne (Streit-)Gabel und ein gestürztes silbernes Schwert
-  herkunft: Familie Wernzhäuser (abgewandelt)
-  archiv_empfehlung_jahr: 1912
-  offizielle_annahme_jahr: 1929
-  fehler_1930: um 90° gedreht in Gemeindesiegeln des Jahres 1930
-  anmerkung: keine älteren Wappenvarianten bekannt, kein Wappen vorhanden 1535
-GUELTIG_AB: 1929
-GUELTIG_BIS: 1933
+  zeitpunkt: 1846
+  person: Wilhelm Jung
+  aktion: Kauft Wassermühle an der Fils
+  umwandlung: Richtet sie als Baumwollweberei ein
+  unternehmen_name: Textilfabrik Jung & Sixt
+  bedeutung: Eine der ersten Industriebetriebe Eislingens
+  beschreibung: Keimzelle der Industrialisierung Eislingens
+GUELTIG_AB: 1846
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 280-eislingen/036
-ENTITÄT: wappen
-BEZEICHNUNG: Wappen Großeislingens
-ORTSTEIL_BEZUG: Eislingen Nord
-QUELLE: https://www.eislingen.de/de/Leben-in-Eislingen/Unsere-Stadt/Zahlen-Fakten/Wappen | Gemeinde-Webseite
+ENTITÄT: infrastruktur_geschichte
+BEZEICHNUNG: Seilbahn Zeller+Gmelin
+FACETTE: GESCHICHTE
+QUELLE: https://www.eislingen.de/de/Freizeit-Kultur/Sehen-Staunen/Geschichtspfad | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beschreibung: Von Silber und Blau geviert, in den oberen Feldern eine liegende schwarze Hirschstange
-  annahme_datum: 04.10.1906
-  symbolik_vierung: erinnert an einstige würzburgische Lehenherrschaft
-  symbolik_hirschstange: deutet auf einstigen württembergischen Anteil an Großeislingen
-  fehler: Silber-blaue statt Silber-rote Vierung gegenüber Würzburger Wappen
-  uebernahme_1933: von neuer Gemeinde Eislingen übernommen nach Zusammenlegung
-GUELTIG_AB: 1906
+  jahr: 1916
+  unternehmen: Zeller+Gmelin
+  laenge: 1350 m
+  zweck: Transport von Schiefer-Rohstoff vom Täle zur Fabrik
+  grund: Schmierstoffe während Weltkrieg I knapp und teuer, Ölgewinnung aus Schiefer
+GUELTIG_AB: 1916
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 280-eislingen/037
+ENTITÄT: schule
+BEZEICHNUNG: Erich-Kästner-Gymnasium
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Eislingen/Fils | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 1969
+  einzugsgebiet: Eislingen, Salach, Ottenbach
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 280-eislingen/038
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen Eislingen/Fils
+FACETTE: LAGE
+QUELLE: https://www.eislingen.de/wappen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  blasonierung: Von Silber und Blau geviert, in den oberen Feldern eine liegende Hirschstange
+  farben_hirschstange: Weiß-Blau (seltenere Besonderheit unter württembergischen Wappen)
+  herkunft: Von Groß-Eislingen nach Vereinigung 1933 übernommen
+  bedeutung_hirschstange: Deutet auf ehemaligen württembergischen Anteil an Großeislingen
+  bedeutung_vierung: Soll an einstige würzburgische Lehenherrschaft erinnern
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9

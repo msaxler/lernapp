@@ -1,549 +1,954 @@
 ID: 111-burgau/001
 ENTITÄT: ort
 BEZEICHNUNG: Burgau
+FACETTE: LAGE
 QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Zahlen-Daten | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erste_urkundliche_nennung: 1147
-  koordinaten: 10.4072°O / 48.4329°N
-  hoehe: 462 [m ü. NHN]
-  flaeche: 25.92 [km²]
-  einwohner: 10784 [Stand 01.10.2025]
-  postleitzahl: 89331
-  telefonvorwahl: 08222
-  bundesland: Bayern
-  regierungsbezirk: Schwaben
+  koordinaten_osten: 10.4072
+  koordinaten_norden: 48.4329
+  hoehe: 462 m ü. NHN
+  flaeche: 25.92 km²
+  land: Bayern
+  region: Bayerisch-Schwaben
+  fluss_1: Mindel
+  fluss_2: Kammel
   landkreis: Günzburg
-  lage: zwischen Flüssen Mindel und Kammel
+  naturraum: Alpenvorland, Donau-Iller-Lech-Platte
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 111-burgau/002
 ENTITÄT: ort
+BEZEICHNUNG: Burgau
+FACETTE: GESCHICHTE
 QUELLE: https://www.burgau.de/Stadtportrait/Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ist_markgrafenstadt: true
+  erste_urkundliche_nennung: 1147
+  grund_erste_nennung: Bruno von Burgau als Zeuge in Urkunde des Traditionskodex von St. Ulrich und Afra
+  namensherkunft: "Burg in der Au" oder "Au bei der Burg", hinweis auf Lage an Mindel
+  burg_entstehung_vermutet: 1100
+  roemer_zeugnisse: ja
+  keltische_zeugnisse: ja
   markgrafenwuerde_erlangt: 1212
-  zugehoerigkeit: Österreich (externe Exklave)
-  gueltig_ab: 1200 [ca.]
-  gueltig_bis: 1806
-  ist_exklave_oesterreich: true
-  verwaltungsmittelpunkt: Markgrafenschaft
-  gueltig_ab_verwaltung: 1200 [ca.]
-  gueltig_bis_verwaltung: 1744
+  oesterreich_zugehoerigkeit: 1301-1805
+  oesterreich_zugehoerigkeit_dauer_jahre: 504
+  bayern_zugehoerigkeit_seit: 1806
+  status_geschichte: einstige Markgrafschaft, später Exklave, Verwaltungsmittelpunkt bis 1744
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 111-burgau/003
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Bruno (Prun) von Burgau
-QUELLE: https://www.burgau.de/Stadtportrait/Geschichte | Gemeinde-Webseite
+ENTITÄT: ort
+BEZEICHNUNG: Burgau
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
 EIGENSCHAFTEN:
-  rolle: Ministeriale und Amtsträger Herzog Welfs VI.
-  status_1147: unfrei, Ministeriale
-  status_1156: frei (liber)
-  urkundliche_erwaehnung: 1147
-  aufstieg_zu_freien: 1156
-  ansehen: gestiegen (Platzierung in Zeugenlisten)
-IST_VERMUTLICH_AKTUELL: false
+  buergermeister: Martin Brenner
+  buergermeister_partei: CSU
+  buergermeister_amtsantritt: 2020-05-01
+  buergermeister_wiederwahl: 2026-03-22
+  buergermeister_wiederwahl_prozent: 59.3
+  vorgaenger_buergermeister: Konrad Barm
+  vorgaenger_partei: Freie Wählervereinigung
+  vorgaenger_amtszeit: 2002-05-01 bis 2020-04-30
+  stadtrat_sitze: 24
+  einwohner_stadtgebiet: 10784
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 111-burgau/004
-ENTITÄT: burg
-BEZEICHNUNG: Burg Burgau
-QUELLE: https://www.burgau.de/Stadtportrait/Geschichte | Gemeinde-Webseite
+ENTITÄT: ort
+BEZEICHNUNG: Burgau
+FACETTE: ALLTAG
+QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Zahlen-Daten | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bauzeit: um 1100
-  zerstoert_durch: Feuerbrunst
-  zerstoerung_zeitraum: erste Haelfte 18. Jahrhundert
-  neubau: nach Feuerbrunst
-  beschreibung: weithin sichtbar, überragt Mindeltal
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  einwohner_gesamt: 10759
+  einwohner_stadtgebiet: 10759
+  einwohner_stadtteile: 1397
+  steuerkraft_euro: 19991525
+  steuerkraft_pro_kopf_euro: 1873.62
+  pro_kopf_verschuldung_euro: 639.79
+  pro_kopf_verschuldung_bayern_durchschnitt_euro: 1647.0
+  pro_kopf_verschuldung_bavaria_10000_bis_20000_ew: 928.0
+GUELTIG_AB: 2026
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
 ---
 ID: 111-burgau/005
-ENTITÄT: kirche
-BEZEICHNUNG: St. Leonhard
+ENTITÄT: schloss
+BEZEICHNUNG: Burgauer Schloss
+FACETTE: LAGE
 QUELLE: https://www.burgau.de/Stadtportrait/Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bauzeit: 1667
-  status: bedeutsames Dokument des Übergangs vom Rokoko zum Klassizismus
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 111-burgau/006
-ENTITÄT: kirche
-BEZEICHNUNG: Pfarrkirche Burgau
-QUELLE: https://www.burgau.de/Stadtportrait/Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  baumeister: Kaspar Zengerle (Vorarlberger Baumeister)
-  bauzeit: 1788-1791
-  baustil: Uebergang Rokoko zu Klassizismus
-  fresken: Johann Baptist Enderle und Konrad Huber
-  grund_neubau: Erhebung zur eigenstaendigen Pfarrei
-  veroeffentlichung_pfarrei_urkunde: 09.05.1725
-  vorgaengerin: Frauenkapelle (untergeschosse von 1425)
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 111-burgau/007
-ENTITÄT: kirche
-BEZEICHNUNG: Loretokapelle
-QUELLE: https://www.burgau.de/Stadtportrait/Geschichte | Gemeinde-Webseite
-ORTSTEIL_BEZUG: auf Nachbarhügel des Schlosses
-EIGENSCHAFTEN:
-  bauzeit: 1692
-  grund_errichtung: auf Grund des ehemaligen Pfleghauses errichtet
-  funktion: Wallfahrtsort
-  beschreibung: Ort der Stille, Einkehr und Andacht mit Kreuzweg-Stationen
+  lage: thront über Mindeltal
+  neubau_nach: Feuerbrunst in der ersten Hälfte des 18. Jahrhunderts
+  weithin_sichtbar: ja
+  aussicht_reichweite: bei schönen Tagen zum Ulmer Münster und zu bayerischen Alpen bei Füssen
+  bedeutung_fuer_ort: exponierte Lage strategisch wichtig an Handelsstraße
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 111-burgau/008
-ENTITÄT: ortsteil
-BEZEICHNUNG: Oberknöringen
-QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Zahlen-Daten | Gemeinde-Webseite
+ID: 111-burgau/006
+ENTITÄT: stadttor
+BEZEICHNUNG: Blockhausturm
+FACETTE: LAGE
+QUELLE: https://www.burgau.de/Stadtportrait/Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohner: 922 [Stand 01.10.2025]
-  eingemeindung: 1978
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 111-burgau/009
-ENTITÄT: ortsteil
-BEZEICHNUNG: Unterknöringen
-QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Zahlen-Daten | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 886 [Stand 01.10.2025]
-  eingemeindung: 1978
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 111-burgau/010
-ENTITÄT: ortsteil
-QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
-BEZEICHNUNG: Unterknöringen
-EIGENSCHAFTEN:
-  erste_urkundliche_erwaehnung: 12. Jahrhundert
-  stammsitz: Herren von Knöringen
-  lage: Tal der Kammel
-  beschreibung: wahrscheinlich noch älter als Burgau selbst
-  siedlungsursprunge: alemannische Landnahme (frueh)
-  status_ursprung: Urpfarrei fuer ganzes Gebiet (fraenkische Gruendung)
-  schloss_erbauer: Freiherren von Freyberg
-  schloss_bauzeit: 16. Jahrhundert
-  schloss_typ: Wasserburg, dreigeschossiger Giebelbau
-  schloss_funktion: Grablege der Freiherren von Freyberg
+  entstanden: 1614
+  offen_toere_urspruenglich: 3
+  erhalten_toere: 1
+  einzige_erhaltene_tor: ja
+  volksmundname: Block-Haus
+  bedeutung_fuer_ort: Wahrzeichen der Stadt
+  charakterisierung: mächtig wie maßvoll
+  funktion_heute: weist Autoverkehr in verträglichere Schranken
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 111-burgau/011
+ID: 111-burgau/007
+ENTITÄT: brunnen
+BEZEICHNUNG: Marienbrunnen
+FACETTE: LAGE
+QUELLE: https://www.burgau.de/Stadtportrait/Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  location: Hauptplatz
+  statue_darstellt: Heilige
+  schöpfer: Franz Schäfferle
+  statue_aufstellung: 1731
+  statue_konzept: 1696
+  beschreibung: wertvolle Statue der Heiligen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 111-burgau/008
 ENTITÄT: kirche
-BEZEICHNUNG: Pfarrkirche St. Martin
-ORTSTEIL_BEZUG: Unterknöringen
-QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
+BEZEICHNUNG: Pfarrkirche Mariä Himmelfahrt
+FACETTE: GESCHICHTE
+QUELLE: https://www.burgau.de/Stadtportrait/Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  baumeister: Moritz von Mindelheim (Meister)
-  bauzeit: 1481-1484
-  bauweise: Backsteinbau
-  stil: spaetgotisch
-  turm_beschreibung: hoch aufragend, viergiebelich, mit spaetgotischem Zierwerk
-  funktion: Grablege
-  ausstattung: Epitaphien
+  baujahre: 1788-1791
+  baumeister: Kaspar Zengerle
+  herkunft_baumeister: Vorarlberg
+  stil_ursprung: Barock
+  stil_ende: Klassizismus
+  stil_beschreibung: spannendes Dokument des Übergangs vom Rokoko zum Klassizismus
+  schmuckung: wertvollen Fresken von Johann Baptist Enderle und Konrad Hubers
+  pfarrei_eigenstaendigkeit: 1725
+  pfarrei_eigenstaendigkeit_grund: Erlass Kaiser Karl VI., später Zustimmung Bischof Alexander Sigismund
+  pfarrei_eigenstaendigkeit_datum: 1725-05-09
+  frueheste_kapelle: Frauenkapelle aus 1425
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 111-burgau/012
+ID: 111-burgau/009
 ENTITÄT: kapelle
-BEZEICHNUNG: Dreifaltigkeitskapelle
-ORTSTEIL_BEZUG: Unterknöringen
-QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
+BEZEICHNUNG: Loretokapelle
+FACETTE: FREIZEIT
+QUELLE: https://www.burgau.de/Stadtportrait/Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bauzeit: Mitte 19. Jahrhundert
-  funktion: Grablege der Freiherren von Freyberg
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 111-burgau/013
-ENTITÄT: kapelle
-BEZEICHNUNG: Seelenkapelle
-ORTSTEIL_BEZUG: Unterknöringen
-QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  bauzeit: Mitte 19. Jahrhundert
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
----
-ID: 111-burgau/014
-ENTITÄT: kapelle
-BEZEICHNUNG: Antoniuskapelle
-ORTSTEIL_BEZUG: Unterknöringen
-QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  bauzeit: 1765
-  veranlassung: Errichtung von Unterknöringen aus angeregt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 111-burgau/015
-ENTITÄT: ortsteil
-BEZEICHNUNG: Großanhausen
-QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Zahlen-Daten | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 105 [Stand 01.10.2025]
-  eingemeindung: 1978
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 111-burgau/016
-ENTITÄT: ortsteil
-QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
-BEZEICHNUNG: Großanhausen
-EIGENSCHAFTEN:
-  erste_erwaehnung: 1207 [als Ahusen]
-  beschreibung: ueber Jahrhunderte Sitz verschiedener Adelsfamilien
-  namenherkunft: Unserer Lieben Frauen geweiht
+  errichtet: 1692
+  grundung_auf: Grund des ehemaligen Pfleghauses
+  location: auf Nachbarhügel des Schlosses
+  charakter_original: viel besuchter Wallfahrtsort
+  charakter_original_verehrung: hochverehrt
+  charakter_heute: Ort der Stille und Einkehr, Stätte der Idylle und Andacht
+  wege: Stufen an gemalten Stationen des Kreuzweges vorbei
+  wege_besonderheit: unverändert bis heute
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 111-burgau/017
-ENTITÄT: kirche
-BEZEICHNUNG: Pfarrkirche Unserer Lieben Frauen
-ORTSTEIL_BEZUG: Großanhausen
-QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
+ID: 111-burgau/010
+ENTITÄT: bad
+BEZEICHNUNG: Gsundbrunnenbad
+FACETTE: FREIZEIT
+QUELLE: https://www.burgau.de/Freibad | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bauzeit: 1795
-  baustil: fruehklassizistische Sakralbauweise Schwabens
-  chor_stil: gotisch (noch vorhanden)
-  fresken: Johann Baptist Enderle (Geburt Christi)
+  offizielle_bezeichnung: Städtisches Freibad Burgau (Gsundbrunnenbad)
+  charakter: Attraktionen für Jung und Alt
+  bedeutung_fuer_ort: beliebtes Freizeitangebot
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 111-burgau/011
+ENTITÄT: sportstätte
+BEZEICHNUNG: Eisstadion Burgau
+FACETTE: FREIZEIT
+QUELLE: https://www.burgau.de/Freizeit-Kultur/Freizeittipps/Eisstadion | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eröffnung: 2016
+  charakter: modernes Eisstadion mit hohem Komfortniveau
+  nutzung: öffentlicher Eislauf
+  nutzung_sport: Eishockeyspiele
+  hausverein: ESV Burgau 2000 e.V.
+  bedeutung_fuer_ort: beliebtes Freizeitangebot für Region
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 111-burgau/012
+ENTITÄT: veranstaltungsort
+BEZEICHNUNG: Kapuziner-Halle
+FACETTE: FREIZEIT
+QUELLE: https://www.burgau.de/Freizeit-Kultur/Kapuziner-Halle | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Herzstück Burgaus, Festhalle, kultureller Treffpunkt, Ort des Zusammenlebens
+  kapazität_großer_saal: bis zu 300 Personen
+  ausstattung: lichtdurchflutetes Atrium, Küche, Bar, Medientechnik
+  nutzung: Firmen-, Privatfeiern, Bälle, Tagungen, Konzerte, Kabarett, Tanzveranstaltungen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 111-burgau/013
+ENTITÄT: museum
+BEZEICHNUNG: Museum der Stadt Burgau
+FACETTE: FREIZEIT
+QUELLE: https://www.burgau.de/Freizeit-Kultur/Sehenswuerdigkeiten/Museum | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  thema_haup: 850-jährige Geschichte der Stadt
+  schwerpunkt: Leben der Menschen in und um Burgau auf zwei Stockwerken
+  sonderausstellungen: verschiedene Aspekte der Stadtgeschichte von Kunst bis Alltagsleben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 111-burgau/014
+ENTITÄT: radweg
+BEZEICHNUNG: Mindeltal-Radweg
+FACETTE: FREIZEIT
+QUELLE: https://www.burgau.de/Freizeit-Kultur/Freizeittipps/Radfahren | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge: 90 km
+  verlauf: von Mindelheim nach Offingen
+  bedeutung_fuer_ort: Burgau ist Station mehrerer Radwege
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 111-burgau/015
+ENTITÄT: radweg
+BEZEICHNUNG: Kammeltal-Radweg
+FACETTE: FREIZEIT
+QUELLE: https://www.burgau.de/Freizeit-Kultur/Freizeittipps/Radfahren | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  laenge: 67 km
+  verlauf: von Offingen nach Mindelheim
+  bedeutung_fuer_ort: Burgau ist Station
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 111-burgau/016
+ENTITÄT: klinik
+BEZEICHNUNG: Therapiezentrum Burgau
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  spezialität: Fachklinik für Neurologische Rehabilitation
+  spezialgebiet: schwer Schädel- und Hirnverletzte
+  betten: 113
+  mitarbeiter: ca. 500
+  förderung: vom Bezirk Schwaben
+  bedeutung_fuer_ort: Burgau ist durch die Klinik bekannt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 111-burgau/017
+ENTITÄT: sportverein
+BEZEICHNUNG: TSV Burgau
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  groesse_rang: größter Sportverein in Burgau
+  mitglieder: über 1700
+  bedeutung_fuer_ort: wichtiger Freizeitangebot
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 111-burgau/018
-ENTITÄT: ortsteil
-BEZEICHNUNG: Kleinanhausen
-QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Zahlen-Daten | Gemeinde-Webseite
+ENTITÄT: eishockeyverein
+BEZEICHNUNG: ESV Burgau
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
 EIGENSCHAFTEN:
-  einwohner: 210 [Stand 01.10.2025]
-  eingemeindung: 1978
+  bekanntheit: überregional bekannt
+  spielklasse: Bayernliga Bayern
+  spitzname: Eisbären Burgau
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 111-burgau/019
 ENTITÄT: ortsteil
-QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
-BEZEICHNUNG: Kleinanhausen
-EIGENSCHAFTEN:
-  eingemeindet_in: Unterknöringen [1970]
-  spaeter_eingemeindung: Burgau [1978]
-  trennungsfaktor: historischer Handelsweg zu Großanhausen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 111-burgau/020
-ENTITÄT: kirche
-BEZEICHNUNG: St. Gangolf
-ORTSTEIL_BEZUG: Kleinanhausen
+BEZEICHNUNG: Oberknöringen
+FACETTE: LAGE
 QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  baustil: Barock
-  zeit: 18. Jahrhundert
-  ausstattung: schoener Barockaltar
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 111-burgau/021
-ENTITÄT: ortsteil
-BEZEICHNUNG: Limbach
-QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Zahlen-Daten | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 287 [Stand 01.10.2025]
-  eingemeindung: 1978
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 111-burgau/022
-ENTITÄT: ortsteil
-QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
-BEZEICHNUNG: Limbach
-EIGENSCHAFTEN:
-  beschreibung: historische Dorfanlage, ehedem Sitz eines Ministerialengeschlechts
-  pfarrhaus_baujahr: 1630
-  pfarrhaus_beschreibung: aeltestes Fachwerk am Ort
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 111-burgau/023
-ENTITÄT: kirche
-BEZEICHNUNG: Pfarrkirche St. Stephan
-ORTSTEIL_BEZUG: Limbach
-QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  entstehungszeit: Anfang 16. Jahrhundert
-  ausstattung: Kruzifix, gotische Apostelfiguren (Petrus und Paulus)
-  umgestaltung: Mitte 18. Jahrhundert
-  umgestalter: Joseph Dossenberger
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 111-burgau/024
-ENTITÄT: wallfahrtskirche
-BEZEICHNUNG: Wallfahrtskirchlein Königin-Bild
-ORTSTEIL_BEZUG: Limbach
-QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  bauzeit: 1679
-  erbauer: Maria Eleonora (Erzherzogin von Lothringen, Königinwitwe von Polen)
-  herkunftshaus: Habsburg
-  funktion: Wallfahrtsort
-  besucherstrom: Pilgerströme zwangen zu fruehe Erweiterung
-  abgetragen: Ende 18. Jahrhundert
-  gnadenbild_weitergabe: Seitenaltar Burgauer Pfarrkirche
-  neuerrichtung_kapelle: 1964 am alten Platz
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 111-burgau/025
-ENTITÄT: bauwerk
-BEZEICHNUNG: Rathaus (Block-Haus)
-QUELLE: https://www.burgau.de/Stadtportrait/Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  baujahr: 1614
-  alternativname: Stadttor
-  charakter: wahrscheinlich ehedem eines von drei Stadttoren
-  funktion_heute: Verkehrsberuhigung Autoverkehr
-  beschreibung: mächtig, maßvoll, Wahrzeichen der Stadt
+  einwohner: 917
+  gebietsreform: 1978-05-01
+  einwohner_vorher: 650
+  verhaeltnis_zu_burgau: räumlich am engsten an Burgau herangewachsen
+  geschichte: Entwicklung stets mit Stadt verwoben
+ORTSTEIL_BEZUG: Oberknöringen
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 111-burgau/026
-ENTITÄT: bauwerk
-BEZEICHNUNG: Rat- und Tanzhaus
-QUELLE: https://www.burgau.de/Stadtportrait/Geschichte | Gemeinde-Webseite
+ID: 111-burgau/020
+ENTITÄT: ortsteil
+BEZEICHNUNG: Unterknöringen
+FACETTE: GESCHICHTE
+QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  baujahr: 1711
-  erbauer: Valerianus Brenner
-  wappenschmuck: kaiserlicher Doppeladler mit Reichsinsignien
+  einwohner: 879
+  gebietsreform: 1978-05-01
+  lage: im Tal der Kammel
+  alter_vermutet: älter als Burgau selbst
+  besiedlung_ursprung: alemannische Landnahme
+  gruendung: fränkische Gründung
+  rolle_frueh: Urpfarrei für das ganze Gebiet
+  urkundliche_erwähnung: 12. Jahrhundert
+  herrengeschlecht_frueh: Herren von Knöringen seit 12. Jahrhundert
+  herrengeschlecht_spaeter: ab 13. Jahrhundert Ministeriale der Markgrafen von Burgau
+  besitzverlust_ab: 16. Jahrhundert zunehmend verloren
+  herreninteressen: europäisch verzweigt (Markgrafen von Brandenburg, Krone von Böhmen)
+ORTSTEIL_BEZUG: Unterknöringen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 111-burgau/021
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Unterknöringen
+FACETTE: LAGE
+QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Wasserburg
+  erbauer: Freiherren von Freyberg
+  architektur: dreigeschossiger Giebelbau
+  entstehungszeit: 16. Jahrhundert
+  begleiter: Schlosspark
+  bedeutung_heute: erinnert an glanzvolle Vergangenheit
+ORTSTEIL_BEZUG: Unterknöringen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 111-burgau/022
+ENTITÄT: kirche
+BEZEICHNUNG: Pfarrkirche St. Martin
+FACETTE: GESCHICHTE
+QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  meister: Moritz von Mindelheim
+  baujahre: 1481-1484
+  material: Backsteinbau
+  merkmal: hoch aufragender viergiebeliger Turm
+  stil: spätgotisch
+  ausschmuckung: spätgotisches Zierwerk
+  ausstattung: Reihe von teils noch älteren Epitaphien
+  bedeutung: Grablege der Freiherren von Freyberg
+ORTSTEIL_BEZUG: Unterknöringen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 111-burgau/023
+ENTITÄT: ortsteil
+BEZEICHNUNG: Großanhausen
+FACETTE: GESCHICHTE
+QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 105
+  erste_nennung: 1207 als "Ahusen"
+  geschichte: Sitz verschiedener Adelsfamilien über Jahrhunderte
+  namensgeber_kirche: Unsere Lieben Frauen
+  namensgeber_kirche_alternativ: Frauenanhausen
+  flächenreform_eingemeindet: 1970 (in damals noch selbstständiges Unterknöringen)
+ORTSTEIL_BEZUG: Großanhausen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 111-burgau/024
+ENTITÄT: kirche
+BEZEICHNUNG: Pfarrkirche Unserer Lieben Frauen
+FACETTE: GESCHICHTE
+QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  jahr: 1795
+  stil: frühklassizistische Sakralbauweise in Schwaben
+  merkmal: noch mit gotischem Chor
+  deckenfresko: "Geburt Christi" von Johann Baptist Enderle
+  fresko_bedeutung: zählt durch dynamische Behandlung des Lichts zu Meisterwerken Enderles
+ORTSTEIL_BEZUG: Großanhausen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 111-burgau/025
+ENTITÄT: ortsteil
+BEZEICHNUNG: Kleinanhausen
+FACETTE: LAGE
+QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einwohner: 207
+  flächenreform: 1970
+  flächenreform_in_eingegliedert: Unterknöringen
+  besonderheit: seit alters her durch Handelsweg von Großanhausen getrennt
+ORTSTEIL_BEZUG: Kleinanhausen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 111-burgau/026
+ENTITÄT: kirche
+BEZEICHNUNG: Katholische Kirche St. Gangolf
+FACETTE: GESCHICHTE
+QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zeitalter: 18. Jahrhundert
+  merkmal: schöner Barockaltar
+ORTSTEIL_BEZUG: Kleinanhausen
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 111-burgau/027
-ENTITÄT: brunnen
-BEZEICHNUNG: Marienbrunnen
-QUELLE: https://www.burgau.de/Stadtportrait/Geschichte | Gemeinde-Webseite
+ENTITÄT: ortsteil
+BEZEICHNUNG: Limbach
+FACETTE: LAGE
+QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: Hauptplatz
-  baujahr: 1696
-  kuestler: Franz Schäfferle
-  statue: Heilige Maria (wertvoll)
+  einwohner: 289
+  flächenreform: 1978-05-01
+  charakterisierung: historische Dorfanlage
+  dorfanlage_besonderheit: Charakter als historische Dorfanlage bis heute bewahrt
+  geschichte: ehedem Sitz eines Ministerialengeschlechts
+ORTSTEIL_BEZUG: Limbach
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 111-burgau/028
-ENTITÄT: museum
-BEZEICHNUNG: Museum der Stadt Burgau
-QUELLE: https://www.burgau.de/Museum | Gemeinde-Webseite
+ENTITÄT: wohngebaeude
+BEZEICHNUNG: Pfarrhaus Limbach
+FACETTE: GESCHICHTE
+QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  adresse: Norbert-Schuster-Str. 11, 89331 Burgau
-  telefon: 08222 / 4114-30
-  email: museum@stadt.burgau.de
-  beschreibung: Praesentiert ueber 850-jaehrige Geschichte auf zwei Stockwerken
-  schwerpunkt: Leben der Menschen in und um Burgau
-  sonderausstellungen: Wechselnde Ausstellungen zu Aspekten der Stadtgeschichte
+  material: Fachwerk
+  jahr: 1630
+  bedeutung: ältestes Fachwerk am Ort
+ORTSTEIL_BEZUG: Limbach
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 111-burgau/029
-ENTITÄT: freizeit_einrichtung
-BEZEICHNUNG: Freibad Burgau (Gsundbrunnenbad)
-QUELLE: https://www.burgau.de/Freibad | Gemeinde-Webseite
+ENTITÄT: kirche
+BEZEICHNUNG: Pfarrkirche St. Stephan
+FACETTE: GESCHICHTE
+QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  adresse: Badstraße 15, 89331 Burgau
-  telefon: 08222 / 5059
-  ausstattung: Springerbecken 5m, Schwimmbecken 50m, Nichtschwimmerbecken, Planschbecken, Breitwasserrutsche, Liegewiese, Spielplatz, Beachvolleyball, Basketball, Tischtennisplatten, Tischkicker
-  besonderheiten: beheizte Becken, kostenloser Internetzugang
+  alter_vergleich: noch älter als Pfarrhaus (1630)
+  ausstattung_wertvoll: wertvollen Kruzifix
+  ausstattung_figuren: gotische Apostelfiguren von Petrus und Paulus
+  entstehung: zu Beginn des 16. Jahrhunderts
+  umgestaltung_meister: Joseph Dossenberger
+  umgestaltung_zeit: Mitte 18. Jahrhundert
+  umgestaltung_stil: Stil und Geist der Zeit
+ORTSTEIL_BEZUG: Limbach
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 111-burgau/030
-ENTITÄT: biografie
-BEZEICHNUNG: Johann Baptist Enderle
+ENTITÄT: wallfahrtsort
+BEZEICHNUNG: Wallfahrtskirchlein Königin-Bild
+FACETTE: GESCHICHTE
 QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  rolle: Maler
-  werke: Fresken in Pfarrkirche Großanhausen (Geburt Christi - Meisterwerk), Fresken in Pfarrkirche Burgau
-  zeit: 18. Jahrhundert
-  charakterisierung: großer Maler, dynamische Behandlung des Lichts
+  erbauerin: Erzherzogin Maria Eleonora von Lothringen und Königinwitwe von Polen
+  herkunft_erbauerin: Haus Habsburg
+  errichtet: 1679
+  problem: wenige Jahre später Erweiterung nötig
+  grund_erweiterung: mächtige Pilgerströme
+  abtragung: Ende 18. Jahrhundert
+  gnadenbild_lage_heute: linker Seitenaltar der Burgauer Pfarrkirche
+  erinnerungsstätte: seit 1964 wieder errichtete Kapelle am alten Platz
+  bedeutung_frueh: viel besuchter und hochverehrter Wallfahrtsort
+ORTSTEIL_BEZUG: Limbach
+GUELTIG_AB: 1679
+GUELTIG_BIS: 18. Jahrhundert
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 111-burgau/031
-ENTITÄT: biografie
-BEZEICHNUNG: Konrad Huber
-QUELLE: https://www.burgau.de/Stadtportrait/Geschichte | Gemeinde-Webseite
+ENTITÄT: brauch
+BEZEICHNUNG: Kinderbrotspeisung
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
 EIGENSCHAFTEN:
-  rolle: Maler
-  werke: Fresken in Pfarrkirche Burgau
-  zeit: 18. Jahrhundert
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.75
----
-ID: 111-burgau/032
-ENTITÄT: biografie
-BEZEICHNUNG: Kaspar Zengerle
-QUELLE: https://www.burgau.de/Stadtportrait/Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  rolle: Vorarlberger Baumeister
-  werke: Neubau Pfarrkirche Burgau (1788-1791)
-  zeit: 18. Jahrhundert
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 111-burgau/033
-ENTITÄT: biografie
-BEZEICHNUNG: Joseph Dossenberger
-QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  rolle: Baumeister/Gestalter
-  werke: Umgestaltung Pfarrkirche St. Stephan (Limbach)
-  zeit: Mitte 18. Jahrhundert
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.75
----
-ID: 111-burgau/034
-ENTITÄT: biografie
-BEZEICHNUNG: Moritz von Mindelheim
-QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Stadtteile | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  rolle: Meister (Baumeister)
-  werke: Pfarrkirche St. Martin Unterknöringen (1481-1484, Backsteinbau)
-  zeit: 15. Jahrhundert
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 111-burgau/035
-ENTITÄT: biografie
-BEZEICHNUNG: Franz Schäfferle
-QUELLE: https://www.burgau.de/Stadtportrait/Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  rolle: Kuenstler
-  werke: Statue der Heiligen Maria (Marienbrunnen, 1696)
-  zeit: 17. Jahrhundert
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 111-burgau/036
-ENTITÄT: biografie
-BEZEICHNUNG: Valerianus Brenner
-QUELLE: https://www.burgau.de/Stadtportrait/Geschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  rolle: Erbauer
-  werke: Rat- und Tanzhaus Burgau (1711)
-  zeit: 18. Jahrhundert
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.75
----
-ID: 111-burgau/037
-ENTITÄT: biografie
-BEZEICHNUNG: Martin Brenner
-QUELLE: https://www.burgau.de/Stadtrat | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  rolle: Erster Bürgermeister
-  amtszeit_beginn: 01.05.2026
-  amtszeit_ende: 30.04.2032
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 111-burgau/038
-ENTITÄT: staedtepartnerschaft
-BEZEICHNUNG: Burgau/Steiermark
-QUELLE: https://www.burgau.de/Stadtportrait/Partnerschaften | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  partnerort: Burgau, Steiermark
-  land: Oesterreich
-  status: Partnerschaft seit vielen Jahren
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 111-burgau/039
-ENTITÄT: staedtepartnerschaft
-BEZEICHNUNG: Knöringen
-QUELLE: https://www.burgau.de/Stadtpartner/Partnerschaften | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  partnerort: Knöringen
-  region: Pfalz
-  land: Deutschland
-  status: Partnerschaft seit vielen Jahren
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 111-burgau/040
-ENTITÄT: patenschaft
-QUELLE: https://www.burgau.de/Stadtportrait/Partnerschaften | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  partner: 6. Kompanie Sanitätsregiment 3
-  kaserne: Rommelkaserne Dornstadt
-  institution: Bundeswehr
-  beginn: 2017
-  partnerschaftsverein_gruendung: 2019
+  alter: 425 Jahre alt
+  alter_grundlagen: seit 1594
+  grund_ursprung: Hungersnot
+  timing: Rosenmontag
+  magistrat_beschluss: 1594
+  beschluss_inhalt: Lebensmittel an Kinder verteilen
+  fortsetzung_trotz: Dreißigjähriger Krieg, Hunger und Pest
+  wiederbelebung: Anfang 1950er Jahre durch Albert Vogele sen.
+  figur: Trommler-Albert, zieht mit Kindern durch Innenstadt
+  figur_nachfolge: Albert Vogele jun. 40 Jahre, dann 2017 Bernd Burkhardt
+  beteiligte: Trommler-Albert, Burgauer Stadtsoldaten, Musikvereinigung der Handschuhmacher
+  auszeichnung: Heimatpreis Schwaben Januar 2018 durch Markus Söder
+  moderne_entwicklung_straßenfasching: seit 2018 am Rußigen Freitag
+  moderne_entwicklung_faschingsumzug: Rosenmontag - Schwabens längster Gaudiwurm
+  charakter: "Am Rosenmontag ist in Burgau selbst das Straßenpflaster narrisch!"
+GUELTIG_AB: 1594
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 111-burgau/041
-ENTITÄT: ort
-QUELLE: https://www.burgau.de/Lage-Anfahrt | Gemeinde-Webseite
-BEZEICHNUNG: Burgau
+ID: 111-burgau/032
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Bruno von Burgau
+FACETTE: GESCHICHTE
+QUELLE: https://www.burgau.de/Stadtportrait/Geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  entfernung_muenchen: 117 [km]
-  entfernung_nuernberg: 150 [km]
-  entfernung_stuttgart: 124 [km]
-  entfernung_ulm: 49 [km]
-  entfernung_augsburg: 45 [km]
-  entfernung_guenzburg: 10 [km]
+  erste_urkundliche_nennung: 1147
+  rolle_1147: Zeuge bei Herzog Welf VI. und Herzog Heinrich dem Löwen
+  status_1147: Ministeriale (unfrei, Amtsmann)
+  herr: Herzog Welf VI.
+  verwaltung: Burgau für seinen Herrn
+  aufstieg: etwa neun Jahre später (1156) zu liberi (Freien) geworden
+  aufstieg_kontext: im Gefolge Welfs VI. bei Hoftag von Friedrich I. Barbarossa in Ulm
+  anerkennung: in späteren Urkunden ca. 1162-1165 unter den Zeugen genannt
+  anerkennung_ansehen: direkt hinter Graf Adelbert (II.) von Dillingen oder an Spitze der Zeugenliste
+  status_insgesamt: erster urkundlich belegter Burgauer
+  schicksal_weiteres: unbekannt
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 111-burgau/033
+ENTITÄT: personengruppe
+BEZEICHNUNG: Markgrafen von Burgau
+FACETTE: GESCHICHTE
+QUELLE: https://www.burgau.de/Stadtportrait/Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erste_erwähnung_als_gruppe: Herren von Burgau Jahr 1147
+  herkunft: Haus Berg
+  herrschaftsantritt: vor April 1212
+  titel_erwerb: Markgrafentitel zwischen Mitte 1214 und September 1216
+  titel_quelle: geerbt über Mutter Adelheid von ausgestorbenen Markgrafen von Ronsberg
+  bedeutung_geschichte: erreichten deutschen Hochadel
+  besiedelung_bei_hochzeit: 1288-11-28 Hochzeit Heinrich III. mit Margareta von Hohenberg
+  hochzeitsort: Gmünd
+  hochzeitsbesuch_kaiser: Kaiser Rudolf anwesend
+  verbindung_habsburger: verwandtschaftliche Beziehungen zum Hause Habsburg geknüpft
+  weitergabe: Übergabe der Herrschaft um 1301 an Habsburger
+  grund_übergabe: vermutlich wirtschaftlich schwierig, keine Söhne
+GUELTIG_AB: 1147
+GUELTIG_BIS: 1301
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 111-burgau/034
+ENTITÄT: event
+BEZEICHNUNG: Historisches Fest
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  erstanlass: 1997
+  erstanlass_grund: 850-jähriges Jubiläum der ersten urkundlichen Erwähnung
+  erstanlass_aufwand: aufwendig
+  wiederholungen: 2001, 2005, 2009, 2013, 2017, 2023
+  duaer: fünftägig
+  besucherzahl: tausende
+  anlaesse_liste:
+    "2001": 700 Jahre Zugehörigkeit zu Vorderösterreich
+    "2005": 200 Jahre Zugehörigkeit zu Bayern
+    "2009": Burgau im Mittelalter
+    "2013": Burgau kehrt ins Mittelalter zurück
+    "2017": Burgau im Lutherjahr
+    "2023": keine konkreter Grund, Markenname "Markgrafafescht"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 111-burgau/035
+ENTITÄT: spezialität
+BEZEICHNUNG: Burgauer Busserln
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  typ: Süßigkeit
+  vergleich: ähnlich Mozartkugeln
+  region_verbreitung: regional bekannt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 111-burgau/036
+ENTITÄT: spezialität
+BEZEICHNUNG: Schloßbergkiesel
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  typ: Bonbons
+  region_verbreitung: regional bekannt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 111-burgau/037
+ENTITÄT: spezialität
+BEZEICHNUNG: Burgauer Obstwasser
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  typ: alkoholisches Getränk
+  region_verbreitung: regional bekannt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 111-burgau/038
+ENTITÄT: spezialität
+BEZEICHNUNG: Markgräflicher Burgauer Rat
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  typ: alkoholisches Getränk
+  region_verbreitung: regional bekannt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 111-burgau/039
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bahnhof Burgau
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  bauanfang: 26. September 1853
+  bahnstrecke: Bayerische Maximiliansbahn, Abschnitt Neu-Ulm–Burgau
+  gesamtstrecke_eröffnung: 1. Mai 1854 (Ulm-Augsburg-München)
+  lage: Bahnstrecke Augsburg–Ulm
+  gleise: 3
+  bedienung: stündlicher Betrieb durch Regional-Express-Linie 9
+  route_re9: zwischen Ulm, Augsburg und München
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 111-burgau/040
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesautobahn 8
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+FACETTE: INFRA
+EIGENSCHAFTEN:
+  lage_burgau: Stadt liegt an der Bundesautobahn 8
+  anschlussstelle: Burgau hat eigene Anschlussstelle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 111-burgau/041
+ENTITÄT: partnerschaft
+BEZEICHNUNG: Städtepartnerschaft Burgau (Steiermark)
+FACETTE: POLITIK
+QUELLE: https://www.burgau.de/Stadtportrait/Partnerschaften | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  partner_name: Marktgemeinde Burgau
+  partner_region: Steiermark
+  partner_land: Österreich
+  zeitraum_erste_kontakte: seit Mitte der 1970er Jahre
+  offizialisierung: 1982
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 111-burgau/042
-ENTITÄT: wirtschaftsdaten
-QUELLE: https://www.burgau.de/Leben-Arbeiten/Stadtportrait/Zahlen-Daten | Gemeinde-Webseite
+ENTITÄT: partnerschaft
+BEZEICHNUNG: Partnergemeinde Knöringen
+FACETTE: POLITIK
+QUELLE: https://www.burgau.de/Stadtportrait/Partnerschaften | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  steuerkraft_2025: 21220108 [Euro]
-  steuerkraft_pro_kopf_2025: 1996.62 [Euro]
-  verschuldung_30_09_2025: 7249076 [Euro]
-  verschuldung_pro_kopf_30_09_2025: 679.39 [Euro]
-GUELTIG_AB: 2025
+  partner_name: Knöringen
+  partner_region: Pfalz
+  partner_land: Deutschland
+  partner_genauer: Landau in der Pfalz
+  zeitraum: seit 1978
+  beteiligte_stadtteile: besonders Einwohner der Gemeindeteile Ober- und Unterknöringen
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 111-burgau/043
-ENTITÄT: stadtrat
-BEZEICHNUNG: Burgauer Stadtrat
-QUELLE: https://www.burgau.de/Stadtrat | Gemeinde-Webseite
+ENTITÄT: patenschaft
+BEZEICHNUNG: Bundeswehr Patenschaft
+FACETTE: POLITIK
+QUELLE: https://www.burgau.de/Stadtportrait/Partnerschaften | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  mitglieder: 24
-  plus_buergermeister: 1
-  amtszeit_beginn: 01.05.2026
-  amtszeit_ende: 30.04.2032
+  partner: 6. Kompanie Sanitätsregiment 3 der Rommelkaserne in Dornstadt
+  begruendung: 2017
+  zweck: Patenschaft zwischen Stadt und Bundeswehr
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 111-burgau/044
-ENTITÄT: buergermeister
-BEZEICHNUNG: Martina Wenni-Auinger
-QUELLE: https://www.burgau.de/Stadtrat | Gemeinde-Webseite
+ENTITÄT: verein
+BEZEICHNUNG: Partnerschaftsverein Burgau
+FACETTE: FREIZEIT
+QUELLE: https://www.burgau.de/Stadtportrait/Partnerschaften | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  rolle: Zweite Bürgermeisterin
-  amtszeit_beginn: 01.05.2026
-  amtszeit_ende: 30.04.2032
+  gründung: 2019
+  zweck: Förderung persönlicher Kontakte zwischen Partner- und Patenschaften
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 111-burgau/045
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Kapuzinerkloster
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_kunstgeschichte: enthielt ursprünglich Bild "Madonna mit der Nelke" von Leonardo da Vinci
+  bild_lage_heute: Münchner Alte Pinakothek
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 111-burgau/046
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Rathaus
+FACETTE: GESCHICHTE
+QUELLE: https://www.burgau.de/Stadtportrait/Geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  neubau: 17./18. Jahrhundert
+  besonderheit: im ehemaligen Sitzungssaal noch österreichischer Adler in Stuckdecke
+  bedeutung_symbol: Symbol der Zugehörigkeit zu Österreich während Markgrafschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 111-burgau/047
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Münzprägestätte
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  alter: "alte" Münzprägestätte
+  besonderheit: Stuckdecke mit österreichischem Adler
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 111-burgau/048
+ENTITÄT: wohngebaeude
+BEZEICHNUNG: Ältestes Wohnhaus Burgaus
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  zeitalter: Dreißigjähriger Krieg
+  lage: am Weg zum Schloss
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 111-burgau/049
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Albertus-Magnus-Haus
+FACETTE: INFRA
+QUELLE: https://www.burgau.de/Freizeit-Kultur/Freizeittipps | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  nutzung: Pfarrbücherei
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 111-burgau/050
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Neues Theater Burgau
+FACETTE: FREIZEIT
+QUELLE: https://www.burgau.de/Freizeit-Kultur/Freizeittipps | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: kulturelle Einrichtung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 111-burgau/051
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Skatepark Burgau
+FACETTE: FREIZEIT
+QUELLE: https://www.burgau.de/Freizeit-Kultur/Freizeittipps | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Freizeit- und Sportanlage
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 111-burgau/052
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Generationenpark
+FACETTE: FREIZEIT
+QUELLE: https://www.burgau.de/Freizeit-Kultur/Freizeittipps | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Park für verschiedene Generationen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 111-burgau/053
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bienenlehrpfad Burgau
+FACETTE: FREIZEIT
+QUELLE: https://www.burgau.de/Freizeit-Kultur/Freizeittipps | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Lehrpfad zum Thema Bienen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 111-burgau/054
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Wald-Erlebnis-Weg
+FACETTE: FREIZEIT
+QUELLE: https://www.burgau.de/Freizeit-Kultur/Freizeittipps | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Themenpfad in der Natur
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 111-burgau/055
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Storchenspaziergang
+FACETTE: FREIZEIT
+QUELLE: https://www.burgau.de/Freizeit-Kultur/Freizeittipps | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: naturkundliche Wanderung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 111-burgau/056
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Stadtbücherei
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  lage: in Mittelschule
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 111-burgau/057
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Pfarrbücherei
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  lage: im Albertus-Magnus-Haus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 111-burgau/058
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Seniorenwohnanlage Burgau
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  wohnungen: 50
+  zweck: speziell für ältere Menschen, betreutes Wohnen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 111-burgau/059
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Kreisaltenheim
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  lage: südlicher Ortsrand
+  zimmer: 70
+  kapazitaet: 80 Menschen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 111-burgau/060
+ENTITÄT: unternehmen
+BEZEICHNUNG: Altrad Lescha GmbH
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  branche: Baumaschinen und -gerätschaften
+  spezialität: Betonmischer
+  bedeutung_fuer_ort: bedeutender Betrieb in Burgau
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 111-burgau/061
+ENTITÄT: unternehmen
+BEZEICHNUNG: Roma KG
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  branche: Rolladensysteme
+  bedeutung_fuer_ort: bedeutender Betrieb in Burgau
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 111-burgau/062
+ENTITÄT: unternehmen
+BEZEICHNUNG: Robatherm GmbH & Co KG
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  branche: Klimageräte
+  bedeutung_fuer_ort: bedeutender Betrieb in Burgau
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 111-burgau/063
+ENTITÄT: unternehmen
+BEZEICHNUNG: BWB Behälter-Werk Burgau GmbH + Co. KG
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  branche: Behälterbau
+  bedeutung_fuer_ort: bedeutender Betrieb in Burgau
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 111-burgau/064
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen Burgau
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  blasonierung: "In Blau auf grünem Boden ein zinnengekrönter silberner Torturm zwischen zwei grünen Tannen."
+  bedeutung_symbolik: "Burg in der Au" - sprechend für den Ortsnamen
+  siegel_erste_erwähnung: seit 1392 überliefert
+  siegel_beschreibung: fenster- und torloses Rundturm mit Spitzdach über Zinnenkranz zwischen zwei Bäumen
+  bindenschild_ursprung: österreichischer Bindenschild (Rot mit silbernem Balken)
+  bindenschild_bedeutung: Hinweis auf Haus Habsburg als Markgrafschaftsinhaber
+  bindenschild_entfernung: 1805 (Übergabe an Bayern)
+  ährenkrone_zeitraum: 1813-1928
+  ährenkrone_grund: nach französischem Muster Rangabzeichen für Städte
+  ährenkrone_besonderheit: Burgau war einzige Stadt mit Ährenkrone statt Mauerkrone
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 111-burgau/045
-ENTITÄT: buergermeister
-BEZEICHNUNG: Monika Riß
-QUELLE: https://www.burgau.de/Stadtrat | Gemeinde-Webseite
+ID: 111-burgau/065
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Joseph Meck
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
 EIGENSCHAFTEN:
-  rolle: Dritte Bürgermeisterin
-  amtszeit_beginn: 01.05.2026
-  amtszeit_ende: 30.04.2032
+  geburtsjahr: 1680
+  todesjahr: 1758
+  profession: Kapellmeister und Komponist
+  herkunft: aus Burgau
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 111-burgau/066
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Anton Eggstein
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1780
+  todesjahr: 1819
+  profession_1: Brauer
+  profession_2: Abgeordneter des ersten Bayerischen Landtags
+  herkunft: aus Burgau
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 111-burgau/067
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Karl Kempter
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1819
+  todesjahr: 1871
+  profession: Komponist und Kirchenmusiker
+  herkunft: Ortsteil Limbach
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 111-burgau/068
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Gastransportleitung Augusta
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Burgau | Wikipedia
+EIGENSCHAFTEN:
+  status: geplant
+  verlauf: parallel zu bestehender Gastransportleitung Senden-Vohburg
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.65

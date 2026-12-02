@@ -1,263 +1,660 @@
 ID: 02-achern/001
 ENTITÄT: ort
 BEZEICHNUNG: Achern
+FACETTE: LAGE | GESCHICHTE | POLITIK
+ORTSTEIL_BEZUG: 
 QUELLE: https://www.achern.de/de/Unsere-Stadt/Stadtportrait/Zahlen,-Daten-Fakten | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohner: 28311 [Stand 31.03.2026]
-  haushalte: 17350 [Stand 31.03.2026]
-  beschaftigte: 14125 [Stand 30.06.2025]
-  arbeitslosenquote: 2,9 [% Stand Dezember 2025]
-  bettenzahl_tourismus: 1281 [Stand Dezember 2025]
-  uebernachtungen: 88714 [Stand Dezember 2025]
-  ist_kreisstadt: true
-  gewerbesteuer: 400 [%]
-  grundsteuer_a: 630 [% Stand 01.01.2025]
-  grundsteuer_b: 310 [% Stand 01.01.2025]
-  frischwasser_preis: 2.76 [EUR/m³]
-  abwasser_preis: 2.78 [EUR/m³]
-  kaufkraft_je_einwohner: 33547 [Euro]
+  einwohner: 28311 (Stand 31.03.2026)
+  haushalte: 17350 (Stand 31.03.2026)
+  beschaeftigte_insgesamt: 14125 (Stand 30.06.2025)
+  arbeitslosenquote_prozent: 2.9 (Stand Dezember 2025)
+  status: Große Kreisstadt
+  status_seit: 1974
+  rangplatz_ortenaukreis: 4. Platz nach Offenburg, Lahr/Schwarzwald und Kehl
+  kaufkraft_pro_einwohner: 33547 Euro
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 02-achern/002
 ENTITÄT: ort
 BEZEICHNUNG: Achern
-QUELLE: https://www.achern.de/de/Unsere-Stadt/Stadtportrait/Achern-Film | Gemeinde-Webseite
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Achern | Wikipedia
 EIGENSCHAFTEN:
-  gruendung_gesamtstadt: 1973
-  entstanden_durch_zusammenschluss: true
-  komponente_gemeinden: [Achern, Fautenbach, Gamshurst, Großweier, Mösbach, Oberachern, Önsbach, Sasbachried, Wagshurst]
-  stadtgeburtstag: 2023
-GUELTIG_AB: 1973
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.98
+  ersterwuehnung: 1095
+  ersterwuehnung_name: Acchara
+  stadtrecht_seit: 1808
+  gesamtstadt_bildung: 1973
+  gesamtstadt_bildung_ortsgruendung: 1974
+  gesamtstadt_komponenten: Achern, Fautenbach, Gamshurst, Großweier, Mösbach, Oberachern, Önsbach, Sasbachried, Wagshurst
+  komponenten_anzahl: 9
+  roemer_besiedlung: belegt durch Ausgrabungen
+  bombenangriff: 7. Januar 1945
+  bombenangriff_todesopfer: 67 bis 75
+  bombenangriff_zerstoerte_gebaeude: 108
+  bombenangriff_abgeworfene_sprengbomben: ca. 350
+  bombenangriff_abgeworfene_brandbomben: ca. 3000
+  bombenangriff_tonnen_bomben: 115.3
+  branddauer_minuten: 20
+  krankenhausbrand: 28. Mai 1980
+  krankenhausbrand_gerette_personen: 190
+  krankenhausbrand_todesfaelle: 11
+GUELTIG_AB: 1095
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 02-achern/003
-ENTITÄT: bibliothek
-BEZEICHNUNG: Stadtbibliothek Achern
-ORTSTEIL_BEZUG: Kernstadt
-QUELLE: https://www.achern.de/de/Leben-Lernen/Stadtbibliothek/Ueber-uns | Gemeinde-Webseite
+ENTITÄT: oberbuergermeister
+BEZEICHNUNG: Manuel Tabor
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.achern.de/de/Unsere-Stadt/Stadtportrait/Zahlen,-Daten-Fakten | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  standort: Rathaus Am Markt, Rathausplatz 1
-  regalmeter: 1300
-  sitzplaetze: 101
-  fenster: 102
-  behindertengerecht: true
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 02-achern/004
-ENTITÄT: staedtepartnerschaft
-BEZEICHNUNG: Achern – Morez
-QUELLE: https://www.achern.de/de/Unsere-Stadt/Stadtportrait/Partnerstadt-Morez | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  partnerstadt: Morez
-  land: Frankreich
-  region: Franche-Comté (Département Jura)
-  erneuerung_partnerschaft: 2011
-  aktivitaetsbereich: [Schulpartnerschaft, Wirtschaft, Vereine, Jugendliche]
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 02-achern/005
-ENTITÄT: ort
-BEZEICHNUNG: Morez
-ORTSTEIL_BEZUG: null
-QUELLE: https://www.achern.de/de/Unsere-Stadt/Stadtportrait/Partnerstadt-Morez | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 6500 [ca.]
-  flaeche: 938 [Hektar]
-  hoehe_ueber_nn: 702 [Meter]
-  geographische_lage: Schlucht der Bienne, umgeben von Karstfelswänden
-  land: Frankreich
-  namensherkunft: Etienne Morel, der 1563 Werkstätten einrichtete
-  fruehe_namen: Combe-Noire, Combe à Morel, Morel-sous-Morbier, Morey
-  industriegeschichte: Mühlen, Schmieden, Erzhütten, Sägereien, Nagelfabriken (ab 16. Jh.), Uhrenherstellung (seit 17. Jh.), Email- und Brillenindustrie (seit 18./19. Jh.)
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.93
----
-ID: 02-achern/006
-ENTITÄT: kirche
-BEZEICHNUNG: Christuskirche
-ORTSTEIL_BEZUG: Kernstadt
-QUELLE: https://www.achern.de/de/Leben-Lernen/Kirchen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  konfession: evangelisch
-  gemeinde: Evangelische Kirchengemeinde Achern
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 02-achern/007
-ENTITÄT: museum
-BEZEICHNUNG: Sensen-Handwerk-Stadtmuseum
-ORTSTEIL_BEZUG: Kernstadt
-QUELLE: https://www.achern.de/de/Freizeit-Tourismus/Museen/Sensen-Handwerk-Stadtmuseum | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gruender: Franz John
-  bestand: Sensen und Heimatmaterial
-  superlativ: einzigartiger Bestand an Sensen deutschlandweit
-  fokus: Produktionsschritte der Sensenfertigung
-  weitere_sammlungen: römische Besiedlung, Alltagsleben, Handwerk, Hanfproduktion, Zylinderproduktion, Champagnerflaschenproduktion
-  zeithistorische_dokumente: Luftangriff 07.01.1945, Wiederaufbau der Stadt
-  status: aktuell in Neuausrichtung, geschlossen
-GUELTIG_AB: 1976
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 02-achern/008
-ENTITÄT: stadtteil
-BEZEICHNUNG: Fautenbach
-ORTSTEIL_BEZUG: Fautenbach
-QUELLE: https://www.achern.de/de/Unsere-Stadt/Stadtteile/Fautenbach | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 2150
-  gemarkung: 619 [Hektar]
-  ortsvorsteher: Rainer Ganter
-  erste_erwaehnung: 1085 [als "Vultenbach", ca.]
-  fruehe_wirtschaft: Mahlmühlen und Ölmühlen
-  wappensymbol: Mühlstein
-  historisches_ereignis_1734: Plünderung und Brände durch französische Truppen
-  kirche_historisch: St. Christina (ehemalige Pfarrkirche, heute kulturelle Rolle)
-  kulturelle_bedeutung: Kammermusikreihe "Alte Kirche Fautenbach" (erfolgreichste der Region)
-  rundfunk: Südwestrundfunk zeichnet jährlich drei Konzerte auf
-  partnerstadt_elsass: Scherwiller (bekannt für Riesling)
-  strasse_umbenannt: K5309 zu "Scherwiller Straße"
-  kreisverkehr_fremdbenannt: Rond-Point de Fautenbach
-GUELTIG_AB: 1973
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 02-achern/009
-ENTITÄT: stadtteil
-BEZEICHNUNG: Wagshurst
-ORTSTEIL_BEZUG: Wagshurst
-QUELLE: https://www.achern.de/de/Unsere-Stadt/Stadtteile/Wagshurst | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ortsvorsteher: Gerd Boschert
-  herkunft: wahrscheinlich alemannischen Ursprungs
-  fruehe_herrscher: Fränkisches Gut, 1070 "vergabt" von Siegfried (Franke) an Wernherr II, Bischof von Straßburg
-  erste_urkundliche_erwaehnung: 1136
-  erwaehnung_quelle: Bulle von Papst Innozenz II (28.10.1136) bestaetigt Abtei Schuttern
-  eigenstaendige_gemeinde: 1809
-  bezirkszugehoerigkeit_1809_1819: Appenweier
-  bezirkszugehoerigkeit_1819_1859: Oberkirch
-  bezirkszugehoerigkeit_1858_1924: Achern
-  bezirkszugehoerigkeit_1924_1936: Bühl
-  bezirkszugehoerigkeit_1936_1972: Kehl
-  eingliederung_achern: 1973
-GUELTIG_AB: 1973
+  amtsanfang: 1. November 2023
+  partei: CDU
+  amtswahlresultat_prozent: 58.7
+  amtswahltermin: 17. September 2023
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
-ID: 02-achern/010
-ENTITÄT: stadtteil
-BEZEICHNUNG: Mösbach
-ORTSTEIL_BEZUG: Mösbach
-QUELLE: https://www.achern.de/de/Unsere-Stadt/Stadtteile/Moesbach | Gemeinde-Webseite
+ID: 02-achern/004
+ENTITÄT: museum
+BEZEICHNUNG: Sensen-Handwerk-Stadtmuseum
+FACETTE: FREIZEIT | GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.achern.de/de/Freizeit-Tourismus/Museen/Sensen-Handwerk-Stadtmuseum | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ortsvorstherin: Gabi Bär
-  wirtschaftsschwerpunkt: Obstbau und Weinbau
-  obstarten: Kirschen, Zwetschgen, Äpfel
-  tradition: Herstellung "gebrannter Wässerchen"
-  kleinbrennereien: ca. 180
-  weitere_produkte: Erdbeeren, Himbeeren, Johannisbeeren, Spargel, Honig, Frischmilch, Rahmkäse, Eier
+  bestand_sensen: deutschlandweit einzigartig
+  gruendung: 1976
+  gruender: Franz John (ehemaliger Sensenfabrikant)
+  standort: Rathaus Illenau
+  thema: Produktion von Sensen und Acherner Stadtgeschichte
+  produktionsschritte_anzahl: 30
+  themen_zusaetzlich: römische Besiedlung, Alltagsleben, Handwerk, Hanfproduktion, Zylinder, Champagnerflaschen, Luftangriff 1945, Wiederaufbau
+  status_2026: geschlossen zur Neuausrichtung
+  bibliothek: eigene Fachbibliothek
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 02-achern/011
-ENTITÄT: stadtteil
-BEZEICHNUNG: Großweier
-ORTSTEIL_BEZUG: Großweier
-QUELLE: https://www.achern.de/de/Unsere-Stadt/Stadtteile/Grossweier | Gemeinde-Webseite
+ID: 02-achern/005
+ENTITÄT: weihnachtsmarkt
+BEZEICHNUNG: Acherner Weihnachtsmarkt
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.achern.de/de/Freizeit-Tourismus/Weihnachtsmarkt | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ortsvorsteher: Helmut Huber
-  jubileum: 850 Jahre Großweier
-  erste_erwaehnung_quellen_konflikt: [1143-1152, 1091-1115]
-  erwaehnung_1143_1152: Hauptstaatsarchiv Stuttgart bestätigt 13.09.1999
-  erwaehnung_1091_1115: nach Schenkungsbuch Kloster Reichenbach
-  kloester: Kloster Reichenbach (Tochterkloster von Hirsau)
-  kloster_hirsau_gruendung: 830
-  schenker: Sigwart von Hirsaha schenkte ca. 1091-1115 je halbe Hube (ca. 5 Hektar) in Achern und Großweier
-  lateinische_bezeichnung: Crosvilare
-  siedlungsstruktur_urkundlich: acht Einzelsiedlungen (Oberweier, Großweier, Hesselbach, Rodt, Fronrode, Hohenhurst, Egdessenloch)
-  mittelalter_bauwerk: Ritterburg (Wasserschloss, Lage im Bereich heutiger Friedhof)
-  rittergeschlecht_erste_nennung: 1236
-  erwaehnung_1236: Junker Johann von Crosvilare leistete Waffenhilfe gegen Walther von Geroldseck
-  ritterstand: Landadel, den Grafen von Eberstein hörig
+  ort: Herz der Stadt
+  zeitraum: 27. November bis 20. Dezember 2026
+  oeffnungszeiten_mo_do: 16:00 bis 20:00
+  oeffnungszeiten_fr: 16:00 bis 21:00
+  oeffnungszeiten_sa: 12:00 bis 21:00
+  oeffnungszeiten_so: 12:00 bis 20:00
+  kindertag: Mittwoch ab 15:00
+  schaufenster_gestalter: Alina Atlantis
+  rahmenprogramm: Musikgruppen, Chöre, Tanzformationen, regionale Kultbands am Wochenende
+GUELTIG_AB: 2026
+GUELTIG_BIS: 2026
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.91
+VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 02-achern/012
-ENTITÄT: stadtteil
-BEZEICHNUNG: Oberachern
-ORTSTEIL_BEZUG: Oberachern
-QUELLE: https://www.achern.de/de/Unsere-Stadt/Stadtteile/Oberachern | Gemeinde-Webseite
+ID: 02-achern/006
+ENTITÄT: bad
+BEZEICHNUNG: Freibad Achern
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://www.achern.de/de/Freizeit-Tourismus/Sport-Freizeit/Freibad | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohner: ueber_4000
-  groesste_stadtteil: true
-  gemarkung: 563 [Hektar]
-  topographie: Streuobstwiesen, Reben (Südhänge), Mischwälder
-  hoechster_punkt: Lärmestang, 318 [Meter über NN]
-  gewaesser: Acher durchfließt den Ort
-  muhlbach_ursprung: bei Wehr in Holzstraße
-  muhlbach_geschichte: trieb Säge-, Öl-, Mahlmühlen und Hanfplaukeln an
-  muhlbach_heute: Stromgewinnung
-  geschichtstradition: ueber 900 Jahre
-  erste_erwaehnung: ca. 1090
-  kirche_stefanskirche: Erbaut 1903-1905, teilweise älter, erste Erwähnung im 12. Jahrhundert
-  kirche_antoniuskapelle: ueber 300jährige Tradition
-  fest: Alt-Oberacherner Heimatfest (alle zwei Jahre auf Kirchplatz)
-  vereine: 22 örtliche Vereine
+  becken_anzahl: 5
+  schwimmerbecken_tiefe: 1.85 bis 3.48 m
+  nichtschwimmerbecken_tiefe: 0.70 bis 1.30 m
+  springerbecken_tiefe: 4.10 m
+  springerbecken_sprungturm: 3 m Turm, zwei 1 m Bretter
+  rutsche_laenge: 13 m
+  rutsche_breite: 3 m
+  ausstattung: Wasserspeier, Unterwassersprudler, Wasserigel, Wasserspritzdüsen, Liegewiese, Schach, Tischtennis, Boule, Ballspiel, Volleyball, Fahrradboxen
+  oeffnungszeit_regel: Mitte Mai bis Mitte/Ende September
+  oeffnungszeit_tagesablauf: 09:00 bis 20:00 Uhr
+  barrierfreiheit: ja
+  bedeutung_fuer_ort: beliebtes Freizeitziel, Badestelle
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 02-achern/013
+ID: 02-achern/007
+ENTITÄT: bibliotek
+BEZEICHNUNG: Stadtbibliothek Achern
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://www.achern.de/de/Leben-Lernen/Stadtbibliothek/Ueber-uns | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: Rathaus Am Markt, 3. Obergeschoss
+  regalmeter: ca. 1300
+  sitzplaetze: 101
+  fenster: 102
+  treppenabstaetze: 66
+  barrierefreiheit: rollstuhlgerechter Zugang
+  umgestaltung_jahr: 2015
+  oeffnungstage: Dienstag bis Samstag
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 02-achern/008
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Morez
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.achern.de/de/Unsere-Stadt/Stadtportrait/Partnerstadt-Morez | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  land: Frankreich
+  region: Bourgogne-Franche-Comté (Region Jura)
+  department: Jura (39)
+  einwohner: ca. 6500
+  flaeche: 938 Hektar
+  hoehe_ueber_nn: 702 m
+  partnerschaft_seit: 1987
+  lage_beschreibung: tiefe Schlucht der Bienne, umgeben von hohen Karstfelswänden
+  namensursprung: Etienne Morel (gründete 1563 Werkstätten)
+  energie_nutzung_historisch: Gefälle der Bienne
+  industriezweige_historisch: Mühlen, Schmieden, Erzhütten, Sägereien, Nagelfabriken, Uhren (seit 17. Jh.), Email und Brillen (seit 18./19. Jh.)
+  schulpartnerschaft: Collège de Morez und Robert-Schuman-Realschule
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 02-achern/009
 ENTITÄT: betrieb
 BEZEICHNUNG: fischer Unternehmensgruppe
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Fautenbach
 QUELLE: https://www.achern.de/de/Unsere-Stadt/Stadtportrait/Zahlen,-Daten-Fakten | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beschaftigte_achern: ca. 1000
-  beschaftigte_weltweit: 2600
-  rang_groesste_betriebe: 1
+  beschaeftigte_achern: ca. 1000
+  beschaeftigte_weltweit: 2600
+  branche: Edelstahlrohre, Rohrtechnik
+  bedeutung_fuer_ort: größter Arbeitgeber in Achern
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 02-achern/010
+ENTITÄT: betrieb
+BEZEICHNUNG: Schleith GmbH Baugesellschaft
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.achern.de/de/Unsere-Stadt/Stadtportrait/Zahlen,-Daten-Fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschaeftigte: 827
+  rang_arbeitgeber: 2. größter Arbeitgeber
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 02-achern/011
+ENTITÄT: klinik
+BEZEICHNUNG: Ortenau-Klinikum Achern
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.achern.de/de/Unsere-Stadt/Stadtportrait/Zahlen,-Daten-Fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschaeftigte: ca. 670
+  rang_arbeitgeber: 3. größter Arbeitgeber
+  betriebsart: Krankenhaus der Grundversorgung
+  neubau_eroeffnung: 2028
+  standort_seit: 1913
+  neubau_ersetzt: alten Standort
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 02-achern/012
+ENTITÄT: wanderweg
+BEZEICHNUNG: Achertäler Heimatpfad
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.achern.de/de/Freizeit-Tourismus/Sport-Freizeit/Wandern | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gesamtlaenge_km: ca. 82
+  teilwanderungen_moeglich: ja
+  bedeutung_fuer_ort: Charakteristikum für Tourismus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 02-achern/013
+ENTITÄT: wanderweg
+BEZEICHNUNG: Westweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.achern.de/de/Freizeit-Tourismus/Sport-Freizeit/Wandern | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  strecke: Pforzheim bis Basel
+  gesamtlaenge_km: 285
+  teilwanderungen_moeglich: ja
+  bedeutung_fuer_ort: überregionaler Fernwanderweg
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 02-achern/014
-ENTITÄT: betrieb
-BEZEICHNUNG: Schleith GmbH Baugesellschaft
-QUELLE: https://www.achern.de/de/Unsere-Stadt/Stadtportrait/Zahlen,-Daten-Fakten | Gemeinde-Webseite
+ENTITÄT: wanderweg
+BEZEICHNUNG: Drei-Kirschen-Weg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.achern.de/de/Freizeit-Tourismus/Sport-Freizeit/Wandern | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beschaftigte: 827
-  rang_groesste_betriebe: 2
+  rundweg_gross_km: 21
+  rundweg_klein_km: 14
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 02-achern/015
-ENTITÄT: betrieb
-BEZEICHNUNG: Ortenau-Klinikum Achern
-QUELLE: https://www.achern.de/de/Unsere-Stadt/Stadtportrait/Zahlen,-Daten-Fakten | Gemeinde-Webseite
+ENTITÄT: radweg
+BEZEICHNUNG: Badischer Weinradweg
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.achern.de/de/Freizeit-Tourismus/Sport-Freizeit/Radfahren | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beschaftigte: ca. 670
-  rang_groesste_betriebe: 3
+  strecke: Grenzach-Wyhlen bis Laudenbach
+  hochrhein_start: ja
+  staedte_verbunden: Freiburg, Karlsruhe, Heidelberg
+  weinanbaugebiete_verbunden: 7 von 9 badischen
+  verlauf_durch_achern: Mösbach, Oberachern, Obersasbach, Lauf, Ottersweier
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 02-achern/016
-ENTITÄT: verkehrsinfrastruktur
-BEZEICHNUNG: Bahnhof Achern
-QUELLE: https://www.achern.de/de/Unsere-Stadt/Stadtportrait/Zahlen,-Daten-Fakten | Gemeinde-Webseite
+ENTITÄT: radweg
+BEZEICHNUNG: Naturpark-Radweg Schwarzwald Mitte/Nord
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.achern.de/de/Freizeit-Tourismus/Sport-Freizeit/Radfahren | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  regionalbahn_nord: Karlsruhe
-  regionalbahn_sued: Offenburg, Freiburg, Konstanz
+  umfang: rund um Naturpark
+  verlauf_achern: identisch mit Badischem Weinradweg
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 02-achern/017
-ENTITÄT: luftangriff
-BEZEICHNUNG: Bombenangriff auf Achern
-QUELLE: https://www.achern.de/de/Freizeit-Tourismus/Museen/Sensen-Handwerk-Stadtmuseum | Gemeinde-Webseite
+ENTITÄT: kirchengebaeude
+BEZEICHNUNG: St.-Nikolaus-Kapelle
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://de.wikipedia.org/wiki/Achern | Wikipedia
 EIGENSCHAFTEN:
-  datum: 1945-01-07
-  auswirkung: Zerstörung und Wiederaufbau der Stadt
+  baujahr: ca. 1300
+  spitzname: Klauskirchl
+  status: Wahrzeichen der Stadt
+  architektur: rundes Ecktürmchen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 02-achern/018
+ENTITÄT: kirchengebaeude
+BEZEICHNUNG: Unserer Lieben Frau (Hauptkirche)
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://de.wikipedia.org/wiki/Achern | Wikipedia
+EIGENSCHAFTEN:
+  erbaujahr: 1824 bis 1825
+  architekt: Wilhelm Vierordt
+  stil: Weinbrenner-Stil
+  vorgaenger: Marienkapelle (1489 Kapelanie, 1535 Pfarrei)
+  vorgaenger_turm_erhalten: ja (bis auf Dach)
+  bedeutung_fuer_ort: Hauptkirche der Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 02-achern/019
+ENTITÄT: gebaeude
+BEZEICHNUNG: Heil- und Pflegeanstalt Illenau
+FACETTE: GESCHICHTE | INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Achern | Wikipedia
+EIGENSCHAFTEN:
+  erbaujahr: 1842
+  status: ehemalige großherzogliche Anstalt
+  verwendung_ns_zeit: Reichsschule für Volksdeutsche (1940-1944), SS-Heimschule, Nationalpolitische Erziehungsanstalt
+  ns_verbindung_schueler_sueddtirol: 250 bis 300 Schülerinnen (1940-1944)
+  ns_verbindung_schueler_polen: ca. 60 Kinder von Himmler (1942)
+  bedeutung_fuer_ort: historisches Bauwerk von überörtlicher Bedeutung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 02-achern/020
+ENTITÄT: gebaeude
+BEZEICHNUNG: Rathaus
+FACETTE: INFRA | GESCHICHTE
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: https://de.wikipedia.org/wiki/Achern | Wikipedia
+EIGENSCHAFTEN:
+  baubeginn: 1961
+  bauende: 1963
+  planer: Hans-Dieter Hecker, Günther Hornschuh, Lothar Kiechle (Freiburg)
+  entstehung: Ergebnis eines Wettbewerbs
+  denkmalschutz_seit: 2003
+  umgestaltung_jahr: 2015
+  umgestaltung_obergeschosse: Stadtbibliothek
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 02-achern/021
+ENTITÄT: denkmal
+BEZEICHNUNG: Landes-Feuerwehr-Ehrenmal Baden-Württemberg
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Achern | Wikipedia
+EIGENSCHAFTEN:
+  ort: Hohbühl
+  baujahr: 1936
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 02-achern/022
+ENTITÄT: gewaesser
+BEZEICHNUNG: Acher
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Achern | Wikipedia
+EIGENSCHAFTEN:
+  flussrichtung: Südosten vom Schwarzwald kommend
+  verlauf_stadt: nordwestliche Richtung
+  stadtteil_rechtsufrig: Oberachern (Altstadt am rechten Ufer)
+  stadtteil_vorbeifluss: Fautenbach, Großweier, südlich Gamshurst
+  auslauf: Rhein im Nordwesten
+  namensherkunft: der Fluss gab der Stadt ihren Namen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 02-achern/023
+ENTITÄT: gewaesser
+BEZEICHNUNG: Achernsee
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Achern | Wikipedia
+EIGENSCHAFTEN:
+  typ: Baggersee
+  groesse: groesster See im Stadtgebiet
+  lage: direkt an der Autobahnanschlussstelle Achern der A 5 im Westen
+  nutzung: teilweise noch Kies- und Sandförderung
+  freizeitnutzung: Campingplatz, Badestelle, Wohnmobilstellplatz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 02-achern/024
+ENTITÄT: naturpark
+BEZEICHNUNG: Naturpark Schwarzwald Mitte/Nord
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.achern.de/de/Freizeit-Tourismus/Ausflugstipps | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Achern liegt im bzw. am Naturpark
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 02-achern/025
+ENTITÄT: berg
+BEZEICHNUNG: Hornisgrinde
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.achern.de/de/Freizeit-Tourismus/Sport-Freizeit/Wandern | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hoehe_ueber_nn: 1164 m
+  beschreibung: höchste Erhebung des Nordschwarzwaldes
+  lage_zu_achern: Eingang Achertal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 02-achern/026
+ENTITÄT: brennerei
+BEZEICHNUNG: Fischer Reinhard Edelbranntweinbrennerei
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: OpenStreetMap (Zeugen)
+EIGENSCHAFTEN:
+  branche: Edelbranntweine
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 02-achern/027
+ENTITÄT: brennerei
+BEZEICHNUNG: Brennerei am Feuergraben
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: OpenStreetMap (Zeugen)
+EIGENSCHAFTEN:
+  beschreibung: Brand und Brennerei
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 02-achern/028
+ENTITÄT: brennerei
+BEZEICHNUNG: Bimmerle Private Distillery
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: OpenStreetMap (Zeugen)
+EIGENSCHAFTEN:
+  beschreibung: private Brennerei
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 02-achern/029
+ENTITÄT: weingut
+BEZEICHNUNG: Weingut Maximilian Bohnert
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: OpenStreetMap (Zeugen)
+EIGENSCHAFTEN:
+  branche: Weinanbau
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 02-achern/030
+ENTITÄT: destillerie
+BEZEICHNUNG: Weber Destillate
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: OpenStreetMap (Zeugen)
+EIGENSCHAFTEN:
+  branche: Destillatproduktion
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 02-achern/031
+ENTITÄT: museum
+BEZEICHNUNG: Illenau Arkaden Museum
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: OpenStreetMap (Zeugen)
+EIGENSCHAFTEN:
+  thema: vermutlich Illenau-bezogen
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.6
+---
+ID: 02-achern/032
+ENTITÄT: sportstätte
+BEZEICHNUNG: Freibad Achern
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Kernstadt
+QUELLE: OpenStreetMap (Zeugen)
+EIGENSCHAFTEN:
+  typ: Freibad mit mehreren Becken
+  bedeutung_fuer_ort: Charakteristikum für Freizeit
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 02-achern/033
+ENTITÄT: sportstätte
+BEZEICHNUNG: Hornisgrindestadion
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: OpenStreetMap (Zeugen)
+EIGENSCHAFTEN:
+  beschreibung: Sportanlage
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 02-achern/034
+ENTITÄT: sportstätte
+BEZEICHNUNG: Hornisgrindehalle
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: OpenStreetMap (Zeugen)
+EIGENSCHAFTEN:
+  beschreibung: Mehrzweckhalle für Sport
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 02-achern/035
+ENTITÄT: sportstätte
+BEZEICHNUNG: Drei-Kirschen-Halle Mösbach
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Mösbach
+QUELLE: OpenStreetMap (Zeugen)
+EIGENSCHAFTEN:
+  beschreibung: Mehrzweckhalle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 02-achern/036
+ENTITÄT: sportstätte
+BEZEICHNUNG: Modellflugplatz Achern
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: OpenStreetMap (Zeugen)
+EIGENSCHAFTEN:
+  typ: Modellflugplatz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 02-achern/037
+ENTITÄT: sportstätte
+BEZEICHNUNG: Sportschützenverein Oberachern
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Oberachern
+QUELLE: OpenStreetMap (Zeugen)
+EIGENSCHAFTEN:
+  verein_typ: Schießsport
+  abkuerzung: SSVO e.V.
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 02-achern/038
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bahnhof Achern
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://de.wikipedia.org/wiki/Achern | Wikipedia
+EIGENSCHAFTEN:
+  strecke: Rheintalbahn (Karlsruhe–Basel)
+  zweigstrecke: Achertalbahn (Achern–Ottenhöfen)
+  bedienung: Regionalzüge, Linien S7 und S71 Stadtbahn Karlsruhe
+  umbau_1990er: Begradigung und viergleisiger Ausbau
+  bedeutung_fuer_ort: wichtiger Verkehrsknotenpunkt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 02-achern/039
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Autobahnanschlussstelle Achern
+FACETTE: INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.achern.de/de/Unsere-Stadt/Stadtportrait/Zahlen,-Daten-Fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  autobahn: A 5 (Karlsruhe–Basel)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 02-achern/040
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Schwarzwaldhochstraße
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.achern.de/de/Freizeit-Tourismus/Sport-Freizeit/Wandern | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Schwarzwaldhochstraße bildet Übergang von Badischer Weinstraße
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 02-achern/041
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Hornisgrinde
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.achern.de/de/Freizeit-Tourismus/Sport-Freizeit/Wandern | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hoehe: 1164 m
+  beschreibung: höchste Erhebung Nordschwarzwald
+  aussicht: Aussichtspunkt für Touristen
+  bedeutung_fuer_ort: markante Landmarke, Ziel für Wanderer und Sportler
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 02-achern/042
+ENTITÄT: landschaft
+BESCHREIBUNG: Die Region weist bemerkenswerten Höhenunterschied von etwa 1.000 m auf Distanz von ca. 10 km auf; Vorgebirgszone mit Obstgärten und Weinbergen, höhere Lagen mit ausgedehnten Wiesen, Wäldern, Felsformationen und Wasserfällen
+FACETTE: LAGE
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.achern.de/de/Freizeit-Tourismus/Sport-Freizeit/Wandern | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  topographie: sehr abwechslungsreich
+  hoehenverlauf: Oberrheinebene (Westen) bis Hornisgrinde
+  hoehendifferenz: ca. 1000 m
+  luftlinien_distanz: ca. 10 km
+  vegetation_vorgebirgszone: Obstgärten, Weinberge
+  vegetation_hoehlagen: Wiesen, Wälder
+  naturschoenheiten: Felsformationen (Schrofen), Wasserfälle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 02-achern/043
+ENTITÄT: event
+BEZEICHNUNG: Acherner Weihnachtsmarkt 2026
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.achern.de/de/Freizeit-Tourismus/Weihnachtsmarkt | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zeitraum: 27. November bis 20. Dezember 2026
+  eroeffnung: 27. November 2026, 17:00 Uhr
+  eroeffner: Oberbürgermeister Manuel Tabor
+  programmgestalter: Musikgruppen, Chöre, Tanzformationen, regionale Kultbands
+  besonderheit_kind_mi: Kindertag Mittwoch ab 15:00 mit Bastelaktionen und Rathausbühne
+  besonderheit_kind_so_6dez: Nikolausbesuch 6. Dezember
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 02-achern/044
+ENTITÄT: landschaft
+BESCHREIBUNG: Schwarzwaldtäler von Acher, Laufbach und Sasbach bilden zusammenhängendes Feriengebiet
+FACETTE: LAGE | FREIZEIT
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.achern.de/de/Freizeit-Tourismus/Sport-Freizeit/Wandern | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  taler_anzahl: 3
+  bedeutung_fuer_ort: Feriengebiet mit touristischer Relevanz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 02-achern/045
+ENTITÄT: charakteristikum
+BEZEICHNUNG: Einzelhandel Achern
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.achern.de/de/Freizeit-Tourismus/Einkaufsparadies-Achern | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: in allen Branchen vertreten, viele Inhabergeführt
+  angebot_spektrum: von A (Angeln) bis Z (Zweirad)
+  verkaufsbereich: von Rhein bis Reben
+  besonderheit: großes Parkplatzangebot, kurze Wege
+  qualitaetskriterien: hohe Beratungsqualität, Service, Vielfalt
+  bedeutung_fuer_ort: Einkaufsstadt mit Herz, wichtiger Wirtschaftsstandort
+  marketingverein: Achern aktiv (seit mindestens 2000er)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 02-achern/046
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Tourismus-Infrastruktur Achern
+FACETTE: FREIZEIT | INFRA
+ORTSTEIL_BEZUG: 
+QUELLE: https://www.achern.de/de/Unsere-Stadt/Stadtportrait/Zahlen,-Daten-Fakten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bettenzahl: 1281
+  uebernachtungen_dezember_2025: 88714
+  bedeutung_fuer_ort: etabliertes Tourismusziel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85

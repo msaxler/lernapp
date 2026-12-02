@@ -32,3 +32,6 @@ backup/
 # neu holen mit scripts/data-fetch/freiburg_visit_pois.py bzw. aus der Adresse in freiburg_atlas_rangplaetze.py
 data/gemeinde-achsen/freiburg-vertiefung/visit/roh/
 data/gemeinde-achsen/freiburg-vertiefung/atlas/*.pdf
+
+# OSM-Länderauszüge (Geofabrik, 2026-12-02) und daraus gebauter Index – neu holen mit scripts/data-fetch/osm_geofabrik_index.py
+data/osm-geofabrik/

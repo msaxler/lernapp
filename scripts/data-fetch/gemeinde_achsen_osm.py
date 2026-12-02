@@ -6,6 +6,8 @@ Schreibt <raum>/osm/<slug>.json (roh, nach Kategorie) und <raum>/osm/<slug>.txt 
 Karteneingabe, gefiltert: Wanderwege nur mit Fernweg-/Themenweg-Namen, Bäche nur die zwei längsten Namen, Hallen und
 Studios nur mit Eigennamen).
 Aufruf:  GA_RAUM=bahn python -X utf8 scripts/data-fetch/gemeinde_achsen_osm.py <slugs>
+Quelle:  GA_OSM_QUELLE=overpass (Vorgabe) oder geofabrik – lokaler Index aus Länderauszügen, ohne Overpass
+         (scripts/data-fetch/osm_geofabrik.py, 2026-12-02: Overpass seit 24.11. gestört).
 """
 import io, json, os, re, sys, time, urllib.parse, urllib.request
 
@@ -13,6 +15,7 @@ WURZEL = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file_
 RAUM = os.path.join(WURZEL, 'data', 'gemeinde-achsen', os.environ.get('GA_RAUM', 'bahn'))
 AUS = os.path.join(RAUM, 'osm')
 URL = os.environ.get('GA_OVERPASS', 'https://overpass-api.de/api/interpreter')  # Ausweich bei 502: GA_OVERPASS=https://overpass.kumi.systems/api/interpreter
+QUELLE = os.environ.get('GA_OSM_QUELLE', 'overpass')
 UA = {'User-Agent': 'LernApp-GemeindeAchsen/0.1 (https://github.com/msaxler/lernapp)'}
 
 # (Kategorie im Block, Overpass-Filter)
@@ -66,16 +69,27 @@ def gebiete(einheit, lat, lon):
     return aus + [('', '(around:%d,%s,%s)' % (radius, lat, lon), 'Umkreis')]
 
 
+# Ausfallbremse (2026-12-02, Nachtlauf Freiburg–München): bei Overpass-Ausfall kostete jeder Ort ~20 min (3 Gebiete × 4 Versuche).
+# Nach zwei Orten in Folge ohne Ergebnis nur noch ein Versuch im Umkreis; ein Treffer schaltet zurück auf den vollen Weg.
+AUSFALL = {'folge': 0}
+
+
 def holen(name, einheit, lat, lon):
-    for a, filt, art in gebiete(einheit, lat, lon):
+    bremse = AUSFALL['folge'] >= 2
+    wege = gebiete(einheit, lat, lon)[-1:] if bremse else gebiete(einheit, lat, lon)
+    if bremse:
+        print('  Ausfallbremse: nur Umkreis, ein Versuch')
+    for a, filt, art in wege:
         q = '[out:json][timeout:180];\n%s\n(' % a
         for _, f in KATEGORIEN:
             for t in ('node', 'way', 'relation'):
                 q += '\n  %s%s["name"]%s;' % (t, f, filt)
         q += '\n  way["waterway"~"^(river|stream)$"]["name"]%s;\n  relation["route"~"^(hiking|bicycle)$"]["name"]%s;\n);\nout tags center;' % (filt, filt)
-        d = abfrage(q)
+        d = abfrage(q, versuche=1 if bremse else 4)
         if d.get('elements'):
+            AUSFALL['folge'] = 0
             return d, art
+    AUSFALL['folge'] += 1
     return {'elements': []}, 'nichts'
 
 
@@ -141,9 +155,17 @@ def main():
     with io.open(os.path.join(RAUM, 'grunddaten.json'), encoding='utf-8') as f:
         grund = {o['slug']: o for o in json.load(f)['orte']}
     os.makedirs(AUS, exist_ok=True)
+    if QUELLE == 'geofabrik':
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import osm_geofabrik as geofabrik
+    elif QUELLE != 'overpass':
+        sys.exit('GA_OSM_QUELLE: overpass oder geofabrik')
     for slug in sys.argv[1:]:
         o, g = orte[slug], grund[slug]
-        d, art = holen(o[2], o[4], g['lat'], g['lon'])
+        if QUELLE == 'geofabrik':
+            d, art = geofabrik.holen(o[4], g['lat'], g['lon'])
+        else:
+            d, art = holen(o[2], o[4], g['lat'], g['lon'])
         aus = sortieren(d)
         # Overpass-Ausfall (502 nach allen Versuchen, Littenweiler 2026-10-19): eine vorhandene Zeugenliste nicht mit „nichts“ überschreiben
         if not aus and os.path.exists(os.path.join(AUS, slug + '.txt')):
@@ -155,7 +177,8 @@ def main():
         with io.open(os.path.join(AUS, slug + '.txt'), 'w', encoding='utf-8', newline='\n') as f:
             f.write(txt)
         print('%-24s %-14s %3d Objekte, %2d Zeugen im Block' % (slug, art, sum(len(v) for v in aus.values()), txt.count('\n') - 1))
-        time.sleep(5)
+        if QUELLE != 'geofabrik':
+            time.sleep(5)
 
 
 if __name__ == '__main__':

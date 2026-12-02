@@ -1,0 +1,785 @@
+ENTITÄT: ort
+BEZEICHNUNG: Weilheim an der Teck
+FACETTE: LAGE
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/weilheim/kurzportrait | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hoehe_ort: 385 m
+  einheit_hoehe: m ü. NN
+  einwohner: 10300
+  gueltig_ab: 2024
+  region: Stuttgart
+  metropolregion: europäische Metropolregion Stuttgart
+  bundesland: Baden-Württemberg
+  landkreis: Esslingen
+  lage_geografisch: Fuße der Schwäbischen Alb
+  lage_albvorland: nördlich des Albtraufs
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Weilheim an der Teck
+FACETTE: GESCHICHTE
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erste_schriftliche_erwaehnung: 769
+  gruender_siedlung: Herzog Bertold mit dem Bart (Zähringer)
+  stadt_erhoben: 1319
+  stadt_erhoben_durch: Graf Ulrich von Aichelberg
+  an_territorium_gekommen: Württemberg
+  an_territorum_jahr: 1334
+  stadtwappen_ueberliefert_ab: 1600
+  stadtwappen_heutige_form_seit: 1907
+  bedeutung_fuer_ort: Zähringerstadt, Stammsitz der Zähringer für ca. 20 Jahre
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: wappen
+BEZEICHNUNG: Gemeindewappen Weilheim
+FACETTE: GESCHICHTE
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/wappen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Unter goldenen Schildhaupt mit schwarzer Hirschstange, darunter silberner blauer Schlüssel
+  hirschstange_bedeutung: Zugehörigkeit zu Württemberg
+  schluessel_bedeutung: Symbol des Kirchenpatrons St. Peter
+  seit_ueberliefert: 1600
+  gueltig_in_heutiger_form_seit: 1907
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: berg
+BEZEICHNUNG: Limburg
+FACETTE: LAGE
+QUELLE: https://www.weilheim-teck.de/freizeit-kultur/weilheim-aktiv-erleben/die-limburg | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hoehe: 598 m
+  einheit_hoehe: m ü. NN
+  erhaebung_ueber_umgebung: fast 200 m
+  bedeutung_fuer_ort: Hausberg der Weilheimer, Namensgeber für Stadt
+  ursprung: vulkanisch
+  sichtbarkeit: weithin sichtbar angestrahlt von Morgen- oder Abendsonne
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: berg
+BEZEICHNUNG: Limburg
+FACETTE: GESCHICHTE
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  burg_erbaut: 1050-1070
+  erbaut_durch: Herzog Bertold mit dem Bart (Zähringer)
+  zeit_als_hauptsitz: circa 20 Jahre um 1070
+  siedlung_mittelalter: Michelsberg genannt
+  siedlung_frueheisenzeit: Festungsanlage mit Ringwall
+  siedlung_jungsteinzeit: Kultstätte und vermutlich Wohnstätte der Michelsberger
+  siedlung_mittelsteinzeit: Kultstätte
+  archaeologische_funde: Tulpenbecher, Steinbeile, Eisenverhüttungsstelle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: berg
+BEZEICHNUNG: Limburg
+FACETTE: FREIZEIT
+QUELLE: https://www.weilheim-teck.de/freizeit-kultur/weilheim-aktiv-erleben/die-limburg | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  natur_kulturlehrpfad_seit: 2004
+  natur_kulturlehrpfad_laenge: 3 km
+  natur_kulturlehrpfad_tafeln: 11-12
+  themen_lehrpfad: Geologie, Geschichte, Nutzungs- und Kulturformen, Pflanzen- und Tierwelt
+  wanderung_erreichbar_von: Parkplatz Friedhof Weinsteige
+  topografie: Streuobstwiesen, Heideflächen, Wald, Gebüsch, Reben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: weinberg
+BEZEICHNUNG: Höchster Weinberg Württembergs
+FACETTE: FREIZEIT
+QUELLE: https://www.weilheim-teck.de/freizeit-kultur/sehenswertes | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Limburg
+  hoehe: 531.96 m
+  superlativ: höchstgelegener Rebstock Württembergs
+  traube_sorte: Silvaner
+  verwendung: Weilheimer Bertoldswein
+  verkostung_ereignis: alljährliches Kelterhoch
+  entdeckung_jahr: kürzlich amtliche Vermessung
+  bedeutung_fuer_ort: landschaftsprägendes Merkmal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: Peterskirche
+FACETTE: GESCHICHTE
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbaut: 1489
+  baustil: spätgotisch
+  vorgaenger_kirche: 1089
+  beschreibung: reichhaltige Ausstattung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: Peterskirche
+FACETTE: FREIZEIT
+QUELLE: https://www.weilheim-teck.de/freizeit-kultur/sehenswertes | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Kirche mit wertvollen Wandmalereien aus dem 15. Jahrhundert
+  orgel: älteste Barockorgel des Landkreises
+  orgel_erbauer: Andreas Goll
+  orgel_erbaut: 1795
+  orgel_bedeutung: eine der wertvollsten Denkmalorgeln im Lande, Maßstab für Restaurierung von historischen Orgeln
+  patron: St. Petrus
+  seit_protestantisch: 1534
+  seit_evangelische_stadtkirche: 1534
+  bauwerk_merkmale: Fachwerk-Architekt um Marktplatz
+  oeffnung: täglich geöffnet
+  bedeutung_fuer_ort: Wahrzeichen, prägender Ort des Stadtkerns
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: orgel
+BEZEICHNUNG: Barock-Orgel der Peterskirche
+FACETTE: GESCHICHTE
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbaut: 1795
+  erbauer: Johann Andreas Goll
+  beschreibung: berühmte Orgel
+  bedeutung_fuer_region: weithin bekannt
+IST_VERMUTSKIM_AB: 1795
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: rathaus
+BEZEICHNUNG: Rathaus Weilheim
+FACETTE: GESCHICHTE
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbaut: 1777
+  lage: Marktplatz
+  baustil: historisch
+  beschreibung: heute erhalten, gegenüber Peterskirche
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: rathaus
+BEZEICHNUNG: Rathaus Weilheim
+FACETTE: INFRA
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  sanierung_und_erweiterung: 2006-2008
+  neubau_tiefgarage: mit öffentlicher Tiefgarage
+  modernisierung_anbau: 2009 mit modern gestalteter Anbau
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Hepsisau
+FACETTE: LAGE
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eingemeindet: 1972
+  einwohner_bei_eingemeindung: 800
+  entfernung_von_hauptort: circa 3-4 km
+  lage: südlich von Weilheim
+  beschreibung: schmuckes Dorf, Stadtteil mit eigenständigem gesellschaftlichem Leben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: event
+BEZEICHNUNG: Stadtbrand
+FACETTE: GESCHICHTE
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  jahr: 1461
+  beschreibung: große Schäden im Siedlungskern
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 1461
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Eisenbahnstrecke Kirchheim-Weilheim
+FACETTE: INFRA
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  inbetriebnahme: 1908
+  route: Kirchheim-Weilheim
+  personenverkehr_ende: 1986
+  betrieb_eingestellt: 1986
+  bedeutung_fuer_ort: Anschluss an überörtliche Verkehrswege
+GUELTIG_AB: 1908
+GUELTIG_BIS: 1986
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Autobahn Stuttgart-München (A 8)
+FACETTE: INFRA
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bau: 1934-1937
+  verlauf: ganz im Norden die Gemarkung durchziehend
+  entfernung_auffahrt: Auffahrt Aichelberg 2.5 km von Ortsmitte
+  bedeutung_fuer_ort: verkehrsgünstig mit eigenem Anschluss
+GUELTIG_AB: 1937
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: städtische Wasserleitung
+FACETTE: INFRA
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einrichtung: 1922-1924
+  versorgung: Trinkwasser
+GUELTIG_AB: 1924
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: sportstätte
+BEZEICHNUNG: Limburghalle
+FACETTE: FREIZEIT
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bau: 1962
+  funktion: Turn- und Festhalle
+  bedeutung_fuer_ort: Vereinsleben und Feierstunden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: schule
+BEZEICHNUNG: Bildungszentrum Wühle
+FACETTE: INFRA
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bau: 1971-1973
+  funktion: Haupt- und Realschule mit Sporthalle
+  ausstattung: Sporthalle, Ganztagesbetreuung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: sportstätte
+BEZEICHNUNG: Lindach-Sporthalle
+FACETTE: FREIZEIT
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einweihung: 2011
+  ausstattung: Kunstrasenspielfeld
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Kapuzinerhaus
+FACETTE: ALLTAG
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbaut: 1565
+  sanierung: 2001
+  nutzung: Stadtbücherei
+  beschreibung: modern und gut besucht
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bürgerhaus
+FACETTE: ALLTAG
+QUELLE: https://www.weilheim-teck.de/freizeit-kultur/sehenswertes | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbaut: 1557
+  funktion: Vereinsleben und Feierstunden
+  beschreibung: ansprechendes historisches Bürgerhaus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: verwaltungsgemeinschaft
+BEZEICHNUNG: Verwaltungsgemeinschaft Weilheim
+FACETTE: POLITIK
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bildung: 1974 (erste Erwähnung)
+  bildung_erweitert: 1975
+  gemeinden: Bissingen, Holzmaden, Neidlingen, Ohmden
+  einwohner_verwaltungsraum: 19000
+  bedeutung_fuer_ort: zentraler Ort im Verwaltungsraum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: vereinigung
+BEZEICHNUNG: Bund der Zähringerstädte
+FACETTE: GESCHICHTE
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  aufnahme: 1990
+  gruender_zähringer: Herzog Bertold mit dem Bart (Zähringer)
+  bedeutung_fuer_ort: historische Verbindung zur Vergangenheit
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: partnerschaft
+BEZEICHNUNG: Städteverbindung Neustadt Sachsen
+FACETTE: POLITIK
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  jahr_gruendung: 1990
+  partnerstadt: Neustadt in Sachsen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Freibad Weilheim
+FACETTE: FREIZEIT
+QUELLE: https://www.weilheim-teck.de/freizeit-kultur/sehenswertes | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Freibad vorhanden, Einrichtung zur Verfügung gestellt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Lindachstadion
+FACETTE: FREIZEIT
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: modernes Stadion, Sportanlagen, Spielplätze, Hallen, Vereinsräume
+  nutzung: Turn- und Sportverein Weilheim
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: event
+BEZEICHNUNG: Pest
+FACETTE: GESCHICHTE
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zeitraum: 1634-1638
+  todesfaelle: 1505 Personen
+  beschreibung: wütete in der Stadt
+GUELTIG_AB: 1634
+GUELTIG_BIS: 1638
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: industrie
+BEZEICHNUNG: mechanische Weberei
+FACETTE: ALLTAG
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erbaut: 1884
+  erbauer: Michael Becker
+  bedeutung_fuer_ort: erster größerer Industriebetrieb
+GUELTIG_AB: 1884
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Postlinie Kirchheim-Weilheim
+FACETTE: INFRA
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einrichtung: 1858
+  route: Kirchheim-Weilheim
+GUELTIG_AB: 1858
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: bibliotek
+BEZEICHNUNG: Bibliothek für Schwäbische Mundartdichtung
+FACETTE: ALLTAG
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  eroeffnung: 2011
+  lage: Bürgerhaus
+  thema: Schwäbische Mundartdichtung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: landschaft
+BEZEICHNUNG: Streuobstwiesen
+FACETTE: LAGE
+QUELLE: https://www.weilheim-teck.de/freizeit-kultur/sehenswertes | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: zigtausende Obstbäume verwandeln Landschaft im Frühjahr in weißes Blütenmeer
+  saison_fruehling: Blütenmeer
+  saison_sommer: goldgelbe Kornfelder mit sattgrünen Wiesen
+  saison_herbst: bunte Laubwälder, Obst, neuer Wein
+  saison_winter: schnebedeckte Landschaft
+  bedeutung_fuer_ort: landschaftlich reizvoll, großes Streuobstwiesengebiet Westeuropas
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Altstadtrundweg
+FACETTE: FREIZEIT
+QUELLE: https://www.weilheim-teck.de/freizeit-kultur/altstadtrundweg | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Rundweg durch historisches Städtle
+  dauer: etwa einstündiger Rundweg
+  stationen: 20 Bauwerke mit Informationstafeln
+  thema: stadt- oder baugeschichtliche Erläuterungen
+  begruender: Dr. Rolf Götz, Heimatforscher und Historiker
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: wanderweg
+BEZEICHNUNG: Mühlenweg
+FACETTE: FREIZEIT
+QUELLE: https://www.weilheim-teck.de/freizeit-kultur/sehenswertes | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  thema: Müllerhandwerk und Zeugnisse in der Stadt
+  beschreibung: Weg durch historische Mühlenlandschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Wohnmobilstellplatz
+FACETTE: INFRA
+QUELLE: https://www.weilheim-teck.de/freizeit-kultur/wohnmobilstellplatz | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Kalixtenbergstraße unterhalb Limburghalle
+  stellplaetze: 12
+  investition: 120000 Euro
+  oeffnung: ganzjährig für touristische Übernachtungen
+  ausstattung: Frischwasserbezug (80 l für 1 Euro), Stromzufuhr (2 kWh für 1 Euro), Abwasserentsorgung
+  aufenthaltsgebuehr: 8 Euro pro Tag
+  aufenthaltsmaximum: 3 Tage
+  erreichbarkeit_einkauf: fußläufig innerhalb weniger Minuten
+  erreichbarkeit_altstadt: 10 Minuten zu Fuß
+GUELTIG_AB: 2019
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: 's Kinole
+FACETTE: FREIZEIT
+QUELLE: https://www.weilheim-teck.de/freizeit-kultur/freizeit/kino | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bereiber: Verein Kino Kunst Kultur Weilheim
+  gruendung: August 2015
+  betrieb: ehrenamtlich
+  sitzplaetze: 26 rote bequeme Kinosessels
+  umzug: August 2025
+  neue_lage: Gemeindezentrum Egelsberg, Georg-Kandenwein-Str. 7
+  frueherer_standort: ehemaliger Gardinenladen, Häringer Straße 10
+  frueherer_standort_dauer: 10 Jahre
+  schaeden_frueherer_standort: Wasserschaden
+  angebot: Kino-Filme, Konzerte, Vorträge, Comedy, Tastings, diverse Events, private Veranstaltungen
+  programmfrequenz: kein tägliches Programm, keine Blockbuster
+  besonderheit: persönliche Betreuung, besondere Atmosphäre
+GUELTIG_AB: 2015
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: berg
+BEZEICHNUNG: Boßler
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Weilheim_an_der_Teck | Wikipedia
+EIGENSCHAFTEN:
+  hoehe: 794 m
+  beschreibung: Felsen am Albtrauf
+  ereignisse: seit 1940 mehrere Flugzeugabstürze durch Aufprall auf abrupt ansteigenden Berg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: berg
+BEZEICHNUNG: Mörikefels
+FACETTE: LAGE
+QUELLE: https://www.weilheim-teck.de/freizeit-kultur/weilheim-aktiv-erleben/die-limburg | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hoehe: 774 m
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: berg
+BEZEICHNUNG: Egelsberg
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Weilheim_an_der_Teck | Wikipedia
+EIGENSCHAFTEN:
+  hoehe: 428 m
+  volksnname: Bürrle (Bergchen)
+  bedeutung_fuer_ort: Hausberg im Volksmund
+  stadtteil_egelsberg: neu entstandener Stadtteil mit etwa 2000 Einwohnern
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: schutzgebiet
+BEZEICHNUNG: Biosphärengebiet Schwäbische Alb
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Weilheim_an_der_Teck | Wikipedia
+EIGENSCHAFTEN:
+  anteil_weilheim: 59.3% der Gemarkung
+  status_schutzgebiet: UNESCO Biosphärengebiet
+  gueltig_ab: 2008
+  charakteristika: Hang- und Schluchtwälder am Albtrauf, Streuobstwiesen, Wacholderheiden, Magerrasen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Fairtrade-Stadt Weilheim
+FACETTE: ALLTAG
+QUELLE: https://www.weilheim-teck.de/wirtschaft-umwelt/fairtrade-town | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  auszeichnung_erhalten: 23. September 2020
+  auszeichnung_rang: 701. Kommune in Deutschland
+  bedeutung_fuer_ort: Auszeichnung zum Klimaschutz und Nachhaltigkeit
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: personengruppe
+BEZEICHNUNG: Zähringer
+FACETTE: GESCHICHTE
+QUELLE: https://www.weilheim-teck.de/die-zaehringerstadt/geschichte/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruender_limburg: Herzog Bertold mit dem Bart
+  gruender_probstei: Herzog Bertold I. und Richwara (Ehefrau)
+  griundung_probstei_jahr: um 1070
+  probstei_verlegung: 1093 nach St. Peter im Schwarzwald
+  hauptsitz_dauer: etwa 20 Jahre
+  bedeutung_weilheim: Weilheim war Hauptsitz der Zähringer bevor sie sich ins Breisgau zurückzogen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Postlinie Kirchheim-Weilheim
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Weilheim_an_der_Teck | Wikipedia
+EIGENSCHAFTEN:
+  einrichtung: 1858
+  route: Kirchheim-Weilheim
+GUELTIG_AB: 1858
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: industrie
+BEZEICHNUNG: Weberei
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Weilheim_an_der_Teck | Wikipedia
+EIGENSCHAFTEN:
+  erbaut: 1884
+  beschreibung: erste größte Industriebetrieb
+GUELTIG_AB: 1884
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bahnstrecke Kirchheim (Teck) Süd–Weilheim (Teck)
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Weilheim_an_der_Teck | Wikipedia
+EIGENSCHAFTEN:
+  inbetriebnahme: 1908
+  personenverkehr_ende: 25. September 1982
+  gütverkehr_ende: 1986
+  strecke_still: seit 1994
+GUELTIG_AB: 1908
+GUELTIG_BIS: 1986
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Autobahn A 8 Stuttgart-München
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Weilheim_an_der_Teck | Wikipedia
+EIGENSCHAFTEN:
+  bau: 1934-1937
+  verlauf: ganz im Norden die Gemarkung durchziehend
+GUELTIG_AB: 1937
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHRIFTEN: Wasserversorgung
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Weilheim_an_der_Teck | Wikipedia
+EIGENSCHAFTEN:
+  aufbau: 1922-1924
+  system: städtische Wasserleitungen
+GUELTIG_AB: 1924
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: event
+BEZEICHNUNG: Pest
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Weilheim_an_der_teck | Wikipedia
+EIGENSCHAFTEN:
+  zeitraum: 1634-1638
+  todesfaelle: 1505 Personen
+GUELTIG_AB: 1634
+GUELTIG_BIS: 1638
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: event
+BEZEICHNUNG: Plünderung durch schwedische Truppen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Weilheim_an_der_Teck | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 1647
+  kontext: Dreißigjähriger Krieg
+GUELTIG_BIS: 1647
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Reformationsgeschichte
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Weilheim_an_der_Teck | Wikipedia
+EIGENSCHAFTEN:
+  jahr: 1534
+  befehl_von: Herzog Ulrich (evangelisch)
+  bedeutung: Württemberg und damit auch Weilheim sollte evangelisch sein
+GUELTIG_AB: 1534
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: berg
+BEZEICHNUNG: Reutenberg
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Weilheim_an_der_Teck | Wikipedia
+EIGENSCHAFTEN:
+  hoehe: 537 m
+  beschreibung: liegen einzelne alte Villen und Wohnhäuser außerhalb Siedlungsgebietes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: bad
+BEZEICHNUNG: Freibad Weilheim
+FACETTE: FREIZEIT
+QUELLE: https://www.weilheim-teck.de/freizeit-kultur/sehenswertes | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: modernes Freibad vorhanden
+  bedeutung_fuer_ort: Erholungs- und Freizeitmöglichkeit
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: Bach
+BEZEICHNUNG: Lindach
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Weilheim_an_der_Teck | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: größter Bach
+  ursprung: Nähe Burgruine Reußenstein bei Neidlingen
+  verlauf_besonderheit: kleine Wasserfall, fließt mitten durch Weilheim
+  laenge: fast 17 km
+  muendung: Stadtgebiet von Kirchheim unter Teck in die Lauter
+  bedeutung_fuer_ort: Hauptgewässer, landschaftsprägendes Merkmal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Natur- und Kulturlehrpfad Limburg
+FACETTE: FREIZEIT
+QUELLE: https://www.weilheim-teck.de/freizeit-kultur/weilheim-aktiv-erleben/die-limburg | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gueltig_seit: Herbst 2004
+  laenge: 3 km Strecke
+  stationen: 11 (andere Quelle: 12) Schautafeln
+  themen: Geologie, Geschichte, Nutzungs- und Kulturformen, Pflanzen- und Tierwelt
+  naturschutzgebiet: Limburg
+  startpunkt: Parkplatz Friedhof Weinsteige
+  zielgruppe: Wanderer, Schulen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9

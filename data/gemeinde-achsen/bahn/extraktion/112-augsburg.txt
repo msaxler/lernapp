@@ -1,467 +1,179 @@
-ENTITÄT: ort
-BEZEICHNUNG: Augsburg
-EIGENSCHAFTEN:
-  geschichte: über 2000 Jahre alte Geschichte
-  einwohner: 300000
-  groesste_arbeitgeberinnen_region: true
-  arbeitnehmer_stadt: 7500
-  selbstverstaendnis: Friedensstadt
-  religionsfrieden_jahr: 1555
-  religionsfrieden_bedeutung: hat das Selbstverständnis der Stadt zum Frieden entscheidend geprägt
-  friedensfest_datum: 8. August
-  roemerzeit_ursprung: römische Siedlung
-  sportvereine_count: 200+
-QUELLE: https://www.augsburg.de/kultur | Gemeinde-Webseite
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: institution
-BEZEICHNUNG: Stadtarchiv Augsburg
-QUELLE: https://www.augsburg.de/buergerservice-rathaus/buergerservice/dienste-a-z/aemterweise/leistungen-stadtarchiv/stadtgeschichte | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  funktion: Gedächtnis der Stadt, zentrale Anlaufstelle für Augsburger Stadtgeschichtsforschung
-  ueberlieferung_umfang: 14000 laufende Regalmeter
-  ueberlieferung_zeitraum_ab: 11. Jahrhundert
-  digitaler_lesessaal: recherche-stadtarchiv.augsburg.de
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
 ENTITÄT: fest
 BEZEICHNUNG: Gögginger Frühlingsfest
+FACETTE: FREIZEIT
 ORTSTEIL_BEZUG: Göggingen
 QUELLE: https://www.augsburg.de/freizeit/feste-und-maerkte/goegginger-fruehlingsfest | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erste_ausrichtung: 1969
-  urspruengliche_form: Starkbierfest zur 1000-Jahr-Feier der damals noch eigenständigen Gemeinde Göggingen
-  eroeffnung_traditional: Fassanstich in Göggingen
-  termin_2027: 5. bis 14. März
-  saison_rolle: Auftakt der Volksfestsaison
+  beschreibung: Auftakt der Augsburger Volksfestsaison
+  aufbau_seit: 1969
+  anlass_erster_veranstaltung: 1000-Jahr-Feier der damals noch eigenständigen Gemeinde Göggingen
+  ursprung: Starkbierfest
+  ausstattung: Festzelt der Familien Binswanger & Kempter, Karussells, Buden
+  besonderheit: Fassanstich durch Oberbürgermeister
+  dauer_termin: März
+  bedeutung_fuer_ort: eröffnet traditionell die Augsburger Volksfestsaison
 GUELTIG_AB: 1969
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: stadtteil
-BEZEICHNUNG: Göggingen
-QUELLE: https://www.augsburg.de/freizeit/feste-und-maerkte/goegginger-fruehlingsfest | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  status_historisch: damals noch eigenständige Gemeinde
-  status_ab_ca: vor 1969
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
 ENTITÄT: fest
-BEZEICHNUNG: Augsburger Plärrer
-QUELLE: https://www.augsburg.de/freizeit | Gemeinde-Webseite
+BEZEICHNUNG: Plärrer
+FACETTE: FREIZEIT
+QUELLE: https://www.augsburg.de/freizeit/feste-und-maerkte/plaerrer | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beschreibung: Bayerisch-Schwabens größtes Volksfest
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: fest
-BEZEICHNUNG: Christkindlesmarkt
-QUELLE: https://www.augsburg.de/freizeit | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  superlativ: einer der ältesten Weihnachtsmärkte Deutschlands
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: fest
-BEZEICHNUNG: Lechhauser Kirchweih
-ORTSTEIL_BEZUG: Lechhausen
-QUELLE: https://www.augsburg.de/freizeit/feste-und-maerkte/goegginger-fruehlingsfest | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zeitraum_monat: Oktober
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: stadtteil
-BEZEICHNUNG: Lechhausen
-QUELLE: https://www.augsburg.de/freizeit/feste-und-maerkte/goegginger-fruehlingsfest | Gemeinde-Webseite
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: stadtteil
-BEZEICHNUNG: Hochfeld
-QUELLE: https://www.augsburg.de/buergerservice-rathaus/buergerservice/dienste-a-z/aemterweise/leistungen-amt-fuer-kinder-jugend-und-familie/beratung-im-stadtteil | Gemeinde-Webseite
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: stadtteil
-BEZEICHNUNG: Univiertel
-QUELLE: https://www.augsburg.de/buergerservice-rathaus/buergerservice/dienste-a-z/aemterweise/leistungen-amt-fuer-kinder-jugend-und-familie/beratung-im-stadtteil | Gemeinde-Webseite
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Leopold Mozart
-QUELLE: https://www.augsburg.de/kultur | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  verhaeltnis_augsburg: Vater von Wolfgang Amadeus Mozart, in Augsburg geboren
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Bertolt Brecht
-QUELLE: https://www.augsburg.de/kultur | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  verbindung_augsburg: besuchte das Gymnasium in Augsburg
-  werk: schrieb "Baal"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Jakob Fugger
-QUELLE: https://www.augsburg.de/kultur | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  status: berühmter Sohn Augsburgs
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Alexander Grimm
-QUELLE: https://www.augsburg.de/kultur | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  status: berühmter Sohn Augsburgs
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: ereignis
-BEZEICHNUNG: Augsburger Religionsfrieden
-QUELLE: https://www.augsburg.de/kultur | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1555
-  wirkung: hat das Selbstverständnis der Stadt zum Frieden entscheidend geprägt
-GUELTIG_AB: 1555
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: auszeichnung
-BEZEICHNUNG: UNESCO-Welterbe Augsburger Wassermanagement-System
-QUELLE: https://www.augsburg.de/kultur | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  verleihungsdatum: 6. Juli 2019
-  verleihende_organisation: UNESCO-Welterbekomitee
-  beschreibung: Das Augsburger Wassermanagementsystem
-GUELTIG_AB: 2019
+  beschreibung: größtes Volksfest in Bayerisch-Schwaben
+  superlativ: größtes Volksfest in Bayerisch-Schwaben
+  häufigkeit: zweimal jährlich
+  saisons: Frühjahr und Spätsommer
+  besucher_herbst_2026: ca. 360.000
+  schausteller_gastwirte_anzahl: ca. 85
+  ausstattung: Hightech-Fahrgeschäfte, nostalgische Schaustellerbetriebe, vier Festzelte
+  merkmale: Moderne und Tradition
+  wurzeln: mehr als 1000 Jahre
+  entstehung_geschichte: ursprünglich Teil verschiedener Dulten in der Innenstadt, 1878 erste eigenständige Veranstaltung auf dem Kleinen Exerzierplatz
+  grund_separierung: Anwohnerplatten über Lärm (Geplärre) veranlassten Trennung von Marktständen
+  standort: Kleiner Exerzierplatz
+  herbstplaerrer_2026_daten: 28. August bis 13. September 2026
+GUELTIG_AB: 1878
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: gebaeude
-BEZEICHNUNG: Rathaus
-QUELLE: https://www.augsburg.de/kultur | Gemeinde-Webseite
+ENTITÄT: markt
+BEZEICHNUNG: Augsburger Dult
+FACETTE: FREIZEIT
+QUELLE: https://www.augsburg.de/freizeit/feste-und-maerkte/augsburger-dult | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  besonderheit: Goldener Saal
-  sanierung_beginn: August 2024
-  sanierung_ende_geplant: Frühjahr 2026
-  sanierung_status: geschlossen mit wenigen Ausnahmen
-GUELTIG_AB: 2024
-GUELTIG_BIS: 2026
+  beschreibung: längste Freiluft-Einkaufsstraße Augsburgs
+  laenge: über 1000 Meter
+  standort: zwischen Jakobertor und Vogeltor
+  charakteristika: idyllisch und historisch eingebettet entlang der ehemaligen Stadtmauer am Stadtgraben
+  zeitliche_erwaehnungen: erste Erwähnung 1276 im Stadtrecht, seit 1885 am aktuellen Standort
+  namenherkunft: vom althochdeutschen tult, vom lateinischen indultum (Ablass im kirchlichen Sinne)
+  ursprung: Märkte an Tagen mit großen Ablassversprechen bei Kirchen für Pilgerverpflegung und Warenverkauf
+  zeitplanung_herbstdult_2026: 3. bis 11. Oktober, täglich 10–19 Uhr
+  sortiment: traditionelle und modern geprägte Waren (Textilien, ätherische Öle, Schafwollartikel, Besen, Korb- und Stahlwaren, Pfannen, Töpfe, Tees, Kunstgewerbe)
+  zusatz: Kinderkarussell, Imbiss- und Getränkestände
+  haendler_anzahl_herbst_2026: 109 Markthändlerinnen und -händler
+GUELTIG_AB: 1276
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.92
 
 ---
 
-ENTITÄT: gebaeude
-BEZEICHNUNG: Staatstheater
-QUELLE: https://www.augsburg.de/kultur | Gemeinde-Webseite
+ENTITÄT: markt
+BEZEICHNUNG: Stadtmarkt
+FACETTE: FREIZEIT
+QUELLE: https://www.augsburg.de/freizeit/feste-und-maerkte/stadtmarkt | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  sanierungsbeschluss_jahr: 2015
-  planungsphase_vor_beschluss: fast 10 Jahre
-  ziel: Theater der Bürger, baulich neu gedacht
-GUELTIG_AB: 2015
+  beschreibung: Schlemmermeile, Spezialitätenmarkt und Sehenswürdigkeit im Herzen der Innenstadt
+  alter: über 90 Jahre
+  flaeche: 10.000 Quadratmeter
+  haendler_anzahl: über 100
+  sortiment: Eier vom Bauernhof, frisches Obst und Gemüse, Blumen, Selbstgemachtes, Fleisch- und Wurstwaren aus der Region
+  infrastruktur: zwei Markthallen (Viktualienhalle und Fleischhalle), Cafés, internationale Köstlichkeiten und traditionelle Gerichte
+  oeffnungszeiten: Mo–Fr 07:00–18:00 Uhr, Sa 07:00–17:00 Uhr, So/Feiertage geschlossen
+  bauernmarkt_sanierung: komplett neugestaltet mit mehr Grün, Aufenthaltsqualität und Platz für Veranstaltungen
+  besonderheit_samstags_oeffnungszeiten_ab_mai_2026: bis 17 Uhr (Ausschankschluss 16:30 Uhr)
+GUELTIG_AB: 1930
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.93
+
+---
+
+ENTITÄT: fest
+BEZEICHNUNG: Christkindlesmarkt
+FACETTE: FREIZEIT
+QUELLE: https://www.augsburg.de/freizeit/feste-und-maerkte/christkindlesmarkt | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: einer der schönsten Weihnachtsmärkte Deutschlands
+  standort: Rathausplatz, Martin-Luther-Platz, Philippine-Welser-Straße, Maximilianstraße, vor der Moritzkirche
+  besucher_jährlich: über eine Million
+  zeitraum: Ende November bis Heiligabend
+  besonderheit_traditionsreich: erste Erwähnung in einem Protokoll von 1498
+  superlativ: zu den ältesten Weihnachtsmärkten Deutschlands gehörig
+  engelesspiel_seit: seit 1977
+  engelesspiel_beschreibung: 24 Personen in Engelskostümen auf dem Balkon des Rathauses
+  engelesspiel_anzahl_auftritte: Jeden Freitag, Samstag und Sonntag sowie am 23. Dezember um 18 Uhr
+  adventskalender: Fensterfront des Verwaltungsgebäudes I am Rathausplatz, Illustrierungen zu Weihnacht der Tiere
+  christbaum: ca. 17 Meter hoch, ca. 40 Jahre alt, 300 goldene Sterne, 1000 LED-Lampen
+  krippe: Holzfiguren aus Oberammergau
+  kinderweihnachtsmarkt_bei_st_moritz: Puppentheater, Engelswerkstatt, Backaktionen
+GUELTIG_AB: 1498
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.94
+
+---
+
+ENTITÄT: fest
+BEZEICHNUNG: Lechhauser Kirchweih
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Lechhausen
+QUELLE: https://www.augsburg.de/freizeit/feste-und-maerkte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Kirchweihfest in Lechhausen
+  zeitpunkt: Oktober (Kirchweihsamstag, Kirchweihsonntag i.d.R. dritter Sonntag im Oktober)
+  häufigkeit: jährlich
+GUELTIG_AB: unbekannt
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: gebaeude
-BEZEICHNUNG: Perlachturm
-QUELLE: https://www.augsburg.de/kultur | Gemeinde-Webseite
+ENTITÄT: fest
+BEZEICHNUNG: Turamichele-Fest
+FACETTE: FREIZEIT
+QUELLE: https://www.augsburg.de/freizeit/feste-und-maerkte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  status: sanierungsbedürftig
-  foerdermoeglichkeit: Spenden, Patenschaften und andere Hilfen
+  beschreibung: Der Sieg des Guten über das Böse wird mit einem großen Fest in der Innenstadt gefeiert
+  zeitpunkt: Michaelstag (29. September)
+  besonderheit: Turamichele-Figur erscheint zu jeder vollen Stunde, verpasst dem Teufel so viele Stiche wie Glockenschläge
+  zusatz: großes Kinderfest auf dem Rathausplatz
+GUELTIG_AB: unbekannt
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.88
 
 ---
 
-ENTITÄT: gebaeude
-BEZEICHNUNG: Gaswerk
-QUELLE: https://www.augsburg.de/kultur | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  alter: über 100 Jahre
-  umnutzung_seit: 2017
-  betreiber_umnutzung: Stadtwerke Augsburg (swa) in Kooperation mit der Stadt Augsburg
-  neue_bestimmung: Areal für Kultur- und Kreativwirtschaft
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Dominikanerkirche
-QUELLE: https://www.augsburg.de/kultur | Gemeinde-Webseite
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: gebaeude
-BEZEICHNUNG: Synagoge in der Halderstraße
-QUELLE: https://www.augsburg.de/friedenteilen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jubileum_jahr: 2017
-  jubileum_zeitraum: 100 Jahre
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: einrichtung
-BEZEICHNUNG: Stadtbücherei
-QUELLE: https://www.augsburg.de/kultur | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  angebot: Bücher und Medien, attraktive Veranstaltungen, Raumvermietung
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: museum
-BEZEICHNUNG: Römisches Museum
-QUELLE: https://www.augsburg.de/kultur | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  themenschwerpunkt: Römerzeit
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: einrichtung
-BEZEICHNUNG: Halle 116
-QUELLE: https://www.augsburg.de/kultur | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  art: Erinnerungs- und Lernort
-  fokus: Gedenken an die Opfer des verbrecherischen NS-Regimes
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: ausflugsziel
-BEZEICHNUNG: Augsburger Zoo
+ENTITÄT: fest
+BEZEICHNUNG: Augsburger Sommernächte
+FACETTE: FREIZEIT
 QUELLE: https://www.augsburg.de/freizeit | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  art: Besuchermagnet
+  beschreibung: Fest, bei dem sich die ganze Stadt in ein Fest verwandelt
+  zeitraum: drittes Juni-Wochenende
+  dauer: drei Tage
+  merkmale: Straßen, Plätze und Höfe werden zu großer Festzone mit unterschiedlicher Musik, exotischen und regionalen Leckereien, bunten Lichtkonzepten
+  häufigkeit: jährlich seit 2016
+GUELTIG_AB: 2016
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.90
 
 ---
 
-ENTITÄT: ausflugsziel
-BEZEICHNUNG: Botanischer Garten
-QUELLE: https://www.augsburg.de/freizeit | Gemeinde-Webseite
+ENTITÄT: fest
+BEZEICHNUNG: Fasching
+FACETTE: FREIZEIT
+QUELLE: https://www.augsburg.de/freizeit/feste-und-maerkte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  art: Idyll
+  beschreibung: in der fünften Jahreszeit ist vergnügtes Faschingstreiben in der Stadt geboten
+  highlight: Gaudiwurm
+GUELTIG_AB: unbekannt
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.80
 
 ---
 
-ENTITÄT: sportverein
-BEZEICHNUNG: FC Augsburg
-QUELLE: https://www.augsburg.de/freizeit | Gemeinde-Webseite
+ENTITÄT: fest
+BEZEICHNUNG: Augsburger Stadtsommer
+FACETTE: FREIZEIT
+QUELLE: https://www.augsburg.de/freizeit/feste-und-maerkte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  spielklasse: Erstklasse
-  heimstadion: WWK-ARENA
+  beschreibung: Kurzurlaub in der eigenen Stadt, After-Work-Cocktails mit den Kollegen oder ein Konzertabend mit Freunden
+  charakter: kulturelle und kulinarische Veranstaltungen in der Stadt
+GUELTIG_AB: unbekannt
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: sportverein
-BEZEICHNUNG: Augsburger Panther
-QUELLE: https://www.augsburg.de/freizeit | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  spielklasse: Erstklasse
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: stadion
-BEZEICHNUNG: WWK-ARENA
-QUELLE: https://www.augsburg.de/freizeit | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  nutzer: FC Augsburg
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: wald
-BEZEICHNUNG: Siebentischwald
-QUELLE: https://www.augsburg.de/freizeit | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  nutzung: Radeln, Naherholung
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: strasse
-BEZEICHNUNG: Annastraße
-QUELLE: https://www.augsburg.de/freizeit | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  funktion: Shopping
-  besonderheit: 800 Fachgeschäfte, Boutiquen und Kaufhäuser
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: gebaeude
-BEZEICHNUNG: Freilichtbühne
-QUELLE: https://www.augsburg.de/kultur | Gemeinde-Webseite
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: bauwerk
-BEZEICHNUNG: Wasserkraftwerk Wolfzahnau
-QUELLE: https://www.augsburg.de/kultur | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beschreibung: Wasserkraftwerk an der Wolfzahnau, Zeugnis langer Tradition des Wasserbaus in der Stadt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: bauwerk
-BEZEICHNUNG: Wasserkraftwerk Hochablass
-QUELLE: https://www.augsburg.de/kultur | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beschreibung: Wasserkraftwerk am Hochablass, Zeugnis langer Tradition des Wasserbaus in der Stadt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: platz
-BEZEICHNUNG: Rathausplatz
-QUELLE: https://www.augsburg.de/friedenteilen | Gemeinde-Webseite
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: platz
-BEZEICHNUNG: Königsplatz
-QUELLE: https://www.augsburg.de/kultur | Gemeinde-Webseite
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: festival
-BEZEICHNUNG: Brechtfestival
-QUELLE: https://www.augsburg.de/kultur | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  bezug: Bertolt Brecht
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: festival
-BEZEICHNUNG: Mozartfest Augsburg
-QUELLE: https://www.augsburg.de/kultur | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  bezug: Wolfgang Amadeus Mozart
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: festival
-BEZEICHNUNG: Internationaler Augsburger Jazzsommer
-QUELLE: https://www.augsburg.de/kultur | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  art: Musikfestival
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: organisation
-BEZEICHNUNG: Descendants of the Jewish Community of Augsburg (DJCA)
-QUELLE: https://www.augsburg.de/friedenteilen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  grundung_anlass: 100-jähriges Jubiläum der Synagoge in der Halderstraße
-  grundung_jahr: 2017
-  mitglieder_beschreibung: Angehörige der ehemaligen Jüdischen Gemeinde Augsburg, Nachfahren von Familien, die durch Emigration den Terror des Naziregimes überlebt haben
-GUELTIG_AB: 2017
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: institution
-BEZEICHNUNG: Jüdisches Museum
-QUELLE: https://www.augsburg.de/friedenteilen | Gemeinde-Webseite
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: dienststelle
-BEZEICHNUNG: Stadtarchiv
-QUELLE: https://www.augsburg.de/buergerservice-rathaus/buergerservice/dienste-a-z/aemterweise/leistungen-stadtarchiv/familiengeschichtliche-forschung | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  angebot: Familiengeschichtliche Forschung
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: dienststelle
-BEZEICHNUNG: Mobilitäts- und Tiefbauamt
-QUELLE: https://www.augsburg.de/buergerservice-rathaus/buergerservice/dienste-a-z/aemterweise/leistungen-mobilitaets-und-tiefbauamt/verkehrszahlen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  funktion: Verkehrsplanung
-  angebot: Verkehrszählungen, Auskunft über Verkehrszahlen und prognostizierte zukünftige Verkehrszahlen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.75

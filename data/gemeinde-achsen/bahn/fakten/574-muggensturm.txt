@@ -1,0 +1,1215 @@
+ID: 574-muggensturm/001
+ENTITÄT: ort
+BEZEICHNUNG: Muggensturm
+FACETTE: LAGE | GESCHICHTE | ALLTAG
+QUELLE: https://www.muggensturm.de/gemeinde/zahlen-daten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Rheinebene, zentral zwischen Karlsruhe und Baden-Baden
+  entfernung_autobahn_a5: ca. 4 km
+  gemarkungsflaeche: 1156 ha
+  einwohner: ca. 6200
+  erwerbstaetige_arbeitsplaetze: ca. 2500
+  gewerbliche_betriebe: ca. 500
+  gewerbeflaecke: ca. 103 ha
+  gueltig_ab: 1993
+  bedeutung_fuer_ort: attraktive Wohngemeinde mit ausgeprägtem Wirtschaftsstandort
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 574-muggensturm/002
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  ersterwahnung: 1193
+  ersterwahnung_quelle: Urkunde von Papst Coelestin III.
+  schreibweise_1193: Mugetstrum
+  belegt_als_ebersteinisches_dorf: 1219
+  jubilaeum_800_jahre: 1993
+  namensherkunft_theorie_1: "hohe Anzahl von Stechmücken (Dialekt: Mugge) im Federbachbruch"
+  namensherkunft_theorie_2: keltisch mug = Schwein oder Anlehnung an Fluss Murg
+  namensherkunft_theorie_3: "Muccos Turm" (Herkunft von einer Person)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/003
+ENTITÄT: ort
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  entwicklung_zur_stadt: 14. Jahrhundert, vermutlich
+  befestigung: Burg mit Stadtmauer und zwei Stadttoren
+  verkauf_haelfte_1387: an Markgrafen Rudolf VII. von Baden
+  aussterbung_ebersteiner: 1660
+  zerstoerung_dreissigjähriger_krieg: 1622, Bayern unter Tilly, 80 Häuser und 59 Scheunen/Stallungen brannten ab
+  grund_zerstoerung: Durchzug bayrischer Truppen
+  schadigung_pfalzischer_erbfolgekrieg: 1691
+  schadigung_weitere_kriege: Spanischer Erbfolgekrieg, Polnischer Erbfolgekrieg, Napoleonische Kriege
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/004
+ENTITÄT: verein
+BEZEICHNUNG: Männergesangverein Muggensturm
+FACETTE: ALLTAG
+QUELLE: https://www.muggensturm.de/kultur-freizeit/vereinsleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung: 1859
+  superlativ: "ältester Verein Muggensturms"
+  chor_anzahl: fünf verschiedene Chöre
+  bedeutung_fuer_ort: Heimat für klassische und moderne Chorliteratur
+GUELTIG_AB: 1859
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 574-muggensturm/005
+ENTITÄT: verein
+BEZEICHNUNG: Turnverein Muggensturm (TV Muggensturm)
+FACETTE: ALLTAG
+QUELLE: https://www.muggensturm.de/kultur-freizeit/vereinsleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung: 1892
+  mitglieder: über 1300
+  superlativ: "größter Verein"
+  abteilungen: Turnen, Handball, Faustball, Radsport
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 574-muggensturm/006
+ENTITÄT: fest
+BEZEICHNUNG: Volksfest Muggensturm
+FACETTE: FREIZEIT
+QUELLE: https://www.muggensturm.de/kultur-freizeit/vereinsleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zeitpunkt: jährlich im Juli
+  bedeutung_fuer_ort: Muggensturms Highlight, bekannt weit über die Gemarkungsgrenzen hinaus
+  besucher: Jahr für Jahr viele tausend
+  dauer: vier Tage (Freitag bis Montag)
+  festplatz_location: Alte Kelter
+  festzelt: vorhanden, Oktoberfest-Atmosphäre
+  programm: Blasmusik, Rock- und Pop-Veranstaltungen
+  beschreibung: "großes Spektakel in der Region"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 574-muggensturm/007
+ENTITÄT: veranstaltung
+BEZEICHNUNG: Weihnachtsmarkt Muggensturm
+FACETTE: FREIZEIT
+QUELLE: https://www.muggensturm.de/kultur-freizeit/weihnachtsmarkt | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zeitpunkt: 1. Adventswochenende
+  location: Rathausvorplatz
+  edition: 41. (2026)
+  beteiligung: örtliche Vereine, Kindergärten, Schule, Senioren, Hilfsorganisationen, Kunsthandwerker
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/008
+ENTITÄT: charakteristikum_freizeit
+BEZEICHNUNG: Naturfreibad Kaltenbachsee
+FACETTE: FREIZEIT
+QUELLE: https://www.muggensturm.de/kultur-freizeit/naturfreibad | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: Naturfreibad
+  wasser_qualitaet: ausgezeichnet
+  bedeutung_fuer_ort: Entspannung und Freizeitvergnügen für Jung und Alt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 574-muggensturm/009
+ENTITÄT: charakteristikum_freizeit
+BEZEICHNUNG: Freizeitanlage mit Tiergehege
+FACETTE: FREIZEIT
+QUELLE: https://www.muggensturm.de/kultur-freizeit/freizeitanlage | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  location: Ortsrand
+  features: Abenteuerspielplatz mit Spielbach, Grünanlage, Tiergehege, Minigolfanlage, Kunstpfad, Freundschaftsplatz
+  zielgruppe: ganze Familie
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 574-muggensturm/010
+ENTITÄT: charakteristikum_lage
+BEZEICHNUNG: Gemeindewald Muggensturm
+FACETTE: LAGE | ALLTAG
+QUELLE: https://www.muggensturm.de/kultur-freizeit/gemeindewald | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  flaeche: 323 Hektar
+  beschreibung: "relativ kleiner Gemeindewald mit fast gesamter Vielfalt regionaler Waldgesellschaften"
+  walddistrikte_zahl: mehrere
+  ausdehnung: Hardt im Westen bis Eichelberg im Osten (534m Gipfel)
+  laubbaeume_prozent: 63
+  nadelbaeueme_prozent: 37
+  funktionen: Erholungsort, Wasserschutzgebiet, Klimaschutzwald, Bodenschutzwald, Lebensraum, Nutzwald
+  bewirtschaftung: naturnahe Bewirtschaftung seit Jahrzehnten
+  zertifizierung: PEFC
+  nutzung_verzicht_auf_chemie: true
+  verjuengung: natürliche Verjüngung wo möglich
+  produkte: Bauholz, Verpackungsholz, Parkettböden, Möbel, Brennholz, etc.
+  herausforderungen: Klimawandel, Extremwetterereignisse, Globalisierung
+  schadigung_orkan_lothar_1999: 20% der Waldfläche umgeworfen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/011
+ENTITÄT: charakteristikum_kultur
+BEZEICHNUNG: KreativKreis Muggensturm
+FACETTE: FREIZEIT
+QUELLE: https://www.muggensturm.de/kultur-freizeit/kreativkreis | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung: 2007
+  beschreibung: Zusammenschluss von Muggensturmer Künstlern mit Unterstützung der Gemeindeverwaltung
+  projekte: Kunstpfad, Stromkastenprojekt, Kinderkrippe Storchennest-Gestaltung, Engelsskulpturen (Holz), Unterführung Veritasstraße, Baumallee, Stelen
+  kreativwoche: jährlich im Oktober in der Alten Kelter
+  bedeutung_fuer_ort: Kunstförderung und kreative Ortsgestaltung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 574-muggensturm/012
+ENTITÄT: kunstwerk
+BEZEICHNUNG: Kunstpfad
+FACETTE: FREIZEIT
+QUELLE: https://www.muggensturm.de/kultur-freizeit/kreativkreis | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  location: Freizeitgelände am Tiergehege
+  gründung: 2007
+  beschreibung: "Objekte der vergänglichen Kunst"
+  neugestaltung_2019: bemalte Betonkugeln statt Engelsskulpturen
+  neugestaltung_2022: Windspiele und weitere Stelen
+  neugestaltung_2023_2024: gestaltete Paletten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 574-muggensturm/013
+ENTITÄT: kunstwerk
+BEZEICHNUNG: Muggensturmer Bürgerband
+FACETTE: FREIZEIT
+QUELLE: https://www.muggensturm.de/kultur-freizeit/kunst-in-muggensturm | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  jahr_erstellung: 2005
+  anlass: Sanierung des Rathauses
+  initiator: Anton Jany (ehemaliger Muggensturmer)
+  beschreibung: kommunales Fotoalbum mit Fotografien von Bürgern auf Keramikkacheln
+  buendige_buerger_fotografiert: ca. 2500
+  location: Flure des Rathauskomplexes
+  superlativ: "bislang einzigartiges Kunstprojekt"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 574-muggensturm/014
+ENTITÄT: kirche
+BEZEICHNUNG: Maria Königin der Engel (Katholische Kirche)
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  gründung_pfarrei: 1379
+  ersterwahnung_messe: 1366
+  einweihung_1731: als "Königin der Engel und dem Heiligen Georg"
+  umbau_vergrößerung: 1856
+  abbruch_alte_kirche: 1904
+  einweihung_neue_kirche: 1907
+  architektur: zwei Seitenaltäre und ein Notaltärchen für Schutzengelchörchen der Gebrüder Moroder
+  glockenweihe: 1950
+  jubilaeum_100_jahre: 2007
+  ortsteil_bezug: Hauptort
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 574-muggensturm/015
+ENTITÄT: kirche
+BEZEICHNUNG: Zum guten Hirten (Evangelische Kirche)
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  gemeindehaus_errichtung: 1928
+  kirchengemeinde_genehmigung: 1932
+  zerstoerung_luftangriff: 1944
+  eroeffnung_neue_kirche: 1953
+  glockenweihe: 1960, drei Glocken
+  gemeindeverband_gruendung: 1977 mit Bietigheim und Ötigheim
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/016
+ENTITÄT: kirche
+BEZEICHNUNG: St.-Margarethen-Kapelle
+FACETTE: FREIZEIT | ALLTAG | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  erbauung: vermutlich 10. Jahrhundert
+  nutzung_bis_1300: Dorfkirche des abgegangenen Ortes Eichelbach
+  nutzung_danach: Wallfahrtskapelle
+  nutzung_heute: Friedhofskapelle des Muggensturmer Friedhofes
+  bedeutung_geschichte: Beobachtungspunkt von Prinz Wilhelm von Preußen (späteren Kaiser Wilhelm I.) 1849
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/017
+ENTITÄT: infrastruktur_bahnverkehr
+BEZEICHNUNG: Bahnhof Muggensturm
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  bahnanbindung_seit: 1. Mai 1844
+  strecke: Rheintalbahn (Heidelberg–Karlsruhe, später verlängert)
+  verlegung_rastatter_bahnhof: 1890
+  jubilaeum_140_jahre: 1984
+  haltepunkte_personenverkehr: zwei (Muggensturm und Muggensturm Badesee)
+  verkehrsverbund: Karlsruher Verkehrsverbund
+  guelterverkehr: Industriegebiet-Anbindung vorhanden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 574-muggensturm/018
+ENTITÄT: infrastruktur_bahnverkehr
+BEZEICHNUNG: Bahnhof Muggensturm Badesee
+FACETTE: INFRA | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  haltepunkt: Personenverkehr
+  verkehrsverbund: Karlsruher Verkehrsverbund
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/019
+ENTITÄT: charakteristikum_kultur
+BEZEICHNUNG: Kunstprojekt Stromkästen
+FACETTE: FREIZEIT
+QUELLE: https://www.muggensturm.de/kultur-freizeit/kreativkreis | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  start: 2010
+  beschreibung: Gestaltung grauer Stromkästen durch Einwohner unter Anleitung von Muggensturmer Künstlern
+  ziel: freundliche und kreative Gestaltung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/020
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Veritasstraße Bahnunterführung
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 4. Oktober 2006
+  verbindung: Draisstraße mit Vogesenstraße
+  funktion: ersetzt letzten schienengleichen Bahnübergang in Muggensturm
+  gestaltung: von Muggensturmer Schülern gemeinsam mit Künstlern farbenfroh gestaltet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 574-muggensturm/021
+ENTITÄT: charakteristikum_infrastruktur
+BEZEICHNUNG: Veritas
+FACETTE: GESCHICHTE | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  niederlassung: 1950
+  branche: Motorsport, Sport- und Rennwagenhersteller
+  konkurs: noch 1950
+  firmensitz_actual: Bietigheim (nicht Muggensturm)
+  firmenadresse_offiziell: "Veritas Badische Automobilwerke G. m. b. H. Rastatt-Baden, Werk Muggensturm"
+  strassenname_zu_ehren: "Veritasstraße", benannt 2006
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/022
+ENTITÄT: infrastruktur_energie
+BEZEICHNUNG: eneREGIO GmbH
+FACETTE: INFRA | ALLTAG
+QUELLE: https://www.muggensturm.de/industrie-gewerbe/eneregio-gmbh | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründung: 24. August 2000
+  handelsregister_eintrag: 2. Oktober 2000 (Amtsgericht Rastatt)
+  herkunft: Gemeindewerke Muggensturm
+  mitgesellschafter_2003: EnBW Kommunale Beteiligungen GmbH (25,1%)
+  neuregelung_2010: Stadt Kuppenheim als Gesellschafter, Gesellschaftsverhältnisse neu geordnet
+  anteilseigner_2010: beide kommunale Anteilseigner je 34%, EnBW 32%
+  aufsichtsrat_vorsitz: beiden Bürgermeister von Muggensturm und Kuppenheim, alternierend an geraden/ungeraden Jahreszahlen
+  betrieb_seit_2011: Stromnetzbetreiber für Kuppenheim mit Ortsteil Oberndorf
+  leistungen: Strom-, Gas- und Wasserversorgung, öffentliche Straßenbeleuchtung, elektrotechnischer Betrieb Abwassernetz
+  stromversorgung_technik: 20kV-Kabel vom 110kV-Umspannwerk Niederbühl in Rastatt
+  wasserversorgung: zwei lokale Tiefbrunnen
+  motto: "Energie von hier!"
+  bedeutung_fuer_ort: regional gesteuerte Energieversorgung mit Rückfluss von Überschüssen in gemeinnützige kommunale Projekte
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 574-muggensturm/023
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Albert-Schweitzer-Schule
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  typ: Grundschule mit Ganztagsschule
+  einweihung: 1. August 1964
+  urspruengliche_bezeichnung: Grund- und Hauptschule
+  aufnahme_schueler_oberweier: 1970 (Hauptschule)
+  features: Turnhalle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/024
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Kindergarten Edith-Stein
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  location: Karlstraße 24
+  traeger: Katholische Kirche "Maria Königin der Engel"
+  einweihung: 29. Juni 1973
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/025
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Kindergarten Oase
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  location: Friedenstraße 30A
+  traeger: Katholische Kirche "Maria Königin der Engel"
+  erbauung: 1988/89
+  erweiterung: 1992/93
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/026
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Kinderhaus Spielwiese Storchennest
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  location: Malscher Straße 14
+  traeger: Spielwiese gGmbH
+  eroeffnung: Januar 2012
+  gestaltung_motto: Afrika
+  gestaltung_durchfuehrung: Muggensturmer Künstler
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/027
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Waldkindergarten Muggensturmer Spielwald
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  traeger: Spielwiese gGmbH
+  eroeffnung: 12. Oktober 2020
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/028
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Kindergarten Jona
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  location: Vogesenstraße 77
+  traeger: Katholische Kirche "Maria Königin der Engel"
+  eroeffnung: 2. November 2023
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/029
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Volkshochschule Landkreis Rastatt
+FACETTE: INFRA
+QUELLE: https://www.muggensturm.de/kultur-freizeit/volkshochschule | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  traeger: Landkreis Rastatt
+  abdeckung: flächendeckend alle Städte und Gemeinden des Landkreises Rastatt
+  angebote: Berufliche Weiterbildung, Abendrealschule, Abendgymnasium, Betriebliche Weiterbildung, Gesundheitsbildung, Kreatives Arbeiten, Sprachenschule, Seniorenbildung, Frauenbildung, Kinderbildung, Kultur und Gesellschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/030
+ENTITÄT: denkmal
+BEZEICHNUNG: Denkmal jüdische Gemeinde
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  location: Fliederplatz
+  beschreibung: Denkmal an die 1913 aufgelöste jüdische Gemeinde
+  synagoge_abbruch: 1972
+  neues_mahnmal: 12. September 2021
+  inhalt_mahnmal: deportierte Jüdinnen und Juden Badens
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/031
+ENTITÄT: denkmal
+BEZEICHNUNG: Kriegerdenkmal Muggensturm
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  location: Muggensturmer Friedhof
+  wuerdigungen: Gefallene Weltkrieg I, gefallene Soldaten und Zivilbevölkerung Weltkrieg II, Teilnehmer Deutsch-Französischer Krieg 1870-1871
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/032
+ENTITÄT: denkmal
+BEZEICHNUNG: Stolpersteine Muggensturm
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  verlegung_1: März 2023 (zwei Steine in Haupt- und Kirchstraße)
+  verlegung_2: November 2024 (sechs weitere)
+  verlegung_3: Februar 2025 (zwei weitere)
+  beschreibung: Opfer des Nationalsozialismus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/033
+ENTITÄT: denkmal
+BEZEICHNUNG: Bußkreuz
+FACETTE: GESCHICHTE
+QUELLE: (aus ZEUGEN, kein spezifischer Fakt in Text)
+EIGENSCHAFTEN:
+  beschreibung: Denkmal im Gemeindegebiet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.50
+---
+ID: 574-muggensturm/034
+ENTITÄT: charakteristikum_kultur
+BEZEICHNUNG: Kunstprojekt Muggensturm kugelt
+FACETTE: FREIZEIT
+QUELLE: https://www.muggensturm.de/kultur-freizeit/kreativkreis/kunstpfad | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  jahr_erstellung: 2019
+  anlass: Abbruch der Engelsskulpturen (Verkehrssicherung)
+  motiv: bemalte Betonkugeln
+  kuenstler_beteiligung: 14 Künstler des KreativKreises
+  federführung: Ursel Kölmel
+  kugel_anzahl: 15
+  motive: Natur, Menschen, Blicke, Formen, Zitate, "Muggensturm auf der Überholspur", Gemeinschaftsarbeit "Hand in Hand"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 574-muggensturm/035
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Industriegebiet Schleifweg
+FACETTE: INFRA | ALLTAG
+QUELLE: https://www.muggensturm.de/industrie-gewerbe/wirtschaftsstandort | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  location: B3 Karlsruhe-Rastatt
+  entfernung_karlsruhe: 20 km südlich
+  entfernung_autobahn_rastatt: 4 km
+  flaeche_gewerblich: ca. 103 Hektar
+  siedlung_betriebe_seit: 70er Jahre
+  bedeutung_fuer_ort: "nicht nur für Kleinbetriebe interessant", breite Palette von Industriebetrieben
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 574-muggensturm/036
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Badische Weinradweg
+FACETTE: INFRA | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  typ: Landes-Radfernweg
+  startpunkt: Grenzach-Wyhlen (Hochrhein)
+  endpunkt: Laudenbach (Rhein-Neckar-Kreis)
+  route_durch_muggensturm: Kuppenheim über Rauental nach Muggensturm weiter nach Ettlingen
+  verbindung: sieben der neun badischen Weinanbaugebiete
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/037
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: MÖBS-Radrundweg
+FACETTE: INFRA | FREIZEIT
+QUELLE: (aus ZEUGEN, kein spezifischer Fakt in Text)
+EIGENSCHAFTEN:
+  typ: Radrundweg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.50
+---
+ID: 574-muggensturm/038
+ENTITÄT: infrastruktur_naturschutz
+BEZEICHNUNG: Federbachbruch
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  flaeche_gesamt: 43 ha
+  flaeche_niedermoor: 22,8 ha
+  status: Naturschutzgebiet
+  einzugsbereich: Federbach (verdolt, über 27 km lang)
+  lage: im Einzugsbereich des durch den Ort fließenden Federbaches
+  bedeutung_geschichte: "Stechmücken-Gebiet" bezüglich Namensdeutung Muggensturm
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/039
+ENTITÄT: infrastruktur_naturschutz
+BEZEICHNUNG: Naturpark Schwarzwald Mitte/Nord
+FACETTE: LAGE
+QUELLE: (aus ZEUGEN, kein spezifischer Fakt in Text)
+EIGENSCHAFTEN:
+  flaeche_teil: Muggensturm ist Teil dieses Naturparks
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.50
+---
+ID: 574-muggensturm/040
+ENTITÄT: infrastruktur_wasserwirtschaft
+BEZEICHNUNG: Wasserwerk Muggensturm
+FACETTE: INFRA
+QUELLE: (aus ZEUGEN, Betrieb genannt)
+EIGENSCHAFTEN:
+  versorgung: Wasserversorgung Muggensturm
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.50
+---
+ID: 574-muggensturm/041
+ENTITÄT: infrastruktur_sport
+BEZEICHNUNG: Wolf-Eberstein-Halle
+FACETTE: INFRA | FREIZEIT
+QUELLE: (aus ZEUGEN, Sportstätte genannt)
+EIGENSCHAFTEN:
+  typ: Mehrzweckhalle (multi)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.50
+---
+ID: 574-muggensturm/042
+ENTITÄT: verein
+BEZEICHNUNG: Musikverein Muggensturm
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  angebot: musikalische Früherziehung, Instrumentalunterricht, Jugendorchester, Hauptorchester, Anfängerorchester für Erwachsene
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/043
+ENTITÄT: verein
+BEZEICHNUNG: Tennisclub Rot-Weiß Muggensturm
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  gründung: 20. Februar 1974
+  location: südöstlicher Rand Muggensturm
+  features: Clubhaus, Minigolf-Anlage
+  mitglieder: ca. 320
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/044
+ENTITÄT: verein
+BEZEICHNUNG: Fußballverein 1918 Muggensturm
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  status: "einziger Fußballverein in Muggensturm"
+  mitglieder: ca. 550
+  features: Clubhaus, zwei Rasenplätze, ein Hartplatz
+  abteilung: Offene Lebenshilfe Rastatt/Murgtal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/045
+ENTITÄT: verein
+BEZEICHNUNG: Schützenverein Muggensturm
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  gründung: 1919
+  mitglieder: ca. 150
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/046
+ENTITÄT: verein
+BEZEICHNUNG: Tischtennisclub Muggensturm
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  gründung: 1975
+  mitglieder: ca. 180
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/047
+ENTITÄT: verein
+BEZEICHNUNG: Modellflugclub-Zaunkönig
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  gründung: 1990
+  features: eigener Modellflugplatz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/048
+ENTITÄT: verein
+BEZEICHNUNG: Schachverein Röss'l Muggensturm
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  typ: Schachverein
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/049
+ENTITÄT: verein
+BEZEICHNUNG: Arbeitergesangverein Harmonie
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  gründung: 1900
+  verbot: 1938 durch Nationalsozialisten (Nähe zu Sozialdemokratie und Gewerkschaften)
+  neugruendung: 1951
+  beschreibung: "gemischter Chor für klassische und moderne Chorliteratur"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/050
+ENTITÄT: infrastruktur_notfall
+BEZEICHNUNG: Freiwillige Feuerwehr Muggensturm
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  typ: Freiwillige Feuerwehr
+  abteilungen: Jugendfeuerwehr, Kinderfeuerwehr
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/051
+ENTITÄT: persönlichkeit_bürgermeister
+BEZEICHNUNG: Johannes Kopp
+FACETTE: POLITIK
+QUELLE: https://www.muggensturm.de/kultur-freizeit/weihnachtsmarkt | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  amtsantrittsdatum: 1. September 2022
+  vereidigung: 19. September 2022
+  partei: SPD
+  wahlresultat: 73,6%
+  berufsbezeichnung: Verwaltungsfachwirt
+  gegenkandidatin: Veronika Laukart (CDU), Bürgermeisterin von Au am Rhein
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 574-muggensturm/052
+ENTITÄT: charakteristikum_lage
+BEZEICHNUNG: Eichelberg
+FACETTE: LAGE
+QUELLE: https://www.muggensturm.de/kultur-freizeit/gemeindewald | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hoehe: 534 m
+  beschreibung: "erster Berg am Eingang des Murgtals"
+  waldtyp: Bergmischwälder aus Tanne, Fichte, Buche und Douglasie
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/053
+ENTITÄT: charakteristikum_lage
+BEZEICHNUNG: Rheinebene
+FACETTE: LAGE
+QUELLE: https://www.muggensturm.de/gemeinde/zahlen-daten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Muggensturm liegt in der Rheinebene
+  position: zentral zwischen Karlsruhe und Baden-Baden am Fuße des Schwarzwaldes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/054
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Bundesstraße B3
+FACETTE: INFRA
+QUELLE: https://www.muggensturm.de/industrie-gewerbe/wirtschaftsstandort | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  route: Karlsruhe–Rastatt
+  industriegebiet_lage: Industriegebiet "Schleifweg" liegt an der B3
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/055
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Bundesstraße B462
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Exklave Hirschgrund erstreckt sich über die B462 hinaus
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/056
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Autobahn A5
+FACETTE: INFRA
+QUELLE: https://www.muggensturm.de/gemeinde/zahlen-daten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  route: Karlsruhe–Basel
+  entfernung_muggensturm: ca. 4 km
+  anschlussstelle: Rastatt (auch Rastatt-Nord)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 574-muggensturm/057
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Landesstraße L67
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "Muggensturmer Umgehungsstraße"
+  verlauf: verläuft östlich, verbindet Neumalsch (B3) mit Bereich vor Kuppenheim (B462)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/058
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Kreisstraße K3728
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  richtung: Rauental (Westen)
+  funktion: Anbindung B462 im Westen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/059
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Kreisstraße K3717
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  richtung: Ötigheim (Nordwesten)
+  funktion: Anbindung B3
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/060
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Kreisstraße K3737
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  richtung: Bietigheim (Norden)
+  funktion: Anbindung B3
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/061
+ENTITÄT: charakteristikum_betrieb
+BEZEICHNUNG: Freiberger Lebensmittel GmbH
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  branche: Lebensmittelhersteller
+  produkte: tiefgefrorene Pizzen (u.a.)
+  status: internationaler Hersteller
+  bedeutung_fuer_ort: in Muggensturm angesiedelt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/062
+ENTITÄT: charakteristikum_betrieb
+BEZEICHNUNG: L'Oréal
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  branche: Kosmetikhersteller
+  besonderheit: weltgrößtes Logistikzentrum in Muggensturm
+  bedeutung_fuer_ort: bedeutender Betrieb und Arbeitgeber
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/063
+ENTITÄT: charakteristikum_betrieb
+BEZEICHNUNG: Hartmann Spedition & Logistik AG
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  branche: Spedition und Logistik
+  bedeutung_fuer_ort: in Muggensturm angesiedelt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/064
+ENTITÄT: charakteristikum_partnerschaft
+BEZEICHNUNG: Städtepartnerschaft Gradara
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  stadt: Gradara, Italien
+  provinz: Pesaro und Urbino
+  gründung: Juni 2002
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/065
+ENTITÄT: charakteristikum_partnerschaft
+BEZEICHNUNG: Städtepartnerschaft Schönwalde-Glien
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  stadt: Schönwalde-Glien, Brandenburg
+  land: Deutschland
+  gründung: 2011
+  beschreibung: deutsch-deutsche Städtepartnerschaft
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/066
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Fähre Plittersdorf–Seltz
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  verbindung: Rastatt (Stadtteil Plittersdorf) mit Seltz
+  richtung: Richtung Elsass
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+---
+ID: 574-muggensturm/067
+ENTITÄT: charakteristikum_kultur
+BEZEICHNUNG: historische Fachwerkhäuser Muggensturm
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  location: "im alten Ortskern, im Inneren oder direkt um ehemaligen Verlauf der alten Stadtmauer"
+  alter_range: 17. bis 18. Jahrhundert und älter
+  denkmalschutz: unter Denkmalschutz stehend
+  besonderheit: "Neidbalken" (Ecke) von 1613 beim ehemaligen Herrenalber Hof
+  herrenalber_hof: "vermutlich eines der ganz wenigen Gebäude, die den Dreißigjährigen Krieg überstanden haben"
+  datierungsmethode: Dendrochronologie bestätigte 1613
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/068
+ENTITÄT: charakteristikum_betrieb
+BEZEICHNUNG: Daimler AG Presswerk Kuppenheim
+FACETTE: ALLTAG
+QUELLE: https://www.muggensturm.de/industrie-gewerbe/eneregio-gmbh | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  location: Kuppenheimer Industriegebiet
+  bauzeit: 2010
+  gasanbindung: neuer Gasnetzanschluss 2010 von Hochdruckleitung Gasversorgung Süddeutschland (GVS)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/069
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Minigolfanlage Muggensturm
+FACETTE: FREIZEIT
+QUELLE: https://www.muggensturm.de/gemeinde/muggensturm-stellt-sich-vor/freizeit | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  location: "Am Rand des Freizeitgeländes, direkt am Clubhaus des Tennisclubs Rot-Weiß Muggensturm"
+  zielgruppe: ganze Familie
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/070
+ENTITÄT: charakteristikum_kultur
+BEZEICHNUNG: "Alte Kelter"
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://www.muggensturm.de/kultur-freizeit/vereinsleben | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  nutzung_festzelt: Volksfest-Festzelt mit Oktoberfest-Atmosphäre
+  nutzung_events: KreativWoche (jährlich im Oktober)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/071
+ENTITÄT: infrastruktur_verwaltung
+BEZEICHNUNG: Rathaus Muggensturm
+FACETTE: INFRA | KULTUR
+QUELLE: https://www.muggensturm.de/kultur-freizeit/kunst-in-muggensturm | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  sanierung: 2005
+  kunstprojekt: Muggensturmer Bürgerband installiert
+  buerger_fotografiert: ca. 2500
+  gestaltung_material: Keramikkacheln
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/072
+ENTITÄT: gemeindeverbund
+BEZEICHNUNG: MÖBS Gemeindeverband
+FACETTE: POLITIK | INFRA
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  mitglied: Muggensturm ist Mitglied
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+---
+ID: 574-muggensturm/073
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Spielbach
+FACETTE: FREIZEIT
+QUELLE: https://www.muggensturm.de/kultur-freizeit/freizeitanlage | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  location: in Abenteuerspielplatz des Freizeitgeländes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/074
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Freundschaftsplatz
+FACETTE: FREIZEIT
+QUELLE: https://www.muggensturm.de/kultur-freizeit/freizeitanlage | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  location: Freizeitgelände
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/075
+ENTITÄT: charakteristikum_lage
+BEZEICHNUNG: Hirschgrund
+FACETTE: LAGE | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  location: "Exklave der Gemeinde auf der Hardt"
+  beschreibung: "erstreckt sich über die B 462 hinaus bis in das Rastatter Gewerbegebiet Im Wöhr"
+  waldtyp: "trockene, nährstoffarme Böden"
+  maykaefer_problem: "Maikäfer im Hirschgrund gefährden dort zusätzlich den Wald"
+  geschichte_1849: Gefechte während Badischer Revolution, preußische Soldaten gefallen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/076
+ENTITÄT: infrastruktur_naturschutz
+BEZEICHNUNG: Federbachbruch Naturschutzgebiet
+FACETTE: LAGE | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  flaeche_gesamt: 43 ha
+  flaeche_niedermoor: 22,8 ha
+  status: Naturschutzgebiet
+  gewässer: Federbach (verdolt, über 27 km)
+  schnakenbekämpfung: intensive KABS-Maßnahmen
+  bedeutung_geschichte: Malariagebiet der Oberrhein-Region, relevante Schnakenbekämpfung bis heute
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/077
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Rheintalbahn
+FACETTE: INFRA | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  streckeneroeffnung: 1. Mai 1844
+  streckenbetreiber: Großherzoglich Badische Staatseisenbahnen
+  streckenabschnitt: Heidelberg–Karlsruhe
+  verlegung_rastatt_bahnhof: 1890
+  verlegung_trasse_muggensturm: nach Rastatt verlegt
+  eisenbahnbruecke_federbach: alte Eisenbahnbrücke existiert noch im Gemeindewald Hirschgrund
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/078
+ENTITÄT: infrastruktur_gebäude
+BEZEICHNUNG: Hebelschule (Alte Schule)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  einweihung: 8. September 1888
+  abriss: 1973–1974 (Altdorfsanierung)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/079
+ENTITÄT: infrastruktur_gebäude
+BEZEICHNUNG: Schillerschule (Neue Schule)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  location: Schulstraße 10
+  einweihung: 1909
+  abriss: 1973–1974 (Altdorfsanierung)
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/080
+ENTITÄT: infrastruktur_gebäude
+BEZEICHNUNG: St. Margaretenkapelle
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  nutzung_geschichte: Verwendung durch Truppen im Spanischen Erbfolgekrieg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/081
+ENTITÄT: infrastruktur_gebäude
+BEZEICHNUNG: Synagoge Muggensturm
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  gründung: Ende 1830er Jahre
+  location: "Ecke Wilhelmstraße 2/Hauptstraße 44"
+  bautyp: "einstöckigen Schopf oder Holzremise"
+  verkauf: 30. April 1834 an Israelitische Gemeinde durch Witwe von Alt Vogt Lorenz Dahringer
+  auflösung_gemeinde: 1913
+  spätere_nutzung: Scheune
+  abriss: 1972
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/082
+ENTITÄT: infrastruktur_gebäude
+BEZEICHNUNG: Pflegeheim Haus Sibylla
+FACETTE: INFRA
+QUELLE: https://www.muggensturm.de/kultur-freizeit/kreativkreis/kunstpfad | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  location: Malscher Straße
+  beschreibung: Neubau mit künstlerischer Gestaltung von Kunstpfad und Umgebung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/083
+ENTITÄT: charakteristikum_betrieb
+BEZEICHNUNG: Betriebsansiedlungen ab 1970er Jahre
+FACETTE: ALLTAG
+QUELLE: https://www.muggensturm.de/gemeinde/zahlen-daten | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  zeitraum_ansiedlung: seit 70er Jahren
+  betriebszahl: fast 500 gewerblich gemeldete Betriebe
+  arbeitsplätze: ca. 2500
+  grösse_betriebe: breite Palette von bekannten Großfirmen bis Kleinbetrieben
+  bedeutung_fuer_ort: "attraktive Gemeinde für Industrie und Gewerbe"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+---
+ID: 574-muggensturm/084
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Liegewiese Badesee
+FACETTE: FREIZEIT
+QUELLE: https://www.muggensturm.de/gemeinde/muggensturm-stellt-sich-vor/freizeit | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  location: Naturfreibad Kaltenbachsee
+  nutzung: Sonnenbaden und Entspannen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/085
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Strandbereich Badesee
+FACETTE: FREIZEIT
+QUELLE: https://www.muggensturm.de/gemeinde/muggensturm-stellt-sich-vor/freizeit | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  location: Naturfreibad Kaltenbachsee
+  beschreibung: "sanft abfallender See auch für kleine Badegäste geeignet"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/086
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Seeterrasse Schwimmbadgaststätte
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://www.muggensturm.de/gemeinde/muggensturm-stellt-sich-vor/freizeit | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  location: Naturfreibad Kaltenbachsee
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+---
+ID: 574-muggensturm/087
+ENTITÄT: charakteristikum_betrieb
+BEZEICHNUNG: Katholische junge Gemeinde Muggensturm
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  gründung: 1911
+  ursprüngliche_bezeichnung: "katholischer Jungmännerverein"
+  umwandlung: später zur Katholischen jungen Gemeinde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/088
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: AGFK Baden-Württemberg
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  vollname: "Arbeitsgemeinschaft Fahrrad- und Fußverkehrsfreundlicher Kommunen"
+  mitglied: Muggensturm ist Mitglied seit unbekanntem Datum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+---
+ID: 574-muggensturm/089
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Fuß- und Radwege Muggensturm
+FACETTE: FREIZEIT | INFRA
+QUELLE: https://www.muggensturm.de/kultur-freizeit/fuss-radwege | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Verschiedene Wege laden in und rund um Muggensturm zum Entdecken ein"
+  aktivitäten: Radfahren, Wandern, Joggen, Spazierengehen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/090
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Baumallee Muggensturm
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://www.muggensturm.de/kultur-freizeit/fuss-radwege | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "gehäkelte Baumwollkleider"
+  jahr: 2012
+  location: "zwischen Waldstraße und Kunstpfad"
+  durchführung: "Muggensturmer Senioren unter dem Motto Baumwollart"
+  leitung: "Helga Kalkbrenner und Heidi Bechler"
+  zielgruppe: "Senioren 75 plus"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/091
+ENTITÄT: infrastruktur_naturschutz
+BEZEICHNUNG: Waldprechtstal Bodenschutzwald
+FACETTE: LAGE | ALLTAG
+QUELLE: https://www.muggensturm.de/kultur-freizeit/gemeindewald | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  funktion: Bodenschutzwald im Waldprechtstal
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+---
+ID: 574-muggensturm/092
+ENTITÄT: infrastruktur_naturschutz
+BEZEICHNUNG: Wasserschutzgebiet Gemeindewald
+FACETTE: INFRA | ALLTAG
+QUELLE: https://www.muggensturm.de/kultur-freizeit/gemeindewald | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  funktion: "in großen Teilen als Wasserschutzgebiet der Trinkwasserversorgung"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/093
+ENTITÄT: charakteristikum_lage
+BEZEICHNUNG: Kinzig-Murg-Rinne
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Muggensturm | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "südöstlich des Ortes verläuft durch die Kinzig-Murg-Rinne"
+  grenze: bildet mit der Hardt die Grenze der räumlichen Struktur Muggensturms
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/094
+ENTITÄT: charakteristikum_lage
+BEZEICHNUNG: Hardt Muggensturm
+FACETTE: LAGE
+QUELLE: https://www.muggensturm.de/kultur-freizeit/gemeindewald | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "nordwestlich von Muggensturm, Teil des Gemeindewaldgebietes"
+  walddistrikt: Hirschgrund auf der Hardt mit trockenen, nährstoffarmen Böden
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/095
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Orkan Lothar Schäden
+FACETTE: GESCHICHTE
+QUELLE: https://www.muggensturm.de/kultur-freizeit/gemeindewald | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ereignis: Orkan Lothar 1999
+  schadigung: "20 % der Gemeindewaldflächen umgeworfen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 574-muggensturm/096
+ENTITÄT: charakteristikum_naturereignis
+BEZEICHNUNG: Hitzesommer Waldschäden
+FACETTE: GESCHICHTE | ALLTAG
+QUELLE: https://www.muggensturm.de/kultur-freizeit/gemeindewald | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "durch Hitzesommer kommen vor allem auf den trockenen Standorten viele Bäume an ihre Grenzen und vertrocknen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80

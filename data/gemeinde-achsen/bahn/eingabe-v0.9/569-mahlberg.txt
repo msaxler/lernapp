@@ -1,0 +1,803 @@
+ZIELORT: Mahlberg (Stadt)
+LAGE: 33 km nördlich von Freiburg im Breisgau (Luftlinie, Ortsmitte zu Stadtmitte)
+ARTIKEL: Mahlberg
+
+GRUNDDATEN:
+  landkreis: Ortenaukreis  [dewiki Infobox]
+  bundesland: Baden-Württemberg  [dewiki Infobox]
+  einwohner: 5239  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 16,59  [Wikidata P2046; Altbestand staedte.json]
+  dichte_ew_km2: 316  [berechnet aus Einwohner und Fläche]
+  kfz: WOL (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 180 | 191 — MEHRERE WERTE  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json; Altbestand geo.sqlite (GeoNames 2874486)]
+  naechste_grossstadt: Freiburg im Breisgau, 33 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  km_landeshauptstadt: Stuttgart, 115 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json)]
+  bahnhof: Bahnhof Orschweier  [Wikidata (Bahnhöfe mit P131 = Ort)]
+  plz: 77972  [Wikidata P281]
+  vorwahl: 07825  [Wikidata P473]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: CDU 29,4 %, AfD 25,5 %, SPD 14,8 %, GRÜNE 9,8 %, Die Linke 5,5 %; Wahlbeteiligung 81,5 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 83,4 % im Bundesland (Ort 81,5 %, Abstand 1,9 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+  buergermeister: Alexander Schröder — AKTUALITÄT NICHT GEPRÜFT  [dewiki Infobox, Stand 2026-12-02]
+
+ZEUGEN (OpenStreetMap, Gemeindegrenze; belegt nur, dass es die Sache gibt):
+  Natur: Hubertusbrunnen
+  Burg/Denkmal: Wegstein 1870
+  Brauerei/Winzer: Wein- und Sektgut Zipf
+  Bahnhof: Orschweier
+  Betrieb: COBES GmbH Induktionserwärmung
+  Betrieb: Gerd Rodermund GmbH & Co. KG
+  Betrieb: EC Bioenergie GmbH & Co. KG
+  Betrieb: Metaltex
+  Betrieb: Ehret
+  Betrieb: Fensterbau Brettschneider GmbH
+  Betrieb: BLASI GmbH
+  Museum: Oberrheinisches Tabakmuseum
+  Gewässer: Kapuzinergraben
+  Gewässer: Unditzgraben
+  Freizeit: Schloss Mahlberg
+  Sportstätte: Turn- und Sportverein Mahlberg (multi)
+  Sportstätte: Turnhalle (multi)
+  Sportstätte: Sport Club Orschweier (soccer)
+  Sportstätte: BlackForest Padel (padel)
+  Wanderweg: Breisgauer Weinweg
+  Wanderweg: Geroldsecker Qualitätsweg
+  Wanderweg: Badischer Jakobusweg -südlicher Teil-
+  Wanderweg: Naturerlebnisweg
+  Radweg: Oberrhein Römerradweg (200 km)
+
+PLAN:
+  Karte 1: FACETTE FREIZEIT (Ersatz: ALLTAG), Geschichte, A, wahre Option an Stelle 4
+  Karte 2: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 1
+  Karte 3: FACETTE ALLTAG (Ersatz: FREIZEIT), Geschichte, A, wahre Option an Stelle 2
+  Karte 4: FACETTE LAGE (Ersatz: GESCHICHTE), Geschichte, A, wahre Option an Stelle 3
+  Karte 5: FACETTE INFRA (Ersatz: LAGE), Geschichte, A, wahre Option an Stelle 4
+  Karte 6: FACETTE GESCHICHTE (Ersatz: FREIZEIT), Geschichte, B, Lüge an Stelle 1
+  Karte 7: FACETTE LAGE, Klassiker, EIGENSCHAFT dichte_ew_km2: Einwohner je Quadratkilometer (Ersatz: Einwohnerzahl), C, wahre Spanne an Stelle 2
+  Zusatzkarten 8 bis 10 (nur wenn FAKTEN es hergeben): je ein weiteres Charakteristikum, Facette frei, Familie A, B oder D, auf einem bisher ungenutzten Fakt; Stelle der Lösung frei, aber anders als bei der Karte davor
+
+LETZTER_PIN: Ettenheim (Stadt)
+  landkreis: Ortenaukreis  [dewiki Infobox]
+  einwohner: 13.670  [Wikidata P1082, Stand 2025-12-31]
+  flaeche_km2: 48,8  [Wikidata P2046; Altbestand staedte.json]
+  kfz: OG (Hauptkennzeichen; Kreise geben daneben oft frühere Kennzeichen aus)  [Wikidata P395]
+  hoehe_m: 193 | 173 — MEHRERE WERTE  [Wikidata P2044; dewiki Infobox; Altbestand staedte.json; Altbestand geo.sqlite (GeoNames 2928659)]
+  naechste_grossstadt: Freiburg im Breisgau, 29 km Luftlinie  [berechnet aus Koordinaten (Wikidata, staedte.json), Großstadt ab 100.000 Einwohnern]
+  wahl_btw25: Bundestagswahl 2025, Zweitstimmen: CDU 33 %, AfD 19,2 %, SPD 15,1 %, GRÜNE 13,5 %, Die Linke 5,3 %, FDP 5,3 %; Wahlbeteiligung 84,4 %  [Bundeswahlleiterin, Wahlbezirksstatistik Bundestagswahl 2025 (amtlich), Stand 2025-02-23]
+  wahlbeteiligung_land: 83,4 % im Bundesland (Ort 84,4 %, Abstand 1 Punkte)  [Bundeswahlleiterin, Bundestagswahl 2025, alle Wahlbezirke des Landes]
+
+FAHRT: Wiehre, Waldsee, Altstadt, Stühlinger, Neuburg, Herdern, Zähringen, Brühl, Oberau, Haslach, Sankt Georgen, Vauban, Weingarten, Betzenhausen, Mooswald, Landwasser, Lehen, Rieselfeld, Dietenbach, Opfingen, Tiengen, Munzingen, Waltershofen, Ebnet, Littenweiler, Kappel, Merzhausen, Au, Horben, Günterstal, Ebringen, Schallstadt, Bad Krozingen, Staufen, Heitersheim, Müllheim, Waldkirch, Hochdorf, Gundelfingen, Denzlingen, Glottertal, March, Umkirch, Gottenheim, Merdingen, Bötzingen, Eichstetten, Vörstetten, Reute, Teningen, Bahlingen, Riegel, Endingen, Ihringen, Vogtsburg, Oberrotweil, Achkarren, Burkheim, Bischoffingen, Bickensohl, Oberbergen, Schelingen, Sasbach, Leiselheim, Wyhl, Forchheim, Breisach, Gündlingen, Niederrimsingen, Oberrimsingen, Kirchzarten, Stegen, St. Peter, St. Märgen, Oberried, Buchenbach, Höllental, Hinterzarten, Breitnau, Titisee, Titisee-Neustadt, Feldberg, Schluchsee, Lenzkirch, Eisenbach, Friedenweiler, Löffingen, Bräunlingen, Hüfingen, Donaueschingen, Bad Dürrheim, Villingen-Schwenningen, Tuningen, Rottweil, Oberndorf am Neckar, Sulz am Neckar, Empfingen, Horb am Neckar, Eutingen im Gäu, Bondorf, Gäufelden, Herrenberg, Kayh, Altingen, Breitenholz, Entringen, Pfäffingen, Poltringen, Reusten, Ammerbuch, Tübingen, Unterjesingen, Hagelloch, Weststadt, Waldhäuser Ost, Bebenhausen, Lustnau, Pfrondorf, Südstadt, Derendingen, Weilheim, Kilchberg, Bühl, Hirschau, Dettenhausen, Kirchentellinsfurt, Kusterdingen, Gomaringen, Dußlingen, Wurmlingen, Rottenburg am Neckar, Starzach, Emmendingen, Kenzingen, Herbolzheim, Ringsheim, Rust, Ettenheim, Mahlberg, Kippenheim, Lahr, Friesenheim, Hohberg, Offenburg, Appenweier, Renchen, Achern, Ottersweier, Bühl, Sinzheim, Baden-Baden, Rastatt, Muggensturm, Durmersheim, Ettlingen, Karlsruhe, Weingarten, Stutensee, Graben-Neudorf, Waghäusel, Hockenheim, Schwetzingen, Mannheim, Ladenburg, Weinheim, Laudenbach, Heppenheim, Bensheim, Zwingenberg, Seeheim-Jugenheim, Darmstadt, Langen, Neu-Isenburg, Frankfurt am Main, Rüsselsheim, Weiterstadt, Groß-Gerau, Bischofsheim, Mainz, Wiesbaden, Walluf, Eltville am Rhein, Oestrich-Winkel, Geisenheim, Rüdesheim am Rhein, Lorch, Kaub, St. Goarshausen, Kestert, Kamp-Bornhofen, Osterspai, Braubach, Lahnstein, Vallendar, Andernach, Weißenthurm, Koblenz, Rhens, Spay, Boppard, St. Goar, Oberwesel, Bacharach, Niederheimbach, Trechtingshausen, Bingen, Ingelheim, Alzey, Bodenheim, Nackenheim, Nierstein, Oppenheim, Guntersblum, Osthofen, Worms, Frankenthal, Ludwigshafen, Speyer, Landau, Bruchsal, Knittlingen, Maulbronn, Illingen, Vaihingen an der Enz, Ludwigsburg, Karlsbad, Remchingen, Pforzheim, Niefern-Öschelbronn, Wurmberg, Heimsheim, Rutesheim, Leonberg, Sindelfingen, Leinfelden-Echterdingen, Stuttgart, Esslingen am Neckar, Ostfildern, Denkendorf, Wendlingen am Neckar, Plochingen, Kirchheim unter Teck, Weilheim an der Teck, Aichelberg, Ebersbach an der Fils, Uhingen, Göppingen, Eislingen/Fils, Süßen, Gingen an der Fils, Kuchen, Gruibingen, Mühlhausen im Täle, Drackenstein, Geislingen an der Steige, Merklingen, Nellingen, Amstetten, Dornstadt, Ulm, Neu-Ulm, Elchingen, Nersingen, Leipheim, Günzburg, Offingen, Burgau, Jettingen-Scheppach, Zusmarshausen, Horgau, Dinkelscherben, Adelsried, Gessertshausen, Diedorf, Neusäß, Gersthofen, Augsburg, Friedberg, Kissing, Mering, Dasing, Adelzhausen, Odelzhausen, Althegnenberg, Mammendorf, Mammendorf, Maisach, Sulzemoos, Bergkirchen, Olching, Gröbenzell, Dachau, Karlsfeld, Pasing, München, Geisingen, Immendingen, Engen, Singen, Radolfzell am Bodensee, Stockach, Bodman-Ludwigshafen, Überlingen, Uhldingen-Mühlhofen, Meersburg, Friedrichshafen, Eriskirch, Langenargen, Kressbronn am Bodensee, Nonnenhorn, Wasserburg (Bodensee), Lindau, Sigmarszell, Hergatz, Wangen im Allgäu, Leutkirch im Allgäu, Aitrach, Memmingen, Mindelheim, Türkheim, Bad Wörishofen, Buchloe, Igling, Landsberg am Lech, Greifenberg, Inning am Ammersee, Wörthsee, Gilching, Germering, Eching, Neufahrn bei Freising, Hallbergmoos, Freising, Moosburg an der Isar, Allershausen, Kranzberg, Würzburg, Veitshöchheim, Thüngersheim, Zellingen, Himmelstadt, Karlstadt, Gemünden am Main, Lohr am Main, Partenstein, Heigenbrücken, Laufach, Hösbach, Goldbach, Aschaffenburg, Kahl am Main, Großkrotzenburg, Hanau, Maintal, Offenbach am Main, Kist, Helmstadt, Marktheidenfeld, Wertheim, Weibersbrunn, Stockstadt am Main, Seligenstadt, Obertshausen, Kelsterbach, Raunheim, Niedernhausen, Idstein, Hünfelden, Limburg an der Lahn, Elz, Diez, Montabaur, Heiligenroth, Ransbach-Baumbach, Höhr-Grenzhausen, Bad Breisig, Sinzig, Remagen, Bonn, Bornheim, Brühl, Hürth, Köln, Leverkusen, Langenfeld, Düsseldorf, Ratingen, Duisburg, Mülheim an der Ruhr, Essen, Gelsenkirchen, Bochum, Dortmund, Kamen, Hamm, Ahlen, Oelde, Rheda-Wiedenbrück, Gütersloh, Bielefeld, Herford, Löhne, Bad Oeynhausen, Porta Westfalica, Minden, Bückeburg, Stadthagen, Haste, Wunstorf, Seelze, Hannover, Lehrte, Uetze, Meinersen, Leiferde, Gifhorn, Calberlah, Wolfsburg, Oebisfelde-Weferlingen, Miesterhorst, Mieste, Solpke, Gardelegen, Jävenitz, Uchtspringe, Vinzelberg, Stendal, Staffelde, Tangermünde, Hämerten, Schönhausen, Großwudicke, Rathenow, Nennhausen, Wustermark, Dallgow-Döberitz, Falkensee, Berlin, Spandau, Moabit, Mitte, Friedrichshain, Runkel, Weilburg, Löhnberg, Leun, Solms, Wetzlar, Lahnau, Gießen, Reiskirchen, Grünberg, Homberg (Ohm), Alsfeld, Kirchheim, Niederaula, Bad Hersfeld, Friedewald, Wildeck, Gerstungen, Herleshausen, Eisenach, Waltershausen, Gotha, Nesse-Apfelstädt, Weimar, Jena, Stadtroda, Hermsdorf, Eisenberg, Weißenfels, Bad Dürrenberg, Schkeuditz, Landsberg, Dessau-Roßlau, Coswig (Anhalt), Niemegk, Beelitz, Michendorf, Potsdam, Werder (Havel), Groß Kreutz, Brandenburg an der Havel, Kirchmöser, Wusterwitz, Genthin, Güsen, Burg, Möser, Biederitz, Magdeburg, Niederndodeleben, Eilsleben, Marienborn, Helmstedt, Süpplingen, Königslutter am Elm, Braunschweig, Vechelde, Peine, Rheinbrohl, Leubsdorf, Unkel, Erpel, Bad Honnef, Königswinter, Troisdorf, Neustadt (Wied), Windhagen, Vettelschoß, Asbach, Hennef, Sankt Augustin, Siegburg, Lohmar, Rösrath, Leichlingen, Solingen, Hilden, Haan, Erkrath, Mettmann, Wülfrath, Wuppertal, Velbert, Heiligenhaus, Hattingen, Heisingen, Neuwied, Altwied, Rengsdorf, Niederbieber, Segendorf, Datzeroth, Niederbreitbach, Oberbieber, Melsbach, Hardert, Ehlscheid, Kurtscheid, Roßbach, Hausen (Wied), Bonefeld, Straßenhaus, Oberhonnefeld-Gierend, Willroth, Horhausen, Hümmerich, Krunkel, Breitscheid, Kloster Marienhaus, Wolfenacker, Kupferdreh, Überruhr, Bergerhausen, Rellinghausen, Stadtwald, Fischlaken, Werden, Burgaltendorf, Steele, Byfang, Rüttenscheid, Bredeney, Huttrop, Kettwig, Schuir, Heidhausen, Haarzopf, Margarethenhöhe, Südostviertel, Freisenbruch, Langenhagen, Isernhagen, Burgwedel, Adelheidsdorf, Celle, Hambühren, Winsen (Aller), Wietze, Nienhagen, Wathlingen, Wienhausen, Lachendorf, Eschede, Bergen, Südheide, Faßberg
+
+FAKTEN (Zielort Mahlberg):
+ID: 569-mahlberg/001
+ENTITÄT: ort
+BEZEICHNUNG: Mahlberg
+FACETTE: LAGE | GESCHICHTE | POLITIK
+QUELLE: https://www.mahlberg.de/stadt-leben/unsere-stadt/geschichtliches/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  namensherkunft: Der Name leitet sich vom mittelalterlichen "Mahal" ab, was Gerichtsstätte bedeutet
+  erste_urkundliche_erwaehnung: 1215
+  urkundliche_erwaehnung_als_malberc: 1218
+  marktrecht_verliehen: 1221
+  superlativ: erste gesicherte Urkunde von 1218 mit Besuch Kaiser Friedrich II.
+  status_im_12_jh: Reichsburg und Sitz eines Reichschultheißen
+  stadterheebung: 1223
+  bedeutung_fuer_ort: Seit 1218 unter Staufern als Reichsgut, strategisch wichtig durch Basaltfelsen
+  gueltig_ab: 1215
+---
+ID: 569-mahlberg/002
+ENTITÄT: ort
+BEZEICHNUNG: Mahlberg
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  verlust_stadtrechte: 1935
+  grund_verlust_stadtrechte: Zentralisierung im Nationalsozialismus
+  wiedererlangung_stadtrechte: 1950
+  unterstuetzer_wiedererlangung: Ministerpräsident Leo Wohleb
+  gueltig_ab: 1935
+  gueltig_bis: 1950
+---
+ID: 569-mahlberg/003
+ENTITÄT: ort
+BEZEICHNUNG: Mahlberg
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  jahresmitteltemperatur_celsius: 11.9
+  rang_temperatur: zu den wärmsten Regionen Deutschlands
+---
+ID: 569-mahlberg/004
+ENTITÄT: ort
+BEZEICHNUNG: Mahlberg
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  region: Vorbergzone des Schwarzwalds, Oberrheinische Tiefebene
+  entfernung_zu_freiburg_km: 40
+  entfernung_zu_offenburg_km: 26
+  land: Baden-Württemberg
+  kreis: Ortenaukreis
+  nachbarort_nord: Kippenheim
+  nachbarort_west: Kappel-Grafenhausen (jenseits A5)
+  nachbarort_suedost: Ettenheim
+---
+ID: 569-mahlberg/005
+ENTITÄT: ortsteil
+BEZEICHNUNG: Orschweier
+FACETTE: GESCHICHTE | LAGE | POLITIK
+QUELLE: https://www.mahlberg.de/stadt-leben/unsere-stadt/geschichtliches/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  vermutet_zugehoerigkeit_kloster_eschau: 778
+  ersterwähnung: 12. Jahrhundert als Ohlswilere
+  ritterschaftliche_zeit_ab: 1336
+  verkauf_an_freiherr: 1791
+  verkauf_an: Johann Freiherr von Türckheim
+  eingemeindet_in_mahlberg: 1. Oktober 1973
+  grund_eingemeindet: Gemeindereform Baden-Württemberg
+  anteil_bevoelkerung: etwa ein Drittel der Gesamtbevölkerung von Mahlberg
+  unter_badische_hoheit_ab: 1806
+  gueltig_ab: 1973
+---
+ID: 569-mahlberg/006
+ENTITÄT: brunnen
+BEZEICHNUNG: Radbrunnen
+FACETTE: LAGE | GESCHICHTE | FREIZEIT
+QUELLE: https://www.mahlberg.de/tourismus-freizeit/sehenswertes/radbrunnen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  superlativ: ältester öffentlicher Brunnen im Zentrum der mittelalterlichen Stadt
+  lage: südöstlicher Rand des früheren Marktplatzes
+  bauzeit_vermutlich: 1200-1250
+  genauigkeit_bauzeit: vermutlich
+  urspruengliche_tiefe_fuss: 95
+  urspruengliche_tiefe_m: 28.50
+  tiefenangaben_grundwasser_loeß_m: 16
+  tiefenangaben_schwemmloess_m: 3-5
+  material_brunnenschacht: sorgfältig gehauene Sandsteine
+  grundform_einfassung: oktagon
+  umgestaltung_18_19_jh: Rad durch Holzpumpe ersetzt
+  nutzungsende: 1907 mit Bau der Wasserleitung
+  derzeitige_sohlentiefe_m: 18.80
+  oberflachenWasser_m: 6
+---
+ID: 569-mahlberg/007
+ENTITÄT: museum
+BEZEICHNUNG: Oberrheinisches Tabakmuseum
+FACETTE: FREIZEIT | ALLTAG | GESCHICHTE
+ORTSTEIL_BEZUG: Mahlberg
+QUELLE: https://www.mahlberg.de/tourismus-freizeit/sehenswertes/tabakmuseum | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bestand_seit: 1992
+  gebäude_typ: alte Zigarrenfabrik
+  lage: südliche Ortenau zwischen Offenburg und Freiburg
+  superlativ: zu einem der größten Museen in Europa
+  bedeutung_fuer_ort: Ausflugsziel, Anziehungspunkt für Autotouristen und Busunternehmen
+  bauflaechen_stockwerke: 4 Stockwerke plus Tabaktrockenschopf
+  ausstellungsflaeche_qm: 1500
+  exponate_anzahl: über 5000
+  exponate_beschreibung: Thema Tabak in ganzer Vielfalt auf nationaler und internationaler Ebene
+  oeffnung_saisonalitaet: 1. Mai bis 30. September
+  adresse: Kirchstraße 4, 77972 Mahlberg
+  beschreibung: Als Musterbeispiel privater Bürgerinitiative von Bedeutung seit vor Eröffnung 1992
+---
+ID: 569-mahlberg/008
+ENTITÄT: hofanlage
+BEZEICHNUNG: Radbrunnenhof
+FACETTE: GESCHICHTE | LAGE | FREIZEIT
+ORTSTEIL_BEZUG: Mahlberg
+QUELLE: https://www.mahlberg.de/tourismus-freizeit/sehenswertes/radbrunnenhof | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  superlativ: eine der letzten noch vollständig erhaltenen fränkischen Hofanlagen im Ortenaukreis
+  kern_bauzeit: Renaissance
+  kernzeitraum_exakt: Kern aus Renaissance, später umgestaltet
+  umgestaltung_ab: 1783
+  erweiterung_bis: 1862
+  bestandteile: herrschaftliches Wohnhaus, Scheune mit Bruchsandsteinen und Fachwerk, Stallungen, Remise, Brennhaus, Kalkgrube, Gerätehaus
+  bauweise: allseitig nach außen geschlossene Bauweise
+  bedeutung_fuer_ort: Beispiel für fränkische Siedlungsraum-Hofanlage
+---
+ID: 569-mahlberg/009
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Mahlberg
+FACETTE: GESCHICHTE | LAGE | FREIZEIT
+ORTSTEIL_BEZUG: Mahlberg
+QUELLE: https://www.mahlberg.de/tourismus-freizeit/sehenswertes/mahlberger-schloss | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  komponenten: alte Burg und barockes Schloss
+  barockes_schloss_erbauer: Markgrafen von Baden
+  barockes_schloss_bauzeit: um 1630
+  bauliche_einheit: mit alter Burg und alter Stadt
+  reichslehen: ja
+  reichslehen_bestaetigung_datum: 1218
+  reichslehen_bestaetiger: Kaiser Friedrich II.
+  beschaedigung_dreissig_jahre_krieg: ja
+  wiederaufbau_dreissig_jahre_krieg: 1630
+  beschaedigung_1641_1642: ja
+  neuer_privatbesitzer_19_jh: Freiherr Christian von Türckheim (Anfang 19. Jh.)
+  grund_private_ersteigung: Bewahrung vor Abriss
+  umgestaltung_1910_11: ja
+  sanierung_1990_1995: ja
+  beschreibung: imposantes, weithin sichtbares Gebäude
+  status_kulturdenkmale: Kulturdenkmal von besonderer Bedeutung
+  bedeutung_fuer_ort: Wahrzeichen der Stadt und südlichen Ortenau
+  besichtigung: auf Anfrage über Volkshochschule Mahlberg möglich
+  privatbesitz: ja
+  gueltig_ab: 1630
+---
+ID: 569-mahlberg/010
+ENTITÄT: kapelle
+BEZEICHNUNG: St. Andreas
+FACETTE: GESCHICHTE | ALLTAG
+ORTSTEIL_BEZUG: Altenmahlberg (historisch)
+QUELLE: https://www.mahlberg.de/stadt-leben/unsere-stadt/geschichtliches/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  patron: Heiliger Andreas
+  status_1250: weiterbenutzt nach Aufgabe der Grubenhaus-Siedlung
+  status_1496: Pfarrkirche ("Altenmohlburg")
+  pfarrer_1496: Stadtpfarrer, Leutpriester, Frühmesser eingesetzt
+  kirchen_gemeinde_lage: zwischen Orschweier und Mahlberg
+  gemeindliche_nutzer: Orschweier und Mahlberg
+  beerdigung_vor_1618: Tote werden auf Kirchhof beigesetzt
+  beschaedigung_dreissig_jahre_krieg: 1648 Pfarrhaus zerstört, Kirche beschädigt
+  status_danach: als Kapelle genutzt
+  beerdigung_ab_1812: katholische Gläubige wieder auf Kirchhof beigesetzt
+  brand_1892: fällt Brandstiftung zum Opfer, wird wieder aufgebaut
+  beerdigung_nach_1939: auch evangelische Gläubige beigesetzt
+  gueltig_ab: 1250
+---
+ID: 569-mahlberg/011
+ENTITÄT: kirche
+BEZEICHNUNG: St. Leopold
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Mahlberg
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  konfession: katholisch
+  pfarrkirche: ja
+  bauzeit: 1871-1874
+  beschreibung: katholische Pfarrkirche
+  gueltig_ab: 1874
+---
+ID: 569-mahlberg/012
+ENTITÄT: kapelle
+BEZEICHNUNG: Katharinenkapelle
+FACETTE: LAGE | GESCHICHTE
+ORTSTEIL_BEZUG: Mahlberg
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  erneuerung: 1687-1689
+  grundform: achteckig
+  status: heute evangelische Pfarrkirche
+  ausstattung_zeitraum: größtenteils aus 18. Jahrhundert
+---
+ID: 569-mahlberg/013
+ENTITÄT: kloster
+BEZEICHNUNG: Kapuzinerkloster
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG: Mahlberg
+QUELLE: https://www.mahlberg.de/stadt-leben/unsere-stadt/geschichtliches/kapuzinerkloster | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gründungswunsch_jahr: 1670
+  gründungswunsch_testator: Markgraf Leopold Wilhelm von Baden-Baden
+  realisierung_initiator: Witwe Maria Franziska geb. von Fürstenberg
+  paepstliche_zustimmung: 31. März 1671
+  grundstein: 20. April 1672
+  titelheiliger: St. Leopold
+  handwerker_herkunft: vorarlbergisch (Feldkirch-Gegend)
+  abt_grundstein: Placidus Heiß von Schuttern
+  brand_1677: von französischen Truppen angezündet
+  wiederaufbau: 1682 (größtenteils aus Holz)
+  weihe_zu_vollkloster: 12. Oktober 1683
+  erdeben_1728: großer Schaden, Chorgewölbe herabgeworfen
+  moenche_1764: 16
+  arbeitsbereich_1764: Geroldseckisch, Straßburger Hochstiftland, Elsass
+  besitzverlust_1771: bei Aussterben katholischer Linie Markgrafen
+  besitzer_ab_1771: evangelische Linie Markgrafen Baden-Durlach
+  monche_1776: 11 Patres, 2 Kleriker, 3 Laienbrüder
+  einschraenkung_1776: französische Revolution, Elsass verloren
+  monche_danach: 7 Patres, 2 Laienbrüder
+  saekularisierung: 1803
+  grund_aufhebung: Reichs-Deputationsausschuss beschließt Säkularisierung
+  kapelle_ab_1803: Filiale der Mutterkirche Kippenheim
+  lateinschule_ab_1804: weitergeführt als "Gemischte Lateinschule"
+  schullehrer_herkunft: 3 Patres Prämonstratenser-Kloster Allerheiligen
+  evangelischer_pfarrer_ab_1807: Wohnung im Kloster
+  katholischer_pfarrer_ab_1831: Wohnung im Kloster
+  lateinschule_umbenennung_1841: "Höhere Bürgerschule"
+  lateinschule_aufloesing: 1850
+  kirche_abbruch: 1875 (nach Fertigstellung St. Leopoldkirche)
+  kloster_abbruch: 1885
+  neubau_pfarrhaus: 1885
+  gueltig_ab: 1672
+  gueltig_bis: 1803
+---
+ID: 569-mahlberg/014
+ENTITÄT: quelle
+BEZEICHNUNG: Lutter- / Kindlesbrunnen
+FACETTE: GESCHICHTE | ALLTAG | FREIZEIT
+QUELLE: https://www.mahlberg.de/stadt-leben/unsere-stadt/geschichtliches/quelle-lutter | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: östlich von Mahlberg an Bundesstraße 3
+  namensherkunft: "lutter" oder "lauter" = reines Wasser
+  namenszusatz_brunnen: von Laufbrunnen beim Lutterbad
+  volkstümlicher_name: Kindlesbrunnen
+  grund_volkstümlicher_name: liturgischer Gebrauch für Taufen in Mutterkirche Kippenheim
+  erfassung_wasser_seit: ca. 1250
+  nutzung: Brunnen nach Kippenheim und Mahlberg in Deichelleitungen
+  minerale_mg_l: Calcium 125, Magnesium 22,5, Natrium 6, Hydrogenkarbonat 354, Sulfat 33, Fluorid 0,11
+  bauteile_anzahl: 3
+  bauteil_1_zeit: wahrscheinlich römisch
+  bauteil_2_zeit: gotisch um 1250
+  bauteil_2_erwähnung: 1336 erstmals
+  bauteil_3_jahr: 1731
+  gotisches_gewoelbe: verjüngt, herausragende Bauform am Oberrhein
+  kapazitaet_becken_m3_urspuenglich: 14
+  kapazitaet_becken_m3_nach_1731: etwa 15
+  wassermenge_beschraenkung: 1973 bei Stadterweiterung Quellkanäle verletzt
+  gueltig_ab: 1250
+---
+ID: 569-mahlberg/015
+ENTITÄT: bad
+BEZEICHNUNG: Lutterbad
+FACETTE: GESCHICHTE | ALLTAG
+QUELLE: https://www.mahlberg.de/stadt-leben/unsere-stadt/geschichtliches/lutterbad | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ersterwähnung_jahr: 1560
+  ersterwähnung_quelle: "Badenfahrtbüchlein" von Dr. med. Georgius Pictorius
+  heilwirkung_nachweis: 1560
+  beschreibung_pictorius: "Ein wenig landab, unweit von Molberg im Kippenheimer Bann des Straßburger Bistums, liegt ein Bad mit dem Namen Lutterbad."
+  weitere_erwähnungen: 1571 Eschenreutter, 1578 Ruland
+  beschaedigung_dreissig_jahre_krieg: 1618-1648
+  beschaedigung_orleanisch_pfaelzischer_krieg: 1677
+  grund_untergang: beide Kriege hinterließen Verwüstung
+  aufmerksamkeit_1766: Mahlberger Landesphysikus Krapf untersucht Wasser
+  ausgrabung_1972: Holztrog Lutterbrunnens, rundes Fundament, Badeofen gefunden
+  durchmesser_bedeutung: großer Durchmesser deutet auf große Bedeutung im Mittelalter
+  zerstoerung_dreissig_jahre_krieg: ja
+  ortung_archivplan_2002: Topographischer Plan 1784 im Generallandesarchiv Karlsruhe
+  bedeutung_fuer_ort: Heilbad mit überregionaler Bedeutung seit Mittelalter
+  mineralzusammensetzung_mg_l: Calcium 125, Magnesium 22,5, Natrium 6, Hydrogenkarbonat 354, Sulfat 33, Fluorid 0,11
+  heilwirkung_pictorius: Kräftigung abgearbeiteter Glieder, gegen Räude und Grind, Nervenkrankheiten
+  gueltig_ab: 1560
+  gueltig_bis: 1677
+---
+ID: 569-mahlberg/016
+ENTITÄT: brunnen
+BEZEICHNUNG: Stockbrunnen
+FACETTE: GESCHICHTE | LAGE | ALLTAG
+QUELLE: https://www.mahlberg.de/stadt-leben/unsere-stadt/geschichtliches/stockbrunnen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  typ: herrschaftliche Wasseranlage
+  komponenten: Brunnen, Tränketrog, Viehtränke, Brandweiher, Pferdeschwemme, Bade- und Waschhaus
+  lage: außerhalb "Niederen Stadttors", SW-Rand der Obstanlage "Meiergarten"
+  wasserzukunft: vom Lutter- oder Kindlesbrunnen
+  minerale_mg_l: Calcium 125, Magnesium 22,5, Natrium 6, Hydrogenkarbonat 354, Sulfat 33, Fluorid 0,11
+  herkunft_herrschaft: Dynamten von Mahlberg, später Grafen Nassau-Saarbrücken und Markgrafen Baden-Baden
+  teilung_jahr: 1544
+  teilung_datum: 7. September 1544
+  teilung_grund: Klärung finanzieller Verhältnisse
+  teilung_folge: Markgrafen Baden-Baden errichteten Weintrotte
+  trotte_lage: Platz des späteren Gasthaus "Löwen" vor "Niederen Tor"
+  wappen_loewe: "steigender" Löwe
+  brunnen_errichtung_jahr: 1740
+  brunnen_form: achteckig
+  brunnen_wappen: STAM = Stadt Mahlberg
+  brunnen_heiliger: St. Johannes von Nepomuk
+  renovierung_1812: wahrscheinlich J.N. Specht
+  renovierung_1845: Bürgermeister August Hedecker
+  leitung_erneuerung_1877: Holzleitung durch Eisenleitung ersetzt (Bürgermeister Anton Weiswurm)
+  versetzung_1971: vor frühere Volksschule gegenüber Gasthaus Sonne
+  restaurierung_2006: umfassend
+  grund_zurueckversetzung_2006: historische Bedeutung für spätmittelalterliche Wasserversorgung
+  bedeutung_fuer_ort: wichtiges Zeugnis der Wasserversorgungsgeschichte
+  gueltig_ab: 1544
+---
+ID: 569-mahlberg/017
+ENTITÄT: tor
+BEZEICHNUNG: Hinteres Stadttor
+FACETTE: GESCHICHTE | LAGE
+QUELLE: https://www.mahlberg.de/stadt-leben/unsere-stadt/geschichtliches/hinteres-stadttor | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  rang: eines von 3-4 Toren Mahlbergs
+  bauzeit_vermutlich: nach 1360 (nach Stadterweiterung)
+  grund_errichtung: Mauergürtel erweitert auf Lößrücken zur Burg/Schloss
+  ersatzfunktion: Ersatz für abgerissenes Unter Tor der Alt- oder Oberstadt
+  gemeinsamer_dienst: mit "Niederen Tor"
+  hoehe_turm_m: 10
+  bauweise: Torturm mit schmaler einseitiger Wagen-/Fußgängerdurchlass
+  torhueterposten: im ersten Obergeschoss
+  torhuerter_aufgaben: Tor- und Feuerkontrolle
+  dachform: Dachpyramide
+  nebenausstattung: vermutlich kleine Arrestzelle
+  nachtzugang: konnte nachts geschlossen und verriegelt werden
+  wiederaufbau_nach_dreissig_jahre_krieg: ja
+  wiederaufbau_jahr: nach 1648
+  endschaedigung_orleanisch_pfaelzischer_krieg: 1677
+  grund_nicht_aufgebaut: während Orlèanisch-Pfälzischer Krieg Stadt abgebrannt (Franzosen, Ludwig XIV., 1643-1715)
+  status: nicht mehr aufgebaut nach 1677
+  gueltig_ab: 1360
+  gueltig_bis: 1677
+---
+ID: 569-mahlberg/018
+ENTITÄT: wanderweg
+BEZEICHNUNG: Breisgauer Weinweg
+FACETTE: FREIZEIT
+QUELLE: Gemeinde-Webseite (Zeugen)
+EIGENSCHAFTEN:
+  beschreibung: Fernwanderweg durch Weinregion
+---
+ID: 569-mahlberg/019
+ENTITÄT: wanderweg
+BEZEICHNUNG: Geroldsecker Qualitätsweg
+FACETTE: FREIZEIT
+QUELLE: Gemeinde-Webseite (Zeugen)
+EIGENSCHAFTEN:
+  beschreibung: Qualitätsweg mit Zertifizierung
+---
+ID: 569-mahlberg/020
+ENTITÄT: wanderweg
+BEZEICHNUNG: Badischer Jakobusweg (südlicher Teil)
+FACETTE: FREIZEIT
+QUELLE: Gemeinde-Webseite (Zeugen)
+EIGENSCHAFTEN:
+  beschreibung: Pilgerweg südlicher Abschnitt
+---
+ID: 569-mahlberg/021
+ENTITÄT: wanderweg
+BEZEICHNUNG: Naturerlebnisweg
+FACETTE: FREIZEIT
+QUELLE: Gemeinde-Webseite (Zeugen)
+EIGENSCHAFTEN:
+  beschreibung: Themenwanderweg mit Naturerlebnissen
+---
+ID: 569-mahlberg/022
+ENTITÄT: radweg
+BEZEICHNUNG: Oberrhein Römerradweg
+FACETTE: FREIZEIT
+QUELLE: Gemeinde-Webseite (Zeugen)
+EIGENSCHAFTEN:
+  laenge_km: 200
+  thema: römische Geschichte und antike Heerstraße
+---
+ID: 569-mahlberg/023
+ENTITÄT: personenhistorisch
+BEZEICHNUNG: Karl Kromer
+FACETTE: GESCHICHTE
+QUELLE: https://www.mahlberg.de/stadt-leben/unsere-stadt/geschichtliches/karl-kromer | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  geburt_datum: 23. März 1865
+  geburt_ort: Mahlberg, Rossmarkt
+  vater: Leopold Kromer
+  vater_beruf: Bürger und Maurer
+  mutter: Magdalena Rieder
+  beruf: Opernsänger und Dichterkomponist
+  weltberühmtheit: ja
+  schulalter_besonderheit: Stimme und Musikverständnis
+  schulmusik_lehrer: Matthäus Dilger (Organist)
+  schulmusik_lehrerin: Martha Dilger
+  frueheste_aktivitaet: Briefträger
+  gruendung_ensembles: Knabenchor, Quartett
+  dirigent: ja
+  fruehe_auftritte: Solosänger in musikalischen Kreisen Mahlbergs
+  entdecker: Opernsänger Bösch (Badisches Hoftheater Karlsruhe)
+  studium: Konservatorium Frankfurt am Main
+  vater_tod_jahr: 1886
+  grund_heimkehr: Vater starb, Geldquelle versiegt
+  lied: "Nach der Heimat möchte ich wieder" (komponiert auf Heimreise)
+  neustart_jahr: 1889
+  endziel: Württembergerische Hofoper Stuttgart
+  position: Chormeister, Leitung Bühnenmusik
+  kopositioner: über 100 Kromer-Lieder
+  gründung_stuttgart: Sextett, Schwäbische Liedergruppe
+  erfolg_konzertreisen: Deutschland, Europa, 120 US-Städte
+  usa_empfang: 1922 beim Präsidenten Harding, Weißes Haus Washington
+  bruder: Adolf Kromer (Cleveland/Ohio, Deutscher Schulrektor)
+  bruder_heimatgedichte: einige von Karl vertont
+  tod_jahr: 1939
+  bedeutung_fuer_ort: Weltberühmte Persönlichkeit aus Mahlberg
+  gueltig_ab: 1865
+---
+ID: 569-mahlberg/024
+ENTITÄT: landschaft
+BEZEICHNUNG: Katzenbuckel
+FACETTE: LAGE | GESCHICHTE
+QUELLE: https://www.mahlberg.de/stadt-leben/unsere-stadt/geschichtliches/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: zwischen Mahlberg und Orschweier
+  geologischer_ursprung: Lößdüne vom Ende der letzten Eiszeit
+  alter_jahre_vor_heute: 10000
+  beschreibung: natürliche Erhebung mit Besiedlungsspuren
+  fruehe_besiedlung_1_stone_age: Wauwiler-Kultur ca. 4400 Jahre vor heute
+  fruehe_besiedlung_1_funde: Abfallgruben mit organischem und anorganischem Material
+  besiedlung_2_urnenfelder: 1000 v. Chr.
+  funde_urnenfelder: Tonscherben und Abfälle
+  besiedlung_3_roemisch: ca. 100 n. Chr.
+  funde_roemisch: Sigillata-Scherben, Pflasterstraße
+  besiedlung_4_mittelalter: um 800
+  besiedlung_4_typ: Grubenhaus-Siedlung (später Altenmahlberg)
+  besiedlung_4_bewohner: Eisenschmelzer
+  verlassung_siedlung: um 1250
+  bedeutung_fuer_ort: Frühe Besiedlungsgeschichte Mahlbergs
+---
+ID: 569-mahlberg/025
+ENTITÄT: ortschaft_historisch
+BEZEICHNUNG: Altenmahlberg
+FACETTE: GESCHICHTE
+QUELLE: https://www.mahlberg.de/stadt-leben/unsere-stadt/geschichtliches/zeittafel | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: auf dem Katzenbuckel
+  gründung_zeit: um 800
+  gruendung_als: Grubenhaus-Siedlung
+  bewohner_beschaeftigung: Eisenschmelzer
+  aufgabe_zeit: um 1250
+  grund_aufgabe: Zerfallsprozess der Grubenhäuser
+  weiterbenutzung: Saalkirche St. Andreas und Pfarrhaus
+  pfarrei_erwähnung: 1496 als "Altenmohlburg"
+  pfarrhaus_zerstörung: 1648 (wahrscheinlich 30-jähriger Krieg)
+  kirche_beschaedigung: 1648
+  kirche_nutzung_danach: Kapelle
+  integration: später in Mahlberg aufgegangen
+  gueltig_ab: 800
+  gueltig_bis: 1250
+---
+ID: 569-mahlberg/026
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bahnhof Orschweier
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Orschweier
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  bahnstrecke: Rheintalbahn
+  verkehr_taktung: Stundentakt
+  verbindung_nord: Offenburg
+  verbindung_sued: Basel
+  architektur: Werk des Architekten Friedrich Eisenlohr
+  gebäude_charakter: bemerkenswert
+---
+ID: 569-mahlberg/027
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Autobahnausfahrt Ettenheim/Mahlberg
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  autobahn: A 5 (Basel – Karlsruhe)
+  nummer: 57a
+  raststätten: Mahlberg-Ost und Mahlberg-West
+---
+ID: 569-mahlberg/028
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesstraße 3
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  strecke: Buxtehude – Weil am Rhein
+  verlauf: durch Gemarkung Mahlberg
+---
+ID: 569-mahlberg/029
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Solarkraftwerk Schuldach
+FACETTE: INFRA | ALLTAG
+ORTSTEIL_BEZUG: Mahlberg
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  lage: Dach der Mahlberger Schule
+  leistung_kwp: 33
+  auszeichnung: "Solar-Kommune" Deutscher Umwelthilfe
+  rang: erste Gemeinde im Ortenaukreis mit dieser Auszeichnung
+---
+ID: 569-mahlberg/030
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Windenergieanlagen Mahlberg
+FACETTE: INFRA | ALLTAG
+ORTSTEIL_BEZUG: Mahlberg
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  anzahl: 2
+  installation_ab: Juni 2002
+  leistung_je_anlage_mw: 2.5
+  rang_zum_zeitpunkt: damals größte und leistungsstärkste serienmäßig hergestellte Windenergieanlagen der Welt
+  status_eine_anlage: seit Jahren außer Betrieb
+---
+ID: 569-mahlberg/031
+ENTITÄT: ortschaft_nachbar
+BEZEICHNUNG: Partnergemeinde Malaucène
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  land: Frankreich
+  region: Provence-Alpes-Côte d'Azur
+  lage_region: westliche Ausläufer der Seealpen
+  entfernung_avignon_km: 40 (nordöstlich)
+  begruendung_partnerschaft: gegenseitige Verbundenheit
+---
+ID: 569-mahlberg/032
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen Mahlberg
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  blasonierung: "In Blau balkenweise zwei silberne, sechsstrahlige Sterne über einem goldenen Sechsberg"
+  farben: Blau, Silber, Gold
+  symbole: 2 Sterne, Sechsberg
+---
+ID: 569-mahlberg/033
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen Orschweier
+FACETTE: POLITIK
+ORTSTEIL_BEZUG: Orschweier
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  blasonierung: "In Rot eine goldgestielte, grünbespitze, goldene Rose mit vier grünen Blättern, überdeckt von einem goldenen Astschrägkreuz, beseitet von je einem sechsstrahligen goldenen Stern"
+  farben: Rot, Gold, Grün
+  symbole: Rose, Astschrägkreuz, Sterne
+---
+ID: 569-mahlberg/034
+ENTITÄT: personenhistorisch
+BEZEICHNUNG: Freiherr Christian von Türckheim
+FACETTE: GESCHICHTE
+QUELLE: https://www.mahlberg.de/tourismus-freizeit/sehenswertes/mahlberger-schloss | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  herkunft: Fränkisches Geschlecht
+  aktivitaet_zeit: Anfang 19. Jahrhundert
+  aktion: ersteigerte alte Burg und neues Schloss
+  grund_aktion: Bewahrung vor Abriss
+  bedeutung_fuer_ort: Retter des Schlosses
+---
+ID: 569-mahlberg/035
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Lokalbahnstrecke Rhein–Ettenheimmünster
+FACETTE: INFRA | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  betrieb_von: 22. Dezember 1893
+  betrieb_bis: 31. August 1966
+  beschreibung: historische Lokalbahnverbindung
+---
+ID: 569-mahlberg/036
+ENTITÄT: personenhistorisch
+BEZEICHNUNG: Friedrich II. (Stauferkaiser)
+FACETTE: GESCHICHTE
+QUELLE: https://www.mahlberg.de/stadt-leben/unsere-stadt/geschichtliches/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Erste gesicherte Urkunde 1218, verlieh Marktrecht, erhob zur Stadt
+  besuche_jahr: 1218
+  aktivitaet: beurkundete Schenkung an Kloster Tennenbach
+  bedeutung_fuer_ort: Markgraf verlieh vor 1223 Marktrecht
+  gueltig_ab: 1218
+---
+ID: 569-mahlberg/037
+ENTITÄT: schule_historisch
+BEZEICHNUNG: Höhere Bürgerschule Mahlberg
+FACETTE: INFRA | GESCHICHTE
+ORTSTEIL_BEZUG: Mahlberg
+QUELLE: https://www.mahlberg.de/stadt-leben/unsere-stadt/geschichtliches/kapuzinerkloster | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: ehemaliges Kapuzinerkloster
+  gruendung: 1804 als "Gemischte Lateinschule"
+  gruender: 3 Patres Prämonstratenser-Kloster Allerheiligen
+  lehrerinnen: katholischer Dorfschullehrer (Nebenfach)
+  umbenennung: 1841 zu "Höhere Bürgerschule"
+  aufloesing: 1850
+  gueltig_ab: 1804
+  gueltig_bis: 1850
+---
+ID: 569-mahlberg/038
+ENTITÄT: demografisch
+BEZEICHNUNG: Bevölkerung Mahlberg
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  einwohner_1805: 746
+  einwohner_1900: 962
+  einwohner_1961: 1438
+  einwohner_1970: 1746
+  einwohner_2011: 4676
+  einwohner_2022: 5361
+---
+ID: 569-mahlberg/039
+ENTITÄT: landschaft
+BEZEICHNUNG: Rheintal
+FACETTE: LAGE | GESCHICHTE
+QUELLE: https://www.mahlberg.de/stadt-leben/unsere-stadt/geschichtliches/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: in das Rheintal hinausragender Basaltfelsen
+  bedeutung: strategische und siedlungstechnische Bedeutung seit Urgeschichte
+---
+ID: 569-mahlberg/040
+ENTITÄT: personenhistorisch
+BEZEICHNUNG: Markgraf Wilhelm von Baden-Baden
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  aktivitaet_jahr: 1629
+  aktion: Realteilung des Kondominats Lahr-Mahlberg durch Losentscheid
+  folge: Mahlberg fiel an Baden-Baden
+---
+ID: 569-mahlberg/041
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Interkommunales Industriegebiet DYNA5
+FACETTE: INFRA | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  partner: Stadt Ettenheim
+  beschreibung: gemeinsames Gewerbe- und Industriegebiet
+  nachbarstadt: Ettenheim
+---
+ID: 569-mahlberg/042
+ENTITÄT: schule
+BEZEICHNUNG: Werk- und Realschule Mahlberg-Kippenheim
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Mahlberg
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  gruendung_jahr: 2010
+  grund_gruendung: Auflösung bisherige Hauptschule
+  grund_aufloesung_hauptschule: Vermeidung Auflösung eine der beiden Hauptschulen durch Landesregierung
+  kooperation: gemeinsam mit Nachbargemeinde Kippenheim betrieben
+---
+ID: 569-mahlberg/043
+ENTITÄT: schule
+BEZEICHNUNG: Grundschule Mahlberg
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Mahlberg
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  klassenzahl: vierklassig
+  filial_klassen: zwei erste Klassen im Ortsteil Orschweier
+  verwaltungsstatus: unter Eigenverwaltung beibehalten
+---
+ID: 569-mahlberg/044
+ENTITÄT: schule
+BEZEICHNUNG: Hansjakob-Förderschule
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Orschweier
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  schultraeger: Mahlberg
+  versorgung: Ortenauer Südbezirk
+  lage_gebäude: Orschweierer Schulgebäude
+  finanzierung_beteiligung: anteilig von benachbarten Gemeinden Ettenheim, Ringsheim, Rust, Kappel-Grafenhausen
+---
+ID: 569-mahlberg/045
+ENTITÄT: personenhistorisch
+BEZEICHNUNG: Leo Wohleb
+FACETTE: GESCHICHTE | POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  position: badischer Ministerpräsident
+  aktivitaet: setzte sich für Wiedererlangung Stadtrechte Mahlbergs ein
+  zeitpunkt: 1950, vor Gründung Baden-Württemberg
+  bedeutung_fuer_ort: Unterstützer bei Wiedererlangung der Stadtrechte 1950
+---
+ID: 569-mahlberg/046
+ENTITÄT: politisch
+BEZEICHNUNG: Bürgermeister Mahlberg
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  amtsinhaber_ab_1_dezember_2026: Alexander Schröder
+  wahl_datum: 4. Oktober 2026
+  stimmenanteil: 52.0 Prozent
+  wahlgang: erste Runde
+  mitbewerber: 3 (und 1 Bewerberin)
+  wahlbeteiligung_prozent: 53.7
+  vorgänger: Dietmar Benz
+  vorgaenger_amtszeit: 1994-2026
+---
+ID: 569-mahlberg/047
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Verwaltungsgemeinschaft Ettenheim
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  typ: Vereinbarte Verwaltungsgemeinschaft
+  mitglieder: Mahlberg, Ettenheim, Kappel-Grafenhausen, Ringsheim, Rust
+---
+ID: 569-mahlberg/048
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Wasser- und Abwasserzweckverband Mahlberg-Ettenheim
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Mahlberg | Wikipedia
+EIGENSCHAFTEN:
+  partner: Stadt Ettenheim
+  beschreibung: gemeinsame Wasser- und Abwasserversorgung
+

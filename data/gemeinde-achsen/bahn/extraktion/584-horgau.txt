@@ -1,0 +1,493 @@
+ENTITÄT: ort
+BEZEICHNUNG: Horgau
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Horgau | Wikipedia
+EIGENSCHAFTEN:
+  lage_bundesland: Bayern
+  lage_landkreis: Augsburg
+  lage_naturpark: Augsburg – Westliche Wälder
+  entfernung_augsburg: 16-17, genauigkeit: "ca."
+  entfernung_einheit: km
+  entfernung_richtung: westlich
+  durchfliesendes_gewaesser: Roth
+VERTRAUEN_EXTRAKTION: 1
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Horgau
+FACETTE: INFRA
+QUELLE: https://www.horgau.de/wirtschaft-gewerbe/wirtschaftsstandort | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage_staatsstrasse: 2510
+  entfernung_a8_anschluss: 5, genauigkeit: "ca."
+  entfernung_a8_einheit: Minuten
+  a8_anschluessstellen: Zusmarshausen 70, Adelsried 71a
+  verkehr_nahverkehr: Busverbindungen nach/von Augsburg
+  breitband_glasfaser: true
+  gewerbesteuerhebesatz: 345, einheit: "%"
+  arbeitsplaetze: 400, genauigkeit: "ca."
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Horgau
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Horgau | Wikipedia
+EIGENSCHAFTEN:
+  archaeologische_funde_steinalter: Werkzeuge (Stichel, Klingen, Pfeilspitzen), alter: 5000, genauigkeit: "ca."
+  archaeologische_funde_steinalter_einheit: Jahre
+  archaeologische_funde_bronzezeit: Bronzegegenstände, alter: 3000, genauigkeit: "ca."
+  archaeologische_funde_bronzezeit_einheit: Jahre
+  archaeologische_funde_kelten: Grabhügel
+  otto_i_marschlager: 9.-10. August 955 (Nacht)
+  grund_otto_i_marschlager: Vor Lechfeldschlacht gegen die Ungarn
+  erste_urkundliche_erwaehnung: 1126
+  zerstoerung_1462: 26. Februar 1462
+  grund_zerstoerung_1462: Augsburger Soldaten zerstörten Orte als Reaktion auf Unterstützung von Herzog Ludwig von Bayern durch Hans Nördlinger
+  besitzer_sighart: 1424-1475
+  besitzer_rehlingen: Ende 15. Jahrhundert
+  rehlingen_feuerstätten: 49, gueltig_ab: 1492
+  hochstift_augsburg_horgauergreut: um 1500
+  pfarrer_martin_maxilla: Sommer 1632, tod_grund: Überfall von Schweden
+  dreissigjähriger_krieg_gefechte: 17. Mai 1648 (in Herpfenried und östlich von Horgau)
+  general_peter_melander: Tödlich verwundet 17. Mai 1648 um 12 Uhr
+  kaiserliche_soldaten_gefallen: 2000
+  barockkirchen_kapellen_errichtet: Ende 17. / Anfang 18. Jahrhundert
+  barockkirchen_kapellen_eingeweiht: 11. Oktober 1735
+  seuche_lungenpest: 1771/72
+  gemeindegründung: 1818, grund: Gemeindeedikt
+  bezirksamt_zugehoerigkeit: 1862-1929 Zusmarshausen, ab 1929 Augsburg
+  bahnstrecke_eroeffnung: 5. Dezember 1903
+  bahnstrecke_name: Augsburg–Welden
+  bahnstrecke_betrieb_dauer: 1903-1986
+  bahnstrecke_betrieb_art: Personen- und Güterverkehr
+  bahnstrecke_nachnutzung: Radweg auf Bahntrasse
+  kz_aussenlager_dachau: Existierte gegen Ende 2. Weltkrieg
+  kz_aussenlager_haeftlinge_arbeit: Reichsbahn und Messerschmittwerke
+  eingemeindung_horgauergreut: 1. Januar 1971
+  eingemeindung_auerbach: 1. Juli 1972
+  auflosung_gemeinde: 1. Mai 1978 (nach Zusmarshausen eingemeindet)
+  wiederherstellung_gemeinde: 27. Oktober 1983, grund: Bayerischer Verfassungsgerichtshof Urteil
+  neuer_gemeinderat_arbeitsbeginn: 1. Mai 1984
+VERTRAUEN_EXTRAKTION: 1
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Horgau
+FACETTE: ALLTAG
+QUELLE: https://www.horgau.de/wirtschaft-gewerbe/wirtschaftsstandort | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  grundversorgung_schulen: Grundschule (bis 4. Klasse)
+  grundversorgung_kindergarten: mit Krippe
+  grundversorgung_betreuung: OGTS, Mittagsbetreuung
+  grundversorgung_bildung: Musikschule, Bücherei
+  grundversorgung_gesundheit: Ärzte
+  grundversorgung_handel: Supermärkte, Bäckereien
+  grundversorgung_banken: Banken
+  grundversorgung_handwerk: Zahlreiche Handwerksbetriebe
+  energieversorgung_strom: LEW Verteilnetz GmbH (Umspannwerk)
+  energieversorgung_erneuerbar: 2 Biogasanlagen, 1 Freiflächenphotovoltaikanlage, viele Dachphotovoltaikanlagen
+  energieversorgung_bilanz: Produktion übersteigt Verbrauch
+  energieversorgung_erdgas: Verfügbar (schwaben netz GmbH)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Horgau
+FACETTE: FREIZEIT
+QUELLE: https://www.horgau.de/wirtschaft-gewerbe/wirtschaftsstandort | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  sportvereine: Existieren
+  naturpark: Westliche Wälder
+  naturpark_freizeit: Hunderte von Kilometern Rad- und Wanderwege
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Horgau
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Horgau | Wikipedia
+EIGENSCHAFTEN:
+  gemeinderat_groesse: 14
+  gemeinderat_sitzverteilung_buergerverein_rothtal: 4
+  gemeinderat_sitzverteilung_csu: 4
+  gemeinderat_sitzverteilung_freie_waehler: 2
+  gemeinderat_sitzverteilung_gruene: 2
+  gemeinderat_sitzverteilung_buendnis_umwelt: 1
+  gemeinderat_sitzverteilung_spd: 1
+  gemeinderat_stand: Kommunalwahlen 2026
+GUELTIG_AB: 2026
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1
+
+---
+
+ENTITÄT: bürgermeister
+BEZEICHNUNG: Matthias Mahler
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Horgau | Wikipedia
+EIGENSCHAFTEN:
+  amtsstatus: hauptamtlich
+  titel: Erster Bürgermeister
+  amtsantritt: 1. Mai 2026
+  wahl_stichwahl_datum: 22. März 2026
+  wahl_stichwahl_ergebnis: 50.5, einheit: "%"
+  vorgaenger: Thomas Hafner
+GUELTIG_AB: 2026
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1
+
+---
+
+ENTITÄT: pfarrkirche
+BEZEICHNUNG: St. Martin
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Horgau | Wikipedia
+EIGENSCHAFTEN:
+  baustil: Verschiedene Phasen
+  chor_bauzeit: 1450-1500, genauigkeit: "2. Hälfte 15. Jahrhundert"
+  turm_bauzeit: 1620, genauigkeit: "um"
+  langhaus_bauzeit: 1675-1680, genauigkeit: "um"
+  langhaus_verlaengerung: 1715-1720, genauigkeit: "um"
+  bronzefigur_mutter_gottes_herstellung: 1850, genauigkeit: "um"
+  hauptaltarbild_beschreibung: Gemälde mit brennenden Gebäuden (Mahnung zum Frieden aus Dreißigjähriger Krieg Zeit)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kapelle
+BEZEICHNUNG: Franz-Xaver-Kapelle
+ORTSTEIL_BEZUG: Bieselbach
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Horgau | Wikipedia
+EIGENSCHAFTEN:
+  bauzeit: 1747, genauigkeit: "ca."
+  altar_bezeichnung: Bieselbacher Altar
+  altar_bildhauer: Daniel Mauch (Ulm)
+  altar_schnitzung_jahr: 1510
+  altar_ikonographie: Heilige Sippe (Maria, heilige Anna, St. Josef, im Hintergrund Joachim, Kleophas, Salomas)
+  altar_umarbeitung: 1756 (Figur von Davids Vater Jesse zum heiligen Franz Xaver)
+  altar_ursprung_vermutung: Kam um 1756 aus Rehlinger Schlosskapelle nach Bieselbach, genauigkeit: "vermutlich"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: grabhügelfeld
+BEZEICHNUNG: Hallstattzeitliches Grabhügelfeld
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Horgau | Wikipedia
+EIGENSCHAFTEN:
+  lage_detail: Horgauer Becken
+  lage_modern: Im schützenden Wald beim Horgauer Bahnhof
+  zeit_periode: Hallstattzeit
+  zeit_jahre: 750-450, einheit: "v. Chr."
+  hügelanzahl: 70, genauigkeit: ">", beschreibung: "über 70 Bestattungshügel"
+  typ: Friedhöfe (Nekropolen)
+  bestaettungspraxis: Tote mit Grabbeigaben in hölzernen Grabkammern beigesetzt, mit Erde überdeckt bis Hügel entstand
+  erhaltungszustand: gut erhalten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Bieselbach
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Horgau | Wikipedia
+EIGENSCHAFTEN:
+  typ: Kirchdorf und Pfarrdorf
+  gehoert_zu: Horgau (Gemarkung)
+  charakter: Pfarrdorf
+VERTRAUEN_EXTRAKTION: 1
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Auerbach
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Horgau | Wikipedia
+EIGENSCHAFTEN:
+  typ: Kirchdorf und Gemarkung
+  eingemeindung: 1. Juli 1972
+  umfasst_weiler: Lindgraben
+VERTRAUEN_EXTRAKTION: 1
+
+---
+
+ENTITÄT: ortsteil
+BEZEICHNUNG: Horgauergreut
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Horgau | Wikipedia
+EIGENSCHAFTEN:
+  typ: Kirchdorf und Gemarkung
+  eingemeindung: 1. Januar 1971
+VERTRAUEN_EXTRAKTION: 1
+
+---
+
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen von Horgau
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Horgau | Wikipedia
+EIGENSCHAFTEN:
+  gueltig_seit: 1952
+  blasonierung: "Gespalten, vorne in Silber, auf grünem Boden zwei grüne Schilfrohrstängel mit schwarzem Kolben, hinten in Blau zwei silberne, mit silbernen Rosen besteckte Spitzen."
+  symbolik_rohkolben: Namensherkunft Horgau vom althochdeutschen "horo" / "Horaw" (Morast, Sumpfboden)
+  symbolik_rosen_spitzen: Erinnerung an Augsburger Patriziergeschlecht von Rehlingen (Stammwappen mit zwei rosenbesteckten silbernen Spitzen)
+  bedeutung: Dokumentiert langjährige Beziehungen zum alten Ortsadel
+GUELTIG_AB: 1952
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: gemeindepartnerschaft
+BEZEICHNUNG: Bundenthal
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Horgau | Wikipedia
+EIGENSCHAFTEN:
+  partnergemeinde: Bundenthal
+  gruendungsjahr: 1990
+  grund: Ähnliche Erfahrungen beider Gemeinden bei Gebietsreform; viele Kontakte zwischen Bürgern und Vereinen während Kampf um Wiedererlangung der Selbständigkeit
+  gedenkort: Straße "Bundenthaler Weg" im Neubaugebiet "Nördlich der Bahnhofstraße"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: auszeichnung
+BEZEICHNUNG: Fairtrade-Gemeinde
+FACETTE: ALLTAG
+QUELLE: https://www.horgau.de/wirtschaft-gewerbe/fairtrade | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  verleihende_organisation: Fairtrade Deutschland
+  erstverleihung: 2016
+  status_aktuell: weiterhin gültig (Titelerneuerung)
+  auszeichnung_datum: 26. November 2016
+  gemeinderat_beschluss: 2014
+  gemeinderat_beschluss_inhalt: Gemeinde macht sich auf Weg zur Fairtrade-Gemeinde
+  kriterien_erfuellt: 5 (alle)
+  vorbild_kommunen: Augsburg, Stadtbergen, Wertingen, Buchloe, Günzburg
+  ziel: Nachhaltige Sensibilisierung für fairen Umgang (regionale Landwirtschaft, Kleinbauern in Entwicklungsländern), gegen Armut, für bessere Arbeitsbedingungen, Verbot von Kinderarbeit, intakte Natur
+  bedeutung_fuer_ort: Signal und Ausdruck des Engagements der Gemeinde für nachhaltigen, gerechten Handel
+GUELTIG_AB: 2016
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: sportanlage
+BEZEICHNUNG: Rothtal
+FACETTE: FREIZEIT
+QUELLE: https://www.horgau.de/wirtschaft-gewerbe/wirtschaftsstandort | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ausstattung: Fußballplätze, Leichtathletikanlagen, Tennisplätze
+  gebaeude_rothtalhalle: Kegelbahnen, Schützenständen, Sporthallennutzung
+  bedeutung_fuer_ort: Sportanlage für Sportler und Erholungssuchende
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: buecherei
+BEZEICHNUNG: Bücherei
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Horgau | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: Januar 2009
+  traegerschaft: kommunal
+  organisation: ehrenamtlich
+  funktionen: Bücherei, Organisator von kulturellen Veranstaltungen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: schule
+BEZEICHNUNG: Grundschule
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Horgau | Wikipedia
+EIGENSCHAFTEN:
+  schultyp: Grundschule
+  klassen_bis: 4
+  lage: Horgau (Ort)
+  zweizuegigkeit: teilweise
+  partnerschule: Lechwerke AG
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kindergarten
+BEZEICHNUNG: Kindergarten mit Krippe
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Horgau | Wikipedia
+EIGENSCHAFTEN:
+  ausstattung: Krippe integriert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: musikschule
+BEZEICHNUNG: Sing- und Musikschule Zusmarshausen-Horgau
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Horgau | Wikipedia
+EIGENSCHAFTEN:
+  traeger_name: Sing- und Musikschule
+  verbund: Zusmarshausen und Horgau
+  angebot: Musikalische Bildungsangebote
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: vhs
+BEZEICHNUNG: VHS Augsburger Land
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Horgau | Wikipedia
+EIGENSCHAFTEN:
+  organisationsform: Eingetragener Verein (e.V.)
+  angebot: Kurse zur Erwachsenenbildung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: bahnstrecke
+BEZEICHNUNG: Bahnstrecke Augsburg–Welden
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Horgau | Wikipedia
+EIGENSCHAFTEN:
+  strecke_von: Augsburg
+  strecke_bis: Welden
+  haltepunkt_horgau: Zwischenstation
+  eroeffnung_datum: 5. Dezember 1903
+  betrieb_ende: 1986
+  betrieb_art: Personen- und Güterverkehr
+  nachnutzung: Radweg auf Bahntrasse
+  funktion_horgau: Diente als Anschluss für KZ-Außenlager Horgau
+GUELTIG_BIS: 1986
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 1
+
+---
+
+ENTITÄT: kz_aussenlager
+BEZEICHNUNG: KZ-Außenlager Horgau (Dachau)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Horgau | Wikipedia
+EIGENSCHAFTEN:
+  uebergeordnet_lager: Konzentrationslager Dachau
+  zeitraum: Gegen Ende 2. Weltkrieg
+  haeftlinge_tätigkeit: Arbeit für Reichsbahn und Messerschmittwerke
+  bedeutung_fuer_ort: Dunkles Kapitel der Ortsgeschichte im 2. Weltkrieg
+GUELTIG_AB: 1942, genauigkeit: "vermutlich"
+GUELTIG_BIS: 1945
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: breitbandausbau
+BEZEICHNUNG: Glasfaserausbau Horgau
+FACETTE: INFRA
+QUELLE: https://www.horgau.de/wirtschaft-gewerbe/breitbandausbau | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  teknologie: Glasfaser
+  ortsteil_auerbach: Betroffen
+  ortsteil_bieselbach: Betroffen
+  ortsteil_lindgraben: Betroffen
+  weitere_bereiche: An der Kohlstatt
+  gebaeude_betroffen: 300, genauigkeit: "ca."
+  netzbetreiber: Telekom
+  anschlusskosten_ohne_fruehbuchung: 799.95, einheit: "€"
+  beteiligung_prov: 1&1, Vodafone, O2 (Kooperationspartner)
+  markerkundung_start: 14. Juli 2023
+  bestandsaufnahme_start: 14. Juli 2023
+  auswahlverfahren_frist_original: 10. November 2023
+  auswahlverfahren_frist_verlaengert: 17. November 2023
+  zuwendungsbescheid_empfang: 29. Februar 2024
+  kooperationsvertrag_unterzeichnung: Erklärung abgegeben
+  netzausbau_start_geplant: Frühjahr 2026
+  netzausbau_start_bedingung: "je nach Wetterlage"
+GUELTIG_AB: 2023
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: gewerbegebiet
+BEZEICHNUNG: Gewerbegebiet West II
+FACETTE: INFRA
+QUELLE: https://www.horgau.de/leben-wohnen/baugebiete-bauleitplanung/gewerbegebiet-west-ii | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Nördlich der Staatsstraße 2510
+  grund_aufstellung: Bedarf der Gemeinde an Flächen für gewerbliche Nutzungen
+  grund_erweiterung: Bestehende Anfragen nach Gewerbeflächen, Erweiterungswünsche ansässiger Betriebe
+  ziel: Gewerbliche Entwicklung sichern und entwickeln unter Anerkennung der Belange der Wirtschaft sowie Sicherung und Schaffung von Arbeitsplätzen
+  fokus: Erhalt und Verbesserung der Erwerbsstruktur für einheimische Bevölkerung, Erhalt und Ausbau von Arbeitsplätzen
+  planung_beruecksichtigung: Verkehrliche, immissionsschutzrechtliche, natur- und artenschutzrechtliche Anforderungen
+  bebauungsplan_bezeichnung: "Gewerbegebiet West II – Nördlich der St 2510" mit 1. Änderung des Bebauungsplanes Baugebiet – Teil I (West) „Gewerbegebiet nördlich Bundesstraße 10"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: gewerbegebiet
+BEZEICHNUNG: Gewerbegebiet Horgau
+FACETTE: INFRA
+QUELLE: https://www.horgau.de/wirtschaft-gewerbe/wirtschaftsstandort | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  breitband_glasfaser: true
+  status: Existierend (nicht lediglich geplant)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_energieversorgung
+BEZEICHNUNG: Umspannwerk LEW
+FACETTE: INFRA
+QUELLE: https://www.horgau.de/wirtschaft-gewerbe/wirtschaftsstandort | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  betreiber: LEW Verteilnetz GmbH
+  standort: Horgau
+  funktion: Zuverlässige und sichere Stromversorgung
+  bedeutung_fuer_ort: Wichtige Infrastruktur für Versorgung der Gemeinde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur_abwasser
+BEZEICHNUNG: Kläranlage Horgau
+FACETTE: INFRA
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: Abwasserreinigung der Gemeinde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+
+---
+
+ENTITÄT: gewässer
+BEZEICHNUNG: Roth
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Horgau | Wikipedia
+EIGENSCHAFTEN:
+  fliesst_durch: Horgau
+  ziellauf: Mündet in Zusam nach Zusmarshausen
+  bedeutung_fuer_ort: Prägt Landschaft und Lage der Gemeinde
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1

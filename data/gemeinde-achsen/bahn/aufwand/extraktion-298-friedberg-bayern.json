@@ -1,21 +1,21 @@
 {
  "stufe": "extraktion",
  "ort": "298-friedberg-bayern",
- "prompt": "prompt-stufe1-v0.6.txt",
+ "prompt": "prompt-stufe1-v0.7.txt",
  "modell_wunsch": "haiku",
  "modelle": [
   "claude-haiku-4-5-20251001"
  ],
- "eingabe_zeichen": 25468,
- "token_ein": 24911,
- "token_aus": 10502,
+ "eingabe_zeichen": 56200,
+ "token_ein": 35381,
+ "token_aus": 28736,
  "usage": {
   "input_tokens": 9,
-  "cache_creation_input_tokens": 17774,
+  "cache_creation_input_tokens": 28244,
   "cache_read_input_tokens": 7128,
-  "output_tokens": 10502,
+  "output_tokens": 28736,
   "output_tokens_details": {
-   "thinking_tokens": 2199
+   "thinking_tokens": 22717
   },
   "server_tool_use": {
    "web_search_requests": 0,
@@ -23,19 +23,19 @@
   },
   "service_tier": "standard",
   "cache_creation": {
-   "ephemeral_1h_input_tokens": 17774,
+   "ephemeral_1h_input_tokens": 28244,
    "ephemeral_5m_input_tokens": 0
   },
   "inference_geo": "not_available",
   "iterations": [
    {
     "input_tokens": 9,
-    "output_tokens": 10502,
+    "output_tokens": 28736,
     "cache_read_input_tokens": 7128,
-    "cache_creation_input_tokens": 17774,
+    "cache_creation_input_tokens": 28244,
     "cache_creation": {
      "ephemeral_5m_input_tokens": 0,
-     "ephemeral_1h_input_tokens": 17774
+     "ephemeral_1h_input_tokens": 28244
     },
     "type": "message"
    }
@@ -43,8 +43,8 @@
   "speed": "standard",
   "fallback_credit": null
  },
- "kosten_usd": 0.08877979999999999,
- "sekunden": 89,
+ "kosten_usd": 0.2008898,
+ "sekunden": 244,
  "fehler": false,
- "zeit": "2026-10-13T23:49:42"
+ "zeit": "2026-12-02T09:37:49"
 }

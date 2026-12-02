@@ -1,0 +1,933 @@
+{
+ "ort": "31-appenweier",
+ "gebiet": "Gemeindegrenze",
+ "kategorien": {
+  "Sportstätte": [
+   {
+    "name": "Kraftsportverein",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "Athletenhalle",
+    "zusatz": "wrestling",
+    "wikipedia": null,
+    "website": "https://www.asvurloffen.de",
+    "tags": {
+     "amenity": "community_centre",
+     "leisure": "sports_centre",
+     "sport": "wrestling"
+    }
+   },
+   {
+    "name": "Jahnhalle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "Hundesportplatz Urloffen",
+    "zusatz": "dog racing",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "dog_racing"
+    }
+   },
+   {
+    "name": "Kartbahn Urloffen",
+    "zusatz": "karting",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "karting"
+    }
+   },
+   {
+    "name": "Schauenburghalle",
+    "zusatz": "multi",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_hall",
+     "sport": "multi"
+    }
+   },
+   {
+    "name": "Modellflugplatz Staufenberg-Adler",
+    "zusatz": "model aerodrome",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "model_aerodrome"
+    }
+   },
+   {
+    "name": "SV Appenweier 1925 e.V.",
+    "zusatz": "soccer",
+    "wikipedia": null,
+    "website": "https://www.svappenweier.de/",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "soccer"
+    }
+   },
+   {
+    "name": "Schützenverein Appenweier 1924 e.V.",
+    "zusatz": "shooting",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "shooting"
+    }
+   },
+   {
+    "name": "Stangenbachstadion FV Urloffen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "SV Nesselried",
+    "zusatz": "soccer",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "soccer"
+    }
+   }
+  ],
+  "Bahnhof": [
+   {
+    "name": "Appenweier",
+    "zusatz": "",
+    "wikipedia": "en:Appenweier station",
+    "website": "https://www.bahnhof.de/appenweier",
+    "tags": {
+     "railway": "station"
+    }
+   }
+  ],
+  "Burg/Denkmal": [
+   {
+    "name": "Bildstock von 1948",
+    "zusatz": "seit 1948",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "wayside_shrine"
+    }
+   },
+   {
+    "name": "gesprengter Bunker",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "ruins"
+    }
+   },
+   {
+    "name": "Kriegerdenkmal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Flurbereinigung",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   }
+  ],
+  "Aussicht": [
+   {
+    "name": "Rheintalblick",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   }
+  ],
+  "Freizeit": [
+   {
+    "name": "Illentaler Eselberg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://illentalereselberg.wordpress.com/anfahrt/",
+    "tags": {
+     "tourism": "zoo"
+    }
+   },
+   {
+    "name": "Golfclub Urloffen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "golf_course"
+    }
+   }
+  ],
+  "Gewässer": [
+   {
+    "name": "Wannenbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Holchenbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Kammbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "DKW-Kanal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Glimmen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Durbach-Neugraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Alter Bach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Englisch-Bach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Stangenbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Holzmattenbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Hähnlesbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Durbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   }
+  ],
+  "Betrieb": [
+   {
+    "name": "Urloffen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   }
+  ],
+  "Wanderweg": [
+   {
+    "name": "Ortenauer Weinpfad",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Renchtalsteig",
+    "zusatz": "98.2 km",
+    "wikipedia": "de:Renchtalsteig",
+    "website": "https://www.renchtalsteig.de/",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Appenweier - Stollenburg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Äußerer Rundweg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Engelgasse - Nesselried Rebstockhalle",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Nußbach Erb - Wäldele",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Kuhdöbele - Wäldele",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Gänsweid - Wäldele",
+    "zusatz": "0.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Kuhdöbele - Münsterblick",
+    "zusatz": "0.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Fichtenbuckel - Kuhdöbele",
+    "zusatz": "1.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Nußbach Spielplatz - Weilerwald",
+    "zusatz": "1.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Gänsweid - Nußbach Spielplatz",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Gänsweid - Weilerwald",
+    "zusatz": "0.8 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Illental Reben - Kohlstattblick",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Illental Reben - Wiedergrün",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Sonnenhalde - Wiedergrün",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Sonnenhalde - Waldparkplatz Nesselried",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Sulzmatt - Weilerwald",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Rappenloch - Weilerwald",
+    "zusatz": "0.1 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Rappenloch - Rohrbacher Eck",
+    "zusatz": "1.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Hohrank - Rappenloch",
+    "zusatz": "1.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Ehemalige Stollenburg - Stollenwald",
+    "zusatz": "0.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Stollenwald - Illental",
+    "zusatz": "0.1 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Am Dücker - Rodbrücke",
+    "zusatz": "1.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Am Dücker - Förstel",
+    "zusatz": "4.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Durbach-Kammbach-Wannenbach Kanal - Am Dücker",
+    "zusatz": "1.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Genießerpfad - Durbacher Weinpanorama",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.schwarzwald-tourismus.info/touren/geniesserpfad-premiumwanderweg-durbacher-weinpanorama-9665fe0b3e",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Durbach-Kammbach-Wannenbach Kanal - Rodbrücke",
+    "zusatz": "0.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Appenweier Bahnhof - Appenweier Rathaus",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Appenweier Rathaus - Engelgasse",
+    "zusatz": "3.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Engelgasse - Sulzmatt",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Sulzmatt - Waldparkplatz Nesselried",
+    "zusatz": "1.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Illental Reben - Waldparkplatz Nesselried",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Hespengrund - Illental Reben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Hespengrund - Kohlstattblick",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Münsterblick - St. Wendelin",
+    "zusatz": "0.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Fichtenbuckel - Münsterblick",
+    "zusatz": "0.8 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Fichtenbuckel - Rohrbacher Eck",
+    "zusatz": "0.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Hohrank - Rohrbacher Eck",
+    "zusatz": "0.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Nesselrieder Sagenrundweg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Hohrank - Schwarzes Kreuz",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Schwarzes Kreuz - Stollenwald",
+    "zusatz": "0.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Ortenauer Weinschleife - Bottenau Nußbach",
+    "zusatz": "seit 2020, 13.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Nesselrieder Höhenrundweg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Illental - Kohlstattblick",
+    "zusatz": "0.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Sagenrundweg Melusine",
+    "zusatz": "seit 2020, 7.8 km",
+    "wikipedia": null,
+    "website": "https://www.ortenau-tourismus.de/touren/ortenauer-sagenrundwege-melusine-a0d309ad3b",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Riedhalde - Untere Riedhalde",
+    "zusatz": "0.8 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Nesselried Rebstockhalle - Untere Riedhalde",
+    "zusatz": "1.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Untere Riedhalde - Vor Wiedergrün",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Sonnenhalde - Vor Wiedergrün",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Badischer Jakobusweg -mittlerer Teil-",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.badische-jakobusgesellschaft.de/",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Brunnacker - Kräheneck",
+    "zusatz": "1.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Wörth - Brunnacker",
+    "zusatz": "2.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Rodbrücke - Wörth",
+    "zusatz": "3.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Kräheneck - Renchen Rathaus",
+    "zusatz": "4.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Appenweier Bahnhof - Urloffen Unterführung",
+    "zusatz": "2.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Brunnacker - Urloffen Unterführung",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Urloffen Unterführung - Wörth",
+    "zusatz": "2.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Ebersweier Rundweg 2",
+    "zusatz": "6.1 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Höfe- und Historienweg Nesselried Kleine Runde",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Höfe- und Historienweg Nesselried Große Runde",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Nesselrieder Talrundweg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Beim Eichenkönig - Legelshurst Eschenweg",
+    "zusatz": "4.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Beim Eichenkönig - Durbach-Kammbach-Wannenbach Kanal",
+    "zusatz": "0.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Beim Eichenkönig - Beim Eichenkönig",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   }
+  ],
+  "Radweg": [
+   {
+    "name": "Rheintal-Weg Abschnitt 4",
+    "zusatz": "",
+    "wikipedia": "de:Rheintal-Weg",
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Literaturland BW - Radweg 11",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.literaturland-bw.de/radwege/11/",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Badischer Weinradweg - Etappe 4: Ortenau Süd",
+    "zusatz": "seit 2020, 55 km",
+    "wikipedia": null,
+    "website": "https://www.touren-schwarzwald.info/de/tour/radfahren/badischer-weinradweg-etappe-4-ortenau-sued/44529417/",
+    "tags": {
+     "route": "bicycle"
+    }
+   }
+  ]
+ }
+}

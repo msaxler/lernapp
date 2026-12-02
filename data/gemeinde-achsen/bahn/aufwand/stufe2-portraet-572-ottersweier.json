@@ -1,0 +1,51 @@
+{
+ "stufe": "stufe2-portraet",
+ "ort": "572-ottersweier",
+ "prompt": "prompt-stufe2-v0.1.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5",
+  "claude-haiku-4-5-20251001"
+ ],
+ "eingabe_zeichen": 13099,
+ "token_ein": 281558,
+ "token_aus": 10574,
+ "usage": {
+  "input_tokens": 16,
+  "cache_creation_input_tokens": 38755,
+  "cache_read_input_tokens": 242787,
+  "output_tokens": 10574,
+  "output_tokens_details": {
+   "thinking_tokens": 5646
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 38755,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 7336,
+    "cache_read_input_tokens": 43200,
+    "cache_creation_input_tokens": 2457,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2457
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 0.9853554000000002,
+ "sekunden": 121,
+ "fehler": false,
+ "zeit": "2026-12-02T03:24:35"
+}

@@ -1,21 +1,21 @@
 {
  "stufe": "extraktion",
  "ort": "96-bruchsal",
- "prompt": "prompt-stufe1-v0.6.txt",
+ "prompt": "prompt-stufe1-v0.7.txt",
  "modell_wunsch": "haiku",
  "modelle": [
   "claude-haiku-4-5-20251001"
  ],
- "eingabe_zeichen": 24370,
- "token_ein": 24777,
- "token_aus": 30777,
+ "eingabe_zeichen": 77841,
+ "token_ein": 43714,
+ "token_aus": 17704,
  "usage": {
   "input_tokens": 9,
-  "cache_creation_input_tokens": 17640,
+  "cache_creation_input_tokens": 36577,
   "cache_read_input_tokens": 7128,
-  "output_tokens": 30777,
+  "output_tokens": 17704,
   "output_tokens_details": {
-   "thinking_tokens": 18241
+   "thinking_tokens": 4229
   },
   "server_tool_use": {
    "web_search_requests": 0,
@@ -23,19 +23,19 @@
   },
   "service_tier": "standard",
   "cache_creation": {
-   "ephemeral_1h_input_tokens": 17640,
+   "ephemeral_1h_input_tokens": 36577,
    "ephemeral_5m_input_tokens": 0
   },
   "inference_geo": "not_available",
   "iterations": [
    {
     "input_tokens": 9,
-    "output_tokens": 30777,
+    "output_tokens": 17704,
     "cache_read_input_tokens": 7128,
-    "cache_creation_input_tokens": 17640,
+    "cache_creation_input_tokens": 36577,
     "cache_creation": {
      "ephemeral_5m_input_tokens": 0,
-     "ephemeral_1h_input_tokens": 17640
+     "ephemeral_1h_input_tokens": 36577
     },
     "type": "message"
    }
@@ -43,8 +43,8 @@
   "speed": "standard",
   "fallback_credit": null
  },
- "kosten_usd": 0.18988680000000002,
- "sekunden": 266,
+ "kosten_usd": 0.16239579999999998,
+ "sekunden": 115,
  "fehler": false,
- "zeit": "2026-10-12T09:29:24"
+ "zeit": "2026-12-02T05:20:29"
 }

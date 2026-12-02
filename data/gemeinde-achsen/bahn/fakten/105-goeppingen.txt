@@ -1,899 +1,912 @@
 ID: 105-goeppingen/001
 ENTITÄT: ort
 BEZEICHNUNG: Göppingen
-QUELLE: https://www.goeppingen.de/start/kennenlernen/geschichte.html | Gemeinde-Webseite
+FACETTE: LAGE | LANDSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
 EIGENSCHAFTEN:
-  besiedlung_früheste_zeitperiode: Hallstattzeit
-  grabhügel_prähistorisch_fundort: Oberholz
-  grabhügel_prähistorisch_anzahl: über 30
-  grabhügel_prähistorisch_kultur: Kelten
-  römischer_gutshof_standort: Oberhofenkirche
-  römischer_gutshof_datierung_vermutlich: Mitte 2. Jahrhundert n.Chr.
-  alamannische_besiedlung: 3.-4. Jahrhundert
-  namensgeber_vermutlich: alamannischer Fürst Geppo
-  namensgeber_genauigkeit: vermutlich
-  zugehörigkeit_ab_jahr: 1273
-  zugehörigkeit_zu: Grafen von Württemberg
-  münzstadt_ab: 1396
-  stadtwappen_beschreibung: württembergische Hirschhörner
-  sauerbrunnen_urkundlich_erwähnt_ab: 1404
-  stadtbrand_erste_erwähnung: 1425
-  stadtbrand_zweite_datum: 25. August 1782
-  stadtbrand_zweite_gebäude_zerstört_anzahl: 347
-  schloss_erbaut_zeitraum: 1556-1568
-  schloss_erbauer: Herzog Christoph von Württemberg
-  schloss_grund_herkunft: Dankbarkeit nach Heilung durch Sauerwasser
-  grundriss_klassizistisch_ab: 1782
-  grundriss_klassizistisch_veranlasser: Herzog Karl Eugen von Württemberg
-  grundriss_klassizistisch_form: schachbrettartig
-  industrialisierung_ab_wann: zweite Hälfte 19. Jahrhundert
-  eisenbahn_jahr: 1847
-  charakterisierung: Hohenstaufenstadt
-  lage: Filstal
-  wirtschaftsfunktion: bedeutendes Wirtschaftszentrum (Region Stuttgart)
-  ist_kreisstadt: false
+  lage: im Vorland der Schwäbischen Alb, mittleres Tal der Fils, teils am Hang des Höhenrückens vom Hohenstaufen zum Filstal
+  entfernung_von_stuttgart: ca. 40 km östlich
+  status: Große Kreisstadt
+  rang_im_landkreis: größte Stadt des Landkreises Göppingen
+  mittelzentrum: ja, für umliegende Gemeinden
+  verwaltungsgemeinschaften: Schlat, Wäschenbeuren, Wangen
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 1.0
 ---
 ID: 105-goeppingen/002
 ENTITÄT: ort
-BEZEICHNUNG: Jebenhausen
-ORTSTEIL_BEZUG: Jebenhausen
-QUELLE: https://www.goeppingen.de/start/erleben/juedisches+museum.html | Gemeinde-Webseite
+BEZEICHNUNG: Göppingen
+FACETTE: GESCHICHTE
+QUELLE: https://www.goeppingen.de/start/kennenlernen/geschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  eingemeindung_ab: 1939
-  eingemeindung_als: Stadtbezirk von Göppingen
-  jüdische_gemeinde_größe_19_jahrhundert: eine der größten Württembergs
-  schutzbrief_datum: 7. Juli 1777
-  schutzbrief_aussteller: Herren von Liebenstein
-  jüdische_bevölkerung_um_1850: ca. 530
-  jüdische_infrastruktur: Synagoge, Schule, rituelles Tauchbad, Friedhof
-  synagoge_jebenhausen_letzter_gottesdienst: 1899
-GUELTIG_AB: 1777
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  namensgeber: möglicherweise ein alamannischer Fürst namens Geppo
+  namensgeber_deutung: alamannische Namensgebung auf -ingen
+  erste_erwaehnungen: 1110 in Chronik, 1154 in Urkunde von König Friedrich I. Barbarossa
+  stadttitel_ab: vermutlich zweite Hälfte 12. Jahrhundert
+  stauferstammplatz: Hohenstaufen im Stadtteil
+  bedeutung_staufer: europäische Kaiser aus Stauferdynastie, namensgeber des Ortes
+  ort_attribute: Hohenstaufenstadt
+GUELTIG_AB: 1110
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
 ---
 ID: 105-goeppingen/003
-ENTITÄT: museum
-BEZEICHNUNG: Jüdisches Museum Göppingen
-ORTSTEIL_BEZUG: Jebenhausen
-QUELLE: https://www.goeppingen.de/20952448.html | Gemeinde-Webseite
+ENTITÄT: ort
+BEZEICHNUNG: Göppingen
+FACETTE: GESCHICHTE
+QUELLE: https://www.goeppingen.de/start/kennenlernen/geschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  eröffnet: 1992
-  neu_eröffnet: Januar 2019
-  trägerschaft: öffentlich
-  gebäude_vorherige_funktion: Dorfkirche Jebenhausen
-  gebäude_alter: über 500 Jahre
-  ausstellung_themenfelder: 8
-GUELTIG_AB: 1992
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  hallstattzeit_siedlungsspuren: über 30 Grabhügel im Oberholz
+  hallstattzeit_bewohner: Kelten
+  roemerzeit_fund: römischer Gutshof an heutiger Oberhofenkirche, vermutlich Mitte 2. Jahrhundert
+  alamannische_besiedelung: Mitte 1. Jahrtausend
+  fruehe_siedlungskerne: Freihof, Oberhofen, Niederhofen
+GUELTIG_AB: 800
+GUELTIG_BIS: 500
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 1.0
 ---
 ID: 105-goeppingen/004
-ENTITÄT: kirche
-BEZEICHNUNG: Dorfkirche Jebenhausen
-ORTSTEIL_BEZUG: Jebenhausen
-QUELLE: https://www.goeppingen.de/20952448.html | Gemeinde-Webseite
+ENTITÄT: ort
+BEZEICHNUNG: Göppingen
+FACETTE: GESCHICHTE
+QUELLE: https://www.goeppingen.de/start/kennenlernen/geschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  alter: über 500 Jahre
-  aufgegeben_von: evangelische Kirchengemeinde
-  aufgegeben_jahr: 1966
-  nachnutzung: Jüdisches Museum (ab 1992)
-  besonderheit_beschreibung: Zeugnis des gegenseitigen Umgangs von Juden und Christen. Enthält Deckenleuchter und Gestühl der Synagoge (Geschenk 1899). Wappendarstellungen und Epitaphien der Adelsfamilie Liebenstein
-GUELTIG_BIS: 1966
+  herrschaftswechsel: 1273 an Grafen von Württemberg
+  stadtwappen_grund: drei württembergische Hirschhörner statt staufischer Löwe
+  muenzstadt_seit: 1396
+  sauerbrunnen_erste_erwaehnung: 1404
+GUELTIG_AB: 1273
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 1.0
 ---
 ID: 105-goeppingen/005
-ENTITÄT: synagoge
-BEZEICHNUNG: Synagoge Jebenhausen
-ORTSTEIL_BEZUG: Jebenhausen
-QUELLE: https://www.goeppingen.de/20952448.html | Gemeinde-Webseite
+ENTITÄT: ort
+BEZEICHNUNG: Göppingen
+FACETTE: GESCHICHTE
+QUELLE: https://www.goeppingen.de/start/kennenlernen/geschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  schließung: 1899
-  schließung_grund: Ausstattung als Geschenk in Kirche Jebenhausen übertragen
-  ausstattung_gegeben_an: Dorfkirche Jebenhausen
-GUELTIG_BIS: 1899
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 105-goeppingen/006
-ENTITÄT: adelsfamilie
-BEZEICHNUNG: Herren von Liebenstein (Liebenstein / Ortsherrschaft)
-QUELLE: https://www.goeppingen.de/20952448.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  schutzbrief_ausstellung_an_juden: 1777
-  schutzbrief_ort: Schloss Jebenhausen
-  schloss_erbaut: 1536
-  schloss_erbauer: Freiherr Hans von Liebenstein
-  schloss_nachnutzung: Städtisches Museum (ab 1949)
-  residenzlaufzeit_jahre: über 200 Jahre
-  schloss_verkauft_an: Dr. Gottlieb Friedrich Oetinger
-  schloss_verkauft_jahr: 1781
-  schloss_verkauft_grund: Erbgang
-  badherberge_erbaut: 1610
-  badherberge_funktion: Badgebäude des Sauerbrunnenbades Jebenhausen
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 105-goeppingen/007
-ENTITÄT: museum
-BEZEICHNUNG: Dokumentationsraum für staufische Geschichte
-QUELLE: https://www.goeppingen.de/20952549.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  errichtet: 1977
-  grund_errichtung: Initiative der Stadt Göppingen, "Stauferjahr" mit Ausstellung "Die Staufer und ihre Zeit" Württembergisches Landesmuseum Stuttgart
-  ausgestaltung_ab_1977: ca. zehn Jahren je Neugestaltung
-  neugestaltung_zuletzt: 2009
-  auszeichnung: Vorbildliches Heimatmuseum
-  auszeichnung_quelle: Arbeitskreis Heimatpflege im Regierungsbezirk Stuttgart
-  auszeichnung_datum: November 2009
-GUELTIG_AB: 1977
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 105-goeppingen/008
-ENTITÄT: museum
-BEZEICHNUNG: Städtisches Museum im Storchen
-QUELLE: https://www.goeppingen.de/start/erleben/museumsgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  untergebracht_seit: 1949
-  gebäude_erbaut: 1536
-  gebäude_erbauer: Freiherr Hans von Liebenstein
-  gebäude_superlativ: ältestes Fachwerkhaus der Stadt
-  gebäude_charakterisierung: eines der reizvollsten Häuser der Göppinger Innenstadt
-  gebäude_verkauft_an: Dr. Gottlieb Friedrich Oetinger
-  gebäude_verkauft_jahr: 1781
-  gebäude_verschont_bei_stadtbrand: ja
-  stadtbrand_datum: 1782
-  stadtbrand_zerstörte_gebäude: 347
-  ausstellungsfläche: über 500 m²
-  stockwerke: 5
-  sammlung_schwerpunkte: Spielzeuge (Märklin, Schmohl), Kunsthandwerk Filstal, Kultur- und Alltagsgeschichte
-GUELTIG_AB: 1949
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 105-goeppingen/009
-ENTITÄT: verein
-BEZEICHNUNG: Göppinger Geschichts- und Altertumsverein
-QUELLE: https://www.goeppingen.de/start/erleben/museumsgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gegründet: 1925
-  aufgabe: Erforschung der Stadtgeschichte, Vorträge, Veranstaltungen, Etablierung eines "Stadt- und Bezirksmuseums"
-  museumsneugründung: 1931
-  sammlung_übergabe_an_stadt: 1949
-GUELTIG_AB: 1925
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 105-goeppingen/010
-ENTITÄT: museum
-BEZEICHNUNG: Göppinger Heimatmuseum
-QUELLE: https://www.goeppingen.de/start/erleben/museumsgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  eröffnet: 1931
-  standort_initial: Grabenstraße (ehemalige Handelsschule)
-  ausstellungsschwerpunkte: vor- und frühzeitliche Funde, Urkunden und Bilder zur Stadtgeschichte, kirchliche Kunstwerke, handwerkliche und bäuerliche Zeugnisse
-  umzug_grund: Platzmangel
-  umzug_ziel: Liebensteinisches Stadtschloss
-  umzug_ziel_erworben: 1938
-  ausfall_kriegszeit: ab 1942 Vorhaben eingestellt
-GUELTIG_AB: 1931
-GUELTIG_BIS: 1949
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 105-goeppingen/011
-ENTITÄT: schloss
-BEZEICHNUNG: Liebensteinisches Stadtschloss
-QUELLE: https://www.goeppingen.de/start/erleben/museumsgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erworben_stadt: 1938
-  erworben_grund: Museumssammlung beherbergen
-  nutzung_geplant: Heimatmuseum
-GUELTIG_AB: 1938
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 105-goeppingen/012
-ENTITÄT: person
-BEZEICHNUNG: Georg Bantel
-QUELLE: https://www.goeppingen.de/start/erleben/museumsgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  tätigkeit_erdgeschoss: Werkstatt
-  tätigkeit_erstes_stockwerk: Weinwirtschaft
-  zeitraum_tätigkeit: 1850er Jahre
-  besonderheit_beschreibung: Weinwirtschaft ohne Polizeistunde aufgrund von Adels-Privileg aus früherer Herrschaft
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.82
----
-ID: 105-goeppingen/013
-ENTITÄT: sammlung
-BEZEICHNUNG: Jurasammlung des Dr. Theodor Engel
-QUELLE: https://www.goeppingen.de/start/erleben/Museumsgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  sammler_name: Dr. Theodor Engel
-  sammler_beruf: Geologe
-  sammler_wohnort: Eislingen
-  sammler_titel: Pfarrer
-  sammler_lebensjahre: 1842-1933
-  gekauft_stadt: 1925
-  kaufpreis: 6000 Goldmark
-  exponate_anzahl: ca. 120.000
-  exponate_geographie: Belegstücke aus ganz Europa
-  exponate_inhalt: Fossilien aller erdgeschichtlichen Zeitalter
-  klassische_fundstellen: heute nicht mehr zugänglich
-  gliederung: nach Tiergruppen und Zeitabschnitten
-  nachnutzung: Städtisches Naturkundliches Museum (ab 1949)
-GUELTIG_AB: 1925
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 105-goeppingen/014
-ENTITÄT: museum
-BEZEICHNUNG: Städtisches Naturkundliches Museum (Alte Badherberge)
-ORTSTEIL_BEZUG: Jebenhausen
-QUELLE: https://www.goeppingen.de/start/erleben/Museumsgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  eröffnet: 1949
-  standort: Alte Badherberge Jebenhausen
-  grund_standortverlagerung: Platzmangel Storchen-Museum
-  sammlungen_beherbergt: Fossiliensammlung (Engel), Vogelsammlung
-GUELTIG_AB: 1949
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 105-goeppingen/015
-ENTITÄT: gebäude
-BEZEICHNUNG: Alte Badherberge (Badherberge des Sauerbrunnenbades Jebenhausen)
-ORTSTEIL_BEZUG: Jebenhausen
-QUELLE: https://www.goeppingen.de/start/erleben/Museumsgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erbaut: 1610
-  erbauer: Freiherren von Liebenstein
-  ursprüngliche_funktion: Badgebäude des Sauerbrunnenbades
-  sauwasser_funktion: Erwärmung und Trinkkuren
-  erworben_stadt: 1962
-  nachnutzung_bis_1962: Wohnzwecke
-  fachwerk_freilegung: 1970
-  nachnutzung_ab_1970: Städtisches Naturkundliches Museum
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 105-goeppingen/016
-ENTITÄT: quelle
-BEZEICHNUNG: Sauerbrunnen Jebenhausen
-ORTSTEIL_BEZUG: Jebenhausen
-QUELLE: https://www.goeppingen.de/start/erleben/Museumsgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  besonderheit_beschreibung: sprudelt noch heute in kleinem Brunnen am Museumsgebäude
-  nutzung_historisch: Erwärmung und Trinkkuren
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 105-goeppingen/017
-ENTITÄT: infrastruktur
-BEZEICHNUNG: Klärwerk Göppingen
-QUELLE: https://www.goeppingen.de/20402660.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gegründet: 1941
-  standort: Uhingen
-  betreiber_seit: 1997
-  betreiber_name: Eigenbe trieb Stadt-Entwässerung Göppingen (SEG)
-  größe_rangordnung: zu den zehn größten in Baden-Württemberg
-  leistung: Bestwerte im landesweiten Vergleich
-  kapazität_abwasser_jährlich: bis zu 20 Millionen Kubikmeter
-  erweiterung_kosten: 100 Millionen D-Mark
-  erweiterung_zeitraum: 1993-1997
-  mitarbeiter_gründungsjahr: 10
-  mitarbeiter_aktuell: über 45
-  ausbildung: regelmäßig junge Menschen
-  anschlussort_städte: Eislingen, Uhingen
-  anschlussort_gemeinden: Ottenbach, Rechberghausen, Schlat
-  anschlussort_abwasserverband_heiningen: Heiningen, Dürnau, Eschenbach, Gammelshausen
-  gremium_entscheidungsfindung: jährlich tagender gemeinsamer Ausschuss
-  kläranlagengemeinschaft_bildung_zeitraum: 1951-1982
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 105-goeppingen/018
-ENTITÄT: friedhof
-BEZEICHNUNG: Gesamtfriedhof Göppingen
-QUELLE: https://www.goeppingen.de/20238418.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  eingeweiht: 4. April 1903
-  einweihung_beschreibung: Feier als Abbild konfessioneller Eintracht mit evangelischem Dekan, katholischem Stadtpfarrer und Rabbiner
-  standort_vorher: Oberhofenkirche
-  standort_neu: Straße nach Hohenstaufen
-  architekten: Eisenlohr und Weigle (Stuttgart)
-  architektur_stil: neoromanisch
-  gebäude_eingangsportal_mit_wärterhaus: ja
-  gebäude_friedhofskapelle: ja
-  gebäude_leichenhaus: ja
-  krematorium_hinzugefügt: 1911
-  krematorium_superlativ: zu den früheren Krematoriumsbauten Deutschlands
-  krematorium_grund_verein: Verein für Feuerbestattung (gegründet 1894, Göppingen)
-  krematorium_deutung: Kulturfortschritt im Bestattungswesen
-  jüdische_abteilung: ja
-  grabstätte_charakterisierung: parkartig konzipiert
-  grabmale_auswahl: Jugendstil, Stil der Neuen Sachlichkeit (1920er)
-  gedenkstätten_beschreibung: Stadt- und kulturgeschichtliche Orte
-GUELTIG_AB: 1903
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 105-goeppingen/019
-ENTITÄT: verein
-BEZEICHNUNG: Verein für Feuerbestattung
-QUELLE: https://www.goeppingen.de/20238418.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gegründet: 1894
-  standort: Göppingen
-  betätigung: Förderung der Kremation als Kulturfortschritt
-GUELTIG_AB: 1894
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 105-goeppingen/020
-ENTITÄT: grabkapelle
-BEZEICHNUNG: Grabkapelle der Familie Seefrid
-QUELLE: https://www.goeppingen.de/20238418.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erbaut: 1908
-  architektur_stil: klassizistisch Mausoleum mit Säulenportikus
-  charakterisierung: beeindruckend
-GUELTIG_AB: 1908
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 105-goeppingen/021
-ENTITÄT: denkmal
-BEZEICHNUNG: Doppelkreuz Ehrenfriedhof
-QUELLE: https://www.goeppingen.de/20238418.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  errichtet: 1930
-  widmung: Soldaten des Ersten Weltkriegs (in Göppinger Lazarett verstorben)
-GUELTIG_AB: 1930
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 105-goeppingen/022
-ENTITÄT: denkmal
-BEZEICHNUNG: Pietà-Skulptur (Kriegerdenkmal)
-QUELLE: https://www.goeppingen.de/20238418.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  künstler: Jakob Wilhelm Fehrle
-  errichtet: 1930
-  widmung: gefallene und in fremder Erde ruhende Göppinger Soldaten Ersten Weltkriegs
-  ursprünglicher_standort: Oberhofenfriedhof
-  versetzung_grund: Nationalsozialistische Machthaber bauten sie ab und stellten sie vor neuen Friedhof auf (Hoffnung geringere Beachtung)
-  neuer_standort: Neuer Gesamtfriedhof (seitlich Haupteingang)
-GUELTIG_AB: 1930
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 105-goeppingen/023
-ENTITÄT: denkmal
-BEZEICHNUNG: Kriegsdenkmal Zweiter Weltkrieg
-QUELLE: https://www.goeppingen.de/20238418.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  künstler: Eugen Schwab
-  widmung: Opfer Zweiter Weltkriegs (inkl. Luftangriffe März/April 1945)
-  gestaltung: Gedenkstein als Mittelpunkt Gräberfeld mit einfachen Steinkreuzen
-  gedenkfeier: jährlich Volkstrauertag seit 1954
-GUELTIG_AB: 1945
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 105-goeppingen/024
-ENTITÄT: gedenkstein
-BEZEICHNUNG: Gedenkstein jüdisches Gräberfeld
-QUELLE: https://www.goeppingen.de/20238418.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  errichtet: 1953
-  errichter: Israelitische Kultusvertretung Württemberg-Hohenzollern
-  widmung: im Holocaust ermordete Mitglieder der Göppinger Gemeinde
-GUELTIG_AB: 1953
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 105-goeppingen/025
-ENTITÄT: musikschule
-BEZEICHNUNG: Städtische Jugendmusikschule Göppingen
-QUELLE: https://www.goeppingen.de/start/lernen/Historie.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gegründet: 1972
-  gründer: Oberbürgermeister Dr. Herbert König
-  grund_gründung: Bildungsreform Bundesrepublik Deutschland
-  schulgebäude_name: Haus Illig
-  schüler_anzahl: über 2.620
-  lehrkräfte_anzahl: 54
-  angebot: qualitätsvoller Unterricht, Ensemblearbeit, internationale Jugendbegegnungen
-  reputation: bundesweit und international hervorragende Ruf
-  charakterisierung: Erfolgsmodell kultureller Jugendbildung
-GUELTIG_AB: 1972
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 105-goeppingen/026
-ENTITÄT: fest
-BEZEICHNUNG: Göppinger Maientag
-QUELLE: https://www.goeppingen.de/start/erleben/historie.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ursprung_datum: 11. August 1650
-  ursprung_grund: Dankesfest für Frieden nach Dreißigjährigem Krieg
-  ursprung_anlass_historisch: Westfälischer Frieden Oktober 1648, Augsburger Religionsfrieden bekräftigt
-  häufigkeit_historisch: über 300 Mal gefeiert (mit Unterbrechungen in Kriegen und Notzeiten)
-  tradition_kontinuität: bis in die heutige Zeit fortgesetzt
-  tradition_wendung_zeitpunkt: Ende 17. Jahrhundert von Friedensfest zu Kinder- und Volksfest
-  besonderheit_musik: Prüfung der Schulkinder in Instrumental- und Vokalmusik (ab Ende 17. Jahrhundert, Daniel Speer)
-  turngemeinde_gründung_maientag: 1844 (Ludwig Schaller)
-  wechsel_festplätze: Große Viehweide, Gartengelände Sonnenwirt (ab 1835), Maienwasen (1858), Schützenkeller (1920er), Goetheplatz/Adolf-Hitler-Platz (ab 1933), Freibad (1947), Bodenfeldschule (1954), Turnerschaftsstadion (1955), Jahnsportplatz (1957), Nordring/Schockensee (1958)
-  hohenstaufenhalle_integration: Maientag seit Hohenstaufenhalle-Errichtung mittenin Festgeschehen
-  drittes_reich_absage: 1932 aufgrund wirtschaftlicher Not
-  drittes_reich_wiederaufnahme: 1933 von NS-Regime propagandistisch ausgerichtet
-  drittes_reich_entfremdung: 1936 Ausschluss jüdischer Kinder, 1939 Ersetzung Gottesdienste durch NS-Morgenfeier
-  wiederbeginn: 7. Februar 1947 Gründung Maientagskommission, 9. Juni 1947 Festbeginn
-GUELTIG_AB: 1650
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 105-goeppingen/027
-ENTITÄT: ereignis
-BEZEICHNUNG: Dreißigjähriger Krieg
-QUELLE: https://www.goeppingen.de/start/erleben/historie.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zeitraum: 1618-1648
-  auslöser: Prager Fenstersturz Mai 1618
-  konflikt_initial: Glaubenskrieg zwischen protestantischen Ständen Böhmens und katholischen Habsburgern
-  konflikt_später: Machtrivalität Habsburg-Frankreich
-  auswirkung_deutschland_bevölkerungsverlust: ca. 7 Millionen Menschen
-  auswirkung_deutschland_bevölkerungsquote: auf fast die Hälfte reduziert
-  auswirkung_göppingen_belagerung: ja
-  auswirkung_göppingen_bevölkerung_vor: ca. 3.000 (um 1600)
-  auswirkung_göppingen_bevölkerung_nach: unter 1.700
-  auswirkung_göppingen_leiden: Inflation, Preiswucher, Quartierkosten für Truppen, Pest
+  dreiissigjähriger_krieg: schwere Zerstörung, Belagerung 1634
+  einwohnerrueckgang_kriegszeit: von ca. 3000 (um 1600) auf unter 1700
+  kriegstote_1634_1635: fast 1600
+  kriegsfolgen: Hunger, Pest, Plünderung, Besatzung durch Österreich und Schweden
 GUELTIG_AB: 1618
 GUELTIG_BIS: 1648
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 1.0
 ---
-ID: 105-goeppingen/028
-ENTITÄT: ereignis
-BEZEICHNUNG: Schlacht bei Nördlingen
-QUELLE: https://www.goeppingen.de/start/erleben/historie.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  datum: April 1634
-  sieger: kaiserliche Truppen
-  folge_göppingen_besetzung: 4. September 1634
-  folge_göppingen_plünderung: 24 Stunden
-  folge_göppingen_herscher_wechsel: unter Erzherzogin Claudia von Tirol
-  folge_göppingen_religionsdruck: Forderung zum Bekenntnis zum katholischen Glauben (Widerstand durch Bürger)
-GUELTIG_AB: 1634
-GUELTIG_BIS: 1648
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 105-goeppingen/029
+ID: 105-goeppingen/006
 ENTITÄT: ort
-BEZEICHNUNG: Festplatz Maienwasen
-QUELLE: https://www.goeppingen.de/start/erleben/historie.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  etabliert: 1858
-  standort: zwischen Großeislinger Straße und Bahntrasse (heute Städtischer Betriebshof)
-  form: langgestreckte Fläche
-  vergnügungspark: Schaukel, mehrere Wurst-Schnappes-Stationen, Kletterbäume (ca. 100 Jahre zurück)
-  wirte_ausschank_system: öffentlicher Aufstreich-Versteigerung
-  vereine_geselligkeit: Liederkranz, Sängerbund, Turnerbund, Militärverein, Museum, Turngemeinde, Turnclub Frisch Auf, Kaufmännischer Verein
-  armenfürsorge: Armentische
-  verlassen: 1920er Jahre
-  verlassen_grund: Bahnbauten und Industriegleise zu klein
-GUELTIG_AB: 1858
-GUELTIG_BIS: 1920
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 105-goeppingen/030
-ENTITÄT: burg
-BEZEICHNUNG: Hohenstaufen
+BEZEICHNUNG: Göppingen
+FACETTE: GESCHICHTE
 QUELLE: https://www.goeppingen.de/start/kennenlernen/geschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  besitzergeschichte: Staufer-Stammsitz
-  charakterisierung: Hausberg Göppingens
-  historische_träger: Kaiser Friedrich I. (Barbarossa), Kaiser Friedrich II.
-  träger_charakterisierung: europäisch denkende Kaiser mit Ideen zu Beginn 3. Jahrtausends noch aktuell
-  namensgeber_funktion: Ort verdankt den Staufern seinen Namen
+  stadtbrand_1425: erster verheerender Stadtbrand, nur ein Haus überstanden
+  stadtbrand_1782: zweiter verheerender Brand am 25. August, Stadt fast völlig zerstört
+  wiederaufbau_1782: klassizistischer Schachbrettgrundriss, Auftrag von Herzog Carl Eugen
+  wiederaufbau_architektur_prägung: klassizistischer Grundriss prägt bis heute die Innenstadt
+GUELTIG_AB: 1425
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 1.0
 ---
-ID: 105-goeppingen/031
-ENTITÄT: person
-BEZEICHNUNG: Herzog Christoph von Württemberg
+ID: 105-goeppingen/007
+ENTITÄT: ort
+BEZEICHNUNG: Göppingen
+FACETTE: WIRTSCHAFT | ALLTAG
 QUELLE: https://www.goeppingen.de/start/kennenlernen/geschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ereignis: Heilung durch Sauerwasser Göppingen
-  heilung_vermutliche_ursache: Vergiftung französischer Hof
-  dankesgeste: Schloss-Erbau 1556-1568
+  industrialisierungsbeginn: Ende 18. Jahrhundert
+  industrialisierung_intensivierung: 1847 mit Eisenbahn
+  industriezeitalter_rang: eine der führenden Industriestädte im Königreich Württemberg im 19. Jahrhundert
+  industriebranchen: Textil, Metall, Maschinenbau
+  praegende_unternehmen: Boehringer, Märklin, Schuler mit Weltruf
+GUELTIG_AB: 1847
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 1.0
 ---
-ID: 105-goeppingen/032
-ENTITÄT: person
-BEZEICHNUNG: Herzog Karl Eugen von Württemberg
+ID: 105-goeppingen/008
+ENTITÄT: ort
+BEZEICHNUNG: Göppingen
+FACETTE: GESCHICHTE
 QUELLE: https://www.goeppingen.de/start/kennenlernen/geschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  aktion: Wiederaufbau-Befehl nach Stadtbrand 1782
-  timing: in der Brandnacht von Hohenheimer Schloss nach Göppingen
-  befehl_inhalt: unverzüglicher Wiederaufbau
-  reformfolge: klassizistischer schachbrettartiger Grundriss (prägt Innenstadt bis heute)
+  luftangriff_1945: 1. März 1945, nahezu 300 Einwohner getötet, 212 Gebäude zerstört
+  einwohnermarke_20000: 1901 überschritten
+  unmittelbare_kreisstadt_seit: 1948
+  große_kreisstadt_seit: 1. April 1956
+GUELTIG_AB: 1945
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 1.0
 ---
-ID: 105-goeppingen/033
-ENTITÄT: archiv
-BEZEICHNUNG: Stadtarchiv Göppingen
-QUELLE: https://www.goeppingen.de/start/erleben/archivgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ersterwähnung: 1586
-  ersterwähnung_dokument: Verzeichnis "Registratur über des Spitals zu Göppingen Brieff"
-  provenienz: Spital und Stadt- und Amtsschreiberei
-  brände_verluste: Stadtbrand 1782
-  rettung_akteur: Stadtschreiber Karl Friedrich Knoer
-  rettung_ergebnis: Großteil der Bestände gerettet, Urkundenüberlieferung ab 1318 erhalten, Teile der Rechnungen und Inventuren verbrannt
-  raumzuweisung: 1785/86 Rathaus Erdgeschoss
-  ordnungsleitung_1928: Oberlehrer Wilhelm Scheuthle (plötzlicher Tod im selben Jahr)
-  ordnungsleitung_nachfolger: Karl Kirschmer
-  archivbestände_umfang: ca. 300 lfd. Meter
-  hauptamtliche_besetzung: 1955
-  hauptamtliche_erster: Manfred Akermann
-  leiter_1974: Dr. Dieter Kauß
-  leiter_1983: Dr. Karl-Heinz Rueß
-  leiter_ab_2020: Dr. Dominik Gerd Sieber
-  umzug: 1983/84 zum "Alter Kasten"
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 105-goeppingen/034
-ENTITÄT: gebäude
-BEZEICHNUNG: Alter Kasten
-QUELLE: https://www.goeppingen.de/start/erleben/archivgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erbauer: Christoph von Degenfeld (Obervogt Göppingen)
-  erbaut_zeitraum: ca. 1570
-  ursprüngliche_funktion: Stadtresidenz
-  umwandlung: 1707 zu Fruchtkasten (mit Nachbarhaus)
-  fruchtkasten_funktion: Verwaltung Oberhofen-Stiftsverwaltung
-  nutzung_schulisch: ab 19. Jahrhundert
-  nachnutzung_aktuell: Stadtarchiv und Vertriebenenstuben
-  umzug_archiv: 1983/84
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 105-goeppingen/035
-ENTITÄT: person
-BEZEICHNUNG: Bürgermeister Laichinger (Elias Laichinger)
-QUELLE: https://www.goeppingen.de/start/erleben/historie.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zeitdokumentist: Tagebuch-artige Chronik Dreißigjähriger Krieg und Friedensfest 1650
-  ereignis_1634: Belagerung und Plünderung Göppingens durch kaiserliche Truppen
-  ereignis_1650: Erstes Friedens- und Dankfest nach Krieg
-  festbeschreibung_1650: detaillierte Chronik-Aufzeichnung
-  festbeschreibung_inhalt: Gottesdienst, Prozession mit ca. 300 Kindern in weißen Hemden und grünen Kränzen, Zweige in Händen, Sterne-Brote für Kinder, Schüsse von Thurm und Thoren
-  festtradition_1659: Schulkinder in Mayen geführt, Herren geistliche und weltliche Herrschaften anwesend
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 105-goeppingen/036
-ENTITÄT: person
-BEZEICHNUNG: Daniel Speer
-QUELLE: https://www.goeppingen.de/start/erleben/historie.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  tätigkeit: Musiker und Lehrer
-  innovation_maientag: Prüfung der Schulkinder in Instrumental- und Vokalmusik
-  belohnung_beste: Schreibpapier und Federkiele
-  zeitraum_innovation: Ende 17. Jahrhundert
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 105-goeppingen/037
-ENTITÄT: person
-BEZEICHNUNG: Ludwig Schaller
-QUELLE: https://www.goeppingen.de/start/erleben/historie.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gründer: Göppinger Turngemeinde
-  gründungsereignis: Maientag 1844
-  gründungsanlass: Probe seiner Turnkunst beim Maientag
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 105-goeppingen/038
-ENTITÄT: person
-BEZEICHNUNG: Dr. Theodor Engel
-QUELLE: https://www.goeppingen.de/start/erleben/Museumsgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beruf: Geologe
-  titel: Pfarrer
-  wohnort: Eislingen
-  lebensjahre: 1842-1933
-  sammlung: Jurasammlung mit ca. 120.000 Exponaten
-  sammlung_inhalt: Fossilien aller erdgeschichtlichen Zeitalter
-  sammlung_geografische_herkunft: ganz Europa
-  sammlung_methode: Exkursionen, Tausch, Zukauf
-  sammlung_wissenschaftlicher_wert: Belegstücke von klassischen Fundstellen (heute nicht mehr zugänglich)
-  sammlung_gliederung: nach Tiergruppen und Zeitabschnitten
-  sammlung_gekauft_stadt: 1925
-  sammlung_kaufpreis: 6000 Goldmark
-  sammlung_nachnutzung: Städtisches Naturkundliches Museum (ab 1949, teilweise bereits 1931 Heimatmuseum)
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 105-goeppingen/039
-ENTITÄT: person
-BEZEICHNUNG: Dr. Gottlieb Friedrich Oetinger
-QUELLE: https://www.goeppingen.de/start/erleben/museumsgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  titel: Amtsarzt
-  haus_kauf: 1781
-  haus_herkunft: Liebenstein-Residenz (Storchen-Gebäude)
-  glück_stadtbrand: Haus 1782 bei Stadtbrand verschont (347 Gebäude zerstört)
-  weiterverkauf: 1806 durch Witwe
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 105-goeppingen/040
-ENTITÄT: person
-BEZEICHNUNG: Karl Friedrich Knoer
-QUELLE: https://www.goeppingen.de/start/erleben/archivgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  titel: Stadtschreiber
-  aktion: beherztes Eingreifen bei Stadtbrand 1782
-  rettung_ergebnis: Großteil Archivbestände in Sicherheit gebracht
-  rettung_verlust: mangels Transportmöglichkeiten Teile der Rechnungen und Inventuren verbrannt
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 105-goeppingen/041
-ENTITÄT: person
-BEZEICHNUNG: Dr. Herbert König
-QUELLE: https://www.goeppingen.de/start/lernen/Historie.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  titel: Oberbürgermeister
-  gründung: Städtische Jugendmusikschule Göppingen
-  gründungsjahr: 1972
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 105-goeppingen/042
-ENTITÄT: person
-BEZEICHNUNG: Wilhelm Scheuthle
-QUELLE: https://www.goeppingen.de/start/erleben/archivgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  titel: Oberlehrer a.D.
-  auftrag: Neuordnung Stadtarchiv
-  auftrag_jahr: 1928
-  tod: plötzlich 1928
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 105-goeppingen/043
-ENTITÄT: person
-BEZEICHNUNG: Karl Kirschmer
-QUELLE: https://www.goeppingen.de/start/erleben/archivgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  nachfolger: Wilhelm Scheuthle
-  aufgabe: Neuordnung Stadtarchiv mit großem Engagement
-  leistung: Auflistung ca. 300 lfd. Meter Bestände für "Württembergische Archivinventare"
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 105-goeppingen/044
-ENTITÄT: person
-BEZEICHNUNG: Manfred Akermann
-QUELLE: https://www.goeppingen.de/start/erleben/archivgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  position: Stadtarchiv Leiter
-  erster_hauptamtlicher: ja
-  anstellung: 1955
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 105-goeppingen/045
-ENTITÄT: person
-BEZEICHNUNG: Jakob Wilhelm Fehrle
+ID: 105-goeppingen/009
+ENTITÄT: friedhof
+BEZEICHNUNG: Friedhof Göppingen (Gesamtfriedhof)
+FACETTE: GESCHICHTE | ALLTAG
 QUELLE: https://www.goeppingen.de/20238418.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  künstler_typ: Bildhauer
-  werk: Pietà-Skulptur (Kriegerdenkmal)
-  werk_jahr: 1930
-  werk_widmung: gefallene und in fremder Erde ruhende Göppinger Soldaten Weltkrieg I
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
+  neuanlage_grund: Industrialisierung führte zu Einwohnerwachstum, alter Oberhofenfriedhof zu klein
+  diskussion_erstnennnung: 1887 im Gemeinderat
+  standort: außerhalb des Stadtgebiets an der Straße nach Hohenstaufen
+  einweihung_datum: 4. April 1903
+  einweihung_charakter: konfessionelle Eintracht - Dekan, Pfarrer, Rabbiner beteiligt
+  architekten: Eisenlohr und Weigle aus Stuttgart, neoromanischer Stil
+  bauwerke_gebäudegruppe: Eingangsportal, Friedhofswärterhaus, Friedhofskapelle, Leichenhaus
+  krematorium_hinzufuegung: 1911
+  krematorium_bedeutung: zu den früheren Krematoriumsbauten Deutschlands
+  krematorium_initiator: Verein für Feuerbestattung gegründet 1894
+  gräber_charakteristik: Grabmale aus fast allen Epochen, Jugendstil, Neue Sachlichkeit 1920er
+  seefrid_grabkapelle: klassizistisches Mausoleum mit Säulenportikus von 1908
+  gedenkstaetten: Doppelkreuz vor Ehrenfriedhof für WWI-Opfer (1930), Kriegsdenkmal für WWII von Eugen Schwab, Gedenkstein für Holocaust-Opfer (1953)
+GUELTIG_AB: 1903
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
 ---
-ID: 105-goeppingen/046
-ENTITÄT: person
-BEZEICHNUNG: Eugen Schwab
-QUELLE: https://www.goeppingen.de/20238418.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  künstler_typ: Bildhauer
-  werk: Kriegsdenkmal Zweiter Weltkrieg
-  werk_widmung: Opfer Zweiter Weltkrieg
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 105-goeppingen/047
-ENTITÄT: person
-BEZEICHNUNG: Christoph Kleemann
+ID: 105-goeppingen/010
+ENTITÄT: museum
+BEZEICHNUNG: Museum im Storchen
+FACETTE: KULTUR | FREIZEIT
 QUELLE: https://www.goeppingen.de/start/erleben/museum+im+storchen.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  künstler_typ: Maler
-  werk: Gemälde des von Stadtbrand 1782 zerstörten Göppingen
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.82
----
-ID: 105-goeppingen/048
-ENTITÄT: person
-BEZEICHNUNG: Dr. Aron Tänzer
-QUELLE: https://www.goeppingen.de/start/erleben/juedisches+museum.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  titel: Rabbiner
-  kategorie: wohl wichtigster Rabbiner der Stadtgeschichte
-  wohnhaus: Rabbiner-Tänzer-Haus (zw. Freihof-Gymnasium und Uhland-Schulen)
-  wohnzeitraum: 1907-1937 (unterbrochen durch Weltkrieg I)
-  feldrabbiner_dienst: Weltkrieg I
-  familienstand: verheiratet
-  kinder_anzahl: 6
-  tod_datum: 26. Februar 1937
-  wohnhaus_nachbarschaft: Synagoge (niedergebrannt 1938 Pogromnacht)
-  aktivitäten_leihbibliothek: Gründung, Leitung (ca. 20 Jahre)
-  aktivitäten_leihbibliothek_erste: erste in Göppingen
-  aktivitäten_vorträge: gut besuchte, z.B. Goethe "Faust", Nietzsche "Zarathustra"
-  aktivitäten_vorträge_kontext: Verein für Kunst und Wissenschaft (gegründet 1919)
-  aktivitäten_forschung: Geschichte der Juden in Jebenhausen und Göppingen
-  forschung_publikation: Buch 1927
-  aktivitäten_literatur: 3 Bühnenstücke (1 unvollendet)
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 105-goeppingen/049
-ENTITÄT: person
-BEZEICHNUNG: Bertha Tänzer (Witwe Aron Tänzer)
-QUELLE: https://www.goeppingen.de/start/erleben/juedisches+museum.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  tod: 1943 (Deportation/Verfolgung in NS-Zeit)
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 105-goeppingen/050
-ENTITÄT: person
-BEZEICHNUNG: Inge Auerbacher
-QUELLE: https://www.goeppingen.de/start/erleben/juedisches+museum.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ereignis: Überlebende KZ Theresienstadt
-  deportation_datum: August 1942
-  überlebung_art: mit Eltern durch Glück
+  gebaeude_ursprung: 1536 erbaut von Freiherren Hans von Liebenstein
+  gebaeude_alter_bezeichnung: ältestes Fachwerkhaus der Stadt
+  gebaeude_charakter: Adelsresidenz, beeindruckende Aura, unübersehbares und reizvolles Haus
+  liebensteiner_wohnzeit: über zweihundert Jahre, bis 1781
+  verkauf_1781: an Amtsarzt Dr. Gottlieb Friedrich Oetinger
+  stadtbrand_1782_schutz: von der Feuersbrunst verschont
+  betriebshistorie_1850er: Werkstatt und Weinwirtschaft ohne Polizeistunde
+  museum_geschichte_gesellschaft: 1925 Gründung Geschichts- und Altertumsverein
+  heimatmuseum_1931: 1. Eröffnung als Stadt- und Bezirksmuseum in der Grabenstraße
+  ausstellungsschwerpunkte_1931: vor- und frühzeitliche Funde, Urkunden, Bilder zur Stadtgeschichte, kirchliche Kunstwerke, handwerkliche und bäuerliche Zeugnisse
+  liebenstein_stadtschloss_1938: Stadt erwarb ehemaliges Liebensteinisches Stadtschloss
+  oeffnung_storchen_1949: 3. Juli 1949, erste Museumsnchiöpfung nach Krieg in Württemberg
+  bestandsuebereignung: 3 Monate nach Oeffnung übereignete Verein seine Bestände der Stadt
+  ausstellung_flaeche: über 500 m²
+  dauerausstellung_inhalte: spannende Geschichte Stadt Göppingen, Spielzeuge von Märklin und Schmohl, Namensgeber-Rätsel, Kunstwerke, Kunsthandwerk Filstal, Alltags- und Kulturgeschichte
+  ausstellung_etagen: fünf Stockwerke
+  ausstellung_zeitbogen: frühe Siedlungsspuren bis Notzeit nach WWII
+  schwerpunkt_ausstellung: Personen und ihre Ideen
+  interaktive_elemente: ja
+  entdeckerstationen: ja, für junge Besucher
+GUELTIG_AB: 1949
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 1.0
 ---
-ID: 105-goeppingen/051
-ENTITÄT: person
-BEZEICHNUNG: Obervogt Christoph von Degenfeld
+ID: 105-goeppingen/011
+ENTITÄT: museum
+BEZEICHNUNG: Naturkundliches Museum (Städtisches Naturkundliches Museum)
+FACETTE: KULTUR | FREIZEIT
+QUELLE: https://www.goeppingen.de/start/erleben/Museumsgeschichte.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gebaeude_ursprung: 1610 als Badherberge des Sauerbrunnenbades Jebenhausen erbaut von Freiherren von Liebenstein
+  gebaeude_ursprung_funktion: Kurgäste badeten im erwärmten Sauerwasser oder absolvierten Trinkkuren
+  sauerwasser_quelle: sprudelt heute noch in kleinem Brunnen am Museumsgebäude
+  ankauf_stadt: 1962 erworben von Stadt Göppingen
+  fachwerk_freilegung: 1970
+  museum_gruendung: neugegründet nach WWII
+  museum_gruendung_grund: Platzmangel im Storchen - Fossilien und Vogelsammlung ausgelagert
+  sammlung_herkunft: Jurasammlung des Geologen und Pfarrers Dr. Theodor Engel (1842-1933)
+  sammlung_ankauf: 1925 für 6000 Goldmark
+  sammlung_groesse: ca. 120.000 Exponate
+  sammlung_inhalt: Fossilien aus ganz Europa, alle erdgeschichtlichen Zeitalter, Belegstücke von klassischen Fundstellen
+  vogelsammlung: ja
+GUELTIG_AB: 1970
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/012
+ENTITÄT: museum
+BEZEICHNUNG: Jüdisches Museum Göppingen
+FACETTE: KULTUR | FREIZEIT | GESCHICHTE
+QUELLE: https://www.goeppingen.de/20952448.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gebaeude: ehemalige Dorfkirche von Jebenhausen
+  gebaeude_alter: über 500 Jahre alt
+  kirche_aufgabe: 1966 von evangelischer Kirchengemeinde aufgegeben
+  kirche_besonderheit: historischer gegenseitiger Umgang von Juden und Christen, Vergoldete Deckenleuchter und Gestühl der Synagoge (nach 1899) an Kirche geschenkt
+  kirche_ortsherrschaft: Wappendarstellungen und Epitaphien von Liebenstein
+  museum_gruendung: 1992 eröffnet
+  museum_gruendung_grund: städtische Initiative, öffentliche Trägerschaft
+  wiedereroeffnung: Januar 2019
+  ausstellung_konzeption: Team von Archiv und Museen Stadt Göppingen
+  ausstellung_gestaltung: Ranger Design Stuttgart
+  ausstellung_inhalt: Geschichte der Juden in Jebenhausen und Göppingen
+GUELTIG_AB: 1992
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/013
+ENTITÄT: museum
+BEZEICHNUNG: Dokumentationsraum für staufische Geschichte
+FACETTE: KULTUR | FREIZEIT | GESCHICHTE
+QUELLE: https://www.goeppingen.de/20952549.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung_initiative: Stadt Göppingen
+  gruendung_jahr: 1977
+  gruendung_anlass: Stauferjahr - Ausstellung "Die Staufer und ihre Zeit" im Württembergischen Landesmuseum Stuttgart
+  ausstellung_neugestaltungen: alle ca. zehn Jahre
+  letzte_neugestaltung: 2009
+  ausstellung_konzeption_aktuell: Team Archiv und Museen Stadt Göppingen
+  ausstellung_gestaltung_aktuell: Büro Ranger Design Stuttgart
+  auszeichnung: November 2009 als "Vorbildliches Heimatmuseum" vom Arbeitskreis Heimatpflege
+GUELTIG_AB: 1977
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/014
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Klärwerk Göppingen
+FACETTE: INFRA
+QUELLE: https://www.goeppingen.de/20402660.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung_jahr: 1941
+  gruendung_alter_in_2024: 83 Jahre
+  betriebstag: unter städtischem Eigenbetrrieb Stadt-Entwässerung Göppingen (SEG) seit 1997
+  standort: in Uhingen
+  rang_baden_wuerttemberg: zu den zehn größten Kläranlagen in Baden-Württemberg
+  leistung: Bestwerte im landesweiten Vergleich
+  angeschlossene_orte: Eislingen, Uhingen, Gemeinden Ottenbach, Rechberghausen, Schlat
+  abwasserverband_heiningen: Gemeinde Heiningen, Dürnau, Eschenbach, Gammelshausen
+  verband_gruendung: 1951-1982
+  modernisierung_1993_1997: 100 Millionen D-Mark, Erweiterung und Modernisierung
+  abwassermenge_jaehrlich: bis zu 20 Millionen Kubikmeter
+  bestaetigung_gruendung: 10 Mitarbeiter
+  bestaetigung_nach_modernisierung: mehr als 45 Mitarbeiter
+  ausbildung: regelmäßig junge Menschen
+GUELTIG_AB: 1941
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/015
+ENTITÄT: burg_denkmal
+BEZEICHNUNG: Burgruine Hohenstaufen
+FACETTE: LAGE | GESCHICHTE | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  hausburg: Stammsitz der staufischen Familie
+  bauzeit: zweite Hälfte 11. Jahrhundert
+  zerstoerung: 1525
+  ortsteil_lage: Stadtteil Hohenstaufen
+  hausberg: Göppingens Hausberg
+  stadtkrone: Bezeichnung als "Stadtkrone"
+  familienverbindung: staufische Kaisergeschichte, europäische Kaiser
+GUELTIG_AB: 1050
+GUELTIG_BIS: 1525
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/016
+ENTITÄT: kirche
+BEZEICHNUNG: Oberhofenkirche (Stiftskirche St. Martin und Maria)
+FACETTE: GESCHICHTE | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  standort_grund: historischer Boden mit römischer Villa und frühmittelalterlichen Vorgängerbauten
+  archaeologische_nachweise: römische Villa, frühmittelalterliche Vorgängerbauten, spätromanische Basilika
+  baubeginn: 1436 außerhalb Stadtmauern
+  bauplanungen_urspruenglich: Dreischiffigkeit nicht verwirklicht
+  architektureinfluesse: Ulmer Schule
+  ausbauten: Turmbau, Holzempore (1853)
+  nutzung_reformationszeit: vorwiegend Begräbniskirche, teilweise profan
+  nutzung_ab_1902: wieder Gemeindekirche
+  kunstwerke_chor: Wandgemälde 1449
+  kunstwerke_querhaus: Wandgemälde mit ältester Ansicht Hohenstaufen 1470
+  kunstwerke_chorgestueel: 1500
+  kunstwerke_kruzifix: geschnitzt ca. 1520
+  glaskuenstler: Walter Kohler (1938 Mittelfenster), Wolf-Dieter Kohler (1983 Seitenfenster)
+  nebenkapelle: Chor Marienkapelle 1410, heute Heiligkreuz-Kapelle für Andachten und Kunstpräsentation
+  stauferstele: seit 2012, erinnert an Friedrich I. Barbarossa Göppingen-Aufenthalt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/017
+ENTITÄT: kirche
+BEZEICHNUNG: Stadtkirche Göppingen
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  bau_zeitraum: 1618-1619
+  architekt: Heinrich Schickhardt
+  bauform: Querkirche
+  besonderheit_dach: vierstöckige Fruchtschütte im extrem weit gespannten Dach
+  superlativ: größte protestantische Renaissancekirche in Europa
+  originale_sitzplaetze: ursprünglich weit über 1600
+  kanzel_ausrichtung: 1782 Umbau zu Längsorientierung auf Kanzel
+  kirchturm: 1845 neuromanischer Turm (Ersatz für baufällig)
+  innenraum_fassung: Kombination Barockemporenanlage und Jugendstil-Elemente Anfang 20. Jahrhundert
+  renovierung: 1976
+  nutzung: Gottesdienste, Konzerte, kreative Veranstaltungen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/018
+ENTITÄT: schloss
+BEZEICHNUNG: Göppinger Schloss
+FACETTE: GESCHICHTE | KULTUR | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  bauform: vierflügeliger Renaissancebau
+  bauzeit: 1555-1568
+  architekten: Aberlin Tretsch und Blasius Berwart
+  fassade_umbau: 18. Jahrhundert stark verändert
+  dachtuerme_erhalten: drei von vier Treppentürmen
+  haupttreppe: Rebenstiege, 1562 erbaut, reiche Pflanzen- und Tierreliefs, Mischung Renaissance-Gotik
+  baugrund_historia: auf Initiative und unter Auftrag von Herzog Christoph
+  baugrund_grund: Christoph Heilung nach möglicher Vergiftung durch Sauerwasser, aus Dankbarkeit
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/019
+ENTITÄT: gebaeude
+BEZEICHNUNG: Marstall (Herzoglicher Marstall)
+FACETTE: GESCHICHTE | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  lage: unmittelbare Nähe des Schlosses
+  bauform: Fachwerkbau
+  entstehung: Mitte 16. Jahrhundert
+  architekturelement: Spitzbogenportale mit gotischen Elementen
+  brunnen: Marstallbrunnen neuen Datums von Bildhauer Fritz Nuss (in Göppingen geboren)
+  nutzung_modern: Jugendarrestanstalt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/020
+ENTITÄT: gebaeude
+BEZEICHNUNG: Rathaus Göppingen
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  bauform: zweiflügeliger klassizistischer Bau
+  baujahr: 1785
+  auftrag: Herzog Carl Eugen von Württemberg
+  sanierung: grundlegende Sanierung 2001
+GUELTIG_AB: 1785
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/021
+ENTITÄT: gebaeude
+BEZEICHNUNG: Adelberger Kornhaus
+FACETTE: KULTUR | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  fertigstellung: 1514
+  bedeutung: eines der wenigen noch erhaltenen mittelalterlichen Gebäude der Stadt
+  nutzung_ab_1981: Stadtbibliothek
+  inschrift: lateinisch, Absicht zur Aufbewahrung Früchte und Schutz Brüder vor Hunger
+  erbauer: Abt Leonhard Dürr
+GUELTIG_AB: 1514
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/022
+ENTITÄT: gebaeude
+BEZEICHNUNG: Alter Kasten
+FACETTE: KULTUR | GESCHICHTE
 QUELLE: https://www.goeppingen.de/start/erleben/archivgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  position: Obervogt Göppingen
-  bauwerk: Alter Kasten (Stadtresidenz)
-  erbaut_zeitraum: ca. 1570
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 105-goeppingen/052
-ENTITÄT: ort
-BEZEICHNUNG: Klosterneuburg (Österreich) - Partnerstadt
-QUELLE: https://www.goeppingen.de/start/kennenlernen/klosterneuburg.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: ca. 32.000
-  lage: Donaudurchbruch (zw. Kahlenberg und Bisamberg)
-  lage_region: Wienerwald
-  lage_distanz_wien: 13 Kilometer
-  besonderheit_hauptwirtschaftszweig: Weinbau mit jahrhundertealter Tradition
-  kultur_weinkultur_ort: Heurige
-  kultur_architektur: Barock-Neubau Augustiner Chorherrenstift
-  kultur_kunstwerke: Verduner Altar
-  kultur_weitere_sehenswürdigkeiten: gotischer Kreuzgang, Neustift
-  museen_anzahl: 7
-  städtepartnerschaft_göppingen: Herbst 1971
-  partnerschaft_grund_historisch: Markgraf Leopold III. heiratete Kaisertochter Agnes (Ex-Gemahlin Schwabenherzog Friedrich von Hohenstaufen) → 17 Kinder
-  partnerschaft_grund_historisch_konsequenz: Familien-/Geschlechtsverbindung zu Göppingen/Staufer
-  partnerschaft_gemeinsame_patenschaft: Schönhengster
-GUELTIG_AB: 1971
+  ursprung: um 1570 Stadtresidenz des Göppinger Obervogts Christoph von Degenfeld
+  umbau_1707: mit Nachbarhaus zum Fruchtkasten der Stiftsverwaltung Oberhofen
+  nutzung_19_jahrhundert: schulische Zwecke
+  nutzung_modern: Stadtarchiv, Schönhengster Museum und Archiv, Heimatstube, Dokumentation Banater Schwaben
+GUELTIG_AB: 1570
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 1.0
 ---
-ID: 105-goeppingen/053
-ENTITÄT: industrie
-BEZEICHNUNG: Märklin
+ID: 105-goeppingen/023
+ENTITÄT: gebaeude
+BEZEICHNUNG: Haus Illig
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  baustil: Historismus
+  bauzeit: 1879-1898
+  frueherer_zweck: Druckerei- und Verlagsgebäude bis Anfang 1970er
+  umbau: 1980-1981
+  nutzung_modern: Kulturamt, Städtische Jugendmusikschule Göppingen, Zimmertheater mit Bühne
+GUELTIG_AB: 1879
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/024
+ENTITÄT: gebaeude
+BEZEICHNUNG: Altes E-Werk
+FACETTE: KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  baujahr: 1899
+  bauauftrag: Energieversorgungsunternehmen Neckarwerke
+  baustil: Backsteinbau, später Historismus mit Jugendstil-Einflüssen
+  betriebszeit: bis 1978 im Besitz Neckarwerke
+  stadtkauf: danach erworben Stadt
+  leerstand: längere Zeit ungenutzt
+  nutzung_ab_1993: Kulturzentrum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/025
+ENTITÄT: bad
+BEZEICHNUNG: Sauerbrunnen
+FACETTE: FREIZEIT | GESCHICHTE | LAGE
 QUELLE: https://www.goeppingen.de/start/kennenlernen/geschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gegründet: 2. Hälfte 19. Jahrhundert (Göppingen)
-  reputation: Weltruf bis in die Gegenwart
-  firmentyp: Spielzeughersteller
-GUELTIG_AB: 1850
+  erste_erwaehnung_urkundlich: 1404
+  wasser_besonderheit: schwefelhaltiges Wasser mit heilenden Kräften
+  herzogin_heilung: Herzog Christoph von Württemberg Mitte 16. Jahrhundert, vermutlich Heilung nach Vergiftung am französischen Hof
+  ausbau_herzoglicher_initiative: 1557 Ausbau durch Herzog Christoph
+  badherberge_jahreszahl: 1610
+  badherberge_betreiber: Freiherren von Liebenstein
+GUELTIG_AB: 1404
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 1.0
 ---
-ID: 105-goeppingen/054
-ENTITÄT: industrie
-BEZEICHNUNG: Boehringer
-QUELLE: https://www.goeppingen.de/start/kennenlernen/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gegründet: 2. Hälfte 19. Jahrhundert (Göppingen)
-  reputation: Weltruf bis in die Gegenwart
-  firmentyp: Pharma/Chemie
-GUELTIG_AB: 1850
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 105-goeppingen/055
-ENTITÄT: industrie
-BEZEICHNUNG: Schuler
-QUELLE: https://www.goeppingen.de/start/kennenlernen/geschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gegründet: 2. Hälfte 19. Jahrhundert (Göppingen)
-  reputation: Weltruf bis in die Gegenwart
-  firmentyp: Maschinenbau
-GUELTIG_AB: 1850
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 105-goeppingen/056
-ENTITÄT: verein
-BEZEICHNUNG: Göppinger Turngemeinde
+ID: 105-goeppingen/026
+ENTITÄT: fest_brauch
+BEZEICHNUNG: Maientag
+FACETTE: KULTUR | FREIZEIT | GESCHICHTE
 QUELLE: https://www.goeppingen.de/start/erleben/historie.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gegründet: Maientag 1844
-  gründer: Ludwig Schaller
-  gründungsanlasszeugnisse: Turndarbietungen beim Maientag
-  beziehung_maientag: besondere Bindung
-  aktivitäten: Maientagsausrichtung (historische Rolle)
+  gruendung: 11. August 1650
+  gruendung_grund: Dankesfest für Friedensschluss nach Dreißigjährigen Krieg
+  gruendung_alter: vor über 350 Jahren
+  begruender_erwaehnung: Bürgermeister Elias Laichinger Zeugnis
+  gestaltung_initial: Festgottesdienst, Umzug Schulkinder mit Zweigen, Kindern Brote, Te deum Laudamus, Schüsse vom Turm
+  festhaeufigkeit: über 300 Mal bis heute mit wenigen Unterbrechungen
+  entwicklung_ende_17_jahrhundert: vom Friedens-Dankesfest mehr zum Kinder- und Volksfest
+  musikprobe_geschichte: Kinder musikgeprüft seit Ende 17. Jahrhundert
+  turnkunst_geschichte: Turnclub 1844 gegründet als Maientags-Spin-off
+  festplaetze_historie: Große Viehweide -> Sonnenwirt (ab 1835) -> Maienwasen (ab 1858) -> Schützenkeller (ab 1920er) -> Goetheplatz/Adolf-Hitler-Platz (ab 1933) -> verschiedene Nachkriegs-Plätze -> Nordring am aufgefüllten Schockensee (ab 1958) -> Hohenstaufenhalle
+  ns_zeit_unterbrechung: 1932 abgesagt wegen Not, NS-Machthaber 1933 Wiederaufnahme, ideologische Umgestaltung mit SA-Kapelle, HJ-Uniformierte
+  ns_zeit_judenbeschraenkung: 1936 Ausschluss jüdischer Kinder
+  ns_zeit_gottesdienst_aufgabe: 1939 Aufgabe Gottesdienstkompente, Morgenfeier auf Adolf-Hitler-Platz
+  krieg_unterbrechung: 1939-1946 unterbrochen
+  wiederaufnahme_nach_kriegsende: 7. Februar 1947 Maientagskommission, 9. Juni 1947 Wiederaufnahme
+GUELTIG_AB: 1650
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 105-goeppingen/027
+ENTITÄT: jugendmusikschule
+BEZEICHNUNG: Städtische Jugendmusikschule Göppingen
+FACETTE: KULTUR | ALLTAG
+QUELLE: https://www.goeppingen.de/start/lernen/Historie.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung_jahr: 1972
+  gruendung_grund: Bildungsreform Bundesrepublik Deutschland
+  gruender_oberbuergermeister: Dr. Herbert König
+  schaeler_zahl: über 2.600 inklusive Ensemblearbeit
+  lehrkraefte: 50
+  gebaeude: Haus Illig
+  ruf: bundesweit und international hervorragend
+  charakter: Erfolgsmodell kultureller Jugendbildung
+GUELTIG_AB: 1972
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/028
+ENTITÄT: berg_gipfel
+BEZEICHNUNG: Hohenstaufen
+FACETTE: LAGE | LANDSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  hoehe: 684 m
+  bedeutung_fuer_ort: Hausberg, Stadtkrone, Namensgeber für Stauferstammplatz
+GUELTIG_AB: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/029
+ENTITÄT: unternehmen
+BEZEICHNUNG: Märklin
+FACETTE: WIRTSCHAFT | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  gruendung_jahr: 1859
+  produkt: Spielzeugeisenbahnhersteller
+  mitarbeiter_zahl: ca. 1.200
+  mitarbeiter_goeppingen: 500 in Göppingen
+  bedeutung_fuer_ort: weltweit bekanntes Unternehmen, Wahrzeichen
+GUELTIG_AB: 1859
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/030
+ENTITÄT: unternehmen
+BEZEICHNUNG: Boehringer
+FACETTE: WIRTSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  gruendung_jahr: 1844
+  produkt: Drehmaschinen, Kurbelwellenbearbeitungsmaschinen, technische Dienstleistungen
+  herkunft: Gebr. Boehringer GmbH
+  traeger_modern: Fair Friend Group
+  mitarbeiter_zahl: ca. 600
 GUELTIG_AB: 1844
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 1.0
 ---
-ID: 105-goeppingen/057
-ENTITÄT: verein
-BEZEICHNUNG: Verein für Kunst und Wissenschaft
+ID: 105-goeppingen/031
+ENTITÄT: unternehmen
+BEZEICHNUNG: Schuler
+FACETTE: WIRTSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  gruendung_jahr: 1839
+  gebiet: Umformtechnik
+  mitarbeiter_weltweit: ca. 7.000
+GUELTIG_AB: 1839
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/032
+ENTITÄT: unternehmen
+BESCHREIBUNG: Mink-Bürsten
+FACETTE: WIRTSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  gruendung_jahr: 1845
+  unternehmen_name: August Mink KG
+  produkt: technische Bürsten für Maschinen- und Anlagenbau
+  markenname: Mink-Bürsten
+  mitarbeiter_zahl: mehr als 340 (Stand Januar 2013)
+GUELTIG_AB: 1845
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/033
+ENTITÄT: unternehmen
+BEZEICHNUNG: Leonhard Weiss
+FACETTE: WIRTSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  gruendung_jahr: 1900
+  branche: Bauunternehmen
+  mitarbeiter_zahl: über 3.000 (Stand 2009)
+GUELTIG_AB: 1900
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/034
+ENTITÄT: unternehmen
+BEZEICHNUNG: Bader
+FACETTE: WIRTSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  gruendung_jahr: 1872
+  branche: Lederherstellung, Gerberei für Automobilindustrie
+  mitarbeiter_weltweit: rund 12.000
+GUELTIG_AB: 1872
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/035
+ENTITÄT: unternehmen
+BEZEICHNUNG: Christophsbad
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  gruendung_jahr: 1852
+  traeger: Träger neurologischer, psychiatrischer, psychosomatischer und geriatrischer Krankenhausversorgung
+  bedeutung_fuer_ort: bedeutender Arbeitgeber
+  museum: MuSeele - Geschichte der Psychiatrie
+GUELTIG_AB: 1852
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/036
+ENTITÄT: unternehmen
+BEZEICHNUNG: Teamviewer
+FACETTE: WIRTSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  branche: Softwarehersteller
+  produkt: Fernwartungs- und Präsentationssoftware
+  standort: Hauptsitz in Göppingen
+  mitarbeiter_goeppingen: ca. 400
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/037
+ENTITÄT: unternehmen
+BEZEICHNUNG: Kleemann GmbH
+FACETTE: WIRTSCHAFT
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  produkt: Brech- und Siebanlagen
+  mitarbeiter_zahl: 570
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/038
+ENTITÄT: sportverein_charakteristikum
+BEZEICHNUNG: FRISCH AUF! Göppingen
+FACETTE: FREIZEIT | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  vollname: Turn- und Polizeisportgemeinschaft Frisch Auf Göppingen
+  branche: Handball
+  bundesliga_maenner: Handball-Bundesliga
+  bundesliga_frauen: erste Handball-Bundesliga
+  deutscher_meister: elfmal
+  feldhandball_meister: 2 Mal
+  europapokalsieger: 2 Mal
+  ehf_pokalsieger: 4 Mal
+  bedeutung_fuer_ort: erfolgreich, lange Tradition, Wahrzeichen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/039
+ENTITÄT: staedte_partnerschaft
+BEZEICHNUNG: Foggia
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  land: Italien
+  partnerschaft_seit: 1971
+  grund_partnerschaft: staufische Geschichte mit Klosterneuburg
+  patenschaft_gemeinsamkeit: Schönhengster
+GUELTIG_AB: 1971
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/040
+ENTITÄT: staedte_partnerschaft
+BEZEICHNUNG: Klosterneuburg
+FACETTE: POLITIK | GESCHICHTE
+QUELLE: https://www.goeppingen.de/start/kennenlernen/klosterneuburg.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  land: Österreich
+  partnerschaft_seit: Herbst 1971
+  grund_partnerschaft_historisch: Markgraf Leopold III heiratete Kaisertochter Agnes, Witwe des Staufers Friedrich von Hohenstaufen
+  grund_partnerschaft_nachfahren: Verbindung Jahrhunderte später
+  patenschaft_gemeinsamkeit: Patenschaft über die Schönhengster
+  stadt_charakter: ca. 32.000 Einwohner
+  stadt_lage: Donaudurchbruch zwischen Kahlenberg und Bisamberg, Wienerwald, 13 km von Wien
+  stadt_spezialisierung: Weinbau mit jahrhundertealter Tradition
+  stadt_attraktionen: Barock-Neubau Augustiner Chorherrenstift, Verduner Altar, gotischer Kreuzgang, 7 Museen
+GUELTIG_AB: 1971
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/041
+ENTITÄT: staedte_partnerschaft
+BEZEICHNUNG: Sonneberg
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  land: Deutschland
+  partnerschaft_seit: 1990
+  grund_partnerschaft: traditionelle Spielzeugherstellung in beiden Ststaedten
+GUELTIG_AB: 1990
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/042
+ENTITÄT: staedte_partnerschaft
+BEZEICHNUNG: Pessac
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  land: Frankreich
+  partnerschaft_seit: 2000
+GUELTIG_AB: 2000
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/043
+ENTITÄT: patenschaft
+BEZEICHNUNG: Schönhengster
+FACETTE: POLITIK | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  patenschaft_seit: 1955
+  herkunft: Schönhengstgau im Sudetenland
+  patenschaft_grund: Heimatvertriebene
+  patenschaft_art: Patenschaft mit Klosterneuburg geteilt
+GUELTIG_AB: 1955
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/044
+ENTITÄT: patenschaft
+BEZEICHNUNG: Banater Schwaben
+FACETTE: POLITIK | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  patenschaft_ziel: heimatvertriebene Banater Schwaben
+  archiv_ort: Schönhengster Archiv im Alten Kasten
+GUELTIG_AB: -
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/045
+ENTITÄT: oberbuergermeister
+BEZEICHNUNG: Alexander Maier
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  amtsantritt: 2021
+  wahl_ergebnis: 41,76 % im zweiten Wahlgang (November 2020)
+  partei: Grüne
+  juengstes_alter: war von 14. Januar 2021 bis 21. März 2023 jüngster amtierender Oberbürgermeister Deutschlands
+GUELTIG_AB: 2021
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/046
+ENTITÄT: personengruppe
+BEZEICHNUNG: Aramäer in Göppingen
+FACETTE: ALLTAG | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  herkunftsregion: Nordmesopotamien
+  zuzug_grund: Bildung Zentrum Syrisch-Orthodoxe Kirche von Antiochien
+  bevoelkerung: über 550 aramäische Familien
+  bedeutung_fuer_ort: Göppingen als Zentrum der Syrisch-Orthodoxen Kirche von Antiochien
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/047
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Aron Tänzer
+FACETTE: GESCHICHTE | KULTUR
 QUELLE: https://www.goeppingen.de/start/erleben/juedisches+museum.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gegründet: 1919
-  aktivitäten: Vorträge (Literatur, Philosophie z.B. Goethe, Nietzsche)
-  bedeutsame_mitglieder: Dr. Aron Tänzer (Rabbiner)
-GUELTIG_AB: 1919
+  beruf: Rabbiner
+  rang: wohl wichtigster Rabbiner der Stadtgeschichte
+  wohnort: Rabbiner-Tänzer-Haus
+  wohnzeit: 1907-1937
+  wohnort_lage: zwischen Freihof-Gymnasium und Uhland-Schulen
+  schulungen: Feldrabbiner im Ersten Weltkrieg
+  engagement_volksbildung: Leihbibliothek gegründet und geleitet ca. 20 Jahre
+  engagement_vortraege: Vorträge über Goethe "Faust" und Nietzsche "Zarathustra"
+  engagement_verein: Verein für Kunst und Wissenschaft (1919 gegründet)
+  engagement_forschung: unermüdliche Forschung zur Jüdischen Geschichte Jebenhausen und Göppingen
+  engagement_publikation: Veröffentlichung Studien 1927
+  engagement_theater: Schrieb 3 Bühnenstücke, 1 unvollendet
+  tod: 26. Februar 1937
+  trauerfall_witwe: Witwe Bertha 1943 deportiert und ermordet
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 1.0
 ---
-ID: 105-goeppingen/058
-ENTITÄT: mauerwerk
-BEZEICHNUNG: Fachwerkhaus (Liebenstein-Residenz / Storchen-Gebäude)
-QUELLE: https://www.goeppingen.de/start/erleben/museumsgeschichte.html | Gemeinde-Webseite
+ID: 105-goeppingen/048
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Jürgen Klinsmann
+FACETTE: KULTUR | FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
 EIGENSCHAFTEN:
-  erbaut: 1536
-  erbauer: Freiherr Hans von Liebenstein
-  superlativ: ältestes Fachwerkhaus der Stadt
-  charakterisierung: eines der reizvollsten Häuser der Göppinger Innenstadt
-  nachnutzung: Städtisches Museum im Storchen (ab 1949)
-GUELTIG_AB: 1536
+  geboren_in: Göppingen
+  karriere: Fußballspieler
+  migration: nach Karriereende in USA ausgewandert
+  pseudonym_wunsch: Leben in Ruhe und Frieden
+  pseudonym_gewählt: Jay Goppingen
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/049
+ENTITÄT: tierpark
+BEZEICHNUNG: Tierpark Göppingen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  flaeche: 1,5 Hektar
+  gruendung_als_tiergarten: 1952
+  gruendung_aquarienverein: 1892
+  tierarten_anzahl: ca. 80
+  individuen_zahl: 200 (Stand 2009)
+GUELTIG_AB: 1952
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/050
+ENTITÄT: verkehr_bahn
+BEZEICHNUNG: Bahnhof Göppingen
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  strecke: Filstalbahn von Stuttgart nach Neu-Ulm
+  bahnsteige_personen: 7
+  rangiergleise: ausgedehnt, u.a. von Leonhard Weiss genutzt
+GUELTIG_AB: 1847
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/051
+ENTITÄT: verkehr_bahn
+BEZEICHNUNG: Bahnhaltepunkt Faurndau
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  strecke: Filstalbahn
+  lage: Stadtteil Faurndau
+GUELTIG_AB: 1847
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/052
+ENTITÄT: wasserkraft
+BEZEICHNUNG: Quelle Sauerwasser Faurndau
+FACETTE: FREIZEIT | LAGE
+QUELLE: Zeugen OpenStreetMap
+EIGENSCHAFTEN:
+  beschreibung: Mineralquelle mit heilendem Wasser
+  alter_quelle: sprudelt noch heute
+GUELTIG_AB: 1404
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 105-goeppingen/059
-ENTITÄT: stadtraum
-BEZEICHNUNG: Innenstadt Göppingen
-QUELLE: https://www.goeppingen.de/start/kennenlernen/portrait.html | Gemeinde-Webseite
+ID: 105-goeppingen/053
+ENTITÄT: stiftskirche
+BEZEICHNUNG: Stiftskirche Faurndau
+FACETTE: KULTUR | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
 EIGENSCHAFTEN:
-  grundrissform: klassizistisch, geradlinig, schachbrettartig
-  grundrissreform_grund: Stadtbrand 1782
-  grundrissreform_veranlasser: Herzog Karl Eugen von Württemberg
-  charakterisierung: aus einem Guss gefüllt mit Neubauten (nach Großbrand)
-GUELTIG_AB: 1782
+  bauzeit: 1200-1220
+  bedeutung: zu den bedeutendsten spätromanischen Bauwerken im schwäbischen Raum
+  ortsteil_erste_erwaehnung: 875
+  begruendung_vorgaenger: vier Vorgängerbauten
+  architektur_form: dreischiffige, flachgedeckte Pfeilerbasilika
+  turm_erstellung: 1341 in gotischer Zeit
+  stift_besitz_bis_reformation: Kloster St. Gallen
+  reformation_aufhebung: 1535 Stift aufgehoben, Württemberg
+  reformation_umbau: Stiftskirche zur Pfarrkirche
+  kunst_ostgiebel: abwechslungsreicher Skulpturenschmuck
+  kunst_kapitelle: abwechslungsreicher Skulpturenschmuck
+  kunst_chor: rippengewölbter, ältester Teil im Osten
+  kunst_portal: westlich dreifach gestuftes Säulenportal
+  kunst_kapitelle_portalraum: frühgotische Kelchknospenkapitelle, zu frühesten dieser Art
+  kunst_wandmalerei_chor: frühgotisch um 1300, Leben Maria an Seitenwänden
+  kunst_wandmalerei_gewoelbe: vier Evangelistensymbole
+  kunst_wandmalerei_apsis: Christus in Mandorla als Weltenrichter
+  kunst_chorfenster_modern: 1957 erzengel Michael wägt Seelen, Wolf-Dieter Kohler
+  kunst_altarkreuz: 1957 Bronze, Emil Jo Homolka (1925-2010)
+  kunst_altar_kanzel_lamm: 1957 Ulrich Henn
+  kunst_brunnen_barmherzigkeit: 2006 Ulrich Henn
+  kunst_gedenkschrein: um 1920 Martin Elsaesser
+  kunst_gedenkschrein_gemälde: Käte Schaller-Härlin
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/054
+ENTITÄT: wochenmarkt
+BEZEICHNUNG: Göppinger Wochenmarkt
+FACETTE: ALLTAG
+QUELLE: https://www.goeppingen.de/start/erleben/wochenmarkt-haendler.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: wöchentlicher Markt mit diversem Angebot
+  anbieter_uebersicht: Kaffee, Oliven, Biogemüse, Käse, Backwaren, Spezialitäten, Fisch, Fleisch, Obst, Gemüse
+  bedeutung_fuer_ort: Markt als Charakteristikum mit traditionellen und regionalen Produkten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 105-goeppingen/055
+ENTITÄT: hochschule
+BEZEICHNUNG: Hochschule Esslingen, Campus Göppingen
+FACETTE: INFRA | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Göppingen | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1988
+  fakultaeten: Mechatronik und Elektrotechnik, Wirtschaftsingenieurwesen
+  studentenzahl: ca. 1200
+  bedeutung_standort: bedeutender Impulsgeber für technologischen Wandel
+  schwerpunkte: cyberphysikalische Systeme, Industrie 4.0, Technik in Gesundheit und Pflege, Nachhaltigkeit
+GUELTIG_AB: 1988
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+---
+ID: 105-goeppingen/056
+ENTITÄT: stauferpark
+BEZEICHNUNG: Stauferpark
+FACETTE: WIRTSCHAFT | FREIZEIT
+QUELLE: https://www.goeppingen.de/start/kennenlernen/wirtschaft.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  entwicklung_zeitraum: vergangene ca. 20 Jahre
+  ursprung: ehemaliges Cooke-Barracks-Kaserne der US-Army
+  charakter: modernes Umfeld, Arbeiten, Wohnen, Freizeit
+  entwicklung_erfolg: Strukturwandel aus militärischer Fläche zu vielseitigem Standort
+  stauferpark_sued_beschluss: 30. April 2026 Gemeinderat Grundsatzbeschluss
+  stauferpark_sued_planung: Variante 2.1 Mischung Gewerbe und Wohnbau
+  stauferpark_sued_gruenflaeche: ca. 17 Hektar von ca. 34 Hektar als Grün- und Bürgerpark
+  bedeutung_fuer_ort: beispielhaft für erfolgreichen Strukturwandel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0

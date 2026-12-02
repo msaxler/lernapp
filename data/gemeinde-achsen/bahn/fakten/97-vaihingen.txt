@@ -1,809 +1,946 @@
 ID: 97-vaihingen/001
 ENTITÄT: ort
 BEZEICHNUNG: Vaihingen an der Enz
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadt-vaihingen/zahlen-fakten | Gemeinde-Webseite
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 EIGENSCHAFTEN:
-  einwohner: 29582 [Personen]
-  einwohner_stand: April 2026
-  gesamtflaeche: 7340 [ha]
-  waldflaeche: 1592 [ha]
-  rebflaeche: 329 [ha]
-  landwirtschaftsflaeche: 4116 [ha]
-  bebaute_flaeche: 600 [ha]
-  friedhoefe_strassen_gruenanlagen: 535 [ha]
-  wasserfläche: 88 [ha]
-  entfernung_zu_stuttgart: 28 [km]
-  entfernung_zum_flughafen_international: 38 [km]
-  einzelhandel_umsatz_2024: 147.96 [Mio Euro]
+  lage: 24 km nordwestlich von Stuttgart, 20 km östlich von Pforzheim
+  hoehe: 200-450 m
+  gewaesser: Enz
+  region: Region Stuttgart, europäische Metropolregion Stuttgart
+  status: Mittelzentrum
+GUELTIG_AB: 1973
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 97-vaihingen/002
 ENTITÄT: ort
 BEZEICHNUNG: Vaihingen an der Enz
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadt-vaihingen/geschichte | Gemeinde-Webseite
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 EIGENSCHAFTEN:
-  geschichte_zeitspanne: mehr als 1200 Jahre
-  funde_jungsteinzeit: 4000 v.Chr.
-  funde_bronzezeit: vorhanden
-  roemer_zeit_belege: zahlreiche Gutshöfe in Feldflur
-  alemannische_periode_ab: 3. Jahrhundert
-  alemannensiedlung_name: Feinga
-  schenkungsurkunde_datum: März 779
-  schenkungsurkunde_aussteller: Graf Cunibert
-  schenkungsurkunde_empfaenger: Kloster Fulda
-  schenkungsurkunde_objekt: Güter in Feinga
-  erstes_schriftliches_zeugnis: Schenkungsurkunde Graf Cuniberts
-  nachbarorte_archaeologie: Hochdorf (keltisches Fürstengrab 6.-7. Jahrhundert v.Chr.)
-  altstadt_charakter: gut erhaltene historische Altstadt, mittelalterliche Stadtanlage
-  altstadt_merkmale: enge Gassen, alte Fachwerkhäuser, Reste Stadtmauer, Pulverturm, Haspelturm
-  stadtbrand_datum: August 1693
-  stadtbrand_folge: fast alle Gebäude in Schutt und Asche, meiste schriftliche Aufzeichnungen verloren
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.93
+  ist_grosse_kreisstadt: true
+  statusverlauf: Oberamtsstadt 1758, Große Kreisstadt seit 1. Januar 1973
+  grund_status: Einwohnerzahl überschritt 20.000-Grenze im Rahmen Gebietsreform 1970er
+  einwohner: 29582
+  einwohner_datum: April 2026
+  gemeinderat_sitze: 26
+  oberbuergermeister_seit_2022: Uwe Skrzypek
+QUELLE: https://www.vaihingen.de/unsere-stadt/stadt-vaihingen/zahlen-fakten | Gemeinde-Webseite
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.98
 ---
 ID: 97-vaihingen/003
-ENTITÄT: institution
-BEZEICHNUNG: Stadtarchiv Vaihingen an der Enz
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadt-vaihingen/geschichte | Gemeinde-Webseite
+ENTITÄT: ort
+BEZEICHNUNG: Vaihingen an der Enz
+FACETTE: ALLTAG
+QUELLE: https://www.vaihingen.de/unsere-stadt/stadt-vaihingen/zahlen-fakten | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  adresse: Spitalstraße 8, 71665 Vaihingen an der Enz
-  aufgabe: Verwaltung rechtlich und historisch wichtiger Schriftgut, Verzeichnung, Öffentlichkeitszugang
-  leiterin: Andrea Majer (Stadtarchivarin)
-  weitere_kontaktperson: Monika Schmidt (Ansprechpartnerin)
-  telefon: 07042 18439
-  gebuehrenfrei_fuer: heimatkundliche und wissenschaftliche Forschungen
-  sammelbereich: Stadt Vaihingen an der Enz und alle Stadtteile, auch Privat- und Vereinsarchive als Dauerleihgabe
-  publikationen: Schriftenreihe der Stadt Vaihingen an der Enz, Beihefte zur Schriftenreihe
-  ausstellungen: regelmäßig
-  kooperation: personell und organisatorisch mit Städtisches Museum Peterskirche verbunden
-  oeffnungszeiten: Mo-Do 08:30-12:00, Di 14:00-16:30, Do 14:00-18:00, Fr nur Terminabsprache
+  flaeche_gesamt_hektar: 7340
+  wald_hektar: 1592
+  rebflaeche_hektar: 329
+  landwirtschaft_hektar: 4116
+  bebaute_flaeche_hektar: 600
+  friedhoefe_strassen_gruenanlagen_hektar: 535
+  wasserfläche_hektar: 88
+  sozialversicherungspflichtig_beschaeftigte_2024: 8137
+  davon_frauen: 3706
+  einpendler_2024: 4841
+  auspendler_2024: 9731
+  arbeitslosenquote_landkreis_ludwigsburg_2024: "ca. 3,9 %"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.94
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 97-vaihingen/004
-ENTITÄT: kunstwerk
-BEZEICHNUNG: Stifterfenster im Vaihinger Rathaus
+ENTITÄT: ort
+BEZEICHNUNG: Vaihingen an der Enz
+FACETTE: GESCHICHTE
 QUELLE: https://www.vaihingen.de/unsere-stadt/stadt-vaihingen/geschichte | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  anzahl: 18
-  material: mundgeblasenes Echtantikglasmosaik
-  lage: 1. Stock Vaihinger Rathaus
-  zeitraum_entstehung: 1951-1998
-  stifter: namhafte Vaihinger Bürger und Firmen
-  motive: Persönlichkeiten der Stadt, Szenen aus Stadtgeschichte und Handwerk, politische Ereignisse (z.B. Märzrevolution 1848)
-GUELTIG_AB: 1951
-GUELTIG_BIS: 1998
+  besiedlung_jungsteinzeit: "ca. 4000 v. Chr."
+  besiedlung_bronzezeit: nachgewiesen
+  besiedlung_roemisch: intensiv, zahlreiche Gutshöfe
+  alemannensiedlung_grundung: "ab 3. Jahrhundert"
+  alemannensiedlung_name: Feinga
+  erste_urkundliche_erwaehnung: "März 779"
+  erste_urkundliche_erwaehnung_quelle: "Schenkungsurkunde Graf Cunibert an Kloster Fulda"
+  geschichte_dauer_jahre: "über 1200 Jahre"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.98
+---
+ID: 97-vaihingen/005
+ENTITÄT: ort
+BEZEICHNUNG: Vaihingen an der Enz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
+EIGENSCHAFTEN:
+  stadt_gruendung_jahr: "1230"
+  stadt_gruendung_grund: "Lage zwischen Burg Vaihingen und dörflicher Siedlung bei Peterskirche"
+  stadt_gruendung_person: "Graf Gottfried von Vaihingen (1189–1234)"
+  stadt_erste_erwaehnung_urkunde: 1252
+  stadt_erwaehnung_1252: "ausdrücklich als Stadt bezeichnet"
+  status_1339: "an Grafen von Württemberg übergegangen"
+  status_1758: "Oberamtsstadt"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.98
+---
+ID: 97-vaihingen/006
+ENTITÄT: ort
+BEZEICHNUNG: Vaihingen an der Enz
+FACETTE: GESCHICHTE
+QUELLE: https://www.vaihingen.de/unsere-stadt/stadt-vaihingen/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  stadtbrand: 1291
+  stadtbrand_folge: "Grafen verkauften große Teile ihres Besitzes"
+  stadtbrand_1617_1618: "Viertel zwischen Heilbronner und Stuttgarter Straße zerstört; später Wohnviertel hinter Rathaus und Stadtkirche"
+  stadtbrand_august_1693: "fast vollständige Zerstörung"
+  stadtbrand_1693_detail: "Innerhalb Stadtmauern nur ca. 20 Häuser verschont"
+  stadtbrand_1784: "30 Häuser vernichtet"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 97-vaihingen/007
+ENTITÄT: ort
+BEZEICHNUNG: Vaihingen an der Enz
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
+EIGENSCHAFTEN:
+  dreissigjähriger_krieg_folge: "Not, Elend, Pest 1635"
+  pest_1635_effect: "Einwohnerschaft stark dezimiert"
+  pfaelzischer_erbfolgekrieg: "1692 von Franzosen geplündert, 1693 abgebrannt"
+  wiederaufbau_stadtkirche_ab: 1697
+  wiederaufbau_rathaus: 1720
+  hungersnot_1816: "Missernten und Viehseuchen"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 97-vaihingen/008
+ENTITÄT: infrastruktur_bahnverbindung
+BEZEICHNUNG: Vaihinger Stadtbahn
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung_jahr: 1904
+  bedeutung: "moderner Eisenbahnanschluss nach fehlender zentraler Anbindung"
+  stilllegung_jahr: 2002
+GUELTIG_AB: 1904
+GUELTIG_BIS: 2002
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 97-vaihingen/009
+ENTITÄT: infrastruktur_bahnhof
+BEZEICHNUNG: Bahnhof Vaihingen (Enz)
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
+EIGENSCHAFTEN:
+  neuer_bahnhof_eroeffnung: 1991
+  grund_neubau: "Schnellfahrstrecke Mannheim–Stuttgart"
+  verbindung_stuttgart_dauer_minuten: "15 bis 17"
+  intercity_linie: "IC 61 Karlsruhe–Stuttgart–Nürnberg"
+  verkehrsanbindung_vvs: "ostwärts in Verkehrs- und Tarifverbund Stuttgart"
+  verkehrsanbindung_vpe: "westwärts in Verkehrsverbund Pforzheim-Enzkreis"
+  patenschaft_ice_seit: 2010
+  patenschaft_ice_typ: "ICE T"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 97-vaihingen/010
+ENTITÄT: konzentrationslager
+BEZEICHNUNG: KZ Vaihingen/Enz
+FACETTE: GESCHICHTE
+QUELLE: https://www.vaihingen.de/freizeit-erlebnis/kultur/museen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gruendung_monat: "Sommer 1944"
+  gruendung_detail: "als Außenlager des KZ Natzweiler im Elsaß"
+  bestand_haeftlinge_august_1944: 2187
+  bestand_haeftlinge_herkunft: "jüdische Häftlinge aus Radom/Polen"
+  bestand_zwangsarbeiter: "ca. 800"
+  zwangsarbeit_aufgabe: "Bau unterirdische Fabrik für Jagdflugzeuge"
+  umwandlung_november_1944: "zentrales Krankenlager"
+  krankenlager_aufnahme: "Häftlinge aus 18 weiteren KZ-Außenlagern"
+  todesfaelle_monatlich: "ca. 1600 aus 20 Nationen"
+  befreiung_datum: "7. April 1945"
+  befreiung_durch: "französische Armee"
+  gedenkstaette_eroeffnung: "16. April 2005"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.98
+---
+ID: 97-vaihingen/011
+ENTITÄT: museum
+BEZEICHNUNG: Bonbon-Museum
+FACETTE: FREIZEIT
+QUELLE: https://www.vaihingen.de/freizeit-erlebnis/kultur/museen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage_seit_2000: Kleinglattbach
+  gruendungsort_von_2000_auf: "ehemaliger Bahnhof Vaihingen/Enz Nord"
+  flaeche_quadratmeter: 300
+  thema: "Geschichte und Vermarktung des Bonbons"
+  highlights: "authentische Ladeneinrichtung Oscar Zahn aus Stuttgart, ältestes JUNG-Kraft-Brust-Bonbon, Werbefiguren, Dokumentationsfilme"
+  bedeutung_fuer_ort: "Bonbonfabrik Jung seit 1828 in Stadtkern, später Neubau Kleinglattbach 1980er, Fabrikverkauf und Museum seit 1999"
+  eintritt: frei
+ORTSTEIL_BEZUG: Kleinglattbach
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 97-vaihingen/012
+ENTITÄT: museum
+BEZEICHNUNG: Jauerniger Heimatmuseum
+FACETTE: FREIZEIT
+QUELLE: https://www.vaihingen.de/freizeit-erlebnis/kultur/museen | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  patenschaft_jahr: 1955
+  patenschaft_grund: "Sudetendeutsche aus Stadt Jauernig/Schlesien vertrieben"
+  heimatstube_gruendung: 1963
+  heimattage_rhythmus: "alle 2 Jahre"
+  status_seit_2023: "Stadt Vaihingen Trägerin nach Auflösung Verein 31. Dezember 2022"
+  bedeutung_fuer_ort: "Patenschaft signalisierte Unterstützung Heimataufbau und Traditionspflege; Stifterfenster und Amtskette 1967 als Zeugnisse"
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.92
 ---
-ID: 97-vaihingen/005
-ENTITÄT: dokument
-BEZEICHNUNG: Vaihinger Totenbuch
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadt-vaihingen/geschichte | Gemeinde-Webseite
+ID: 97-vaihingen/013
+ENTITÄT: museum
+BEZEICHNUNG: Weinmuseum
+FACETTE: FREIZEIT
+QUELLE: https://www.vaihingen.de/freizeit-erlebnis/wein/keltern | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  angelegte_jahr: 1609
-  aufbewahrungsort: evangelisches Kirchenarchiv Vaihingen/Enz
-  eintraege_zeitraum: 1609-1788
-  inhalt: Verstorbene in chronologischer Reihenfolge mit Todesdaten, Todesumständen, Berufswelt
-  quelle_fuer: historische Forschungen
-  teil_1_publikation: Vaihinger Totenbuch (VTB) Teil 1: 1609-1654 = Beiheft 5
-  teil_1_publikation_jahr: 1999
-  teil_2_publikation: Vaihinger Totenbuch (VTB) Teil 2: 1655-1728 = Beiheft 6
-  teil_2_publikation_jahr: 2005
-  teil_3_publikation: Vaihinger Totenbuch (VTB) Teil 3: 1729-1788 = Beiheft 7
-  teil_3_publikation_jahr: 2008
-  editoren: Heidemarie und Manfred Scheck
-  registerfunktion: jeder Teilband mit Namen-, Orts- und Berufsregister
-  gesamtregister: drei Register zusammengefasst
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.94
----
-ID: 97-vaihingen/006
-ENTITÄT: stadtteil
-BEZEICHNUNG: Vaihingen (Kernstadt)
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadt-vaihingen/zahlen-fakten | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 10927
-  einwohner_stand: April 2026
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.98
----
-ID: 97-vaihingen/007
-ENTITÄT: stadtteil
-BEZEICHNUNG: Aurich
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadt-vaihingen/zahlen-fakten | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 1697
-  einwohner_stand: April 2026
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.98
----
-ID: 97-vaihingen/008
-ENTITÄT: stadtteil
-BEZEICHNUNG: Aurich
-ORTSTEIL_BEZUG: Aurich
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadtteile/aurich | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  urkundliche_ersterwähnung: um 1090 (als "Urah")
-  benannt_nach: Urah (antiker Name)
-  roemer_besiedlung: vermutlich kurz nach Jahr 0
-  eingemeindet_datum: 1. Januar 1975
-  eingemeindet_rang: letzter Stadtteil Vaihingens
-  einwohner_1950: ca. 650
-  einwohner_aktuell: über 1600
-  flaeche_merkmal: südlich der Enz
-  ortstypus: Idyllischer Weinort
-  kirche: Johanniskirche (prägt seit Jahrhunderten das Stadtbild)
-  infrastruktur: Kindergarten, Grundschule, Jugendhaus
-  vereine: knapp zehn
-  besonderheit: gut erhaltene Fachwerkhäuser
-  kultur: zweibändige Ortschronik
-  gesangverein_name: Eintracht Aurich
-  gesangverein_ergruendung: gegründet ca. 1903 (1953 erwaehnt mit 50-jährigem Jubiläum)
-  ortsvorsteher: Michael Bauz
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 97-vaihingen/009
-ENTITÄT: stadtteil
-BEZEICHNUNG: Ensingen
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadt-vaihingen/zahlen-fakten | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 2551
-  einwohner_stand: April 2026
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.98
----
-ID: 97-vaihingen/010
-ENTITÄT: stadtteil
-BEZEICHNUNG: Ensingen
-ORTSTEIL_BEZUG: Ensingen
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadtteile/ensingen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  urkundliche_ersterwähnung: 1071 (Urkundenbuch Kloster Lorch)
-  ortskern_merkmal: gruppiert sich um St. Veitskirche
-  eselsberg: Aussichtsturm mit Ausblick ins Land
-  eselsburg: verfallene Burg der Herren von Eselsberg
-  eselsburg_steine: bis in 70er Jahre des 20. Jahrhunderts als Andenken vorhanden, später in Weinbergmauern eingefügt
-  infrastruktur_neu: Schnellbahntrasse Deutsche Bahn, Gewerbegebiet "Perfekter Standort"
-  ortskernverschoenerung_jahr: 1984
-  ortskernverschoenerung_umfang: ueber 30 Gebäude, viele Fachwerkhäuser, Straßen, Plätze, Wege
-  flaeche: 1500 [ha]
-  einwohner_ca: 2500
-  besiedlung_nachkrieg: 1945 Heimatvertriebene und Flüchtlinge
-  stadtteil_seit: 1972
-  besonderheit_wein: Ensinger Wein
-  besonderheit_mineralwasser: Ensinger Mineralwasser
-  ortsvorsteher: Gerd Fink
+  lage: Alte Kelter Horrheim
+  flaeche_quadratmeter: 430
+  nutzflaeche_erdgeschoss_quadratmeter: 122.35
+ORTSTEIL_BEZUG: Horrheim
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 97-vaihingen/011
-ENTITÄT: stadtteil
-BEZEICHNUNG: Enzweihingen
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadt-vaihingen/zahlen-fakten | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 3899
-  einwohner_stand: April 2026
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.98
----
-ID: 97-vaihingen/012
-ENTITÄT: stadtteil
-BEZEICHNUNG: Enzweihingen
-ORTSTEIL_BEZUG: Enzweihingen
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadtteile/enzweihingen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  roemer_zeit: wichtiger Verkehrsknotenpunkt
-  posthalterei_gruendung: Anfang 16. Jahrhundert
-  posthalterei_betreiber: Herren von Taxis
-  posthalterei_verbindung: zwischen Knittlingen und Cannstatt
-  posthalterei_dauer: 300 Jahre
-  krieg: Pfälzischer Erbfolgekrieg
-  kriegszerstoerung: Franzosen zündeten Dorf an, über 100 Gebäude zerstoert (Kirche, Rathaus, Schule)
-  ortskern_gebaeude: Martinskirche, "Großes Haus", altes Rathaus (Fachwerk-Trio)
-  gewaesser: Enz und Strudelbach
-  flaeche: 1500 [ha] (laut einer Quelle die groesste Fläche der Ortsteile)
-  einwohner: ueber 4000
-  wirtschaft: Weinbau und Landwirtschaft, auch Gewerbe
-  dorfladen_ergruendung: Oktober 2014
-  dorfladen_vorgaenger: ehemaliger Schlecker-Markt
-  dorfladen_form: genossenschaftliche Basis
-  dorfladen_geschaeftsfuehrer: Wilfried Breit (ehrenamtlich)
-  dorfladen_besonderheit: Buergerbeteiligung, Sortiment fair und regional
-  ortsvorsteher: Matthias Siehler
-  historische_besucher: Wolfgang Amadeus Mozart (1763), Friedrich Schiller (auf Flucht), Wilhelm Hauff (erwarb Bürgerrecht)
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.87
----
-ID: 97-vaihingen/013
-ENTITÄT: stadtteil
-BEZEICHNUNG: Gündelbach
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadt-vaihingen/zahlen-fakten | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohner: 1152
-  einwohner_stand: April 2026
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.98
----
 ID: 97-vaihingen/014
-ENTITÄT: stadtteil
-BEZEICHNUNG: Gündelbach
-ORTSTEIL_BEZUG: Gündelbach
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadtteile/guendelbach | Gemeinde-Webseite
+ENTITÄT: bad
+BEZEICHNUNG: Enztalbad Hallenbad
+FACETTE: FREIZEIT
+QUELLE: https://www.vaihingen.de/freizeit-erlebnis/enztalbad/freibad | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  geschichte_dauer: ca. 900 Jahre
-  wappensymbol: St. Laurentius (Kirchenpatron)
-  geographie: am Fuße des Wachtkopf
-  naturpark: Stromberg-Heuchelberg
-  kulturerbe_in_reichweite: Klosteranlage Maulbronn (Weltkulturerbe)
-  infrastruktur_bildung: Kindergarten und Grundschule am Ort
-  infrastruktur_sport: Spiel- und Sportplätze
-  infrastruktur_verkehr: öffentlicher Nahverkehr mit Direktanschluss Bahnhof Vaihingen
-  gaestebett: Gästehaus
-  vereine: ca. 20
-  besonderheit_wein: Weinbau und Landwirtschaft
-  ortsfläche_beschreibung: Wälder und Weingärten, Bäche und Seen wie riesiger Obstgarten
-  lebensqualitaet: zeitgemäße Infrastruktur für Wohnen und Gewerbe, Kultur, Sport, Geselligkeit
-  familienfreundlichkeit: Prädikat gerechtfertigt
-  ortsvorsteher: Karl-Heinz Menauer
+  beschreibung: "familienfreundliches Bad"
+  ausstattung: "50m Becken, Rutsch-Elefant im Nichtschwimmerbecken, Eltern-Kind-Bereich mit separatem Planschbecken, Liegewiese, Beach-Volleyball, Tischtennis, Schach"
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 97-vaihingen/015
-ENTITÄT: infrastruktur
-BEZEICHNUNG: Fernwärmeversorgung Gündelbach
-ORTSTEIL_BEZUG: Gündelbach
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadtteile/guendelbach | Gemeinde-Webseite
+ENTITÄT: veranstaltung
+BEZEICHNUNG: Vaihinger Kultursommer
+FACETTE: FREIZEIT
+QUELLE: https://www.vaihingen.de/freizeit-erlebnis/kultur/kultursommer | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  energiequelle: Deponiegas
-  betriebsbeginn: Oktober 2017
-  deponie_name: Burghof (kreiseigene Deponie)
-  deponie_betriebsjahre: 1978-2005 (Hausmüll)
-  energietraeger: Methan
-  blockheiz_kraftwerk_inbetriebnahme: 2010
-  blockheiz_kraftwerk_thermische_leistung: 1500 [kW]
-  blockheiz_kraftwerk_betreiber: Stadtwerke Ludwigsburg-Kornwestheim (SWLB)
-  jahresproduktion_waerme: ca. 11 [Mio kWh]
-  jahresproduktion_strom: 9.5 [Mio kWh]
-  waermeleitung_laenge: 1.5 [km]
-  waermeleitung_verlauf: von Deponie nach Gündelbach
-  ortsleitungsnetz_laenge: ca. 5 [km]
-  bauarbeiten_beginn: Anfang Mai 2016
-  partnerinstitutionen: Stadt Vaihingen an der Enz, AVL Ludwigsburg, Stadtwerke Ludwigsburg-Kornwestheim GmbH (SWLB), Bürger.Energie.Neckar.Enz GmbH & Co., IBS Ingenieurbüro Schuler GmbH
-  besonderheit: eines der ersten Projekte dieser Art in Deutschland
-  erfolgsgeheimnis: Bürgerengagement und gute Kooperation
-GUELTIG_AB: 2017
+  gruendung_jahr: 2008
+  gruendungsort: "städtische Grünanlage direkt am Enzufer"
+  buehnenkonfiguration: "Open-Air-Bühne neben Enz mit Blick auf Weinberge und Schloss Kaltenstein"
+  rhythmus_ab_2009: "2-Jahres-Rhythmus"
+  entwicklung: "von überwiegend lokalen Künstlern zu nationalen und internationalen"
+  beispiel_kuenstler: "Fools Garden, Spider Murphy Gang, Glasperlenspiel, Namika, Jan Josef Liefers, Django Asül, Julia Engelmann"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.93
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 97-vaihingen/016
-ENTITÄT: stadtteil
-BEZEICHNUNG: Horrheim
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadt-vaihingen/zahlen-fakten | Gemeinde-Webseite
+ENTITÄT: infrastruktur_stadtbuecherei
+BEZEICHNUNG: Stadtbücherei Vaihingen
+FACETTE: ALLTAG
+QUELLE: https://www.vaihingen.de/bildung-betreuung/stadtbuecherei/zahlen-fakten | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohner: 2708
-  einwohner_stand: April 2026
+  struktur: "Hauptstelle mit 5 Zweigstellen"
+  zweigstellen_lage: "Ensingen, Enzweihingen, Gündelbach, Horrheim, Kleinglattbach"
+  bestand_hauptstelle: 40930
+  bestand_zweigstellen: 26192
+  medientyp_sachbuecher_prozent: 17
+  medientyp_romane_prozent: 11
+  medientyp_kinder_jugendbuecher_prozent: 55
+  medientyp_sonstige_prozent: 17
+  oeffnungstage_hauptstelle_2025: 245
+  ausleihen_hauptstelle_2025: 146997
+  ausleihtagesdurchschnitt_hauptstelle: 599
+  benutzer_2025: 4308
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.98
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 97-vaihingen/017
 ENTITÄT: stadtteil
-BEZEICHNUNG: Horrheim
-ORTSTEIL_BEZUG: Horrheim
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadtteile/horrheim | Gemeinde-Webseite
+BEZEICHNUNG: Aurich
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Aurich
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 EIGENSCHAFTEN:
-  urkundliche_ersterwähnung: 771 n.Chr. (Urkundenbuch Benediktinerabtei Lorsch)
-  stadtgraendung: Mitte 13. Jahrhundert
-  stadtgruendung_durch: Graf Konrad von Vaihingen
-  stadtmauer_rest: Horrheimer Türmle (auch "Bärentürmle" genannt)
-  tuermle_legende: Bezeichnung vermutlich nach letztem Bewohner (großer Mann mit langen Mantel, tapsig wie Bär)
-  tuermle_nutzung_aktuell: kleines Heimatmuseum
-  wahrzeichen: historisches Rathaus (Fachwerkstil), Alte Kelter, St. Clemens-Kirche
-  st_clemens_kirche_besonderheit: wertvolle Wandgemälde aus 14. Jahrhundert
-  weinbau_seit: ca. 1147 n.Chr.
-  wein_lehrpfad_name: Wein- und Rebsortenlehrpfad am Klosterberg
-  wein_lehrpfad_laenge: ca. 3 [km]
-  wein_lehrpfad_tafeln: 23
-  wein_lehrpfad_inhalte: Weinanbaugebiete Deutschland, Vollernter, Begrünung Weinbau, Jahresarbeiten Weinbau
-  wein_lehrpfad_aussichten: malerisch, Blick bis Schwäbische Alb, Löwensteiner Bergen, Neckartal
-  rebsorten_lehrpfad: oberhalb des Weinlehrpfads
-  rebsorten_lehrpfad_laenge: ca. 500 [m]
-  rebsorten_lehrpfad_arten: ca. 40 verschiedene Rebsorten
-  baiselberg: höchste Erhebung des Strombergs
-  kloster_fund: mittelalterliches Kloster auf Baiselberg
-  kloster_fund_jahr: 1970er Jahre
-  kloster_grabungen: 1975-1990
-  kloster_ausstellung: Verwaltungsstelle Horrheim (Funde, Urkundenreproduktionen, Fotos)
-  naturraum: eingebettet in Naherholungsgebiet Stromberg
-  seewaldeen: Seen in Umgebung
-  ortsvorsteher: Joachim Müller
+  einwohner_juni_2022: 1732
+  siedlung: "Dorf Aurich"
+  abgegangene_ortschaft: "Auf Weiler"
+  lage_beschreibung: "enges Kreuzbachtal"
+  urkundliche_erwaehnung: "11. Jahrhundert"
+  zentraler_punkt: "Kirche, ehemaliger Wehrturm der Herren von Aurich"
+  territoriale_aenderung_1389: "vom Herzog von Württemberg gekauft"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 97-vaihingen/018
 ENTITÄT: stadtteil
-BEZEICHNUNG: Kleinglattbach
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadt-vaihingen/zahlen-fakten | Gemeinde-Webseite
+BEZEICHNUNG: Ensingen
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Ensingen
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 EIGENSCHAFTEN:
-  einwohner: 4390
-  einwohner_stand: April 2026
+  einwohner_juni_2022: 2550
+  siedlung: "Dorf Ensingen"
+  abgegangene_ortschaft: "Schweinemühl"
+  eingemeindung: "1. Februar 1972"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.98
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 97-vaihingen/019
 ENTITÄT: stadtteil
-BEZEICHNUNG: Riet
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadt-vaihingen/zahlen-fakten | Gemeinde-Webseite
+BEZEICHNUNG: Enzweihingen
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Enzweihingen
+QUELLE: https://www.vaihingen.de/freizeit-erlebnis/vaihingen-erleben/stadtteilfuehrungen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohner: 1002
-  einwohner_stand: April 2026
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.98
+  urkundliche_erwaehnung: "1152"
+  roemische_zeit: "Raststation an Militärstraße Cannstatt–Mainz"
+  christianisierung: "7. Jahrhundert"
+  bedeutung_mittelalter: "lange kirchliches Zentrum des Vaihinger Raums"
+  territorialgeschichte_14_jh: "von Grafen von Vaihingen an Württemberg"
+  bedeutung_vor_kriegen: "größtes und wohlhabendstes Dorf im Vaihinger Amt"
+  verluste_17_jh: "große Verluste durch Kriege"
+  brand_1693: "weitgehende Zerstörung"
+  wichtige_gebaeude: "Martinskirche, Rathaus, ehemaliger Widumhof, Großes Haus"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.92
 ---
 ID: 97-vaihingen/020
 ENTITÄT: stadtteil
-BEZEICHNUNG: Riet
-ORTSTEIL_BEZUG: Riet
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadtteile/riet | Gemeinde-Webseite
+BEZEICHNUNG: Enzweihingen
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Enzweihingen
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 EIGENSCHAFTEN:
-  groesse: kleinster Vaihinger Teilort
-  charakterisierung: klein, aber fein
-  einwohner_ca: knapp 1000
-  urkundliche_ersterwähnung: 812
-  gewaesser: Strudelbach
-  umgebung: Naturschutzgebiete
-  wohnqualitaet: vielfältige Freizeitmöglichkeiten auf Wander- und Radwegen
-  gemeinschaft: verschiedene Vereine, aktive freiwillige Feuerwehr
-  infrastruktur: Kindergarten und Grundschule am Ort
-  schloss: Schloss der Grafen von Reischach
-  schloss_beschreibung: Schloss präsentiert sich mitten im Ort, umgeben von hohen alten Bäumen
-  kirche: Stephanuskirche
-  kirche_ursprung: bis ins Mittelalter zurück, war früher Schlosskapelle
-  kirche_besonderheit: Grabstein eines Onkels des Theophrastus Bombastus von Hohenheim (Paracelsus)
-  historische_herren: Riet war Sitz der Herren von Hohenheim
-  ortskern_gebaeude: Rathaus (mit Maienbaum im Mai), evangelisches Gemeindehaus
-  ortskern_naturmerkmale: Linden, Strudelbach
-  gastronomie: Strudelbachhalle mit Wirtschaft und Biergarten (beliebter Treffpunkt am Radweg)
-  ortsvorsteherin: Kimberly Gräfin von Reischach
-  besonderheit: Osterbrunnen
+  einwohner_juni_2022: 3946
+  siedlung: "Dorf Enzweihingen"
+  bestandteile: "Weiler Pulverdingen, Gehöft Leinfelder Hof, Häuser Neumühle und Rieter Tal"
+  eingemeindung: "1. Januar 1971"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 97-vaihingen/021
 ENTITÄT: stadtteil
-BEZEICHNUNG: Roßwag
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadt-vaihingen/zahlen-fakten | Gemeinde-Webseite
+BEZEICHNUNG: Gündelbach
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Gündelbach
+QUELLE: https://www.vaihingen.de/freizeit-erlebnis/vaihingen-erleben/stadtteilfuehrungen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohner: 1256
-  einwohner_stand: April 2026
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.98
+  erste_erwaehnung: "um 1100 im Hirsauer Codex als Ginderatebach"
+  12_jh_ende: "gehörte zur Herrschaft Eselsburg"
+  status_1806_bis_20_jh: "zum Oberamt Maulbronn"
+  zusammenschluss_1938: "mit Eselsburger Herrschaft zum Kreis Vaihingen"
+  kirche_erste_erwaehnung: 1468
+  kirchenheiliger: Laurentius
+  kirchenheiliger_in_wappen: "eine der wenigen Gemeinden mit Kirchenheiligem im Ortswappen"
+  charakter: "Weindorf"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.92
 ---
 ID: 97-vaihingen/022
 ENTITÄT: stadtteil
-BEZEICHNUNG: Roßwag
-ORTSTEIL_BEZUG: Roßwag
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadtteile/rosswag | Gemeinde-Webseite
+BEZEICHNUNG: Gündelbach
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Gündelbach
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 EIGENSCHAFTEN:
-  einwohner_ca: ca. 1200
-  charakter: Weinort mit Tradition und Geschichte
-  landschaft: steile Rebhänge mit markanten Felsengalerien über der Enz
-  felsen: Muschelkalkfelsen
-  rebmauerwerk: Trockenmauern typisch, werden erhalten und saniert
-  martinskirche: Wahrzeichen
-  pfarrhaus: wichtiger Stellenwert
-  dichter: Gottlob David Hartmann (Geburtshaus im Ort)
-  burg_historisch: Burg Roßwag (auf Muschelkalkfelsen)
-  burg_verfall: im 14. Jahrhundert von Äbten des Klosters Maulbronn eingeebnet
-  naturschutz: angrenzend Natur- und Landschaftsschutzgebiet
-  industrie_verbot: verboten durch Naturschutz
-  wirtschaft_orientierung: Investitionen in Weinbau und wertvolle Landschaft
-  wein_qualitaet: weit über Grenzen bekannt, höchste Auszeichnungen auf nationaler Ebene
-  architektur: Fachwerkhäuser
-  heimatfest: Lindenfest
-  lindenfest_tradition: seit ueber 70 Jahren
-  lindenfest_termin: immer am ersten Sonntag im Juli
-  lindenfest_location: rund um alten Lindenbaum in Dorfmitte
-  dorfgemeinschaft: intakt, lebende Idylle, zufrieden mit dem was schon lange ist
-  ortsvorsteher: Rolf Allmendinger
+  einwohner_juni_2022: 1164
+  siedlung: "Dorf Gündelbach"
+  bestandteile: "herzogliche Domäne Steinbachhof"
+  abgegangene_ortschaft: "Maninchoven"
+  eingemeindung: "1. März 1972"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.87
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 97-vaihingen/023
-ENTITÄT: kirche
-BEZEICHNUNG: St. Antonius Vaihingen
-ORTSTEIL_BEZUG: Vaihingen
-QUELLE: https://www.vaihingen.de/leben-wohnen/religion-glaube/katholische-kirchen | Gemeinde-Webseite
+ENTITÄT: stadtteil
+BEZEICHNUNG: Horrheim
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Horrheim
+QUELLE: https://www.vaihingen.de/freizeit-erlebnis/vaihingen-erleben/stadtteilfuehrungen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  konfession: katholisch
-  kirchengemeinde_seit: 1958
-  kirche_baujahr: 1937
-  gemeindezentrum: in Kleinglattbach
-  gemeindezentrum_einweihung: 1976
-  kindergarten_name: Kindergarten St. Maria
-  kindergarten_seit: 1955
-  kindergarten_gruppen: 3
-  mitglieder_katholiken: 3620
-  gottesdienstbesuch_prozent_regelmaessig: ca. 12
-  kindergottesdienst: ja
-  gemeinde_aktivitaeten: Liturgie, Caritas, Glaubensverkündung, Chöre, Familien- und Frauenkreise, KAB, Frauenbund
-  zustaendigkeit: Kernstadt Vaihingen, Kleinglattbach, Roßwag
-  vorgeschichte: bis 1958 Zugehörigkeit zur Pfarrei Mühlacker, ab 1958 auch mit Gebiet heutiger Pfarrei St. Paulus Enzweihingen
-  pfarrer: Karl Böck
-  telefon: 07042 3767390
-  adresse: Heiligkreuzstrasse 45, 71665 Vaihingen an der Enz
-  telefon_kirche: 07042 5588
-  fax: 07042 5562
-GUELTIG_AB: 1937
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.93
+  erste_erwaehnung: "771 n. Chr. im Urkundenbuch der Benediktinerabtei Lorsch"
+  status_mittelalter: "mittelalterliche Stadt"
+  stadtgruendung: "Mitte 13. Jahrhundert durch Graf Konrad von Vaihingen"
+  wehranlage_rest: "Horrheimer Türmle (auch Bärentürmle genannt)"
+  wahrzeichen: "Fachwerk-Rathaus, evangelische Clemenskirche"
+  entwicklung: "von reiner Bauerngemeinde zu Arbeiter-Wohn- und Weinbaugemeinde"
+  museum: "Heimatmuseum im Horrheimer Türmle"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.92
 ---
 ID: 97-vaihingen/024
-ENTITÄT: kirche
-BEZEICHNUNG: St. Joseph Illingen
-ORTSTEIL_BEZUG: Ensingen
-QUELLE: https://www.vaihingen.de/leben-wohnen/religion-glaube/katholische-kirchen | Gemeinde-Webseite
+ENTITÄT: stadtteil
+BEZEICHNUNG: Horrheim
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Horrheim
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 EIGENSCHAFTEN:
-  konfession: katholisch
-  kirche_name_alternativ: Marienkirche
-  lage: Holbeinstraße 1, Ensingen
-  baujahr: 1964
-  altarweihe_datum: Oktober 1965
-  mitglieder_katholiken: ca. 420
-  zustaendigkeit: Ensingen, Illingen, Schützingen
-  pfarrer: Claus Schmidt
-  telefon: 07042 22046
-  fax: 07042 827986
-  adresse: Eichwaldstraße 35, 75428 Illingen
-GUELTIG_AB: 1964
+  einwohner_juni_2022: 2678
+  siedlung: "Dorf Horrheim"
+  abgegangene_ortschaften: "Alten- und Jungenguckenhausen (möglicherweise identisch mit Gumboldeshusen)"
+  eingemeindung: "1. März 1972"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.91
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 97-vaihingen/025
-ENTITÄT: kirche
-BEZEICHNUNG: St. Paulus Enzweihingen
-ORTSTEIL_BEZUG: Enzweihingen
-QUELLE: https://www.vaihingen.de/leben-wohnen/religion-glaube/katholische-kirchen | Gemeinde-Webseite
+ENTITÄT: stadtteil
+BEZEICHNUNG: Kleinglattbach
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Kleinglattbach
+QUELLE: https://www.vaihingen.de/freizeit-erlebnis/vaihingen-erleben/stadtteilfuehrungen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  konfession: katholisch
-  dioezese: Rottenburg Stuttgart
-  dekanat: Ludwigsburg
-  pfarrkirche: St. Paulus in Enzweihingen
-  gemeindezentrum: St. Markus in Riet
-  zustaendigkeit: Enzweihingen, Aurich, Riet, Eberdingen, Hochdorf, Nussdorf
-  mitglieder_katholiken: ca. 2200
-  seelsorgeeinheit: Vaihingen-Eberdingen (zusammen mit St. Antonius Vaihingen)
-  pfarrer: Karl Böck
-  telefon: 07042 3767390
-  adresse: Im Pfarrhof 2, 71665 Vaihingen-Enzweihingen
-  telefon_buero: 07042 4403
-  fax: 07042 4406
-IST_VERMUTLICH_AKTUELL: true
+  erste_erwaehnun: 1023
+  erste_erwaehnung_quelle: "Urkunde Bischofs Walther von Speyer"
+  bauwerke_mittelalter: "mittelalterlicher Ortskern, Peterskirche mit romanischen Bauteilen"
+  status_bis_1894: "Weiler des benachbarten Dorfes Ensingen"
+  wirtschaftlicher_kern: "Hofgut"
+  industrialisierung_folge: "Aufschwung durch Eisenbahnbau und Industrieansiedlung"
+  ortskern_zweiter: "um Nordbahnhof"
+  entwicklung_modern: "Straßendorf zusammengewachsen, größter Teilort der Stadt"
+  bedeutung_fuer_ort: "größter Stadtteil, wirtschaftlich bedeutsam durch Industrialisierung"
+IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.92
 ---
 ID: 97-vaihingen/026
-ENTITÄT: kirche
-BEZEICHNUNG: St. Stephanus Sersheim
-QUELLE: https://www.vaihingen.de/leben-wohnen/religion-glaube/katholische-kirchen | Gemeinde-Webseite
+ENTITÄT: stadtteil
+BEZEICHNUNG: Kleinglattbach
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Kleinglattbach
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 EIGENSCHAFTEN:
-  konfession: katholisch
-  typ: Diasporagemeinde in vier Teilgemeinden
-  mitglieder_katholiken: ca. 2250
-  seelsorgeeinheit: Stromberg (zusammen mit Sachsenheim)
-  kirche_oberriexingen: St. Andreaskirche
-  kirche_horrheim: St. Martinskirche (Hedwigstraße 18)
-  gemeindezentrum_guendelbach: ökumenisches Gemeindehaus
-  dekan: Alexander König
-  dekan_adresse: Schorndorfer Straße 31, 71638 Ludwigsburg
-  dekan_telefon: 07042 33900
-  dekan_fax: 07042 3951
-  pfarrer: Sunny Muckumkal (Sachsenheim)
-  pfarrer_telefon: 07042 33900
-  pfarrer_fax: 07042 3951
-  gemeindereferentin: Christina Findeis
-  gemeindereferentin_adresse: Zur Schießmauer 30, Sersheim
-  gemeindereferentin_telefon: 07042 33900
-  gemeindereferentin_fax: 07042 3951
-  pfarrbüro_adresse: Zur Schießmauer 30, 74372 Sersheim
-  pfarrbüro_telefon: 07042 33900
-  pfarrbüro_fax: 07042 3951
+  einwohner_juni_2022: 4566
+  siedlung: "Dorf Kleinglattbach"
+  eingemeindung: "1. Januar 1972"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.91
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 97-vaihingen/027
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Kirche Aurich
-ORTSTEIL_BEZUG: Aurich
-QUELLE: https://www.vaihingen.de/leben-wohnen/religion-glaube/evangelische-kirchen | Gemeinde-Webseite
+ENTITÄT: stadtteil
+BEZEICHNUNG: Riet
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Riet
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 EIGENSCHAFTEN:
-  konfession: evangelisch
-  adresse: Heinrichstraße 1, 71665 Vaihingen-Aurich
-  telefon: 07042 4236
-IST_VERMUTLICH_AKTUELL: true
+  urkundliche_erwaehnung: "812 im Lorscher Codex"
+  siedlung: "Dorf Riet"
+  bestandteile: "abgegangene Ortschaft Wintergeislingen (möglicherweise mit Munigischinga identisch)"
+  eingemeindung: "1. Februar 1972"
+IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 97-vaihingen/028
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Kirche Ensingen
-ORTSTEIL_BEZUG: Ensingen
-QUELLE: https://www.vaihingen.de/leben-wohnen/religion-glaube/evangelische-kirchen | Gemeinde-Webseite
+ENTITÄT: stadtteil
+BEZEICHNUNG: Riet
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Riet
+QUELLE: https://www.vaihingen.de/freizeit-erlebnis/vaihingen-erleben/stadtteilfuehrungen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  konfession: evangelisch
-  kirchentyp: Dorfturmkirche
-  bauperiode_kern: 13. Jahrhundert
-  ummauert_historisch: ja
-  erneuert: 1468
-  patrozinium: heiliger Veit
-  urkundliche_ersterwähnung: 1262
-  erster_pfarrer: Dekan Gottfried (1265)
-  vorgaenger: Kapelle angenommen (Dorf älter als Kirche)
-  ort_erwaehnung_kloster: Urkundenbuch Kloster Lorch 1071
-  pfarrerin: Karin Blanc
-  telefon: 07042 820600
-  adresse: Sankt-Veith-Straße 7, 71665 Vaihingen-Ensingen
-VERTRAUEN_EXTRAKTION: 0.90
+  einwohner_juni_2022: 957
+  zentrum_gebaeude: "Reischach'sches Schloss (Einfahrt beherrschend)"
+  beziehung_strudelbach: "Mühle, Waschhaus, Pumpenhaus"
+  historische_gebaeude: "Kirche, ehemaliges Burgvogteihaus, ehemaliges Bandhaus"
+  geschichte_dauer: "1200 Jahre alt"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 97-vaihingen/029
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Kirche Enzweihingen
-ORTSTEIL_BEZUG: Enzweihingen
-QUELLE: https://www.vaihingen.de/leben-wohnen/religion-glaube/evangelische-kirchen | Gemeinde-Webseite
+ENTITÄT: stadtteil
+BEZEICHNUNG: Roßwag
+FACETTE: LAGE
+ORTSTEIL_BEZUG: Roßwag
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 EIGENSCHAFTEN:
-  konfession: evangelisch
-  kirche_name: Martinskirche
-  gottesdienst_zeit: Sonntag 09:30
-  gemeindeangebote: Kinderkirche, Kinderchor, Kinderstunden, Jungscharen, Mädchenkreis, Jungenschaft, ec-Jugendbund, Handballgruppen
-  mitglieder: ca. 2100
-  zustaendigkeit: Enzweihingen, Pulverdingen
-  adresse: Pfarrgasse 17, 71665 Vaihingen-Enzweihingen
-  telefon: 07042 6877
-  fax: 07042 17203
+  einwohner_juni_2022: 1277
+  siedlung: "Dorf Roßwag"
+  bestandteile: "Haus Seemühle"
+  eingemeindung: "1. März 1972"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 97-vaihingen/030
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Kirche Gündelbach
-ORTSTEIL_BEZUG: Gündelbach
-QUELLE: https://www.vaihingen.de/leben-wohnen/religion-glaube/evangelische-kirchen | Gemeinde-Webseite
+ENTITÄT: stadtteil
+BEZEICHNUNG: Roßwag
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Roßwag
+QUELLE: https://www.vaihingen.de/freizeit-erlebnis/vaihingen-erleben/stadtteilfuehrungen | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  konfession: evangelisch
-  lage: am weitesten nördlich gelegene Teilgemeinde
-  gemeindeglieder: 709
-  gemeindeglieder_stand: Anfang 2016
-  grundausrichtung: biblische und missionarische Grundausrichtung
-  kindergarten: ja
-  kindergarten_gruppen: 1.5
-  gemeindeangebote: Kinder- und Jugendarbeit, Frauenfrühstückstreffen, Seniorennachmittage
-  pfarrer: Christoph Pascher
-  pfarrer_adresse: Obere Kirchgasse 12, 71665 Vaihingen-Horrheim
-  pfarrer_telefon: 07042 32929
-  pfarrer_fax: 07042 840951
-  pfarramtssekretaerin: Ursula Klaiber
-  sekretaerin_adresse: Lorenzenstraße 9, 71665 Vaihingen-Gündelbach
-  sekretaerin_telefon: 07042 23033
-  sekretaerin_fax: 07042 820154
-  kirche_adresse: Lorenzenstraße 9, 71665 Vaihingen-Gündelbach
-  oeffnungszeiten: Mittwoch 09:00-11:00
-VERTRAUEN_EXTRAKTION: 0.88
+  bedeutung: "weltbekannte Weine"
+  historische_merkmale: "Häuser mit Wassermändle"
+  legend_brueder_rauber: "historisch bedeutsam"
+  neckname: "Roßwager Esel"
+  flößerbrunnen: "Wahrzeichen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 97-vaihingen/031
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Kirche Horrheim
-ORTSTEIL_BEZUG: Horrheim
-QUELLE: https://www.vaihingen.de/leben-wohnen/religion-glaube/evangelische-kirchen | Gemeinde-Webseite
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Kaltenstein
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 EIGENSCHAFTEN:
-  konfession: evangelisch
-  pfarrer: Christoph Pascher
-  adresse: Obere Kirchgasse 12, 71655 Vaihingen-Horrheim
-  telefon: 07042 32929
-  fax: 07042 840951
+  lage: "auf Bergrücken über der Stadt"
+  status: "Wahrzeichen Vaihingens"
+  erste_urkundliche_erwaehnung_als_burg: 1096
+  burg_name: "Burg Vaihingen"
+  umbauten: "16. und 18. Jahrhundert"
+  gegenwärtige_nutzung: "Jugenddorf"
+  historische_erwaehnung: "während KZ-Zeit Arbeitshaus mit bis zu 600 Schutzhäftlingen"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.82
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 97-vaihingen/032
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Kirche Kleinglattbach
-ORTSTEIL_BEZUG: Kleinglattbach
-QUELLE: https://www.vaihingen.de/leben-wohnen/religion-glaube/evangelische-kirchen | Gemeinde-Webseite
+ENTITÄT: turm
+BEZEICHNUNG: Haspelturm (Diebsturm)
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 EIGENSCHAFTEN:
-  konfession: evangelisch
-  pfarrer: Philipp Kuttler
-  adresse: Kirchstraße 15, 71655 Vaihingen-Kleinglattbach
-  telefon: 07042 5495
-  fax: 07042 940396
+  erbauung: "frühes 15. Jahrhundert"
+  funktion_original: "Eckturm der Stadtbefestigung, Gefängnis"
+  technik: "Haspel zum Abseilen von Gefangenen in Sockelgelass"
+  tiefe_sockelgelass: "8 Meter"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.82
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 97-vaihingen/033
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Kirche Riet
-ORTSTEIL_BEZUG: Riet
-QUELLE: https://www.vaihingen.de/leben-wohnen/religion-glaube/evangelische-kirchen | Gemeinde-Webseite
+ENTITÄT: turm
+BEZEICHNUNG: Pulverturm
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 EIGENSCHAFTEN:
-  konfession: evangelisch
-  charakterisierung: kleine, weltoffene evangelische Kirchengemeinde
-  grundausrichtung: Freude am Evangelium
-  pfarrerin: Annette Zeuner
+  erbauung: 1492
+  baumeister: "Familien Gremp und Aschmann"
+  funktion_original: "Eckturm der Stadtbefestigung, Lagerung städtischer Schießpulvervorräte"
+  mauersicherheit_dicke_meter: 3
+  nutzung_1819_1844: "Kriminalgefängnis"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.82
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 97-vaihingen/034
 ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Kirche Roßwag
-ORTSTEIL_BEZUG: Roßwag
-QUELLE: https://www.vaihingen.de/leben-wohnen/religion-glaube/evangelische-kirchen | Gemeinde-Webseite
+BEZEICHNUNG: Peterskirche
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 EIGENSCHAFTEN:
-  konfession: evangelisch
-  adresse: Sankt-Martin-Straße 20, 71665 Vaihingen-Roßwag
-  telefon: 07042 21189
+  erbauung_hauptbau: "12. und 13. Jahrhundert (Hochromanik)"
+  vorgaengerbau: "9. bis 10. Jahrhundert"
+  umbauten_erweiterungen: "1490 und 1667"
+  nutzung_bis_1840: "Friedhofskirche"
+  gegenwärtige_nutzung: "Ausstellungs-, Konzert- und Vortragssaal, beherbergt Ausstellungen"
+  bedeutung_kirchlich: "älteste Kirche der Stadt"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.82
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 97-vaihingen/035
 ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Kirchengemeinde Vaihingen
-ORTSTEIL_BEZUG: Vaihingen
-QUELLE: https://www.vaihingen.de/leben-wohnen/religion-glaube/evangelische-kirchen | Gemeinde-Webseite
+BEZEICHNUNG: Evangelische Stadtkirche
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 EIGENSCHAFTEN:
-  konfession: evangelisch
-  charakterisierung: offene Gemeinde mit verschiedenen Stilen evangelischen Glaubens
-  kirchengebaeude: Stadtkirche Vaihingen
-  mittelpunkt: sonntäglicher Gottesdienst in Stadtkirche
-  spätgottesdienst_ort: Wolfsberg
-  spätgottesdienst_haeufigkeit: dreimal monatlich
-  kindergaerten: zwei evangelische Kindergärten
-  kirchenmusik: gut besuchte Veranstaltungen prägen Gemeindeleben
-  jugendarbeit: offene Jugendarbeit mit Vernetzung von Schule, Konfirmandenunterricht, Jugendarbeit
-  besonderheit_stadt: württembergische Ur-Dekanatstadt
-  erwachsenenbildung: umfangreiche Erwachsenenbildung
-  einrichtungen_kirchenbezirk: Diakonische Bezirksstelle, Bezirkskantorat, Bezirksjugendwerk
-  beziehungen_oekumenisch: intensive Beziehungen zu ökumenischen Partnern
+  erste_erwaehnung_kapelle: "1339 als Marienkapelle, romanisch-gotischer Übergangsstil"
+  bezeichnung_seit_1449: "Unsere Frauen Kirche"
+  umbauten_1513: "Erweiterung"
+  brand_1618: "Zerstörung"
+  wiederaufbau_1618: "unter Heinrich Schickhardt"
+  brand_1693: "erneute Zerstörung"
+  gegenwärtiger_bau: "1697-1701"
+  status: "Hauptkirche der Stadt, Sitz des Dekans"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 97-vaihingen/036
-ENTITÄT: institution
-BEZEICHNUNG: Stadtbücherei Vaihingen
-QUELLE: https://www.vaihingen.de/bildung-betreuung/stadtbuecherei/zahlen-fakten | Gemeinde-Webseite
+ENTITÄT: rathaus
+BEZEICHNUNG: Rathaus Vaihingen
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 EIGENSCHAFTEN:
-  struktur: Hauptstelle mit 5 Zweigstellen
-  zweigstellen: Ensingen, Enzweihingen, Gündelbach, Horrheim, Kleinglattbach
-  virtuelle_zweigstelle_onleihe: Onleihe LB (E-Medien: E-Books, E-Audio, E-Paper)
-  virtuelle_zweigstelle_overdrive: Overdrive Baden-Württemberg (englische E-Books und E-Audios)
-  bestand_hauptstelle: 40930 [Medien]
-  bestand_zweigstellen: 26192 [Medien]
-  bestandszusammensetzung_sachbuecher_prozent: 17
-  bestandszusammensetzung_romane_prozent: 11
-  bestandszusammensetzung_kinder_jugend_prozent: 55
-  bestandszusammensetzung_sonstiges_prozent: 17
-  medienzugang_jahr_2025: 3708
-  medienabgang_jahr_2025: 3063
-  benutzer_2025: 4308
-  ausleihzahlen_hauptstelle_2025: 146997
-  ausleihzahlen_zweigstellen_2025: 46331
-  eausleihe_onleihe_overdrive_2025: 44483
-  oeffnungstage_hauptstelle_2025: 245
-  tagesdurchschnitt_ausleihzahlen_hauptstelle: 599
-GUELTIG_AB: 2025
+  erbauung_ab: 1720
+  grund_neubau: "beim Stadtbrand 1693 zerstörter Vorgängerbau"
+  architekt: "Johann Ulrich Heim"
+  fassadenmalerei: 1901
+  fenster_verglasung: "1951-1998"
+  fenster_gestalter: "Alfred Lämmle"
+  fenster_anzahl_stifterfenster: 18
+  original_erdgeschoss: "Verkaufsstände Metzger, Bäcker, Salzhandel, Wache"
+  original_1_obergeschoss: "Markttag Tuchmacher und Gerber, Tanzboden"
+  original_2_stockwerk: "Bürger- und Gerichtsstube, Wohnung Stubenknecht"
+  original_dachgeschoss: "Fruchtvorräte für Notzeiten"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.94
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 97-vaihingen/037
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Wolfgang Amadeus Mozart
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadtteile/enzweihingen | Gemeinde-Webseite
+ENTITÄT: wein_fachbetrieb
+BEZEICHNUNG: Vinothek Vaihingen
+FACETTE: FREIZEIT
+QUELLE: https://www.vaihingen.de/freizeit-erlebnis/wein/vinothek | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bezug_enzweihingen: durchreiste Ort 1763
-  verbindung: historische Passage
+  eroeffnung: "Frühjahr 2015"
+  lage: "ehemalige Untere Apotheke in historischer Altstadt"
+  traeger: "Verein Weinlöwen e.V."
+  kooperationen: "Stadt Vaihingen an der Enz, Vaihinger Weingärtner"
+  betreiber_seit_juli_2022: "Philipp Ernst und Sebastian Feuerstein"
+  after_work_donnerstag: "18-21:30 Uhr"
+  praesentierte_weingueter: "Weingut Eißler (Steinbachhof Gündelbach), Weingut Faigle (Horrheim), Weingärtner Horrheim-Gündelbach, Weingut Kinzinger (Berghof Enzweihingen), Lembergerland-Kellerei (Roßwag), Weingut Walz (Ensingen)"
+  angebot: "8 Spitzenweine und moussierende Weine"
+  bedeutung_fuer_ort: "Homage an Vaihingens Titel Internationale Stadt der Rebe und des Weines"
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.92
 ---
 ID: 97-vaihingen/038
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Friedrich Schiller
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadtteile/enzweihingen | Gemeinde-Webseite
+ENTITÄT: wein_betrieb
+BEZEICHNUNG: Kelter Gündelbach
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Gündelbach
+QUELLE: https://www.vaihingen.de/freizeit-erlebnis/wein/keltern | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bezug_enzweihingen: rastete auf Flucht
-  verbindung: historischer Aufenthalt
-VERTRAUEN_EXTRAKTION: 0.92
+  winemuseum_flaeche: 430
+  nutzflaeche_erdgeschoss: 122.35
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
 ---
 ID: 97-vaihingen/039
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Wilhelm Hauff
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadtteile/enzweihingen | Gemeinde-Webseite
+ENTITÄT: wein_betrieb
+BEZEICHNUNG: Kelter Aurich (Sängerheim)
+FACETTE: ALLTAG
+ORTSTEIL_BEZUG: Aurich
+QUELLE: https://www.vaihingen.de/freizeit-erlebnis/wein/keltern | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bezug_enzweihingen: erwarb Bürgerrecht
-  verbindung: Aufenthaltsrecht
-VERTRAUEN_EXTRAKTION: 0.88
+  beschreibung: "historische Kelter mitten im Ort im wunderschönen Kreuzbachtal"
+  nutzung_ab_21_jahren: "vom Gesangverein Eintracht Aurich"
+  ausbau_saegeheim: "oberer Kelterraum zum Sängerheim in liebevoller Arbeit"
+  raeume_anzahl: "2 Kelterräume"
+  kapazitaet_oben: "80 Personen mit großem Buffet"
+  kapazitaet_unten: "ca. 200 Personen"
+  ausstattung: "Küche, Parkplätze in der Nähe"
+  betrieb: "Gesangverein bewirtschaftet selbst"
+  nutzung_unten: "traditionelles Kelterfest jährlich"
+  kultur: "beliebt für Festlichkeiten, Sitzungen, Wandergruppen"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 97-vaihingen/040
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Gottlob David Hartmann
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadtteile/rosswag | Gemeinde-Webseite
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Kőszeg
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 EIGENSCHAFTEN:
-  beruf: Dichter
-  geburtsort: Roßwag
-  geburtshaus_lage: im Ort Roßwag vorhanden
-VERTRAUEN_EXTRAKTION: 0.90
+  land: Ungarn
+  paertnerschaft_seit: 1989
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 97-vaihingen/041
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Theophrastus Bombastus von Hohenheim (Paracelsus)
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadtteile/riet | Gemeinde-Webseite
+ENTITÄT: patenschaft
+BEZEICHNUNG: Jauernig
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 EIGENSCHAFTEN:
-  verbindung_riet: Grabstein eines Onkels in Stephanuskirche Riet
-  nachlass: Grabstein in Kirche vorhanden
-VERTRAUEN_EXTRAKTION: 0.85
+  patenschaft_seit: 1955
+  herkunftsregion: "Stadt Jauernig im Landkreis Freiwaldau im Altvatergebirge (Schlesien)"
+  grund: "vertriebene Sudetendeutsche"
+  heimatstube_seit: 1963
+  heimattage: "alle 2 Jahre"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 97-vaihingen/042
-ENTITÄT: kulturelles_erbe
-BEZEICHNUNG: Wein- und Rebsortenlehrpfad Horrheim
-ORTSTEIL_BEZUG: Horrheim
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadtteile/horrheim | Gemeinde-Webseite
+ENTITÄT: infrastruktur_verkehrsbindung
+BEZEICHNUNG: Bundesstraße 10
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 EIGENSCHAFTEN:
-  ort: Klosterberg bei Horrheim
-  laenge: ca. 3 [km]
-  informationstafeln: 23
-  inhalte: Weinanbaugebiete Deutschland, Vollernter, Begrünung Weinbau, Jahresarbeiten Weinbau
-  aussichten: malerisch, reichen teilweise bis Schwäbische Alb, Löwensteiner Bergen, Neckartal
-  zusatz_rebsortenweg: oberhalb, ca. 500 Meter, ca. 40 verschiedene Rebsorten mit Hinweistafeln
+  strecke: "Pforzheim–Stuttgart"
+  bedeutung_west: "Richtung Westen zu A8 (Anschlussstelle Pforzheim-Ost) ca. 20 Minuten"
+  bedeutung_ost: "Richtung Osten zu A81 Stuttgart-Heilbronn (Anschlussstelle Stuttgart-Zuffenhausen) ca. 20 Minuten"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.91
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 97-vaihingen/043
-ENTITÄT: gebaeude
-BEZEICHNUNG: Schloss Reischach
-ORTSTEIL_BEZUG: Riet
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadtteile/riet | Gemeinde-Webseite
+ENTITÄT: infrastruktur_radweg
+BEZEICHNUNG: Stromberg-Murrtal-Radweg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 EIGENSCHAFTEN:
-  besitzer: Grafen von Reischach
-  lage: Ortsmitte Riet
-  umgebung: umgeben von hohen alten Bäumen
-  merkmal: prägt Dorfbild
+  laenderradweg_typ: "Landes-Radfernweg"
+  laenge_km: 166
+  strecke: "Karlsruhe nach Gaildorf"
+  verbindung_funktion: "verbindet Rheinradweg mit Kocher-Jagst-Radweg"
+  verlauf_durch_stadt: "von Maulbronn über Schützingen durch Gündelbach und Horrheim, an Ensingen und Kleinglattbach vorbei zum Bahnhof"
+  verlauf_fortsetzung: "über Höhenzug zwischen Enz und Metter nach Bietigheim"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 97-vaihingen/044
+ENTITÄT: infrastruktur_radweg
+BEZEICHNUNG: Enztalradweg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
+EIGENSCHAFTEN:
+  laenge_km: 115
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 97-vaihingen/045
+ENTITÄT: infrastruktur_radnetz
+BEZEICHNUNG: Alltagsroute Radnetz Baden-Württemberg
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
+EIGENSCHAFTEN:
+  verbindung: "Vaihingen mit Sersheim und Sachsenheim vorbei zu Bietigheim-Bissingen; westlich über Illingen mit Mühlacker"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 97-vaihingen/046
+ENTITÄT: infrastruktur_stadtarchiv
+BEZEICHNUNG: Stadtarchiv Vaihingen an der Enz
+FACETTE: ALLTAG
+QUELLE: https://www.vaihingen.de/unsere-stadt/stadt-vaihingen/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  aufgabe: "Verwahrung rechtlich und historisch wichtigen Schriftguts"
+  bestand: "Filme und weitere Informationsträger"
+  erschliessung: "durch genaue Verzeichnung"
+  zugang: "jedermann möglich"
+  kostenlos: "heimatkundliche und wissenschaftliche Forschungen"
+  veroeffentlichung: "Schriftenreihe der Stadt Vaihingen an der Enz, Ausstellungen"
+  verbindung_museum: "personell und organisatorisch mit Städtischem Museum Peterskirche verbunden"
+  adresse: "Spitalstraße 8"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 97-vaihingen/047
+ENTITÄT: kunstwerk
+BEZEICHNUNG: Stifterfenster im Rathaus
+FACETTE: KULTUR
+QUELLE: https://www.vaihingen.de/unsere-stadt/stadt-vaihingen/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  anzahl: 18
+  zeitraum: "1951-1998"
+  material: "mundgeblasenes Echtantikglasmosaik"
+  lage: "1. Stock Vaihinger Rathaus"
+  stiftung_durch: "namhafte Vaihinger Bürger oder Firmen"
+  darstellungen: "Persönlichkeiten der Stadt, Szenen aus Stadtgeschichte und Handwerk, politische Ereignisse (z.B. Märzrevolution 1848)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 97-vaihingen/048
+ENTITÄT: dokument
+BEZEICHNUNG: Totenbuch Vaihingen
+FACETTE: GESCHICHTE
+QUELLE: https://www.vaihingen.de/unsere-stadt/stadt-vaihingen/geschichte | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  angelegt: 1609
+  zeitraum_eintrag: "1609-1788"
+  bestand: "evangelisches Kirchenarchiv Vaihingen/Enz"
+  inhalt: "chronologisch alle in der Stadt Verstorbenen"
+  details: "Todesdaten, Lebensverhältnisse, Todesumstände, Berufswelt"
+  bedeutung: "fast unerschöpfliche Quelle für verschiedenste Forschungen"
+  edit_publikation: "Heidemarie und Manfred Scheck"
+  publikation_serienreihe: "Beihefte der Schriftenreihe der Stadt Vaihingen an der Enz"
+  publikation_teil_1: "1609-1654 (Beiheft 5, 1999)"
+  publikation_teil_2: "1655-1728 (Beiheft 6, 2005)"
+  publikation_teil_3: "1729-1788 (Beiheft 7, 2008)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 97-vaihingen/049
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Westbahn Stuttgart–Bruchsal
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 1853
+  linienname: "Württembergische Westbahn"
+  strecke: "Stuttgart–Bruchsal"
+  impact_vaihingen: "nächstgelegener Bahnhof Vaihingen-Sersheim 3 km vom Zentrum"
+  industrialisierung_impact: "negativ wegen fehlender zentral gelegener Bahnanschluss; Abwanderung Unternehmen und Bevölkerung"
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 97-vaihingen/050
+ENTITÄT: sportalternativ
+BEZEICHNUNG: TV Vaihingen/Enz (Faustball)
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
+EIGENSCHAFTEN:
+  disziplin: "Faustball"
+  deutscher_meister_halle: "2007/2008, 2010/2011, 2011/2012"
+  deutscher_meister_feld: 2008
+  europapokal_sieger_halle: "seit 11. Januar 2009"
+  bedeutung_fuer_ort: "überörtliche sportliche Bekanntheit"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 97-vaihingen/051
+ENTITÄT: sportalternativ
+BEZEICHNUNG: Flugsportverein Vaihingen an der Enz
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
+EIGENSCHAFTEN:
+  disziplin: "aktiver Segelflugsport"
+  gelaende: "Segelfluggelände Vaihingen an der Enz nahe Stromberg-Gymnasium"
+  saison: "Mai bis Oktober"
+  fokus: "Leistungs- und Streckensegelflug"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 97-vaihingen/052
+ENTITÄT: infrastruktur_betrieb
+BEZEICHNUNG: Bonbonfabrik Jung
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
+EIGENSCHAFTEN:
+  gruendung: 1828
+  gruendungsort: "Stadtkern"
+  bedeutung_branche: "eine der ältesten Bonbonfabriken Deutschlands"
+  relokation_1980er: "Neubau Kleinglattbach"
+  fabrikverkauf_museum_1999: "Neubau nahe altem Bahnhof Vaihingen/Enz Nord (Kleinglattbach)"
+  bedeutung_fuer_ort: "historisch bedeutender Betrieb, kulturelle Attraktion (Museum)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 97-vaihingen/053
+ENTITÄT: infrastruktur_betrieb
+BEZEICHNUNG: Fakir Hausgeräte
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
+EIGENSCHAFTEN:
+  produktion_ort: "Vaihingen"
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 97-vaihingen/044
-ENTITÄT: kirche
-BEZEICHNUNG: St. Veitskirche Ensingen
-ORTSTEIL_BEZUG: Ensingen
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadtteile/ensingen | Gemeinde-Webseite
+ID: 97-vaihingen/054
+ENTITÄT: infrastruktur_betrieb
+BEZEICHNUNG: Stanzerei Dr. Karl Bausch GmbH & Co.
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 EIGENSCHAFTEN:
-  konfession: evangelisch
-  patrozinium: heiliger Veit
-  kern_bauzeit: 13. Jahrhundert
-  lage: Ortskern Ensingen
-  umgebung: zahlreiche Fachwerkhäuser gruppieren sich darum
-VERTRAUEN_EXTRAKTION: 0.90
----
-ID: 97-vaihingen/045
-ENTITÄT: wirtschaft
-BEZEICHNUNG: Dorfladen Enzweihingen
-ORTSTEIL_BEZUG: Enzweihingen
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadtteile/enzweihingen | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  gruendung: Oktober 2014
-  vorgaenger: ehemaliger Schlecker-Markt
-  form: genossenschaftliche Basis
-  finanzierung: Bürger erwerben Geschäftsanteile
-  leitung: Wilfried Breit (Geschäftsführer, ehrenamtlich)
-  besonderheit: beispiellose Bürgerbeteiligung
-  sortiment: günstig, fair, regional
-  zweck: Versorgung mit Dingen des täglichen Bedarfs, Belebung Ortsmitte
-  erfolg: regelmäßiger Einkauf, ehrenamtliches Engagement der Bürger notwendig
-  perspektive: langfristig erfolgreich
+  produktion_ort: "Vaihingen"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.87
+VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 97-vaihingen/046
-ENTITÄT: naturdenkmal
-BEZEICHNUNG: Osterbrunnen Riet
-ORTSTEIL_BEZUG: Riet
-QUELLE: https://www.vaihingen.de/unsere-stadt/stadtteile/riet | Gemeinde-Webseite
+ID: 97-vaihingen/055
+ENTITÄT: infrastruktur_schulwesen
+BEZEICHNUNG: Friedrich-Abel-Gymnasium
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
 EIGENSCHAFTEN:
-  ort: Riet
-  beschreibung: Brunnen, Osterschmuck Tradition
+  schultyp: "Gymnasium"
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.75
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 97-vaihingen/056
+ENTITÄT: infrastruktur_schulwesen
+BEZEICHNUNG: Stromberg-Gymnasium
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
+EIGENSCHAFTEN:
+  schultyp: "Gymnasium"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 97-vaihingen/057
+ENTITÄT: veranstaltung
+BEZEICHNUNG: Maientag
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
+EIGENSCHAFTEN:
+  rhythmus: "Pfingstwochenende"
+  beschreibung: "regelmäßige Veranstaltung"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 97-vaihingen/058
+ENTITÄT: veranstaltung
+BEZEICHNUNG: Lindenfest Roßwag
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Roßwag
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
+EIGENSCHAFTEN:
+  rhythmus: "erster Sonntag im Juli"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 97-vaihingen/059
+ENTITÄT: veranstaltung
+BEZEICHNUNG: Straßenfest Vaihingen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
+EIGENSCHAFTEN:
+  rhythmus: "August/September"
+  seit: 1973
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 97-vaihingen/060
+ENTITÄT: veranstaltung
+BEZEICHNUNG: Weihnachtsmarkt Vaihingen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
+EIGENSCHAFTEN:
+  rhythmus: "November/Dezember"
+  seit: 1974
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 97-vaihingen/061
+ENTITÄT: veranstaltung
+BEZEICHNUNG: Pfingstmarkt Horrheim
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Horrheim
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
+EIGENSCHAFTEN:
+  rhythmus: "traditionell Pfingstmontag"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 97-vaihingen/062
+ENTITÄT: veranstaltung
+BEZEICHNUNG: Herbstfest Roßwag
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Roßwag
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
+EIGENSCHAFTEN:
+  rhythmus: "2. Septemberwochenende"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 97-vaihingen/063
+ENTITÄT: infrastruktur_medien
+BEZEICHNUNG: Vaihinger Kreiszeitung
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
+EIGENSCHAFTEN:
+  medientyp: "Tageszeitung"
+  publikationsort: "Vaihingen an der Enz"
+  geschichte_name_1: "Grenz-Bote, Amts- und Intelligenzblatt für die Oberämter Vaihingen und Maulbronn"
+  geschichte_name_2: "Der Enz-Bote"
+  gegenwärtiger_name_seit: 1968
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 97-vaihingen/064
+ENTITÄT: infrastruktur_medien
+BEZEICHNUNG: SWR 2
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
+EIGENSCHAFTEN:
+  radiosender: "SWR 2"
+  frequenz_mhz: 98.6
+  sendestelle: "technisches Rathaus Norden der Stadt"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 97-vaihingen/065
+ENTITÄT: infrastruktur_justiz
+BEZEICHNUNG: Amtsgericht Vaihingen an der Enz
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Vaihingen_an_der_Enz | Wikipedia
+EIGENSCHAFTEN:
+  zuordnung_landgericht: "Heilbronn"
+  zuordnung_oberlandesgericht: "Stuttgart"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9

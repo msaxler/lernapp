@@ -1,0 +1,50 @@
+{
+ "stufe": "karten-portraet",
+ "ort": "298-friedberg-bayern",
+ "prompt": "prompt-karten-v0.9.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5"
+ ],
+ "eingabe_zeichen": 49105,
+ "token_ein": 42576,
+ "token_aus": 51319,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 35672,
+  "cache_read_input_tokens": 6902,
+  "output_tokens": 51319,
+  "output_tokens_details": {
+   "thinking_tokens": 39801
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 35672,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 51319,
+    "cache_read_input_tokens": 6902,
+    "cache_creation_input_tokens": 35672,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 35672
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 1.3131443999999999,
+ "sekunden": 423,
+ "fehler": false,
+ "zeit": "2026-12-02T10:13:01"
+}

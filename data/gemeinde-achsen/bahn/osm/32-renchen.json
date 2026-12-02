@@ -1,0 +1,886 @@
+{
+ "ort": "32-renchen",
+ "gebiet": "Gemeindegrenze",
+ "kategorien": {
+  "Aussicht": [
+   {
+    "name": "Kusseich",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   },
+   {
+    "name": "Herzliege",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   }
+  ],
+  "Bahnhof": [
+   {
+    "name": "Renchen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "halt"
+    }
+   }
+  ],
+  "Museum": [
+   {
+    "name": "Stadtgeschichtliche Ausstellung",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.renchen.de/kultur-stadtgeschichte/stadtgeschichtliche-ausstellung/",
+    "tags": {
+     "tourism": "museum"
+    }
+   },
+   {
+    "name": "Simplicissimus-Haus",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "http://www.simplicissimushaus.de",
+    "tags": {
+     "tourism": "museum"
+    }
+   }
+  ],
+  "Brauerei/Winzer": [
+   {
+    "name": "Schnaps-Müller",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.schnaps-mueller.de/",
+    "tags": {
+     "craft": "distillery"
+    }
+   },
+   {
+    "name": "Weingut Bimmerle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.wein-bimmerle.de",
+    "tags": {
+     "craft": "winery"
+    }
+   },
+   {
+    "name": "Familienbrauerei Bauhöfer",
+    "zusatz": "",
+    "wikipedia": "en:Familienbrauerei Bauhöfer",
+    "website": "https://bauhoefer.de/",
+    "tags": {
+     "craft": "brewery"
+    }
+   }
+  ],
+  "Gewässer": [
+   {
+    "name": "Müllener Kanal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Rench",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Ansenbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Rittgraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Mühlbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Plauelbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Pelzbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "DKW-Kanal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Hurstgraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Glimmen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Langenbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Dorfbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   }
+  ],
+  "Sportstätte": [
+   {
+    "name": "Freizeitbad Renchen",
+    "zusatz": "swimming",
+    "wikipedia": null,
+    "website": "https://www.renchen.de/freizeit-sport/freizeitbad/",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "swimming"
+    }
+   },
+   {
+    "name": "Reitzentrum",
+    "zusatz": "equestrian",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "equestrian"
+    }
+   },
+   {
+    "name": "Gummiplatz",
+    "zusatz": "multi",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "multi"
+    }
+   },
+   {
+    "name": "Sportverein Renchen 1920",
+    "zusatz": "soccer",
+    "wikipedia": null,
+    "website": "https://www.svrenchen.de/",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "soccer"
+    }
+   },
+   {
+    "name": "Stadthalle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_hall"
+    }
+   },
+   {
+    "name": "Sportverein Ulm 1930 e. V.",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   }
+  ],
+  "Betrieb": [
+   {
+    "name": "Schwarz Recycling GmbH",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.schwarzrecycling.de/",
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Keller Grundbau",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.kellergrundbau.de/",
+    "tags": {
+     "craft": "builder",
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Ultra-Reflex GmbH",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.ultra-reflex.de/",
+    "tags": {
+     "landuse": "industrial"
+    }
+   }
+  ],
+  "Freizeit": [
+   {
+    "name": "Renchener Minigolf",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "http://www.minigolf-renchen.de/",
+    "tags": {
+     "leisure": "miniature_golf"
+    }
+   },
+   {
+    "name": "Golfclub Urloffen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "golf_course"
+    }
+   }
+  ],
+  "Schutzgebiet": [
+   {
+    "name": "Kurolsort-Hohnerstfeld",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {}
+   },
+   {
+    "name": "Naturpark Schwarzwald Mitte/Nord",
+    "zusatz": "",
+    "wikipedia": "de:Naturpark Schwarzwald Mitte/Nord",
+    "website": "https://naturparkschwarzwald.de/",
+    "tags": {}
+   }
+  ],
+  "Klinik": [
+   {
+    "name": "Reha-Fachklinik Haus Renchtal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.bw-lv.de/de/fachkliniken/fachklinik-haus-renchtal/",
+    "tags": {
+     "amenity": "clinic"
+    }
+   }
+  ],
+  "Wanderweg": [
+   {
+    "name": "Ortenauer Weinpfad",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Bildstöckl-Rundweg (lang)",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Renchen Rathaus - Kappeler Weg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Neunziger Kreuz - Kaier",
+    "zusatz": "0.8 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Friedhof Ulm - Neunziger Kreuz",
+    "zusatz": "1.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Neunziger Kreuz - Kolbenhald",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Lochhof - Kolbenhald",
+    "zusatz": "0.3 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Mösbach Brunnmatt - Lochhof",
+    "zusatz": "0.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Kappeler Weg - Mösbach Drei-Kirschen-Halle",
+    "zusatz": "2.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Kappeler Weg - Friedhof Ulm",
+    "zusatz": "1.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Önsbach Ortsmitte - Kappeler Weg",
+    "zusatz": "2.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Achertäler Heimatpfad",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Ortenauer Weinschleife - Schwarzwald-Vogesen-Panoramarunde",
+    "zusatz": "8.3 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Am Dücker - Förstel",
+    "zusatz": "4.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Förstel - Wagshurst Ortsmitte",
+    "zusatz": "3.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Renchtalweg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Lochhof - Vogesenblick",
+    "zusatz": "0.3 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Langhalde - Waldköpfelhütte",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Bildstöckel-Platz - Scherd",
+    "zusatz": "1.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Pfaffenberg - Scherd",
+    "zusatz": "1.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Kreuztanne - Waldulm Pfaffenbach",
+    "zusatz": "2.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Pfaffenberg - Waldulm Pfaffenbach",
+    "zusatz": "0.8 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Grimmelshausen-Rundweg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Ortenauer Weinschleife - Haslach-Tiergarten",
+    "zusatz": "seit 2020, 11.9 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Ulmer Panoramaweg",
+    "zusatz": "seit 2020, 12.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Sagenrundweg Kutzenstein",
+    "zusatz": "seit 2020, 9.6 km",
+    "wikipedia": null,
+    "website": "https://www.ortenau-tourismus.de/touren/ortenauer-sagenrundwege-kutzenstein-5aa9d4faf0",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Mürigwald - Erlach Schule",
+    "zusatz": "1.8 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Erlach Schule - Stadelhofen Renchbrücke",
+    "zusatz": "1.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Am Auerain - Erlach Schule",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Förstel - Renchen Bahnhof",
+    "zusatz": "2.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Renchen Rathaus - Am Auerain",
+    "zusatz": "2.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Renchen Bahnhof - Renchen Rathaus",
+    "zusatz": "1.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Am Auerain - Ulm Rathaus",
+    "zusatz": "3.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Ulm Rathaus - Friedhof Ulm",
+    "zusatz": "0.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Reiersbach - Waldparkplatz Kaier",
+    "zusatz": "2.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Sommerbuckel - Waldparkplatz Kaier",
+    "zusatz": "2.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Kaier - Waldparkplatz Kaier",
+    "zusatz": "0.1 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Kaier - Bildstöckel-Platz",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Kolbenhald - Am Katzenkopf",
+    "zusatz": "1.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Am Katzenkopf - Bildstöckel-Platz",
+    "zusatz": "0.1 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Vogesenblick - Am Katzenkopf",
+    "zusatz": "1.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Vogesenblick - Bildstöckel-Platz",
+    "zusatz": "2.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Bildstöckel-Platz - Kreuztanne",
+    "zusatz": "0.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Kreuztanne - Pfaffenberg",
+    "zusatz": "1.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Haslach Runde 2",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Hafelochköpfle - Hanfbind",
+    "zusatz": "0.8 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Hafelochköpfle - Reiersbach",
+    "zusatz": "0.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Hafelochköpfle - Sommerbuckel",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Sommerbuckel - Waldköpfelhütte",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Ulm Rathaus - Waldeck",
+    "zusatz": "1.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Reiersbach - Waldeck",
+    "zusatz": "0.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Gaishalde-Weg",
+    "zusatz": "2.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Waldlehrpfad Ulmhardt",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Badischer Jakobusweg -mittlerer Teil-",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.badische-jakobusgesellschaft.de/",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Rund um Zusenhofen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Kräheneck - Renchen Rathaus",
+    "zusatz": "4.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Renchener Obstlehrpfad",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Sagenrundweg Mauritius",
+    "zusatz": "seit 2021, 9.3 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   }
+  ],
+  "Radweg": [
+   {
+    "name": "Rheintal-Weg Abschnitt 4",
+    "zusatz": "",
+    "wikipedia": "de:Rheintal-Weg",
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Literaturland BW - Radweg 11",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.literaturland-bw.de/radwege/11/",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Badischer Weinradweg - Etappe 4: Ortenau Süd",
+    "zusatz": "seit 2020, 55 km",
+    "wikipedia": null,
+    "website": "https://www.touren-schwarzwald.info/de/tour/radfahren/badischer-weinradweg-etappe-4-ortenau-sued/44529417/",
+    "tags": {
+     "route": "bicycle"
+    }
+   }
+  ]
+ }
+}

@@ -1,1322 +1,723 @@
 ENTITÄT: ort
 BEZEICHNUNG: Gersthofen
-QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohnerzahl_gesamt: 24282
-  einwohnerzahl_stadt: 21513
-  gemeindegröße_hektar: 3394,55
-  ortsteile: Batzenhofen, Edenbergen, Hirblingen, Rettenbergen
-  besonderheit_charakter: Stadt mit besonderen Charme in bunten Facetten
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ort
-BEZEICHNUNG: Gersthofen
+FACETTE: LAGE | GESCHICHTE | ALLTAG | FREIZEIT | INFRA | POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
 EIGENSCHAFTEN:
-  bundesland: Bayern
-  region: Schwaben
-  landkreis: Augsburg
-  lage_geografisch: grenzt unmittelbar an die Stadt Augsburg
-  erste_besiedlung_zeitraum: Jungsteinzeit, ca. 3000 v. Chr.
-  ersten_erwähnung_jahr: 969
-  ersten_erwähnung_kontext: Ulrichsurkunde des Bischofs Ulrich von Augsburg
-  status_wechsel_markt: 1950
-  status_wechsel_stadt: 1969
-  wappenbegründung: Rot und Silber (Domstift Augsburg), blauer Wellenbalken (Lech), Kammrad (Industrialisierung)
-  wappen_verliehen: 1937
-  wappen_heraldiker: Otto Hupp
-  bevölkerung_1939: 4584
-  bevölkerung_1954: 8164
-  bevölkerung_2018: 22473
-  wachstumsprognose_bis_2030: maximal 27000
-  wachstum_1988_2018: 5394 Einwohner, 17079 auf 22473
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.93
+  lage: Stadt im bayerisch-schwäbischen Landkreis Augsburg, grenzt unmittelbar an Stadt Augsburg
+  gemeindegröße: 3394.55, ha
+  einwohner_gesamt: 24282
+  einwohner_hauptort: 21513
+  ortsteilzahl: 7
+  ortsteilnamen: Batzenhofen, Edenbergen, Gailenbach, Gersthofen, Hirblingen, Peterhof, Rettenbergen
+  ersterwähnung_jahr: 969
+  ersterwähnung_quelle: Urkunde des Bischofs Ulrich von Augsburg
+  status_seit_1969: Stadt
+  namensherkunft: leitet sich ab vom ersten Sippen- oder Dorfoberhaupt Gerfred (Germane seit zweite Hälfte 7. Jahrhundert)
+  superlativ: ältester Silvesterlauf Deutschlands seit 1967 jährlich 31. Dezember
+  gueltig_ab: 969
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.95
 
 ---
 
 ENTITÄT: ortsteil
 BEZEICHNUNG: Batzenhofen
-ORTSTEIL_BEZUG: Batzenhofen
-QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohnerzahl: 904
-  gemeindegröße_hektar: 350,71
-  gueltig_ab: 2024
-  stand_datum: 01/2024
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ortsteil
-BEZEICHNUNG: Batzenhofen
+FACETTE: LAGE | GESCHICHTE
 ORTSTEIL_BEZUG: Batzenhofen
 QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
 EIGENSCHAFTEN:
+  einwohner: 904
+  gemeindegröße: 350.71, ha
+  waldanteil: 99, ha
   siedlungstyp: Pfarrdorf
-  urkundliche_ersterwähnung: 8. Jahrhundert
-  gründung_zeit: 8. Jahrhundert
-  lage: nordwestlich von Gersthofen am linken Schmutterufer
-  kirchenpatron: St. Martin
-  ortsnamen_historie: 969 Pazenhoua, 11. Jahrhundert Pacenhoven, 12. Jahrhundert Battzenhouen/Pacinhouen/Pazzenhouen, um 1195 Bazzenhouen, 1257 Bazinhovin, ab 1440 Batzenhofen
-  ortsnamensherkunft: bei den Höfen des Bazzo
-  schloss_batzenhofen_erbaut: 1750
-  schloss_batzenhofen_erbauer: Stift
-  eingemeindung_datum: 1978-01-01
-  gemeindefläche_hektar: 344
-  waldfläche_hektar: 99
-  einwohnerzahl: ca. 900
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
+  urkundliche_ersterwähnung: 969
+  ersterwähnungsname: Pazenhoua
+  namensveränderungen: Pacenhoven (11. Jh.), Battzenhouen (12. Jh.), Pacinhouen (12. Jh.), Pazzenhouen (12. Jh.), Bazzenhouen (ca. 1195), Bazinhovin (1257), Batzenhofen (ab 1440)
+  namensbedeutung: bei den Höfen des Bazzo
+  einmeindungsjahr: 1978
+  wichtige_kirche: St. Martin
+  historisches_schloss: Schloss Batzenhofen (1750)
+  gueltig_ab: 969
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
 ENTITÄT: ortsteil
 BEZEICHNUNG: Edenbergen
-ORTSTEIL_BEZUG: Edenbergen
-QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohnerzahl: 323
-  gemeindegröße_hektar: 441,53
-  gueltig_ab: 2024
-  stand_datum: 01/2024
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ortsteil
-BEZEICHNUNG: Edenbergen
+FACETTE: LAGE | GESCHICHTE
 ORTSTEIL_BEZUG: Edenbergen
 QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
 EIGENSCHAFTEN:
+  einwohner: 323
+  gemeindegröße: 441.53, ha
+  waldanteil: 217, ha
   siedlungstyp: Dorf
-  entstehung_zeit: wahrscheinlich 11. Jahrhundert
-  entstehung_kontext: Rodesiedlung im Bereich der Urmark Hirblingen
-  besitz_zeitraum: 1382-1803 Damenstift St. Stephan
-  unterorte: Weiler Gailenbach mit Schloss und Gutshof, Gailenbacher Mühle
-  gailenbach_ersterwähnung: 1283
-  einwohnerzahl: etwas mehr als 300
-  gemeindefläche_hektar: 441
-  waldfläche_hektar: 217
-  infrastruktur: Autobahn A 8 durchquert das Gebiet
-  eingemeindung_datum: 1978-01-01
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  autobahn_a8: durchläuft Gemeindegebiet
+  entstehung: wahrscheinlich 11. Jahrhundert als Rodesiedlung
+  zugehörige_orte: Gailenbach (Weiler, 1283 urkundlich erstmals erwähnt), Schloss Gailenbach
+  einmeindungsjahr: 1978
+  einwohner: etwas mehr als 300
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
 ENTITÄT: ortsteil
 BEZEICHNUNG: Hirblingen
-ORTSTEIL_BEZUG: Hirblingen
-QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohnerzahl: 1074
-  gemeindegröße_hektar: 445,90
-  gueltig_ab: 2024
-  stand_datum: 01/2024
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ortsteil
-BEZEICHNUNG: Hirblingen
+FACETTE: LAGE | GESCHICHTE
 ORTSTEIL_BEZUG: Hirblingen
 QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
 EIGENSCHAFTEN:
+  einwohner: 820
+  einwohner_ca: 1074
+  gemeindegröße: 446, ha
   siedlungstyp: Pfarrdorf
-  urkundliche_ersterwähnung: 11. Jahrhundert
-  besiedlung_typ: Ursiedlung alemannischen Ursprungs
-  grundherrschaft_mittelalter: Reichsstift St. Ulrich und Afra, Augsburger Klöster und Patrizierfamilien
-  herrschaft_ab_1699: Hospitalstiftung Augsburg bis Säkularisation
-  einwohnerzahl: ca. 820
-  gemeindefläche_hektar: 446
-  eingemeindung_datum: 1975-01-01
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  urkundliche_ersterwähnung_jh: 11. Jahrhundert
+  siedlungstyp_urgeschichte: Ursiedlung alemannischen Ursprungs
+  einmeindungsjahr: 1975
+  wichtige_kirche: St. Martin und St. Blasius
+  gueltig_ab: 11
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
 ENTITÄT: ortsteil
 BEZEICHNUNG: Rettenbergen
-ORTSTEIL_BEZUG: Rettenbergen
-QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  einwohnerzahl: 468
-  gemeindegröße_hektar: kein separater Wert genannt
-  gueltig_ab: 2024
-  stand_datum: 01/2024
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: ortsteil
-BEZEICHNUNG: Rettenbergen
+FACETTE: LAGE | GESCHICHTE
 ORTSTEIL_BEZUG: Rettenbergen
 QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
 EIGENSCHAFTEN:
+  einwohner: 450
+  einwohner_ca: 468
+  gemeindegröße: 684, ha
   siedlungstyp: Dorf
-  entstehung_zeit: vermutlich 11. Jahrhundert
-  entstehung_kontext: Rodeort in der Hirblinger Urmark
-  ersterwähnung: 12. Jahrhundert als Rutinbergen
-  kirche_ortskirche: St. Wolfgang seit 1575
-  kirche_pfarrsprengel_zugehörigkeit: Pfarrsprengel Batzenhofen (wie auch Edenbergen)
-  lage: direkt am Wald
-  gemeindefläche_hektar: 684
-  einwohnerzahl: ca. 450 Seelen
-  eingemeindung_datum: 1978-01-01
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.89
+  entstehung: wahrscheinlich 11. Jahrhundert als Rodeort
+  urkundliche_ersterwähnung: 12. Jahrhundert als Rutinbergen
+  pfarrzugehörigkeit: Pfarrsprengel Batzenhofen
+  dorfkirche: St. Wolfgang (seit 1575)
+  ausflugsziel: Peterhof (seit 1488 urkundlich als St. Peter nachgewiesen)
+  waldlage: direkt am Wald gelegen
+  einmeindungsjahr: 1978
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: weiler
-BEZEICHNUNG: Peterhof
-ORTSTEIL_BEZUG: Rettenbergen
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: bad
+BEZEICHNUNG: Freibad Gerfriedswelle
+FACETTE: FREIZEIT
+QUELLE: https://gersthofen.de/leben/freizeit/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  siedlungstyp: Weiler
-  gemeindefläche_hektar: 844,68
-  status: beliebtes Ausflugsziel
-  kirche_st_peter_urkundlich_nachgewiesen_ab: 1488
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+  beschreibung: eines der schönsten Freibäder der Region, mitten in der Stadt
+  bedeutung_fuer_ort: Wahrzeichen der Freizeitinfrastruktur
+  saisonnende_2026: 13. September 2026
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: weiler
-BEZEICHNUNG: Gailenbach
-ORTSTEIL_BEZUG: Edenbergen
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: bad
+BEZEICHNUNG: Hallenbad Gersthofen
+FACETTE: FREIZEIT | INFRA
+QUELLE: https://gersthofen.de/leben/freizeit/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  siedlungstyp: Weiler
-  ersterwähnung: 1283
-  infrastruktur: Schloss und Gutshof, Gailenbacher Mühle
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+  lage: Brucknerstraße
+  saisonstart_2026: 22. September 2026 um 08:00 Uhr
+  einschränkung: Montags nur für Vereine und Schulen geöffnet
+  veranstaltung: 18. Internationaler Cool-Swimming-Cup vom TSV 1909 Gersthofen, 12.-14. Februar 2027
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: buegermeister
-BEZEICHNUNG: Susanne Olita
-QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
+ENTITÄT: fest
+BEZEICHNUNG: Silvesterlauf
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://gersthofen.de/leben/freizeit/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  titel: Erste Bürgermeisterin
-  amtsantritt: 2026-05-01
-  geschlecht: weiblich
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  superlativ: ältester Silvesterlauf Deutschlands
+  durchführung: jährlich am 31. Dezember seit 1967
+  bedeutung_fuer_ort: bedeutendes jährliches Gemeinschaftsereignis
+  gueltig_ab: 1967
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.95
 
 ---
 
-ENTITÄT: kirche
-BEZEICHNUNG: St. Jakobus major
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: fest
+BEZEICHNUNG: Volksfest Gersthofen
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://gersthofen.de/bekanntmachungen/interessensbekundung-festzeltbetrieb-volksfest-gersthofen/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  typ: Pfarrkirche
-  ort: Gersthofen (Hauptort)
-  baustil: neuromanische Saalkirche
-  erbauung_zeitraum: 1854-1855
-  erbauer: Georg von Stengel
-  umgestaltung_zeitraum: 1924-1925
-  umgestalter: Michael Kurz
-  fundament_geschichte: steht auf Resten eines römischen Heiligtums aus dem 1. Jahrhundert
-  heiligtum_erbauer_name: romanisierter Kelte namens Senno
-  römisches_heiligtum_gottheit: möglicherweise dem römischen Gott Mercurius gewidmet
-  römisches_heiligtum_entdeckung: 1854/55 bei Abrissarbeiten
-  jakobusweg: ist Station auf dem Bayerisch-Schwäbischen Jakobusweg nach Lindau
-  zusammenlegung_pfarrei: 2006 zu Pfarreiengemeinschaft Gersthofen
-  kirchenstiftung_auflösung_datum: 2025-04-01
-GUELTIG_BIS: 2025
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.91
+  neuvergabe_ab: 2027
+  zeitraum: zweites Oktoberwochenende, 10 Tage
+  festplatzgröße: 7800, qm
+  festzeltkapazität: mindestens 800, Personen
+  festplatzlage: Nähe Donauwörther/Berliner Straße
+  bedeutung_fuer_ort: Traditionelles Herbstfest
+  gueltig_ab: 2027
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: kirche
-BEZEICHNUNG: Maria, Königin des Friedens
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: fest
+BEZEICHNUNG: GERSTHOFEN LÄUFT
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://gersthofen.de/leben/maerkte-und-feste/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  typ: Pfarrkirche
-  ort: Gersthofen (Hauptort)
-  baustil: nachkonziliare Architektur
-  architekt: Hermann Öttl
-  konsekration: 1968
-  zusammenlegung_pfarrei: 2006 zu Pfarreiengemeinschaft Gersthofen
-  pfarrei_auflösung_datum: 2025-04-01
-  status_nach_auflösung: integriert in Pfarrei St. Jakobus major
-GUELTIG_BIS: 2025
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
+  beschreibung: Spendenlauf für Gemeinschaftsprojekt
+  durchführung: 20. Juni 2026
+  auflage: fünftes Mal
+  spendenerlös: über 70000, Euro
+  bedeutung_fuer_ort: etabliertes Gemeinschaftsprojekt mit großem ehrenamtlichem Engagement
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: kirche
-BEZEICHNUNG: St. Martin
-ORTSTEIL_BEZUG: Batzenhofen
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: fest
+BEZEICHNUNG: White Night Gersthofen
+FACETTE: FREIZEIT
+QUELLE: https://gersthofen.de/leben/maerkte-und-feste/white-night-gersthofen/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  typ: Pfarrkirche
-  ort: Batzenhofen
-  mutterkirche: ja
-  urmark_zugehörigkeit: Hirblinger Urmark
-  kirchenpatron: St. Martin (fränkischer Reichsheiling)
-  zeitliche_einordnung: möglicherweise sehr frühe Zeit (8. Jahrhundert)
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.80
+  motto: Musik, Spiele, Austausch
+  ort: Stadtpark Gersthofen
+  eintritt: frei
+  aktivitäten: Großes Memory, Boccia, Badminton, musikalische Unterhaltung durch Gerry Fried Big-Band
+  dresscode: WHITE (optional)
+  termin_2026: 27. Juni 2026, 18-22 Uhr
+  bedeutung_fuer_ort: Begegnungsfest für alle Altersgruppen
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: kirche
-BEZEICHNUNG: St. Blasius
-ORTSTEIL_BEZUG: Hirblingen
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: fest
+BEZEICHNUNG: Maimarkt
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://gersthofen.de/leben/maerkte-und-feste/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  typ: Pfarrkirche
-  ort: Hirblingen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  termin: 1. Mai 2026
+  beschreibung: traditioneller Maimarkt mit Maibaumfeier, Fest- und Einkaufsmeile
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: kirche
-BEZEICHNUNG: St. Wolfgang
-ORTSTEIL_BEZUG: Rettenbergen
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: fest
+BEZEICHNUNG: Kirchweih Gersthofen
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://gersthofen.de/leben/maerkte-und-feste/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  typ: Dorfkirche
-  ort: Rettenbergen
-  erbauung: 1575
-  pfarrsprengel: Batzenhofen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+  beschreibung: Kirchweih mit Fahrgeschäften, Attraktionen und kulinarischem Angebot
+  angebot: Leckereien und Schmankerl
+  zielgruppe: ganze Familie
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: kapelle
-BEZEICHNUNG: St. Emmeram
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: fest
+BEZEICHNUNG: Singaround
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://gersthofen.de/leben/maerkte-und-feste/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ort: Gersthofen
-  größe: große Kapelle
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  motto: Lieder, Lichter, Lebensfreude - gemeinsames Adventssingen
+  ort: Stadtpark Gersthofen
+  zeit: Dezember
+  beschreibung: Mitsing-Event mit Weihnachtsklassikern
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: kapelle
-BEZEICHNUNG: St. Sebastian
-ORTSTEIL_BEZUG: Batzenhofen
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: markt
+BEZEICHNUNG: Wochenmarkt
+FACETTE: ALLTAG | FREIZEIT
+QUELLE: https://gersthofen.de/leben/maerkte-und-feste/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ort: Batzenhofen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  öffnungszeiten: Samstag 07:00 bis 12:00 Uhr
+  ort: Rathausplatz
+  angebot: Frisches aus dem Umland und der Region
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: kapelle
-BEZEICHNUNG: Mariahilf
-ORTSTEIL_BEZUG: Edenbergen
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  typ: Feldkapelle
-  ort: Edenbergen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: kapelle
-BEZEICHNUNG: Wegkapelle am Mähder
-ORTSTEIL_BEZUG: Edenbergen
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  ort: Edenbergen
-  typ: Wegkapelle
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: kapelle
-BEZEICHNUNG: Wegkapelle
-ORTSTEIL_BEZUG: Hirblingen
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  ort: Hirblingen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelisch-lutherische Bekenntniskirche
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  konfession: evangelisch-lutherisch
-  typ: Bekenntniskirche
-  funktion: Zentrum einer Diasporagemeinde
-  gemeindegebiet: Langweid, Gablingen, Gersthofen
-  bedeutung: zweitgrößte Glaubensgemeinschaft in Gersthofen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Neuapostolische Kirche
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  konfession: Neuapostolisch
-  ort: Gersthofen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: moschee
-BEZEICHNUNG: Eyüp-Sultan-Moschee
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  religionsgemeinschaft: Türkisch-Islamische Union
-  ort: Gersthofen
-  funktion: Zentrum der Moscheegemeinde Gersthofen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.87
-
----
-
-ENTITÄT: bauwerk
+ENTITÄT: wasserkraftwerk
 BEZEICHNUNG: Wasserwerk Gersthofen
+FACETTE: INFRA | GESCHICHTE | LAGE
 QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  inbetriebnahme: 1901
-  auszeichnung: UNESCO-Welterbe
-  welterbeeintrag_jahr: 2019
-  welterbeeintrag_system: Augsburger Wassermanagement-System
-  welterbeeintrag_objekte_gesamt: 22 Objekte im System
-  jubilaeum_2026: 125 Jahre
-  bedeutung: technische Innovation, Wasserkraft und regionale Entwicklung
-GUELTIG_AB: 1901
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.93
+  inbetriebnahme_jahr: 1901
+  jubiläum_2026: 125 Jahre
+  bedeutung: UNESCO-Welterbe seit 2019 (Augsburger Wassermanagement-System mit 22 Objekten)
+  bedeutung_fuer_ort: Namensgeber der wirtschaftlichen Entwicklung, Wasserkraft und technische Innovation
+  beschreibung: historisches Kraftwerk als beispielhafter Umgang mit Wasser für wirtschaftliche und gesellschaftliche Entwicklung
+  betreiber: LEW (Lechwerke)
+  gueltig_ab: 1901
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.95
 
 ---
 
-ENTITÄT: kraftwerk
-BEZEICHNUNG: LEW Wasserkraftwerk Gersthofen
-QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  betreiber: LEW
-  funktion: Wasserkraftwerk
-  erbauerzeit_kontext: um 1900 Bau des Lechkanals mit Wasserkraftwerk
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: baugebiet
-BEZEICHNUNG: Am Ballonstartplatz
-QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beschreibung: attraktive Mischung aus Geschosswohnungen, Einfamilien-, Doppel- und Reihenhäusern
-  geplante_wohnplätze: ca. 2000
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: siedlung
-BEZEICHNUNG: Adalbert-Stifter-Siedlung
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bahnhof Gersthofen
+FACETTE: INFRA | LAGE
 QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
 EIGENSCHAFTEN:
-  zweck: Wohnraum für Flüchtlinge nach Zweitem Weltkrieg
-  gründung: zwischen 1950 und 1954
-  neubau_wohngebäude_anzahl: 280
-  lokation_erste_blocks: südlich der Pestalozzischule
-  lokation_hauptgebiet: Langemarckstraße und Ludwig-Hermann-Straße
-  wettbewerb_bundeswettbewerb: Die beste Kleinsiedlung
-  wettbewerb_platzierung_schwaben: 1. Preis (1956)
-  wettbewerb_platzierung_bayern: 1. Preis (1956)
-  wettbewerb_platzierung_bundesebene: Sonderpreis (1956)
-GUELTIG_AB: 1950
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: auszeichnung
-BEZEICHNUNG: Digitales Amt
-QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  vergebende_stelle: Bayerisches Staatsministerium für Digitales
-  beschreibung: Auszeichnung für digitale Verwaltung
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: auszeichnung
-BEZEICHNUNG: Fairtrade-Stadt Gersthofen
-QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  sigel: Fairtrade-Stadt Gersthofen
-  fokus: faires Wirtschaften
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: auszeichnung
-BEZEICHNUNG: Fahrradfreundlicher Arbeitgeber
-QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zertifikat: Fahrradfreundlicher Arbeitgeber
-  fokus: Förderung von Radverkehr
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: auszeichnung
-BEZEICHNUNG: Familienpakt Bayern
-QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  mitgliedschaft: Mitglied im Familienpakt Bayern
-  fokus: familienfreundliche Kommune
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: auszeichnung
-BEZEICHNUNG: Eine Welt-Preis
-QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  fokus: Nachhaltigkeit und Entwicklungszusammenarbeit
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: partnerstadt
-BEZEICHNUNG: Nogent-sur-Oise
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  land: Frankreich
-  partnerstadtschaft_beginn: 1969
-  lage_relativ_paris: 50 Kilometer nördlich von Paris
-  größe_stadt: Kleinstadt
-  anlass_partnerschaft: Tausendjahrfeier Gersthofens
-GUELTIG_AB: 1969
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
-
----
-
-ENTITÄT: schule
-BEZEICHNUNG: Mozartschule
-QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  schultyp: Grundschule
-  ort: Gersthofen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: schule
-BEZEICHNUNG: Goetheschule
-QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  schultyp: Grundschule
-  ort: Gersthofen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: schule
-BEZEICHNUNG: Pestalozzischule
-QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  schultyp: Grundschule
-  ort: Gersthofen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: schule
-BEZEICHNUNG: Anna-Pröll-Mittelschule
-QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  schultyp: Mittelschule
-  ort: Gersthofen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: schule
-BEZEICHNUNG: Paul-Klee-Gymnasium
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  schultyp: Gymnasium
-  ort: Gersthofen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: schule
-BEZEICHNUNG: Franziskus-Schule
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  schultyp: Förderschule
-  ort: Gersthofen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: schule
-BEZEICHNUNG: International School Augsburg
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  schultyp: internationale Schule
-  ort: Gersthofen
-  abschluss: International Baccalaureate
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: schule
-BEZEICHNUNG: Musikschule Gersthofen
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  schultyp: Musikschule
-  ort: Gersthofen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  bahnstrecke: Augsburg–Nördlingen
+  verbindungen: stündliche Verbindungen nach Augsburg, München, Donauwörth
+  bahnhofsgebäude_baujahr: 1845
+  bahnhofsgebäude_abbruch: 2016
+  park_and_ride: seit 2013, ca. 100 Plätze
+  umschlagterminal_baubeginn: bis 2026, vier 700-Meter-Gleise mit zwei Portalkränen, zunächst 100.000 Ladeeinheiten
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
 ENTITÄT: museum
 BEZEICHNUNG: Ballonmuseum Gersthofen
+FACETTE: FREIZEIT | KULTUR
 QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
 EIGENSCHAFTEN:
-  ort: Gersthofen
-  thema: Ballonafahrt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  bedeutung_fuer_ort: Namensgeber der Stadt als Ballonstadt
+  beschreibung: Museum zur Geschichte der Ballonfahrt in Gersthofen
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.8
 
 ---
 
-ENTITÄT: ereignis
-BEZEICHNUNG: Internationale Silvesterlauf
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Nogent-sur-Oise
+FACETTE: LAGE | ALLTAG
+QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ort: Gersthofen
-  häufigkeit: jährlich
-  datum: 31. Dezember
-  beginn: seit 1967
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+  land: Frankreich
+  partnerschaften_seit: 1969
+  anlass: Tausendjahrfeier Gersthofens
+  lage_zu_paris: 50 km nördlich von Paris
+  ortstyp: Kleinstadt
+  gueltig_ab: 1969
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: ereignis
-BEZEICHNUNG: Internationales Salsa Festival Augsburg
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: bürgermeister
+BEZEICHNUNG: Susanne Olita
+FACETTE: POLITIK
+QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ort: Gersthofen
-  zeitraum: 2009-2014
-  häufigkeit: jährlich im Juni
-GUELTIG_BIS: 2014
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
+  titel: Erste Bürgermeisterin
+  amtsanfang: 1. Mai 2026
+  gueltig_ab: 2026
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.95
 
 ---
 
-ENTITÄT: bahnhof
-BEZEICHNUNG: Bahnhof Gersthofen
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: technologie_zentrum
+BEZEICHNUNG: TTZ Gersthofen
+FACETTE: WIRTSCHAFT | INFRA
+QUELLE: https://gersthofen.de/wirtschaft/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bahnstrecke: Augsburg–Nördlingen
-  verbindungen_regulär: stündlich nach Augsburg, München und Donauwörth
-  verbindungen_hauptverkehr: zusätzliche Züge mit schlechter Vertaktung
-  bahnhofsgebaeude_ursprung: 1845
-  bahnhofsgebaeude_abriss: 2016
-  park_and_ride_seit: 2013
-  park_and_ride_kapazität: ca. 100 Fahrzeuge
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+  gründung: 2025
+  träger: Technische Hochschule Augsburg
+  kooperationen: lokale Unternehmen
+  fokus: digitale Innovationen im Leichtbau für wasserstoffbasierte Technologien
+  beschreibung: Technologietransferzentrum für Forschung und Entwicklung
+  gueltig_ab: 2025
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: unternehmen
-BEZEICHNUNG: Quantron AG
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: brauerei
+BEZEICHNUNG: Brauerei S. Riegele
+FACETTE: WIRTSCHAFT
+QUELLE: https://gersthofen.de/wirtschaft/jobbus/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  branche: nachhaltige Transportlösungen
-  produkte: elektrische und wasserstoffbetriebene Transporter, LKW und Busfahrzeuge
-  rolle: OEM und Retro-Fitter
-  status_oktober_2024: Insolvenz
-GUELTIG_BIS: 2024
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  bedeutung_fuer_ort: etablierter Betrieb in der Region
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.8
 
 ---
 
-ENTITÄT: unternehmen
-BEZEICHNUNG: Gersthofer Backbetriebe GmbH
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: brauerei
+BEZEICHNUNG: Kini Brauerei
+FACETTE: WIRTSCHAFT
+QUELLE: OpenStreetMap (ZEUGEN) | impliziert aus ZEUGEN
 EIGENSCHAFTEN:
-  branche: Bäckerei
-  bedeutung: eine der größten industriellen Bäckereien in Süddeutschland
-  hauptlieferant: Aldi Süd
-  tochtergesellschaft_ab_2015: Serafin Unternehmensgruppe der Familie Haindl
-  insolvenz_jahr: 2018
-GUELTIG_BIS: 2018
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
+  beschreibung: Brauerei in Gersthofen
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.6
 
 ---
 
-ENTITÄT: unternehmen
-BEZEICHNUNG: Humbaur
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: auszeichnung
+BEZEICHNUNG: Fairtrade-Stadt
+FACETTE: ALLTAG | POLITIK
+QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  branche: Anhängerbau
-  bedeutung: einer der führenden Anhänger-Hersteller Europas
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+  verliehen_an: Stadt Gersthofen
+  beschreibung: Zertifikat für nachhaltige und faire Wirtschaft
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: unternehmen
-BEZEICHNUNG: Deuter Sport
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: auszeichnung
+BEZEICHNUNG: Digitales Amt
+FACETTE: INFRA | POLITIK
+QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  branche: Rucksackhersteller
-  produkte: Rucksäcke
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+  verliehen_von: Bayerisches Staatsministerium für Digitales
+  verliehen_an: Stadt Gersthofen
+  beschreibung: Auszeichnung für digitale Verwaltung
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: unternehmen
-BEZEICHNUNG: Faurecia
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: auszeichnung
+BEZEICHNUNG: Fahrradfreundlicher Arbeitgeber
+FACETTE: POLITIK | ALLTAG
+QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  branche: Automobilzulieferer
-  fokus: Entwicklungszentrum für Abgastechnologie
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+  verliehen_an: Stadt Gersthofen
+  beschreibung: Zertifikat für fahrradfreundliche Infrastruktur und Arbeitsbedingungen
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: unternehmen
-BEZEICHNUNG: IKEA
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: auszeichnung
+BEZEICHNUNG: Familienpakt Bayern
+FACETTE: ALLTAG | POLITIK
+QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ort: Filiale Augsburg in Gersthofen
-  branche: Möbelhandel
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+  verliehen_an: Stadt Gersthofen
+  beschreibung: Mitgliedschaft in Netzwerk familienfreundlicher Kommunen
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: bank
-BEZEICHNUNG: Spar- und Darlehenskassenverein Gersthofen
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Autobahn A8
+FACETTE: INFRA | LAGE
+QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gründung: 1882-03-19
-  gründer_bürgermeister: Michael Deuringer
-  bedeutung: erste Niederlassung der Raiffeisengesellschaft im Landkreis Augsburg, zweite im Regierungsbezirk Schwaben
-  erste_rechner: Thomas Kirner (Mühlenbesitzer)
-  gründungsmitglieder_anzahl: 16
-  bankgebaeude_alt_erbaut: 1930
-  bankgebaeude_neu_erbaut: 1937
-  umbau_1957: ja
-  umbau_1979_1980: ja
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+  richtung: Ost-West-Richtung durch Gersthofen
+  bedeutung_fuer_ort: europäische Querverbindung Strasbourg-Stuttgart-Ulm-München-Salzburg
+  beschreibung: bedeutende Verkehrsverbindung im Herzen der europäischen Verkehrskorridore
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: bank
-BEZEICHNUNG: Kreissparkasse Augsburg
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesstraße B2/B17
+FACETTE: INFRA | LAGE
+QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gründung: 1855
-  gründer_ort: Distrikt Zusmarshausen
-  zweigstelle_gersthofen_eröffnet: 1934
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+  richtung: Süd-Nord-Richtung
+  spurigkeit: vierspurig
+  ausbau: fast vollständig zweispurig ausgebaut
+  bedeutung_fuer_ort: optimale Straßenverkehrsanbindung in alle vier Himmelsrichtungen
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: flugplatz
-BEZEICHNUNG: Flugplatz Gersthofen-Gablingen
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: naturraum
+BEZEICHNUNG: Naturpark Augsburg - Westliche Wälder
+FACETTE: LAGE | FREIZEIT
+QUELLE: https://gersthofen.de/stadt/unsere-stadt/stadtportrait/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  inbetriebnahme: 1904
-  nutzung_nach_wk2: Kaserne (amerikanische Truppen)
-  lokation_heute: Gemarkung Gemeinde Gablingen
-GUELTIG_AB: 1904
-GUELTIG_BIS: 1945
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
+  gersthofen_teil: als Teil des Naturparks gelegen
+  bedeutung_fuer_ort: Naherholungsgebiet mit Wäldern, am Lech, Europaweiher, Dschungelpfad
+  beschreibung: wertvolle Naherholungsfläche direkt vor der Haustür
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: archäologischer_fund
-BEZEICHNUNG: Keltisches Frauengrab Gersthofen
+ENTITÄT: kirchliche_institution
+BEZEICHNUNG: Pfarrkirche St. Jakobus major
+FACETTE: GESCHICHTE | KULTUR | LAGE
 QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
 EIGENSCHAFTEN:
-  fundstelle: Kanalbauarbeiten 1964
-  kultur: Keltisch
-  zeitstellung: 4. Jahrhundert v. Chr.
-  funde: Bronzearmreif
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+  grundlage: steht auf Resten eines römischen Heiligtums aus dem 1. Jahrhundert
+  röm_heiligtum_fund: entdeckt bei Abrissarbeiten 1854/55
+  röm_götterbezug: möglicherweise Opferstätte des römischen Gottes Mercurius
+  bauzeit: neuromanische Saalkirche 1854-1855 durch Georg von Stengel
+  umbau: 1924-1925 durch Michael Kurz
+  bedeutung: Station auf dem Bayerisch-Schwäbischen Jakobusweg über Augsburg nach Lindau
+  pfarreigemeinschaft: 2006 Zusammenlegung mit Maria Königin des Friedens
+  pfarreiintegration: zum 1. April 2025 Maria Königin des Friedens in St. Jakobus major integriert
+  gueltig_ab: 1854
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: archäologischer_fund
-BEZEICHNUNG: Spätkeltische Viereckschanze Peterhof
-ORTSTEIL_BEZUG: Rettenbergen
+ENTITÄT: kirchliche_institution
+BEZEICHNUNG: Pfarrkirche Maria, Königin des Friedens
+FACETTE: GESCHICHTE | KULTUR
 QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
 EIGENSCHAFTEN:
-  lokation: südlich des Peterhofes
-  zeitstellung: späte La-Tène-Zeit
-  interpretation: Gutshof in größerem Siedlungsgefüge eingebunden
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.80
+  baustil: nachkonziliare Architektur
+  architekt: Hermann Öttl
+  konsekration: 1968
+  status_seit_2025: aufgelöst und in St. Jakobus major integriert
+  gueltig_bis: 2025
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: archäologischer_fund
-BEZEICHNUNG: Via Claudia Augusta Teilstrecke
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: vereinigung
+BEZEICHNUNG: Vereine Gersthofen
+FACETTE: ALLTAG | KULTUR
+QUELLE: https://gersthofen.de/leben/freizeit/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  straße_typ: römische Heerstraße
-  verbindung: Norditalien mit süddeutschen Raum
-  province_ziel: Raetia
-  funddokumentation: Kanalisationsarbeiten in den 1950er Jahren
-  länge_gemeindegebiet_gersthofen: ca. 5800 Meter
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  anzahl: 116
+  beschreibung: breites Spektrum von Schach bis Fußball, Musik, Tierschutz, soziale und caritative Zwecke
+  bedeutung_fuer_ort: fester Bestandteil der lebendigen Stadtkultur
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: archäologischer_fund
-BEZEICHNUNG: Alemannisches Reihengrab
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Jobbus Gersthofen
+FACETTE: WIRTSCHAFT | ALLTAG
+QUELLE: https://gersthofen.de/wirtschaft/jobbus/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  fund_jahr: 1932
-  kultur: Alemannisch
-  bedeutung: erste Spuren alemannischer Besiedlung
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.82
+  durchführung_2025: 22. März 2025
+  touren: insgesamt vier
+  anmeldungen: über 100
+  ziel: Fachkräfte mit potenziellen Arbeitgebern vernetzen
+  unternehmen_beteiligung: verschiedene Branchen
+  fortsetzung: 2026 geplant
+  bedeutung_fuer_ort: Initiative zur Fachkräftegewinnung
+  gueltig_ab: 2025
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: person
-BEZEICHNUNG: Hans Erdmenger
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: gutscheinsystem
+BEZEICHNUNG: Gerschthofen-Card
+FACETTE: WIRTSCHAFT | ALLTAG
+QUELLE: https://gersthofen.de/wirtschaft/gerschthofen-card/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  geburt_ort: Gersthofen
-  geburt_datum: 1903-10-29
-  tod_datum: 1943-12-28
-  tod_ort: Golf von Biskaya
-  beruf: Marineoffizier
-  rang: Kapitän zur See
-  auszeichnung: Ritterkreuz des Eisernen Kreuzes
-  konflikt: Zweiter Weltkrieg
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  beschreibung: Gutschein- und Bezahlsystem zur Förderung der lokalen Wirtschaft
+  einführung: von der Stadt Gersthofen
+  annahmestellen: kontinuierlich wachsende Vielzahl von Händlern, Dienstleistern und Gastronomen
+  aufladung: online oder an fünf Verkaufsstellen
+  sachlohnzulage_monatlich: 50, Euro (steuerfrei)
+  gebühren: 2% bei Aufladung
+  bedeutung_fuer_ort: Instrument zur Unterstützung lokaler Wirtschaft und Innerstadt-Stärkung
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
-ENTITÄT: person
-BEZEICHNUNG: Linda G. Thompson
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: wirtschaft
+BEZEICHNUNG: Wirtschaftsstandort Gersthofen
+FACETTE: WIRTSCHAFT | POLITIK
+QUELLE: https://gersthofen.de/wirtschaft/wirtschaftsfoerderung/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  geburt_ort: Gersthofen
-  geburt_datum: 1948-09-21
-  beruf: Sängerin
-  gruppen_mitgliedschaft: Silver Convention, The Les Humphries Singers
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Michael Martin
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  geburt_ort: Gersthofen
-  geburt_datum: 1963-07-14
-  berufe: Fotograf, Geograf, Autor
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Paul Klee
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  geburt_ort: Münchenbuchsee, Kanton Bern
-  geburt_datum: 1879-12-18
-  tod_ort: Muralto, Kanton Tessin
-  tod_datum: 1940-06-29
-  beruf: Maler
-  station_flugplatz_gersthofen_ab: 1917-01-17
-  funktion_flugplatz: Schreiber des Kassenwarts
-  vorteil_funktion: fronteinsatz erspart, malerei außerhalb kaserne
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Auguste Piccard
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  geburt_ort: Basel
-  geburt_datum: 1884-01-28
-  tod_ort: Lausanne
-  tod_datum: 1962-03-24
-  nationalität: Schweiz
-  beruf: Wissenschaftler, Physiker, Erfinder
-  experiment_gersthofen: Stratosphären-Ballon-Forschungsflug 1931
-  experiment_erreichte_höhe: 15781 Meter
-  experiment_assistent: Paul Kipfer
-  verdienst: erstmals überhaupt diese Höhe erreicht
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Friedrich I. Barbarossa
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  geburt_jahr: ca. 1122
-  tod_datum: 1190-06-10
-  tod_ort: Fluss Saleph nahe Seleucia, Kleinarmenien
-  station_batzenhofen: 1154
-  station_kontext: Reiseweg von Göggingen nach Goslar
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Josef Helmschrott
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  geburt_ort: Göggingen
-  geburt_datum: 1915-01-01
-  tod_ort: Gersthofen
-  tod_datum: 2005-09-14
-  beruf: Politiker
-  partei: CSU
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Joseph Franz Xaver Stark
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  geburt_ort: See
-  geburt_datum: 1750-12-17
-  tod_ort: Gersthofen
-  tod_datum: 1816-12-31
-  beruf: Priester, Theologe, Autor
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Michael Deuringer
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  geburt_ort: Bannacker
-  geburt_datum: 1828-04-23
-  tod_ort: Gersthofen
-  tod_datum: 1908-03-04
-  beruf: Politiker, Bürgermeister
-  bürgermeister_funktion: Einladung Gründerversammlung Spar- und Darlehenskassenverein Gersthofen
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Ludwig Hermann
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  geburt_ort: Memmingen
-  geburt_datum: 1882-04-10
-  tod_datum: 1938-05-31
-  beruf: Chemiker, Unternehmer
-  unternehmen: Hoechst AG (heute Clariant)
-  funktion: Leiter
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Georg Ebner
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  geburt_ort: Joshofen
-  geburt_datum: 1840-11-20
-  tod_ort: Altenmünster
-  tod_datum: 1927-06-25
-  bestattung_ort: Gersthofen
-  beruf: Lehrer
-  tätigkeit_lehrer: 1882-1904
-  tätigkeit_gemeindeschreiber: 1904-1908-06-30
-  ehrenbürger_ab: 1904
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Vinzenz Langhans
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  geburt_ort: Gersthofen
-  geburt_datum: 1861-04-04
-  tod_ort: Gersthofen
-  tod_datum: 1936-11-29
-  funktionen: Kassier der Gemeindekrankenversicherung 1897-1900, Beigeordneter 1900-1903, Bürgermeister 1903-1919
-  ehrenbürger_ab: 1919
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Franz Wolf
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  geburt_ort: Hegnenbach (Altenmünster)
-  geburt_datum: 1855-07-02
-  tod_ort: Dinkelscherben
-  tod_datum: 1935-10-24
-  beruf: Lehrer, Organist
-  tätigkeit_lehrer: 1905-1921
-  tätigkeit_titel: Oberlehrer
-  ehrenbürger_ab: 1921
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Paul Heisel
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  geburt_ort: Rockenhausen
-  geburt_datum: 1903-05-07
-  beruf: Industriemanager
-  position_farbwerke_hoechst: Vorstandsmitglied
-  position_werk_gersthofen: Direktor 1945-1968
-  ehrenbürger_ab: 1963
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Franz Pfiffner
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  geburt_ort: Hirblingen
-  geburt_datum: 1890-09-14
-  tod_ort: Augsburg
-  tod_datum: 1976-11-09
-  beruf: Bürgermeister
-  funktion: 1. Bürgermeister der ehemaligen Gemeinde Hirblingen 1933-1974-12-31
-  ehrenbürger_hirblingen_ab: 1965-12-03
-  ehrenbürger_gersthofen_ab: 1965
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Michael Kuchenbaur
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  geburt_ort: Rettenbergen
-  geburt_datum: 1897-02-19
-  beruf: Bürgermeister
-  funktion: 1. Bürgermeister der ehemaligen Gemeinde Rettenbergen 1933-1955
-  ehrenbürger_rettenbergen_ab: 1972-02-19
-  ehrenbürger_gersthofen_ab: 1972
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Georg Wendler
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  geburt_ort: Horb a. d. Steinach
-  geburt_datum: 1895-12-21
-  tod_ort: Gersthofen
-  tod_datum: 1980-12-06
-  beruf: Bürgermeister
-  funktion_1940_1945: 1. Bürgermeister der Gemeinde Gersthofen
-  funktion_1952_1967: Bürgermeister des Marktes Gersthofen
-  ehrenbürger_ab: 1975
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Markus Deffner
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  geburt_jahr: 1907
-  tod_ort: Gersthofen
-  tod_datum: 1981-08-01
-  aktivitäten: ehrenamtliches Wirken in ernährungswirtschaftlichen und berufsständischen Organisationen
-  funktionen: Mitglied Marktgemeinde-/Stadtrat, Mitglied Kreistag Augsburg, 3. Bürgermeister Stadt Gersthofen
-  ehrenbürger_ab: 1979
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Georges Lenne
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  geburt_ort: Denain
-  geburt_datum: 1909-10-24
-  tod_datum: 2005-09-22
-  beruf: Bürgermeister
-  stadt: Nogent-sur-Oise (Partnerstadt)
-  funktion_zeit: 1959-1983
-  titel_später: Ehrenbürgermeister
-  ehrenbürger_gersthofen_ab: 1989
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Benno Pfiffner
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  funktionen: Mitglied Marktgemeinde-/Stadtrat, 2. Bürgermeister Stadt Gersthofen
-  ehrenbürger_ab: 1990
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Karl Josef Weiß
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  geburt_jahr: 1922
-  beruf: Bürgermeister
-  funktion: 1. Bürgermeister Stadt Gersthofen 1967-1984
-  ehrenbürger_ab: 1990
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Josef Schuler
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  geburt_ort: Batzenhofen
-  geburt_datum: 1931-01-08
-  funktionen: Gemeinderat Batzenhofen 1966-1978, Stadtrat Gersthofen 1978-2014, 25 Jahre Vorstand Musikverein Batzenhofen
-  weitere_tätigkeiten: Ehrenvorstand Freiwillige Feuerwehr Batzenhofen, Gründungsmitglied CSC Batzenhofen-Hirblingen
-  ehrenbürger_ab: 2014
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Karl-Heinz Wagner
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  geburt_ort: Gersthofen
-  geburt_datum: 1946-08-23
-  funktionen: Stadtrat Gersthofen bis 2026, ehemaliger Präsident TSV 1909 Gersthofen
-  ehrenbürger_ab: 2026
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: roemisches_heiligtum
-BEZEICHNUNG: römisches Heiligtum beim Standort St. Jakobus major
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  zeitstellung: 1. Jahrhundert
-  gottheit: möglicherweise Mercurius
-  stifter: romanisierter Kelte namens Senno
-  entdeckung_anlass: Abrissarbeiten 1854/55
-  weiterverwendung: Fundamente unter Pfarrkirche St. Jakobus major
-GUELTIG_AB: 1
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.80
-
----
-
-ENTITÄT: verein
-BEZEICHNUNG: Heimat- und Volkstrachtenverein Gersthofen
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  gegründet: 1920
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: verein
-BEZEICHNUNG: TSV 1909 Gersthofen
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  gegründet: 1909
-  bereich: Sport
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: verein
-BEZEICHNUNG: CSC Batzenhofen-Hirblingen
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  bereich: Sport
-  sportart: Fußball/Ballsport
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: verein
-BEZEICHNUNG: Luftsportverein Gersthofen
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  bereich: Luftfahrt
-  aktivitäten: Segel- und Motorflug
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: verein
-BEZEICHNUNG: Sektion Gersthofen des Deutschen Alpenvereins
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
-EIGENSCHAFTEN:
-  bereich: Bergwandern und Alpinismus
-  parent_verein: Deutscher Alpenverein
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+  bedeutung: besonderer Wirtschaftsstandort von überregionaler Bedeutung
+  einwohner: 23000
+  arbeitsplätze: über 16700
+  unternehmen: rund 2700
+  besonderheit: etwa einzigartig in Deutschland, Verhältnis Arbeitsplätze zu Einwohnern
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.9
 
 ---
 
 ENTITÄT: historisches_ereignis
 BEZEICHNUNG: Alpenhochwasser 2005
+FACETTE: GESCHICHTE | INFRA
 QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
 EIGENSCHAFTEN:
-  folgen_für_gersthofen: Fundamente des Neubaus der Lechbrücke A 8 unterspült, Einsturzgefahr für neue und alte Brücke
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
+  beschreibung: Hochwasserereignis beschädigte provisorische Fundamente des Neubaus der Lechbrücke A8 bei Gersthofen
+  folge: noch nicht fertiggestellte Brücke drohte einzustürzen und bestehende alte Brücke mitzureißen
+  gueltig_ab: 2005
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.8
+
+---
+
+ENTITÄT: historisches_ereignis
+BEZEICHNUNG: Besiedlung durch Kelten
+FACETTE: GESCHICHTE | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+EIGENSCHAFTEN:
+  zeitraum: späte Hallstattzeit 500-400 v. Chr.
+  stamm: Vindeliker
+  archäologischer_fund: 1964 Überreste eines keltischen Frauengrabes mit Bronzearmreif aus dem 4. Jahrhundert v. Chr.
+  siedlungsform: spätkeltische Viereckschanze südlich des Peterhofes (späte La-Tène-Zeit, neuere Forschung interpretiert als Gutshof)
+  gueltig_ab: -500
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
 
 ---
 
 ENTITÄT: infrastruktur
-BEZEICHNUNG: Lechbrücke A 8
+BEZEICHNUNG: Via Claudia Augusta
+FACETTE: GESCHICHTE | LAGE
 QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
 EIGENSCHAFTEN:
-  funktion: Autobahnbrücke
-  autobahn: A 8
-  fluss: Lech
-  ereignis_2005: bei Alpenhochwasser Fundamente des Neubaus unterspült
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+  antike_periode: römische Zeit
+  verlauf: Norditalien mit dem süddeutschen Raum
+  anlage: Augusteische Alpenfeldzüge 15 v. Chr.
+  durchquerung_gersthofen: Länge ca. 5800 Meter durch Gemeindegebiet
+  archäologischer_nachweis: Kanalisationsarbeiten 1950er Jahre (nördliche Fortsetzung nachgewiesen)
+  gueltig_ab: -15
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.9
+
+---
+
+ENTITÄT: historischer_bau
+BEZEICHNUNG: Schloss Gailenbach
+FACETTE: GESCHICHTE | LAGE
+ORTSTEIL_BEZUG: Edenbergen
+QUELLE: OpenStreetMap (ZEUGEN) | impliziert
+EIGENSCHAFTEN:
+  baujahr: seit 1592 erwähnt
+  höhe: 463, m
+  beschreibung: Denkmal in Edenbergen
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.6
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Auguste Piccard
+FACETTE: GESCHICHTE | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+EIGENSCHAFTEN:
+  geburt: 28. Januar 1884 in Basel
+  tod: 24. März 1962 in Lausanne
+  nationalität: Schweizer
+  beruf: Wissenschaftler, Physiker und Erfinder
+  ereignis_in_gersthofen: 1931 Stratosphären-Ballon-Flug in der Nähe von Gersthofen
+  flughöhe_erreicht: 15781, Meter (Weltrekord zusammen mit Paul Kipfer)
+  bedeutung_fuer_ort: Namensgeber der Stadt Ballonstadt
+  gueltig_ab: 1931
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.9
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Paul Klee
+FACETTE: GESCHICHTE | KULTUR
+QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+EIGENSCHAFTEN:
+  geburt: 18. Dezember 1879 in Münchenbuchsee, Kanton Bern
+  tod: 29. Juni 1940 in Muralto, Kanton Tessin
+  beruf: Kunstmaler
+  stationierung: ab 17. Januar 1917 am Flugplatz Gersthofen-Gablingen
+  tätigkeit: Schreiber des Kassenwarts
+  konsequenz: Fronteinsatz erspart, konnte Malerei außerhalb der Kaserne fortführen
+  bedeutung_fuer_ort: kulturelle Verbindung zur Kunstgeschichte
+  gueltig_ab: 1917
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.85
+
+---
+
+ENTITÄT: persönlichkeit
+BEZEICHNUNG: Friedrich I. Barbarossa
+FACETTE: GESCHICHTE | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+EIGENSCHAFTEN:
+  italien_name: roter Bart
+  geburt: ca. 1122
+  tod: 10. Juni 1190 im Fluss Saleph nahe Seleucia, Kleinarmenien
+  ereignis_in_gersthofen: 1154 Station in Batzenhofen auf dem Weg von Göggingen nach Goslar
+  bedeutung_fuer_ort: Besuch eines Kaiser der Heiligen Römischen Reiches
+  gueltig_ab: 1154
+  ist_vermutlich_aktuell: false
+  vertrauen_extraktion: 0.9
 
 ---
 
 ENTITÄT: infrastruktur
-BEZEICHNUNG: Umschlagterminal Bahnstrecke Augsburg–Donauwörth
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+BEZEICHNUNG: Omnibusbetrieb Gersthofen
+FACETTE: INFRA | GESCHICHTE
+QUELLE: https://gersthofen.de/wirtschaft/wirtschaftsnachrichten/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beschreibung: neues Umschlagterminal an der Bahnstrecke
-  bauzeit: bis 2026
-  gleise_anzahl: vier
-  gleise_länge: 700 Meter
-  kräne: zwei Portalkräne
-  kapazität_initial: 100000 Ladeeinheiten
-  ersatz: zu kleines Terminal Augsburg-Oberhausen
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
+  gründung: 1. August 1926
+  beschreibung: 100 Jahre Busverkehr seit 1926
+  bedeutung_fuer_ort: Mobilität in der Stadt und Verbindung mit Augsburg und Region
+  operator_seit_2006: Gersthofer Verkehrsgesellschaft GVG
+  stadt_beteiligung: 80%
+  gueltig_ab: 1926
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: besonderheit
-BEZEICHNUNG: Deutschlandticket-Subvention
-QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+ENTITÄT: infrastruktur
+BEZEICHNUNG: E-Lastenrad Gersthofen
+FACETTE: INFRA | ALLTAG
+QUELLE: https://gersthofen.de/wirtschaft/wirtschaftsnachrichten/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  besonderheit: Gersthofen ist eine von zwei Gemeinden in Deutschland, die das Deutschlandticket für alle Einwohner bezuschusst
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  herkunft: Bürgerhaushalt 2025
+  verfügbarkeit: Verleihsystem für Bürgerinnen und Bürger seit 2026
+  beschreibung: nachhaltiges Mobilitätsangebot
+  gueltig_ab: 2026
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.8
 
 ---
 
-ENTITÄT: besonderheit
-BEZEICHNUNG: Rückzahlung Haushaltsüberschuss 1999
+ENTITÄT: schule
+BEZEICHNUNG: Paul-Klee-Gymnasium
+FACETTE: INFRA
 QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
 EIGENSCHAFTEN:
-  jahr: 1999
-  event: Stadt zahlt jedem Einwohner 100 DM wegen Haushaltsüberschuss des Vorjahres
-  vorjahresüberschuss: 5 Millionen DM
-  rückzahlung_summe: 2 Millionen DM an Bürger
-  beurteilung_landratsamt: gerade noch akzeptabel
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
+  schultyp: Gymnasium
+  standort: Gersthofen
+  namensgeber: Kunstmaler Paul Klee mit historischer Verbindung zu Gersthofen
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
 
 ---
 
-ENTITÄT: geograefische_besonderheit
-BEZEICHNUNG: Europaweiher und Augsburger Müllberg
+ENTITÄT: schule
+BEZEICHNUNG: International School Augsburg
+FACETTE: INFRA
 QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
 EIGENSCHAFTEN:
-  lage: östlich von Gersthofen auf der anderen Seite des Lech
-  beschreibung: Ausflugsziele und Naherholungsgebiete
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+  sitz: Gersthofen
+  abschluss: International Baccalaureate
+  beschreibung: internationale Schule in Gersthofen
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Flugplatz Augsburg
+FACETTE: INFRA | LAGE
+QUELLE: https://de.wikipedia.org/wiki/Gersthofen | Wikipedia
+EIGENSCHAFTEN:
+  lage_zu_gersthofen: ca. 6 km östlich
+  erreichbarkeit: in wenigen Autominuten
+  bedeutung_fuer_ort: regionale Verkehrsanbindung
+  ist_vermutlich_aktuell: true
+  vertrauen_extraktion: 0.85

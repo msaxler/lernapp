@@ -1,34 +1,50 @@
 {
  "stufe": "extraktion",
  "ort": "31-appenweier",
- "prompt": "prompt-stufe1-v0.6.txt",
+ "prompt": "prompt-stufe1-v0.7.txt",
  "modell_wunsch": "haiku",
  "modelle": [
   "claude-haiku-4-5-20251001"
  ],
- "eingabe_zeichen": 19719,
- "token_ein": 12668,
- "token_aus": 8585,
+ "eingabe_zeichen": 66318,
+ "token_ein": 39453,
+ "token_aus": 23553,
  "usage": {
   "input_tokens": 9,
-  "cache_creation_input_tokens": 12659,
-  "cache_read_input_tokens": 0,
-  "output_tokens": 8585,
+  "cache_creation_input_tokens": 32316,
+  "cache_read_input_tokens": 7128,
+  "output_tokens": 23553,
+  "output_tokens_details": {
+   "thinking_tokens": 16674
+  },
   "server_tool_use": {
    "web_search_requests": 0,
    "web_fetch_requests": 0
   },
   "service_tier": "standard",
   "cache_creation": {
-   "ephemeral_1h_input_tokens": 12659,
+   "ephemeral_1h_input_tokens": 32316,
    "ephemeral_5m_input_tokens": 0
   },
-  "inference_geo": "",
-  "iterations": [],
-  "speed": "standard"
+  "inference_geo": "not_available",
+  "iterations": [
+   {
+    "input_tokens": 9,
+    "output_tokens": 23553,
+    "cache_read_input_tokens": 7128,
+    "cache_creation_input_tokens": 32316,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 32316
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
  },
- "kosten_usd": 0.05875775000000001,
- "sekunden": 64,
+ "kosten_usd": 0.1831188,
+ "sekunden": 175,
  "fehler": false,
- "zeit": "2026-10-05T18:50:17"
+ "zeit": "2026-12-02T02:16:33"
 }

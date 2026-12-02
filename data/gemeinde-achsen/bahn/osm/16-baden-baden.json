@@ -1,0 +1,4507 @@
+{
+ "ort": "16-baden-baden",
+ "gebiet": "Umkreis",
+ "kategorien": {
+  "Klinik": [
+   {
+    "name": "Klinik Dr. Dengler",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.dengler.de/",
+    "tags": {
+     "amenity": "clinic"
+    }
+   },
+   {
+    "name": "MEDIAN Klinik Gunzenbachhof",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.median-kliniken.de/de/median-klinik-gunzenbachhof-baden-baden/",
+    "tags": {
+     "amenity": "hospital"
+    }
+   },
+   {
+    "name": "Nexus-Klinik",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "clinic"
+    }
+   },
+   {
+    "name": "Klinikum Ebersteinburg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "clinic"
+    }
+   },
+   {
+    "name": "Klinik am Leisberg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.leisberg-klinik.de/",
+    "tags": {
+     "amenity": "clinic"
+    }
+   },
+   {
+    "name": "cts Klinik Korbmattfelsenhof",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "clinic"
+    }
+   },
+   {
+    "name": "Rheumazentrum",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.acura-kliniken.com/baden-baden/rheumazentrum/",
+    "tags": {
+     "amenity": "hospital"
+    }
+   },
+   {
+    "name": "pzm Physiotherapie Zentrum Mittelbaden",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "hospital"
+    }
+   },
+   {
+    "name": "Medical Center Baden-Baden (Ärztehaus)",
+    "zusatz": "seit 2016",
+    "wikipedia": null,
+    "website": "https://www.medical-center-baden-baden.de/",
+    "tags": {
+     "amenity": "clinic"
+    }
+   },
+   {
+    "name": "NEXUS-Klinik Baden-Baden",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.nexusklinik.de",
+    "tags": {
+     "amenity": "hospital"
+    }
+   },
+   {
+    "name": "Klinikum Balg",
+    "zusatz": "",
+    "wikipedia": "de:Klinikum Mittelbaden Baden-Baden Balg",
+    "website": "https://www.klinikum-mittelbaden.de/uebersicht-klinik/?filter_standorte_medizin_standort_taxo=klinik-balg",
+    "tags": {
+     "amenity": "hospital"
+    }
+   },
+   {
+    "name": "Acura Kliniken",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "hospital"
+    }
+   }
+  ],
+  "Bahnhof": [
+   {
+    "name": "Talstation MerkurBergbahn",
+    "zusatz": "288 m, seit 1913",
+    "wikipedia": null,
+    "website": "https://www.stadtwerke-baden-baden.de/de/mobilitaet-freizeit/merkurbahn/",
+    "tags": {
+     "railway": "halt"
+    }
+   },
+   {
+    "name": "Bergstation MerkurBergbahn",
+    "zusatz": "658 m, seit 1913",
+    "wikipedia": null,
+    "website": "https://www.stadtwerke-baden-baden.de/de/mobilitaet-freizeit/merkurbahn/",
+    "tags": {
+     "railway": "halt"
+    }
+   }
+  ],
+  "Aussicht": [
+   {
+    "name": "Stadtblick am Neuen Schloss",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   },
+   {
+    "name": "Rotwild und Mufflon",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   },
+   {
+    "name": "Merkur",
+    "zusatz": "669 m",
+    "wikipedia": "de:Merkur (Berg)",
+    "website": null,
+    "tags": {
+     "natural": "peak",
+     "tourism": "viewpoint"
+    }
+   },
+   {
+    "name": "Teufelskanzel",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   },
+   {
+    "name": "Engelskanzel",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   },
+   {
+    "name": "Friedrichsbad-blick am Paradies",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   },
+   {
+    "name": "Korbmattfelsen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   },
+   {
+    "name": "Kapffelsen (Naturdenkmal)",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   },
+   {
+    "name": "Hasensprung",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   }
+  ],
+  "Natur": [
+   {
+    "name": "Bernhardusbrunnen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "spring"
+    }
+   },
+   {
+    "name": "Fettquelle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "http://stadtwiki-baden-baden.de/wiki/Fettquelle/",
+    "tags": {
+     "natural": "hot_spring"
+    }
+   },
+   {
+    "name": "Radiumbrunnen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "spring"
+    }
+   }
+  ],
+  "Burg/Denkmal": [
+   {
+    "name": "Leopold Zahn",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Pierre de Coubertin",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Ivan Turgenev",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Kellersbild",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "wayside_shrine"
+    }
+   },
+   {
+    "name": "Wilhelm Furtwängler",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Robert Stolz",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Clara Schuhmann",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Johannes Brahms",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Harmonie",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Friedrich Schiller",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Kaiserin Augusta",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Anna Michaelis",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/michaelis-anna/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Nathan Pfeifer",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/pfeifer-nathan/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Berta Dreifuss",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/dreifuss-berta-geb-springer/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Wilhelm Michaelis",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/michaelis-wilhelm/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Dr. Kurt Lehmann",
+    "zusatz": "seit 2008",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/lehmann-dr-kurt-heinrich/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Liselotte Lehmann",
+    "zusatz": "seit 2008",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/lehmann-liselotte-geb-bruchsaler/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Helene Neumann",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/neumann-helene-geb-berliner/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Dr. Salomon Neumann",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/neumann-dr-salomon/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Margarete Hamel",
+    "zusatz": "seit 2008",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/hamel-margarete-geb-bon/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Lina Geismar",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/geismar-lina-geb-katz/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Heinz Adalbert Sack",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/sack-heinz-adalbert/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Ludwig Geismar",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/geismar-ludwig/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Johanna Eil",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/eil-johanna-geb-eltermann/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Arthur Durlacher",
+    "zusatz": "seit 2008",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/durlacher-arthur/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Clara Bielefeld",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/bielefeld-clara/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Josef Fleischer",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/fleischer-josef/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Erna Durlacher",
+    "zusatz": "seit 2008",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/durlacher-erna-geb-solomonica/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Lilly Rosalie Bielefeld",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/bielefeld-lilly-rosalie/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Gustav Hamel",
+    "zusatz": "seit 2008",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/hamel-gustav/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Dr. Arnold Sack",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/sack-dr-arnold/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Ernestine Cohn",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/cohn-ernestine-geb-frenkel/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Georgette Eil",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/eil-georgette/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Katharina Preis",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/preis-katharina/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Elsa Saenger",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/saenger-elsa-geb-belmonte/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Jenny Salberg",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Emilie Fleischer",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/fleischer-emilie-geb-freund/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Sophie Sack",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/sack-sophie-geb-rittenberg/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Sally Katzenstein",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/katzenstein-sally-alias-korwan-franz/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Fanny Eil",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/eil-fanny-verh-ben-ami/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Marion Spier",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/spier-marion/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Gerhard Durlacher",
+    "zusatz": "seit 2008",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/durlacher-gerhard/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Rosa Goldschmidt",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/goldschmidt-rosa/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Dr. Waldemar Sack",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/sack-dr-waldemar/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Robert Arno Sack",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/sack-robert-arno/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Erika Eil",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/eil-erika/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Salie Harris",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/harris-salie/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Thekla Isaacsohn",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/isaacsohn-thekla-geb-mandel/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Erich Eil",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/eil-erich/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Hector Berlioz",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Irma Schloss",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Louis Weil",
+    "zusatz": "seit 2008",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/weil-louis/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Arthur Ullmann",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/ullmann-arthur/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Dorothea Eberhardt",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/eberhardt-dorothea/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Auguste Köhler",
+    "zusatz": "seit 2008",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/koehler-auguste-geb-stern/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Irma Kayem",
+    "zusatz": "seit 2008",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/kayem-irma/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Gertrud Herbst",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/herbst-gertrud/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Frieda Kayem",
+    "zusatz": "seit 2008",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/kayem-frieda-geb-mayer/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Theodor Rosenthal",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/rosenthal-theodor/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Eugen Bruchsaler",
+    "zusatz": "seit 2008",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Philipp Lieblich",
+    "zusatz": "seit 2008",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/lieblich-philipp/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Marie Bruchsaler",
+    "zusatz": "seit 2008",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/bruchsaler-marie-geb-baer/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Liesel Rosenthal",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/rosenthal-luise-liesel-geb-lieblich/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Theodor Köhler",
+    "zusatz": "seit 2008",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/koehler-theodor/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Evelyne Rosenthal",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Johanna Fried",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/fried-johanna-geb-david/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Julius Nachmann",
+    "zusatz": "seit 2008",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/nachmann-julius/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Anna Fried",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/fried-anna-geb-bloch/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Sigmund Fried",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/fried-siegmund/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Hermann Nachmann",
+    "zusatz": "seit 2008",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/nachmann-hermann/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Clara Baer",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Frieda Fried",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/fried-frieda-geb-marx/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Marianne Fried",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/fried-marianne-regina/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Rudolf Nachmann",
+    "zusatz": "seit 2008",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/nachmann-rudolf-hugo/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Dr. Eugen Fried",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/fried-dr-eugen/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Emil Fried",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/fried-emil-gustav/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Sigmund Wildberg",
+    "zusatz": "seit 2008",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/wildberg-sigmund/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Hans Fried",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/fried-hans-salomon/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Florine Nachmann",
+    "zusatz": "seit 2008",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/nachmann-florine-geb-blum/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Johanna Wildberg",
+    "zusatz": "seit 2008",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/wildberg-johanna-geb-gumprich/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Kriegerdenkmal 1870/1871",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Weltkriegs-Denkmal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "http://www.stadtwiki-baden-baden.de/wiki/Gefallenendenkmal_Lichtental/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Berta Stern",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/stern-berta-geb-schnurmann/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Julius Stern",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/stern-prof-dr-julius/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Jacob Teutsch",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/teutsch-jacob/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Gertrud Teutsch",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/teutsch-gertrud-geb-dreyfuss/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Valeska Dombrowsky",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/dombrowsky-valeska-geb-bredig/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Thekla Neuburger",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/neuburger-thekla/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Hans Hauser",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/hauser-hans-jack/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Else Less",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/less-else-geb-gruenbaum/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Leopold Less",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/less-leopold/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Johanna Hauser",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/hauser-johanna-geb-hauser/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Gertrud Freund",
+    "zusatz": "seit 2010",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Dr. Hugo Hauser",
+    "zusatz": "seit 2009",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/hauser-dr-hugo-karl/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Elsa Wolf",
+    "zusatz": "seit 2011",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/wolf-elsa-geb-schachmann/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Emilie Barbara Greiner",
+    "zusatz": "seit 2011",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/greiner-emilie-barbara/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Erich Alfred Wolf",
+    "zusatz": "seit 2011",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Frieda Schuster",
+    "zusatz": "seit 2011",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/schuster-frieda-geb-kirchenbauer/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Maria Elisabeth Krattenmacher",
+    "zusatz": "seit 2011",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/krattenmacher-maria-elisabeth/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Oskar Wolf",
+    "zusatz": "seit 2011",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/wolf-oskar/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Paula Sterk",
+    "zusatz": "seit 2011",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/sterk-paula-frieda-geb-koehler/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Richard Karras",
+    "zusatz": "seit 2011",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Sofie Wolf",
+    "zusatz": "seit 2011",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/wolf-sofie/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Werner Heinz Wolf",
+    "zusatz": "seit 2011",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/wolf-werner-heinz/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Kaiser Wilhelm I.",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Otto von Bismarck",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Fjodor Michailowitsch Dostojewski",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "http://www.stadtwiki-baden-baden.de/wiki/Dostojewski_Denkmal/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "David Götzel",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Adolf Deutsch",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/deutsch-adolf/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Anna Bach",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/bach-anna/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Ernst Berendt",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/berendt-ernst/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Frieda Nachmann",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/nachmann-frieda-geb-blum/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Hermine König",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/koenig-hermine-geb-mueller/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Irene Deutsch",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/deutsch-irene/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Irene Nachmann",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/nachmann-irene/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Jean Kleinmann",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Johanna Kleinmann",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/kleinmann-jacheta-johanna-geb-goetzel/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Josef Götzel",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/goetzel-josef/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Josef Kleinmann",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/kleinmann-josef/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Käthe Götzel",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Leopold Götzel",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Martha Götzel",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Max Nachmann",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/nachmann-max/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Melanie Schaalmann",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/schaalmann-melanie-geb-roos/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Mina Deutsch",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/deutsch-mina-geb-hammel/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Otto Leo Birnbräuer",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/birnbraeuer-otto-leo/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Regina Nachmann",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/nachmann-regina-geb-lazarus/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Robert Nachmann",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/nachmann-robert/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Salomon Götzel",
+    "zusatz": "seit 2013",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Friedrich Ebert",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Fürstenberg-Denkmal (Engel)",
+    "zusatz": "seit 1870",
+    "wikipedia": null,
+    "website": "http://www.stadtwiki-baden-baden.de/wiki/F%C3%BCrstenberg-Denkmal/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Merkurstein",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Benno Durlacher",
+    "zusatz": "seit 2018",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/durlacher-benno/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Carl Flesch",
+    "zusatz": "seit 2014",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/flesch-carl/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Dorothea Hecht",
+    "zusatz": "seit 2014",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/hecht-dorothea/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Ernst Dreifuss",
+    "zusatz": "seit 2014",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/dreifuss-ernst/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Evan Durlacher",
+    "zusatz": "seit 2018",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/durlacher-evan/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Franz Birnbräuer",
+    "zusatz": "seit 2014",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/birnbraeuer-franz/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Dr. Franz Lust",
+    "zusatz": "seit 2014",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/lust-prof-dr-franz/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Friedrich Maier",
+    "zusatz": "seit 2014",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/maier-friedrich/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Gertrud Kahn",
+    "zusatz": "seit 2014",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/kahn-gertrud-geb-blach/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Gertrud Netter",
+    "zusatz": "seit 2014",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/netter-gertrud-geb-mainzer/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Henriette Cato Durlacher",
+    "zusatz": "seit 2018",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/durlacher-henriette-geb-cohen/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Hermann Netter",
+    "zusatz": "seit 2014",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/netter-dr-hermann/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Karl-Heinz Kahn",
+    "zusatz": "seit 2014",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/kahn-karl-heinz/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Leofried Durlacher",
+    "zusatz": "seit 2018",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/durlacher-leofried/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Lilly Lust",
+    "zusatz": "seit 2014",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/lust-lilly-geb-hamburger/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Oskar Netter",
+    "zusatz": "seit 2014",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/netter-oskar/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Dr. Paul Kahn",
+    "zusatz": "seit 2014",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/kahn-dr-paul/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Ölberggruppe",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Friedrich Groß",
+    "zusatz": "seit 2015",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/gross-friedrich-fritz/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Gertrud Katz",
+    "zusatz": "seit 2015",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/katz-gertrud-geb-ladenburg/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Irma Wälder",
+    "zusatz": "seit 2015",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/waelder-irmina-geb-behr/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Isidor Wälder",
+    "zusatz": "seit 2015",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/waelder-isidor-isaak/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Julius Mayer",
+    "zusatz": "seit 2015",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/mayer-julius/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Maria Vierling",
+    "zusatz": "seit 2015",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/vierling-maria-geb-ladenburg/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Marie Maier",
+    "zusatz": "seit 2015",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/maier-marie/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Martha Wingenroth",
+    "zusatz": "seit 2015",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/wingenroth-martha-geb-ladenburg/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Cily Gros",
+    "zusatz": "seit 2015",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/gros-cilly-geb-metzger/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Dora Joseph",
+    "zusatz": "seit 2015",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/joseph-dora-geb-metzger/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Lilly Reinbold",
+    "zusatz": "seit 2015",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/schuster-frieda-geb-kirchenbauer/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Frieda Hehl",
+    "zusatz": "seit 2016",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/hehl-frida/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Emma Mayer",
+    "zusatz": "seit 2016",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/mayer-emma/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Ida Mayer",
+    "zusatz": "seit 2016",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/mayer-ida/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Else Weiss",
+    "zusatz": "seit 2016",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/weiss-else-geb-hertz/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Therese Roos",
+    "zusatz": "seit 2016",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/roos-therese-geb-lang/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Dr. Jakob Roos",
+    "zusatz": "seit 2016",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/roos-dr-jakob/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Mina Kaufmann",
+    "zusatz": "seit 2016",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/kaufmann-mina-geb-roos/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Emma Baier",
+    "zusatz": "seit 2016",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/baier-emma-camilla/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Herbert Günter Lipsky",
+    "zusatz": "seit 2016",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/lipsky-herbert-guenter-hermann/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Margit Beate Lipsky",
+    "zusatz": "seit 2016",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/lipsky-margit-beate/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Sylvia Lipsky",
+    "zusatz": "seit 2016",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/lipsky-sylvia-geb-pistner/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Ludwig Lipsky",
+    "zusatz": "seit 2016",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/lipsky-ludwig/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Elise Lehmann",
+    "zusatz": "seit 2016",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/lehmann-elise-geb-odenheimer/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Ingeborg Isabelle Falk",
+    "zusatz": "seit 2016",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/falk-ingeborg-isabelle/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Anna Flehinger",
+    "zusatz": "seit 2016",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/flehinger-anna-geb-lipsky/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Dr. Arthur Flehinger",
+    "zusatz": "seit 2016",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/flehinger-dr-arthur/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Klara Lipsky",
+    "zusatz": "seit 2016",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/lipsky-clara-geb-salinger/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Gerhard Flehinger",
+    "zusatz": "seit 2016",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/flehinger-gerhard-gerald-fleming/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Hilda Falk",
+    "zusatz": "seit 2016",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/falk-hilda-geb-lehmann/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Walter Flehinger",
+    "zusatz": "seit 2016",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/flehinger-walter/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Luise Marie Auguste Prinzessin von Baden",
+    "zusatz": "seit 2008",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Michael Stourdza",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Rudolf Seubert",
+    "zusatz": "seit 2020",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/seubert-rudolf/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Karl Johann Kochler",
+    "zusatz": "seit 2020",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/kochler-karl-johann/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Emil Kaufmann",
+    "zusatz": "seit 2020",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/kaufmann-emil/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Walter Grünfeld",
+    "zusatz": "seit 2020",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/gruenfeld-walter-wolfgang/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Miriam Grünfeld",
+    "zusatz": "seit 2020",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/gruenfeld-miri-sofie-verh-braun/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Elfriede Grünfeld",
+    "zusatz": "seit 2020",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/gruenfeld-elfriede-geb-meth/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Max Grünfeld",
+    "zusatz": "seit 2020",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/gruenfeld-max/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Gustav Weil",
+    "zusatz": "seit 2020",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/weil-gustav/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Hans Peter Weil",
+    "zusatz": "seit 2020",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/weil-hans-peter/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Elinor Weil",
+    "zusatz": "seit 2020",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/weil-eleonore-ines/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Ingeborg Regina Weil",
+    "zusatz": "seit 2020",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/weil-ingeborg/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Sidonie Weil",
+    "zusatz": "seit 2020",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/weil-sidonia-geb-landauer/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Gertrud Weil",
+    "zusatz": "seit 2020",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Hans Isidor Weil",
+    "zusatz": "seit 2020",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/weill-hans-isidor-arnold/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Eugenie Weil",
+    "zusatz": "seit 2020",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/weill-eugenie-geb-stern/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Ruth Köhler",
+    "zusatz": "seit 2020",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/koehler-ruth-irene-verh-grebenau/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Baden-Baden – Berlin 720 km",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Lotte Rosbasch",
+    "zusatz": "seit 2021",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/rosbasch-lotte-verh-mandel/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Alfred Rosbasch",
+    "zusatz": "seit 2021",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/rosbasch-alfred/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Frieda Rosbasch",
+    "zusatz": "seit 2021",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/rosbasch-frieda/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Nana Rosbasch",
+    "zusatz": "seit 2021",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/rosbasch-nana-geb-krizewski/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Evel Rosbasch",
+    "zusatz": "seit 2021",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/rosbasch-evel/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Stephanie Steinel",
+    "zusatz": "seit 2021",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/steinel-stephanie/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Ernst Wolff",
+    "zusatz": "seit 2021",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/lewin-genannt-wolff-ernst/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Henriette Wolff",
+    "zusatz": "seit 2021",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/lewin-genannt-wolff-henriette-geb-dreifuss/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Franziska Kohlbecker",
+    "zusatz": "seit 2021",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/kohlbecker-franziska/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Johanna Ackermann",
+    "zusatz": "seit 2021",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/ackermann-johanna-geb-lazar/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Ferna Ackermann",
+    "zusatz": "seit 2021",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/ackermann-ferna-verh-kaufmann/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Simon Ackermann",
+    "zusatz": "seit 2021",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/ackermann-simon/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Sofie Link",
+    "zusatz": "seit 2021",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/link-sophie/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "St. Johannes",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Staufer Stele",
+    "zusatz": "seit 2014",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Marianne Blaustein",
+    "zusatz": "seit 2023",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/blaustein-marianne/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Dr. Werner Blaustein",
+    "zusatz": "seit 2023",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/blaustein-dr-werner/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Elisabeth Blaustein",
+    "zusatz": "seit 2023",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/blaustein-elisabeth-geb-hitze-de-wael/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Dr. Arthur Blaustein",
+    "zusatz": "seit 2023",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/blaustein-prof-dr-arthur/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Karl Hörth",
+    "zusatz": "seit 2023",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/hoerth-karl/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Stephanie Speck",
+    "zusatz": "seit 2023",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/speck-stephanie-geb-nesselhauf/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Renate Eggarter",
+    "zusatz": "seit 2023",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/eggarter-renate/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Charlotte Eggarter",
+    "zusatz": "seit 2023",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/eggarter-charlotte-geb-marcus/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Dorothea Eggarter",
+    "zusatz": "seit 2023",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/eggarter-dorothea/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Julie Löw",
+    "zusatz": "seit 2023",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/loew-julie/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Ilse Schwarz",
+    "zusatz": "seit 2023",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/schwarz-ilse-geb-metzger/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Beate Schwarz",
+    "zusatz": "seit 2023",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/schwarz-beate-spaeter-beatrice-newman/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Ernst Schwarz",
+    "zusatz": "seit 2023",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/schwarz-ernst/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Ernst Mehlich",
+    "zusatz": "seit 2023",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/mehlich-ernst/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Leonore Mayer-Katz",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/mayer-leonore-geb-katz/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Kurt Bergmann",
+    "zusatz": "seit 2025",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Rolf Bergmann",
+    "zusatz": "seit 2025",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/bergmann-rolf/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Henriette Bergmann",
+    "zusatz": "seit 2025",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/bergmann-henriette-geb-rosenhain/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Arthur Bergmann",
+    "zusatz": "seit 2025",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/bergmann-arthur/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Josef Oberle",
+    "zusatz": "seit 2025",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/oberle-josef/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Dr. Wilhelm Neumann",
+    "zusatz": "seit 2025",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Max Schweizer",
+    "zusatz": "seit 2025",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Rosa Kaufmann",
+    "zusatz": "seit 2025",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Karoline Kaufmann",
+    "zusatz": "seit 2025",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/kaufmann-karoline-lina/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Dr. Ernst Gallinek",
+    "zusatz": "seit 2025",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/gallinek-dr-ernst/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Edgar Rothschild",
+    "zusatz": "seit 2025",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Charlotte Rothschild",
+    "zusatz": "seit 2025",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Walter Rothschild",
+    "zusatz": "seit 2025",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Marie Wolf",
+    "zusatz": "seit 2025",
+    "wikipedia": null,
+    "website": "https://gedenkbuch.baden-baden.de/person/wolf-maria/",
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Eleonore Johanna Mayer",
+    "zusatz": "seit 2025",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Karl Ludwig Mayer",
+    "zusatz": "seit 2025",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Margarete Marie Mayer",
+    "zusatz": "seit 2025",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Carl Mayer",
+    "zusatz": "seit 2025",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Kriegerdenkmal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Altes Schloss",
+    "zusatz": "",
+    "wikipedia": "de:Schloss Hohenbaden",
+    "website": null,
+    "tags": {
+     "historic": "castle"
+    }
+   },
+   {
+    "name": "Villa Turgenjew",
+    "zusatz": "seit 1867",
+    "wikipedia": null,
+    "website": "https://www.stadtwiki-baden-baden.de/wiki/Villa_Turgenew/",
+    "tags": {
+     "historic": "manor"
+    }
+   },
+   {
+    "name": "Schloss Solms",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "castle"
+    }
+   },
+   {
+    "name": "Neues Schloss",
+    "zusatz": "",
+    "wikipedia": "de:Neues Schloss (Baden-Baden)",
+    "website": null,
+    "tags": {
+     "historic": "castle"
+    }
+   }
+  ],
+  "Museum": [
+   {
+    "name": "LA8 - Museum für Kunst und Technik",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://la8.de/museum/",
+    "tags": {
+     "tourism": "museum"
+    }
+   },
+   {
+    "name": "Römische Badruinen",
+    "zusatz": "",
+    "wikipedia": "de:Römische Badruinen Baden-Baden",
+    "website": null,
+    "tags": {
+     "historic": "archaeological_site",
+     "tourism": "museum"
+    }
+   },
+   {
+    "name": "Toccarion Kinder-Musik-Welt",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://toccarion.de/",
+    "tags": {
+     "tourism": "museum"
+    }
+   },
+   {
+    "name": "Muße-Literaturmuseum",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.baden-baden.de/stadtbibliothek/musse-literaturmuseum/",
+    "tags": {
+     "tourism": "museum"
+    }
+   },
+   {
+    "name": "Miniaturwelt",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.miniaturwelt-baden-baden.de/",
+    "tags": {
+     "tourism": "museum"
+    }
+   },
+   {
+    "name": "Pop Up-Galerie Ralf Becker",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://ralfbecker.gallery/baden-baden-pop-up-galerie-maerz-2026/",
+    "tags": {
+     "tourism": "gallery"
+    }
+   },
+   {
+    "name": "Staatliche Kunsthalle",
+    "zusatz": "",
+    "wikipedia": "de:Staatliche Kunsthalle Baden-Baden",
+    "website": "https://www.kunsthalle-baden-baden.de/",
+    "tags": {
+     "tourism": "museum"
+    }
+   },
+   {
+    "name": "Museum Frieder Burda",
+    "zusatz": "",
+    "wikipedia": "de:Museum Frieder Burda",
+    "website": "https://www.museum-frieder-burda.de",
+    "tags": {
+     "tourism": "museum"
+    }
+   },
+   {
+    "name": "Stadtmuseum",
+    "zusatz": "",
+    "wikipedia": "de:Stadtmuseum Baden-Baden",
+    "website": "https://www.baden-baden.de/stadtportrait/kultur/stadtmuseum-archiv/stadtmuseum/",
+    "tags": {
+     "tourism": "museum"
+    }
+   },
+   {
+    "name": "Fabergé-Museum",
+    "zusatz": "",
+    "wikipedia": "de:Fabergé Museum",
+    "website": "http://www.fabergemuseum.de/",
+    "tags": {
+     "tourism": "museum"
+    }
+   },
+   {
+    "name": "Brahmshaus",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.brahms-baden-baden.de/",
+    "tags": {
+     "tourism": "museum"
+    }
+   }
+  ],
+  "Gipfel": [
+   {
+    "name": "Battert",
+    "zusatz": "569 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Hardberg",
+    "zusatz": "375 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Leisberg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   }
+  ],
+  "Kultur": [
+   {
+    "name": "moviac",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.moviac.de/",
+    "tags": {
+     "amenity": "cinema"
+    }
+   },
+   {
+    "name": "Kinderkunstwerkstatt Museum Burda",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "arts_centre"
+    }
+   },
+   {
+    "name": "Weinbrennersaal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "http://www.kurhauscasino.de/de/feiern-weinbrennersaal",
+    "tags": {
+     "amenity": "theatre"
+    }
+   },
+   {
+    "name": "Galerie Schottmüller",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "http://www.galerie-baden-baden.de/",
+    "tags": {
+     "amenity": "arts_centre"
+    }
+   },
+   {
+    "name": "Theater Baden-Baden",
+    "zusatz": "",
+    "wikipedia": "de:Theater Baden-Baden",
+    "website": null,
+    "tags": {
+     "amenity": "theatre"
+    }
+   },
+   {
+    "name": "Altes Dampfbad",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "arts_centre"
+    }
+   }
+  ],
+  "Sportstätte": [
+   {
+    "name": "Schachzentrum Baden-Baden",
+    "zusatz": "chess",
+    "wikipedia": null,
+    "website": "https://www.schachzentrum-baden-baden.de/",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "chess"
+    }
+   },
+   {
+    "name": "Predigtstuhl",
+    "zusatz": "climbing",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "sport": "climbing"
+    }
+   },
+   {
+    "name": "Tennisclub Rot-Weiss",
+    "zusatz": "tennis",
+    "wikipedia": null,
+    "website": "https://tc-rw-baden-baden.de/",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "tennis"
+    }
+   },
+   {
+    "name": "Dr. Ertl Halle TC Rot-Weiss",
+    "zusatz": "tennis",
+    "wikipedia": null,
+    "website": "https://tc-rw-baden-baden.de/",
+    "tags": {
+     "leisure": "sports_hall",
+     "sport": "tennis"
+    }
+   },
+   {
+    "name": "SV Oostal 1905 e.V.",
+    "zusatz": "shooting",
+    "wikipedia": null,
+    "website": "https://www.sv-oostal.de/",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "shooting"
+    }
+   },
+   {
+    "name": "Bertholdbad Hallenbad",
+    "zusatz": "swimming",
+    "wikipedia": null,
+    "website": "https://www.stadtwerke-baden-baden.de/de/mobilitaet-freizeit/schwimmbaeder/bertholdbad.php",
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "swimming"
+    }
+   },
+   {
+    "name": "Sporthalle",
+    "zusatz": "multi",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "multi"
+    }
+   },
+   {
+    "name": "Sporthalle Vincentischule",
+    "zusatz": "multi",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "multi"
+    }
+   },
+   {
+    "name": "Sportanlage Pädagogium",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   },
+   {
+    "name": "Aumattstadion",
+    "zusatz": "soccer;athletics;running",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "soccer;athletics;running"
+    }
+   },
+   {
+    "name": "Beckerturm",
+    "zusatz": "climbing",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "bare_rock",
+     "sport": "climbing"
+    }
+   }
+  ],
+  "Freizeit": [
+   {
+    "name": "Lichtentaler Allee",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Antriebsscheibe mit Antriebsritzel",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial",
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Glockenspiel",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Hauswandgemälde \"Lady\"",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Hauswandgemälde \"Gentleman\"",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Trinkhalle (Brunnenraum)",
+    "zusatz": "",
+    "wikipedia": "de:Trinkhalle Baden-Baden",
+    "website": null,
+    "tags": {
+     "historic": "building",
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Aumatt-Stadion",
+    "zusatz": "soccer",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "stadium",
+     "sport": "soccer"
+    }
+   },
+   {
+    "name": "Golf Club Baden-Baden e.V.",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "golf_course"
+    }
+   },
+   {
+    "name": "Friedrich-Eberts-Arboretum",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.baden-baden.com/natur/arboretum-baden-baden",
+    "tags": {
+     "landuse": "forest",
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Wildgehege im Stadtwald",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "zoo"
+    }
+   },
+   {
+    "name": "Trinkhalle (Wandelhalle)",
+    "zusatz": "",
+    "wikipedia": "de:Trinkhalle Baden-Baden",
+    "website": null,
+    "tags": {
+     "historic": "building",
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Kurhaus",
+    "zusatz": "",
+    "wikipedia": "de:Kurhaus Baden-Baden",
+    "website": null,
+    "tags": {
+     "historic": "building",
+     "tourism": "attraction"
+    }
+   }
+  ],
+  "Gewässer": [
+   {
+    "name": "Grobbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Falkenbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Silberbächle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Tieflochgraben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Markbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Lippersbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Gunzenbächel",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Oos",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Eberbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Weiße Weg Bächle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Weiße Weg Bächel",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Michelbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Übelsbächel",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Oosbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Heimbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Pfrimmersbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Eckbächel",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Rotenbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Rotenbächle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Galgenbächle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Benzenwinkelbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Rotenbachkanal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Herchenbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Dimpfelbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Gunzenbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Dettenbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   }
+  ],
+  "Bad": [
+   {
+    "name": "Bertholdbad Freibad",
+    "zusatz": "swimming",
+    "wikipedia": null,
+    "website": "https://www.stadtwerke-baden-baden.de/de/mobilitaet-freizeit/schwimmbaeder/bertholdbad.php",
+    "tags": {
+     "leisure": "water_park",
+     "sport": "swimming"
+    }
+   },
+   {
+    "name": "Hardbergbad",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "water_park"
+    }
+   }
+  ],
+  "Betrieb": [
+   {
+    "name": "Hungerberg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Handwerkerhof",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Verkehrsgesellschaft Baden-Baden mbH",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   }
+  ],
+  "Schutzgebiet": [
+   {
+    "name": "Untere Murg",
+    "zusatz": "",
+    "wikipedia": "de:Liste der Landschaftsschutzgebiete im Landkreis Rastatt",
+    "website": null,
+    "tags": {}
+   },
+   {
+    "name": "Battertfelsen beim Schloß Hohenbaden",
+    "zusatz": "",
+    "wikipedia": "de:Battertfelsen beim Schloss Hohenbaden",
+    "website": null,
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   },
+   {
+    "name": "Sauersbosch, Pfrimmersbach- und Märzenbachtal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   }
+  ],
+  "Wanderweg": [
+   {
+    "name": "Saumweg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Korbmattfelsen-Rundweg",
+    "zusatz": "3.8 km",
+    "wikipedia": null,
+    "website": "https://visit.baden-baden.de/media/touren/korbmattfelsen-rundweg",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Beutig-Rundweg",
+    "zusatz": "9.3 km",
+    "wikipedia": null,
+    "website": "https://visit.baden-baden.de/media/touren/beutig-rundweg",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Ortenauer Weinpfad",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Baden-Baden - Badener Höhe",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Baden-Baden - Sand",
+    "zusatz": "17 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Sängerrundweg Winden",
+    "zusatz": "9.1 km",
+    "wikipedia": null,
+    "website": "https://www.mgvwinden.de/saengerrundweg/",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Murgleiter, Etappe 1",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Erdweg - Aussichtsweg",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Aussichtsweg - Bernhardusbrunnen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Baden-Baden Alte Leopoldstraße - Krippenhof-Engel",
+    "zusatz": "0.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Abzweig Belzerweg - Baden-Baden Alte Leopoldstraße",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Baden-Baden Bernharduskirche - Abzweig Belzerweg",
+    "zusatz": "1.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Obere Ochsenmatten - Gemeindezentrum Ebersteinburg",
+    "zusatz": "2.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Baden-Baden Sonnenplatz - Baden-Baden Neues Schloss",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Baden-Baden Neues Schloss - Hungerberg",
+    "zusatz": "0.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Krippenhof-Engel - Baden-Baden Neues Schloss",
+    "zusatz": "0.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Baden-Baden Hindenburgplatz - Baden-Baden Trinkhalle",
+    "zusatz": "0.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Baden-Baden Hindenburgplatz - Krippenhof-Engel",
+    "zusatz": "0.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Baden-Baden Alte Leopoldstraße - Baden-Baden Hindenburgplatz",
+    "zusatz": "0.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Bernharduskapelle - Unterer Felsenweg",
+    "zusatz": "0.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Battert Altes Schloss - Unterer Felsenweg",
+    "zusatz": "0.1 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Bernharduskapelle - Sophienruhe",
+    "zusatz": "0.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Am Rotenfelser Weg - Bernharduskapelle",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Gemeindezentrum Ebersteinburg - Rainweg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Steinbruchweg - Laisenbergweg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Sägmüllermatte - Höllhäuserweg",
+    "zusatz": "0.3 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Geroldsauer Mühle - Sägmüllermatte",
+    "zusatz": "0.3 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Steinbruchweg - Sägmüllermatte",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Leisbergstaffeln - Steinbruchweg",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Ebersteinburg Parkplatz Wolfsschlucht - Untere Batterthütte",
+    "zusatz": "2.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Aussichtspunkt Teufelskanzel - Teufelskanzel",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Gemeindezentrum Ebersteinburg - Untere Batterthütte",
+    "zusatz": "1.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Paracelsusweg - Ebersteinburg Parkplatz Wolfsschlucht",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Untere Batterthütte - Unterer Felsenweg",
+    "zusatz": "1.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Battert Altes Schloss - Untere Batterthütte",
+    "zusatz": "1.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Vettersbruch - Wendeplatte",
+    "zusatz": "1.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Lichtental Brahmsplatz - Roter Rain",
+    "zusatz": "1.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Baden-Baden Bernharduskirche - Bernhardusbrunnen",
+    "zusatz": "0.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Am Rotenfelser Weg - Bei den alten Buchen",
+    "zusatz": "0.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Abzweig Belzerweg - Bei den alten Buchen",
+    "zusatz": "1.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Höllhäuserweg - Übelsbachtal",
+    "zusatz": "1.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Bei den alten Buchen - Bernhardusbrunnen",
+    "zusatz": "1.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Aussichtsweg - Kellersbildhütte",
+    "zusatz": "2.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Am Friesenberg - Oberer Salzgrabenweg",
+    "zusatz": "1.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Am Tiergarten - Oberer Salzgrabenweg",
+    "zusatz": "1.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Laisenbergweg - Unterm Leisberg",
+    "zusatz": "1.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Panoramaweg - Etappe 4",
+    "zusatz": "13.2 km",
+    "wikipedia": null,
+    "website": "https://visit.baden-baden.de/media/touren/panoramaweg-etappe-4-geroldsauer-muehle-zur-trinkhalle",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Museum Frieder Burda - Oberer Salzgrabenweg",
+    "zusatz": "1.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Panoramaweg - Etappe 2",
+    "zusatz": "8.6 km",
+    "wikipedia": null,
+    "website": "https://www.baden-baden.com/tour/panoramaweg-etappe-2-merkurbergbahn-bis-forellenhof-ae4ba5c128",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Panoramaweg - Etappe 1",
+    "zusatz": "9.4 km",
+    "wikipedia": null,
+    "website": "https://visit.baden-baden.de/media/touren/panoramaweg-etappe-1-kurhaus-zur-merkurbergbahn",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Höllhäuserweg - Oberster Berg",
+    "zusatz": "1.8 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Oberster Berg Rundweg",
+    "zusatz": "4.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Wald und Rosen Rundweg",
+    "zusatz": "3.8 km",
+    "wikipedia": null,
+    "website": "https://www.baden-baden.com/media/touren/wald-rosen-rundweg",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Beim Wildgehege - Eckmatte",
+    "zusatz": "0.8 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Weinweg Eckberg/Schafberg",
+    "zusatz": "4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Rehgarten Rundweg",
+    "zusatz": "4.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Untere Turmstraße - Fremersberg",
+    "zusatz": "1.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Entenstall - Hirschbrünnele",
+    "zusatz": "1.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Langengehren - Rotenbachsee",
+    "zusatz": "1.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Leisbergstaffeln - Unterm Leisberg",
+    "zusatz": "0.8 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Tony-Marshall-Weg - Waldcafe",
+    "zusatz": "1.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Talstation Merkurbahn - Waldcafe",
+    "zusatz": "0.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Fremersberg - Schauinslandhütte",
+    "zusatz": "1.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Hirschbrünnele - Waldeneck",
+    "zusatz": "0.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Hirschbrünnele - Korbmattfelsenklinik",
+    "zusatz": "0.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Am Tiergarten - Korbmattfelsenklinik",
+    "zusatz": "0.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Unterm Kälbelskopf - Silbergrube",
+    "zusatz": "1.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Schleifweg - Unterm Kälbelskopf",
+    "zusatz": "0.8 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Fremersberg - Silbergrube",
+    "zusatz": "1.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Beim Pulverstein - Silbergrube",
+    "zusatz": "1.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Unterer Waldsee - Beim Pulverstein",
+    "zusatz": "1.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Baden-Baden Bernharduskirche - Beim Pulverstein",
+    "zusatz": "2.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Fremersberg - Schleifweg",
+    "zusatz": "1.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Baden-Baden Spitalkirche - Waldcafe",
+    "zusatz": "1.8 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Obstgut Leisberg - Rappenhalde",
+    "zusatz": "3.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Meisenköpfle - Unter dem Merkur",
+    "zusatz": "2.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Korbmattfelsenklinik - Sauersbergweg",
+    "zusatz": "0.8 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Pfaffenbrunnen - Waldeneck",
+    "zusatz": "1.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Rappenhalde - Waldhaus Batschari",
+    "zusatz": "1.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Lichtentaler Allee Kettenbrücke - Rappenhalde",
+    "zusatz": "1.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Mastbergle - Roter Rain",
+    "zusatz": "1.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Roter Rain - Heuberg",
+    "zusatz": "1.8 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Ebersteinburg-Rundweg",
+    "zusatz": "9.4 km",
+    "wikipedia": null,
+    "website": "https://visit.baden-baden.de/media/touren/ebersteinburg-rundweg",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Battert-Rundweg",
+    "zusatz": "2.8 km",
+    "wikipedia": null,
+    "website": "https://www.baden-baden.com/media/touren/battert-rundweg/",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Lache Abzw. Prisewitzallee - Unterm Leisberg",
+    "zusatz": "3.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Lichtentaler Allee Schillerbrücke - Sauersbergweg",
+    "zusatz": "1.8 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Pfaffenbrunnen - Sauersbergweg",
+    "zusatz": "0.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Pfaffenbrunnen - Waldhaus Batschari",
+    "zusatz": "0.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Lache Pfeifersfelsweg - Waldhaus Batschari",
+    "zusatz": "1.8 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Lichtental Brahmsplatz - Seelach",
+    "zusatz": "1.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Leisbergstaffeln - Lichtental Brahmsplatz",
+    "zusatz": "0.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Leisbergstaffeln - Obstgut Leisberg",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Lichtentaler Allee Kettenbrücke - Obstgut Leisberg",
+    "zusatz": "1.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Wildgehege-Rundweg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.baden-baden.com/media/touren/wildgehege-rundweg/",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Am Honiggrabenbrunnen - Beim Wildgehege",
+    "zusatz": "2.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Eckhöfe - Eckmatte",
+    "zusatz": "0.8 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Eckmatte - Talstation Merkurbahn",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Talstation Merkurbahn - Über dem Kleingehren",
+    "zusatz": "0.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Langengehren - Über dem Kleingehren",
+    "zusatz": "0.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Meisenköpfle - Über dem Kleingehren",
+    "zusatz": "0.4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Langengehren - Meisenköpfle",
+    "zusatz": "0.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Meisenköpfle - Teufelskanzel",
+    "zusatz": "1.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Teufelskanzel - Vettersbruch",
+    "zusatz": "0.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Ebersteinburg Parkplatz Wolfsschlucht - Teufelskanzel",
+    "zusatz": "0.1 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Ebersteinburg Gasthaus Wolfsschlucht - Ebersteinburg Parkplatz Wolfsschlucht",
+    "zusatz": "0.1 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Am Rotenfelser Weg - Kellersbildhütte",
+    "zusatz": "1.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Am Rotenfelser Weg - Sophienruhe",
+    "zusatz": "0.8 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Hungerberg - Sophienruhe",
+    "zusatz": "0.8 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Hungerberg - Paracelsusweg",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Paracelsusweg - Rotenbachsee",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Baden-Baden Spitalkirche - Rotenbachsee",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Baden-Baden Sonnenplatz - Baden-Baden Spitalkirche",
+    "zusatz": "0.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Baden-Baden Kurhaus - Baden-Baden Sonnenplatz",
+    "zusatz": "0.3 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Beim Wildgehege - Mastbergle",
+    "zusatz": "0.3 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Eckhöfe - Mastbergle",
+    "zusatz": "0.8 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Eckhöfe - Tony-Marshall-Weg",
+    "zusatz": "1.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Lichtentaler Allee Kettenbrücke - Tony-Marshall-Weg",
+    "zusatz": "0.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Lichtentaler Allee Kettenbrücke - Lichtentaler Allee Schillerbrücke",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Lichtentaler Allee Schillerbrücke - Museum Frieder Burda",
+    "zusatz": "0.3 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Baden-Baden Kurhaus - Museum Frieder Burda",
+    "zusatz": "0.3 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Baden-Baden Kurhaus - Baden-Baden Trinkhalle",
+    "zusatz": "0.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Badischer Jakobusweg -mittlerer Teil-",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.badische-jakobusgesellschaft.de/",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Am Michelbach - Am Tiergarten",
+    "zusatz": "0.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Fremersberg - Fremersberg",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Kellersbildhütte - Ruine Ochsenstall",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Ebersteinburg Gasthaus Wolfsschlucht - Wolfsschlucht",
+    "zusatz": "0.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Vettersbruch - Zick-Zack-Weg",
+    "zusatz": "1.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Merkur - Unter dem Merkur",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Unter dem Merkur - Binsenwasen",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Am Friesenberg - Baden-Baden Trinkhalle",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Am Friesenberg - Unterer Waldsee",
+    "zusatz": "1.0 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Am Michelbach - Unterer Waldsee",
+    "zusatz": "1.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Am Michelbach - Untere Turmstraße",
+    "zusatz": "1.2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Entenstall - Untere Turmstraße",
+    "zusatz": "0.1 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Wendeplatte - Merkur",
+    "zusatz": "0.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Hasensprung Rundweg",
+    "zusatz": "seit 2022, 3 km",
+    "wikipedia": null,
+    "website": "https://www.baden-baden.com/media/touren/hasensprung-rundweg-welterbe-wanderweg-1",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Ebener Weg - Ebersteinburg Gasthaus Wolfsschlucht",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Reitweg",
+    "zusatz": "seit 2024, 2.5 km",
+    "wikipedia": null,
+    "website": "https://www.baden-baden.com/media/touren/reitweg-welterbe-wanderweg-2",
+    "tags": {
+     "route": "hiking"
+    }
+   }
+  ]
+ }
+}

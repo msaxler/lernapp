@@ -1,0 +1,51 @@
+{
+ "stufe": "stufe2-portraet",
+ "ort": "585-diedorf",
+ "prompt": "prompt-stufe2-v0.1.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5",
+  "claude-haiku-4-5-20251001"
+ ],
+ "eingabe_zeichen": 20852,
+ "token_ein": 311320,
+ "token_aus": 13074,
+ "usage": {
+  "input_tokens": 14,
+  "cache_creation_input_tokens": 56385,
+  "cache_read_input_tokens": 254921,
+  "output_tokens": 13074,
+  "output_tokens_details": {
+   "thinking_tokens": 6712
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 56385,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 6584,
+    "cache_read_input_tokens": 58959,
+    "cache_creation_input_tokens": 4328,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 4328
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 1.2599152000000002,
+ "sekunden": 133,
+ "fehler": false,
+ "zeit": "2026-12-02T11:00:12"
+}

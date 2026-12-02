@@ -1,0 +1,621 @@
+{
+ "ort": "567-rust",
+ "gebiet": "Gemeindegrenze",
+ "kategorien": {
+  "Bahnhof": [
+   {
+    "name": "Monorail-Bahn Station \"Luxemburg\"",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "halt"
+    }
+   },
+   {
+    "name": "Panoramabahn \"Paddington Station\"",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.europapark.de/de/freizeitpark/attraktionen/panoramabahn-paddington-station",
+    "tags": {
+     "railway": "halt"
+    }
+   },
+   {
+    "name": "Panoramabahn Bahnhof \"Russland\"",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.europapark.de/de/freizeitpark/attraktionen/panoramabahn-bahnhof-russland",
+    "tags": {
+     "railway": "halt"
+    }
+   },
+   {
+    "name": "EP-Express Station \"Alexanderplatz\"",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "halt"
+    }
+   },
+   {
+    "name": "EP-Express Station \"Hotels\"",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "station"
+    }
+   },
+   {
+    "name": "EP-Express Station \"Spanien\"",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "station"
+    }
+   },
+   {
+    "name": "EP-Express Station \"Griechenland\"",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "halt"
+    }
+   },
+   {
+    "name": "Panoramabahn Bahnhof \"Spanien\"",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.europapark.de/de/freizeitpark/attraktionen/panoramabahn-bahnhof-spanien",
+    "tags": {
+     "railway": "halt"
+    }
+   },
+   {
+    "name": "Monorail-Bahn Station \"Island\"",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "halt"
+    }
+   },
+   {
+    "name": "Panoramabahn Bahnhof \"Deutschland\"",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.europapark.de/de/freizeitpark/attraktionen/panoramabahn-bahnhof-deutschland",
+    "tags": {
+     "railway": "station"
+    }
+   },
+   {
+    "name": "Deutschland",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "station"
+    }
+   }
+  ],
+  "Freizeit": [
+   {
+    "name": "Schatzkammer",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Schweizer Bobbahn",
+    "zusatz": "seit 1985",
+    "wikipedia": "de:Schweizer Bobbahn (Europa-Park)",
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Walliser Dorf",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Glockenspiel",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Arthur",
+    "zusatz": "",
+    "wikipedia": "de:Arthur_(Europa-Park)",
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Eisstadion",
+    "zusatz": "ice skating",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "ice_rink",
+     "sport": "ice_skating"
+    }
+   },
+   {
+    "name": "Pegasus",
+    "zusatz": "",
+    "wikipedia": "de:Pegasus – Die YoungStar Achterbahn",
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Europa-Park",
+    "zusatz": "",
+    "wikipedia": "de:Europa-Park",
+    "website": "https://www.europapark.de/",
+    "tags": {
+     "landuse": "tourism",
+     "tourism": "theme_park"
+    }
+   },
+   {
+    "name": "blue fire Dome",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Alte Mühle Elzkraftwerk",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial",
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Russisches Handwerk",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Reise nach Rulantica - Preview Center",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Ed & Edda - Grand Prix EDventure",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.europapark.de/de/freizeitpark/attraktionen/grand-prix-edventure",
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Zaubergarten",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Fischkutter",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   }
+  ],
+  "Gewässer": [
+   {
+    "name": "Blinde Elz",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Alte Elz",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Dornskopf",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Altrhein",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Neuer Graben",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Brunnenwasser",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Langgruner Kehle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Fischtreppe",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   }
+  ],
+  "Burg/Denkmal": [
+   {
+    "name": "Schloss Balthasar",
+    "zusatz": "seit 1442",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "castle"
+    }
+   }
+  ],
+  "Kultur": [
+   {
+    "name": "Magic Cinema 4D",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "cinema"
+    }
+   },
+   {
+    "name": "Globe Theater",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "theatre"
+    }
+   },
+   {
+    "name": "Voletarium",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "cinema"
+    }
+   },
+   {
+    "name": "Europa-Park Teatro",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "theatre"
+    }
+   },
+   {
+    "name": "Traumzeit-Dome",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "cinema"
+    }
+   },
+   {
+    "name": "Spanische Arena",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "amenity": "theatre"
+    }
+   }
+  ],
+  "Sportstätte": [
+   {
+    "name": "Fitness & Spa New England Europapark",
+    "zusatz": "fitness",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "fitness"
+    }
+   },
+   {
+    "name": "Rheingießenhalle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre"
+    }
+   }
+  ],
+  "Betrieb": [
+   {
+    "name": "TENP Station Rust",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "BHKW Rulantica",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "BHKW",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   }
+  ],
+  "Museum": [
+   {
+    "name": "Narrenscheune",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "museum"
+    }
+   }
+  ],
+  "Bad": [
+   {
+    "name": "Frigg Tempel",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.europapark.de/de/rulantica/rulantica-bereich-frigg-tempel",
+    "tags": {
+     "leisure": "swimming_pool"
+    }
+   },
+   {
+    "name": "Rulantica",
+    "zusatz": "",
+    "wikipedia": "de:Rulantica",
+    "website": "https://www.rulantica.de",
+    "tags": {
+     "landuse": "tourism",
+     "leisure": "water_park",
+     "tourism": "theme_park"
+    }
+   },
+   {
+    "name": "Svømmepøl",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.europapark.de/de/rulantica/attraktionen/svommepol",
+    "tags": {
+     "leisure": "swimming_pool"
+    }
+   },
+   {
+    "name": "Svalgurok",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.europapark.de/de/rulantica/svalgurok",
+    "tags": {
+     "leisure": "swimming_pool"
+    }
+   }
+  ],
+  "Schutzgebiet": [
+   {
+    "name": "Taubergießen",
+    "zusatz": "seit 1979",
+    "wikipedia": "de:Taubergießen",
+    "website": "https://rpf.baden-wuerttemberg.de/abt5/ref56/naturschutzgebiete/naturschutzgebiet-taubergiessen/",
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   },
+   {
+    "name": "Elzwiesen",
+    "zusatz": "seit 1990",
+    "wikipedia": "de:Elzwiesen",
+    "website": "http://www2.lubw.baden-wuerttemberg.de/public/abt2/dokablage/oac_12/vo/3/3174.htm",
+    "tags": {
+     "leisure": "nature_reserve"
+    }
+   }
+  ],
+  "Wanderweg": [
+   {
+    "name": "Rheinaueweg",
+    "zusatz": "159 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Badischer Jakobusweg -südlicher Teil-",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.badische-jakobusgesellschaft.de/",
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Pirolweg",
+    "zusatz": "4 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Schwarzspechtweg",
+    "zusatz": "6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   }
+  ],
+  "Radweg": [
+   {
+    "name": "LandelinTour",
+    "zusatz": "60 km",
+    "wikipedia": null,
+    "website": "https://www.ortenau-tourismus.de/touren/landelin-tour-4c12e36873",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "FeenzauberTour",
+    "zusatz": "54 km",
+    "wikipedia": null,
+    "website": "https://www.ortenau-tourismus.de/touren/feenzauber-tour-a556400259",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Niederwald-Route",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Dörfer-Route",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Taubergießen-Route",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Rhein-Route",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Heuweg-Route",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Jungle rhénane",
+    "zusatz": "42.6 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "bicycle"
+    }
+   }
+  ]
+ }
+}

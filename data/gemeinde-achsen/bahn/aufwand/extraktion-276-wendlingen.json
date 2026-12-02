@@ -1,21 +1,21 @@
 {
  "stufe": "extraktion",
  "ort": "276-wendlingen",
- "prompt": "prompt-stufe1-v0.6.txt",
+ "prompt": "prompt-stufe1-v0.7.txt",
  "modell_wunsch": "haiku",
  "modelle": [
   "claude-haiku-4-5-20251001"
  ],
- "eingabe_zeichen": 67147,
- "token_ein": 111958,
- "token_aus": 36163,
+ "eingabe_zeichen": 137111,
+ "token_ein": 64272,
+ "token_aus": 18785,
  "usage": {
-  "input_tokens": 19,
-  "cache_creation_input_tokens": 64867,
-  "cache_read_input_tokens": 47072,
-  "output_tokens": 36163,
+  "input_tokens": 9,
+  "cache_creation_input_tokens": 57135,
+  "cache_read_input_tokens": 7128,
+  "output_tokens": 18785,
   "output_tokens_details": {
-   "thinking_tokens": 20545
+   "thinking_tokens": 7728
   },
   "server_tool_use": {
    "web_search_requests": 0,
@@ -23,19 +23,19 @@
   },
   "service_tier": "standard",
   "cache_creation": {
-   "ephemeral_1h_input_tokens": 64867,
+   "ephemeral_1h_input_tokens": 57135,
    "ephemeral_5m_input_tokens": 0
   },
   "inference_geo": "not_available",
   "iterations": [
    {
-    "input_tokens": 10,
-    "output_tokens": 4163,
-    "cache_read_input_tokens": 39944,
-    "cache_creation_input_tokens": 32051,
+    "input_tokens": 9,
+    "output_tokens": 18785,
+    "cache_read_input_tokens": 7128,
+    "cache_creation_input_tokens": 57135,
     "cache_creation": {
      "ephemeral_5m_input_tokens": 0,
-     "ephemeral_1h_input_tokens": 32051
+     "ephemeral_1h_input_tokens": 57135
     },
     "type": "message"
    }
@@ -43,8 +43,8 @@
   "speed": "standard",
   "fallback_credit": null
  },
- "kosten_usd": 0.31527520000000003,
- "sekunden": 270,
+ "kosten_usd": 0.20891679999999999,
+ "sekunden": 158,
  "fehler": false,
- "zeit": "2026-10-13T21:38:15"
+ "zeit": "2026-12-02T11:29:54"
 }

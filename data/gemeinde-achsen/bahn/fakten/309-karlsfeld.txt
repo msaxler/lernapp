@@ -1,623 +1,546 @@
 ID: 309-karlsfeld/001
 ENTITÄT: ort
 BEZEICHNUNG: Karlsfeld
+FACETTE: LAGE | GESCHICHTE | POLITIK
 QUELLE: https://www.karlsfeld.de/Ortsbeschreibung.n27.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohner: 23000
-  einwohner_genauigkeit: ca.
-  flaeche_km2: 16
-  flaeche_km2_genauigkeit: ca.
-  rang_im_landkreis_dachau: zweitgrößte Kommune
-  bundesland: Bayern
-  region: Oberbayern
-  landkreis: Dachau
-VERTRAUEN_EXTRAKTION: 0.95
+  einwohner_anzahl: 23000
+  einwohner_anzahl_genauigkeit: "ca."
+  flaeche_qkm: 16
+  flaeche_qkm_genauigkeit: "ca."
+  rang_kommune_landkreis: "zweite größte"
+  laengengrad: 11.4678
+  breitengrad: 48.2267
+  meereshoehe_m: 489.6
+GUELTIG_AB: 1802
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 309-karlsfeld/002
 ENTITÄT: ort
 BEZEICHNUNG: Karlsfeld
+FACETTE: GESCHICHTE
 QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
 EIGENSCHAFTEN:
-  lage: nordwestlicher Stadtrand von München
-  geologie: liegt in Niedermoor, Dachauer Moos
-  gruendungsjahr: 1802
-  fruehe_besiedlung_beginn: 1802
-  grund_gruendung: Urbarmachung von Moosgründen im Zuge von Gesetzgebung zur Kultivierung von Ödland und Moorbereichen in Bayern
-  namensherkunft: benannt nach Karl Theodor, zweitältestem Sohn des Kurfürsten und späteren Königs Max I. Joseph
-  status_als_gemeinde_seit: 1. April 1939
-  grund_selbststaendigkeit: Trennung von Gemeinde Augustenfeld
-  einwohner_1802: 8 Häuser mit 34
-  einwohner_1900: ca. 170
-  einwohner_1945: ca. 1500
+  gründungsjahr: 1802
+  gründung_grund: "Urbarmachung von Ödland und Moorbereichen"
+  gründung_besiedlung_haeuser: 8
+  gründung_besiedlung_einwohner: 34
+  gründung_namensgeber: "Karl Theodor, zweitältester Sohn von König Max I. Joseph"
+  gründung_besiedlungen_insgesamt: 3
+  gemeinde_eigenstaendigkeit_jahr: 1939
+  einwohner_1900: 170
+  einwohner_1945: 1500
   einwohner_2019: 23056
-  bevölkerungswachstum_1988_2018: von 14.130 auf 21.596, +52,8%
-  rang_wachstum: größter prozentualer Zuwachs aller bayerischen Gemeinden über 10.000 Einwohner 1988-2018
-  westallianz_mitglied_seit: Februar 2011
-  partnergemeinde: Muro Lucano (Italien)
+  wachstum_1988_2018_prozent: 52.8
+  wachstum_1988_2018_rang: "größter prozentualer Wachstum aller bayerischen Gemeinden über 10.000 Einwohner"
+  westallianz_beitritt: 2011
 GUELTIG_AB: 1802
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 309-karlsfeld/003
-ENTITÄT: ort
-BEZEICHNUNG: Karlsfeld
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
+ENTITÄT: gemeindewappen
+BEZEICHNUNG: Gemeindewappen Karlsfeld
+FACETTE: GESCHICHTE
+QUELLE: https://www.karlsfeld.de/Ortsgeschichte.n25.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  religion_katholiken_prozent: 28.6
-  religion_katholiken_date: 31.12.2024
-  religion_evangelisch_prozent: 8.8
-  religion_evangelisch_date: 31.12.2024
-  religion_konfessionslos_prozent: 62.6
-  religion_konfessionslos_date: 31.12.2024
-  religion_konfessionslos_count: 14246
-GUELTIG_BIS: 2024
+  beschluss_gemeinderatsdatum: "17. Oktober 1958"
+  genehmigung_datum: "30. Oktober 1967"
+  genehmigung_behoerde: "Bayerisches Innenministerium"
+  beschreibung: "Gespalten von Grün und Gold; vorne ein silberner Rohrstängel mit zwei Blättern, hinten ein überdachter Ziehbrunnen mit Eimer und Kette"
+  symbolik_rohrstängel: "Mooskolben, Lage im Dachauer Moos"
+  symbolik_ziehbrunnen: "altbayerische Familie Brunner, Verbindung zum Kloster Indersdorf"
+  ziehbrunnen_nachweisbar_ab: "15. Jahrhundert"
+GUELTIG_AB: 1967
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 309-karlsfeld/004
-ENTITÄT: gemeindewappen
-QUELLE: https://www.karlsfeld.de/Ortsgeschichte.n25.html | Gemeinde-Webseite
+ENTITÄT: ortsteil
+BEZEICHNUNG: Rothschwaige
+FACETTE: LAGE | GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
 EIGENSCHAFTEN:
-  beschreibung: Gespalten von Grün und Gold; vorne ein silberner Rohrstängel mit zwei Blättern, hinten ein überdachter Ziehbrunnen mit Eimer und Kette
-  beschluss_gemeinderrat: 17. Oktober 1958
-  genehmigung_staat: 30. Oktober 1967
-  genehmigt_durch: Bayerisches Innenministerium
-  bedeutung_rohrstängel: Darstellung der früheren geographischen Situation der Gemarkung Karlsfeld; Mooskolben aus Moosgründen
-  bedeutung_ziehbrunnen: Hinweis auf Geschichte; Wappenbild der altbayerischen Familie Brunner; Beziehungen zwischen Kloster Indersdorf und Karlsfelder Gebiet
-  brunner_familie_verbindung: Verschiedene Pröpste des Klosters Indersdorf stammten aus dieser Familie
-  brunner_nachweise_seit: 15. Jahrhundert
-GUELTIG_AB: 1967
+  siedlungstyp: "Dorf"
+  lage: "Norden Karlsfelds"
+  urkundlich_erwaehnt_seit: "12. Jahrhundert"
+  urkundlich_erwaehnt_beschreibung: "ältester Ortsteil"
+  uebereigungsjahr: "12. Jahrhundert"
+  uebereignung_von: "Grafen von Dachau"
+  uebereignung_zu: "Kloster Indersdorf"
+  bedeutung_fuer_ort: "einzige vor 1802 besiedelte Stelle"
+  superlativ: "älteste Besiedlung im Gemeindegebiet, ins Mittelalter zurückreichend"
+GUELTIG_AB: 1200
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 309-karlsfeld/005
 ENTITÄT: ortsteil
-BEZEICHNUNG: Rothschwaige
-ORTSTEIL_BEZUG: Rothschwaige
-QUELLE: https://www.karlsfeld.de/Ortsgeschichte.n25.html | Gemeinde-Webseite
+BEZEICHNUNG: Obergrashof
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
 EIGENSCHAFTEN:
-  ersterwähnung: 12. Jahrhundert
-  fruehe_eigentuemer: Grafen von Dachau
-  besitz_uebergabe_an: Kloster Indersdorf
-  typ: Schwaiige (Viehhof)
-  beschreibung: Ansiedlung mit bis ins Mittelalter zurückreichender Geschichte, einziger besiedelt Bereich auf Gemeindegebiet für lange Zeit
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  siedlungstyp: "Dorf"
+  lage: "Nordosten an Bundesstraße 471"
+GUELTIG_AB: 1802
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
 ---
 ID: 309-karlsfeld/006
 ENTITÄT: ortsteil
-BEZEICHNUNG: Rothschwaige
-ORTSTEIL_BEZUG: Rothschwaige
+BEZEICHNUNG: Waldschwaige
+FACETTE: LAGE
 QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
 EIGENSCHAFTEN:
-  ersterwähnung: 12. Jahrhundert
-  superlativ: älteste Ortsteil der Gemeinde Karlsfeld
-  siedlung_typ: Dorf
-  lage: im Norden Karlsfelds
-VERTRAUEN_EXTRAKTION: 0.9
+  siedlungstyp: "Weiler"
+  lage: "Westen Karlsfelds"
+GUELTIG_AB: 1802
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
 ---
 ID: 309-karlsfeld/007
-ENTITÄT: ortsteil
-BEZEICHNUNG: Obergrashof
-ORTSTEIL_BEZUG: Obergrashof
+ENTITÄT: badeanstalt
+BEZEICHNUNG: Karlsfelder See
+FACETTE: LAGE | FREIZEIT
 QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
 EIGENSCHAFTEN:
-  siedlung_typ: Dorf
-  lage: im Nordosten an der Bundesstraße 471
-VERTRAUEN_EXTRAKTION: 0.95
+  entstehung_grund: "Kiesabbau für Rangierbahnhof Moosach"
+  entstehung_jahr_anfang: 1940
+  nutzung_1945_1968: "US-Armee als Truppenübungsgelände für Schwimmpanzer"
+  umbau_freizeit_jahre: "1971-1976"
+  umbau_ergebnis: "Freizeit- und Erholungsgelände mit Badesee"
+  laenge_nord_sued_m: 980
+  breite_durchschnitt_m: 250
+  liegewiese_hektar: 17
+  spazier_fahrradwege_km: 4.75
+  tagesbesucher_max: 20000
+  tagesbesucher_max_jahreszeit: "Badesaison"
+  nebenanlagen: ["Feuchtbiotop", "Schallweiher"]
+  bedeutung_fuer_ort: "Freizeits- und Erholungszentrum"
+GUELTIG_AB: 1976
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 309-karlsfeld/008
-ENTITÄT: ortsteil
-BEZEICHNUNG: Waldschwaige
-ORTSTEIL_BEZUG: Waldschwaige
+ENTITÄT: badeanstalt
+BEZEICHNUNG: Hallenbad Karlsfeld
+FACETTE: FREIZEIT | ALLTAG
 QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
 EIGENSCHAFTEN:
-  siedlung_typ: Weiler
-  lage: im Westen Karlsfelds
-VERTRAUEN_EXTRAKTION: 0.95
+  lage: "Südbereich des Karlsfelder Sees"
+  lage_detail: "neben TSV Eintracht Karlsfeld e.V."
+  status_ab_gemeinderatsbeschluss: "wird nach Leerstand abgerissen"
+  abriss_jahr: 2026
+GUELTIG_BIS: 2026
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 309-karlsfeld/009
-ENTITÄT: fluss
-BEZEICHNUNG: Würm
+ENTITÄT: see
+BEZEICHNUNG: Waldschwaigsee
+FACETTE: LAGE | FREIZEIT
 QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
 EIGENSCHAFTEN:
-  verlauf: fließt durch Karlsfeld
-  entwässerung: entwässert Starnberger See
-  muendung: fließt nördlich von Karlsfeld der Amper zu
+  flaeche_hektar: 11
+  flaeche_genauigkeit: "ca."
+  lage: "Nordwesten Karlsfelds in Mooslandschaft"
+  entstehung_grund: "Kiesgrube für Bau Bundesstraße 471"
+  entstehung_jahr: 1971
+  teil_von_landschaft: "Langwieder Moos (Teil des Dachauer Mooses)"
+  insel_vorhanden: true
+  insel_schutzstatus_seit: 1975
+  insel_charakter: "romantisch"
+GUELTIG_AB: 1971
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 309-karlsfeld/010
-ENTITÄT: see
-BEZEICHNUNG: Karlsfelder See
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  ursprung: Kiesgrubenentsorgung für Rangierbahnhof Moosach Anfang der 1940er Jahre
-  ursprung_prozess: Grube füllte sich allmählich mit Grundwasser
-  nachkriegsnutzung: 1945-1968 durch US-Armee als Truppenübungsgelände für Schwimmpanzer
-  umwandlung_zeitraum: 1971-1976
-  umwandlung_zu: Freizeit- und Erholungsgelände mit Badesee
-  laenge_nord_sued: 980 Meter
-  breite_durchschnitt: ca. 250 Meter
-  liegefläche: ca. 17 Hektar Liegewiese mit Baumbestand
-  wege_spazier_fahrrad: 4,75 Kilometer
-  gastaetten: 2 mit Biergarten
-  beachvolleyballfelder: 2
-  tischtennisplatten: über 20
-  weitere_einrichtungen: mehrere Kinderspielplätze, Grillgelegenheiten
-  besucher_badesaison_täglich: bis zu 20000
-  angrenzend_natur: Feuchtbiotop, Schallweiher
-  hallenbad_abriss: 2026
-GUELTIG_AB: 1971
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 309-karlsfeld/011
-ENTITÄT: see
-BEZEICHNUNG: Waldschwaigsee
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  groesse_ha: ca. 11
-  ursprung: 1971 aus Kiesgrube entstanden
-  grund_kiesabbau: Kies für Bundesstraße 471 benötigt
-  teil_von: Langwieder Moos (Teilbereich des Dachauer Mooses)
-  insel_schutz_seit: 1975 unter Landschaftsschutz
-  beschreibung_insel: verleiht dem See romantisches Flair
-  lage: Nordwesten Karlsfelds in Mooslandschaft
-GUELTIG_AB: 1971
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 309-karlsfeld/012
-ENTITÄT: see
-BEZEICHNUNG: Schallweiher
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  typ: kleinerer Baggersee
-  lage: unmittelbar nordwestlich des Karlsfelder Sees
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 309-karlsfeld/013
-ENTITÄT: see
-BEZEICHNUNG: Mückensee
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  lage: nördlich des Waldschwaigsee, direkt am Schwarzhölzl
-VERTRAUEN_EXTRAKTION: 0.75
----
-ID: 309-karlsfeld/014
-ENTITÄT: see
-BEZEICHNUNG: Eichinger Weiher
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  typ: kleiner, naturbelassener Grundwassersee
-  lage: direkt an der alten Würm an südlicher Grenze Karlsfelds
-  ursprung: 1936 zur Kiesentnahme für die BMW ausgebaggert
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 309-karlsfeld/015
-ENTITÄT: see
-BEZEICHNUNG: Schwaigerbachweiher
-ORTSTEIL_BEZUG: Rothschwaige
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  typ: kleiner Weiher
-  lage: Gemeindeteil Rothschwaige
-  schutzstatus: Teil des geschützten Landschaftsbestandteils "Schwaigerbachweiher mit Obstgarten und Auwaldresten zwischen Münchner Straße und Würm in Karlsfeld, Gemeindeteil Rothschwaige"
-  schutzflaeche_ha: ca. 1.75
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 309-karlsfeld/016
-ENTITÄT: park
-BEZEICHNUNG: Prinzenpark
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  groesse_ha: 30
-  lage: in Karlsfeld
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 309-karlsfeld/017
-ENTITÄT: institution_bildung
-BEZEICHNUNG: Musikschule Karlsfeld
-QUELLE: https://www.karlsfeld.de/musikschule-chronik | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  typ: Musikschule
-  gruendungsjahr: ca. 1972
-  adresse: 85757 Karlsfeld
-  telefon: 08131 9009-45
-  website: http://www.musikschule-karlsfeld.de
-GUELTIG_AB: 1972
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 309-karlsfeld/018
-ENTITÄT: institution_bildung
-BEZEICHNUNG: Musikschule Karlsfeld e.V.
-QUELLE: https://www.karlsfeld.de/musikschule-chronik | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  vorform: gemeindliche GmbH unter Leitung von Bürgermeister Stefan Kolbe
-  vorform_dauer: 10 Jahre (ca. 2002-2012)
-  rechtsform_seit_2012: gemeinnütziger Verein
-  fusion_2022: mit Karlsfelder Musikstudio von Monika Fuchs-Warmhold
-  vorsitzender: Dr. Andreas Froschmayer
-GUELTIG_AB: 2012
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 309-karlsfeld/019
-ENTITÄT: veranstaltung
-BEZEICHNUNG: Karlsfelder Musiktage
-QUELLE: https://www.karlsfeld.de/musikschule-chronik | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  typ: traditionelle Musikveranstaltung
-  jahreszeit: Sommer
-  zeitraum_durchfuehrung: erste 30 Jahre der Musikschule (ca. 1972-2002)
-GUELTIG_BIS: 2002
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 309-karlsfeld/020
-ENTITÄT: veranstaltung
-BEZEICHNUNG: Tag der Hausmusik
-QUELLE: https://www.karlsfeld.de/musikschule-chronik | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  typ: Musikveranstaltung
-  jahreszeit: Herbst
-  zeitraum_durchfuehrung: erste 30 Jahre der Musikschule (ca. 1972-2002)
-GUELTIG_BIS: 2002
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 309-karlsfeld/021
-ENTITÄT: museum
-BEZEICHNUNG: Heimatmuseum Karlsfeld
-QUELLE: https://www.karlsfeld.de/heimatmuseum | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  typ: eingetragener gemeinnütziger Verein
-  gruendung: 1995
-  eroeffnung: 2003
-  anfangsstandort: Münchner Str. 187
-  jetziger_standort: Altes Rathaus, Gartenstraße 6, 85757 Karlsfeld
-  management: ehrenamtliche Vereinsmitglieder
-  vorsitzender: Josef Pscherer
-  telefon: 08131 91380
-  website: www.heimatmuseum-karlsfeld.de
-  email: info@heimatmuseum-karlsfeld.de
-  oeffnungszeiten: 1. und 3. Sonntag im Monat von 14:00 bis 17:00 Uhr
-  eintritt_erwachsene_euro: 2.00
-  eintritt_kinder_euro: 0.50
-  eintritt_mitglieder: frei
-  mitgliedsbeitrag_jahresminimum_euro: 25.00
-  sammelschwerpunkt: 200jährige Geschichte von Karlsfeld; Herkunft, Vertreibung und Integration von Karlsfelder Bürgern
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 309-karlsfeld/022
-ENTITÄT: gebaeude
-BEZEICHNUNG: Altes Rathaus
-QUELLE: https://www.karlsfeld.de/heimatmuseum | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  adresse: Gartenstraße 6, 85757 Karlsfeld
-  aktuelle_nutzung: Heimatmuseum
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 309-karlsfeld/023
-ENTITÄT: kirchengemeinde
-BEZEICHNUNG: St. Anna
-QUELLE: https://www.karlsfeld.de/Angebote-der-Kirchen.n75.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  konfession: katholisch
-  typ: Pfarrgemeinde
-  angebote_kinder_jugend: Gruppenstunden, offene Spielnachmittage, Jugendpartys, Freizeitfahrten
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 309-karlsfeld/024
-ENTITÄT: kirchengemeinde
-BEZEICHNUNG: St. Josef
-QUELLE: https://www.karlsfeld.de/Angebote-der-Kirchen.n75.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  konfession: katholisch
-  typ: Pfarrgemeinde
-  angebote_kinder_jugend: Gruppenstunden, offene Spielnachmittage, Jugendpartys, Freizeitfahrten
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 309-karlsfeld/025
-ENTITÄT: kirchengemeinde
-BEZEICHNUNG: Evangelische Korneliuskirche
-QUELLE: https://www.karlsfeld.de/Angebote-der-Kirchen.n75.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  konfession: evangelisch
-  typ: Kirchengemeinde
-  angebote_kinder_jugend: Gruppenstunden, offene Spielnachmittage, Jugendpartys, Freizeitfahrten
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 309-karlsfeld/026
-ENTITÄT: kirche
-BEZEICHNUNG: St. Anna
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  konfession: katholisch
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 309-karlsfeld/027
-ENTITÄT: kirche
-BEZEICHNUNG: Ludlkapelle
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  konfession: katholisch
-  alternativname: St. Maria und Josef
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 309-karlsfeld/028
-ENTITÄT: christliche_gemeinde
-BEZEICHNUNG: christliche Gemeinde Karlsfeld
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  typ: christliche Gemeinde
-VERTRAUEN_EXTRAKTION: 0.75
----
-ID: 309-karlsfeld/029
-ENTITÄT: kirche
-BEZEICHNUNG: Evangelische Korneliuskirche
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  konfession: evangelisch
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 309-karlsfeld/030
-ENTITÄT: buegermeister
-BEZEICHNUNG: Christian Bieberle
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  partei: CSU
-  amt: Erster Bürgermeister
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 309-karlsfeld/031
-ENTITÄT: buegermeister
-BEZEICHNUNG: Bruno Danzer
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  geburts_todesjahr: 1924-2016
-  amtszeitraum: 1960-1990
-  titel: 1. Bürgermeister
-  ehrung: Ehrenbürger
-GUELTIG_AB: 1960
-GUELTIG_BIS: 1990
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 309-karlsfeld/032
-ENTITÄT: buegermeister
-BEZEICHNUNG: Fritz Nustede
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  geburtsjahr: 1939
-  amtszeitraum: 1990-2008
-  titel: 1. Bürgermeister
-  ehrung: Ehrenbürger
-GUELTIG_AB: 1990
-GUELTIG_BIS: 2008
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
----
-ID: 309-karlsfeld/033
-ENTITÄT: buegermeister
-BEZEICHNUNG: Stefan Kolbe
-QUELLE: https://www.karlsfeld.de/musikschule-chronik | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  titel: Bürgermeister
-  verantwortung_zeitraum: 10 Jahre als Leiter gemeindliche GmbH Musikschule (ca. 2002-2012)
-GUELTIG_AB: 2002
-GUELTIG_BIS: 2012
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.7
----
-ID: 309-karlsfeld/034
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Herbert Märkl
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  geburtsort_oder_bezug: Sohn von Karlsfeld
-  geburtsjahr: 1941
-  beruf: Verfahrensingenieur und Hochschullehrer
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 309-karlsfeld/035
-ENTITÄT: veranstaltung
+ENTITÄT: fest
 BEZEICHNUNG: Siedlerfest
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
+FACETTE: FREIZEIT | GESCHICHTE
+QUELLE: https://www.karlsfeld.de/siedlerfest | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gruendung: 1957
-  organisator: Siedlergemeinschaft Karlsfeld-Nord
+  bestand_seit: 1957
+  gründer: "Siedlergemeinschaft Karlsfeld-Nord"
+  gründer_gruendungsjahr: 1956
   dauer_tage: 10
-  frequenz: jährlich
-  historischer_name: Siedler- und Seefest (1968-2016, nach Umzug zum Karlsfelder See)
+  jahreszeit: "Anfang Juli"
+  ortsname_ursprünglich: "Siedler-Sommerfest"
+  ortsname_ab_1968: "Siedler- und Seefest"
+  ortsname_aktuell: "Karlsfelder Siedlerfest"
+  festplatz_ursprünglich: "Wögerwiese beim Neuwirt"
+  festplatz_ab_1962: "Ludl-Wiese"
+  festplatz_aktuell: "Karlsfelder Badesee"
+  festplatz_wechsel_zu_see: 1968
+  dauer_ursprung_tage: 1
+  dauer_ab_1967_tage: 8
+  festwirt_seit_1969: "Josef Brandl"
+  festwirt_aktuell_seit: 2017
+  festwirt_aktuell_familie: "Familie Brandl"
+  festwirt_besonderheit: "einer der letzten reisenden Festzeltbetriebe Deutschlands"
+  feuerwerk_tradition: true
+  feuerwerk_erster_miniaturpyrotech: 1967
+  feuerwerk_ab_1972_ort: "Seeberg"
+  besucher_tausende_jaehrlich: "Zehntausende"
+  bedeutung_fuer_ort: "weit über die regionalen Grenzen hinaus bekannt"
 GUELTIG_AB: 1957
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 309-karlsfeld/036
-ENTITÄT: veranstaltung
+ID: 309-karlsfeld/011
+ENTITÄT: museum
+BEZEICHNUNG: Heimatmuseum Karlsfeld
+FACETTE: KULTUR | FREIZEIT
+QUELLE: https://www.karlsfeld.de/heimatmuseum | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  verein_gruendungsjahr: 1995
+  eroffnungsjahr: 2003
+  anfangsstandort: "Münchner Str. 187"
+  aktuellerstandort: "Altes Rathaus, Gartenstraße 6"
+  thema: "200 Jahre Geschichte von Karlsfeld, Herkunft, Vertreibung und Integration von Bürgern"
+  betrieb_ehrenamtlich: true
+  vorsitzender: "Josef Pscherer"
+  besucher_oeffnungszeiten: "1. und 3. Sonntag, 14:00-17:00"
+  bedeutung_fuer_ort: "fördert Identifizierung und Integration von Bürgern"
+GUELTIG_AB: 2003
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 309-karlsfeld/012
+ENTITÄT: radweg
+BEZEICHNUNG: Räuber-Kneißl-Radweg
+FACETTE: FREIZEIT | LAGE
+QUELLE: https://www.karlsfeld.de/Radwegenetz.n119.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bestand_seit: 2020
+  kategorie: "Touristen-Attraktion im Münchner Westen"
+  laenge_km: 100
+  laenge_genauigkeit: "über"
+  streckenabschnitte: 4
+  rastplaetze_anzahl: 9
+  rastplaetze_besonderheit: "mit Informationen zum Namensgeber"
+  gemeinden_beteiligt: "WestAllianz München"
+  namensgeber: "Räuber Mathias Kneißl"
+  bedeutung_fuer_ort: "neue Touristen-Attraktion"
+GUELTIG_AB: 2020
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 309-karlsfeld/013
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Musikschule Karlsfeld
+FACETTE: KULTUR | ALLTAG
+QUELLE: https://www.karlsfeld.de/musikschule-chronik | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bestand_seit: 1972
+  jubilaeum_50_jahre: 2022
+  rechtsform_phase1: "traditionell"
+  rechtsform_phase1_jahre: "1972-2001"
+  rechtsform_phase1_veranstaltungen: ["Karlsfelder Musiktage (Sommer)", "Tag der Hausmusik (Herbst)"]
+  rechtsform_phase2: "gemeindliche GmbH"
+  rechtsform_phase2_jahre: "2001-2012"
+  rechtsform_phase2_leiter: "Stefan Kolbe"
+  rechtsform_phase3: "gemeinnütziger Verein"
+  rechtsform_phase3_name: "Musikschule Karlsfeld e.V."
+  rechtsform_phase3_start: 2012
+  rechtsform_phase4_ereignis: "Fusion mit Karlsfelder Musikstudio von Monika Fuchs-Warmhold"
+  rechtsform_phase4_start: 2022
+GUELTIG_AB: 1972
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 309-karlsfeld/014
+ENTITÄT: sportevent
 BEZEICHNUNG: Karlsfelder Triathlon
+FACETTE: FREIZEIT
 QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
 EIGENSCHAFTEN:
-  gruendung: 1984
-  frequenz: jährlich
-  ursprungsort: Regattastrecke (benachbart)
-  jetziger_ort: Karlsfelder See
-  teilnehmerzahl: über 1000
-  superlativ: einer der größten und ältesten Triathlon-Veranstaltungen in Bayern
+  bestand_seit: 1984
+  jaehrlich_durchfuehrt: true
+  anfangsort: "Regattastrecke"
+  aktueller_ort: "Karlsfelder See"
+  teilnehmer_anzahl: 1000
+  teilnehmer_genauigkeit: "über"
+  superlativ: "größte und älteste Triathlon-Veranstaltungen in Bayern"
 GUELTIG_AB: 1984
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 309-karlsfeld/037
-ENTITÄT: unternehmen
-BEZEICHNUNG: MAN Truck & Bus AG
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  lage: direkt angrenzend an Karlsfeld (im Münchener Gebiet)
-  bedeutung: bietet vielen Karlsfeldern nahen Arbeitsplatz
-  nebenstellen: Werkstatt, Archiv, Betriebskindergarten
-  eigenschaft: wichtiger Arbeitgeber
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 309-karlsfeld/038
-ENTITÄT: unternehmen
-BEZEICHNUNG: MTU Aero Engines
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
+ID: 309-karlsfeld/015
+ENTITÄT: markt
+BEZEICHNUNG: Karlsfelder Wochenmarkt
+FACETTE: ALLTAG | FREIZEIT
+QUELLE: https://www.karlsfeld.de/Karlsfelder-Wochenmarkt.n288.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: direkt angrenzend an Karlsfeld (im Münchener Gebiet)
-  bedeutung: bietet vielen Karlsfeldern nahen Arbeitsplatz
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 309-karlsfeld/039
-ENTITÄT: unternehmen
-BEZEICHNUNG: Logwin
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  typ: Spedition (logistics company)
-  lage: Gewerbepark Osten Karlsfeld
-  vorgaengerfirmen: Kraftverkehr Bayern, Südkraft
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 309-karlsfeld/040
-ENTITÄT: unternehmen
-BEZEICHNUNG: Artdeco Cosmetic GmbH
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  lage: Gewerbepark Osten Karlsfeld
-  branche: Kosmetikherstellung
-  groesse: einer der größten Kosmetikherstellung in Deutschland
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 309-karlsfeld/041
-ENTITÄT: infrastruktur_verkehr
-BEZEICHNUNG: Bundesstraße 304
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  alternativname: Münchner Straße
-  lage: durch Hauptort Karlsfeld
-  verbindung: München mit Dachau
-  tagesverkehr_fahrzeuge: durchschnittlich 35550
-  superlativ: stärkstbefahrene Straße des Landkreises Dachau
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 309-karlsfeld/042
-ENTITÄT: infrastruktur_verkehr
-BEZEICHNUNG: Autobahnring A 99
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  lage: südlich von Karlsfeld
-  anschlussstelle: München-Ludwigsfeld
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 309-karlsfeld/043
-ENTITÄT: infrastruktur_verkehr
-BEZEICHNUNG: Bahnstrecke München–Treuchtlingen
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  s_bahn_station: S2 Karlsfeld
-  tariflicher_ort: Grenze MVV Zone M und 1
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 309-karlsfeld/044
-ENTITÄT: infrastruktur_verkehr
-BEZEICHNUNG: Bahnstromumformerwerk Karlsfeld
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  lage: Standort in Karlsfeld
-  leistung_mw: 100
-  besonderheit: liegt nicht an einer Bahnlinie
-VERTRAUEN_EXTRAKTION: 0.9
----
-ID: 309-karlsfeld/045
-ENTITÄT: institution_bildung
-BEZEICHNUNG: Fachoberschule Karlsfeld
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  lage: gegenüber Bahnhof Karlsfeld, im Gewerbegebiet am Prinzenpark
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 309-karlsfeld/046
-ENTITÄT: institution_bildung
-BEZEICHNUNG: Gymnasium Karlsfeld
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  eroeffnung: Herbst 2025
-GUELTIG_AB: 2025
+  bestand_seit: 2023
+  bestand_erstart_datum: "3. März 2023"
+  zeitpunkt: "jeden Freitag"
+  uhrzeit_von: 13.0
+  uhrzeit_bis: 18.0
+  uhrzeit_einheit: "Uhr"
+  lage: "Bruno-Danzer-Platz, Neue Mitte"
+GUELTIG_AB: 2023
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 309-karlsfeld/047
-ENTITÄT: institution_bildung
-BEZEICHNUNG: Schulzentrum Krenmoosstraße
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
+ID: 309-karlsfeld/016
+ENTITÄT: infrastruktur
+BEZEICHNUNG: E-Bike Ladestation
+FACETTE: INFRA | ALLTAG
+QUELLE: https://www.karlsfeld.de/Radwegenetz.n119.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einrichtungen: Grundschule, Mittelschule, Kindergärten, Hort, Volkshochschule Karlsfeld
+  bestand_seit: 2017
+  bestand_errichtung_datum: "1. Mai 2017"
+  lage: "Bruno-Danzer-Platz, Neue Mitte"
+  lage_adresse: "An der Wögerwiese 1, bei ALDI"
+  ladefaecher_anzahl: 3
+  nutzung_gebuehrenfrei: true
+  wlan_zugang: true
+  wlan_betreiber: "Stadtwerke München"
+  initiierung_grund: "Verkehrsentwicklungsplan der Gemeinde, Anreiz für E-Bike-Nutzung"
+  bedeutung_fuer_ort: "moderne Mobilitätsinfrastruktur"
+GUELTIG_AB: 2017
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 309-karlsfeld/048
-ENTITÄT: institution_bildung
-BEZEICHNUNG: Verbandsgrundschule München-Karlsfeld
+ID: 309-karlsfeld/017
+ENTITÄT: infrastruktur
+BEZEICHNUNG: S-Bahn Station Karlsfeld
+FACETTE: INFRA
 QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
 EIGENSCHAFTEN:
-  lage: westlicher Ortsbereich nahe S-Bahnhof
+  bahn_linie: "S2"
+  strecke: "München–Treuchtlingen"
+  lage_grenzgebiet: "Grenze München-Karlsfeld"
+  tarifzone_einteilung: "Grenze Zone M und 1 des MVV"
+  verkehrsanbindung: ["Dachau", "Moosach", "Feldmoching", "Pasing"]
+  bedeutung_fuer_ort: "wichtigste Anbindung an Münchner Schnellbahnnetz"
+GUELTIG_AB: 1900
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 309-karlsfeld/018
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Gymnasium Karlsfeld
+FACETTE: INFRA | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
+EIGENSCHAFTEN:
+  eroffnung: "Herbst 2025"
+  errichtung_grund: "Erweiterung des Bildungsangebots"
+GUELTIG_AB: 2025
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.8
 ---
-ID: 309-karlsfeld/049
-ENTITÄT: einrichtung
+ID: 309-karlsfeld/019
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Fachoberschule Karlsfeld
+FACETTE: INFRA | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
+EIGENSCHAFTEN:
+  lage: "Gegenüber Bahnhof Karlsfeld, Gewerbegebiet am Prinzenpark"
+GUELTIG_AB: 2000
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 309-karlsfeld/020
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Prinzenpark West
+FACETTE: INFRA | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "Technologie- und Gewerbpark"
+  lage: "unmittelbar am Karlsfelder S-Bahnhof"
+  entwicklung_status: "im Aufbau"
+  flaeche_areal_qm: 50000
+  nutzflaeche_qm: 70000
+  nutzflaeche_auf_baufelder: 5
+  geplante_nutzungen: ["Bürostandort", "Einzelhandel", "Gastronomie", "Hotel", "betreutes Wohnen"]
+GUELTIG_AB: 2015
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 309-karlsfeld/021
+ENTITÄT: infrastruktur
 BEZEICHNUNG: Gesundheitszentrum Karlsfeld
+FACETTE: INFRA | ALLTAG
 QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
 EIGENSCHAFTEN:
-  typ: medizinisches Versorgungszentrum
-  beschreibung: zentral und modern
+  beschreibung: "zentral und modernes Zentrum zur medizinischen Versorgung"
+  bedeutung_fuer_ort: "medizinisches Versorgungszentrum"
+GUELTIG_AB: 2000
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.8
 ---
-ID: 309-karlsfeld/050
-ENTITÄT: sportanlage
-BEZEICHNUNG: TSV Eintracht Karlsfeld
+ID: 309-karlsfeld/022
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Bruno Danzer
+FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
 EIGENSCHAFTEN:
-  lage: Südosten des Karlsfelder Sees
-  einrichtungen: Stadion, Gaststätte, Sporthalle, mehrere Sportplätze
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 309-karlsfeld/051
-ENTITÄT: schwimmanlage
-BEZEICHNUNG: Karlsfelder Hallenbad
-QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
-EIGENSCHAFTEN:
-  lage: Südosten des Badesees
-  abriss_geplant: 2026
-  grund_abriss: nach drei Jahren Leerstand
-GUELTIG_BIS: 2026
+  geburtsjahr: 1924
+  todesjahr: 2016
+  position: "1. Bürgermeister"
+  amtszeit_von: 1960
+  amtszeit_bis: 1990
+  status: "Ehrenbürger"
+GUELTIG_AB: 1960
+GUELTIG_BIS: 1990
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 309-karlsfeld/052
-ENTITÄT: koordinationsgremium
-BEZEICHNUNG: Westallianz
+ID: 309-karlsfeld/023
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Fritz Nustede
+FACETTE: POLITIK
 QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
 EIGENSCHAFTEN:
-  mitglied_karlsfeld_seit: Februar 2011
-  beschreibung: Koordinationsgremium von sechs Gemeinden
-  gemeinschaften: entlang der Autobahn A 8 von München nach Augsburg
-  mitgliederzahl: 6
-GUELTIG_AB: 2011
+  geburtsjahr: 1939
+  position: "1. Bürgermeister"
+  amtszeit_von: 1990
+  amtszeit_bis: 2008
+  status: "Ehrenbürger"
+GUELTIG_AB: 1990
+GUELTIG_BIS: 2008
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 309-karlsfeld/024
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Christian Bieberle
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
+EIGENSCHAFTEN:
+  position: "Erster Bürgermeister (aktuell)"
+  partei: "CSU"
+GUELTIG_AB: 2008
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 309-karlsfeld/025
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Stefan Kolbe
+FACETTE: POLITIK
+QUELLE: https://www.karlsfeld.de/siedlerfest | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  position: "Bürgermeister"
+  musikschule_leitung: "2001-2012 Leiter der Musikschule GmbH"
+GUELTIG_AB: 2001
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 309-karlsfeld/026
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Herbert Märkl
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1941
+  profession: "Verfahrensingenieur und Hochschullehrer"
+  status: "Sohn der Gemeinde"
+GUELTIG_AB: 1941
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 309-karlsfeld/027
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Muro Lucano
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
+EIGENSCHAFTEN:
+  land: "Italien"
+  partnerschaftsart: "Gemeindepartnerschaft"
+GUELTIG_AB: 1900
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+---
+ID: 309-karlsfeld/028
+ENTITÄT: wasserlauf
+BEZEICHNUNG: Würm
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
+EIGENSCHAFTEN:
+  funktion: "entwässert Starnberger See"
+  verlauf_durch_karlsfeld: true
+  verlauf_besonderheit: "bei südlicher Grenze teilt sich in Würm (Richtung Norden) und Würmkanal (Richtung Osten)"
+  ufergestaltung: "Grünstreifen mit Baumbestand und Uferweg"
+  nutzung: "Fußgänger und Fahrradfahrer"
+GUELTIG_AB: 1000
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 ---
-ID: 309-karlsfeld/053
-ENTITÄT: partnergemeinde
-BEZEICHNUNG: Muro Lucano
+ID: 309-karlsfeld/029
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Würmkanal
+FACETTE: INFRA
 QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
 EIGENSCHAFTEN:
-  land: Italien
-  partnerschaft_mit: Karlsfeld
+  beschreibung: "Abzweigung der Würm"
+  richtung: "Osten (Grenze zu München)"
+  kanalsystem: "Teil des Nordmünchner Kanalsystems"
+  ufergestaltung: "Grünstreifen mit Baumbestand und Uferweg"
+GUELTIG_AB: 1900
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 309-karlsfeld/030
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesstraße 304
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
+EIGENSCHAFTEN:
+  streckenname: "Münchner Straße"
+  verbindung: "München mit Dachau"
+  verkehrsaufkommen_fahrzeuge_tgl: 35550
+  rang_starkste_strasse_landkreis: "stärkstbefahrene Straße des Landkreises"
+GUELTIG_AB: 1900
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 309-karlsfeld/031
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Breitbandnetz Karlsfeld
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
+EIGENSCHAFTEN:
+  netzqualitaet: "hervorragend"
+  technologie: "Vectoring"
+  download_min_mbit_s: 50
+  download_max_mbit_s: 100
+  upload_min_mbit_s: 10
+  upload_max_mbit_s: 40
+  flaechen_abdeckung: "praktisch im gesamten Gemeindegebiet"
+GUELTIG_AB: 2015
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 309-karlsfeld/032
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Radwegenetz Karlsfeld
+FACETTE: INFRA | FREIZEIT
+QUELLE: https://www.karlsfeld.de/Radwegenetz.n119.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  umfangreich: true
+  erstellter_verein: "Erholungsflächenverein"
+  vernetzung_ziele: ["Karlsfelder See", "Waldschwaigsee", "Würm nach Dachau", "Würmkanal nach Oberschleißheim", "Schwarzhölzl", "Allacher Lohe"]
+  radweg_spezial: ["Würmtalradweg", "Fahrradhauptroute Querverbindung Würmkanal", "Räuber-Kneißl-Radweg"]
+  bedeutung_fuer_ort: "wichtiges Freizeit- und Verkehrsnetz"
+GUELTIG_AB: 1980
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 309-karlsfeld/033
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Westallianz München
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Karlsfeld | Wikipedia
+EIGENSCHAFTEN:
+  gliederung_typ: "Koordinationsgremium"
+  gemeinden_anzahl: 6
+  gemeinden_lage: "entlang Autobahn A8 München-Augsburg"
+  karlsfeld_beitritt: 2011
+  karlsfeld_beitritt_monat: "Februar"
+  bedeutung_fuer_ort: "überörtliche Vernetzung und Kooperation"
+GUELTIG_AB: 2011
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85

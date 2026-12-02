@@ -1,0 +1,51 @@
+{
+ "stufe": "stufe2-portraet",
+ "ort": "568-ettenheim",
+ "prompt": "prompt-stufe2-v0.1.txt",
+ "modell_wunsch": "claude-opus-5-5",
+ "modelle": [
+  "claude-opus-5-5",
+  "claude-haiku-4-5-20251001"
+ ],
+ "eingabe_zeichen": 16621,
+ "token_ein": 352583,
+ "token_aus": 9980,
+ "usage": {
+  "input_tokens": 18,
+  "cache_creation_input_tokens": 42154,
+  "cache_read_input_tokens": 310411,
+  "output_tokens": 9980,
+  "output_tokens_details": {
+   "thinking_tokens": 4204
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 42154,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 5791,
+    "cache_read_input_tokens": 47522,
+    "cache_creation_input_tokens": 1534,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1534
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "kosten_usd": 1.0048962000000001,
+ "sekunden": 116,
+ "fehler": false,
+ "zeit": "2026-12-02T03:18:27"
+}

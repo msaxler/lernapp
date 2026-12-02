@@ -1,18 +1,43 @@
 ENTITÄT: ort
-BEZEICHNUNG: Dachau
+FACETTE: LAGE
+QUELLE: https://www.dachau.de/stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bundesland: Bayern
+  regierungsbezirk: Oberbayern
+  landkreis: Dachau
+  lage: nordwestlich von München, an der Amper
+  gesamtflaeche: 34,96 km²
+  hoechster_punkt: 519,4 m (Schloss Dachau)
+  niedrigster_punkt: 472,9 m (Zentralkläranlage)
+  postleitzahl: 85221
+  telefonvorwahl: 08131
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+
+---
+
+ENTITÄT: ort
+FACETTE: POLITIK
+QUELLE: https://www.dachau.de/stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bevoelkerung: 48361 (Januar 2023)
+  status_seit: 1. Februar 1973
+  status: Große Kreisstadt
+  oberbuergermeister: Florian Hartmann (SPD)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+FACETTE: GESCHICHTE
 QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  erste_urkundliche_erwähnung_datum: 15. August 805
-  erste_urkundliche_erwähnung_form: Schenkung an Bistum Freising durch Erchana (Edles Geschlecht der Aribonen)
-  ursprüngliche_bezeichnung: Dahauua
-  erstmals_als_markt_genannt: 1270
-  zur_stadt_erhoben_datum: 15. November 1933
-  zur_großen_kreisstadt_erhoben_datum: 1. Februar 1973
-  ist_kreisstadt: true
-  ist_große_kreisstadt: true
-  einwohner: 48000 (ca.)
-  einwohner_aktuell: 48361
-  einwohner_aktuell_datum: Januar 2023
+  erste_urkundliche_erwaehnung: 805
+  grund_erwaehnung: Schenkung durch Erchana an Bistum Freising
+  benannt_nach: vermutlich althochdeutsch "dâha" (Lehm) und "ouwe" (von Wasser umflossenes Land)
+  stadt_erhoben: 15. November 1933
+  grosse_kreisstadt_seit: 1. Februar 1973
 GUELTIG_AB: 805
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
@@ -20,520 +45,791 @@ VERTRAUEN_EXTRAKTION: 0.95
 ---
 
 ENTITÄT: ort
-QUELLE: https://www.dachau.de/stadtportrait/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  bundesland: Bayern
-  regierungsbezirk: Oberbayern
-  landkreis: Dachau
-  lage_geografisch: nordwestlich von München
-  fluss: Amper
-  gesamtfläche: 34.96 km²
-  höchster_punkt: 519.4 m (Schloss Dachau)
-  niedrigster_punkt: 472.9 m (Zentralkläranlage)
-  postleitzahl: 85221
-  telefonvorwahl: 08131
-  oberbürgermeister: Florian Hartmann
-  oberbürgermeister_partei: SPD
-  verwaltungsadresse: Konrad-Adenauer-Straße 2-6
-  verkehrslage_bahn: Bahnstrecke München-Ingolstadt, S-Bahn-Verbindung nach München
-  verkehrslage_autobahn_nähe: A 8 (München-Stuttgart), A 9 (München-Nürnberg), A 92 (München-Deggendorf)
-  entfernung_flughafen_münchen: ca. 30 km
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: stadtviertel
-BEZEICHNUNG: Dachau-Ost
+FACETTE: GESCHICHTE
 QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  grund_entstehung: Zuzug von Heimatvertriebenen aus deutschen Ostgebieten nach Zweitem Weltkrieg
-GUELTIG_AB: 1945
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+  bedeutung_fuer_ort: Kunststadt - ab ca. 1840 Heimat zahlreicher Künstler
+  entwicklung: Malerkolonie neben Worpswede bedeutendste in Deutschland außerhalb großer Städte
+  verkaendigung_um_1900: jeder zehnte Passant auf Dachauer Straßen war ein Maler
+  status: bedeutende deutsche Malerkolonie
+GUELTIG_AB: 1840
+GUELTIG_BIS: 1914
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: schloss
-BEZEICHNUNG: Schloss Dachau
-QUELLE: https://www.dachau.de/dachauer-schlosskonzerte/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  frühere_funktion: Sommerresidenz der Wittelsbacher
-  architektur_saal: Renaissancesaal
-  nutzung_aktuell: Austragungsort Dachauer Schlosskonzerte
-  höhe_standort: 519.4 m (höchster Punkt Dachaus)
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: stadtwappen
+ENTITÄT: kunstmaler
+BEZEICHNUNG: Carl Spitzweg
+FACETTE: GESCHICHTE
 QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  hintergrund_farbe: blau
-  element_1_feld: rot
-  element_1_beschreibung: silberner Sporn
-  element_1_herkunft_vermutung_1: möglicherweise Wappen eines Schloßpflegers Hanns der Marschalck (1371-1373)
-  element_1_herkunft_vermutung_2: möglicherweise von Kaiser Ludwig dem Bayer verliehen als Abzeichen der Tapferkeit bei Ampfing (1322)
-  element_2_feld: schwarz
-  element_2_beschreibung: linksgewendeter, rot gekrönter und rot bewehrter goldener Löwe
-  element_2_herkunft: Wappen der Grafen von Dachau
-  element_2_herkunft_anmerkung: Grafen von Dachau verstorben 1178 ohne männliche Nachkommenschaft
-  element_3_feld: silber
-  element_3_beschreibung: blaue Schlange mit roter Zunge
-  element_3_bedeutung: Geschlecht der Visconti
-  element_3_grund: Herzog Ernst heiratete 1396 Elisabetha Visconti und schenkte ihr Dachau als Morgengabe
-IST_VERMUTLICH_AKTUELL: true
+  taetig_in: Dachau
+  bedeutung_fuer_ort: Name mit Stadt verbunden
+IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: gedenkstätte
-BEZEICHNUNG: KZ-Gedenkstätte Dachau
+ENTITÄT: kunstmaler
+BEZEICHNUNG: Max Liebermann
+FACETTE: GESCHICHTE
 QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  bestandteile: Museum und Archiv
-  programm_zeitzeugen: Gespräche mit Zeitzeugen und Überlebenden
-  programm_gedenkveranstaltungen: jährlich
-  programm_symposium: jährliches Zeitgeschichtssymposium
-  programm_führungen: qualifizierte Führungen auf dem Gelände des ehemaligen Schutzhaftlagers
-  programm_jugendliche: Veranstaltungen für Jugendliche aus In- und Ausland
-GUELTIG_AB: 1945
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  taetig_in: Dachau
+  bedeutung_fuer_ort: Name mit Stadt verbunden
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: kunstmaler
+BEZEICHNUNG: Lovis Corinth
+FACETTE: GESCHICHTE
+QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  taetig_in: Dachau
+  bedeutung_fuer_ort: Name mit Stadt verbunden
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: kunstmaler
+BEZEICHNUNG: Ludwig Dill
+FACETTE: GESCHICHTE
+QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  taetig_in: Dachau
+  bedeutung_fuer_ort: Name mit Stadt verbunden
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: kunstmaler
+BEZEICHNUNG: Adolf Hölzel
+FACETTE: GESCHICHTE
+QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  taetig_in: Dachau
+  bedeutung_fuer_ort: Name mit Stadt verbunden
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: kunstmaler
+BEZEICHNUNG: Arthur Langhammer
+FACETTE: GESCHICHTE
+QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  taetig_in: Dachau
+  bedeutung_fuer_ort: Name mit Stadt verbunden
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
 ENTITÄT: konzentrationslager
 BEZEICHNUNG: Konzentrationslager Dachau
+FACETTE: GESCHICHTE
 QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  errichtung: 1933
-  name: von Anfang an Dachau
-  folge_stadt: Schatten über die Stadt, Wandel von angesehener Künstlerstadt zum Symbol menschenverachtenden Terrors des NS-Regimes
-  status: ehemaliges Schutzhaftlager
+  errichtet: 1933
+  bedeutung_fuer_ort: Weltweiter Inbegriff des menschenverachtenden Terrors des NS-Regimes; prägte Identität der Stadt
+  einfluss: Kunstlerstadt wurde weltbekannt durch diese dunkle Geschichte
+  status_heute: Gedenkstätte mit Museum und Archiv
 GUELTIG_AB: 1933
-GUELTIG_BIS: 1945
-IST_VERMUTLICH_AKTUELL: false
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: malerkolonie
+ENTITÄT: museum
+BEZEICHNUNG: KZ-Gedenkstätte Dachau
+FACETTE: FREIZEIT
 QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ort: Dachau
-  zeitraum: 19. Jahrhundert bis ca. 1900
-  grund_gründung: Landschaftsmaler suchten nach Motiven in der Natur und fanden Gefallen an reizvollen Moor- und Sumpflandschaft
-  künstlerische_bedeutung: neben Worpswede bedeutende deutsche Malerkolonie
-  besonderheit_zeit_um_1900: jeder zehnte Passant, dem man auf den Straßen Dachaus begegnete, war ein Maler
-  niedergang: kam mit Ersten Weltkrieg – Dachau verarmte, zählte bald zu Gemeinden mit höchster Arbeitslosigkeit
-GUELTIG_AB: 1800
-GUELTIG_BIS: 1918
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: künstler
-BEZEICHNUNG: Carl Spitzweg
-QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  tätigkeit: Maler
-  verbindung_dachau: Name bis heute mit Stadt verbunden
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: künstler
-BEZEICHNUNG: Max Liebermann
-QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  tätigkeit: Maler
-  verbindung_dachau: Name bis heute mit Stadt verbunden
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: künstler
-BEZEICHNUNG: Lovis Corinth
-QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  tätigkeit: Maler
-  verbindung_dachau: Name bis heute mit Stadt verbunden
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: künstler
-BEZEICHNUNG: Ludwig Dill
-QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  tätigkeit: Maler
-  verbindung_dachau: Name bis heute mit Stadt verbunden
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: künstler
-BEZEICHNUNG: Adolf Hölzel
-QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  tätigkeit: Maler
-  verbindung_dachau: Name bis heute mit Stadt verbunden
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: künstler
-BEZEICHNUNG: Arthur Langhammer
-QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  tätigkeit: Maler
-  verbindung_dachau: Name bis heute mit Stadt verbunden
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Schwedische Belagerung und Plünderung Dachaus
-QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zeitraum_historisch: Dreißigjähriger Krieg
-  beschreibung: Markt wurde belagert und geplündert
-  bedeutung_für_bevölkerung: schlimmste Zeit, die die Bevölkerung erlebte
-GUELTIG_AB: 1618
-GUELTIG_BIS: 1648
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Kämpfe bei Ampfing
-QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  jahr: 1322
-  beteiligte: Bürger von Dachau
-  charakterisierung: Tapferkeit
-  bezug_stadtwappen: möglicherweise Grund für Verleihung des Sporns durch Kaiser Ludwig den Bayer
-GUELTIG_AB: 1322
-GUELTIG_BIS: 1322
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.70
-
----
-
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Erster Weltkrieg – Niedergang Dachaus
-QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  folgen: Dachau verarmte, zählte bald zu Gemeinden mit höchster Arbeitslosigkeit
-  grund_niedergang: Der Krieg brachte Niedergang des Ortes als Künstlerkolonie
-GUELTIG_AB: 1914
-GUELTIG_BIS: 1918
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: historisches_ereignis
-BEZEICHNUNG: Aufnahme von Heimatvertriebenen nach dem Zweiten Weltkrieg
-QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  zeitraum: Nach 1945
-  herkunft: deutsche Ostgebiete
-  folgen: Schneller Anstieg der Einwohnerzahl, Entstehung des neuen Stadtviertels Dachau-Ost
-GUELTIG_AB: 1945
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: publikation
-BEZEICHNUNG: Zeitschrift Amperland
-QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  art: heimatkundliche Fachzeitschrift
-  inhalte: Artikel zu Stadt und Landkreis Dachau
-  verfügbarkeit: online abrufbar
-  website: https://www.zeitschrift-amperland.de/
+  bedeutung_fuer_ort: Lern- und Erinnerungsort; oberste Maxime der Stadt ist es die Erinnerung wach zu halten
+  angebote: Gedenkveranstaltungen, Zeitgeschichtssymposium jährlich, qualifizierte Führungen, Veranstaltungen für Jugendliche
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: veranstaltung
+ENTITÄT: fest_brauchtum
+BEZEICHNUNG: Dachauer Volksfest
+FACETTE: FREIZEIT
+QUELLE: https://www.dachau.de/dachauer-volksfest/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Gesellschaftlicher Höhepunkt des ganzen Jahres; Fest mit echter Tradition
+  ursprung: Pferderennen seit 1652
+  heutige_auspraegung_seit: Ende des 19. Jahrhundert (1887)
+  verband_mit: Tierausstellung; Volksfestschießen, Turnvorführungen, Bierausschank, Musikkapelle
+  standorte_historisch: Zieglerwiese an Münchner Straße (1887-1920), dann Ludwig-Thoma-Wiese seit 1920
+  durchfuehrung_seit: 1946 jährlich im August um Mariä Himmelfahrt
+  dauer: 10 Tage
+  zeit_naechstes: 7.-16. August 2027
+  superlativ: hundert Jahre festkultur seit 1652; 2029 wird das Dachauer Volksfest aufgrund dessen dass es früher nicht jedes Jahr stattfand zum 100. Mal veranstaltet
+  begleitung: Fünf Festzelte mit Blasmusik, Schmankerlstände, Fahrgeschäfte, Festumzug mit Trachtenvereinen
+GUELTIG_AB: 1652
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: fest_brauchtum
+BEZEICHNUNG: Dachauer Christkindlmarkt
+FACETTE: FREIZEIT
+QUELLE: https://www.dachau.de/dachauer-christkindlmarkt/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ort: vor dem Dachauer Rathaus
+  zeit: Dezember (20.11.-23.12.2026)
+  oeffnungszeiten: Mo-Fr 15-20:30 Uhr, Sa+So 12-20:30 Uhr
+  beschreibung: Festlich erleuchtete Holzhütten, weihnachtliches Flair
+  besonderheit: Bayerns größter Adventskalender
+  adventskalender_durchfuehrung: 1.-23. Dezember täglich um 19:00 Uhr Türchen-Öffnung mit Preisverlosung
+  erloes_verwendung: Loses-Verkauf für gemeinnützige Organisationen und Einrichtungen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: fest_brauchtum
+BEZEICHNUNG: Dachauer Schlosskonzerte
+FACETTE: FREIZEIT
+QUELLE: https://www.dachau.de/dachauer-schlosskonzerte/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  seit: 1979
+  2027_format: erstmals als Festival
+  dauer_2027: Drei Tage mit sechs Konzerten
+  ort: Renaissance-Saal des Schlosses Dachau
+  musikstil: Alte Musik bis Jazz und Post-Klassik
+  bedeutung_saal: Festsaal ist vermutlich ältester Konzertsaal in und um München
+  besonderheit_saal: Renaissance-Kassettendecke von Hans Wisreutter (1564-1566) gilt als eine der bedeutendsten ihrer Art in Süddeutschland
+  akustik: einzigartige Akustik einen im Münchner Raum einmaligen Rahmen für Kammermusik
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Dachau
+FACETTE: LAGE
+QUELLE: https://www.dachau.de/stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hoechster_punkt_stadt: 519,4 m
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 1.0
+
+---
+
+ENTITÄT: schloss
+BEZEICHNUNG: Schloss Dachau
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  ursprung: Burg der Grafen von Dachau aus frühem Mittelalter auf dem ca. 500 m hohen Schlossberg
+  zerstoerungen: 1398 und 1403
+  umgestaltung_renaissance: 1546-1577 von Herzog Wilhelm IV. und Herzog Albrecht V. als Renaissanceschloss mit Hofgarten
+  barockisierung: 1715-1717 von Joseph Effner nach französischer Mode
+  verfall: Im 18. Jahrhundert verfielen die Gebäude
+  abriss: Anfang 19. Jahrhundert Abriss von Nord-, Ost- und Südflügel wegen Baufälligkeit
+  erhalten: Tanz- oder Gartensaaltrakt blieb bis heute erhalten
+  renaissance_kassettendecke: Im ersten Stock original aus Holz gefertigte Kassettendecke von Hans Wisreutter; gilt als eine der bedeutendsten Renaissancedecken Süddeutschlands
+GUELTIG_AB: Mittelalter
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: hofgarten
+BEZEICHNUNG: Hofgarten Dachau
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung: Beliebter Aussichtspunkt mit Terrasse
+  ausblick: Weiter Blick über die Schotterebene, München und besonders bei Föhn auf die Alpenkette
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: stadtwappen
+FACETTE: GESCHICHTE
+QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Auf blauem Hintergrund drei Schildchen
+  schildchen_1: In Rot ein silberner Sporn
+  schildchen_2: In Schwarz ein linksgewendeter, rot gekrönter und rot bewehrter goldener Löwe
+  schildchen_3: In Silber eine blaue Schlange mit roter Zunge
+  sporn_herkunft: Vermutlich Wappen eines Schloßpflegers Hanns der Marschalck (1371-1373); könnte auch von Kaiser Ludwig dem Bayer als Abzeichen der Tapferkeit für Kampf bei Ampfing 1322 stammen
+  sporn_seit: mindestens 1374
+  loewe_herkunft: Vermutlich Wappen der schon 1178 verstorbenen Grafen von Dachau
+  schlange_herkunft: Visconti-Familie; 1396 Herzog Ernst heiratete Elisabetha Visconti und schenkte ihr Dachau als Morgengabe
+  gueltig_seit: 1374
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: oberbuergermeister
+BEZEICHNUNG: Florian Hartmann
+FACETTE: POLITIK
+QUELLE: https://www.dachau.de/stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  partei: SPD
+  bestaetigung: 2020 im Amt bestätigt mit 76,0 % (Gemeinschaftskandidat SPD, Bündnis für Dachau, Bündnis 90/Die Grünen)
+  amtszeit_seit: mindes. 2020
+GUELTIG_AB: 2020
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_vekehr
+BEZEICHNUNG: S-Bahn Dachau
+FACETTE: INFRA
+QUELLE: https://www.dachau.de/stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  linie: S2
+  verbindung: nach München
+  bedeutung_fuer_ort: Verkehrsanbindung zum Ballungszentrum München
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Flughafen München
+FACETTE: INFRA
+QUELLE: https://www.dachau.de/stadtportrait/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  entfernung_zu_dachau: ca. 30 km
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: event
 BEZEICHNUNG: Dachauer Symposium zur Zeitgeschichte
+FACETTE: FREIZEIT
 QUELLE: https://www.dachau.de/dachauer-symposium-zur-zeitgeschichte/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
   seit: 2000
-  veranstalter: Stadt Dachau
-  kooperationspartner: Max-Mannheimer-Studienzentrum / Internationales Jugendgästehaus
-  häufigkeit: jährlich
-  thema: wissenschaftlicher Austausch über Geschichte des Nationalsozialismus
-  publikation_reihe: Dachauer Symposium zur Zeitgeschichte
-  publikation_verlag: Wallstein (Göttingen)
+  verstaelter: Stadt Dachau zusammen mit Max-Mannheimer-Studienzentrum
+  durchfuehrung: jährlich
+  focus: Wissenschaftlicher Austausch über Geschichte des Nationalsozialismus
+  bedeutung_fuer_ort: Trägt zur Bedeutung Dachaus als Lern- und Erinnerungsort bei
+  publikation: Tagungsbeiträge in Reihe "Dachauer Symposium zur Zeitgeschichte" Verlag Wallstein (Göttingen)
   wissenschaftliche_leitung: Prof. Dr. Sybille Steinbacher (Universität Frankfurt am Main, Direktorin Fritz Bauer Institut)
-  bedeutung: Forum wissenschaftlichen Austauschs in internationaler Zeitgeschichtsforschung und interessierter Öffentlichkeit
-  beitrag_zu_stadt: trägt in besonderem Maße zur Bedeutung Dachaus als Lern- und Erinnerungsort bei
-GUELTIG_AB: 2000
+  2026_thema: Künstlerische Erinnerungszeichen in KZ-Gedenkstätten von 1945 bis heute
+  2026_termin: 16./17. Oktober 2026
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: veranstaltung
-BEZEICHNUNG: Dachauer Symposium zur Zeitgeschichte 2026
+ENTITÄT: jugendeinrichtung
+DESIGNTION: Max Mannheimer Haus
+FACETTE: ALLTAG
 QUELLE: https://www.dachau.de/dachauer-symposium-zur-zeitgeschichte/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  datum: 16./17. Oktober 2026
-  ort: Max Mannheimer Haus
-  thema: Künstlerische Erinnerungszeichen in KZ-Gedenkstätten von 1945 bis heute
-  untertitel: Ästhetik, Ikonografien, Funktionen, Kontroversen
-  wissenschaftliche_leitung: Verena Krieger (Friedrich-Schiller-Universität Jena)
-  projektleitung: Sybille Steinbacher
-GUELTIG_AB: 2026
-GUELTIG_BIS: 2026
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.95
+  beschreibung: Studienzentrum und Internationales Jugendgästehaus
+  angebote: Bildungs- und Begegnungsstätte zur NS-Vergangenheit
+  worlshops: Jährlich im Juli/August Workshops für Jugendliche zu Formen von Nationalismus und Diskriminierung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: veranstaltungsreihe
-BEZEICHNUNG: Dachauer Schlosskonzerte
-QUELLE: https://www.dachau.de/dachauer-schlosskonzerte/ | Gemeinde-Webseite
+ENTITÄT: bad_freibad
+BEZEICHNUNG: Familienbad Dachau
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
 EIGENSCHAFTEN:
-  häufigkeit: fünfmal pro Jahr
-  ort: Dachauer Schloss, Renaissancesaal
-  musikgenre: klassische Musik
-  künstler_herkunft: renommierte und preisgekrönte Solistinnen und Solisten, Ensembles und Orchester aus aller Welt
-  seit: viele Jahrzehnte
-  ticketing_art: Einzelkarten und Jahresabonnement
-  abonnement_kategorie_a_preis: 140 EUR
-  abonnement_kategorie_b_preis: 132 EUR
-  abonnement_merkmal: übertragbar, alle fünf Konzerte eines Konzertjahres
-GUELTIG_AB: 1900
+  typ: Freibad
+  saison: Mai bis September
+  flaechen: Sprungbecken mit Sprungturm 1 m / 3 m / 5 m, 8 Bahnen 50-m-Schwimmerbecken, 2 Wasserrutschen, Nichtschwimmerbecken
+  besucher_jaehrlich: rund 70.000 Personen (Betreiber: Stadtwerke Dachau)
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: institution
-BEZEICHNUNG: Max-Mannheimer-Studienzentrum / Internationales Jugendgästehaus
-QUELLE: https://www.dachau.de/dachauer-symposium-zur-zeitgeschichte/ | Gemeinde-Webseite
+ENTITÄT: bad_hallenbad
+BEZEICHNUNG: Hallenbad Dachau
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
 EIGENSCHAFTEN:
-  adresse: Roßwachtstraße 15, 85221 Dachau
-  telefon_1: +49 (0) 81 31 61 77-10
-  telefon_2: +49 (0) 81 31 3 22 95-50
-  email: bildung@mmsz-dachau.de
-  website: www.mmsz-dachau.de
-  leitung: Felizitas Raith
+  fertigstellung: 1971
+  ausstattung: 6 Bahnen im 25-m-Sportbecken, Nichtschwimmerbecken, Sprungturm 1 m / 3 m, Saunabereich
+  neubau_erweiterung: im Bau
+  geplante_eroeffnung_neubau: 2026 (Plan 2015)
+  baukosten_neubau: 36 Millionen Euro
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: person
-BEZEICHNUNG: Erchana
-QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
+ENTITÄT: sportstätte_eishalle
+BEZEICHNUNG: Kunsteisbahn Dachau
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
 EIGENSCHAFTEN:
-  titel_stand: Edle
-  herkunft: altes Grafengeschlecht der Aribonen
-  aktion: Schenkung ihres gesamten Grundbesitzes in Dahauua an Bistum Freising
-  aktion_datum: 15. August 805
-  bedeutung: Urkunde aus dieser Schenkung ist die erste bekannte urkundliche Erwähnung Dachaus
-GUELTIG_AB: 805
-GUELTIG_BIS: 805
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Hanns der Marschalck
-QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  funktion: Schloßpfleger
-  amtszeit: 1371-1373
-  vermutung_bezug: Sporn im Stadtwappen könnte sein Wappen gewesen sein
-GUELTIG_AB: 1371
-GUELTIG_BIS: 1373
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.55
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Kaiser Ludwig der Bayer
-QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  vermutung: könnte Sporn als Wappen verliehen haben
-  grund: Abzeichen der Tapferkeit der Dachauer Bürger bei Ampfing
-  grund_jahr: 1322
-  genauigkeit: vermutlich
-GUELTIG_AB: 1322
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.55
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Herzog Ernst
-QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  aktion: Heirat mit Elisabetha Visconti
-  aktion_jahr: 1396
-  schenkung: Dachau an Elisabetha Visconti als Morgengabe
-GUELTIG_AB: 1396
-GUELTIG_BIS: 1396
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.80
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Elisabetha Visconti
-QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  herkunft_geschlecht: Visconti
-  ereignis: Heirat mit Herzog Ernst
-  ereignis_jahr: 1396
-  morgengabe: Dachau
-  bedeutung_stadtwappen: Grund für Symbol der blauen Schlange im Stadtwappen
-GUELTIG_AB: 1396
-GUELTIG_BIS: 1396
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.80
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Florian Hartmann
-QUELLE: https://www.dachau.de/stadtportrait/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  funktion: Oberbürgermeister der Stadt Dachau
-  partei: SPD
+  saison: Ende Oktober bis Anfang März
+  lage: ASV-Gelände
+  eisfläche: 60 × 30 m
+  eroeffnung: 1978
+  besucher_jaehrlich: ca. 12.000 Erwachsene und 19.000 Kinder, plus mehrere tausend Jugendliche mit Schulen
+  angebote: Eislaufen, Eishockeyspieler des ESV Dachau Woodpeckers e. V., Eisstockschießen
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.9
 
 ---
 
-ENTITÄT: person
-BEZEICHNUNG: Prof. Dr. Sybille Steinbacher
-QUELLE: https://www.dachau.de/dachauer-symposium-zur-zeitgeschichte/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  funktion_dachau: Wissenschaftliche Leiterin Dachauer Symposium zur Zeitgeschichte
-  universität: Universität Frankfurt am Main
-  position_universität: Direktorin Fritz Bauer Institut
-  lehrfeld: Geschichte und Wirkung des Holocaust am Historischen Seminar der Goethe-Universität Frankfurt am Main
-  titel: Professorin
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Felizitas Raith
-QUELLE: https://www.dachau.de/dachauer-symposium-zur-zeitgeschichte/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  funktion: Leiterin des Max Mannheimer Studienzentrums, Dachau
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: person
-BEZEICHNUNG: Verena Krieger
-QUELLE: https://www.dachau.de/dachauer-symposium-zur-zeitgeschichte/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  titel: Professorin
-  fachgebiet: Kunstgeschichte
-  universität: Friedrich-Schiller-Universität Jena
-  rolle_symposium_2026: Wissenschaftliche Leitung
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: naturdenkmal
+ENTITÄT: infrastruktur_wasserwirtschaft
 BEZEICHNUNG: Dachauer Moos
-QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
 EIGENSCHAFTEN:
-  typ: Sumpfgebiet
+  beschreibung: Sumpfgebiet
   lage: südlich von Dachau
-  charakterisierung: reizvolle Moor- und Sumpflandschaft
-  kulturelle_bedeutung: zog Maler an
-GUELTIG_AB: 805
+  bedeutung: Charakteristisches Naturgebiet der Dachauer Landschaft
+  massnahmen: Trockenlegung ab ca. 1840 im Zuge der Industrialisierung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: MD-Papierfabrik (München-Dachauer Papierfabriken)
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: Zeitweise größte Papierfabrik in Deutschland; bis 2007 größter Arbeitgeber der Region
+  ursprung: Paun'sche Papiermühle in der Brunngartenstraße, 1859 von Gustav Medicus aufgekauft
+  gruendung_als_betrieb: 1862 Gründung der München-Dachauer Actiengesellschaft für Maschinenpapierfabrikation (MD)
+  besonderes: Papier für Satirezeitschrift "Simplicissimus" hergestellt; während Räterepublik Geldnoten gedruckt
+  uebernahme: 1. Februar 1996 durch finnische Papier-Gruppe Myllykoski
+  schliessung: 1. Juli 2007 nach letzter Schicht der Arbeiter
+  gruende_schliessung: schlechte Marktsituation und Überkapazitäten, überalterte Anlagen, effizienterer Schwestermbetrieb in Plattling
+  abbau: Januar 2019 Abbruch begonnen; kleinere Teile bleiben denkmalgeschützt
+  arbeitsplaetze: 350 Arbeitsplätze verloren
+  nachnutzung: Entwicklung neuer Stadtteil "Mühlenquartier"
+GUELTIG_AB: 1862
+GUELTIG_BIS: 2007
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: industrie_betrieb
+BEZEICHNUNG: Autoliv
+FACETTE: ALLTAG
+QUELLE: https://www.dachau.de/gewerbeflaechen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Weltweit führender Anbieter in der Entwicklung und Herstellung von Sicherheitssystemen für alle großen Automobilhersteller
+  sparte: Automobilzulieferer
+  ansiedlung: Nu Park am südlichen Schleißheimer Kanal
+  mietflaeche: 12.500 m² in Phase 1
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_gewerbe
+BEZEICHNUNG: Nu Park
+FACETTE: INFRA
+QUELLE: https://www.dachau.de/gewerbeflaechen/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  entwickler: Hubert Haupt Immobilien Gruppe
+  lage: ehemaliges Seeber-Gelände am südlichen Schleißheimer Kanal
+  gesamtflaeche: ca. 7,4 ha
+  bezeichnung: innovativer Business- und Gewerbepark
+  phase_1_mietflaeche: rund 23.000 m²
+  nutzer: Autoliv (12.500 m²), hochwertiges Hotelangebot, Bürohaus
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: bistum
-BEZEICHNUNG: Bistum Freising
-QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_gewerbe
+BEZEICHNUNG: Gewerbegebiet südlich der Siemensstraße
+FACETTE: INFRA
+QUELLE: https://www.dachau.de/gewerbeflaechen/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ereignis_geschichte: Empfänger der Schenkung von Grundbesitz in Dahauua durch Erchana
-  ereignis_datum: 15. August 805
-GUELTIG_AB: 805
+  lage: Gemarkung Etzenhausen, zwischen Schleißheimer Straße und Siemensstraße
+  flaeche: ca. 7,6 ha
+  begrenzung: Alte Römerstraße (Westen), Kopernikusstraße (Osten)
+  erschliessung: vollständig
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
-
----
-
-ENTITÄT: adliges_geschlecht
-BEZEICHNUNG: Grafen von Dachau
-QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  wappen: linksgewendeter, rot gekrönter und rot bewehrter goldener Löwe
-  ende_herrschaft: 1178
-  grund_ende: verstorben ohne Hinterlassung männlicher Nachkommenschaft
-  wappen_bedeutung: Symbol im Stadtwappen
-GUELTIG_AB: 1000
-GUELTIG_BIS: 1178
-IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: adliges_geschlecht
-BEZEICHNUNG: Aribonen
-QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
+ENTITÄT: verein
+BEZEICHNUNG: Künstlervereinigung Dachau e. V.
+FACETTE: FREIZEIT
+QUELLE: https://www.dachau.de/dachauer-vereine/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  beschreibung: altes Grafengeschlecht
-  bekannte_mitglieder: Erchana (Edle)
-  bedeutung: Herkunft Erchanas, die 805 Grundbesitz in Dahauua dem Bistum Freising schenkte
-GUELTIG_AB: 800
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.80
+  bedeutung_fuer_ort: Erhalt des künstlerischen Erbes der Malerkolonie
+  website: http://www.kavaude.de/
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
 
 ---
 
-ENTITÄT: adliges_geschlecht
-BEZEICHNUNG: Visconti
-QUELLE: https://www.dachau.de/stadtgeschichte-stadtwappen/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_allgemein
+FACETTE: ALLTAG
+QUELLE: https://www.dachau.de/dachauer-vereine/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  verbindung_dachau: Elisabetha Visconti heiratete 1396 Herzog Ernst und erhielt Dachau als Morgengabe
-  wappen_bedeutung: Symbol der blauen Schlange mit roter Zunge im Stadtwappen
-GUELTIG_AB: 1396
-IST_VERMUTLICH_AKTUELL: false
+  vereine_und_verbaende: Über 200 verschiedene Vereine und Verbände in der Stadt
+  kategorien: Sportvereine, Sozialverbände, Gewerkschaften, Gesundheitsvereine, Theaterclubs, Tierschützer, Musikvereine, Hilfsorganisationen
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
-ENTITÄT: forschungsinstitut
-BEZEICHNUNG: Fritz Bauer Institut
-QUELLE: https://www.dachau.de/dachauer-symposium-zur-zeitgeschichte/ | Gemeinde-Webseite
+ENTITÄT: infrastruktur_freizeit
+BEZEICHNUNG: Spielplätze und Freizeitanlagen
+FACETTE: FREIZEIT
+QUELLE: https://www.dachau.de/spielplaetze-freizeitanlagen/ | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  standort: Universität Frankfurt am Main (Goethe-Universität)
-  direktion: Prof. Dr. Sybille Steinbacher
-  website: fritz-bauer-institut.de
+  spiel_bolzplaetze: Über 45 städtische Spiel- und Bolzplätze
+  stadtweiher: Badesee in Dachau Süd
+  trimm_dich_pfad: 2,75 km langer Pfad im Stadtwald
+  skaterpark: an der Kufsteiner Straße
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.90
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_transport
+BEZEICHNUNG: Bahnhof Dachau
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  strecken: Bahnstrecke München–Ingolstadt; auch Bahnstrecke Dachau–Altomünster
+  haltepunkte: Dachau Bahnhof, Dachau Stadt
+  verbindungen: S2 München; Regionalverbindungen nach Ingolstadt, Treuchtlingen, Nürnberg, München Hauptbahnhof
+  fahrtzeiten: Regionalzug nach München ca. 15 Minuten, S2 ca. 30 Minuten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur_verkehr_bus
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  stadtbuslinien: insgesamt acht Stadtbuslinien
+  betreiber_stadtbusse: Stadtwerke Dachau
+  regionalbuslinien: elf in Landkreis Dachau, eine in Landkreis München
+  expressbuslinien: X201 und X800 an Expressbus-Ring angebunden
+  ruftaxis: zwei Ruftaxilinien
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Dachauer Gemäldegalerie
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  fokus: Werke der Künstlerkolonie Dachau; zahlreiche Werke mit Landschaften aus der Umgebung Dachaus
+  gruendung: 1908 bei verspäteter Feier zum 1100-jährigen Jubiläum des Marktes im Dachauer Schloss als städtische Gemäldegalerie
+  bedeutung: Künstlerkolonie gehörte bis zum Ersten Weltkrieg zu bedeutendsten Künstlerkolonien in Deutschland
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Neue Galerie Dachau
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  fokus: Sammlung von Werken aus der modernen und zeitgenössischen Kunst
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: museum
+BEZEICHNUNG: Bezirksmuseum Dachau
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  fokus: Kulturgeschichte und Volkskunde Dachaus sowie Region des Dachauer Landes
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: St. Jakobskirche
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  merkmale: 44 Meter hoher achteckiger Turm; sichtbar von weitem; überragt die Dachauer Altstadt
+  bedeutung_fuer_ort: Wahrzeichen der Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: St. Jakobskirche (Pfarrkirche St. Jakob)
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  bau_fertigstellung: 1624-1625
+  stil: Spätrenaissance
+  vorgaenger: kleine spätgotische Kirche
+  erhaltene_teile_vorgaenger: Sakristei und quadratisches Untergeschoss noch vorhanden
+  architekt_chor: Friedrich Sustris (Münchner Hofbaumeister)
+  architekt_langhaus: Hans Krumpper
+  besonderheit: Stattliche Sonnenuhr aus dem 18. Jahrhundert an der Südseite; zeigt Zeit, Monat und Sternzeichen
+  lage_am_jakobsweg: Dachau und die Kirche liegen am berühmten Jakobsweg
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: kirche
+BEZEICHNUNG: St. Laurentius
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  lage: Etzenhausen
+  bauetappen: Hauptsächlich ab 1500 geprägt
+ORTSTEIL_BEZUG: Etzenhausen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_allgemein
+BEZEICHNUNG: Altstadt Dachau
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Reizvoll Silhouette, bunte Häuser, kleine Gassen
+  ensembleschutz: seit 1984 unter Ensembleschutz
+  besonderheit: Alle Straßen mit traditionellem Kopfsteinpflaster ausgestattet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_allgemein
+BEZEICHNUNG: Rathaus Dachau
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: altes und neues Rathaus; Teil der Altstadt-Silhouette
+  aussichtspunkt: Rathausterrasse mit Aussichtspunkt über die Schotterebene
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_wasser
+BEZEICHNUNG: Amper
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  lage_zu_stadt: südlich der Altstadt; ändert Lauf ab ehemaliger Papierfabrik Richtung Nordost; mündet bei Prittlbach in Gemeinde Hebertshausen
+  bedeutung: Kennzeichen der Lage und Landschaft
+  schutzgebiete: seit 2001 Fauna-, Flora-, Habitat (FFH-) und Vogelschutzgebiet entlang der Amper
+  radweg: Ammer-Amper-Radweg (ADFC 4-Sterne zertifiziert)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: event_einmalig
+BEZEICHNUNG: Dachauer Altstadtfest
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  durchfuehrung: Jedes Jahr am zweiten Juli-Samstag
+  besonderheit: Viele Jahre lang wurde ein Bierkrug mit historischem Motiv herausgegeben; ältere Ausgaben werden von Sammlern zu vierstelligen Euro-Beträgen gehandelt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: event_einmalig
+BEZEICHNUNG: Lange Nacht der offenen Türe
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  durchfuehrung: Im September
+  beschreibung: Ateliers, Galerien und Künstlerwerkstätten öffnen sich; Reminiszenz an die Künstlerkolonie Dachau
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: event_einmalig
+BEZEICHNUNG: Bergkriterium
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  durchfuehrung: 15. August jeden Jahres in der Altstadt
+  beschreibung: eines der größten Straßenradrennen in Bayern
+IST_VERMUTUNG_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: event_einmalig
+BEZEICHNUNG: Dachauer Musiksommer
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  durchfuehrung: Juni/Juli jeden Jahres
+  veranstaltungen: "Jazz in allen Gassen", "Barock-Picknick", Open-Air-Konzerte
+  vergangene_kuenstler: Haindling, Angelo Branduardi, Umberto Tozzi, Nigel Kennedy, Abdullah Ibrahim, Biréli Lagrène, Calexico, The National, Lambchop, Fiddler's Green
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: event_einmalig
+BEZEICHNUNG: Amperitiv
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  durchfuehrung: Letzten Septemberwoche
+  veranstalter: Dachauer Vereine
+  ort: Ludwig-Thoma-Wiese
+  beschreibung: Kulturspektakel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_allgemein
+BEZEICHNUNG: Ausbildung Bayerische Bereitschaftspolizei
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Polizeilicher Ausbildungsstandort der VI. Bereitschaftspolizeiabteilung in Bayern
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_allgemein
+BEZEICHNUNG: Sportförderung der Stadt Dachau
+FACETTE: ALLTAG
+QUELLE: https://www.dachau.de/staedtische-foerderung-fuer-dachauer-sportvereine/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  fokus: Breitensport mit angemessener Förderung des Leistungs- bzw. Spitzensports
+  ziel: Dachauer Vereinssport unterstützen; allen Bürgern sportliche Betätigung ermöglichen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_jugend
+BEZEICHNUNG: Jugendfreizeitcard
+FACETTE: ALLTAG
+QUELLE: https://www.dachau.de/jugendfreizeitcard/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  alter: 6- bis 17-Jährige
+  angebote: Familienbad, Hallenbad, Kunsteisbahn, Stadtbüchereien kostenlos
+  kosten_dachauer: 25 € jährlich
+  kosten_nicht_dachauer: 39,20 € jährlich
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_jugend
+BEZEICHNUNG: Dachauer Jugendleiter*innenCard
+FACETTE: ALLTAG
+QUELLE: https://www.dachau.de/jugendvereine/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Anerkennung für ehrenamtliches Engagement
+  vorteile: 50 % Ermäßigung in Hallen- und Familienbad sowie Stadtbibliotheken
+  kriterien: ehrenamtlich, mind. 16 Jahre, Leitung Jugendgruppe mind. zweiwöchig, Mindestgröße 7, mind. 6 Monate, in Dachauer Jugendorganisation/gemeinnützigem Verein, Führungszeugnis nach § 72a
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_jugend
+BEZEICHNUNG: Juleica (bundesweit einheitlicher Ausweis für Jugendarbeit)
+FACETTE: ALLTAG
+QUELLE: https://www.dachau.de/jugendvereine/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung: Legitimation und Qualifikationsnachweis; gesellschaftliche Anerkennung für ehrenamtliche Mitarbeiter
+  gueltigkeitsdauer: 3 Jahre
+  kosten_dachau: KJR Dachau übernimmt Herstellungskosten
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+
+---
+
+ENTITÄT: infrastruktur_wirtschaft
+BEZEICHNUNG: Gründwerk Dachau
+FACETTE: INFRA
+QUELLE: https://www.dachau.de/gruendung-und-unternehmensberatung/ | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Gründerzentrum für Startups und junge Unternehmen
+  angebote: Büros, Möglichkeit zum Austausch und Netzwerken, regelmäßige Seminare und Workshops
+  besonderheit: wöchentliches Gründerfrühstück
+  website: www.gruendwerk.com
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_allgemein
+BEZEICHNUNG: Landschaftssee im Stadtwald
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  lage: Stadtwald
+  zweck: Brutvögel
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: infrastruktur_naturschutz
+BEZEICHNUNG: Naturdenkmäler Dachau
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  anzahl: 30 Naturdenkmäler
+  beispiele: 100-jährige Stadtlinden (1907 als 10-jähriger gepflanzt) am Widerstandsplatz und Gottesackerstraße, Rotbuchen am Wasserturm und Rotkreuzheim, Lindenallee an der Scheierlwiese, Kastanien am Bahnhof und im Wirtsgarten "Stadtkeller", Pappel an Amperbrücke
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur_allgemein
+BESCHREIBUNG: Renaturierung
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Würm-Reschenbach-Aue wurde von der Stadt renaturiert
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+
+---
+
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Ausblick vom Riesenrad
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Dachau | Wikipedia
+EIGENSCHAFTEN:
+  aussicht: Herrlicher Blick auf historische Dachauer Altstadt und bei gutem Wetter über München hinweg bis zu den Alpen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85

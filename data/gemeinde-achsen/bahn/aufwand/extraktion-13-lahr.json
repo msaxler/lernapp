@@ -1,33 +1,50 @@
 {
  "stufe": "extraktion",
  "ort": "13-lahr",
+ "prompt": "prompt-stufe1-v0.7.txt",
  "modell_wunsch": "haiku",
  "modelle": [
   "claude-haiku-4-5-20251001"
  ],
- "eingabe_zeichen": 45350,
- "token_ein": 23266,
- "token_aus": 12684,
+ "eingabe_zeichen": 118991,
+ "token_ein": 61060,
+ "token_aus": 13961,
  "usage": {
   "input_tokens": 9,
-  "cache_creation_input_tokens": 23257,
-  "cache_read_input_tokens": 0,
-  "output_tokens": 12684,
+  "cache_creation_input_tokens": 53923,
+  "cache_read_input_tokens": 7128,
+  "output_tokens": 13961,
+  "output_tokens_details": {
+   "thinking_tokens": 4019
+  },
   "server_tool_use": {
    "web_search_requests": 0,
    "web_fetch_requests": 0
   },
   "service_tier": "standard",
   "cache_creation": {
-   "ephemeral_1h_input_tokens": 23257,
+   "ephemeral_1h_input_tokens": 53923,
    "ephemeral_5m_input_tokens": 0
   },
-  "inference_geo": "",
-  "iterations": [],
-  "speed": "standard"
+  "inference_geo": "not_available",
+  "iterations": [
+   {
+    "input_tokens": 9,
+    "output_tokens": 13961,
+    "cache_read_input_tokens": 7128,
+    "cache_creation_input_tokens": 53923,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 53923
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
  },
- "kosten_usd": 0.09250025,
- "sekunden": 94,
+ "kosten_usd": 0.1783728,
+ "sekunden": 118,
  "fehler": false,
- "zeit": "2026-10-03T15:42:52"
+ "zeit": "2026-12-02T11:25:03"
 }

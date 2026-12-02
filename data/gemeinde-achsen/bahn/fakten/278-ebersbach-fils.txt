@@ -1,560 +1,1054 @@
 ID: 278-ebersbach-fils/001
 ENTITÄT: ort
 BEZEICHNUNG: Ebersbach an der Fils
+FACETTE: LAGE
 QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
 EIGENSCHAFTEN:
+  lage: westlichste Stadt des Landkreises Göppingen
+  grenzt_an: Landkreis Esslingen (Westen)
+  grenzt_an_osten: Stadt Uhingen
+  hoechster_punkt: 481,86 m (Schurwaldhöhen, Norden)
+  tiefster_punkt: 264,05 m (Flusstal)
+  tiefster_punkt_des_landkreises: true
+  entfernung_zu_stuttgart: 32 km ostsüdöstlich
   postleitzahl: 73061
-  einwohner_kernstadt: 8888
-  einwohner_gesamt: 16593
-  lage_landkreis: Göppingen (Westen)
-  grenzt_an_landkreis: Esslingen
-  hoechster_punkt_hoehe: 481.86 [m]
-  hoechster_punkt_lage: Norden
-  tiefster_punkt_hoehe: 264.05 [m]
-  tiefster_punkt_lage: Flusstal
-  zentrum_region: Unteres Filstal (modernes Zentrum)
-  eisenbahn_seit: 1847
-  bundesstrasse: B10
-  ist_stadt_seit: 12.02.1975
-  stadtteile_anzahl: 6
-  stadtteile: Büchenbronn, Bünzwangen, Krapfenreut, Roßwälden, Sulpach, Weiler
-  erste_erwahnung: um 1170
-  erste_erwahnung_quelle: Traditionsbuch Kloster Ursberg
-  wappen_farbig_seit: 1535
-  superlativ: ältestes farbiges Wappen im Landkreis Göppingen
-  wappen_beschreibung: stehender gelber Eber auf grünem Boden vor rotem Hintergrund
-  wappen_farben_flagge: Grün-Rot
-  reformation_einfuehrung: um 1537
-  hochgericht_seit: 1554
-  marktrecht_bestaetigt: 1599
-  benannt_nach: Reichsministerial Arnolf (als Dienstsitz)
-GUELTIG_AB: 1170
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 278-ebersbach-fils/002
 ENTITÄT: ort
-DESIGNUNG: Ebersbach an der Fils
-QUELLE: https://www.ebersbach.de/resources/02 Datenobjekte/PDF-Dateien/Stadtarchiv/Geschichtspfad Ebersbach an der Fils_web.pdf | Gemeinde-Webseite
+BEZEICHNUNG: Ebersbach an der Fils
+FACETTE: ALLTAG
+QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  einwohner_um_1600: ca. 1000
-  einwohner_um_1685: ca. 700
-  einwohner_1880: 1501
-  einwohner_1910: 2804
-  auslaenderquote_1910: ca. 5 [%]
-  einwohner_1933: 3404
-  einwohner_1961: 8020
-  einwohner_1976: 13944
-  anzahl_brande_1909_1914: ca. 16
-  brande_periode: 1909-1914
-  bereich_frueher_siedlung: hoehere_stellen (wegen Hochwassergefahr)
-  archaeologische_nachweise_mittelsteinzeit: true
-  roemische_kultur_belege: Münz- und Scherbenfunde ab 2. Jahrhundert
-  flaeche_um_1400: ca. 6 [ha]
-  poststation_periode: 1519/20-1698
-  poststation_grund: Kurierpost Innsbruck-Brüssel-Niederlande
-  marktflecken_seit: vor 1600
-  marktflecken_infrastruktur: Hochgericht, Galgen, Kornhaus, Schlachthaus
-  wirtschaft_vor_1600_berufe: Bäcker, Fuhrleute, Salzhandel, Flachsbau
-  epidemien_1589: 650 Tote
-  epidemien_1597: 123 Tote
-  wiederbevoelkerung_ab: ca. 1805
-  dreissigjähriger_krieg_endet: 1634
-  bevölkerung_nach_krieg: ca. 50
-  lage_reichsstrasse: wichtig (prägender Faktor)
-  industrialisierung_start: 1862
-  industrialisierung_eigentliche_start: 1886/87
-  fachwerkbauten_um_1844: zwei- bis dreigeschossig
-  transitverkehr_auf_b10_seit: 1990
-GUELTIG_AB: 1160
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.90
+  einwohner_kernstadt: 8888
+  einwohner_kernstadt_stand: 2025-07-07
+  einwohner_gesamt: 16593
+  einwohner_gesamt_stand: 2025-07-07
+  einwohner_1837: 2738
+  einwohner_1907: 4137
+  einwohner_1939: 5711
+  einwohner_1950: 8738
+  einwohner_1961: 11470
+  einwohner_1970: 13789
+  einwohner_1983: 14135
+  einwohner_2020: 15558
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 278-ebersbach-fils/003
+ENTITÄT: ort
+BEZEICHNUNG: Ebersbach an der Fils
+FACETTE: GESCHICHTE
+QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  ersterwuehnung: 1170 (Traditionsbuch des Klosters Ursberg)
+  ersterwuehnung_text: kaiserlicher Ministerial Arnolfus de Eberbac übergab dem Kloster Ursberg für seine drei Pflegetöchter sechs Höfe
+  genauigkeit_ersterwuehnung: "um 1170 (neuere Forschung: um 1160)"
+  zu_graafschaft_württemberg: 1274
+  lagerbuch_1400: 55 steuerpflichtige Bürger
+  poststation_ab: 1519-1520
+  poststation_bis: 1698
+  wappen_erste_erwaehnung: 1489 (Eber als Ortssiegel)
+  wappen_beschreibung: stehender gelber Eber auf grünem Grund vor rotem Hintergrund
+  wappen_beschreibung_jahr: 1535
+  wappen_erste_farbige_darstellung: "ältestes farbiges Wappen im Landkreis Göppingen"
+  flaggenfarben: Grün-Rot
+  reformation_einfuehrung: 1537
+  hochgericht_einrichtung: 1554
+  marktrecht_bestaetigung: 1599 (Marktbrief durch Herzog Friedrich I.)
+  marktrecht_ursprung: "vermutlich aus der Stauferzeit"
+  salzhandel_vorrecht: Handel mit Salz von Bad Reichenhall
+  dreissig_jaehriger_krieg: 685 Todesfälle (Morde und Seuchen)
+  eisenbahn_anschluss: 1847
+  erster_industriebetrieb: 1862
+  zweiter_industriebetrieb_industrialisierung: 1886-1887
+  stadt_erneuerung: 1975-02-12
+  brandes_1909_1914: über 16 Gebäude brannten ab
+  bauboom_1933_1961: Einwohnerzahl stieg von 3404 auf 8020
+  transitverkehr_b10_verlagerung: 1990
+  kauffmann_areal_eroeffnung: 2012
+GUELTIG_AB: 1170
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 278-ebersbach-fils/004
+ENTITÄT: ort
+BEZEICHNUNG: Ebersbach an der Fils
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  buergermeisterin_name: Manuela Raichle
+  buergermeisterin_partei: CDU
+  buergermeisterin_amtsantritt: 2025
+  bürgermeister_vorher: Eberhard Keller
+  bürgermeister_vorher_partei: SPD
+  bürgermeister_vorher_amtszeit: 2017-2025
+  gemeinderat_sitze: 22
+  gemeinderat_plus_bürgermeister: true
+  kommunalwahl_2024_wahlbeteiligung: 64.30 %
+  gemeinderat_unechte_teilortswahl_abgeschafft: 2019
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 278-ebersbach-fils/005
+ENTITÄT: ortsteil
+BEZEICHNUNG: Büchenbronn
+FACETTE: LAGE
+QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gehört_zu: Ebersbach an der Fils
+  status: Stadtteil
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 278-ebersbach-fils/006
+ENTITÄT: ortsteil
+BEZEICHNUNG: Bünzwangen
+FACETTE: LAGE
+QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  gehört_zu: Ebersbach an der Fils
+  status: Stadtteil
+  eingemeindung_jahr: 1975-01-01
+  ortschaft_status: "Ortschaft im Sinne der baden-württembergischen Gemeindeordnung"
+  abgegangene_ortschaft: Stainboß
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 278-ebersbach-fils/007
+ENTITÄT: ortsteil
+BEZEICHNUNG: Krapfenreut
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  gehört_zu: Ebersbach an der Fils
+  status: Stadtteil
+  eingemeindung_jahr: 1926-05-17
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 278-ebersbach-fils/008
+ENTITÄT: ortsteil
+BEZEICHNUNG: Roßwälden
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  gehört_zu: Ebersbach an der Fils
+  status: Stadtteil
+  eingemeindung_jahr: 1972-01-01
+  ortschaft_status: "Ortschaft im Sinne der baden-württembergischen Gemeindeordnung"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 278-ebersbach-fils/009
+ENTITÄT: ortsteil
+BEZEICHNUNG: Sulpach
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  gehört_zu: Ebersbach an der Fils
+  status: Stadtteil
+  eingemeindung_jahr: 1932-04-01
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 278-ebersbach-fils/010
+ENTITÄT: ortsteil
+BEZEICHNUNG: Weiler ob der Fils
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  gehört_zu: Ebersbach an der Fils
+  status: Stadtteil
+  eingemeindung_jahr: 1975-01-01
+  ortschaft_status: "Ortschaft im Sinne der baden-württembergischen Gemeindeordnung"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 278-ebersbach-fils/011
+ENTITÄT: bad_freibad
+BEZEICHNUNG: Waldhöhenfreibad
+ORTSTEIL_BEZUG: Ebersbach
+FACETTE: FREIZEIT
+QUELLE: https://www.ebersbach.de/mitteilung/Ebersbacher-Waldhoehenfreibad-ueberragender-Saison-article4822 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  bedeutung_fuer_ort: "weithin beliebtes Freibad, wichtige Freizeiteinrichtung"
+  besucher_2026: 60000
+  besucher_2026_saison: Freibadsaison
+  abbaden_tradition: "13. September (traditionelles Abbaden)"
+  besonderheit: "liebevoll gestaltete und weit über Ebersbach hinaus bekannte Bepflanzung der Stadtgärtnerei"
+  foerderverein: "Förderverein Waldhöhenfreibad"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 278-ebersbach-fils/012
+ENTITÄT: sportstadion
+BEZEICHNUNG: Strut-Stadion
+ORTSTEIL_BEZUG: Ebersbach
+FACETTE: FREIZEIT
+QUELLE: https://www.ebersbach.de/mitteilung/Neue-LED-Flutlichtanlage-Sportanlage-Strut-Betrieb-article4782 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  flutlichtanlage_modernisierung_monat: 2026-06
+  flutlichtanlage_typ: LED
+  flutlichtanlage_alte_technik: Scheinwerfer (Halogenleuchten)
+  masten_anzahl: 15
+  energie_einsparung_prozent: 64
+  co2_einsparung_20_jahre: 110 t
+  stadion_beleuchtungsstärke: 127 Lux
+  kunstrasenplatz_beleuchtungsstärke: 98 Lux
+  bundesfoerderung_klimaschutz: true
+  montage_abgeschlossen: 2026-06-03
+  abnahme_pruefung: 2026-06-23
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 278-ebersbach-fils/013
 ENTITÄT: gebaeude
 BEZEICHNUNG: Rathaus
-ORTSTEIL_BEZUG: Kernstadt
+ORTSTEIL_BEZUG: Ebersbach
+FACETTE: INFRA
 QUELLE: https://www.ebersbach.de/resources/02 Datenobjekte/PDF-Dateien/Stadtarchiv/Geschichtspfad Ebersbach an der Fils_web.pdf | Gemeinde-Webseite
 EIGENSCHAFTEN:
   adresse: Marktplatz 1
-  erste_erwaehnung: 1554
-  fruehe_nutzung: Schlachthaus, Kornhaus, Lager
-  anbau_jahr: 1723
-  wohnraum_ab: 1817
-  wohnraum_beschreibung: Erdgeschoss Amtsdiener-Wohnung (Stube, Kammer, Küche)
-  hochwasser_anfaelligkeit: true
-  neubau_planung: 1886
-  neubau_planung_grund: Renovierung unüberschaubar, Fachwerkbau baufällig
-  neubau_bezug: 1887 Juni
-  neubau_architekt: Johann Wendelin Braunwald (Stuttgart)
-  neubau_material: Backsteinbau, teilweise recycelt vom Altbau
-  neubau_denkmalschutz: true
-  fruehe_mieter: Freiwillige Feuerwehr, Landespolizei, Notariat
-  erweiterungsbau_architekten: Kurrle+Harris Lieb+Lieb
-  erweiterungsbau_massnahme: Bebauung bis zur Bahnlinie abgerissen, Bahnhofsallee und Kreisel neu angelegt
-GUELTIG_AB: 1554
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 278-ebersbach-fils/004
-ENTITÄT: kirche
-BEZEICHNUNG: Veitskirche
-ORTSTEIL_BEZUG: Kernstadt
-QUELLE: https://www.ebersbach.de/resources/02 Datenobjekte/PDF-Dateien/Stadtarchiv/Geschichtspfad Ebersbach an der Fils_web.pdf | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  konfession: evangelisch
-  standort_fruehe_burg: ja
-  burg_herren_von_ebersbach_zeit: staufische Zeit
-  burgmauer_reste_im_friedhof: true
-GUELTIG_AB: staufische Zeit
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 278-ebersbach-fils/005
-ENTITÄT: kirche
-BEZEICHNUNG: Herz-Jesu-Kirche
-ORTSTEIL_BEZUG: Kernstadt
-QUELLE: https://www.ebersbach.de/resources/02 Datenobjekte/PDF-Dateien/Stadtarchiv/Geschichtspfad Ebersbach an der Fils_web.pdf | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  konfession: katholisch
-  siedlung_viertel: Siedlung
+  ersterwuehnung: 1554
+  funktion_original: "Rathaus, Schlachthaus, Kornhaus und Lager"
+  anbau: 1723
+  amtsdiener_ab: 1817
+  amtsdiener_wohnung: Erdgeschoss (Stube, Kammer, Küche)
+  hochwasser_problem: "regelmäßig unter Wasser"
+  schultheiß_1882: Gottlob Frank (erster gewählter Schultheiß)
+  neubau_beschluss: 1886-03
+  neubau_architekt: Johann Wendelin Braunwald
+  neubau_recycling: "Baumaterialien vom Altbau recycelt"
+  neubau_material: Backsteinbau
+  neubau_bezug: 1887-06
+  denkmalschutz: true
+  erweiterungsbau_architekten: "Kurrle+Harris Lieb+Lieb"
+  erweiterungsbau_massnahme: "Bestehende Bebauung bis zur Bahnlinie abgerissen, Bahnhofsallee und Kreisel entstanden"
+  anfangs_unterkuenfte: "Freiwillige Feuerwehr, Landespolizei, Notariat"
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
-ID: 278-ebersbach-fils/006
-ENTITÄT: badstube
-BEZEICHNUNG: Badstube
-ORTSTEIL_BEZUG: Kernstadt
-QUELLE: https://www.ebersbach.de/resources/02 Datenobjekte/PDF-Dateien/Stadtarchiv/Geschichtspfad Ebersbach an der Fils_web.pdf | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  adresse: Georg-Weingardt-Straße Nr. 4
-  erste_erwaehnung: 1535
-  abgebrannt: 1911
-  gab_name: Badrain (Uferböschung)
-GUELTIG_AB: 1535
-GUELTIG_BIS: 1911
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
----
-ID: 278-ebersbach-fils/007
-ENTITÄT: muehle
-BEZEICHNUNG: Äußere Mühle
-ORTSTEIL_BEZUG: Kernstadt
-QUELLE: https://www.ebersbach.de/resources/02 Datenobjekte/PDF-Dateien/Stadtarchiv/Geschichtspfad Ebersbach an der Fils_web.pdf | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  lage: Südufer Fils
-  kanal: äußerer Mühlkanal
-  dargestellt_in: Forstlagerbuch 1685
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 278-ebersbach-fils/008
-ENTITÄT: saege
-BEZEICHNUNG: Sägemühle
-ORTSTEIL_BEZUG: Kernstadt
-QUELLE: https://www.ebersbach.de/resources/02 Datenobjekte/PDF-Dateien/Stadtarchiv/Geschichtspfad Ebersbach an der Fils_web.pdf | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  standort: Georg-Weingardt-Straße (Mühlbach)
-  errichtet_um: 17. Jahrhundert
-  stillgelegt_um: 1900
-GUELTIG_AB: 1600
-GUELTIG_BIS: 1900
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 278-ebersbach-fils/009
-ENTITÄT: gerberhandwerk
-BEZEICHNUNG: Gerber
-ORTSTEIL_BEZUG: Kernstadt
-QUELLE: https://www.ebersbach.de/resources/02 Datenobjekte/PDF-Dateien/Stadtarchiv/Geschichtspfad Ebersbach an der Fils_web.pdf | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  standort: Georg-Weingardt-Straße (Mühlbach)
-  errichtet_um: 17. Jahrhundert
-  stillgelegt_um: 1900
-GUELTIG_AB: 1600
-GUELTIG_BIS: 1900
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 278-ebersbach-fils/010
-ENTITÄT: industrieanlage
-BEZEICHNUNG: Zementmühle mit Zementbrennofen
-ORTSTEIL_BEZUG: Kernstadt
-QUELLE: https://www.ebersbach.de/mitteilung/Geschichte-der-Firma-KAUFFMANN-und-des-Firmengelaendes-Vortrag-am-Montag-19-Oktober-article4833 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  standort: KAUFFMANN-Areal (vorherige Nutzung)
-  errichtet_um: 1888
-  betrieb_ende: 1904
-  betreiber: Dorfmühlenbesitzer
-GUELTIG_AB: 1888
-GUELTIG_BIS: 1904
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 278-ebersbach-fils/011
-ENTITÄT: kapselfabrik
-BEZEICHNUNG: Kapselfabrik
-ORTSTEIL_BEZUG: Kernstadt
-QUELLE: https://www.ebersbach.de/resources/02 Datenobjekte/PDF-Dateien/Stadtarchiv/Geschichtspfad Ebersbach an der Fils_web.pdf | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  standort: Georg-Weingardt-Straße (Mühlbach)
-  vorige_nutzung: Mühle (als Kapselfabrik genutzte Mühle)
-  abgebrannt: 1914
-GUELTIG_AB: 1900
-GUELTIG_BIS: 1914
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.82
----
-ID: 278-ebersbach-fils/012
-ENTITÄT: unternehmen
-BEZEICHNUNG: Hildenbrand
-ORTSTEIL_BEZUG: Kernstadt
-QUELLE: https://www.ebersbach.de/resources/02 Datenobjekte/PDF-Dateien/Stadtarchiv/Geschichtspfad Ebersbach an der Fils_web.pdf | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  standort: Georg-Weingardt-Straße (Neubau nach 1914)
-  produkt: Flechtartikel
-  errichtet_nach: 1914
-GUELTIG_AB: 1914
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
----
-ID: 278-ebersbach-fils/013
-ENTITÄT: unternehmen
-BEZEICHNUNG: KAUFFMANN
-ORTSTEIL_BEZUG: Kernstadt
-QUELLE: https://www.ebersbach.de/mitteilung/Geschichte-der-Firma-KAUFFMANN-und-des-Firmengelaendes-Vortrag-am-Montag-19-Oktober-article4833 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  betriebs_dauer: ca. 100 Jahre
-  gruendung_ort_alt: Kloster Denkendorf
-  umzug_nach_ebersbach: 1905
-  grundung_ebersbach_grund: Industriebrache mit Wasserkraft, Nähe Bahnhof
-  gruender: Fritz Kauffmann (Vater)
-  gruender_sohn: Fritz Alexander Kauffmann
-  produkte: Schokolade, Likör, Senf, Sauerkonserven
-  hoflieferant: königlich (zeitweise)
-  standort: KAUFFMANN-Areal
-GUELTIG_AB: 1905
-GUELTIG_BIS: ca. 2000
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.88
----
 ID: 278-ebersbach-fils/014
-ENTITÄT: museumsveranstaltung
-BEZEICHNUNG: Ebersbacher Museumsnacht
-ORTSTEIL_BEZUG: Kernstadt
-QUELLE: https://www.ebersbach.de/mitteilung/Erste-Ebersbacher-Museumsnacht-am-10-Oktober-article4828 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  erstes_ereignis: ja
-  datum: 10.10.2026
-  uhrzeit: 19:00-22:30
-  besonderheit_sammlung: historische Petroleumlampen, Öfen und Kocher (über 100 Jahre alt)
-  sammler: Jürgen Fliegers (Roßwälden)
-  sammlung_anzahl: ca. 100
-GUELTIG_AB: 2026
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
----
-ID: 278-ebersbach-fils/015
-ENTITÄT: person
-BEZEICHNUNG: Arnolf von Ebersbach
+ENTITÄT: kirche
+BEZEICHNUNG: Veitskirche
+ORTSTEIL_BEZUG: Ebersbach
+FACETTE: GESCHICHTE
 QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  titel: kaiserlicher Ministerial
-  zeit: staufische Zeit
-  erwaehnung_erstmalig: um 1170
-  erwaehnung_quelle: Traditionsbuch Kloster Ursberg
-  aktion: Schenkung von sechs Gütern an Kloster für drei Pflegetöchter
-  erfindung_familienname: benannte sich nach Dienstsitz "von Ebersbach"
-GUELTIG_AB: 1160
-IST_VERMUTLICH_AKTUELL: false
+  ersterwuehnung: 1228
+  benennung_ab: 1481
+  benennung: St. Veit
+  bautyp: ehemalige Wehrkirche
+  kirchhof_ummauerung: true
+  chor_stil: Netzgewölbe
+  turm_beschaedigung: 1625 (Blitzschlag)
+  turm_wiederaufbau: 1625
+  turm_baumeister: Heinrich Schickhardt
+  renovierung_jahr: 1956
+  renovierung_leitung: Paul Heim jun. (Stuttgarter Architekt)
+  fenster_kuenstler: Rudolf Yelin d. J.
+  fenster_motiv: Altes Testament, Neues Testament 1 (Evangelien), Neues Testament 2
+  fenster_jahr: 1956
+  burgstelle: "vermutlich Burg der Herren von Ebersbach (archäologisch nicht belegt)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/015
+ENTITÄT: kirche
+BEZEICHNUNG: Leonhardskirche
+ORTSTEIL_BEZUG: Bünzwangen
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  ersterwuehnung_kapelle: 1481
+  kapelle_name: St. Leonhard
+  neuerbauung_jahr: 1778
+  neuerbauung_stil: "chorloser Rechteckbau"
+  neuerbauung_massnahme: "Anbau an alten Turm"
+  barockgemaelde: "zwölf Apostel und Jesus auf Emporenbrüstung"
+  oelgemaelde: "drei Gemälde (Christus, Moses, Johannes der Täufer; um 1885)"
+  oelgemaelde_kuenstler: Jakob Grünenwald
+  oelgemaelde_kuenstler_beschreibung: "Bünzwanger Künstler und Professor der Stuttgarter Kunstakademie"
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 278-ebersbach-fils/016
-ENTITÄT: person
-BEZEICHNUNG: Volknand von Ebersbach
-QUELLE: https://www.ebersbach.de/resources/02 Datenobjekte/PDF-Dateien/Stadtarchiv/Geschichtspfad Ebersbach an der Fils_web.pdf | Gemeinde-Webseite
+ENTITÄT: kirche
+BEZEICHNUNG: Laurentiuskirche
+ORTSTEIL_BEZUG: Sulpach
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
 EIGENSCHAFTEN:
-  auch_genannt: Volknand von Staufen
-  verhaeltnis_kaiser: weitläufiger Verwandter Friedrich I.
-  territorium_umfang: Schurwald bis über Filstal
-  gruendung: Prämonstratenserstift Adelberg
-  gruendung_jahr: 1178
-  gruendung_weihe: ja
-  ehefraue: Adelheid (Vorname)
-  todesjahr_vor: 1188
-  keine_erben: ja
-GUELTIG_AB: 1178
-GUELTIG_BIS: 1188
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.87
+  ersterwuehnung: 1275
+  benennung_16_jh: St. Lorenz
+  jetzige_form_jahr: 1607
+  renovierung_jahr: 1955
+  fenster_kuenstler: Rudolf Yelin d. J.
+  fenster_motiv: "Evangelisten mit Symbolen; Abendmahl, Kreuzigung, Auferstehung, Königskrone"
+  kirchengemeinde_fusion: 2013 (mit Bünzwangen)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 278-ebersbach-fils/017
-ENTITÄT: person
-BEZEICHNUNG: Melchior von Ebersbach
-QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
+ENTITÄT: kirche
+BEZEICHNUNG: Benedikts-Kirche
+ORTSTEIL_BEZUG: Roßwälden
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
 EIGENSCHAFTEN:
-  titel: Niederadeliger
-  letzte_erwaehnung: 1374
-  besitz: Stullenhof bei Geradstetten
-  rang: Dienstmann von Graf Eberhard II. von Württemberg
-  status_fam: letztes Familienmitglied "von Ebersbach" erwähnt
-  schicksal: Geschlecht ausgestorben
-GUELTIG_BIS: 1374
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
+  ersterwuehnung: 1275
+  benennung_16_jh: St. Benedikt
+  bautyp: Saalbau mit dreiseitigem Chorschluss
+  bauzeit: 16. Jahrhundert
+  renovierung_jahr: 1726
+  sakristei_anbau: 1980
+  taufstein_datierung: 14./15. Jahrhundert
+  fenster_kuenstler: Adolf Valentin Saile
+  fenster_jahr: 1980
+  fenster_motiv: "Sündenfall, Moses, Geburt Christi; Kreuzigung, Auferstehung, Weltenherrscher; Pfingsten und Wunder"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 278-ebersbach-fils/018
-ENTITÄT: person
-BEZEICHNUNG: Matthäus Hehl
-QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
+ENTITÄT: kirche
+BEZEICHNUNG: Blasiuskirche
+ORTSTEIL_BEZUG: Weiler ob der Fils
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
 EIGENSCHAFTEN:
-  geburtsort: Ebersbach
-  geburt: 1705
-  tod: 1787
-  todort: Lititz, Pennsylvania
-  beruf: Bischof der Herrnhuter Brüdergemeine
-GUELTIG_AB: 1705
-GUELTIG_BIS: 1787
-IST_VERMUTLICH_AKTUELL: false
+  bau_jahr: 1603
+  bau_ort: "Stelle eines Vorgängerbaus"
+  stil: Renaissance
+  chor: nicht eingezogen
+  kanzel_lage: Nordwand
+  emporen: "West- und ehemalige Südempore mit ehemaliger Außentreppe"
+  anbau_jahr: 1990
+  anbau_funktion: "Sakristei und Gruppenraum"
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 278-ebersbach-fils/019
-ENTITÄT: person
-BEZEICHNUNG: Johannes Woelffle
-QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
+ENTITÄT: kirche
+BEZEICHNUNG: Herz-Jesu-Kirche
+ORTSTEIL_BEZUG: Ebersbach
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
 EIGENSCHAFTEN:
-  geburtsort: Ebersbach
-  geburt: 1807
-  tod: 1893
-  todort: Faurndau
-  beruf: Lithograph
-GUELTIG_AB: 1807
-GUELTIG_BIS: 1893
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  beschreibung: "Katholische Kirche"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
 ---
 ID: 278-ebersbach-fils/020
-ENTITÄT: person
-BEZEICHNUNG: Jakob Grünenwald
-ORTSTEIL_BEZUG: Bünzwangen
+ENTITÄT: museum
+BEZEICHNUNG: Stadtmuseum Alte Post
+ORTSTEIL_BEZUG: Ebersbach
+FACETTE: FREIZEIT
 QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  geburtsort: Ebersbach, Stadtteil Bünzwangen
-  geburt: 1821
-  tod: 1896
-  todort: Stuttgart
-  beruf: Kunstmaler, Dozent an der Kunsthochschule Stuttgart
-GUELTIG_AB: 1821
-GUELTIG_BIS: 1896
-IST_VERMUTLICH_AKTUELL: false
+  gebaeude_erstellung: 1596
+  denkmalschutz: true
+  sammlung_hauptbestand: Jakob-Grünenwald-Sammlung
+  ausstellungsraum_thema: Kunstschriftsteller Fritz Alexander Kauffmann
+  wechselausstellungen: true
+IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 278-ebersbach-fils/021
-ENTITÄT: person
-BEZEICHNUNG: Theodor Karl Schmid
-QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
+ENTITÄT: museum
+BEZEICHNUNG: Museum Patina
+ORTSTEIL_BEZUG: Ebersbach
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
 EIGENSCHAFTEN:
-  geburtsort: Ebersbach
-  geburt: 1876
-  tod: 1963
-  todort: Stuttgart-Heumaden
-  beruf: Pädagoge, Komponist
-  vorbild: Johann Sebastian Bach, August Halm
-GUELTIG_AB: 1876
-GUELTIG_BIS: 1963
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  sammlung_inhalt: "alte Autos und Motorräder"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
 ---
 ID: 278-ebersbach-fils/022
-ENTITÄT: person
-BEZEICHNUNG: Johann Friedrich Schwahn
-QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
+ENTITÄT: museum
+BEZEICHNUNG: Jakob-Grünenwald-Gedächtnisstätte
+ORTSTEIL_BEZUG: Bünzwangen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
 EIGENSCHAFTEN:
-  geburtsort: Ebersbach
-  geburt: 1729
-  tod: 1760
-  todort: Vaihingen an der Enz
-  spitzname: Sonnenwirtle
-  vergehen: Raub und Mord
-  verurteilung: Todesurteil
-  literarische_verarbeitung: Friedrich Schiller "Der Verbrecher aus verlorener Ehre"
-GUELTIG_AB: 1729
-GUELTIG_BIS: 1760
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.9
+  beschreibung: "Gedächtnisstätte für Künstler und Professor Jakob Grünenwald"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
 ---
 ID: 278-ebersbach-fils/023
-ENTITÄT: person
-BEZEICHNUNG: Fritz Alexander Kauffmann
+ENTITÄT: personlichkeit
+BEZEICHNUNG: Arnolf von Ebersbach
+FACETTE: GESCHICHTE
 QUELLE: https://www.ebersbach.de/resources/02 Datenobjekte/PDF-Dateien/Stadtarchiv/Geschichtspfad Ebersbach an der Fils_web.pdf | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  geburt: 1892
-  tod: 1945
-  umzug_nach_ebersbach: 1905 (mit Eltern und Brüdern)
-  vater_unternehmen_ursprung: Kloster Denkendorf
-  vater_unternehmen_umzug: nach Ebersbach
-  ausbildung: Kunstgeschichte, Romanistik
-  beruf: Reformpädagoge
-  anstellung_pädagogische_akademie: Halle (1931)
-  anstellung_ende: 1933 (Nationalsozialisten)
-  rueckkehr: nach Ebersbach
-  werk: Roman "Leonhard – Chronik einer Kindheit"
-  werk_entstehung_zeit: Zweiter Weltkrieg
-  veroeffentlichung_erste: 1957
-  veroeffentlichung_manesse_reihe: 1985
-  veroeffentlichung_dritte_auflage: 2018
-  veroeffentlichung_foerderung: Deutsche Akademie für Sprache und Dichtung
-GUELTIG_AB: 1892
-GUELTIG_BIS: 1945
+  titel: "kaiserlicher Ministerial in Diensten Kaiser Friedrich I."
+  zeitraum: um 1160-1170
+  schenkung_betrag: sechs Höfe
+  schenkung_empfaenger: Prämonstratenserkloster Ursberg
+  schenkung_grund: "für seine drei Pflegetöchter"
+  ersterwuehnung_quelle: "Traditionsbuch des Klosters Ursberg (12. Jahrhundert)"
+  ersterwuehnung_text_latein: "Arnolfus de Ebersbac … cecaris ministerialis"
+  bedeutung_fuer_ort: "Ersterwähnung Ebersbachs"
+  namensherkunft_erklarung: "benannte sich nach seinem Dienstsitz, zur Unterscheidung von gleichnamigen Männern"
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.92
+GUELTIG_AB: 1160
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 278-ebersbach-fils/024
-ENTITÄT: kunstwerk
-BEZEICHNUNG: Leonhard – Chronik einer Kindheit
+ENTITÄT: personlichkeit
+BEZEICHNUNG: Volknand von Ebersbach
+FACETTE: GESCHICHTE
 QUELLE: https://www.ebersbach.de/resources/02 Datenobjekte/PDF-Dateien/Stadtarchiv/Geschichtspfad Ebersbach an der Fils_web.pdf | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  autor: Fritz Alexander Kauffmann
-  genre: Entwicklungsroman
-  entstehungszeit: Zweiter Weltkrieg
-  veroeffentlichung_erste: 1957
-  veroeffentlichung_reihe_manesse: 1985
-  veroeffentlichung_dritte_auflage: 2018
-  reihe: Manesse Bibliothek der Weltliteratur
-  inhalt: autobiografische Kindheit des Autors
-  literarischer_status: Weltliteratur
-GUELTIG_AB: 1957
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+  auch_genannt: "Volknand von Staufen"
+  bedeutung_fuer_ort: "bekanntester Herr von Ebersbach"
+  verwandtschaft: "weitläufiger Verwandter von Kaiser Friedrich I."
+  territorium: "vom Schurwald bis weit über das Filstal hinaus"
+  gründung_stift_adelberg: 1178
+  gründung_stift_adelberg_description: "Prämonstratenser-Stift"
+  gründung_grund: "Herzensabsicht"
+  sterbejahr: vor 1188
+  ehefrauen_vorname: Adelheid
+  stift_besitz_in_ebersbach: true
+  stift_grundstuecke: 64
+  stift_abgaben_termin: Martini (11. November)
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1178
+VERTRAUEN_EXTRAKTION: 0.85
 ---
 ID: 278-ebersbach-fils/025
-ENTITÄT: partnerstadt
-BEZEICHNUNG: Bourg-lès-Valence
+ENTITÄT: personlichkeit
+BEZEICHNUNG: Matthäus Hehl
+FACETTE: ALLTAG
 QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: Südostfrankreich
-  verbruederung_seit: 1980
-  beziehung: verschwistert
-GUELTIG_AB: 1980
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  geburtsjahr: 1705
+  geburtsort: Ebersbach an der Fils
+  sterbejahr: 1787
+  sterbeort: Lititz, Pennsylvanien
+  beruf: Bischof der Herrnhuter Brüdergemeine
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1705
+GUELTIG_BIS: 1787
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 278-ebersbach-fils/026
-ENTITÄT: partnerstadt
-BEZEICHNUNG: Ebersbach/Neugersdorf
+ENTITÄT: personlichkeit
+BEZEICHNUNG: Johannes Woelffle
+FACETTE: ALLTAG
 QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  lage: Sachsen
-  verbruederung_seit: 1991
-  beziehung: verschwistert
-GUELTIG_AB: 1991
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  geburtsjahr: 1807
+  geburtsort: Ebersbach an der Fils
+  sterbejahr: 1893
+  sterbeort: Faurndau
+  beruf: "bekannter Lithograph"
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1807
+GUELTIG_BIS: 1893
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 278-ebersbach-fils/027
-ENTITÄT: stadtteil
-BEZEICHNUNG: Büchenbronn
-QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
+ENTITÄT: personlichkeit
+BEZEICHNUNG: Jakob Grünenwald
+FACETTE: ALLTAG
+QUELLE: https://www.ebersbach.de/ortstiel/Ebersbach-district317 | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  status: Stadtteil seit Erhebung zur Stadt
-  eingemeindung: 12.02.1975
-GUELTIG_AB: 1975
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  geburtsjahr: 1821
+  geburtsort: Bünzwangen
+  sterbejahr: 1896
+  sterbeort: Stuttgart
+  beruf_titel: "Kunstmaler und Dozent an der Kunsthochschule Stuttgart"
+  kunst_professor: "Professor der Stuttgarter Kunstakademie"
+  stil: Genremaler
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1821
+GUELTIG_BIS: 1896
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 278-ebersbach-fils/028
-ENTITÄT: stadtteil
-BEZEICHNUNG: Bünzwangen
+ENTITÄT: personlichkeit
+BEZEICHNUNG: Theodor Karl Schmid
+FACETTE: ALLTAG
 QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  status: Stadtteil seit Erhebung zur Stadt
-  eingemeindung: 12.02.1975
-GUELTIG_AB: 1975
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  geburtsjahr: 1876
+  geburtsort: Ebersbach an der Fils
+  sterbejahr: 1963
+  sterbeort: Stuttgart-Heumaden
+  beruf: "Pädagoge und Komponist"
+  vorbild: "Johann Sebastian Bach und August Halm"
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1876
+GUELTIG_BIS: 1963
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 278-ebersbach-fils/029
-ENTITÄT: stadtteil
-BEZEICHNUNG: Krapfenreut
+ENTITÄT: personlichkeit
+BEZEICHNUNG: Johann Friedrich Schwahn
+FACETTE: ALLTAG
 QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  status: Stadtteil seit Erhebung zur Stadt
-  eingemeindung: 12.02.1975
-GUELTIG_AB: 1975
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  geburtsjahr: 1729
+  geburtsort: Ebersbach an der Fils
+  sterbejahr: 1760
+  sterbeort: Vaihingen/Enz
+  spitzname: "Sonnenwirtle"
+  ruhm: "zweifelhafter Ruhm"
+  verbrechen: "Raub und Mord"
+  strafe: Todesurteil
+  literarische_verarbeitung: "Schillers 'Der Verbrecher aus verlorener Ehre'"
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1729
+GUELTIG_BIS: 1760
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 278-ebersbach-fils/030
-ENTITÄT: stadtteil
-BEZEICHNUNG: Roßwälden
-QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
+ENTITÄT: personlichkeit
+BEZEICHNUNG: Fritz Alexander Kauffmann
+FACETTE: ALLTAG
+QUELLE: https://www.ebersbach.de/resources/02 Datenobjekte/PDF-Dateien/Stadtarchiv/Geschichtspfad Ebersbach an der Fils_web.pdf | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  status: Stadtteil seit Erhebung zur Stadt
-  eingemeindung: 12.02.1975
-GUELTIG_AB: 1975
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
+  geburtsjahr: 1892
+  sterbejahr: 1945
+  ankunft_in_ebersbach: 1905
+  ankunft_grund: "Vater verlegte sein Unternehmen vom Kloster Denkendorf hierher"
+  unternehmen: "Industriebrache mit Wasserkraft nahe Bahnhof"
+  studium: "Kunstgeschichte und Romanistik"
+  beruf_1931: "Dozent für Kunst- und Zeichenunterricht an der Pädagogischen Akademie Halle"
+  reformpaedagoge: true
+  ns_entlassung: 1933
+  ns_grund: "Entlassung durch Nationalsozialisten"
+  rueckkehr_ebersbach: 1933 (nach Entlassung)
+  hauptwerk: "Leonhard – Chronik einer Kindheit"
+  schreibzeitraum: "während des Zweiten Weltkrieges"
+  hauptwerk_protagonist: "Junge Leonhard, Nacherleben der eigenen Kindheit"
+  veroeffentlichung_1: 1957
+  veroeffentlichung_2: 1985 (Manesse Bibliothek der Weltliteratur)
+  veroeffentlichung_3: 2018 (erweiterte Ausgabe mit Förderung der Deutschen Akademie für Sprache und Dichtung)
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1892
+GUELTIG_BIS: 1945
+VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 278-ebersbach-fils/031
-ENTITÄT: stadtteil
-BEZEICHNUNG: Sulpach
+ENTITÄT: partnergemeinde
+BEZEICHNUNG: Bourg-lès-Valence
+FACETTE: POLITIK
 QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  status: Stadtteil seit Erhebung zur Stadt
-  eingemeindung: 12.02.1975
-GUELTIG_AB: 1975
+  land: Frankreich
+  region: Südostfrankreich
+  partnerschaft_ab: 1980
+  partnerschaft_staendigkeit: "Schwesterstadt"
 IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1980
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 278-ebersbach-fils/032
-ENTITÄT: stadtteil
-BEZEICHNUNG: Weiler
+ENTITÄT: partnergemeinde
+BEZEICHNUNG: Ebersbach-Neugersdorf
+FACETTE: POLITIK
 QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  status: Stadtteil seit Erhebung zur Stadt
-  eingemeindung: 12.02.1975
-GUELTIG_AB: 1975
+  land: Deutschland
+  bundesland: Sachsen
+  partnerschaft_ab: 1991
+  partnerschaft_staendigkeit: "Schwesterstadt"
 IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1991
 VERTRAUEN_EXTRAKTION: 0.95
 ---
 ID: 278-ebersbach-fils/033
-ENTITÄT: museum
-BEZEICHNUNG: Stadtmuseum Alte Post
-ORTSTEIL_BEZUG: Kernstadt
-QUELLE: https://www.ebersbach.de/mitteilung/Erste-Ebersbacher-Museumsnacht-am-10-Oktober-article4828 | Gemeinde-Webseite
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Bahnhof Ebersbach
+ORTSTEIL_BEZUG: Ebersbach
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
 EIGENSCHAFTEN:
-  gebaeude_typ: historisches Gebäude (Alte Post)
-  sammlung: Geschichte der Stadt, Kunst, Industrie
-  veranstaltungen: Museumsnacht (seit 2026)
+  bahnlinie: Filstalbahn
+  bahnlinie_verbindung: Stuttgart - Neu-Ulm
+  veroeffentlichung_eröffnung: 1847
 IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1847
 VERTRAUEN_EXTRAKTION: 0.9
 ---
 ID: 278-ebersbach-fils/034
-ENTITÄT: stift
-BEZEICHNUNG: Stift Adelberg
-QUELLE: https://www.ebersbach.de/resources/02 Datenobjekte/PDF-Dateien/Stadtarchiv/Geschichtspfad Ebersbach an der Fils_web.pdf | Gemeinde-Webseite
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Bundesstraße B10
+FACETTE: INFRA
+QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  ordnung: Prämonstratenser
-  gruender: Volknand von Ebersbach
-  gruender_weihe: 1178
-  besitzungen_ebersbach: 64 Grundstücke
-  abgabenpflicht_rhythmus: jährlich zu Martini (11. November)
-  abgaben_beispiel_1701: 1 Gulden 41 Kreuzer 5 Heller, 6 Scheffel Dinkel, 2 Simri, 1 Vierling, 7 Scheffel Hafer, 4 Simri, 4 Vierling, 3 Simri Öl, 2 alte Hennen, 8 junge Hühner, 300 Eier, 20 Käse
-GUELTIG_AB: 1178
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.85
----
-ID: 278-ebersbach-fils/035
-ENTITÄT: sammlung
-BEZEICHNUNG: Sammlung historischer Lampen, Öfen und Kocher
-QUELLE: https://www.ebersbach.de/mitteilung/Erste-Ebersbacher-Museumsnacht-am-10-Oktober-article4828 | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  sammler: Jürgen Fliegers
-  herkunftsort_sammler: Roßwälden
-  anzahl_objekte: ca. 100
-  alter_objekte: ca. 100 Jahre
-  gegenstaende: Petroleumlampen, Öfen, Kocher
-  ausgestellt_in: Stadtmuseum Alte Post
-  besonderheit: einige Stücke werden in Betrieb gezeigt
+  bedeutung_fuer_ort: "bindet Stadt in Großraum Stuttgart und überregionale Verkehrsverbindungen ein"
+  verkehrsverlagerung: 1990 (Transitverkehr verlagert)
+  verkehrsverlagerung_folge: "Neue Impulse zur Gestaltung der Innenstadt"
 IST_VERMUTLICH_AKTUELL: true
 VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 278-ebersbach-fils/035
+ENTITÄT: infrastruktur_verkehr
+BEZEICHNUNG: Bürgerbus Eberbus
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  linie: "BB 90"
+  abdeckung: "Stadtgebiet"
+  beschreibung: "innerstädtischer Busverkehr"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/036
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Parkraumbewirtschaftungszone
+ORTSTEIL_BEZUG: Ebersbach
+FACETTE: INFRA
+QUELLE: https://www.ebersbach.de/mitteilung/Die-Sache-mit-der-Parkscheibe-Parkraumbewirtschaftungszone-Innenstadt-article4834 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  einfuehrung_jahr: 2018
+  bereich_marktplatz: "ab Rathaus-Kreisverkehr"
+  bereich_hauptstrasse: "bis zur Einmündung Friedrichstraße"
+  bereich_weitere: "Kirchheimer Straße, Georg-Weingardt-Straße, Bourg-lès-Valence-Platz, Fritz-Kauffmann-Straße, Bahnhofstraße, Wilhelmstraße bis Karlstraße"
+  parkscheibe_dauer: 90 Minuten
+  parkscheibe_zeit_montag_freitag: 7 Uhr - 18 Uhr
+  parkscheibe_zeit_samstag: 7 Uhr - 14 Uhr
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2018
+VERTRAUEN_EXTRAKTION: 0.95
+---
+ID: 278-ebersbach-fils/037
+ENTITÄT: wappen
+BEZEICHNUNG: Wappen Ebersbach an der Fils
+FACETTE: GESCHICHTE
+QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "stehender gelber Eber auf grünem Grund vor rotem Hintergrund"
+  blasonierung: "In Rot auf grünem Grund ein stehender goldener Eber mit silbernen Hauern"
+  ersterwuehnung_siegel: 1489
+  erste_farbige_beschreibung: 1535
+  superlativ: "ältestes farbiges Wappen im Landkreis Göppingen"
+  aenderungen_historie: "Darstellung des Ebers änderte sich: farbige Zeichnung 1535 stehend; manche ältere Siegel schreitend oder springend"
+  marksteine_verzierung: "Doppelhaken (seit 1686 belegt)"
+  flaggenfarben: Grün-Rot
+  flaggen_seit: 1920er-Jahre
+  heraldik_vertoß: "Farbkombination rot-grün verstößt gegen Farbregeln der Heraldik"
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1489
+VERTRAUEN_EXTRAKTION: 0.92
+---
+ID: 278-ebersbach-fils/038
+ENTITÄT: wanderweg
+BEZEICHNUNG: Filstalroute
+FACETTE: FREIZEIT
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: "Radweg"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 278-ebersbach-fils/039
+ENTITÄT: wanderweg
+BEZEICHNUNG: Route der Industriekultur im Filstal
+FACETTE: FREIZEIT
+QUELLE: ZEUGEN (OpenStreetMap)
+EIGENSCHAFTEN:
+  beschreibung: "Radweg"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.7
+---
+ID: 278-ebersbach-fils/040
+ENTITÄT: wanderweg
+BEZEICHNUNG: EberTrail
+FACETTE: FREIZEIT
+QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Mountainbikestrecke"
+  bedeutung_fuer_ort: "Freizeiteinrichtung"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/041
+ENTITÄT: wanderweg
+BEZEICHNUNG: Ebersbacher Rundwanderwege
+FACETTE: FREIZEIT
+QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Rundwanderwege"
+  bedeutung_fuer_ort: "Freizeiteinrichtung"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/042
+ENTITÄT: geschichtlicher_ort
+BEZEICHNUNG: Friedhof mit Burgmauer-Resten
+ORTSTEIL_BEZUG: Ebersbach
+FACETTE: GESCHICHTE
+QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Reste der Burgmauer der Herren von Ebersbach"
+  herkunft: "Burg bei der heutigen Veitskirche"
+  erhalt: "in der heutigen Friedhofsmauer erhalten"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.8
+---
+ID: 278-ebersbach-fils/043
+ENTITÄT: industrie
+BEZEICHNUNG: Industrialisierung Ebersbach
+FACETTE: ALLTAG
+QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  erster_industriebetrieb_jahr: 1862
+  zweiter_industriebetrieb_jahr: 1886-1887
+  bedeutung: "Handwerkerdorf entwickelt sich zum Industrieort"
+  einwohnerentwicklung_1880: 1501
+  einwohnerentwicklung_1910: 2804
+  auslaenderquote_1910: 5%
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1862
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 278-ebersbach-fils/044
+ENTITÄT: handwerk
+BESCHREIBUNG: Historische Handwerkstätigkeiten
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "Ort war vor allem vom Handwerk geprägt"
+  handwerkszweige: "Leinenweber, Schmiede, Wagner"
+  besonderheit: "Sandler bis in die 1960er Jahre in Ebersbacher Steinbrüchen"
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_BIS: 1960
+VERTRAUEN_EXTRAKTION: 0.9
+---
+ID: 278-ebersbach-fils/045
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Raichberg-Gymnasium
+ORTSTEIL_BEZUG: Ebersbach
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  schultyp: Gymnasium
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/046
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Raichberg-Realschule
+ORTSTEIL_BEZUG: Ebersbach
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  schultyp: Realschule
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/047
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Marktschule
+ORTSTEIL_BEZUG: Ebersbach
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  schultyp: Grundschule
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/048
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Hardtschule
+ORTSTEIL_BEZUG: Ebersbach
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  schultyp: Grundschule / Sonderpädagogisches Bildungs- und Beratungszentrum mit Förderschwerpunkt Lernen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/049
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Stadtbibliothek
+ORTSTEIL_BEZUG: Ebersbach
+FACETTE: INFRA
+QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Bildungseinrichtung mit regem Zuspruch"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/050
+ENTITÄT: infrastruktur_bildung
+BEZEICHNUNG: Volkshochschule
+ORTSTEIL_BEZUG: Ebersbach
+FACETTE: INFRA
+QUELLE: https://www.ebersbach.de/ortsteil/Ebersbach-district317 | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: "Bildungseinrichtung mit regem Zuspruch"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/051
+ENTITÄT: sport_verein
+BEZEICHNUNG: SV Ebersbach
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  sportart: Fußball
+  liga_aufstieg: 2009
+  liga_aktuell: "Fußball-Landesliga"
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2009
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/052
+ENTITÄT: sport_verein
+BEZEICHNUNG: SV Ebersbach - Ringen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  sportart: Ringen
+  liga_aufstieg_1_mannschaft: 2016
+  liga_aktuell_1_mannschaft: "Oberliga"
+  liga_2_mannschaft: "Landesklasse"
+  liga_2_mannschaft_ab: 2015
+  besonderheit: "Ringer vorwiegend mit Eigengewächsen"
+  jugendgruppe: "sehr erfolgreich bei Württembergischen Bezirks- und Deutschen Meisterschaften"
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2015
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/053
+ENTITÄT: sport_verein
+BEZEICHNUNG: TSV Ebersbach
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  vollname: "Türk. SV Ebersbach"
+  gruendung: 1997
+  sportart: Fußball
+  liga: "Fußball-Kreisliga A"
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1997
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/054
+ENTITÄT: sport_verein
+BEZEICHNUNG: TV Ebersbach
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "Turnverein mit verschiedenen Abteilungen"
+  abteilungen: "Leichtathletik, Sportakrobatik"
+  erfolg_sportakrobatik: "2012 deutsche Meisterschaften in Ebersbach"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/055
+ENTITÄT: sport_verein
+BEZEICHNUNG: RMSV Ebersbach Viktoria
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  vollname: "Rad und Motorsportverein Viktoria Ebersbach"
+  gruendung: 1908
+  jubilaeum: 2008 (100-jähriges Jubiläum)
+  sportart: Radball
+  besonderheit: "einziger Verein im Kreis Göppingen mit Radball"
+  breitensportgruppe: true
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1908
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/056
+ENTITÄT: sport_verein
+BEZEICHNUNG: HSG Ebersbach-Bünzwangen
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "Handballspielgemeinschaft"
+  bestandteile: "TV Ebersbach und TV Bünzwangen"
+  frauenmannschaft_aufstieg: 2007
+  frauenmannschaft_liga: Württembergliga
+  maennermannschaft_aufstieg: 2007
+  maennermannschaft_liga: Landesliga
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2007
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/057
+ENTITÄT: sport_verein
+BEZEICHNUNG: RVI Immergrün
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  ortsteil: Büchenbronn
+  vollname: "Radfahrerverein Immergrün Büchenbronn"
+  gruendung: 1924
+  jubilaeum: 2024 (100-jähriges Jubiläum)
+  aktivitaeten: "aktive Mountainbike-Gruppe mit eigenem Trail (Ebertrail), verschiedene andere Gruppen"
+  jugendgruppe: "eigene Räumlichkeiten im Büchenbronner Dorfgemeinschaftshaus"
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1924
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/058
+ENTITÄT: musik_gruppe
+BEZEICHNUNG: Musikverein Ebersbach
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  gbo: "Großes Blasorchester"
+  jbo: "Jugendblasorchester"
+  nwo: "Nachwuchsorchester"
+  eo: "Ehemaligenorchester (Blaskapelle D' Ehemalige)"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/059
+ENTITÄT: musik_gruppe
+BEZEICHNUNG: Akkordeon-Orchester Ebersbach
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: "AOE"
+  ensembles: "zwei Jugend- und ein Erwachsenenorchester"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/060
+ENTITÄT: infrastruktur_jugend
+BEZEICHNUNG: Kinder- und Jugendzentrum E3
+ORTSTEIL_BEZUG: Ebersbach
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 2008-06-06
+  besonderheit: "mit ehrenamtlicher Hilfe erbaut"
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 2008
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/061
+ENTITÄT: religion_gemeinschaft
+BEZEICHNUNG: Mevlana-Moschee
+ORTSTEIL_BEZUG: Ebersbach
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  glaube: Islam
+  bezeichnung_auch: Ditib
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/062
+ENTITÄT: religion_gemeinschaft
+BEZEICHNUNG: Süleymaniye-Moschee
+ORTSTEIL_BEZUG: Ebersbach
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  glaube: Islam
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/063
+ENTITÄT: kirchenbezirk
+BEZEICHNUNG: Kirchenbezirk Göppingen
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  umfasst: "alle evangelischen Gemeinden Eberbachs"
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/064
+ENTITÄT: personlichkeit
+BEZEICHNUNG: Katharina Kepler
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  geboren: 1547
+  gestorben: 1622
+  sterbeort: Roßwälden
+  beruf: "Mutter des kaiserlichen Astronomen Johannes Kepler"
+  beziehung_zu_ebersbach: "mit Ebersbach verbunden"
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1547
+GUELTIG_BIS: 1622
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/065
+ENTITÄT: personlichkeit
+BEZEICHNUNG: Wilhelm Waiblinger
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  geboren: 1804
+  gestorben: 1830
+  aufenthalt_ebersbach: 1808-1809
+  aufenthalt_ort: "Ebersbacher Pfarrhaus"
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1804
+GUELTIG_BIS: 1830
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/066
+ENTITÄT: personlichkeit
+BEZEICHNUNG: Hermann Diem
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  geboren: 1900
+  gestorben: 1975
+  beruf_1: "evangelischer Pastor und Theologe"
+  beruf_2: "radikaler Flügel der Oppositionsbewegung Bekennende Kirche gegen NS-Staat"
+  pfarrer_ebersbach: 1934-1956
+  pfarrer_ebersbach_duration: 22 Jahre
+  karriere_spaeter: "Rektor der Universität Tübingen"
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1900
+GUELTIG_BIS: 1975
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/067
+ENTITÄT: personlichkeit
+BEZEICHNUNG: Samuel Wülser
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  geboren: 1897
+  gestorben: 1977
+  nationalitaet: Schweiz
+  beruf: Maler
+  beziehung_ebersbach: "Familie mütterlicherseits stammt aus Ebersbach"
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1897
+GUELTIG_BIS: 1977
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/068
+ENTITÄT: personlichkeit
+BEZEICHNUNG: Gustav Seebich
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  geboren: 1899
+  gestorben: 1985
+  positionen: "Bürgermeister, Landrat, Präsident des Deutschen Landkreistages"
+IST_VERMUTLICH_AKTUELL: false
+GUELTIG_AB: 1899
+GUELTIG_BIS: 1985
+VERTRAUEN_EXTRAKTION: 0.85
+---
+ID: 278-ebersbach-fils/069
+ENTITÄT: personlichkeit
+BEZEICHNUNG: Alexander Neef
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Ebersbach_an_der_Fils | Wikipedia
+EIGENSCHAFTEN:
+  geboren: 1973
+  beruf: Generaldirektor
+  position_institution: "Pariser Oper"
+IST_VERMUTLICH_AKTUELL: true
+GUELTIG_AB: 1973
+VERTRAUEN_EXTRAKTION: 0.85

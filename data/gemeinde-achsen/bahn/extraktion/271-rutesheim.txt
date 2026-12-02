@@ -1,458 +1,934 @@
 ENTITÄT: ort
 BEZEICHNUNG: Rutesheim
+FACETTE: LAGE | GESCHICHTE | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  lage_region: Südwestecke Strohgäus
+  lage_landkreis: Böblingen
+  lage_bundesland: Baden-Württemberg
+  lage_entfernung_leonberg_km: 5
+  lage_entfernung_heimsheim_km: 7
+  lage_entfernung_stuttgart_km: 18
+  lage_entfernung_flughafen_stuttgart_km: 22
+  lage_autobahn: A8
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: ort
+BEZEICHNUNG: Rutesheim
+FACETTE: GESCHICHTE
 QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  gelaende: flache Senke in wellig bewegtem Gelände
-  besiedlung_kelten_um: -500
-  besiedlung_roemer: vor Christi Geburt
-  besiedlung_alemannen_um: 300
-  besiedlung_franken_um: 500
-  gruender: Ruotmar
-  besiedlung_grund_flussnamen_herkunft: Flußnamen wie "Glems" und "Neckar" stammen von Kelten
-  erstmals_urkundlich_erwaehnt_jahr: 767
-  urkundliche_bezeichnung: Villa Rothmaresheim in pago Enzigowe
-  urkundliche_erwaehnung_quelle: Codex des Klosters Lorsch an der Bergstraße
-  urkundliche_erwaehnung_transaktion: Hildemar schenkte dem Kloster einen Hof mit 40 Jaucherten Ackerlandes
-  superlativ_urkundliche_erwaehnung: ältester urkundlich erwähnter Ort im früheren Kreis Leonberg
-  kirche_erstes_erscheinen_um: 1100
-  stadtbrand_datum: 30.06.1837
-  stadtbrand_dauer_stunden: 3-4
-  stadtbrand_zerstoert_rathaus: 1
-  stadtbrand_zerstoert_freistehende_wohngebaeude: 47
-  stadtbrand_zerstoert_wohngebaeude_mit_scheunen: 20
-  stadtbrand_zerstoert_wagenschuppen: 85
-  stadtbrand_zerstoert_sonstiges: Waschhäuser, Ställe
-  stadtbrand_folge_wiederaufbau: breite schnurgerade Ortsdurchfahrt und geordnete Grundstückszuschnitte
-  stadtrechte_verleihung_datum: 01.07.2008
-  stadtrechte_verleihung_quelle: Ministerrat des Landes Baden-Württemberg
-  jubilaeum_1250_jahre_feier_jahr: 2017
-  jubilaeum_1250_jahre_veranstaltung: mehrmonatige Ausstellung "Rutesheims Weg durch die Zeit"
+  erstmals_urkundlich_erwaehnt: 767
+  erstmals_urkundlich_erwaehnt_als: Villa Rothmaresheim in pago Enzigowe
+  erstmals_urkundlich_erwaehnt_in: Codex Klosters Lorsch
+  superlativ: ältester urkundlich erwähnter Ort im früheren Kreis Leonberg
+  kelten_siedlung_zeit: ca. 500 v.Chr.
+  roemische_bauten_zeit: kurz vor Christi Geburt
+  roemische_bauten: Steinstraße Pforzheim-Rutesheim-Cannstatt, Gutshöfe, Soldatenunterkünfte, Ziegelei, Töpferei
+  alemannen_eindringen_zeit: 3. Jahrhundert n.Chr.
+  franken_eindringen_zeit: um 500 n.Chr.
+  gründer_namensvater: Ruotmar
+  kirche_erstmals_erwähnt: um 1100
+  grundherrschaft_15_jahrhundert: Böblinger Witwengut der Erzherzogin Mechthild
+  zunächst_zugehörigkeit_ab_1300: Grafschaft Württemberg
+  oberamt: Leonberg
+  bahnhof_eröffnung_jahr: 1869
+  bahnhof_strecke: Schwarzwaldbahn
+  große_feuersbrunst_datum: 30. Juni 1837
+  brand_gebäude_zerstört: 120 Gebäude
+  brand_folgen: breite schnurgerade Ortsdurchfahrt, geordnete Grundstückszuschnitte
+  stadträchte_verleihung_datum: 1. Juli 2008
+  stadträchte_verleihung_übergabe_datum: 26. Juni 2008
+  stadträchte_übergeben_von: Ministerpräsident Oettinger
+  jubiläum_1250_jahre: 2017
+GUELTIG_AB: 767
 IST_VERMUTLICH_AKTUELL: false
 VERTRAUEN_EXTRAKTION: 0.92
 
 ---
 
 ENTITÄT: ort
+BEZEICHNUNG: Rutesheim
+FACETTE: ALLTAG | INFRA
 QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/zahlen+und+fakten.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
   einwohnerzahl_gesamt: 11207
-  einwohnerzahl_rutesheim: 9850
-  einwohnerzahl_perouse: 1357
+  einwohnerzahl_stand: 31.12.2025
+  einwohnerzahl_rutesheim_stadteil: 9850
+  einwohnerzahl_perouse_ortsteil: 1357
   anteil_frauen: 5647
   anteil_maenner: 5560
   auslaendische_bevoelkerung_prozent: 12.5
-  gesamtflaeche_ha: 1622
-  rathaus_hoehe_ueber_nn: 447
-  koordinaten_nord: 48°48'
-  koordinaten_ost: 8°57'
-  hoechster_punkt_stockhau_hoehe: 490
-  hoechster_punkt_perouse_muehlweg_hoehe: 486
-  siedlungsflaeche_ha: 198
-  erholungs_sportflaechen_ha: 69
-  verkehrsflaechen_ha: 141
-  landwirtschaftliche_flaechen_ha: 668
-  stadtwald_ha: 536
-  sonstige_flaechen_ha: 10
-  sozialversicherungspflichtige_beschaeftigte_2017: 3300
+  flaeche_gesamt_hektar: 1622
+  flaeche_gesamt_qm: 16219854
+  flaeche_rutesheim_qm: 13485722
+  flaeche_perouse_qm: 2734132
+  siedlungsflaechen_hektar: 198
+  erholungs_sportflaechen_hektar: 69
+  verkehrsflaechen_hektar: 141
+  landwirtschaftliche_flaechen_hektar: 668
+  stadtwald_hektar: 536
+  gewässer_oedland_hektar: 10
+  hoehe_rathaus_m: 447
+  koordinaten_lat: 48° 48'
+  koordinaten_lon: 8° 57'
+  hoechster_punkt_gemarkung_rutesheim: Stockhau
+  hoechster_punkt_hoehe_m: 490
+  hoechster_punkt_gemarkung_perouse: Mühlweg
+  hoechster_punkt_hoehe_perouse_m: 486
+  sozialversicherungspflichtig_beschaeftigte_2017: 3300
   berufs_einpendler: 2630
   berufs_auspendler: 3934
-  kraftfahrzeugbestand: 7920
-  pkw_anteil: 6209
-  kraftraeder: 544
-  lkw_bus: 204
-  zugmaschinen: 187
-  arbeitsmaschinen_sonstige_kfz: 110
-  anhaenger: 666
   pkw_je_1000_einwohner: 611
-  wohngebaeude_insgesamt: 2258
+  wohngebäude_insgesamt: 2258
   wohnungen_insgesamt: 4369
   einwohner_je_wohnung: 2.3
-  wohnflaeche_je_einwohner_qm: 39
-GUELTIG_AB: 2025
-GUELTIG_BIS: 2025
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.95
-
----
-
-ENTITÄT: siedlung
-BEZEICHNUNG: Miemingen
-QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ethnie: Alemannen
-  bauweise: Holzhütten
-  lage_relativ: am Wasserbach
-  zeit_besiedlung_um: 300
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.7
-
----
-
-ENTITÄT: siedlung
-BEZEICHNUNG: Bächingen
-QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ethnie: Alemannen
-  bauweise: Holzhütten
-  lage_relativ: am Wasserbach
-  zeit_besiedlung_um: 300
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.7
-
----
-
-ENTITÄT: siedlung
-BEZEICHNUNG: Brucklingen
-QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  ethnie: Alemannen
-  bauweise: Holzhütten
-  lage_relativ: am Wasserbach
-  zeit_besiedlung_um: 300
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.7
-
----
-
-ENTITÄT: stadt_brand
-QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  datum: 30.06.1837
-  dauer_stunden: 3-4
-  zerstoerte_gebaeudetyp_rathaus: 1
-  zerstoerte_gebaeudetyp_freistehende_wohngebaeude: 47
-  zerstoerte_gebaeudetyp_wohngebaeude_mit_scheunen: 20
-  zerstoerte_gebaeudetyp_wagenschuppen: 85
-  zerstoerte_gebaeudetyp_waschhaeuser: mehrere
-  zerstoerte_gebaeudetyp_staelle: mehrere
-  folgen_wiederaufbau: breite schnurgerade Ortsdurchfahrt und geordnete Grundstückszuschnitte
-GUELTIG_AB: 1837
-GUELTIG_BIS: 1837
-IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.93
-
----
-
-ENTITÄT: speise
-BEZEICHNUNG: Rohstrugel
-QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  beschreibung: Rutesheimer Nationalspeise
-  spitzname_grund: Rutesheimer haben ihren Spitznamen aufgrund dieser schmackhaften Nationalspeise erhalten
-  bekanntheid: in näherer Umgebung nicht serviert, außer die Köchin stammt aus Rutesheim
-  tradition_pflege: Landfrauenverein Rutesheim e.V. und Fußballabteilung SKV Rutesheim
-  turnier_name: Rohstrugel-Fußballturnier
-  turnier_monat: Oktober (Ende)
-  turnier_ort: Sporthalle Bühl I
-  turnier_haeufigkeit: jährlich
-  turnier_pokal_form: echte Rohstrugel-Form
-  zubereitungszeit_minuten: ca. 45-60
-  backtemperatur_celsius: 200
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.98
 
 ---
 
 ENTITÄT: ortsteil
 BEZEICHNUNG: Perouse
+FACETTE: GESCHICHTE
 QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  waldenserort: true
-  waldenser_ankunftsdatum: 13.06.1699
-  waldenser_familien_anzahl: 71
-  waldenser_personen_anzahl: 242
-  waldenser_ankunftsort: Heimsheim
-  namenherkunft: Heimatort Perosa im unteren Tal des Chisone
+  grundung_datum: 13. Juni 1699
+  grundung_grund: Ansiedlung von Waldenserfamilien
+  gruender_waldenserfamilien_anzahl: 71
+  gruender_waldenserfamilien_personen_anzahl: 242
+  namensvorbild: Perosa Argentina im Chisone-Tal (Piemont)
+  namensvorbild_grund: Erinnerung an Heimatort der Waldenser
   waldensernamen_erhalten: Baret, Mouris, Simondet, Vinçon
-  waldensernamen_zugezogen: Baral, Charrier, Gayde, Jaimet, Roux, Servay
-  gotteshaus_errichtet_jahr: 1738
-  gotteshaus_beschreibung: schlichtes Gotteshaus in der Hauptstraße
-  waldenserwappen_inschrift: "Lux lucet in tenebris" (Das Licht leuchtet in der Finsternis)
-  markungsrechte_kauf_jahr: 1839
-  markungsrechte_kaufpreis_gulden: 3924
-  markungsflaeche_ha: 266.5
-  markungsrechte_bedeutung: 140 Jahre nach Gründung eigenständige Gemeinde
-  markungsflaeche_bewertung: sehr klein, arme Gemeinde
-  krauthanbau_beginn_um: 1885
-  krauthanbau_erfolg: beste Erfahrungen und Geld, heute für gute Qualität bekannt
-  spar_darlehenskasse_gruendung_jahr: 1888
+  weitere_waldensernamen: Baral, Charrier, Gayde, Jaimet, Roux, Servay
+  waldenserwappen_wahlspruch: Lux lucet in tenebris
+  waldenserwappen_wahlspruch_deutsch: Das Licht leuchtet in der Finsternis
+  kirche_bau_jahr: 1738
+  kirche_beschreibung: schlichtes Gotteshaus
+  markungsrechte_erwerb_jahr: 1839
+  markungsrechte_preis_gulden: 3924
+  markungsrechte_flaeche_hektar: 266.5
+  markungsrechte_folge: Perouse wurde selbständige Gemeinde
+  selbststaendigkeit_grund: Markung zu klein, Perouse blieb arme Gemeinde
+  krautanbau_start: um 1885
+  krautanbau_erfolg: beste Erfahrungen und Geldverdienst
+  krautanbau_qualitaet: bekannt für gute Qualität bis heute
+  spar_darlehenskasse_gruendung: 1888
   spar_darlehenskasse_heute: Volksbank
-  wasserleitung_baubeginn_jahr: 1893
-  wasserleitung_baubeginn_veranlasser: Pfarrer Wilhelm Kopp
-  wasserleitung_fertigstellung_jahr: 1895
-  wasserleitung_einweihung: Wasserfest
-  wasserleitung_quelle: Heimsheimer Quellen
-  wasserleitung_anschluss_rutesheim_jahr: 1985
-  wasserleitung_anschluss_rutesheim_quelle: Falleitung vom Hochbehälter Stockhau in Rutesheim
-  historisches_gebaeude_pfarrhaus_evangelisch: 1762
-  historisches_gebaeude_zehntscheuer: Jahr unbekannt
-  historisches_gebaeude_rathaus: 1867
-  historisches_gebaeude_henri_arnaud_denkmal: 1899
-  infrastruktur_schulhaus_errichtet: 1951
-  infrastruktur_friedhof_erweiterung: 1961
-  infrastruktur_friedhofhalle: 1961
-  infrastruktur_kanalisation: 1962
-  infrastruktur_klaeranlage: 1962
-  infrastruktur_kindergarten: 1968
-  infrastruktur_gemeindehalle: 1970
-  infrastruktur_begegnungsstaette_aeltere_buerger: 1987
-  infrastruktur_feuerwehrgeraetehaus: 1983
-  infrastruktur_ortsbücherei_einrichtung: 1973
-  infrastruktur_breitbandkabel: ab 1992
-  infrastruktur_ortsumgehung_landesstrasse: 1998
-  infrastruktur_gemeindehaus_evangelisch: 1986
-  gedenkstein_300_jahre_perouse: 1999
-  infrastruktur_neues_loeschfahrzeug: 1994
-  sanierung_abgeschlossen: 2002
-  zusammenschluss_rutesheim_datum: 01.01.1972
-  zusammenschluss_abstimmung_pro_prozent: 73
-  einwohner_beim_zusammenschluss: 900
-  einwohner_aktuell: 1250
-  baugebiete_erschlossen: Bauplatzwiesen, Hanfländer, Vallon
-  schulschueler_ab_1964: Heimsheim
-  schulschueler_ab_1973: Rutesheim
-  grundschule_auflosung_jahr: 1973
+  wasserleitung_bau_baubeginn: 1893
+  wasserleitung_bau_quelle: Heimsheimer Quellen
+  wasserleitung_bau_fertigstellung: 1895
+  wasserleitung_bau_eroefffnung: Wasserfest 1895
+  wasserleitung_anschluss_rutesheim: 1985
+  wasserleitung_anschluss_rutesheim_beschreibung: Falleitung vom Hochbehälter Stockhau
+  ev_pfarrhaus_jahr: 1762
+  zehntscheuer_jahr: historisches Gebäude
+  rathaus_jahr: 1867
+  henri_arnaud_denkmal_jahr: 1899
+  schulhaus_errichtung_jahr: 1951
+  hauptschueler_unterricht_heimsheim_start: 1964
+  hauptschueler_unterricht_rutesheim_start: 1973
+  grundschule_auflosung: 1973
+  friedhof_erweiterung: 1961
+  friedhofhalle: 1961
+  kindergarten_bau: 1968
+  gemeindehalle_bau: 1970
+  kanalisierung_jahr: 1962
+  kläranlage_bau: 1962
+  feuerwehr_geraetehaus_bau: 1983
+  loeschfahrzeug_uebergabe: 1994
+  ortsbücherei_einrichtung: 1973
+  breitbandkabel_versorgung_seit: 1992
+  ortsumgehung_eroefffnung: 1998
+  ortsdurchfahrt_sanierung: nach 1998
+  ortschronik_erscheinung: vor 1999 (300-Jahre-Jubiläum)
+  gedenkstein_aufstellung: 1999
+  zusammenschluss_mit_rutesheim_datum: 1. Januar 1972
+  zusammenschluss_abstimmung_ergebnis: 73% für Rutesheim
+  baugebiete_erschließung: Bauplatzwiesen, Hanfländer, Vallon
+  einwohner_bei_zusammenschluss: 900
+  einwohner_nach_erschließung: 1250
 GUELTIG_AB: 1699
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.88
-
----
-
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Ruotmar
-QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  rolle: Gründer und Namensvater der Gemeinde Rutesheim
-  benannt_nach: Name der Gemeinde abgeleitet von Ruotmar
-GUELTIG_AB: unbekannt
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.65
+VERTRAUEN_EXTRAKTION: 0.90
 
 ---
 
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Wilhelm Kopp
-ORTSTEIL_BEZUG: Perouse
+ENTITÄT: event
+BEZEICHNUNG: Brand Rutesheim
+FACETTE: GESCHICHTE
 QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  rolle: Pfarrer
-  leistung: "unermeudlich tätig", erreichte Bau einer Wasserleitung von Heimsheimer Quellen nach Perouse
-  leistung_jahr: 1893
-GUELTIG_AB: um 1893
+  datum: 30. Juni 1837
+  beschreibung: großes Brandunglück
+  dauer_stunden: 3-4
+  gebäude_freistehend_zerstört: 47
+  gebäude_mit_scheunen_zerstört: 20
+  wagenschuppen_zerstört: 85
+  waschhäuser_zerstört: zahlreich
+  staelle_zerstört: zahlreich
+  rathaus_zerstört: true
+  folgen_ortsdurchfahrt: breite schnurgerade Ortsdurchfahrt
+  folgen_grundstückszuschnitte: verhältnismäßig geordnete Grundstückszuschnitte im Ortszentrum
+  bedeutung_fuer_ort: Zeugnis der weitsichtigen Wiederaufbauarbeit
+GUELTIG_AB: 1837
+GUELTIG_BIS: 1837
 IST_VERMUTLICH_AKTUELL: false
-VERTRAUEN_EXTRAKTION: 0.8
+VERTRAUEN_EXTRAKTION: 0.95
 
 ---
 
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Herbert Vinçon
+ENTITÄT: speise
+BEZEICHNUNG: Rohstrugel
+FACETTE: ALLTAG | FREIZEIT
+QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/stadtgeschichte.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Rutesheimer Nationalspeise
+  bedeutung_fuer_ort: Spitzname der Rutesheimer nach dieser Speise
+  zusammensetzung: Nudelteig mit Äpfeln, Eier, Öl, Sauerrahm, Milch, Salz
+  herkunft_entdecker: unbekannt
+  traditionspflege_gruppen: Landfrauenverein Rutesheim e.V., SKV Rutesheim (Fußballabteilung)
+  traditionspflege_besonderheit: Rohstrugel-Fußballturnier Ende Oktober
+  turnier_ort: Sporthalle Bühl I
+  turnier_wanderpokal_form: Rohstrugel-Form
+  rezept_veroeffentlichung: Stadtchronik, Ausstellungskatalog Jubiläumsausstellung
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: denkmal
+BEZEICHNUNG: Henri-Arnaud-Denkmal
+FACETTE: GESCHICHTE | FREIZEIT
 ORTSTEIL_BEZUG: Perouse
 QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  rolle: Pfarrer
-  werk: schrieb Ortschronik Perouse
-  veroeffentlichung_jahr: 1999
-GUELTIG_AB: 1999
+  jahr_errichtung: 1899
+  standort: bei der Waldenserkirche
+  grund: Erinnerung an Henri Arnaud (Waldenserfuehrer)
+  info_tafel_aufstellung: 2002
+  info_tafel_inhalt: Waldensergeschichte und Geschichte von Perouse
+GUELTIG_AB: 1899
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Angelika Rühle
-QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/kirchen.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  rolle: Pfarrerin
-  kirche: Johanneskirche Rutesheim, Evangelische Kirchengemeinde Rutesheim
-  fusioniert_seit: 01.01.2025
-GUELTIG_AB: 2025
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Gasto Peter Lyimo
-QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/kirchen.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  rolle: Pater
-  kirche: Katholische Kirchengemeinde St. Raphael
-GUELTIG_AB: unbekannt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Chidi Emezi
-QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/kirchen.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  rolle: Pater
-  kirche: Katholische Kirchengemeinde St. Raphael
-GUELTIG_AB: unbekannt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Gottfried Liese
-QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/kirchen.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  rolle: Pastor
-  kirche: Evangelisch-methodistische Kirchengemeinde Rutesheim - Markuskirche
-GUELTIG_AB: unbekannt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Andreas Schmauderer
-QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/kirchen.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  rolle: Ansprechpartner
-  kirche: Neuapostolische Kirche Rutesheim
-GUELTIG_AB: unbekannt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Rolf Vincon
-QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/obstsortenmuseum+haesel.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  rolle: Leiter städtischer Bauhof
-  aufgabe: Leitung von Pflanzung und Pflege des Obstsortenmuseums Häsel
-  zeitraum_beginn: 1987
-GUELTIG_AB: 1987
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
-
----
-
-ENTITÄT: persoenlichkeit
-BEZEICHNUNG: Beutelspacher-Stehle
-ORTSTEIL_BEZUG: Perouse
-QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/stadtgeschichte.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  rolle: Künstler/in
-  werk: fertigte Gedenkstein "300 Jahre Perouse"
-  aufstellung_jahr: 1999
-GUELTIG_AB: 1999
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.8
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Johanneskirche Rutesheim
-QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/kirchen.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  religion: evangelisch
-  pfarrerin: Angelika Rühle
-  strasse: Kirchstraße 15
-  fusioniert: 01.01.2025
-  fusioniert_mit_kirchen: Thomaskirche Heuweg/Silberberg, Waldenserkirche Perouse
-  neue_gemeinde: Evangelische Kirchengemeinde Rutesheim
-GUELTIG_AB: um 1100
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
-
----
-
-ENTITÄT: kirche
-BEZEICHNUNG: Thomaskirche Heuweg/Silberberg
-QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/kirchen.html | Gemeinde-Webseite
-EIGENSCHAFTEN:
-  religion: evangelisch
-  fusioniert: 01.01.2025
-  fusioniert_mit_kirchen: Johanneskirche Rutesheim, Waldenserkirche Perouse
-  neue_gemeinde: Evangelische Kirchengemeinde Rutesheim
-GUELTIG_AB: unbekannt
-IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.85
+VERTRAUEN_EXTRAKTION: 0.90
 
 ---
 
 ENTITÄT: kirche
 BEZEICHNUNG: Waldenserkirche Perouse
+FACETTE: GESCHICHTE | ALLTAG
 ORTSTEIL_BEZUG: Perouse
-QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/kirchen.html | Gemeinde-Webseite
+QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/stadtgeschichte.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  religion: evangelisch
-  waldensergemeinde: true
-  fusioniert: 01.01.2025
-  fusioniert_mit_kirchen: Johanneskirche Rutesheim, Thomaskirche Heuweg/Silberberg
-  neue_gemeinde: Evangelische Kirchengemeinde Rutesheim
-  waldenserwappen_inschrift: "Lux lucet in tenebris" (Das Licht leuchtet in der Finsternis)
+  bau_jahr: 1738
+  bau_beschreibung: schlicht
+  wappen_waldenser: mit Wahlspruch „Lux lucet in tenebris"
+  wappen_standort: Neben dem Kircheneingang
+  gemeindehausbau: 1986
+  gemeindehausbau_standort: beim Pfarrhaus
 GUELTIG_AB: 1738
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.92
 
 ---
 
 ENTITÄT: kirche
-BEZEICHNUNG: St. Raphael
-QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/kirchen.html | Gemeinde-Webseite
+BEZEICHNUNG: Johanneskirche Rutesheim
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
 EIGENSCHAFTEN:
-  religion: katholisch
-  strasse: Schubertstraße 12
-  paeter: Gasto Peter Lyimo, Chidi Emezi
-GUELTIG_AB: unbekannt
+  bau_umbau_jahr: 1789
+  bau_umbau_architekt: Wilhelm Friedrich Goez aus Ludwigsburg
+  bau_umbau_stil: Stil der Zeit
+  turm_erneuerung_jahr: 1854
+  turm_erneuerung_architekt: Christian Friedrich Leins
+  kirchenraum_umgestaltung_jahr: 1956
+  dachsanierung_jahr: 2017
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
 ENTITÄT: kirche
 BEZEICHNUNG: Markuskirche
+FACETTE: ALLTAG
 QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/kirchen.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  religion: evangelisch-methodistisch
-  gemeinde: Evangelisch-methodistische Kirchengemeinde Rutesheim
-  strasse: Leonberger Straße 12
-  pastor: Gottfried Liese
-GUELTIG_AB: unbekannt
+  konfession: Evangelisch-methodistische
+  adresse: Leonberger Straße 12
+  telefon: 07152 997618
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.80
 
 ---
 
 ENTITÄT: kirche
-BEZEICHNUNG: Neuapostolische Kirche Rutesheim
+BEZEICHNUNG: St. Raphael
+FACETTE: ALLTAG
 QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/kirchen.html | Gemeinde-Webseite
 EIGENSCHAFTEN:
-  religion: neuapostolisch
-  strasse: Raiffeisenstraße 23
-  ansprechpartner: Andreas Schmauderer
-GUELTIG_AB: unbekannt
+  konfession: Katholisch
+  adresse: Schubertstraße 12
+  telefon: 07152 51913
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.9
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: freizeitanlage
+BEZEICHNUNG: Freizeitpark Rutesheim
+FACETTE: FREIZEIT
+QUELLE: https://www.rutesheim.de/start/freizeit+_+kultur/sportangebot.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: L1180 Pforzheimer Straße
+  telefon: 07152 55772
+  angebote: Minigolfplatz, Waldhochseilgarten, Bogenschießen
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.88
+
+---
+
+ENTITÄT: freizeitanlage
+BEZEICHNUNG: Waldhochseilgarten
+FACETTE: FREIZEIT
+QUELLE: https://www.rutesheim.de/start/freizeit+_+kultur/sportangebot.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  standort: Freizeitpark Rutesheim
+  eroefffnung_datum: 3. April 2009
+GUELTIG_AB: 2009
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: freizeitanlage
+BEZEICHNUNG: Nordic Walking Park Rutesheim
+FACETTE: FREIZEIT
+QUELLE: https://www.rutesheim.de/start/freizeit+_+kultur/sportangebot.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  startpunkt: Waldparkplatz Flachter Tor
+  startpunkt_straße: Rutesheim-Flacht
+  eroefffnung_datum: 24. November 2007
+  dnv_zertifizierung: DNV (Deutsches Nordsport Verband)
+  routen_anzahl: 3 reizvolle Strecken mit unterschiedlichen Schwierigkeitsgraden
+  routen_laenge_km: 2 km, 5 km, 9 km
+  technigroute: vorhanden
+  besonderheit: Panoramastrecke mit schönen Ausblicken
+  zuführung_stadtkern: Festhalle Rutesheim, Mieminger Weg
+  sv_perouse_seit: 2004
+  sv_perouse_ausgebildete: über 800 Personen
+  sv_perouse_treffen_frequenz: 2 x wöchentlich
+GUELTIG_AB: 2007
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+
+---
+
+ENTITÄT: sportstätte
+BEZEICHNUNG: Sporthalle Bühl I
+FACETTE: INFRA
+QUELLE: https://www.rutesheim.de/start/freizeit+_+kultur/sporthallen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  adresse: Robert-Bosch-Straße 51
+  beschreibung: 3-teilbare Sporthalle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: sportstätte
+BEZEICHNUNG: Sporthalle Bühl II
+FACETTE: INFRA
+QUELLE: https://www.rutesheim.de/start/freizeit+_+kultur/sporthallen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  adresse: Robert-Bosch-Straße 53
+  beschreibung: 3-teilbare Sporthalle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: sportstätte
+BEZEICHNUNG: Theodor-Heuss-Turnhalle
+FACETTE: INFRA
+QUELLE: https://www.rutesheim.de/start/freizeit+_+kultur/sporthallen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  adresse: Robert-Bosch-Straße 23
+  beschreibung: Turnhalle
+  schwimmhalle_untergeschoss: Kleinschwimmhalle 20m x 8m, max. Tiefe 1,40m
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: sportstätte
+BEZEICHNUNG: Festhalle
+FACETTE: INFRA
+QUELLE: https://www.rutesheim.de/start/freizeit+_+kultur/sporthallen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  adresse: Mieminger Weg 2
+  beschreibung: Turnhalle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: sportstätte
+BEZEICHNUNG: Gemeindehalle Perouse
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Perouse
+QUELLE: https://www.rutesheim.de/start/freizeit+_+kultur/sporthallen.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  adresse: Waldenserstraße 52
+  beschreibung: Turnhalle
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: schwimmanlage
+BEZEICHNUNG: Schwimmhalle Theodor-Heuss-Turnhalle
+FACETTE: INFRA | FREIZEIT
+QUELLE: https://www.rutesheim.de/start/freizeit+_+kultur/schwimmhalle.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  becken_laenge_m: 20
+  becken_breite_m: 8
+  becken_tiefe_max_m: 1.40
+  becken_typ: Kleinschwimmhalle
+  standort: Untergeschoss Theodor-Heuss-Turnhalle Robert-Bosch-Straße 23
+  nutzung_schulen: Schwimmunterricht
+  nutzung_kurse: Schwimmkurse
+  nutzung_vereine: Wasser- und Seniorengymnastik
+  auslastung: täglich intensiv belegt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.92
+
+---
+
+ENTITÄT: berg
+BEZEICHNUNG: Stockhau
+FACETTE: LAGE
+QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/zahlen+und+fakten.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hoehe_m: 490
+  bedeutung: höchster Punkt der Gemarkung Rutesheim
+  wasserwirtschaft: Hochbehälter für Wasserversorgung Rutesheim und Perouse (seit 1985)
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: berg
+BEZEICHNUNG: Dürrer Buckel
+FACETTE: LAGE
+QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/zahlen+und+fakten.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  hoehe_m: 476
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bahnhof Rutesheim
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  strecke: Schwarzwaldbahn
+  eroefffnung_jahr: 1869
+  s_bahn_linien: S6, S60
+  s_bahn_linie_s6_route: Weil der Stadt–Leonberg–Stuttgart
+  s_bahn_linie_s60_route: Böblingen–Renningen–Stuttgart
+  standort_beschreibung: 2,5 km vom Rutesheimer Stadtkern entfernt auf dem Gebiet des Leonberger Stadtteils Silberberg
+  verbindung: Stadtbuslinie des VVS verbindet Bahnhof mit Stadtkern
+GUELTIG_AB: 1869
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Bundesautobahn 8
+FACETTE: LAGE | INFRA
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  anschlussstelle: Rutesheim
+  anschlussstelle_eroeffnung: September 2008
+  anschlussstelle_beschreibung: nach 6-streifigem Ausbau
+  bedeutung: unmittelbare Nähe zur Stadt
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Nordumfahrung Rutesheim
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: Juli 2007
+  funktion: Entlastung Stadtkern vom Durchgangsverkehr
+  verbindung: Gewerbegebiet Schertlenswald ortsdurchfahrtsfrei mit A8
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Umfahrung Perouse
+FACETTE: INFRA
+ORTSTEIL_BEZUG: Perouse
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  eroeffnung: 2017
+  funktion: Entlastung Stadtteil vom Durchgangsverkehr
+GUELTIG_AB: 2017
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: betrieb
+BEZEICHNUNG: Porsche AG
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  ansiedlung_jahr: 2013
+  beschaeftigte: ca. 400
+  bedeutung_fuer_ort: bedeutender Arbeitgeber
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: betrieb
+BEZEICHNUNG: Voith
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Maschinenbauer
+  produktion: Hydraulikteile
+  standort_beschreibung: Rutesheim
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: schule
+BEZEICHNUNG: Gymnasium Rutesheim
+FACETTE: INFRA | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  ganztagsangebot: offen, ganztätig
+  mensa: neue Mensa mit Aula im Schulzentrum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: schule
+BEZEICHNUNG: Realschule Rutesheim
+FACETTE: INFRA | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  ganztagsangebot: offen, ganztätig
+  mensa: neue Mensa mit Aula im Schulzentrum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: schule
+BEZEICHNUNG: Theodor-Heuss-Schule
+FACETTE: INFRA | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Grund- und Werkrealschule
+  ganztagsangebot: offen, ganztätig
+  mensa: neue Mensa mit Aula im Schulzentrum
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
 
 ---
 
 ENTITÄT: museum
 BEZEICHNUNG: Obstsortenmuseum Häsel
-QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/obstsortenmuseum+haesel.html | Gemeinde-Webseite
+FACETTE: FREIZEIT
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
 EIGENSCHAFTEN:
-  gruendung_pflanztermin: 14.11.1987
-  anzahl_obstbaeume_gepflanzt: 187
-  arten_gepflanzt: Äpfel, Birnen, Süßkirschen, Sauerkirschen, Zwetschgen, Renekloden, Mirabellen, Nussbäume
-  helfer_anzahl: 54
-  helfer_organisation: Obst- und Gartenbaoverein Rutesheim e.V.
-  finanzierung: Stadt Rutesheim (alle Kosten)
-  pflege_verantwortung: Obst- und Gartenbaoverein Rutesheim e.V. und städtischer Bauhof
-  bauhof_leiter: Rolf Vincon
-  aktuelle_sorten_aepfel: 143
-  aktuelle_sorten_birnen: 18
-  aktuelle_sorten_suesskirschen: 20
-  aktuelle_sorten_sauerkirschen: 3
-  aktuelle_sorten_zwetschgen: 9
-  aktuelle_sorten_walnussbaeum: 2
-  erreichbarkeit: Straße Rutesheim nach Renningen, südlich der A8 Stuttgart-Karlsruhe, am ersten Feldweg rechts
-  zugaenglichkeit: für jeden zugänglich
-GUELTIG_AB: 1987
+  bestand: ca. 190 alte Obstsorten
 IST_VERMUTLICH_AKTUELL: true
-VERTRAUEN_EXTRAKTION: 0.92
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: gebaeude
+BEZEICHNUNG: Rathaus Rutesheim
+FACETTE: ALLTAG | INFRA
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  brand_1837: zerstört
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: gebaeude
+BEZEICHNUNG: Wasserturm Rutesheim
+FACETTE: INFRA
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Versorgungsinfrastruktur
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Wilhelm Kopp
+FACETTE: GESCHICHTE
+ORTSTEIL_BEZUG: Perouse
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1856-1910
+  berufsbezeichnung: evangelischer Pfarrer
+  wirkungsort: Perouse
+  bedeutung_fuer_ort: erreichte Wasserleitung 1893, initiierte Gemeindehausbau
+GUELTIG_AB: 1856
+GUELTIG_BIS: 1910
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Georg Schmidgall
+FACETTE: GESCHICHTE
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1867-1953
+  geburtsort: Rutesheim
+  berufsbezeichnung: führender Studentenhistoriker
+GUELTIG_AB: 1867
+GUELTIG_BIS: 1953
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Heinz Fuchs
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  lebensjahre: 1934-2012
+  berufsbezeichnung: Unternehmer und Rennwagenkonstrukteur
+GUELTIG_AB: 1934
+GUELTIG_BIS: 2012
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Wolfgang Kermer
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 1935
+  berufsbezeichnung: Kunsthistoriker und Hochschulrektor
+  wohnort_zeitraum: 1970-1982 Rutesheim
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: persoenlichkeit
+BEZEICHNUNG: Tim Striegel
+FACETTE: ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  geburtsjahr: 2001
+  berufsbezeichnung: Koch
+  bedeutung: Restaurant mit Michelin-Stern ausgezeichnet
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: verein
+BEZEICHNUNG: SKV Rutesheim
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  vollname: Sport- und Kulturvereinigung Rutesheim
+  abteilungen: Fußball, Handball, Turnen, Volleyball, Tischtennis, Sportabzeichen, Lauf-Treff, Walking-Treff, Sängerabteilung
+  fußball_erfolg_1976: Aufstieg in Amateurliga Württemberg (damals drittklassig)
+  fußball_competition_1: Verbandsliga Württemberg (I.)
+  fußball_competition_2: Bezirksliga Enz/Murr (II.)
+  rohstrugel_turnier: Rohstrugel-Fußballturnier Ende Oktober
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: verein
+BEZEICHNUNG: CVJM Rutesheim
+FACETTE: FREIZEIT | ALLTAG
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  beschreibung: Christlicher Verein Junger Menschen
+  sport: Indiaca
+  erfolg: mehrfacher deutscher Eichenkreuzmeister im Indiaca
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: verein
+BEZEICHNUNG: CVJM Perouse
+FACETTE: FREIZEIT | ALLTAG
+ORTSTEIL_BEZUG: Perouse
+QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/stadtgeschichte.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  vollname: CVJM Perouse e.V.
+  adresse: Förstlestraße, Perouse
+  angebote: Posaunenchor
+  vereinsheim: schönes Vereinsheim mit Spielgelände im Förstle
+  veranstaltungen: CVJM-Jugendsonntag
+IST_VERMUTISCH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: verein
+BEZEICHNUNG: Liederlust
+FACETTE: FREIZEIT | ALLTAG
+ORTSTEIL_BEZUG: Perouse
+QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/stadtgeschichte.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  vollname: Gesangverein Liederlust Perouse e.V.
+  beschreibung: Gesangverein
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: verein
+BEZEICHNUNG: Modellflug-Club Perouse
+FACETTE: FREIZEIT
+ORTSTEIL_BEZUG: Perouse
+QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/stadtgeschichte.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  beschreibung: Modellflugverein
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: verein
+BEZEICHNUNG: Sportverein Perouse
+FACETTE: FREIZEIT | ALLTAG
+ORTSTEIL_BEZUG: Perouse
+QUELLE: https://www.rutesheim.de/start/buerger+_+stadt/stadtgeschichte.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  abteilungen: Fußball, Tennis
+  tennis_flaechen: 3 Freispielfelder
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: buegermeister
+BEZEICHNUNG: Tobias Pokrop
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  amtsantritt: 2026
+  vorgänger: Susanne Widmaier
+GUELTIG_AB: 2026
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: buegermeister
+BEZEICHNUNG: Susanne Widmaier
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  amtszeit_start: 2018
+  amtszeit_ende: 2026
+  nachfolger: Tobias Pokrop
+GUELTIG_AB: 2018
+GUELTIG_BIS: 2026
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: buegermeister
+BEZEICHNUNG: Dieter Hofmann
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  amtszeit_start: 2002
+  amtszeit_ende: 2018
+GUELTIG_AB: 2002
+GUELTIG_BIS: 2018
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: buegermeister
+BEZEICHNUNG: Wilfried Reichert
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  amtszeit_start: 1978
+  amtszeit_ende: 2002
+GUELTIG_AB: 1978
+GUELTIG_BIS: 2002
+IST_VERMUTLICH_AKTUELL: false
+VERTRAUEN_EXTRAKTION: 0.95
+
+---
+
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Scheibbs
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  land: Österreich
+  region: Niederösterreich
+  partnerschaft_seit: 1972
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Saalburg-Ebersdorf
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  land: Deutschland
+  region: Thüringen
+  kontakte_seit: 1989
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: partnerstadt
+BEZEICHNUNG: Perosa Argentina
+FACETTE: POLITIK
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  land: Italien
+  region: Norditalien, Piemont
+  freundschaftsvertrag: 2008
+  partnerschaft_seit: 2017
+  verknuepfung_zu_rutesheim: Namensvorbild von Perouse/Waldenser
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.90
+
+---
+
+ENTITÄT: naturschutzgebiet
+BEZEICHNUNG: Feuerbacher Heide-Dickenberg
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  lage: nördlich von Heimsheim
+  ffh_gebiet: Calwer Heckengäu
+  nachbargebiet: Landschaftsschutzgebiet Heimsheim
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: landschaftsschutzgebiet
+BEZEICHNUNG: Bohlhalde
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  lage: südlich von Rutesheim
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: landschaftsschutzgebiet
+BEZEICHNUNG: Schafwäsche
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  lage: westlich von Rutesheim
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: ffh_gebiet
+BEZEICHNUNG: Strohgäu und unteres Enztal
+FACETTE: LAGE
+QUELLE: https://de.wikipedia.org/wiki/Rutesheim | Wikipedia
+EIGENSCHAFTEN:
+  lage: nördlich von Rutesheim
+  gemeinde_anteil: Rutesheim hat Anteil
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Freestyle Academy
+FACETTE: FREIZEIT
+QUELLE: https://www.rutesheim.de/start/freizeit+_+kultur/sportangebot.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  adresse: Drescherstraße 54
+  website: www.freestyleacademy.com
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.80
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Tennisanlage TC Rutesheim
+FACETTE: FREIZEIT
+QUELLE: https://www.rutesheim.de/start/freizeit+_+kultur/sportangebot.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  adresse: Eisengriffweg 4
+  telefon: 07152 53233
+  freispielfelder: 9
+  hallenfelder: 2
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Schießanlage Schützengilde DIANA
+FACETTE: FREIZEIT
+QUELLE: https://www.rutesheim.de/start/freizeit+_+kultur/sportangebot.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  adresse: Flachter Straße
+  telefon: 07152 907373
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.85
+
+---
+
+ENTITÄT: infrastruktur
+BEZEICHNUNG: Waldsportpfad
+FACETTE: FREIZEIT
+QUELLE: https://www.rutesheim.de/start/freizeit+_+kultur/sportangebot.html | Gemeinde-Webseite
+EIGENSCHAFTEN:
+  lage: Pforzheimer Straße, gegenüber Minigolfplatz
+IST_VERMUTLICH_AKTUELL: true
+VERTRAUEN_EXTRAKTION: 0.75

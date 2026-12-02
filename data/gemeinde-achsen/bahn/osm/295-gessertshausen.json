@@ -1,0 +1,582 @@
+{
+ "ort": "295-gessertshausen",
+ "gebiet": "Gemeindegrenze",
+ "kategorien": {
+  "Sportstätte": [
+   {
+    "name": "SSV Wollishausen",
+    "zusatz": "soccer",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "soccer"
+    }
+   },
+   {
+    "name": "SSV Margertshausen 1924 e.V.",
+    "zusatz": "multi",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "multi"
+    }
+   },
+   {
+    "name": "Tennisclub Gessertshausen",
+    "zusatz": "tennis",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "leisure": "sports_centre",
+     "sport": "tennis"
+    }
+   }
+  ],
+  "Natur": [
+   {
+    "name": "Klosterbrünnele",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "spring"
+    }
+   },
+   {
+    "name": "Eisbrünnele",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "man_made": "water_well",
+     "natural": "spring"
+    }
+   },
+   {
+    "name": "Hubertusbrunnen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "spring"
+    }
+   }
+  ],
+  "Aussicht": [
+   {
+    "name": "Aussichtsturm",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   },
+   {
+    "name": "Blick übers Schmuttertal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "viewpoint"
+    }
+   }
+  ],
+  "Freizeit": [
+   {
+    "name": "Naturpark-Haus",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Kloster Oberschönenfeld",
+    "zusatz": "seit 1211",
+    "wikipedia": "de:Kloster Oberschönenfeld",
+    "website": "http://www.abtei-oberschoenenfeld.de/",
+    "tags": {
+     "amenity": "monastery",
+     "tourism": "attraction"
+    }
+   },
+   {
+    "name": "Golfanlage Weiherhof",
+    "zusatz": "golf",
+    "wikipedia": null,
+    "website": "https://www.golfanlage-weiherhof.de/",
+    "tags": {
+     "leisure": "golf_course",
+     "sport": "golf"
+    }
+   }
+  ],
+  "Bahnhof": [
+   {
+    "name": "Gessertshausen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "railway": "station"
+    }
+   },
+   {
+    "name": "Margertshausen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://staudenbahn.de",
+    "tags": {
+     "railway": "station"
+    }
+   }
+  ],
+  "Burg/Denkmal": [
+   {
+    "name": "Mariensäule",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "wayside_shrine"
+    }
+   },
+   {
+    "name": "Kriegerdenkmal",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "memorial"
+    }
+   },
+   {
+    "name": "Dreifaltigkeitstafel",
+    "zusatz": "seit 1714",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "wayside_shrine"
+    }
+   },
+   {
+    "name": "Ehem. Schlösschen",
+    "zusatz": "530 m, seit 1732",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "historic": "castle"
+    }
+   }
+  ],
+  "Gipfel": [
+   {
+    "name": "Hungerberg",
+    "zusatz": "530 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Geißberg",
+    "zusatz": "561 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Klaffenberg",
+    "zusatz": "555 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Weiherberg",
+    "zusatz": "563 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Aitinger Berg",
+    "zusatz": "569 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Döpshofer Berg",
+    "zusatz": "572 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Mühlberg",
+    "zusatz": "565 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Reiterberg",
+    "zusatz": "560 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Wehringer Berg",
+    "zusatz": "573 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   },
+   {
+    "name": "Scheppacher Berg",
+    "zusatz": "566 m",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "natural": "peak"
+    }
+   }
+  ],
+  "Gewässer": [
+   {
+    "name": "Schmutter",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "river"
+    }
+   },
+   {
+    "name": "Dullbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Schwarzach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Engelshofer Bach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Adelsbach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   },
+   {
+    "name": "Anhauser Bach",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "waterway": "stream"
+    }
+   }
+  ],
+  "Betrieb": [
+   {
+    "name": "Biogasanlage Dörle GbrR",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Kläranlage Waldberg/Kreuzanger",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial",
+     "man_made": "wastewater_plant"
+    }
+   },
+   {
+    "name": "ehem. MOCO-Gelände",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Zollerküchen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial"
+    }
+   },
+   {
+    "name": "Kläranlage Döpshofen",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "landuse": "industrial",
+     "man_made": "wastewater_plant"
+    }
+   },
+   {
+    "name": "Sägewerk Singl",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "craft": "sawmill",
+     "landuse": "industrial"
+    }
+   }
+  ],
+  "Museum": [
+   {
+    "name": "Museum Oberschönenfeld",
+    "zusatz": "",
+    "wikipedia": "de:Museum Oberschönenfeld",
+    "website": "https://mos.bezirk-schwaben.de",
+    "tags": {
+     "tourism": "museum"
+    }
+   },
+   {
+    "name": "Besucherzentrum",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "museum"
+    }
+   },
+   {
+    "name": "Museumspädagogik",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "museum"
+    }
+   },
+   {
+    "name": "Staudenhaus",
+    "zusatz": "",
+    "wikipedia": "de:Staudenhaus",
+    "website": "https://mos.bezirk-schwaben.de/oberschoenenfeld/staudenhaus/",
+    "tags": {
+     "historic": "yes",
+     "tourism": "museum"
+    }
+   },
+   {
+    "name": "Museums-Verwaltung",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "museum"
+    }
+   },
+   {
+    "name": "Kunstforum Oberschönenfeld",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "tourism": "gallery"
+    }
+   }
+  ],
+  "Brauerei/Winzer": [
+   {
+    "name": "Brauerei Schimpfle",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://www.brauerei-schimpfle.de/",
+    "tags": {
+     "craft": "brewery"
+    }
+   }
+  ],
+  "Radweg": [
+   {
+    "name": "Freiherr von Zech - Radweg",
+    "zusatz": "54 km",
+    "wikipedia": null,
+    "website": "https://pages.et4.de/de/augsburg-tourismus/default/detail/Tour/t_100034540/freiherr-von-zech-radweg",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Sonnige Reischenau",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": "https://pages.et4.de/de/augsburg-tourismus/default/detail/Tour/t_100062223/sonnige-reischenau",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Archäologischer Radweg",
+    "zusatz": "48.4 km",
+    "wikipedia": null,
+    "website": "https://www.augsburg-tourismus.de/de/radeln-und-wandern#/de/augsburg-tourismus/default/detail/Tour/t_100034537/archaeologischer-radweg",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Die Stauden: Waldidyllen im Naturpark",
+    "zusatz": "51 km",
+    "wikipedia": null,
+    "website": "https://www.augsburg-tourismus.de/de/radeln-und-wandern#/de/augsburg-tourismus/default/detail/Tour/t_100034558/waldidyllen",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Der Schwäbische Mozartwinkel",
+    "zusatz": "47 km",
+    "wikipedia": null,
+    "website": "https://pages.et4.de/de/augsburg-tourismus/default/detail/Tour/t_100034528/der-schwaebische-mozartwinkel",
+    "tags": {
+     "route": "bicycle"
+    }
+   },
+   {
+    "name": "Wita-Quelle Radrundweg",
+    "zusatz": "20 km",
+    "wikipedia": null,
+    "website": "https://www.augsburg-tourismus.de/de/radeln-und-wandern#/de/augsburg-tourismus/default/detail/Tour/t_100034553/witaquelle-radrundweg",
+    "tags": {
+     "route": "bicycle"
+    }
+   }
+  ],
+  "Wanderweg": [
+   {
+    "name": "Walderlebnispfad Oberschönenfeld",
+    "zusatz": "2 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Um Itzlishofen",
+    "zusatz": "7 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Nordic Walking Rundtour 1",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Nordic Walking Rundtour 3",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Nordic Walking Rundtour 2",
+    "zusatz": "",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Um's rauhe Gehau",
+    "zusatz": "7 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Rund um Gessertshausen",
+    "zusatz": "5.5 km",
+    "wikipedia": null,
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   },
+   {
+    "name": "Bayerisch-Schwäbischer Jakobsweg A-MM",
+    "zusatz": "",
+    "wikipedia": "de:Bayerisch-Schwäbischer Jakobusweg",
+    "website": null,
+    "tags": {
+     "route": "hiking"
+    }
+   }
+  ]
+ }
+}
