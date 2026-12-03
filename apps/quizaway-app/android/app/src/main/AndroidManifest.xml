@@ -38,4 +38,6 @@
     <!-- Permissions -->
 
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Vibration beim Hinweis „Ort in Sicht“ (navigator.vibrate der Seite); das Ortungs-Plugin bringt sie nicht mit (S3, 3.12.2026) -->
+    <uses-permission android:name="android.permission.VIBRATE" />
 </manifest>

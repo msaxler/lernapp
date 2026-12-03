@@ -23,6 +23,10 @@ const FAHRTEN = [
 // dieselbe Fahrt bei stehendem Zeitgeber (gesperrter Bildschirm): nur die Fixe treiben die Seite. Kein Vorher-Nachher-
 // Vergleich – vor S2 löste dabei nichts aus; verlangt wird, dass dieselben Orte kommen wie mit Zeitgeber.
 const OHNE_ZEITGEBER = { name: 'gps-ohne-takt', raum: 'neuwied', modus: 'quiz', gps: true, orte: 6, ohneZeitgeber: true };
+// dieselbe Fahrt im App-Zweig (seit S3): die Hülle ist nachgestellt (window.Capacitor mit nativeCallback/nativePromise),
+// die Fixe kommen in der Form des Plugins. Verlangt: dieselben Orte und Karten wie im Browser-Zweig, die vereinbarten
+// Einstellungen beim Start, ein Stopp am Ende der Fahrt, Umgebung „app“ im Protokoll.
+const APP = { name: 'app-ortung', raum: 'neuwied', modus: 'quiz', gps: true, orte: 6, app: true };
 
 function zufall(saat) {   // mulberry32
   let a = saat >>> 0;
@@ -30,7 +34,7 @@ function zufall(saat) {   // mulberry32
 }
 
 async function fahre(html, daten, grund, f) {
-  const takte = [], fehler = [];
+  const takte = [], fehler = [], aufrufe = [];
   let protokoll = null, fix = null, jetzt = 1796300000000;
   const vc = new VirtualConsole();
   vc.on('jsdomError', (e) => fehler.push(String(e && e.message || e)));
@@ -46,8 +50,17 @@ async function fahre(html, daten, grund, f) {
       Object.defineProperty(w.navigator, 'clipboard', { value: { writeText: (t) => { protokoll = t; return Promise.resolve(); } }, configurable: true });
       if (f.gps) {
         w.Date.now = () => jetzt;
-        Object.defineProperty(w.navigator, 'geolocation', { value: { watchPosition: (ok) => { fix = ok; return 1; }, clearWatch() {} }, configurable: true });
+        Object.defineProperty(w.navigator, 'geolocation', { value: { watchPosition: (ok) => { if (f.app) throw new Error('App-Zweig ruft die Browser-Ortung'); fix = ok; return 1; }, clearWatch() {} }, configurable: true });
       }
+      if (f.app) w.Capacitor = {
+        isNativePlatform: () => true,
+        nativePromise: (plugin, methode, opt) => { aufrufe.push([plugin, methode, opt]); return Promise.resolve({}); },
+        nativeCallback: (plugin, methode, opt, cb) => {
+          aufrufe.push([plugin, methode, opt]);
+          fix = (p) => cb({ latitude: p.coords.latitude, longitude: p.coords.longitude, accuracy: p.coords.accuracy, altitude: null, altitudeAccuracy: null, simulated: false, bearing: null, speed: p.coords.speed, time: p.timestamp });
+          return 'rueckruf-1';
+        },
+      };
       w.eval(daten); w.eval(grund);
     },
   });
@@ -86,6 +99,7 @@ async function fahre(html, daten, grund, f) {
     }
   };
   if (f.gps) {
+    if (!fix) await new Promise((r) => setTimeout(r, 0));   // App-Zweig: der Dienst startet erst nach der Freigabe-Abfrage
     if (!fix) throw new Error(f.name + ': die Seite hat keine Ortung angefordert');
     const orte = dom.window.QA_DATEN.raeume[i].orte.slice(0, f.orte), V = 25;
     const m = (a, b) => Math.hypot((b.lat - a.lat) * 111320, (b.lon - a.lon) * 111320 * Math.cos(a.lat * Math.PI / 180));
@@ -110,8 +124,10 @@ async function fahre(html, daten, grund, f) {
   if (!protokoll) throw new Error(f.name + ': kein Protokoll');
   if (fehler.length) throw new Error(f.name + ': Skriptfehler in der Seite – ' + fehler[0]);
   const p = JSON.parse(protokoll);
+  const umgebung = p.umgebung;
   delete p.start; delete p.ende;
   delete p.build; delete p.umgebung;   // seit S2 im Protokoll; Fassungen davor haben die Felder nicht
+  Object.defineProperty(p, 'huelle', { value: { aufrufe, umgebung }, enumerable: false });   // nicht Teil des Vergleichs
   for (const e of p.ereignisse) delete e.zeit;
   for (const e of p.fragen) { delete e.zeit; delete e.sekunden; }
   return p;
@@ -141,6 +157,22 @@ async function fahre(html, daten, grund, f) {
       if (process.argv.includes('--zeige')) console.log(JSON.stringify(b.fragen.map((x) => [x.ort, x.karte, x.status, x.wie, x.fahrzeit])));
     } catch (e) { schlecht++; console.log(`FEHLER  ${f.name.padEnd(16)} ${e.message}`); }
   }
+  // App-Zweig: nachgestellte Hülle, dieselbe Strecke
+  try {
+    const browser = await fahre(neu, daten, grund, FAHRTEN.find((x) => x.name === 'gps-neuwied')), app = await fahre(neu, daten, grund, APP);
+    const liste = (p) => JSON.stringify(p.fragen.map((x) => [x.ort, x.karte, x.fahrzeit]));
+    const start = app.huelle.aufrufe.find((x) => x[1] === 'start'), o = (start && start[2]) || {};
+    const folge = app.huelle.aufrufe.map((x) => x[1]).join(' > ');
+    const maengel = [];
+    if (liste(browser) !== liste(app) || !app.fragen.length) maengel.push('Fragen weichen vom Browser-Zweig ab');
+    if (folge !== 'requestPermissions > start > stop') maengel.push('Aufruffolge: ' + folge);
+    if (!start || start[0] !== 'BackgroundGeolocation') maengel.push('falsches Plugin');
+    if (!(o.distanceFilter === 0 && o.stale === false && o.networkFallback === true && o.locationLog === true && o.backgroundMessage)) maengel.push('Einstellungen: ' + JSON.stringify(o));
+    if (app.huelle.umgebung !== 'app') maengel.push('Umgebung im Protokoll: ' + app.huelle.umgebung);
+    if (browser.huelle.umgebung !== 'browser') maengel.push('Browser-Zweig meldet Umgebung ' + browser.huelle.umgebung);
+    if (maengel.length) schlecht++;
+    console.log(`${maengel.length ? 'FEHLER ' : 'gleich '} ${APP.name.padEnd(16)} Fragen ${app.fragen.length} in der App gegen ${browser.fragen.length} im Browser · ${folge}` + (maengel.length ? '\n        ' + maengel.join('\n        ') : ''));
+  } catch (e) { schlecht++; console.log(`FEHLER  ${APP.name.padEnd(16)} ${e.message}`); }
   // Zeitgeber steht: Arbeitsstand muss dieselben Orte und Karten bringen wie mit Zeitgeber
   try {
     const mit = await fahre(neu, daten, grund, FAHRTEN.find((x) => x.name === 'gps-neuwied')), ohne = await fahre(neu, daten, grund, OHNE_ZEITGEBER);

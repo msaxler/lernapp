@@ -149,7 +149,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     <div class="top"><!-- Build-Nummer (Mike 2026-11-14): bei jeder Veröffentlichung hochzählen, damit ein veralteter Stand sofort auffällt;
          gleiche Zählung für quizaway.pages.dev und das Artifact (Build 75 = Artifact vom Handy, 76 = erster Stand aus dem Repo).
          Seit Build 100 (30.11.2026, Verlinkung von salrexo.de): „Testfassung“ statt „Feldtest-Prototyp · Spielkonzept v0.3.1“ -->
-    <span class="sp" id="build">Testfassung · Build 103</span><button id="theme">System</button></div>
+    <span class="sp" id="build">Testfassung · Build 104</span><button id="theme">System</button></div>
     <div class="plate" style="font-size:1.6rem">QuizAway</div>
     <p class="meta">Ein Ort kommt näher. Erst die eigene Theorie, dann die Geschichte. Ein Urteil je Frage – allein oder nach der Diskussion im Auto.</p>
     <!-- Spielart (Mike 28.10.): Quiz oder Reiseführer (die Geschichten werden beim Erreichen erzählt statt gefragt) -->
@@ -322,9 +322,36 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   var geraet = {
     nativ: !!(window.Capacitor && typeof window.Capacitor.isNativePlatform === 'function' && window.Capacitor.isNativePlatform()),
     umgebung: function(){ return geraet.nativ ? 'app' : 'browser'; },
-    ortungDa: function(){ return !!navigator.geolocation; },
-    ortungStarten: function(fix, fehler){ return navigator.geolocation.watchPosition(fix, fehler, { enableHighAccuracy: true, maximumAge: 2000, timeout: 20000 }); },
-    ortungStoppen: function(id){ navigator.geolocation.clearWatch(id); },
+    // Ortung. Browser: watchPosition wie bisher. App (S3, 2026-12-03): Plugin @capgo/background-geolocation – ein
+    // Vordergrund-Dienst mit Dauermeldung liefert die Positionen, auch bei gesperrtem Bildschirm; die Seite bekommt sie in
+    // derselben Form wie vom Browser. distanceFilter 0: der eigene Filter soll jeden Fix sehen. networkFallback: ohne ihn
+    // fragt das Plugin nur GPS ab, und im Zug fehlten die Funkmast-Fixe. locationLog: das Plugin schreibt jede Position
+    // zusätzlich nativ in eine Datei – die unabhängige Spur für die Sperrprobe.
+    ortungDa: function(){ return geraet.nativ ? typeof window.Capacitor.nativeCallback === 'function' : !!navigator.geolocation; },
+    ortungStarten: function(fix, fehler){
+      if(!geraet.nativ) return navigator.geolocation.watchPosition(fix, fehler, { enableHighAccuracy: true, maximumAge: 2000, timeout: 20000 });
+      var cap = window.Capacitor;
+      var start = function(){
+        cap.nativeCallback('BackgroundGeolocation', 'start', {
+          backgroundTitle: 'QuizAway', backgroundMessage: 'QuizAway begleitet deine Fahrt',
+          requestPermissions: true, stale: false, distanceFilter: 0, networkFallback: true, locationLog: true
+        }, function(ort, err){
+          // Fehlercodes wie beim Browser: 1 = Zugriff verweigert, 2 = keine Position
+          if(err){ if(err.code !== 'ALREADY_STARTED') fehler({ code: err.code === 'NOT_AUTHORIZED' ? 1 : 2, message: err.message || String(err) }); return; }
+          if(ort && typeof ort.latitude === 'number')
+            fix({ coords: { latitude: ort.latitude, longitude: ort.longitude, accuracy: ort.accuracy, speed: ort.speed }, timestamp: ort.time || Date.now() });
+        });
+      };
+      // erst die Freigaben für Standort und Benachrichtigung (Dauermeldung), dann der Dienst – beides noch im Fingertipp
+      // auf „Starten“, denn später lässt Android einen Standort-Dienst nicht mehr starten
+      try{ cap.nativePromise('BackgroundGeolocation', 'requestPermissions', { permissions: ['location', 'notification'] }).then(start, start); }
+      catch(e){ start(); }
+      return 'app';
+    },
+    ortungStoppen: function(id){
+      if(id === 'app'){ try{ window.Capacitor.nativePromise('BackgroundGeolocation', 'stop', {}).then(null, function(){}); }catch(e){} return; }
+      navigator.geolocation.clearWatch(id);
+    },
     vibrieren: function(muster){ if(navigator.vibrate) navigator.vibrate(muster); },
     stimmeDa: function(){ return !!window.speechSynthesis; },
     sprich: function(saetze, stimme){
