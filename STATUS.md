@@ -1,12 +1,14 @@
 # STATUS — LernApp
 
-**Stand:** 2026-10-03 (QuizAway-Abschnitt; übrige Abschnitte Stand 2026-05-09)
+**Stand:** 2026-12-03 (nur der Absatz „QuizAway als App“; QuizAway-Abschnitt sonst Stand 2026-10-03, übrige Abschnitte 2026-05-09)
 **Status:** Konzeptphase / vor LA-3-Implementation
 **Repo:** github.com/msaxler/lernapp (privat)
 
 ---
 
 ## QuizAway Reise-Modus (wieder aufgenommen 2026-10-01)
+
+**QuizAway als App (Entscheid Mike, 2026-12-03):** Die Webseite wird als App gebaut – Web-Hülle (Capacitor), **zuerst Android, dann iOS**; Windows entfällt; für die Webseite gibt es keine Regionalpakete mehr. Maßgeblich: `docs/konzepte/quizaway-app-portierung-grobplan-v0.4-2026-12-03.md` (drei Reviewrunden; Entscheide E1–E5: Positionsstrom statt Geofence, Android-Spitze in zwei Schritten, Plugin Capgo, iOS-Vorprüfung, nachgeladene Pakete als JSON). Auswertung der dritten Runde: `quizaway-app-huelle-review-runde3-auswertung-2026-12-03.md`. Gebaut ist noch nichts; nächster Schritt: Werkzeuge am PC (JDK, Android-SDK), dann Phase 1a mit Fahrt auf dem A34. Aktueller Datenstand (588 Orte, Build 102) in `docs/chronik/`.
 
 **Ein Repo für alle Geräte, der PC führt (Mike, 2026-10-01).** Maßgeblich ist der Stand in diesem Repo (GitHub `msaxler/lernapp`, gespiegelt nach Drive `xcop/lernapp/`). Was am Handy entsteht, kommt als GEOSYNC-Datei an den PC und wird hier eingearbeitet. Versionsnummern der Konzepte vergibt der PC; am Handy bitte auf der hier genannten Fassung aufsetzen und keine eigene Folgeversion anlegen.
 
