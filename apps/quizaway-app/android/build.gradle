@@ -24,6 +24,24 @@ allprojects {
     }
 }
 
+// S6 (3.12.2026): @capacitor/local-notifications verlangt in seinem build.gradle eine Java-21-Werkzeugkette
+// (kotlin { jvmToolchain(21) }). Auf dem Bau-PC gibt es nur die Java von Android Studio (25); Gradle bricht dann ab mit
+// „Cannot find a Java installation … matching languageVersion=21“. Statt eine zweite Java zu installieren: Module mit
+// Kotlin nehmen die Java, mit der Gradle läuft, und erzeugen weiter Bytecode für Java 21 (wie ihr compileOptions-Block).
+subprojects { p ->
+    p.afterEvaluate {
+        def k = p.extensions.findByName('kotlin')
+        def laeuft = JavaVersion.current().majorVersion as int
+        if (k != null && laeuft != 21 && k.metaClass.respondsTo(k, 'jvmToolchain')) {
+            k.jvmToolchain(laeuft)
+            p.tasks.matching { it.name.startsWith('compile') && it.name.endsWith('Kotlin') }.configureEach { t ->
+                def ziel = t.compilerOptions.jvmTarget
+                ziel.set(Enum.valueOf(ziel.get().getDeclaringClass(), 'JVM_21'))
+            }
+        }
+    }
+}
+
 task clean(type: Delete) {
     delete rootProject.buildDir
 }

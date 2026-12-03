@@ -32,6 +32,12 @@ const APP = { name: 'app-ortung', raum: 'neuwied', modus: 'quiz', gps: true, ort
 const APP_SPERRE = { name: 'app-sperre', raum: 'neuwied', modus: 'quiz', gps: true, orte: 6, app: true, sperre: true };
 // Dienst läuft schon (Seite neu geladen): der erste Start meldet ALREADY_STARTED, die Seite muss stoppen und neu starten
 const APP_LAEUFT = { name: 'app-laeuft-schon', raum: 'neuwied', modus: 'quiz', gps: true, orte: 6, app: true, laeuftSchon: true };
+// Vorlesen in der App (seit S6): die Stimme geht über das Plugin TextToSpeech. Verlangt: Sprechaufrufe in Deutsch, je
+// Auftrag der erste Satz mit Warteschlange 0 und die weiteren mit 1, und die Messung zählt jeden Satz und sein Ende.
+const APP_VORLESEN = { name: 'app-vorlesen', raum: 'neuwied', modus: 'quiz', gps: true, orte: 6, app: true, vor: true };
+// Aufruffolge der Ortung allein – Stimme und Benachrichtigung (S6) werden eigens geprüft
+const ortung = (p) => p.huelle.aufrufe.filter((x) => x[0] === 'BackgroundGeolocation').map((x) => x[1]).join(' > ');
+const rufe = (p, plugin, methode) => p.huelle.aufrufe.filter((x) => x[0] === plugin && x[1] === methode).map((x) => x[2]);
 
 function zufall(saat) {   // mulberry32
   let a = saat >>> 0;
@@ -98,7 +104,7 @@ async function fahre(html, daten, grund, f) {
     klick(d.querySelector('#sim-tempo [data-kmh="100"]'), 'Tempo');
     klick(d.querySelector('#sim-faktor [data-f="5"]'), 'Faktor');
   }
-  klick(d.querySelector('#vorlesen [data-vor="0"]'), 'Vorlesen aus');
+  klick(d.querySelector(`#vorlesen [data-vor="${f.vor ? 1 : 0}"]`), f.vor ? 'Vorlesen an' : 'Vorlesen aus');
   klick($('starten'), 'Starten');
 
   let fragen = 0;
@@ -135,6 +141,7 @@ async function fahre(html, daten, grund, f) {
         if (!f.ohneZeitgeber && sicht === 'visible') takte.forEach((fn) => fn());
         fix({ coords: { latitude: a.lat + (b.lat - a.lat) * s / n, longitude: a.lon + (b.lon - a.lon) * s / n, accuracy: 8, speed: V }, timestamp: jetzt });
         handle();
+        if (f.vor) await Promise.resolve();   // die Antworten der nachgestellten Stimme ankommen lassen
       }
     }
   } else for (let t = 0; t < f.takte && sichtbar() !== 's-ende'; t++) { takte.forEach((fn) => fn()); handle(); }
@@ -187,8 +194,14 @@ async function fahre(html, daten, grund, f) {
     const browser = await fahre(neu, daten, grund, FAHRTEN.find((x) => x.name === 'gps-neuwied')), app = await fahre(neu, daten, grund, APP);
     const liste = (p) => JSON.stringify(p.fragen.map((x) => [x.ort, x.karte, x.fahrzeit]));
     const start = app.huelle.aufrufe.find((x) => x[1] === 'start'), o = (start && start[2]) || {};
-    const folge = app.huelle.aufrufe.map((x) => x[1]).join(' > ');
+    const folge = ortung(app);
     const maengel = [];
+    // S6: Kanal einmal beim Start; ohne Sperre keine Benachrichtigung, ohne Vorlesen kein Sprechaufruf
+    const kanal = rufe(app, 'LocalNotifications', 'createChannel');
+    if (kanal.length !== 1 || kanal[0].id !== 'ort-in-sicht' || kanal[0].importance !== 4 || kanal[0].vibration !== true || kanal[0].visibility !== 1) maengel.push('Kanal: ' + JSON.stringify(kanal));
+    if (rufe(app, 'LocalNotifications', 'schedule').length) maengel.push('Benachrichtigung trotz sichtbarer Seite');
+    if (rufe(app, 'TextToSpeech', 'speak').length) maengel.push('Sprechaufruf trotz „Vorlesen aus“');
+    if (browser.huelle.aufrufe.length) maengel.push('Browser-Zweig ruft die Hülle');
     if (liste(browser) !== liste(app) || !app.fragen.length) maengel.push('Fragen weichen vom Browser-Zweig ab');
     if (folge !== 'clearLocationLog > requestPermissions > start > stop > getLocationLog') maengel.push('Aufruffolge: ' + folge);
     const ms = app.huelle.messung, ns = app.huelle.nativeSpur, n = app.huelle.gefuettert;
@@ -214,16 +227,34 @@ async function fahre(html, daten, grund, f) {
     if (!ms || ms.verdeckt.length !== 1 || v.fixe !== drittel || v.takte < drittel - 1) m1.push(`verdeckter Abschnitt: ${JSON.stringify(ms && ms.verdeckt)} (erwartet ${drittel} Fixe)`);
     if (ms && (ms.takt_luecken.length || ms.fixe !== n)) m1.push(`Taktlücken ${ms.takt_luecken.length}, Fixe ${ms.fixe} von ${n}`);
     if (ms && ms.app.map((x) => x.art).join(',') !== 'verdeckt,sichtbar') m1.push('App-Ereignisse: ' + ms.app.map((x) => x.art).join(','));
+    // S6: je Hinweis bei verdeckter Seite eine Benachrichtigung mit Ortsnamen, das Ergebnis steht in der Messung;
+    // wird die Seite wieder sichtbar, räumt sie die Meldung weg
+    const meld = rufe(zu, 'LocalNotifications', 'schedule').map((x) => x.notifications[0]);
+    if (meld.length !== v.hinweise || !meld.length || meld.some((x) => x.id !== 1 || x.channelId !== 'ort-in-sicht' || x.title !== 'Ort in Sicht' || x.isExactNotification !== false || !x.body || x.body === 'QuizAway')) m1.push(`Benachrichtigungen ${meld.length} bei ${v.hinweise} verdeckten Hinweisen: ${JSON.stringify(meld.slice(0, 2))}`);
+    if (ms && (ms.hinweise.filter((x) => x.verdeckt && x.meldung === 'ok').length !== v.hinweise || ms.hinweise.some((x) => !x.verdeckt && x.meldung))) m1.push('Messung: Ergebnis der Benachrichtigung fehlt oder steht bei sichtbaren Hinweisen');
+    if (rufe(zu, 'LocalNotifications', 'removeDeliveredNotificationsById').length !== 1) m1.push('Meldung nach der Sperre nicht weggeräumt');
     if (m1.length) schlecht++;
     // --muster <Datei>: das Protokoll dieser Modellfahrt ablegen, als Futter für scripts/check/quizaway_sperrprobe_auswerten.py
     if (process.argv.includes('--muster')) fs.writeFileSync(process.argv[process.argv.indexOf('--muster') + 1], JSON.stringify({ ...zu, messung: ms, native_spur: zu.huelle.nativeSpur, umgebung: 'app', build: 0 }, null, 1));
-    console.log(`${m1.length ? 'FEHLER ' : 'gleich '} ${APP_SPERRE.name.padEnd(16)} verdeckt ${v.fixe} Fixe, ${v.takte} Takte, ${v.hinweise} Hinweise · Fragen ${zu.fragen.length}` + (m1.length ? '\n        ' + m1.join('\n        ') : ''));
-    const folge = schon.huelle.aufrufe.map((x) => x[1]).join(' > '), m2 = [];
+    console.log(`${m1.length ? 'FEHLER ' : 'gleich '} ${APP_SPERRE.name.padEnd(16)} verdeckt ${v.fixe} Fixe, ${v.takte} Takte, ${v.hinweise} Hinweise, ${meld.length} Benachrichtigungen · Fragen ${zu.fragen.length}` + (m1.length ? '\n        ' + m1.join('\n        ') : ''));
+    const folge = ortung(schon), m2 = [];
     if (folge !== 'clearLocationLog > requestPermissions > start > stop > start > stop > getLocationLog') m2.push('Aufruffolge: ' + folge);
     if (liste(frei) !== liste(schon)) m2.push('Fragen weichen ab');
     if (m2.length) schlecht++;
     console.log(`${m2.length ? 'FEHLER ' : 'gleich '} ${APP_LAEUFT.name.padEnd(16)} Fragen ${schon.fragen.length} · ${folge}` + (m2.length ? '\n        ' + m2.join('\n        ') : ''));
   } catch (e) { schlecht++; console.log(`FEHLER  app-sperre/laeuft ${e.message}`); }
+  // Vorlesen in der App (S6)
+  try {
+    const vor = await fahre(neu, daten, grund, APP_VORLESEN), spr = rufe(vor, 'TextToSpeech', 'speak'), st = (vor.huelle.messung || {}).stimme || {}, m3 = [];
+    const erste = spr.filter((x) => x.queueStrategy === 0).length;
+    if (!vor.fragen.length) m3.push('keine Fragen');
+    if (spr.length < vor.fragen.length || spr.some((x) => x.lang !== 'de-DE' || !x.text || (x.queueStrategy !== 0 && x.queueStrategy !== 1))) m3.push(`Sprechaufrufe ${spr.length} bei ${vor.fragen.length} Fragen`);
+    if (erste < vor.fragen.length || erste === spr.length) m3.push(`Warteschlange: ${erste} erste Sätze von ${spr.length}`);
+    if (st.saetze !== spr.length || st.fertig !== spr.length || st.fehler) m3.push(`Messung der Stimme ${JSON.stringify(st)} bei ${spr.length} Aufrufen`);
+    if (vor.huelle.aufrufe.some((x) => x[0] === 'TextToSpeech' && x[1] !== 'speak' && x[1] !== 'stop')) m3.push('unbekannter Aufruf der Stimme');
+    if (m3.length) schlecht++;
+    console.log(`${m3.length ? 'FEHLER ' : 'gleich '} ${APP_VORLESEN.name.padEnd(16)} Fragen ${vor.fragen.length} · ${spr.length} Sätze gesprochen in ${erste} Aufträgen · Abbrüche ${rufe(vor, 'TextToSpeech', 'stop').length}` + (m3.length ? '\n        ' + m3.join('\n        ') : ''));
+  } catch (e) { schlecht++; console.log(`FEHLER  ${APP_VORLESEN.name.padEnd(16)} ${e.message}`); }
   // Zeitgeber steht: Arbeitsstand muss dieselben Orte und Karten bringen wie mit Zeitgeber
   try {
     const mit = await fahre(neu, daten, grund, FAHRTEN.find((x) => x.name === 'gps-neuwied')), ohne = await fahre(neu, daten, grund, OHNE_ZEITGEBER);

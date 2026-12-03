@@ -149,7 +149,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     <div class="top"><!-- Build-Nummer (Mike 2026-11-14): bei jeder Veröffentlichung hochzählen, damit ein veralteter Stand sofort auffällt;
          gleiche Zählung für quizaway.pages.dev und das Artifact (Build 75 = Artifact vom Handy, 76 = erster Stand aus dem Repo).
          Seit Build 100 (30.11.2026, Verlinkung von salrexo.de): „Testfassung“ statt „Feldtest-Prototyp · Spielkonzept v0.3.1“ -->
-    <span class="sp" id="build">Testfassung · Build 105</span><button id="theme">System</button></div>
+    <span class="sp" id="build">Testfassung · Build 106</span><button id="theme">System</button></div>
     <div class="plate" style="font-size:1.6rem">QuizAway</div>
     <p class="meta">Ein Ort kommt näher. Erst die eigene Theorie, dann die Geschichte. Ein Urteil je Frage – allein oder nach der Diskussion im Auto.</p>
     <!-- Spielart (Mike 28.10.): Quiz oder Reiseführer (die Geschichten werden beim Erreichen erzählt statt gefragt) -->
@@ -355,12 +355,73 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
       navigator.geolocation.clearWatch(id);
     },
     vibrieren: function(muster){ if(navigator.vibrate) navigator.vibrate(muster); },
-    stimmeDa: function(){ return !!window.speechSynthesis; },
-    sprich: function(saetze, stimme){
-      speechSynthesis.cancel();
-      saetze.forEach(function(s){ var u = new SpeechSynthesisUtterance(s); u.lang = 'de-DE'; if(stimme) u.voice = stimme; speechSynthesis.speak(u); });
+    // Stimme. Browser: speechSynthesis wie bisher. App (S6, 2026-12-03): die Android-Web-Ansicht hat keine Sprachausgabe,
+    // es spricht das Plugin @capacitor-community/text-to-speech mit der Stimme des Geräts. Der erste Satz geht mit
+    // Warteschlange 0 hinaus (ersetzt, was noch läuft – wie cancel), die weiteren mit 1 („Add“, hängt an). Das Plugin
+    // meldet das Ende jedes Satzes; nach einem Abbruch meldet es für die verworfenen Sätze nichts mehr. Deshalb zählt
+    // sprechLauf jeden Auftrag durch, und nur Meldungen des laufenden Auftrags verringern sprechOffen.
+    // melde(art) bekommt in der App 'satz', 'fertig' und 'fehler' (mit Text) – für die Messung.
+    sprechLauf: 0, sprechOffen: 0,
+    stimmeDa: function(){ return geraet.nativ ? typeof window.Capacitor.nativePromise === 'function' : !!window.speechSynthesis; },
+    sprich: function(saetze, stimme, melde){
+      if(!geraet.nativ){
+        speechSynthesis.cancel();
+        saetze.forEach(function(s){ var u = new SpeechSynthesisUtterance(s); u.lang = 'de-DE'; if(stimme) u.voice = stimme; speechSynthesis.speak(u); });
+        return;
+      }
+      if(!saetze.length){ geraet.still(); return; }
+      var lauf = ++geraet.sprechLauf;
+      geraet.sprechOffen = saetze.length;
+      saetze.forEach(function(s, n){
+        var zu = false;
+        var ende = function(art, text){
+          if(zu) return; zu = true;
+          if(lauf === geraet.sprechLauf && geraet.sprechOffen > 0) geraet.sprechOffen--;
+          if(melde) try{ melde(art, text); }catch(e){}
+        };
+        if(melde) try{ melde('satz'); }catch(e){}
+        try{
+          window.Capacitor.nativePromise('TextToSpeech', 'speak', { text: s, lang: 'de-DE', queueStrategy: n ? 1 : 0 })
+            .then(function(){ ende('fertig'); }, function(e){ ende('fehler', (e && e.message) || String(e)); });
+        }catch(e){ ende('fehler', String(e)); }
+      });
     },
-    still: function(){ if(window.speechSynthesis) speechSynthesis.cancel(); },
+    spricht: function(){
+      if(geraet.nativ) return geraet.sprechOffen > 0;
+      return !!(window.speechSynthesis && (speechSynthesis.speaking || speechSynthesis.pending));
+    },
+    still: function(){
+      if(geraet.nativ){
+        geraet.sprechLauf++; geraet.sprechOffen = 0;
+        try{ window.Capacitor.nativePromise('TextToSpeech', 'stop', {}).then(null, function(){}); }catch(e){}
+        return;
+      }
+      if(window.speechSynthesis) speechSynthesis.cancel();
+    },
+    // Browser: ein leerer Satz im Fingertipp auf „Starten“ gibt die Sprachausgabe frei; die App braucht das nicht
+    stimmeFreigeben: function(){ if(!geraet.nativ && window.speechSynthesis) speechSynthesis.speak(new SpeechSynthesisUtterance('')); },
+    // Benachrichtigung „Ort in Sicht“ (S6): nur in der App und nur, wenn die Seite verdeckt ist (Sperre, andere App) –
+    // im Vordergrund reichen Ton, Vibration und Stimme wie bisher. Der Kanal legt Wichtigkeit (4 = hoch), Sichtbarkeit
+    // auf dem Sperrbildschirm und Vibration fest; Android hält diese Werte ab dem ersten Anlegen fest. Immer dieselbe
+    // Nummer: ein neuer Ort ersetzt die alte Meldung. Kommt die Seite wieder nach vorn, wird die Meldung weggeräumt.
+    // isExactNotification false: sonst öffnet das Plugin vor dem Absetzen die Systemseite „Wecker und Erinnerungen“
+    // und wartet auf die Rückkehr (am A34 gemessen 4.12.2026) – eine sofortige Meldung braucht keinen Wecker.
+    meldungBereit: function(){
+      if(!geraet.nativ) return;
+      try{ window.Capacitor.nativePromise('LocalNotifications', 'createChannel', { id: 'ort-in-sicht', name: 'Ort in Sicht',
+        description: 'Hinweis, wenn unterwegs ein Ort an der Reihe ist', importance: 4, visibility: 1, vibration: true }).then(null, function(){}); }catch(e){}
+    },
+    melden: function(titel, text){
+      if(!geraet.nativ || geraet.imVordergrund()) return Promise.resolve(null);
+      try{
+        return window.Capacitor.nativePromise('LocalNotifications', 'schedule', { notifications: [{ id: 1, title: titel, body: text, channelId: 'ort-in-sicht', isExactNotification: false }] })
+          .then(function(){ return 'ok'; }, function(e){ return 'fehler: ' + ((e && e.message) || String(e)); });
+      }catch(e){ return Promise.resolve('fehler: ' + String(e)); }
+    },
+    meldungWeg: function(){
+      if(!geraet.nativ || !geraet.imVordergrund()) return;
+      try{ window.Capacitor.nativePromise('LocalNotifications', 'removeDeliveredNotificationsById', { ids: [1] }).then(null, function(){}); }catch(e){}
+    },
     // unabhängige Spur des Plugins (S4): jede Position, die der Dienst erhielt – auch wenn die Seite stand. Zu Beginn
     // einer neuen Fahrt geleert, damit sie nur diese Fahrt enthält (und kein altes Bewegungsprofil liegen bleibt).
     nativeSpurLeeren: function(){
@@ -616,7 +677,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
         if(!s.trim()) return;
         saetze.push(s);
       });
-      geraet.sprich(saetze, stimmeDe);
+      geraet.sprich(saetze, stimmeDe, messStimme);
     }catch(e){}
   }
   var MUSTER = ['A','C','A','B','Leiter','A','B','A','B','A','C'];   // gemischte Reihe des Kartensatzes für den Tisch
@@ -660,7 +721,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   function show(id){
     IDS.forEach(function(x){ $(x).hidden = (x !== id); $(x).classList.remove('in'); });
     if(id === 's-karte' || id === 's-start' || id === 's-ende') still();
-    document.querySelectorAll('.nochmal').forEach(function(b){ b.hidden = !(fahrt && fahrt.vor && window.speechSynthesis); });
+    document.querySelectorAll('.nochmal').forEach(function(b){ b.hidden = !(fahrt && fahrt.vor && geraet.stimmeDa()); });
     var s = $(id); s.classList.add('in'); s.scrollTop = 0;
     if(id !== 's-start' && id !== 's-ende'){ s.classList.toggle('vor', !!fahrt.vor); s.classList.toggle('rail', !fahrt.vor); }
     if(id === 's-karte') s.classList.toggle('idle', !!fahrt.vor);
@@ -968,8 +1029,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   // ---- Fahrt anlegen ----
   $('stimme-liste').onchange = function(){ wahlStart.stimmeName = this.value; sichern('wahl', wahlStart); stimmeWaehlen(); };
   $('stimme-probe').onclick = function(){
-    try{ speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance('Ort in Sicht. Kirchzarten. Welche Partei lag hier bei der Bundestagswahl vorn?');
-         u.lang = 'de-DE'; if(stimmeDe) u.voice = stimmeDe; speechSynthesis.speak(u); }catch(e){}
+    try{ geraet.sprich(['Ort in Sicht. Kirchzarten. Welche Partei lag hier bei der Bundestagswahl vorn?'], stimmeDe); }catch(e){}
   };
   $('starten').onclick = function(){
     var fuss = wahlStart.fuss === 1 && wahlStart.quelle !== 'pull';
@@ -982,7 +1042,8 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     if(fuss){ fahrt.letzterPush = fahrt.quelle === 'sim' ? 0 : Date.now() / 1000; if(fahrt.quelle === 'sim') fahrt.weg = wegPunkte(); }
     messStart();
     sichern('fahrt', fahrt); tonFreigeben();
-    try{ if(window.speechSynthesis && fahrt.vor) speechSynthesis.speak(new SpeechSynthesisUtterance('')); }catch(e){}
+    try{ if(fahrt.vor) geraet.stimmeFreigeben(); }catch(e){}
+    geraet.meldungBereit();
     // geplante Route: einmal holen, dann ohne Netz; ohne Antwort läuft die Fahrt mit der Fahrtrichtung weiter
     if(fahrt.quelle === 'gps' && !fuss && wahlStart.route === 1 && wahlStart.routeVon && wahlStart.routeBis && wahlStart.routeVon !== wahlStart.routeBis){
       $('route-info').textContent = 'Route wird geholt …';
@@ -1109,7 +1170,19 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     if(!messAn()) return;
     var m = fahrt.mess, verdeckt = !geraet.imVordergrund();
     if(m.offen) m.offen.hinweise++;
-    messMerken(m.hinweise, { t: messJetzt(), verdeckt: verdeckt, genau: pos && pos.genau != null ? pos.genau : null });
+    var e = { t: messJetzt(), verdeckt: verdeckt, genau: pos && pos.genau != null ? pos.genau : null };
+    messMerken(m.hinweise, e);
+    return e;
+  }
+  // Stimme der App (S6): Sätze abgeschickt, zu Ende gesprochen, fehlgeschlagen – gesamt und bei verdeckter Seite.
+  // Abgebrochene Sätze meldet das Plugin nicht; „fertig“ darf also unter „saetze“ liegen.
+  function messStimme(art, text){
+    if(!messAn()) return;
+    var m = fahrt.mess, s = m.stimme = m.stimme || { saetze: 0, fertig: 0, fehler: 0, verdeckt_saetze: 0, verdeckt_fertig: 0, fehler_text: null };
+    var verdeckt = !geraet.imVordergrund();
+    if(art === 'satz'){ s.saetze++; if(verdeckt) s.verdeckt_saetze++; }
+    else if(art === 'fertig'){ s.fertig++; if(verdeckt) s.verdeckt_fertig++; }
+    else { s.fehler++; s.fehler_text = text || null; }
   }
   function messEnde(){
     if(!messAn()) return;
@@ -1288,14 +1361,16 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
       e.hidden = false; e.textContent = 'Ort in Sicht: ' + name + ' – antippen zum Wechseln'; e.style.cursor = 'pointer';
       e.onclick = function(){ ereignis('wechsel', fahrt.orte[w].slug); unterbrechOrt = -1; gleich(); ortStarten(w, 'push'); };
     });
-    hinweis();
+    hinweis(name);
   }
 
   // ---- Push-Hinweis: Ton beim Vorlesen, sonst leise (nur Vibration) ----
   var audio = null;
   function tonFreigeben(){ try{ audio = audio || new (window.AudioContext || window.webkitAudioContext)(); if(audio.state === 'suspended') audio.resume(); }catch(e){} }
-  function hinweis(){
-    messHinweis();
+  function hinweis(name){
+    var eintrag = messHinweis();
+    // verdeckt (Sperre): Benachrichtigung der App; was das Plugin zurückgibt, steht beim Hinweis in der Messung
+    try{ geraet.melden('Ort in Sicht', name || 'QuizAway').then(function(r){ if(r && eintrag) eintrag.meldung = r; }); }catch(e){}
     try{ geraet.vibrieren(fahrt.vor ? [120, 80, 120] : 150); }catch(e){}
     if(!audio) return;
     try{ var o = audio.createOscillator(), g = audio.createGain(); o.frequency.value = 880; g.gain.value = 0.08;
@@ -1328,7 +1403,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     $('k-zaehler').textContent = fahrt.raum === 'alle' ? (fahrt.fuss ? 'Spaziergang · ' : 'Echte Fahrt · ') + nGesp + ' Orte gespielt · ' + r.orte.length + ' im Topf'
                                                      : r.name + ' · ' + nGesp + ' von ' + r.orte.length + ' Orten gespielt';
     $('k-vor').setAttribute('aria-pressed', fahrt.vor ? 'true' : 'false');
-    $('k-stimme').hidden = !(fahrt.vor && window.speechSynthesis);
+    $('k-stimme').hidden = !(fahrt.vor && geraet.stimmeDa());
     $('k-stimme').textContent = fahrt.stimme === false ? 'Stimme aus' : 'Stimme an';
     $('k-stimme').setAttribute('aria-pressed', fahrt.stimme === false ? 'false' : 'true');
     $('k-pause').hidden = fahrt.quelle !== 'sim';
@@ -1504,7 +1579,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     if(fahrt.aktiv >= 0 && fahrt.aktiv !== i) ortBeenden(fahrt.aktiv);
     fahrt.aktiv = i;
     if(f.zustand !== 'aktiv'){ f.zustand = 'aktiv'; f.ev.start = f.ev.start || (istPush() ? uhr() : null); }
-    if(wie === 'push'){ hinweis(); fahrt.letzterPush = uhr(); }
+    if(wie === 'push'){ hinweis(ortVon(f.slug).name); fahrt.letzterPush = uhr(); }
     if(fahrt.modus === 'fuehrer') erzaehlen(wie); else frageStarten(wie);
   }
 
@@ -1607,8 +1682,8 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   document.addEventListener('pointerdown', function(){ letzteBeruehrung = Date.now(); }, true);
   function fuehrerWeiter(){
     if(fahrt.modus !== 'fuehrer' || !istPush() || !erzaehlSeit || Date.now() - letzteBeruehrung < 20000) return false;
-    var stimme = fahrt.vor && fahrt.stimme !== false && window.speechSynthesis;
-    var spricht = stimme && (speechSynthesis.speaking || speechSynthesis.pending);
+    var stimme = fahrt.vor && fahrt.stimme !== false && geraet.stimmeDa();
+    var spricht = stimme && geraet.spricht();
     erzaehlStill = spricht ? 0 : erzaehlStill + 1;
     var w = wartender(aktuell ? aktuell.i : -1), lange = (Date.now() - erzaehlSeit) / 1000;
     // Notbremse: meldet die Sprachausgabe nie „fertig“ (Hintergrund, Gerät), gilt sie nach Textlänge/12 Zeichen je s + 15 s als fertig
@@ -1636,7 +1711,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     if(k.art === 'leiter'){ show('s-leiter'); leiterZeichnen();
       sprich((pushText ? pushText + '. ' : '') + o.name + '. ' + k.frage + ' Erste Stufe: ' + k.optionen[0] + '.'); return; }
     $('f-ort').textContent = o.name; $('f-steck').textContent = k.steckbrief; $('f-frage').textContent = z.frage;
-    $('f-hint').textContent = fahrt.vor ? (fahrt.stimme === false || !window.speechSynthesis ? 'Vorlesen, dann gemeinsam festlegen.' : 'Zuhören, dann gemeinsam festlegen.')
+    $('f-hint').textContent = fahrt.vor ? (fahrt.stimme === false || !geraet.stimmeDa() ? 'Vorlesen, dann gemeinsam festlegen.' : 'Zuhören, dann gemeinsam festlegen.')
                                         : (k.art === 'luege' ? 'Tippe auf die Aussage, die du für gelogen hältst.' : '');
     var h = '';
     z.optionen.forEach(function(t, j){ h += '<button class="opt" aria-pressed="false" data-n="' + (j + 1) + '"><span class="k">' + (j + 1) + '</span><span>' + t + '</span></button>'; });
@@ -1860,6 +1935,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   wachHalten();
   document.addEventListener('visibilitychange', wachHalten);
   document.addEventListener('visibilitychange', messSicht);
+  document.addEventListener('visibilitychange', geraet.meldungWeg);
 
   // Für Tests von außen (Konsole): Zustand lesen
   window.QA_PROTO = { fahrt: function(){ return fahrt; }, fenster: FENSTER, route: function(){ return route; },
