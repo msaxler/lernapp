@@ -1,0 +1,13 @@
+{
+  "name": "quizaway-app",
+  "private": true,
+  "version": "0.1.0",
+  "description": "QuizAway als Android-App: Capacitor-Hülle um die Seite aus apps/quizaway-reise (Implementierungsplan Phase 1a v0.2). Die Seite wird nach www/ kopiert, hier wird nichts von Hand geändert.",
+  "dependencies": {
+    "@capacitor/android": "9.0.0",
+    "@capacitor/core": "9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.0.0"
+  }
+}
