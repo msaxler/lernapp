@@ -27,6 +27,11 @@ const OHNE_ZEITGEBER = { name: 'gps-ohne-takt', raum: 'neuwied', modus: 'quiz', 
 // die Fixe kommen in der Form des Plugins. Verlangt: dieselben Orte und Karten wie im Browser-Zweig, die vereinbarten
 // Einstellungen beim Start, ein Stopp am Ende der Fahrt, Umgebung „app“ im Protokoll.
 const APP = { name: 'app-ortung', raum: 'neuwied', modus: 'quiz', gps: true, orte: 6, app: true };
+// Sperrprobe im Modell (seit S4): im mittleren Drittel der Fahrt ist die Seite verdeckt und der Zeitgeber steht; nur die
+// Fixe treiben sie. Verlangt: dieselben Fragen, und die Messung weist den verdeckten Abschnitt mit Fixen und Takten aus.
+const APP_SPERRE = { name: 'app-sperre', raum: 'neuwied', modus: 'quiz', gps: true, orte: 6, app: true, sperre: true };
+// Dienst läuft schon (Seite neu geladen): der erste Start meldet ALREADY_STARTED, die Seite muss stoppen und neu starten
+const APP_LAEUFT = { name: 'app-laeuft-schon', raum: 'neuwied', modus: 'quiz', gps: true, orte: 6, app: true, laeuftSchon: true };
 
 function zufall(saat) {   // mulberry32
   let a = saat >>> 0;
@@ -34,8 +39,8 @@ function zufall(saat) {   // mulberry32
 }
 
 async function fahre(html, daten, grund, f) {
-  const takte = [], fehler = [], aufrufe = [];
-  let protokoll = null, fix = null, jetzt = 1796300000000;
+  const takte = [], fehler = [], aufrufe = [], nativ = [];
+  let protokoll = null, fix = null, jetzt = 1796300000000, sicht = 'visible', gemeldet = false, gefuettert = 0;
   const vc = new VirtualConsole();
   vc.on('jsdomError', (e) => fehler.push(String(e && e.message || e)));
   const quelltext = html.replace('<script src="daten.js"></script>', '').replace('<script src="grund-de.js"></script>', '');
@@ -49,18 +54,31 @@ async function fahre(html, daten, grund, f) {
       w.matchMedia = () => ({ matches: false, addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {} });
       Object.defineProperty(w.navigator, 'clipboard', { value: { writeText: (t) => { protokoll = t; return Promise.resolve(); } }, configurable: true });
       if (f.gps) {
-        w.Date.now = () => jetzt;
+        // die ganze Uhr der Seite läuft mit der nachgestellten Zeit – auch `new Date()` (Fahrtbeginn), sonst lägen die
+        // Fixe vor dem Fahrtbeginn und fielen aus der nativen Spur
+        const Echt = w.Date;
+        w.Date = class extends Echt { constructor(...a) { if (a.length) super(...a); else super(jetzt); } static now() { return jetzt; } };
         Object.defineProperty(w.navigator, 'geolocation', { value: { watchPosition: (ok) => { if (f.app) throw new Error('App-Zweig ruft die Browser-Ortung'); fix = ok; return 1; }, clearWatch() {} }, configurable: true });
       }
       if (f.app) w.Capacitor = {
         isNativePlatform: () => true,
-        nativePromise: (plugin, methode, opt) => { aufrufe.push([plugin, methode, opt]); return Promise.resolve({}); },
+        nativePromise: (plugin, methode, opt) => {
+          aufrufe.push([plugin, methode, opt]);
+          if (methode === 'clearLocationLog') nativ.length = 0;
+          return Promise.resolve(methode === 'getLocationLog' ? { entries: nativ.slice() } : {});
+        },
         nativeCallback: (plugin, methode, opt, cb) => {
           aufrufe.push([plugin, methode, opt]);
-          fix = (p) => cb({ latitude: p.coords.latitude, longitude: p.coords.longitude, accuracy: p.coords.accuracy, altitude: null, altitudeAccuracy: null, simulated: false, bearing: null, speed: p.coords.speed, time: p.timestamp });
+          if (f.laeuftSchon && !gemeldet) { gemeldet = true; cb(null, { code: 'ALREADY_STARTED', message: 'Service already started' }); return 'rueckruf-0'; }
+          fix = (p) => {
+            const ort = { latitude: p.coords.latitude, longitude: p.coords.longitude, accuracy: p.coords.accuracy, altitude: null, altitudeAccuracy: null, simulated: false, bearing: null, speed: p.coords.speed, time: p.timestamp };
+            nativ.push({ ...ort, id: nativ.length + 1 });   // der Dienst schreibt jede Position mit
+            cb(ort);
+          };
           return 'rueckruf-1';
         },
       };
+      if (f.sperre) Object.defineProperty(w.document, 'visibilityState', { get: () => sicht, configurable: true });
       w.eval(daten); w.eval(grund);
     },
   });
@@ -99,17 +117,22 @@ async function fahre(html, daten, grund, f) {
     }
   };
   if (f.gps) {
-    if (!fix) await new Promise((r) => setTimeout(r, 0));   // App-Zweig: der Dienst startet erst nach der Freigabe-Abfrage
+    for (let n = 0; n < 5 && !fix; n++) await new Promise((r) => setTimeout(r, 0));   // App-Zweig: der Dienst startet erst nach der Freigabe-Abfrage
     if (!fix) throw new Error(f.name + ': die Seite hat keine Ortung angefordert');
     const orte = dom.window.QA_DATEN.raeume[i].orte.slice(0, f.orte), V = 25;
     const m = (a, b) => Math.hypot((b.lat - a.lat) * 111320, (b.lon - a.lon) * 111320 * Math.cos(a.lat * Math.PI / 180));
     // 3 km Anlauf vor dem ersten Ort, damit die Fahrtrichtung steht
     const weg = [{ lat: orte[0].lat - (orte[1].lat - orte[0].lat) * 3000 / m(orte[0], orte[1]), lon: orte[0].lon - (orte[1].lon - orte[0].lon) * 3000 / m(orte[0], orte[1]) }, ...orte];
+    const schritte = weg.slice(0, -1).reduce((sum, a, k) => sum + Math.max(1, Math.round(m(a, weg[k + 1]) / V)), 0);
+    const melde = (zustand) => { sicht = zustand; d.dispatchEvent(new dom.window.Event('visibilitychange')); };
     for (let k = 0; k + 1 < weg.length; k++) {
       const a = weg[k], b = weg[k + 1], n = Math.max(1, Math.round(m(a, b) / V));
       for (let s = 0; s < n; s++) {
         jetzt += 1000;
-        if (!f.ohneZeitgeber) takte.forEach((fn) => fn());
+        if (f.sperre && gefuettert === Math.floor(schritte / 3)) melde('hidden');
+        if (f.sperre && gefuettert === Math.floor(2 * schritte / 3)) melde('visible');
+        gefuettert++;
+        if (!f.ohneZeitgeber && sicht === 'visible') takte.forEach((fn) => fn());
         fix({ coords: { latitude: a.lat + (b.lat - a.lat) * s / n, longitude: a.lon + (b.lon - a.lon) * s / n, accuracy: 8, speed: V }, timestamp: jetzt });
         handle();
       }
@@ -127,7 +150,9 @@ async function fahre(html, daten, grund, f) {
   const umgebung = p.umgebung;
   delete p.start; delete p.ende;
   delete p.build; delete p.umgebung;   // seit S2 im Protokoll; Fassungen davor haben die Felder nicht
-  Object.defineProperty(p, 'huelle', { value: { aufrufe, umgebung }, enumerable: false });   // nicht Teil des Vergleichs
+  const messung = p.messung, nativeSpur = p.native_spur;
+  delete p.messung; delete p.native_spur;   // seit S4
+  Object.defineProperty(p, 'huelle', { value: { aufrufe, umgebung, messung, nativeSpur, gefuettert }, enumerable: false });   // nicht Teil des Vergleichs
   for (const e of p.ereignisse) delete e.zeit;
   for (const e of p.fragen) { delete e.zeit; delete e.sekunden; }
   return p;
@@ -165,7 +190,13 @@ async function fahre(html, daten, grund, f) {
     const folge = app.huelle.aufrufe.map((x) => x[1]).join(' > ');
     const maengel = [];
     if (liste(browser) !== liste(app) || !app.fragen.length) maengel.push('Fragen weichen vom Browser-Zweig ab');
-    if (folge !== 'requestPermissions > start > stop') maengel.push('Aufruffolge: ' + folge);
+    if (folge !== 'clearLocationLog > requestPermissions > start > stop > getLocationLog') maengel.push('Aufruffolge: ' + folge);
+    const ms = app.huelle.messung, ns = app.huelle.nativeSpur, n = app.huelle.gefuettert;
+    if (!ms || ms.fixe !== n || ms.minuten.reduce((s, x) => s + (x ? x.fixe : 0), 0) !== n) maengel.push(`Messung zählt ${ms && ms.fixe} Fixe, gefüttert ${n}`);
+    if (!ms || ms.takte < n - 1 || ms.takt_luecken.length || ms.fix_luecken.length) maengel.push(`Messung: Takte ${ms && ms.takte}, Taktlücken ${ms && ms.takt_luecken.length}, Fixlücken ${ms && ms.fix_luecken.length}`);
+    if (!ms || ms.hinweise.length < 1 || ms.verdeckt.length) maengel.push('Messung: Hinweise oder verdeckte Abschnitte stimmen nicht');
+    if (!ns || ns.length !== n) maengel.push(`native Spur ${ns && ns.length} Einträge, gefüttert ${n}`);
+    if (browser.huelle.messung === undefined || browser.huelle.nativeSpur !== null) maengel.push('Browser-Zweig: Messung fehlt oder native Spur ist nicht leer');
     if (!start || start[0] !== 'BackgroundGeolocation') maengel.push('falsches Plugin');
     if (!(o.distanceFilter === 0 && o.stale === false && o.networkFallback === true && o.locationLog === true && o.backgroundMessage)) maengel.push('Einstellungen: ' + JSON.stringify(o));
     if (app.huelle.umgebung !== 'app') maengel.push('Umgebung im Protokoll: ' + app.huelle.umgebung);
@@ -173,6 +204,26 @@ async function fahre(html, daten, grund, f) {
     if (maengel.length) schlecht++;
     console.log(`${maengel.length ? 'FEHLER ' : 'gleich '} ${APP.name.padEnd(16)} Fragen ${app.fragen.length} in der App gegen ${browser.fragen.length} im Browser · ${folge}` + (maengel.length ? '\n        ' + maengel.join('\n        ') : ''));
   } catch (e) { schlecht++; console.log(`FEHLER  ${APP.name.padEnd(16)} ${e.message}`); }
+  // Sperrprobe im Modell und Neuanmeldung bei laufendem Dienst
+  try {
+    const frei = await fahre(neu, daten, grund, APP), zu = await fahre(neu, daten, grund, APP_SPERRE), schon = await fahre(neu, daten, grund, APP_LAEUFT);
+    const liste = (p) => JSON.stringify(p.fragen.map((x) => [x.ort, x.karte]));
+    const ms = zu.huelle.messung, v = (ms && ms.verdeckt[0]) || {}, n = zu.huelle.gefuettert, drittel = Math.floor(2 * n / 3) - Math.floor(n / 3);
+    const m1 = [];
+    if (liste(frei) !== liste(zu)) m1.push('Fragen weichen von der Fahrt ohne Sperre ab');
+    if (!ms || ms.verdeckt.length !== 1 || v.fixe !== drittel || v.takte < drittel - 1) m1.push(`verdeckter Abschnitt: ${JSON.stringify(ms && ms.verdeckt)} (erwartet ${drittel} Fixe)`);
+    if (ms && (ms.takt_luecken.length || ms.fixe !== n)) m1.push(`Taktlücken ${ms.takt_luecken.length}, Fixe ${ms.fixe} von ${n}`);
+    if (ms && ms.app.map((x) => x.art).join(',') !== 'verdeckt,sichtbar') m1.push('App-Ereignisse: ' + ms.app.map((x) => x.art).join(','));
+    if (m1.length) schlecht++;
+    // --muster <Datei>: das Protokoll dieser Modellfahrt ablegen, als Futter für scripts/check/quizaway_sperrprobe_auswerten.py
+    if (process.argv.includes('--muster')) fs.writeFileSync(process.argv[process.argv.indexOf('--muster') + 1], JSON.stringify({ ...zu, messung: ms, native_spur: zu.huelle.nativeSpur, umgebung: 'app', build: 0 }, null, 1));
+    console.log(`${m1.length ? 'FEHLER ' : 'gleich '} ${APP_SPERRE.name.padEnd(16)} verdeckt ${v.fixe} Fixe, ${v.takte} Takte, ${v.hinweise} Hinweise · Fragen ${zu.fragen.length}` + (m1.length ? '\n        ' + m1.join('\n        ') : ''));
+    const folge = schon.huelle.aufrufe.map((x) => x[1]).join(' > '), m2 = [];
+    if (folge !== 'clearLocationLog > requestPermissions > start > stop > start > stop > getLocationLog') m2.push('Aufruffolge: ' + folge);
+    if (liste(frei) !== liste(schon)) m2.push('Fragen weichen ab');
+    if (m2.length) schlecht++;
+    console.log(`${m2.length ? 'FEHLER ' : 'gleich '} ${APP_LAEUFT.name.padEnd(16)} Fragen ${schon.fragen.length} · ${folge}` + (m2.length ? '\n        ' + m2.join('\n        ') : ''));
+  } catch (e) { schlecht++; console.log(`FEHLER  app-sperre/laeuft ${e.message}`); }
   // Zeitgeber steht: Arbeitsstand muss dieselben Orte und Karten bringen wie mit Zeitgeber
   try {
     const mit = await fahre(neu, daten, grund, FAHRTEN.find((x) => x.name === 'gps-neuwied')), ohne = await fahre(neu, daten, grund, OHNE_ZEITGEBER);

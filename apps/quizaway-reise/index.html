@@ -149,7 +149,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     <div class="top"><!-- Build-Nummer (Mike 2026-11-14): bei jeder Veröffentlichung hochzählen, damit ein veralteter Stand sofort auffällt;
          gleiche Zählung für quizaway.pages.dev und das Artifact (Build 75 = Artifact vom Handy, 76 = erster Stand aus dem Repo).
          Seit Build 100 (30.11.2026, Verlinkung von salrexo.de): „Testfassung“ statt „Feldtest-Prototyp · Spielkonzept v0.3.1“ -->
-    <span class="sp" id="build">Testfassung · Build 104</span><button id="theme">System</button></div>
+    <span class="sp" id="build">Testfassung · Build 105</span><button id="theme">System</button></div>
     <div class="plate" style="font-size:1.6rem">QuizAway</div>
     <p class="meta">Ein Ort kommt näher. Erst die eigene Theorie, dann die Geschichte. Ein Urteil je Frage – allein oder nach der Diskussion im Auto.</p>
     <!-- Spielart (Mike 28.10.): Quiz oder Reiseführer (die Geschichten werden beim Erreichen erzählt statt gefragt) -->
@@ -330,14 +330,16 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     ortungDa: function(){ return geraet.nativ ? typeof window.Capacitor.nativeCallback === 'function' : !!navigator.geolocation; },
     ortungStarten: function(fix, fehler){
       if(!geraet.nativ) return navigator.geolocation.watchPosition(fix, fehler, { enableHighAccuracy: true, maximumAge: 2000, timeout: 20000 });
-      var cap = window.Capacitor;
+      var cap = window.Capacitor, neuAngemeldet = false;
       var start = function(){
         cap.nativeCallback('BackgroundGeolocation', 'start', {
           backgroundTitle: 'QuizAway', backgroundMessage: 'QuizAway begleitet deine Fahrt',
           requestPermissions: true, stale: false, distanceFilter: 0, networkFallback: true, locationLog: true
         }, function(ort, err){
           // Fehlercodes wie beim Browser: 1 = Zugriff verweigert, 2 = keine Position
-          if(err){ if(err.code !== 'ALREADY_STARTED') fehler({ code: err.code === 'NOT_AUTHORIZED' ? 1 : 2, message: err.message || String(err) }); return; }
+          // Dienst läuft schon (Seite neu geladen, „Weiter“): einmal stoppen und neu starten, sonst bekäme diese Seite keine Fixe
+          if(err && err.code === 'ALREADY_STARTED' && !neuAngemeldet){ neuAngemeldet = true; cap.nativePromise('BackgroundGeolocation', 'stop', {}).then(start, start); return; }
+          if(err){ fehler({ code: err.code === 'NOT_AUTHORIZED' ? 1 : 2, message: err.message || String(err) }); return; }
           if(ort && typeof ort.latitude === 'number')
             fix({ coords: { latitude: ort.latitude, longitude: ort.longitude, accuracy: ort.accuracy, speed: ort.speed }, timestamp: ort.time || Date.now() });
         });
@@ -359,6 +361,27 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
       saetze.forEach(function(s){ var u = new SpeechSynthesisUtterance(s); u.lang = 'de-DE'; if(stimme) u.voice = stimme; speechSynthesis.speak(u); });
     },
     still: function(){ if(window.speechSynthesis) speechSynthesis.cancel(); },
+    // unabhängige Spur des Plugins (S4): jede Position, die der Dienst erhielt – auch wenn die Seite stand. Zu Beginn
+    // einer neuen Fahrt geleert, damit sie nur diese Fahrt enthält (und kein altes Bewegungsprofil liegen bleibt).
+    nativeSpurLeeren: function(){
+      if(!geraet.nativ) return;
+      try{ window.Capacitor.nativePromise('BackgroundGeolocation', 'clearLocationLog', {}).then(null, function(){}); }catch(e){}
+    },
+    nativeSpur: function(abIso){
+      if(!geraet.nativ) return Promise.resolve(null);
+      var ab = new Date(abIso).getTime() - 1000;
+      try{
+        return window.Capacitor.nativePromise('BackgroundGeolocation', 'getLocationLog', { limit: 10000 }).then(function(r){
+          return ((r && r.entries) || []).filter(function(e){ return e.time >= ab; }).map(function(e){
+            return { t: Math.round(e.time / 1000), lat: Math.round(e.latitude * 1e5) / 1e5, lon: Math.round(e.longitude * 1e5) / 1e5, genau: Math.round(e.accuracy), id: e.id };
+          });
+        });
+      }catch(e){ return Promise.reject(e); }
+    },
+    akku: function(){
+      try{ return navigator.getBattery ? navigator.getBattery().then(function(b){ return { prozent: Math.round(b.level * 100), laedt: !!b.charging }; }, function(){ return null; }) : Promise.resolve(null); }
+      catch(e){ return Promise.resolve(null); }
+    },
     imVordergrund: function(){ return document.visibilityState !== 'hidden'; }
   };
   // Build-Nummer steht einmal, in der Kopfzeile; die App hängt „App“ an, und jedes Protokoll trägt Nummer und Umgebung
@@ -620,6 +643,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   function sichern(k, v){ try{ localStorage.setItem('qa3-'+k, JSON.stringify(v)); }catch(e){} }
 
   var fahrt = laden('fahrt', null);
+  if(fahrt && !fahrt.ende && fahrt.mess) fahrt.mess.app.push({ art: 'neu-geladen', t: Math.round(Date.now() / 1000) });
   var gespielt = laden('gespielt', {});     // je Raum: gespielte Karten-IDs über Fahrten hinweg
   var wahlStart = laden('wahl', { raum: D.raeume[0].id, quelle: 'sim', vor: 1, kmh: 50, f: 5 });
   if(!wahlStart.takt) wahlStart.takt = 'dicht';
@@ -917,7 +941,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
         // nicht messbar): Fahrzeit, Position, Tempo, Kurs, Genauigkeit
         spurNotieren(c, now, v, hx, hy);
       };
-      gpsId = geraet.ortungStarten(function(p){ fixVerarbeiten(p); taktAmFix(); }, function(e){ gpsFehler = 'GPS: ' + (e.code === 1 ? 'Zugriff verweigert' : e.code === 2 ? 'keine Position' : 'Zeitüberschreitung') + '. „Jetzt“ startet den nächsten Ort von Hand.'; });
+      gpsId = geraet.ortungStarten(function(p){ messFix(p); fixVerarbeiten(p); taktAmFix(); }, function(e){ messApp('ortung-fehler'); gpsFehler = 'GPS: ' + (e.code === 1 ? 'Zugriff verweigert' : e.code === 2 ? 'keine Position' : 'Zeitüberschreitung') + '. „Jetzt“ startet den nächsten Ort von Hand.'; });
     }catch(e){ gpsFehler = 'GPS nicht verfügbar: ' + e.message; }
   }
 
@@ -956,6 +980,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     if(fahrt.quelle === 'sim') fahrt.sim = { kmh: fuss ? FENSTER.fuss_kmh : wahlStart.kmh, f: wahlStart.f, s: 0, t: 0, pause: false };
     // zu Fuß: der Lückenfüller (Karte zum Stadtteil) wartet erst einmal die Pause ab; die Simulation läuft die Punkte ab
     if(fuss){ fahrt.letzterPush = fahrt.quelle === 'sim' ? 0 : Date.now() / 1000; if(fahrt.quelle === 'sim') fahrt.weg = wegPunkte(); }
+    messStart();
     sichern('fahrt', fahrt); tonFreigeben();
     try{ if(window.speechSynthesis && fahrt.vor) speechSynthesis.speak(new SpeechSynthesisUtterance('')); }catch(e){}
     // geplante Route: einmal holen, dann ohne Netz; ohne Antwort läuft die Fahrt mit der Fahrtrichtung weiter
@@ -1014,6 +1039,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     pos = schaetzPos = Object.assign({}, fixPos, { x: fixPos.x + fixPos.hx * fixPos.v * dt, y: fixPos.y + fixPos.hy * fixPos.v * dt, geschaetzt: Math.round(dt) });
   }
   function takten(){
+    messTakt();
     taktZuletzt = Date.now();
     if(!fahrt || fahrt.ende || !istPush() || !rt) return;
     if(fahrt.quelle === 'sim') simSchritt(1);
@@ -1036,6 +1062,62 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   // Takt. Läuft der Zeitgeber, liegt der letzte Takt keine Sekunde zurück, und dieser Aufruf tut nichts. Nur bei echter
   // Ortung gerufen – in der Simulation zählt jeder Takt einen Schritt.
   function taktAmFix(){ if(Date.now() - taktZuletzt >= 1000) takten(); }
+
+  // ---- Messung für die Sperrprobe (S4, 2026-12-03) ----
+  // Nur bei echter Ortung. Die Frage ist: Kommen bei gesperrtem Bildschirm Fixe in der Seite an, und läuft der Takt?
+  // Gezählt wird dreifach, damit es auch ohne verlässliches Sichtbarkeits-Signal lesbar bleibt: gesamt, je Minute ab
+  // Fahrtbeginn und je verdecktem Abschnitt. Dazu Lücken (Takt über 5 s, Fix über 30 s), App-Ereignisse, Hinweise, Akku.
+  // Zeiten in Sekunden seit 1970 (Gerätezeit), damit sie zur nativen Spur des Plugins passen. Alles liegt in fahrt.mess
+  // und wird mit dem Spielstand gesichert – ein Abbruch der App vernichtet die Messung nicht.
+  var MESS = { takt_luecke: 5, fix_luecke: 30, akku_alle: 600, liste_max: 500 };
+  function messAn(){ return fahrt && fahrt.mess && !fahrt.ende; }
+  function messJetzt(){ return Math.round(Date.now() / 1000); }
+  function messMinute(){ var m = fahrt.mess, i = Math.floor((messJetzt() - m.ab) / 60); if(i < 0) i = 0; return m.minuten[i] = m.minuten[i] || { fixe: 0, takte: 0 }; }
+  function messMerken(liste, e){ if(liste.length < MESS.liste_max) liste.push(e); }
+  function messAkku(art){ var m = fahrt.mess; geraet.akku().then(function(a){ if(a) messMerken(m.akku, { t: messJetzt(), art: art, prozent: a.prozent, laedt: a.laedt }); }); }
+  function messStart(){
+    if(fahrt.quelle !== 'gps') return;
+    fahrt.mess = { ab: messJetzt(), fixe: 0, takte: 0, fix_zuletzt: 0, takt_zuletzt: 0, verzug_max: 0, minuten: [], verdeckt: [], offen: null,
+                   takt_luecken: [], fix_luecken: [], hinweise: [], app: [], akku: [], akku_zuletzt: messJetzt(), agent: navigator.userAgent };
+    geraet.nativeSpurLeeren();
+    messAkku('start');
+  }
+  function messApp(art){ if(messAn()) messMerken(fahrt.mess.app, { art: art, t: messJetzt() }); }
+  function messSicht(){
+    if(!messAn()) return;
+    var m = fahrt.mess, jetzt = messJetzt();
+    if(!geraet.imVordergrund()){ if(!m.offen) m.offen = { ab: jetzt, fixe: 0, takte: 0, hinweise: 0 }; messMerken(m.app, { art: 'verdeckt', t: jetzt }); }
+    else { if(m.offen){ m.offen.bis = jetzt; messMerken(m.verdeckt, m.offen); m.offen = null; } messMerken(m.app, { art: 'sichtbar', t: jetzt }); }
+  }
+  function messFix(p){
+    if(!messAn()) return;
+    var m = fahrt.mess, jetzt = messJetzt(), verdeckt = !geraet.imVordergrund();
+    if(verdeckt && !m.offen) m.offen = { ab: jetzt, fixe: 0, takte: 0, hinweise: 0 };   // Sichtbarkeits-Ereignis verpasst
+    if(m.fix_zuletzt && jetzt - m.fix_zuletzt > MESS.fix_luecke) messMerken(m.fix_luecken, { ab: m.fix_zuletzt, dauer: jetzt - m.fix_zuletzt, verdeckt: verdeckt });
+    m.fix_zuletzt = jetzt; m.fixe++; messMinute().fixe++; if(m.offen) m.offen.fixe++;
+    // Verzug zwischen Fix und Ankunft in der Seite: gebündelt nachgelieferte Fixe fallen hier auf
+    if(p && p.timestamp){ var v = Math.round((Date.now() - p.timestamp) / 1000); if(v > m.verzug_max) m.verzug_max = v; }
+  }
+  function messTakt(){
+    if(!messAn()) return;
+    var m = fahrt.mess, jetzt = messJetzt(), verdeckt = !geraet.imVordergrund();
+    if(m.takt_zuletzt && jetzt - m.takt_zuletzt > MESS.takt_luecke) messMerken(m.takt_luecken, { ab: m.takt_zuletzt, dauer: jetzt - m.takt_zuletzt, verdeckt: verdeckt });
+    m.takt_zuletzt = jetzt; m.takte++; messMinute().takte++; if(m.offen) m.offen.takte++;
+    if(jetzt - m.akku_zuletzt >= MESS.akku_alle){ m.akku_zuletzt = jetzt; messAkku('lauf'); }
+  }
+  function messHinweis(){
+    if(!messAn()) return;
+    var m = fahrt.mess, verdeckt = !geraet.imVordergrund();
+    if(m.offen) m.offen.hinweise++;
+    messMerken(m.hinweise, { t: messJetzt(), verdeckt: verdeckt, genau: pos && pos.genau != null ? pos.genau : null });
+  }
+  function messEnde(){
+    if(!messAn()) return;
+    var m = fahrt.mess;
+    if(m.offen){ m.offen.bis = messJetzt(); messMerken(m.verdeckt, m.offen); m.offen = null; }
+    m.bis = messJetzt();
+    messAkku('ende');
+  }
 
   // ---- zu Fuß (Mike 2026-10-27): Karten am Punkt, sonst alle fuss_pause eine Karte zum Stadtteil ----
   function fussRadius(){
@@ -1213,6 +1295,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   var audio = null;
   function tonFreigeben(){ try{ audio = audio || new (window.AudioContext || window.webkitAudioContext)(); if(audio.state === 'suspended') audio.resume(); }catch(e){} }
   function hinweis(){
+    messHinweis();
     try{ geraet.vibrieren(fahrt.vor ? [120, 80, 120] : 150); }catch(e){}
     if(!audio) return;
     try{ var o = audio.createOscillator(), g = audio.createGain(); o.frequency.value = 880; g.gain.value = 0.08;
@@ -1705,6 +1788,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   function endeZeigen(){
     var r = raum(), log = fahrt.log;
     if(fahrt.aktiv >= 0) ortBeenden(fahrt.aktiv);
+    messEnde();
     fahrt.ende = fahrt.ende || new Date().toISOString(); sichern('fahrt', fahrt);
     if(gpsId !== null){ try{ geraet.ortungStoppen(gpsId); }catch(e){} gpsId = null; }
     var gesp = fahrt.orte.filter(function(f){ return f.karten && f.karten.length; });
@@ -1732,7 +1816,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     show('s-ende');
   }
   $('e-notiz').oninput = function(){ fahrt.notiz = this.value; sichern('fahrt', fahrt); };
-  $('e-protokoll').onclick = function(){
+  function protokollAusgeben(nativeSpur){
     // nur Orte, die etwas erlebt haben (Feldtest 2026-10-19: mit allen 11.000 Orten des Topfs wurde die Zwischenablage
     // abgeschnitten, Fragen und Ereignisse fehlten); Zeiten relativ zum Fahrtbeginn
     var t0 = fahrt.orte.reduce(function(m, f){ return Object.keys(f.ev).reduce(function(m2, k){ return Math.min(m2, f.ev[k]); }, m); }, Infinity);
@@ -1749,11 +1833,16 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
                                 orte_im_topf: fahrt.orte.length, zeiten: 'Sekunden ab Fahrtbeginn',
                                 route: fahrt.route ? { von: fahrt.route.von, bis: fahrt.route.bis, km: fahrt.route.km, punkte: fahrt.route.coords.length } : (fahrt.routeFehler || null),
                                 fenster_je_ort: orte, ereignisse: fahrt.ereignisse, fragen: fahrt.log, spur: spur,
+                                messung: fahrt.mess || null, native_spur: nativeSpur || null,
                                 verworfen: (fahrt.verworfen || []).map(function(v){ return Object.assign({}, v, { t: v.t - Math.round(t0) }); }) }, null, 1);
     var ok = function(){ $('e-hinweis').textContent = 'Protokoll in der Zwischenablage – bitte in den Feldtest-Bogen oder an Claude geben.'; };
     var zeigen = function(){ var t = $('e-protokoll-text'); t.hidden = false; t.value = text; t.focus(); t.select();
       $('e-hinweis').textContent = 'Kopieren hier nicht möglich – das Protokoll steht markiert im Feld unten.'; };
     try{ navigator.clipboard.writeText(text).then(ok, zeigen); }catch(e){ zeigen(); }
+  }
+  // in der App kommt die native Spur des Plugins dazu; scheitert die Abfrage, geht das Protokoll ohne sie hinaus
+  $('e-protokoll').onclick = function(){
+    geraet.nativeSpur(fahrt.start).then(protokollAusgeben, function(){ protokollAusgeben(null); });
   };
   $('e-neu').onclick = function(){ fahrt = null; sichern('fahrt', null); startZeichnen(); show('s-start'); };
   // Verlauf löschen (Mike 2026-10-19): gespielte Karten vergessen, damit alle Fragen wieder kommen; die laufende Fahrt bleibt
@@ -1770,6 +1859,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   // hält das Gerät die Sperre nicht, steht es in der Statuszeile.
   wachHalten();
   document.addEventListener('visibilitychange', wachHalten);
+  document.addEventListener('visibilitychange', messSicht);
 
   // Für Tests von außen (Konsole): Zustand lesen
   window.QA_PROTO = { fahrt: function(){ return fahrt; }, fenster: FENSTER, route: function(){ return route; },

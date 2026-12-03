@@ -35,7 +35,7 @@ Geprüft am 3.12.2026 an den Originalseiten (Capgo-Beschreibung und -Manifest, C
 | G8 | `useLegacyBridge` schaltet auf `addJavascriptInterface` zurück | ChatGPT, DeepSeek, Kimi | **Bestätigt** (seit Capacitor 4.5; Capacitor nennt den neuen Weg „sicherer“). GLM verwechselt die Option mit `resolveServiceWorkerRequests`. |
 | G9 | Ohne Zeitangabe erscheint eine lokale Benachrichtigung sofort | 6 Gutachter | **Auf der Dokumentationsseite nicht belegt** (Kimi beruft sich auf den Quellcode). Kanal-Felder bestätigt: `importance` 0–5, `visibility` −1/0/1, `vibration`. GLMs Gegenbeleg (Issue 2864) nicht nachgeprüft. Entscheidet S4. |
 | G10 | Standard der Sprech-Warteschlange ist „Flush“ und bricht den laufenden Satz ab | Kimi | **Bestätigt.** Satzweises Sprechen braucht „Add“. |
-| G11 | Der Spur-Speicher fasst 2.000 Fixe und reicht bei 1 Hz keine 40 Minuten | Kimi | **Bestätigt** am eigenen Code (`spurNotieren`). |
+| G11 | Der Spur-Speicher fasst 2.000 Fixe und reicht bei 1 Hz keine 40 Minuten | Kimi | **Falsch – berichtigt am 3.12. abends.** Der Speicher fasst 2.000 Einträge, die Seite schreibt aber nur alle 10 Sekunden einen (`spurNotieren`); das reicht für gut 5,5 Stunden. Ich hatte die Behauptung zuerst als bestätigt eingetragen, ohne die 10-Sekunden-Regel zu lesen; das Briefing hatte die Angabe „bis 2.000 Fixe“ ohne den Abstand genannt. Für die Sperrprobe genügt die Spur trotzdem nicht (zu grob) – dafür gibt es die native Spur. |
 | G12 | Das Protokoll nennt den Grund verworfener Fixe nicht; die Genauigkeit je Fix fehlt | Gemini, DeepSeek, Mistral, GLM | **Falsch** – beides steht schon drin (`genau` je Fix; verworfene Fixe mit „ungenau“ oder „sprung“). Richtig ist: Es bleiben nur die letzten 300 verworfenen. |
 
 ## 3. Synthese
@@ -66,7 +66,7 @@ Geprüft am 3.12.2026 an den Originalseiten (Capgo-Beschreibung und -Manifest, C
 
 ## 4. Zur Güte der Gutachten
 
-**Kimi** mit Abstand am ergiebigsten: fünf eigene, bestätigte Befunde (G3, G6, G10, G11, Neuanmeldung nach Neuladen). **ChatGPT** durchgehend belegt (G1, G2, G4, G6, G8). **Mistral** vorsichtig und brauchbar (Kill-Definition, `batterystats`). **GLM** mit der besten Einzelidee (frühe Sperrprobe), aber drei falschen Angaben (G5, G7, G8, dazu ein nicht auffindbares Zitat). **Gemini** und **DeepSeek** je mit der falschen Protokoll-Kritik (G12). **Qwen** zweimal falsch (G6, G7).
+**Kimi** mit Abstand am ergiebigsten: vier eigene, bestätigte Befunde (G3, G6, G10, Neuanmeldung nach Neuladen); G11 war falsch. **ChatGPT** durchgehend belegt (G1, G2, G4, G6, G8). **Mistral** vorsichtig und brauchbar (Kill-Definition, `batterystats`). **GLM** mit der besten Einzelidee (frühe Sperrprobe), aber drei falschen Angaben (G5, G7, G8, dazu ein nicht auffindbares Zitat). **Gemini** und **DeepSeek** je mit der falschen Protokoll-Kritik (G12). **Qwen** zweimal falsch (G6, G7).
 
 ## 5. Was sich für Mike ändert
 

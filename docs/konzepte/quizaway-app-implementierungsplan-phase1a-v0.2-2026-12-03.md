@@ -27,7 +27,7 @@ QuizAway ist ein Reiseführer als Quiz: Unterwegs stellt die Seite zu dem Ort, a
 | Stimme | `sprich(text)`: zerlegt in Sätze, `speechSynthesis.speak` je Satz, Sprache de-DE; `still()` bricht ab | |
 | Wachhalten | `navigator.wakeLock.request('screen')`, bei jedem Takt erneuert | |
 | Spielstand | `localStorage` (`qa3-…`), im Takt gesichert | |
-| Fahrtprotokoll | Ereignisse; Spur als Ringspeicher der letzten 2.000 Fixe mit Genauigkeit; die letzten 300 verworfenen Fixe mit Grund; Ausgabe über die Zwischenablage | bei 1 Fix je Sekunde reicht die Spur 33 Minuten |
+| Fahrtprotokoll | Ereignisse; Spur mit einem Eintrag je 10 Sekunden samt Genauigkeit, höchstens 2.000 Einträge; die letzten 300 verworfenen Fixe mit Grund; Ausgabe über die Zwischenablage | die Spur reicht gut 5,5 Stunden (berichtigt 3.12. abends; zuvor stand hier fälschlich „33 Minuten“) |
 | Route | einmal online von einem OSRM-Server | |
 | Simulation | spielt eine Strecke ohne GPS durch | bleibt unverändert und dient als Rückfallprobe |
 
