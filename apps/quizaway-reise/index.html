@@ -42,7 +42,7 @@ body{background:var(--bg);color:var(--fg);font-family:var(--body);display:flex;j
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
 button:focus-visible{outline:3px solid var(--spine);outline-offset:2px}
 .stage{width:100%;max-width:480px;height:100%;position:relative}
-.scr{position:absolute;inset:0;background:var(--bg);color:var(--fg);display:flex;flex-direction:column;padding:16px 16px calc(16px + env(safe-area-inset-bottom));gap:10px;overflow:auto}
+.scr{position:absolute;inset:0;background:var(--bg);color:var(--fg);display:flex;flex-direction:column;padding:calc(16px + env(safe-area-inset-top, 0px)) 16px calc(16px + env(safe-area-inset-bottom));gap:10px;overflow:auto}
 .scr[hidden]{display:none}
 .grow{flex:1 1 auto;min-height:0}
 /* Inhaltslisten dürfen nicht unter ihre Inhaltshöhe gestaucht werden – sonst laufen sie unter Legende und Buttons (Fahrtkarte mit vielen Orten). Der Screen scrollt dann stattdessen. */
@@ -149,7 +149,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     <div class="top"><!-- Build-Nummer (Mike 2026-11-14): bei jeder Veröffentlichung hochzählen, damit ein veralteter Stand sofort auffällt;
          gleiche Zählung für quizaway.pages.dev und das Artifact (Build 75 = Artifact vom Handy, 76 = erster Stand aus dem Repo).
          Seit Build 100 (30.11.2026, Verlinkung von salrexo.de): „Testfassung“ statt „Feldtest-Prototyp · Spielkonzept v0.3.1“ -->
-    <span class="sp">Testfassung · Build 102</span><button id="theme">System</button></div>
+    <span class="sp" id="build">Testfassung · Build 103</span><button id="theme">System</button></div>
     <div class="plate" style="font-size:1.6rem">QuizAway</div>
     <p class="meta">Ein Ort kommt näher. Erst die eigene Theorie, dann die Geschichte. Ein Urteil je Frage – allein oder nach der Diskussion im Auto.</p>
     <!-- Spielart (Mike 28.10.): Quiz oder Reiseführer (die Geschichten werden beim Erreichen erzählt statt gefragt) -->
@@ -315,6 +315,31 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
 (function(){
   'use strict';
   var D = window.QA_DATEN, $ = function(id){ return document.getElementById(id); };
+  // ---- Gerät: Naht zur App-Hülle (Implementierungsplan Phase 1a v0.2, Schritt S2, 2026-12-03) ----
+  // Die Seite ruft Ortung, Vibration und Sprachausgabe nur über geraet.*. Im Browser sind das die Browser-Dienste wie
+  // bisher; in der Android-App (Capacitor) treten ab S3 die Bausteine der Hülle an ihre Stelle. Bis dahin verhält sich
+  // die App wie der Browser. Der Bildschirm-Wachhalter (wachHalten) bleibt, bis die Ortung bei gesperrtem Bildschirm steht.
+  var geraet = {
+    nativ: !!(window.Capacitor && typeof window.Capacitor.isNativePlatform === 'function' && window.Capacitor.isNativePlatform()),
+    umgebung: function(){ return geraet.nativ ? 'app' : 'browser'; },
+    ortungDa: function(){ return !!navigator.geolocation; },
+    ortungStarten: function(fix, fehler){ return navigator.geolocation.watchPosition(fix, fehler, { enableHighAccuracy: true, maximumAge: 2000, timeout: 20000 }); },
+    ortungStoppen: function(id){ navigator.geolocation.clearWatch(id); },
+    vibrieren: function(muster){ if(navigator.vibrate) navigator.vibrate(muster); },
+    stimmeDa: function(){ return !!window.speechSynthesis; },
+    sprich: function(saetze, stimme){
+      speechSynthesis.cancel();
+      saetze.forEach(function(s){ var u = new SpeechSynthesisUtterance(s); u.lang = 'de-DE'; if(stimme) u.voice = stimme; speechSynthesis.speak(u); });
+    },
+    still: function(){ if(window.speechSynthesis) speechSynthesis.cancel(); },
+    imVordergrund: function(){ return document.visibilityState !== 'hidden'; }
+  };
+  // Build-Nummer steht einmal, in der Kopfzeile; die App hängt „App“ an, und jedes Protokoll trägt Nummer und Umgebung
+  var BUILD = (function(){
+    var e = $('build'), m = e && /Build (\d+)/.exec(e.textContent);
+    if(e && geraet.nativ) e.textContent += ' · App';
+    return m ? Number(m[1]) : null;
+  })();
   // GPS ohne Strecke (Mike 2026-10-07): ein Topf mit allen Orten aller Räume, das Zielfenster wählt nach Lage.
   // Slugs bekommen den Raum vorangestellt, damit Anschlüsse (je Ortspaar) eindeutig bleiben.
   var ALLE = { id: 'alle', name: 'Alle Orte', orte: [] };
@@ -507,7 +532,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     if(sel){ sel.innerHTML = v.map(function(x){ return '<option' + (stimmeDe && x.name === stimmeDe.name ? ' selected' : '') + '>' + x.name + '</option>'; }).join(''); }
   }
   try{ stimmeWaehlen(); speechSynthesis.onvoiceschanged = stimmeWaehlen; }catch(e){}
-  function still(){ try{ if(window.speechSynthesis) speechSynthesis.cancel(); }catch(e){} }
+  function still(){ try{ geraet.still(); }catch(e){} }
   // Datum fürs Vorlesen (Mike 2026-11-14): manche Stimmen lesen „31. Juli“ als „31“, Pause, „Juli“ – der Tag wird als Ordnungszahl ausgeschrieben
   function tagWort(n, endung){
     var E = ['', 'ers', 'zwei', 'drit', 'vier', 'fünf', 'sechs', 'sieb', 'ach', 'neun', 'zehn', 'elf', 'zwölf', 'dreizehn', 'vierzehn', 'fünfzehn', 'sechzehn', 'siebzehn', 'achtzehn', 'neunzehn'];
@@ -533,14 +558,15 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   }
   function sprich(text, immer){
     letzterText = text;
-    if(!window.speechSynthesis || !fahrt || !fahrt.vor || (fahrt.stimme === false && !immer)) return;
+    if(!geraet.stimmeDa() || !fahrt || !fahrt.vor || (fahrt.stimme === false && !immer)) return;
     try{
-      speechSynthesis.cancel();
+      var saetze = [];
       // Satzgrenze: Punkt, Ausrufe- oder Fragezeichen nach einem Nicht-Ziffer-Zeichen, dann Großbuchstabe (kein Schnitt in „27. Juni“)
       fuerSprache(text).split(/(?<=[^\d][.!?])\s+(?=[A-ZÄÖÜ„])/).forEach(function(s){
         if(!s.trim()) return;
-        var u = new SpeechSynthesisUtterance(s); u.lang = 'de-DE'; if(stimmeDe) u.voice = stimmeDe; speechSynthesis.speak(u);
+        saetze.push(s);
       });
+      geraet.sprich(saetze, stimmeDe);
     }catch(e){}
   }
   var MUSTER = ['A','C','A','B','Leiter','A','B','A','B','A','C'];   // gemischte Reihe des Kartensatzes für den Tisch
@@ -807,9 +833,9 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
               genau: Math.round(c.accuracy) });
   }
   function gpsStarten(){
-    if(!navigator.geolocation){ gpsFehler = 'Dieses Gerät meldet kein GPS.'; return; }
+    if(!geraet.ortungDa()){ gpsFehler = 'Dieses Gerät meldet kein GPS.'; return; }
     try{
-      gpsId = navigator.geolocation.watchPosition(function(p){
+      var fixVerarbeiten = function(p){
         // Zeit des Fixes statt Empfangszeit: nach einem Funkloch kommen Fixe gebündelt an, mit der Empfangszeit sah das wie ein Sprung aus
         var c = p.coords, q = xy(c.latitude, c.longitude, rt.ref), now = (p.timestamp || Date.now()) / 1000;
         // Ausreißer verwerfen (FENSTER.gps_genau_max / gps_sprung_max); gezählt fürs Protokoll
@@ -863,8 +889,8 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
         // GPS-Spur alle 10 s fürs Protokoll (Feldtest 2026-10-19: Fahrtrichtung und Zeitfenster kippten im Wiedtal, ohne Spur
         // nicht messbar): Fahrzeit, Position, Tempo, Kurs, Genauigkeit
         spurNotieren(c, now, v, hx, hy);
-      }, function(e){ gpsFehler = 'GPS: ' + (e.code === 1 ? 'Zugriff verweigert' : e.code === 2 ? 'keine Position' : 'Zeitüberschreitung') + '. „Jetzt“ startet den nächsten Ort von Hand.'; },
-      { enableHighAccuracy: true, maximumAge: 2000, timeout: 20000 });
+      };
+      gpsId = geraet.ortungStarten(function(p){ fixVerarbeiten(p); taktAmFix(); }, function(e){ gpsFehler = 'GPS: ' + (e.code === 1 ? 'Zugriff verweigert' : e.code === 2 ? 'keine Position' : 'Zeitüberschreitung') + '. „Jetzt“ startet den nächsten Ort von Hand.'; });
     }catch(e){ gpsFehler = 'GPS nicht verfügbar: ' + e.message; }
   }
 
@@ -960,7 +986,8 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     if(dt < 2 || !(fixPos.hx || fixPos.hy) || fixPos.v * 3.6 < FENSTER.still_kmh){ pos = schaetzPos = fixPos; return; }
     pos = schaetzPos = Object.assign({}, fixPos, { x: fixPos.x + fixPos.hx * fixPos.v * dt, y: fixPos.y + fixPos.hy * fixPos.v * dt, geschaetzt: Math.round(dt) });
   }
-  var ticker = setInterval(function(){
+  function takten(){
+    taktZuletzt = Date.now();
     if(!fahrt || fahrt.ende || !istPush() || !rt) return;
     if(fahrt.quelle === 'sim') simSchritt(1);
     if(!pos) { if(aktivScreen() === 's-karte') karteZeichnen(); return; }
@@ -975,8 +1002,13 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     // mit dem Topf aller Gemeinden (über 10.000 Orte) nur alle 10 s speichern
     if(fahrt.raum !== 'alle' || (takt = (takt + 1) % 10) === 0) sichern('fahrt', fahrt);
     if(takt === 0 || fahrt.raum !== 'alle') wachHalten();
-  }, 1000);
-  var takt = 0;
+  }
+  var takt = 0, taktZuletzt = 0;
+  var ticker = setInterval(takten, 1000);
+  // Takt auch am Fix (S2): Hält das System die Zeitgeber an (gesperrter Bildschirm in der App), gibt der Positionsstrom den
+  // Takt. Läuft der Zeitgeber, liegt der letzte Takt keine Sekunde zurück, und dieser Aufruf tut nichts. Nur bei echter
+  // Ortung gerufen – in der Simulation zählt jeder Takt einen Schritt.
+  function taktAmFix(){ if(Date.now() - taktZuletzt >= 1000) takten(); }
 
   // ---- zu Fuß (Mike 2026-10-27): Karten am Punkt, sonst alle fuss_pause eine Karte zum Stadtteil ----
   function fussRadius(){
@@ -1154,7 +1186,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
   var audio = null;
   function tonFreigeben(){ try{ audio = audio || new (window.AudioContext || window.webkitAudioContext)(); if(audio.state === 'suspended') audio.resume(); }catch(e){} }
   function hinweis(){
-    try{ if(navigator.vibrate) navigator.vibrate(fahrt.vor ? [120, 80, 120] : 150); }catch(e){}
+    try{ geraet.vibrieren(fahrt.vor ? [120, 80, 120] : 150); }catch(e){}
     if(!audio) return;
     try{ var o = audio.createOscillator(), g = audio.createGain(); o.frequency.value = 880; g.gain.value = 0.08;
       o.connect(g); g.connect(audio.destination); o.start(); o.stop(audio.currentTime + 0.18); }catch(e){}
@@ -1647,7 +1679,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     var r = raum(), log = fahrt.log;
     if(fahrt.aktiv >= 0) ortBeenden(fahrt.aktiv);
     fahrt.ende = fahrt.ende || new Date().toISOString(); sichern('fahrt', fahrt);
-    if(gpsId !== null){ try{ navigator.geolocation.clearWatch(gpsId); }catch(e){} gpsId = null; }
+    if(gpsId !== null){ try{ geraet.ortungStoppen(gpsId); }catch(e){} gpsId = null; }
     var gesp = fahrt.orte.filter(function(f){ return f.karten && f.karten.length; });
     $('e-titel').textContent = fahrt.raum === 'alle'
       ? (log.length ? log[0].name + ' – ' + log[log.length - 1].name : 'Echte Fahrt')
@@ -1683,7 +1715,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
       .map(function(f){ var r = { ort: f.slug, zustand: f.zustand, fragen: (f.karten || []).length };
       Object.keys(f.ev).forEach(function(k){ r[k] = Math.round(f.ev[k] - t0); }); return r; });
     var spur = (fahrt.spur || []).map(function(s){ return Object.assign({}, s, { t: s.t - Math.round(t0) }); });
-    var text = JSON.stringify({ prototyp: 'quizaway-reise 0.3.1', konzept: 'v0.3.1', raum: fahrt.raum, quelle: fahrt.quelle, zu_fuss: !!fahrt.fuss, vorlesen: !!fahrt.vor,
+    var text = JSON.stringify({ prototyp: 'quizaway-reise 0.3.1', konzept: 'v0.3.1', build: BUILD, umgebung: geraet.umgebung(), raum: fahrt.raum, quelle: fahrt.quelle, zu_fuss: !!fahrt.fuss, vorlesen: !!fahrt.vor,
                                 modus: fahrt.modus || 'quiz', tipp_sofort: !!fahrt.sofort, gps_verworfen: fahrt.gpsVerworfen || 0,
                                 sim: fahrt.sim ? { kmh: fahrt.sim.kmh, faktor: fahrt.sim.f } : null, fenster: FENSTER,
                                 start: fahrt.start, ende: fahrt.ende, ort_der_fahrt: fahrt.ortDerFahrt || null, notiz: fahrt.notiz || '',

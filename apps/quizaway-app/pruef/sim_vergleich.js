@@ -1,0 +1,155 @@
+// Vorher-Nachher-Vergleich der Seite (Implementierungsplan Phase 1a v0.2, Schritt S2):
+// spielt festgelegte Simulationsfahrten ohne Browser durch (jsdom) – einmal mit der Seite aus dem Arbeitsstand, einmal
+// mit der Fassung aus Git – und vergleicht die Fahrtprotokolle. Gleich sein müssen: Fenster je Ort, Ereignisse, Fragen
+// (ohne Uhrzeiten und Antwortdauer). Der Zeitgeber der Seite wird von Hand getaktet, der Zufall ist fest, Antworten
+// folgen einer festen Regel; die Daten (daten.js, grund-de.js) sind in beiden Läufen dieselben.
+// Aufruf (im Ordner apps/quizaway-app):  node pruef/sim_vergleich.js [--gegen HEAD] [--zeige]
+// Rückgabe 0 = alle Fahrten gleich und nicht leer; 1 = Unterschied oder leere Fahrt.
+'use strict';
+const fs = require('fs');
+const path = require('path');
+const { execFileSync } = require('child_process');
+const { JSDOM, VirtualConsole } = require('jsdom');
+
+const SEITE = path.resolve(__dirname, '..', '..', 'quizaway-reise');
+const FAHRTEN = [
+  { name: 'neuwied-quiz', raum: 'neuwied', modus: 'quiz', takte: 700 },
+  { name: 'freiburg-quiz', raum: 'iter1', modus: 'quiz', takte: 700 },
+  { name: 'neuwied-fuehrer', raum: 'neuwied', modus: 'fuehrer', takte: 700 },
+  { name: 'bahn-quiz', raum: 'bahn', modus: 'quiz', takte: 500 },
+  // echte Ortung: Fixe entlang der ersten Orte des Raums, 25 m/s, ein Fix je Sekunde; der Zeitgeber läuft vor jedem Fix
+  { name: 'gps-neuwied', raum: 'neuwied', modus: 'quiz', gps: true, orte: 6 },
+];
+// dieselbe Fahrt bei stehendem Zeitgeber (gesperrter Bildschirm): nur die Fixe treiben die Seite. Kein Vorher-Nachher-
+// Vergleich – vor S2 löste dabei nichts aus; verlangt wird, dass dieselben Orte kommen wie mit Zeitgeber.
+const OHNE_ZEITGEBER = { name: 'gps-ohne-takt', raum: 'neuwied', modus: 'quiz', gps: true, orte: 6, ohneZeitgeber: true };
+
+function zufall(saat) {   // mulberry32
+  let a = saat >>> 0;
+  return () => { a |= 0; a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+}
+
+async function fahre(html, daten, grund, f) {
+  const takte = [], fehler = [];
+  let protokoll = null, fix = null, jetzt = 1796300000000;
+  const vc = new VirtualConsole();
+  vc.on('jsdomError', (e) => fehler.push(String(e && e.message || e)));
+  const quelltext = html.replace('<script src="daten.js"></script>', '').replace('<script src="grund-de.js"></script>', '');
+  if (quelltext.length !== html.length - '<script src="daten.js"></script>'.length - '<script src="grund-de.js"></script>'.length) throw new Error('Datenskripte in index.html nicht gefunden');
+  const dom = new JSDOM(quelltext, {
+    url: 'https://quizaway.test/', runScripts: 'dangerously', pretendToBeVisual: true, virtualConsole: vc,
+    beforeParse(w) {
+      w.Math.random = zufall(20261203);
+      w.setInterval = (fn) => { takte.push(fn); return takte.length; };
+      w.clearInterval = () => {};
+      w.matchMedia = () => ({ matches: false, addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {} });
+      Object.defineProperty(w.navigator, 'clipboard', { value: { writeText: (t) => { protokoll = t; return Promise.resolve(); } }, configurable: true });
+      if (f.gps) {
+        w.Date.now = () => jetzt;
+        Object.defineProperty(w.navigator, 'geolocation', { value: { watchPosition: (ok) => { fix = ok; return 1; }, clearWatch() {} }, configurable: true });
+      }
+      w.eval(daten); w.eval(grund);
+    },
+  });
+  const d = dom.window.document, $ = (id) => d.getElementById(id);
+  const klick = (el, was) => { if (!el) throw new Error('fehlt: ' + was); el.click(); };
+  const sichtbar = () => { const s = [...d.querySelectorAll('section.scr')].filter((x) => !x.hidden); return s.length === 1 ? s[0].id : s.map((x) => x.id).join('+'); };
+
+  const i = dom.window.QA_DATEN.raeume.findIndex((r) => r.id === f.raum);
+  if (i < 0) throw new Error('Raum fehlt: ' + f.raum);
+  klick(d.querySelector(`#modus [data-modus="${f.modus}"]`), 'Spielart');
+  klick(d.querySelectorAll('#raeume button')[i], 'Raum');
+  if (f.gps) {
+    klick(d.querySelector('#quellen [data-quelle="gps"]'), 'Quelle GPS');
+    klick(d.querySelector('#route [data-route="0"]'), 'ohne Route');
+  } else {
+    klick(d.querySelector('#quellen [data-quelle="sim"]'), 'Quelle Simulation');
+    klick(d.querySelector('#sim-tempo [data-kmh="100"]'), 'Tempo');
+    klick(d.querySelector('#sim-faktor [data-f="5"]'), 'Faktor');
+  }
+  klick(d.querySelector('#vorlesen [data-vor="0"]'), 'Vorlesen aus');
+  klick($('starten'), 'Starten');
+
+  let fragen = 0;
+  const handle = () => {
+    for (let n = 0; n < 6; n++) {
+      const s = sichtbar();
+      if (s === 's-frage') {
+        const opts = [...d.querySelectorAll('#f-opts .opt')];
+        if (!opts.length) return;
+        const auf = $('f-aufloesen');
+        if (auf && !auf.hidden && auf.offsetParent !== undefined && d.querySelector('#f-opts .opt[aria-pressed="true"]')) { auf.click(); continue; }
+        opts[fragen++ % opts.length].click();
+      } else if (s === 's-leiter') { klick($('l-raus'), 'Leiter verlassen'); fragen++;
+      } else if (s === 's-aufl') { klick($('a-zu'), 'Auflösung schließen');
+      } else return;
+    }
+  };
+  if (f.gps) {
+    if (!fix) throw new Error(f.name + ': die Seite hat keine Ortung angefordert');
+    const orte = dom.window.QA_DATEN.raeume[i].orte.slice(0, f.orte), V = 25;
+    const m = (a, b) => Math.hypot((b.lat - a.lat) * 111320, (b.lon - a.lon) * 111320 * Math.cos(a.lat * Math.PI / 180));
+    // 3 km Anlauf vor dem ersten Ort, damit die Fahrtrichtung steht
+    const weg = [{ lat: orte[0].lat - (orte[1].lat - orte[0].lat) * 3000 / m(orte[0], orte[1]), lon: orte[0].lon - (orte[1].lon - orte[0].lon) * 3000 / m(orte[0], orte[1]) }, ...orte];
+    for (let k = 0; k + 1 < weg.length; k++) {
+      const a = weg[k], b = weg[k + 1], n = Math.max(1, Math.round(m(a, b) / V));
+      for (let s = 0; s < n; s++) {
+        jetzt += 1000;
+        if (!f.ohneZeitgeber) takte.forEach((fn) => fn());
+        fix({ coords: { latitude: a.lat + (b.lat - a.lat) * s / n, longitude: a.lon + (b.lon - a.lon) * s / n, accuracy: 8, speed: V }, timestamp: jetzt });
+        handle();
+      }
+    }
+  } else for (let t = 0; t < f.takte && sichtbar() !== 's-ende'; t++) { takte.forEach((fn) => fn()); handle(); }
+  handle();
+  if (sichtbar() === 's-karte') klick($('k-ende'), 'Fahrt beenden');
+  if (sichtbar() !== 's-ende') throw new Error(f.name + ': Fahrt endet nicht auf dem Endbildschirm, sondern auf ' + sichtbar());
+  klick($('e-protokoll'), 'Protokoll');
+  await new Promise((r) => setTimeout(r, 0));
+  dom.window.close();
+  if (!protokoll) throw new Error(f.name + ': kein Protokoll');
+  if (fehler.length) throw new Error(f.name + ': Skriptfehler in der Seite – ' + fehler[0]);
+  const p = JSON.parse(protokoll);
+  delete p.start; delete p.ende;
+  delete p.build; delete p.umgebung;   // seit S2 im Protokoll; Fassungen davor haben die Felder nicht
+  for (const e of p.ereignisse) delete e.zeit;
+  for (const e of p.fragen) { delete e.zeit; delete e.sekunden; }
+  return p;
+}
+
+(async () => {
+  const gegen = process.argv.includes('--gegen') ? process.argv[process.argv.indexOf('--gegen') + 1] : 'HEAD';
+  const daten = fs.readFileSync(path.join(SEITE, 'daten.js'), 'utf8'), grund = fs.readFileSync(path.join(SEITE, 'grund-de.js'), 'utf8');
+  const neu = fs.readFileSync(path.join(SEITE, 'index.html'), 'utf8');
+  const alt = execFileSync('git', ['show', gegen + ':apps/quizaway-reise/index.html'], { cwd: SEITE, maxBuffer: 64 * 1024 * 1024 }).toString('utf8');
+  console.log(`Vergleich Arbeitsstand gegen ${gegen}` + (alt === neu ? ' (index.html ist unverändert)' : ''));
+  let schlecht = 0;
+  for (const f of FAHRTEN) {
+    try {
+      const a = await fahre(alt, daten, grund, f), b = await fahre(neu, daten, grund, f);
+      const ja = JSON.stringify(a), jb = JSON.stringify(b);
+      const leer = !b.fragen.length || !b.fenster_je_ort.length;
+      const gleich = ja === jb;
+      if (!gleich || leer) schlecht++;
+      console.log(`${gleich && !leer ? 'gleich ' : 'FEHLER '} ${f.name.padEnd(16)} Orte ${String(b.fenster_je_ort.length).padStart(3)} · Fragen ${String(b.fragen.length).padStart(3)} · Ereignisse ${String(b.ereignisse.length).padStart(3)}`
+        + (leer ? ' · leere Fahrt' : '') + (gleich ? '' : ' · Protokolle verschieden'));
+      if (!gleich) {
+        const za = JSON.stringify(a, null, 1).split('\n'), zb = JSON.stringify(b, null, 1).split('\n');
+        const k = za.findIndex((z, n) => z !== zb[n]);
+        console.log(`        erste Abweichung in Zeile ${k + 1}:\n        vorher:  ${(za[k] || '').trim()}\n        nachher: ${(zb[k] || '').trim()}`);
+      }
+      if (process.argv.includes('--zeige')) console.log(JSON.stringify(b.fragen.map((x) => [x.ort, x.karte, x.status, x.wie, x.fahrzeit])));
+    } catch (e) { schlecht++; console.log(`FEHLER  ${f.name.padEnd(16)} ${e.message}`); }
+  }
+  // Zeitgeber steht: Arbeitsstand muss dieselben Orte und Karten bringen wie mit Zeitgeber
+  try {
+    const mit = await fahre(neu, daten, grund, FAHRTEN.find((x) => x.name === 'gps-neuwied')), ohne = await fahre(neu, daten, grund, OHNE_ZEITGEBER);
+    const liste = (p) => JSON.stringify(p.fragen.map((x) => [x.ort, x.karte]));
+    const gut = ohne.fragen.length > 0 && liste(mit) === liste(ohne);
+    if (!gut) schlecht++;
+    console.log(`${gut ? 'gleich ' : 'FEHLER '} ${OHNE_ZEITGEBER.name.padEnd(16)} Fragen ${ohne.fragen.length} ohne Zeitgeber gegen ${mit.fragen.length} mit Zeitgeber` + (gut ? '' : ' · Orte oder Karten weichen ab'));
+    let vor = -1; try { vor = (await fahre(alt, daten, grund, OHNE_ZEITGEBER)).fragen.length; } catch (e) { vor = 'Fehler: ' + e.message; }
+    console.log(`        zum Vergleich ${gegen} ohne Zeitgeber: Fragen ${vor}`);
+  } catch (e) { schlecht++; console.log(`FEHLER  ${OHNE_ZEITGEBER.name.padEnd(16)} ${e.message}`); }
+  process.exit(schlecht ? 1 : 0);
+})();
