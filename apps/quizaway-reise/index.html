@@ -15,26 +15,29 @@
 </style>
 <style>
 /* Feldtest-Prototyp Reise-Modus (Spielkonzept v0.3.1, UI-Konzept v0.2). Aussehen aus der Skizze v0.2:
-   Ortsschild-Gelb, Hell und Dunkel; beim Vorlesen feste Maße (R-UI-18), sonst wächst die Schrift mit. */
+   Hell und Dunkel; beim Vorlesen feste Maße (R-UI-18), sonst wächst die Schrift mit.
+   Farben seit 4.12.2026 aus dem Logo (Mike: „das Logo hat gute Farben“), gemessen am App-Symbol:
+   Nachtblau #011949 → Petrol #057290 (Grund), Bernstein #f6bd38 (Straße), Fragezeichen-Blau #01476f, Weiß der Nadel.
+   Vorher: Ortsschild-Gelb #f6c700 mit schwarzem Rand, Graublau #2b4b6f. */
 :root{
-  --bg:#fbfbf9; --fg:#171a1f; --muted:#5c6878; --line:#cfd6df; --surface:#ffffff;
-  --accent:#f6c700; --accent-fg:#1b1b1b; --plate-edge:#1b1b1b;
-  --spine:#2b4b6f; --spine-soft:#dbe6f2; --strong:#171a1f;
-  --idle-bg:#fbfbf9; --idle-fg:#171a1f; --idle-muted:#5c6878;
+  --bg:#f7f9fb; --fg:#0b1f3a; --muted:#51647a; --line:#cbd6e2; --surface:#ffffff;
+  --accent:#f6bd38; --accent-fg:#011949; --plate-edge:#011949;
+  --spine:#01476f; --spine-soft:#d9e8f0; --strong:#011949;
+  --idle-bg:#f7f9fb; --idle-fg:#0b1f3a; --idle-muted:#51647a;
   --ok:#1f7a45; --no:#a33a2b;
   --display:"Fraunces",Georgia,"Times New Roman",serif;
   --body:"Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
-  --bg:#1b1f24; --fg:#eef1f5; --muted:#9aa7b8; --line:#39424e; --surface:#242a31;
-  --accent:#f6c700; --accent-fg:#1b1b1b; --plate-edge:#0b0d10;
-  --spine:#8fb4dc; --spine-soft:#243448; --strong:#eef1f5;
-  --idle-bg:#0c0e11; --idle-fg:#aab4c0; --idle-muted:#6c7785; --ok:#6fd09a; --no:#f08a7a; color-scheme:dark } }
+  --bg:#071d3a; --fg:#eef3f8; --muted:#9db0c4; --line:#25425f; --surface:#0e2a4a;
+  --accent:#f6bd38; --accent-fg:#011949; --plate-edge:#010d26;
+  --spine:#6fb6cf; --spine-soft:#123a55; --strong:#eef3f8;
+  --idle-bg:#020f24; --idle-fg:#a9b8c8; --idle-muted:#6b7d90; --ok:#6fd09a; --no:#f08a7a; color-scheme:dark } }
 :root[data-theme="dark"]{
-  --bg:#1b1f24; --fg:#eef1f5; --muted:#9aa7b8; --line:#39424e; --surface:#242a31;
-  --accent:#f6c700; --accent-fg:#1b1b1b; --plate-edge:#0b0d10;
-  --spine:#8fb4dc; --spine-soft:#243448; --strong:#eef1f5;
-  --idle-bg:#0c0e11; --idle-fg:#aab4c0; --idle-muted:#6c7785; --ok:#6fd09a; --no:#f08a7a; color-scheme:dark }
+  --bg:#071d3a; --fg:#eef3f8; --muted:#9db0c4; --line:#25425f; --surface:#0e2a4a;
+  --accent:#f6bd38; --accent-fg:#011949; --plate-edge:#010d26;
+  --spine:#6fb6cf; --spine-soft:#123a55; --strong:#eef3f8;
+  --idle-bg:#020f24; --idle-fg:#a9b8c8; --idle-muted:#6b7d90; --ok:#6fd09a; --no:#f08a7a; color-scheme:dark }
 
 html,body{height:100%;margin:0}
 body{background:var(--bg);color:var(--fg);font-family:var(--body);display:flex;justify-content:center}
@@ -149,7 +152,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     <div class="top"><!-- Build-Nummer (Mike 2026-11-14): bei jeder Veröffentlichung hochzählen, damit ein veralteter Stand sofort auffällt;
          gleiche Zählung für quizaway.pages.dev und das Artifact (Build 75 = Artifact vom Handy, 76 = erster Stand aus dem Repo).
          Seit Build 100 (30.11.2026, Verlinkung von salrexo.de): „Testfassung“ statt „Feldtest-Prototyp · Spielkonzept v0.3.1“ -->
-    <span class="sp" id="build">Testfassung · Build 107</span><button id="theme">System</button></div>
+    <span class="sp" id="build">Testfassung · Build 108</span><button id="theme">System</button></div>
     <div class="plate" style="font-size:1.6rem">QuizAway</div>
     <p class="meta">Ein Ort kommt näher. Erst die eigene Theorie, dann die Geschichte. Ein Urteil je Frage – allein oder nach der Diskussion im Auto.</p>
     <!-- Spielart (Mike 28.10.): Quiz oder Reiseführer (die Geschichten werden beim Erreichen erzählt statt gefragt) -->
