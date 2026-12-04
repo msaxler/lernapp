@@ -141,7 +141,7 @@ async function fahre(html, daten, grund, f) {
         if (!f.ohneZeitgeber && sicht === 'visible') takte.forEach((fn) => fn());
         fix({ coords: { latitude: a.lat + (b.lat - a.lat) * s / n, longitude: a.lon + (b.lon - a.lon) * s / n, accuracy: 8, speed: V }, timestamp: jetzt });
         handle();
-        if (f.vor) await Promise.resolve();   // die Antworten der nachgestellten Stimme ankommen lassen
+        if (f.app) await new Promise((r) => setTimeout(r, 0));   // die Antworten der nachgestellten Hülle ankommen lassen
       }
     }
   } else for (let t = 0; t < f.takte && sichtbar() !== 's-ende'; t++) { takte.forEach((fn) => fn()); handle(); }
@@ -232,7 +232,12 @@ async function fahre(html, daten, grund, f) {
     const meld = rufe(zu, 'LocalNotifications', 'schedule').map((x) => x.notifications[0]);
     if (meld.length !== v.hinweise || !meld.length || meld.some((x) => x.id !== 1 || x.channelId !== 'ort-in-sicht' || x.title !== 'Ort in Sicht' || x.isExactNotification !== false || !x.body || x.body === 'QuizAway')) m1.push(`Benachrichtigungen ${meld.length} bei ${v.hinweise} verdeckten Hinweisen: ${JSON.stringify(meld.slice(0, 2))}`);
     if (ms && (ms.hinweise.filter((x) => x.verdeckt && x.meldung === 'ok').length !== v.hinweise || ms.hinweise.some((x) => !x.verdeckt && x.meldung))) m1.push('Messung: Ergebnis der Benachrichtigung fehlt oder steht bei sichtbaren Hinweisen');
-    if (rufe(zu, 'LocalNotifications', 'removeDeliveredNotificationsById').length !== 1) m1.push('Meldung nach der Sperre nicht weggeräumt');
+    // vor jeder Benachrichtigung wird die alte weggeräumt (sonst bliebe die neue stumm), dazu einmal nach der Sperre
+    const folgeM = zu.huelle.aufrufe.filter((x) => x[0] === 'LocalNotifications' && x[1] !== 'createChannel').map((x) => x[1] === 'schedule' ? 'S' : 'R').join('');
+    // (zwei Hinweise im selben Augenblick – Ort unterbricht Ort – ergeben RRSS; verlangt ist: nie ein Absetzen ohne Wegräumen davor)
+    const zaehl = (z) => folgeM.split(z).length - 1;
+    let offenR = 0; const ohneR = [...folgeM].some((z) => { offenR += z === 'R' ? 1 : -1; return offenR < 0; });
+    if (zaehl('S') !== v.hinweise || zaehl('R') !== v.hinweise + 1 || ohneR || !folgeM.endsWith('R')) m1.push('Folge Wegräumen/Absetzen: ' + folgeM);
     if (m1.length) schlecht++;
     // --muster <Datei>: das Protokoll dieser Modellfahrt ablegen, als Futter für scripts/check/quizaway_sperrprobe_auswerten.py
     if (process.argv.includes('--muster')) fs.writeFileSync(process.argv[process.argv.indexOf('--muster') + 1], JSON.stringify({ ...zu, messung: ms, native_spur: zu.huelle.nativeSpur, umgebung: 'app', build: 0 }, null, 1));

@@ -149,7 +149,7 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     <div class="top"><!-- Build-Nummer (Mike 2026-11-14): bei jeder Veröffentlichung hochzählen, damit ein veralteter Stand sofort auffällt;
          gleiche Zählung für quizaway.pages.dev und das Artifact (Build 75 = Artifact vom Handy, 76 = erster Stand aus dem Repo).
          Seit Build 100 (30.11.2026, Verlinkung von salrexo.de): „Testfassung“ statt „Feldtest-Prototyp · Spielkonzept v0.3.1“ -->
-    <span class="sp" id="build">Testfassung · Build 106</span><button id="theme">System</button></div>
+    <span class="sp" id="build">Testfassung · Build 107</span><button id="theme">System</button></div>
     <div class="plate" style="font-size:1.6rem">QuizAway</div>
     <p class="meta">Ein Ort kommt näher. Erst die eigene Theorie, dann die Geschichte. Ein Urteil je Frage – allein oder nach der Diskussion im Auto.</p>
     <!-- Spielart (Mike 28.10.): Quiz oder Reiseführer (die Geschichten werden beim Erreichen erzählt statt gefragt) -->
@@ -414,7 +414,11 @@ textarea{width:100%;min-height:90px;font:inherit;border:2px solid var(--line);bo
     melden: function(titel, text){
       if(!geraet.nativ || geraet.imVordergrund()) return Promise.resolve(null);
       try{
-        return window.Capacitor.nativePromise('LocalNotifications', 'schedule', { notifications: [{ id: 1, title: titel, body: text, channelId: 'ort-in-sicht', isExactNotification: false }] })
+        // erst die alte Meldung wegräumen: das Plugin setzt ONLY_ALERT_ONCE, eine nur ersetzte Meldung bliebe stumm
+        // (am A34 gemessen 4.12.2026) – so vibriert und leuchtet jeder Ort neu
+        var cap = window.Capacitor;
+        var absetzen = function(){ return cap.nativePromise('LocalNotifications', 'schedule', { notifications: [{ id: 1, title: titel, body: text, channelId: 'ort-in-sicht', isExactNotification: false }] }); };
+        return cap.nativePromise('LocalNotifications', 'removeDeliveredNotificationsById', { ids: [1] }).then(absetzen, absetzen)
           .then(function(){ return 'ok'; }, function(e){ return 'fehler: ' + ((e && e.message) || String(e)); });
       }catch(e){ return Promise.resolve('fehler: ' + String(e)); }
     },
