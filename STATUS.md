@@ -1,12 +1,14 @@
 # STATUS — LernApp
 
-**Stand:** 2026-12-03 (nur der Absatz „QuizAway als App“; QuizAway-Abschnitt sonst Stand 2026-10-03, übrige Abschnitte 2026-05-09)
+**Stand:** 2026-12-05 (nur die Absätze „Stadtführer als Paket“ und „QuizAway als App“; QuizAway-Abschnitt sonst Stand 2026-10-03, übrige Abschnitte 2026-05-09)
 **Status:** Konzeptphase / vor LA-3-Implementation
 **Repo:** github.com/msaxler/lernapp (privat)
 
 ---
 
 ## QuizAway Reise-Modus (wieder aufgenommen 2026-10-01)
+
+**Stadtführer als Paket (Entscheid Mike, 2026-12-04):** Ein Stadtpaket innerhalb von QuizAway, zuerst Neuwied, danach Freiburg usw. – zu Fuß, im Auto, im Bus; freies Umherstreifen als Erstes; dazu Themen der Stadt und Praktisches (Verzeichnis plus Empfehlungen). Maßgeblich: `docs/konzepte/quizaway-stadtfuehrer-basiskonzept-v0.2-2026-12-04.md`; Bestenliste und Themen aus `docs/reviews/stadtfuehrer-neuwied-recherche-auswertung-2026-12-04.md`; Punkte- und Themenliste (von Mike am 5.12. durchgesehen) in `docs/konzepte/quizaway-stadtfuehrer-neuwied-punkte-themen-durchsicht-2026-12-04.md`. Gebaut ist nichts, keine Karte erzeugt. Web und Android-App stehen auf **Build 108** (Farben aus dem Logo, 4.12.).
 
 **QuizAway als App (Entscheid Mike, 2026-12-03):** Die Webseite wird als App gebaut – Web-Hülle (Capacitor), **zuerst Android, dann iOS**; Windows entfällt; für die Webseite gibt es keine Regionalpakete mehr. Maßgeblich: `docs/konzepte/quizaway-app-portierung-grobplan-v0.4-2026-12-03.md` (drei Reviewrunden; Entscheide E1–E5: Positionsstrom statt Geofence, Android-Spitze in zwei Schritten, Plugin Capgo, iOS-Vorprüfung, nachgeladene Pakete als JSON). Auswertung der dritten Runde: `quizaway-app-huelle-review-runde3-auswertung-2026-12-03.md`. Gebaut ist noch nichts; nächster Schritt: Werkzeuge am PC (JDK, Android-SDK), dann Phase 1a mit Fahrt auf dem A34. Aktueller Datenstand (588 Orte, Build 102) in `docs/chronik/`.
 
